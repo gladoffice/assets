@@ -1,0 +1,1921 @@
+{
+  "id": "website-chair-in-the-round-g35379",
+  "created": "2026-11-25T19:30:52Z",
+  "name": "A Chair in the Round",
+  "category": "website",
+  "author": "GPT 6.2 Astra xhigh",
+  "tags": [
+    "chair",
+    "furniture",
+    "design archive",
+    "open studio",
+    "silhouette",
+    "exhibition",
+    "cobalt",
+    "website"
+  ],
+  "width": 1440,
+  "height": 900,
+  "palette": [
+    "#E6EDF0",
+    "#223DC4",
+    "#192840",
+    "#9BAEBD",
+    "#F7F9F6"
+  ],
+  "description": "A chair turns as visitors scroll through a furniture exhibition, from its silhouette and construction to an invitation to the open studio.",
+  "styles": [
+    "danish-modern",
+    "editorial"
+  ],
+  "looks": [
+    "split-layout",
+    "still-life"
+  ],
+  "uses": [
+    "art-exhibition",
+    "museum"
+  ],
+  "i18n": {
+    "zh": {
+      "name": "从各个角度看一把椅子",
+      "tags": [
+        "椅子",
+        "家具",
+        "设计档案",
+        "工作室开放参观",
+        "轮廓",
+        "展览",
+        "钴蓝",
+        "网站"
+      ],
+      "description": "访客滚动家具展览的页面时，椅子随之转动。页面先介绍椅子的轮廓和结构，最后邀请访客到工作室参观。",
+      "source": {
+        "name": "5f942b56",
+        "description": "d0a6225c",
+        "tags": "a05b338b"
+      }
+    },
+    "fr": {
+      "name": "Une chaise sous tous les angles",
+      "tags": [
+        "chaise",
+        "mobilier",
+        "archives de design",
+        "atelier ouvert",
+        "silhouette",
+        "exposition",
+        "bleu cobalt",
+        "site web"
+      ],
+      "description": "Une chaise tourne à mesure que les visiteurs font défiler la page de l’exposition de mobilier. Ils découvrent sa silhouette et sa structure, puis sont invités à visiter l’atelier ouvert au public.",
+      "source": {
+        "name": "5f942b56",
+        "description": "d0a6225c",
+        "tags": "a05b338b"
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "exhibition",
+      "role": "home",
+      "name": "Exhibition",
+      "height": 3200,
+      "background": "#E6EDF0",
+      "flyThrough": {
+        "kind": "model",
+        "name": "Rounded wooden chair",
+        "src": "model:kenney-furniture-chair-rounded",
+        "bounds": {
+          "center": [
+            0.2,
+            0.454999983,
+            -0.2
+          ],
+          "radius": 0.5357471274118044
+        },
+        "stops": {
+          "navigation": {
+            "pose": {
+              "x": 1064,
+              "y": 427,
+              "size": 650,
+              "rx": 24,
+              "ry": -40,
+              "rz": -17
+            }
+          },
+          "object": {
+            "pose": {
+              "x": 1070,
+              "y": 426,
+              "size": 678,
+              "rx": 27,
+              "ry": -52,
+              "rz": -21
+            },
+            "motion": "straight",
+            "duration": 1200
+          },
+          "silhouette": {
+            "pose": {
+              "x": 1080,
+              "y": 381,
+              "size": 620,
+              "rx": 7,
+              "ry": -5,
+              "rz": -1
+            },
+            "motion": "spin",
+            "duration": 1600
+          },
+          "joints": {
+            "pose": {
+              "x": 1092,
+              "y": 402,
+              "size": 635,
+              "rx": -158,
+              "ry": -40,
+              "rz": 165
+            },
+            "motion": "straight",
+            "duration": 1250
+          },
+          "visit": {
+            "pose": {
+              "x": 1066,
+              "y": 378,
+              "size": 604,
+              "rx": 75,
+              "ry": -74,
+              "rz": -75
+            },
+            "motion": "straight",
+            "duration": 1200
+          },
+          "end": {
+            "pose": {
+              "x": 1070,
+              "y": 420,
+              "size": 650,
+              "rx": 20,
+              "ry": -32,
+              "rz": -10
+            },
+            "motion": "straight",
+            "duration": 1200
+          }
+        }
+      },
+      "autoLayout": {
+        "direction": "column",
+        "gap": 0,
+        "padding": {
+          "t": 0,
+          "r": 0,
+          "b": 0,
+          "l": 0
+        },
+        "align": "stretch",
+        "justify": "start"
+      },
+      "elements": [
+        {
+          "id": "navigation",
+          "role": "section",
+          "section": "nav",
+          "type": "group",
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 98,
+          "rotation": 0,
+          "opacity": 1,
+          "children": [
+            {
+              "id": "archive-name",
+              "role": "brand",
+              "type": "text",
+              "x": 76,
+              "y": 32,
+              "width": 224,
+              "height": 38,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "Stave Archive",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 31,
+              "fontWeight": 700,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1,
+              "letterSpacing": -0.04,
+              "color": "#223DC4",
+              "autoHeight": true,
+              "link": {
+                "page": "exhibition"
+              },
+              "layout": {
+                "width": "fixed",
+                "height": "hug"
+              }
+            },
+            {
+              "id": "navigation-links",
+              "type": "group",
+              "x": 928,
+              "y": 39,
+              "width": 435,
+              "height": 32,
+              "rotation": 0,
+              "opacity": 1,
+              "autoLayout": {
+                "direction": "row",
+                "gap": 26,
+                "padding": {
+                  "t": 0,
+                  "r": 0,
+                  "b": 0,
+                  "l": 0
+                },
+                "align": "center",
+                "justify": "start"
+              },
+              "layout": {
+                "width": "hug",
+                "height": "hug"
+              },
+              "children": [
+                {
+                  "id": "nav-object",
+                  "role": "nav",
+                  "type": "text",
+                  "x": 0,
+                  "y": 0,
+                  "width": 96,
+                  "height": 31,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "text": "Exhibition",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": 500,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.28,
+                  "letterSpacing": 0,
+                  "color": "#223DC4",
+                  "autoHeight": true,
+                  "link": {
+                    "page": "exhibition",
+                    "element": "object"
+                  },
+                  "navState": {
+                    "style": "bar",
+                    "color": "#223DC4",
+                    "active": true
+                  },
+                  "layout": {
+                    "width": "fixed",
+                    "height": "hug"
+                  }
+                },
+                {
+                  "id": "nav-joinery",
+                  "role": "nav",
+                  "type": "text",
+                  "x": 126,
+                  "y": 0,
+                  "width": 81,
+                  "height": 31,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "text": "Joinery",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": 500,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.28,
+                  "letterSpacing": 0,
+                  "color": "#223DC4",
+                  "autoHeight": true,
+                  "link": {
+                    "page": "exhibition",
+                    "element": "joints"
+                  },
+                  "navState": {
+                    "style": "bar",
+                    "color": "#223DC4"
+                  },
+                  "layout": {
+                    "width": "fixed",
+                    "height": "hug"
+                  }
+                },
+                {
+                  "id": "nav-studio",
+                  "role": "nav",
+                  "type": "text",
+                  "x": 247,
+                  "y": 0,
+                  "width": 108,
+                  "height": 31,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "text": "Open studio",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": 500,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.28,
+                  "letterSpacing": 0,
+                  "color": "#223DC4",
+                  "autoHeight": true,
+                  "link": {
+                    "page": "exhibition",
+                    "element": "visit"
+                  },
+                  "navState": {
+                    "style": "bar",
+                    "color": "#223DC4"
+                  },
+                  "layout": {
+                    "width": "fixed",
+                    "height": "hug"
+                  }
+                }
+              ]
+            }
+          ],
+          "autoLayout": {
+            "direction": "row",
+            "gap": 24,
+            "padding": {
+              "t": 28,
+              "r": 76,
+              "b": 28,
+              "l": 76
+            },
+            "align": "center",
+            "justify": "space-between"
+          },
+          "layout": {
+            "width": "fill",
+            "height": "hug",
+            "minHeight": 98
+          },
+          "responsive": {
+            "phone": {
+              "autoLayout": {
+                "direction": "column",
+                "gap": 18,
+                "padding": {
+                  "t": 20,
+                  "r": 22,
+                  "b": 20,
+                  "l": 22
+                },
+                "align": "start",
+                "justify": "start"
+              },
+              "layout": {
+                "minHeight": 0
+              }
+            },
+            "tablet": {
+              "autoLayout": {
+                "padding": {
+                  "t": 22,
+                  "l": 40,
+                  "r": 40,
+                  "b": 22
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "object",
+          "role": "section",
+          "section": "hero",
+          "type": "group",
+          "x": 0,
+          "y": 98,
+          "width": 1440,
+          "height": 802,
+          "rotation": 0,
+          "opacity": 1,
+          "children": [
+            {
+              "id": "plate-line",
+              "deco": "ornament-line",
+              "type": "shape",
+              "x": 800,
+              "y": 711,
+              "width": 526,
+              "height": 47,
+              "rotation": 0,
+              "opacity": 1,
+              "shapeId": "circle",
+              "fill": "transparent",
+              "strokeWidth": 2,
+              "stroke": "#9BAEBD",
+              "layout": {
+                "absolute": true,
+                "constraints": {
+                  "h": "right",
+                  "v": "top"
+                }
+              },
+              "responsive": {
+                "phone": {
+                  "hidden": true
+                },
+                "tablet": {
+                  "hidden": true
+                }
+              }
+            },
+            {
+              "id": "show-name",
+              "role": "eyebrow",
+              "type": "text",
+              "x": 76,
+              "y": 108,
+              "width": 560,
+              "height": 22,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "FURNITURE EXHIBITION",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 15,
+              "fontWeight": 600,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.2,
+              "letterSpacing": 0.085,
+              "color": "#223DC4",
+              "autoHeight": true,
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 560
+              }
+            },
+            {
+              "id": "exhibit-title",
+              "role": "title",
+              "type": "text",
+              "x": 73,
+              "y": 160,
+              "width": 735,
+              "height": 306,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "A chair in\nthe round",
+              "fontFamily": "Instrument Serif",
+              "fontSize": 146,
+              "fontWeight": 400,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.02,
+              "letterSpacing": -0.019,
+              "color": "#223DC4",
+              "autoHeight": true,
+              "responsive": {
+                "phone": {
+                  "fontSize": 64
+                },
+                "tablet": {
+                  "fontSize": 90
+                }
+              },
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 735,
+                "margin": {
+                  "t": 30,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              }
+            },
+            {
+              "id": "intro",
+              "role": "body",
+              "type": "text",
+              "x": 76,
+              "y": 508,
+              "width": 535,
+              "height": 87,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "Walk around a single wooden chair. The back changes from an arch to a slender rail in a quarter turn.",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 20,
+              "fontWeight": 400,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.42,
+              "letterSpacing": 0,
+              "color": "#192840",
+              "autoHeight": true,
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 535,
+                "margin": {
+                  "t": 42,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              },
+              "responsive": {
+                "phone": {
+                  "layout": {
+                    "margin": {
+                      "t": 30,
+                      "l": 0,
+                      "r": 0,
+                      "b": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "id": "silhouette-link",
+              "type": "group",
+              "x": 76,
+              "y": 644,
+              "width": 220,
+              "height": 50,
+              "rotation": 0,
+              "opacity": 1,
+              "autoLayout": {
+                "direction": "column",
+                "gap": 0,
+                "padding": {
+                  "t": 13,
+                  "r": 8,
+                  "b": 13,
+                  "l": 8
+                },
+                "align": "center",
+                "justify": "center"
+              },
+              "layout": {
+                "width": "fixed",
+                "height": "fixed",
+                "maxWidth": 220,
+                "margin": {
+                  "t": 49,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              },
+              "link": {
+                "page": "exhibition",
+                "element": "silhouette"
+              },
+              "children": [
+                {
+                  "id": "silhouette-link-fill",
+                  "deco": "card",
+                  "type": "shape",
+                  "x": 0,
+                  "y": 0,
+                  "width": 220,
+                  "height": 50,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "shapeId": "rect",
+                  "fill": "#223DC4",
+                  "strokeWidth": 0,
+                  "layout": {
+                    "absolute": true,
+                    "constraints": {
+                      "h": "left-right",
+                      "v": "top-bottom"
+                    }
+                  }
+                },
+                {
+                  "id": "silhouette-link-text",
+                  "role": "cta",
+                  "type": "text",
+                  "x": 8,
+                  "y": 14,
+                  "width": 204,
+                  "height": 21,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "text": "Study the silhouette",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": 600,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "center",
+                  "lineHeight": 1.28,
+                  "letterSpacing": 0,
+                  "color": "#F7F9F6",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "hug"
+                  }
+                }
+              ],
+              "responsive": {
+                "phone": {
+                  "layout": {
+                    "margin": {
+                      "t": 30,
+                      "l": 0,
+                      "r": 0,
+                      "b": 0
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "autoLayout": {
+            "direction": "column",
+            "gap": 0,
+            "padding": {
+              "t": 108,
+              "r": 76,
+              "b": 65,
+              "l": 76
+            },
+            "align": "start",
+            "justify": "start"
+          },
+          "layout": {
+            "width": "fill",
+            "height": "hug",
+            "minHeight": 802
+          },
+          "responsive": {
+            "tablet": {
+              "autoLayout": {
+                "padding": {
+                  "t": 62,
+                  "l": 40,
+                  "r": 40,
+                  "b": 48
+                }
+              },
+              "layout": {
+                "minHeight": 680
+              }
+            },
+            "phone": {
+              "autoLayout": {
+                "padding": {
+                  "t": 42,
+                  "l": 22,
+                  "r": 22,
+                  "b": 40
+                }
+              },
+              "layout": {
+                "minHeight": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "silhouette",
+          "role": "section",
+          "section": "features",
+          "type": "group",
+          "x": 0,
+          "y": 900,
+          "width": 1440,
+          "height": 700,
+          "rotation": 0,
+          "opacity": 1,
+          "children": [
+            {
+              "id": "shape-kicker",
+              "role": "eyebrow",
+              "type": "text",
+              "x": 76,
+              "y": 90,
+              "width": 560,
+              "height": 22,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "FORM STUDY",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 15,
+              "fontWeight": 600,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.2,
+              "letterSpacing": 0.085,
+              "color": "#223DC4",
+              "autoHeight": true,
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 560
+              }
+            },
+            {
+              "id": "shape-title",
+              "role": "heading",
+              "type": "text",
+              "x": 75,
+              "y": 137,
+              "width": 740,
+              "height": 82,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "The line of the back",
+              "fontFamily": "Instrument Serif",
+              "fontSize": 73,
+              "fontWeight": 400,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.02,
+              "letterSpacing": -0.019,
+              "color": "#223DC4",
+              "autoHeight": true,
+              "responsive": {
+                "phone": {
+                  "fontSize": 64
+                },
+                "tablet": {
+                  "fontSize": 73
+                }
+              },
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 740,
+                "margin": {
+                  "t": 25,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              }
+            },
+            {
+              "id": "shape-copy",
+              "role": "body",
+              "type": "text",
+              "x": 76,
+              "y": 252,
+              "width": 543,
+              "height": 94,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "Head on, the opening follows the curve of the crest. Seen edge on, the same piece is just a sliver above the seat.",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 20,
+              "fontWeight": 400,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.42,
+              "letterSpacing": 0,
+              "color": "#192840",
+              "autoHeight": true,
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 543,
+                "margin": {
+                  "t": 33,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              },
+              "responsive": {
+                "phone": {
+                  "layout": {
+                    "margin": {
+                      "t": 30,
+                      "l": 0,
+                      "r": 0,
+                      "b": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "id": "diagram-line",
+              "deco": "divider",
+              "type": "shape",
+              "x": 76,
+              "y": 390,
+              "width": 571,
+              "height": 2,
+              "rotation": 0,
+              "opacity": 1,
+              "shapeId": "rect",
+              "fill": "#9BAEBD",
+              "strokeWidth": 0,
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 571,
+                "margin": {
+                  "t": 44,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              },
+              "responsive": {
+                "phone": {
+                  "layout": {
+                    "margin": {
+                      "t": 30,
+                      "l": 0,
+                      "r": 0,
+                      "b": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "id": "profile-drawings",
+              "type": "group",
+              "x": 76,
+              "y": 434,
+              "width": 544,
+              "height": 143,
+              "rotation": 0,
+              "opacity": 1,
+              "autoLayout": {
+                "direction": "row",
+                "gap": 110,
+                "padding": {
+                  "t": 0,
+                  "r": 0,
+                  "b": 0,
+                  "l": 0
+                },
+                "align": "center",
+                "justify": "start"
+              },
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 544,
+                "margin": {
+                  "t": 42,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              },
+              "children": [
+                {
+                  "id": "front-sketch",
+                  "deco": "drawing",
+                  "type": "shape",
+                  "x": 0,
+                  "y": 0,
+                  "width": 120,
+                  "height": 130,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "shapeId": "rect",
+                  "fill": "transparent",
+                  "strokeWidth": 4,
+                  "stroke": "#223DC4",
+                  "path": "M10 97 L10 43 C10 3 89 3 89 43 L89 97 M26 55 L26 45 C26 22 74 22 74 45 L74 55 Z M24 70 H76 V90 H24 Z"
+                },
+                {
+                  "id": "side-sketch",
+                  "deco": "drawing",
+                  "type": "shape",
+                  "x": 230,
+                  "y": 0,
+                  "width": 123,
+                  "height": 130,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "shapeId": "rect",
+                  "fill": "transparent",
+                  "strokeWidth": 4,
+                  "stroke": "#223DC4",
+                  "path": "M12 96 V10 Q12 6 18 9 L22 94 M22 76 H89 V84 H22 M83 84 V97"
+                }
+              ],
+              "responsive": {
+                "phone": {
+                  "layout": {
+                    "margin": {
+                      "t": 30,
+                      "l": 0,
+                      "r": 0,
+                      "b": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "id": "drawing-caption",
+              "role": "caption",
+              "type": "text",
+              "x": 76,
+              "y": 592,
+              "width": 560,
+              "height": 20,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "Front and side studies of the backrest",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 15,
+              "fontWeight": 400,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.28,
+              "letterSpacing": 0,
+              "color": "#223DC4",
+              "autoHeight": true,
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 560,
+                "margin": {
+                  "t": 15,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              }
+            }
+          ],
+          "autoLayout": {
+            "direction": "column",
+            "gap": 0,
+            "padding": {
+              "t": 90,
+              "r": 76,
+              "b": 65,
+              "l": 76
+            },
+            "align": "start",
+            "justify": "start"
+          },
+          "layout": {
+            "width": "fill",
+            "height": "hug",
+            "minHeight": 700
+          },
+          "responsive": {
+            "tablet": {
+              "autoLayout": {
+                "padding": {
+                  "t": 62,
+                  "l": 40,
+                  "r": 40,
+                  "b": 48
+                }
+              },
+              "layout": {
+                "minHeight": 680
+              }
+            },
+            "phone": {
+              "autoLayout": {
+                "padding": {
+                  "t": 42,
+                  "l": 22,
+                  "r": 22,
+                  "b": 40
+                }
+              },
+              "layout": {
+                "minHeight": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "joints",
+          "role": "section",
+          "section": "gallery",
+          "type": "group",
+          "x": 0,
+          "y": 1600,
+          "width": 1440,
+          "height": 780,
+          "rotation": 0,
+          "opacity": 1,
+          "children": [
+            {
+              "id": "joint-kicker",
+              "role": "eyebrow",
+              "type": "text",
+              "x": 76,
+              "y": 80,
+              "width": 560,
+              "height": 22,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "WORKSHOP NOTES",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 15,
+              "fontWeight": 600,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.2,
+              "letterSpacing": 0.085,
+              "color": "#223DC4",
+              "autoHeight": true,
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 560
+              }
+            },
+            {
+              "id": "joint-title",
+              "role": "heading",
+              "type": "text",
+              "x": 74,
+              "y": 133,
+              "width": 760,
+              "height": 86,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "Where the rails meet",
+              "fontFamily": "Instrument Serif",
+              "fontSize": 74,
+              "fontWeight": 400,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.02,
+              "letterSpacing": -0.019,
+              "color": "#223DC4",
+              "autoHeight": true,
+              "responsive": {
+                "phone": {
+                  "fontSize": 64,
+                  "layout": {
+                    "margin": {
+                      "t": 30,
+                      "l": 0,
+                      "r": 0,
+                      "b": 0
+                    }
+                  }
+                },
+                "tablet": {
+                  "fontSize": 74
+                }
+              },
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 760,
+                "margin": {
+                  "t": 31,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              }
+            },
+            {
+              "id": "joint-copy",
+              "role": "body",
+              "type": "text",
+              "x": 76,
+              "y": 258,
+              "width": 584,
+              "height": 96,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "Under the seat, narrow rails link each leg to the next. Follow a rail around a corner, then compare these two workshop joint studies.",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 20,
+              "fontWeight": 400,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.42,
+              "letterSpacing": 0,
+              "color": "#192840",
+              "autoHeight": true,
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 584,
+                "margin": {
+                  "t": 39,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              },
+              "responsive": {
+                "phone": {
+                  "layout": {
+                    "margin": {
+                      "t": 30,
+                      "l": 0,
+                      "r": 0,
+                      "b": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "id": "joint-pictures",
+              "type": "group",
+              "x": 76,
+              "y": 405,
+              "width": 557,
+              "height": 190,
+              "rotation": 0,
+              "opacity": 1,
+              "autoLayout": {
+                "direction": "row",
+                "gap": 27,
+                "padding": {
+                  "t": 0,
+                  "r": 0,
+                  "b": 0,
+                  "l": 0
+                },
+                "align": "center",
+                "justify": "start"
+              },
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 557,
+                "margin": {
+                  "t": 51,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              },
+              "children": [
+                {
+                  "id": "joined-corner",
+                  "role": "picture",
+                  "type": "image",
+                  "x": 0,
+                  "y": 0,
+                  "width": 265,
+                  "height": 190,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "src": "asset:batch3-shard1-joinery.webp",
+                  "cropX": 0.7,
+                  "cropY": 0.6,
+                  "cropScale": 1,
+                  "radius": 0,
+                  "flipH": false,
+                  "flipV": false,
+                  "filters": {
+                    "brightness": 100,
+                    "contrast": 100,
+                    "saturate": 100,
+                    "blur": 0,
+                    "grayscale": 0,
+                    "sepia": 0,
+                    "hueRotate": 0
+                  },
+                  "naturalAspect": 0.6666666666666666,
+                  "layout": {
+                    "width": "fill",
+                    "height": "ratio",
+                    "minWidth": 0
+                  },
+                  "alt": "A pale celadon block locks into polished brown wood, with the flared tails of the dovetail joint visible at the corner."
+                },
+                {
+                  "id": "joint-blocks",
+                  "role": "picture",
+                  "type": "image",
+                  "x": 290,
+                  "y": 0,
+                  "width": 265,
+                  "height": 190,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "src": "asset:local1000-20072-joinery.webp",
+                  "cropX": 0.5,
+                  "cropY": 0.5,
+                  "cropScale": 1,
+                  "radius": 0,
+                  "flipH": false,
+                  "flipV": false,
+                  "filters": {
+                    "brightness": 100,
+                    "contrast": 100,
+                    "saturate": 100,
+                    "blur": 0,
+                    "grayscale": 0,
+                    "sepia": 0,
+                    "hueRotate": 0
+                  },
+                  "naturalAspect": 1,
+                  "layout": {
+                    "width": "fill",
+                    "height": "ratio",
+                    "minWidth": 0
+                  },
+                  "alt": "Three pale hinoki timbers float apart, revealing the stepped cuts that fit together in a Japanese wood joint."
+                }
+              ],
+              "responsive": {
+                "phone": {
+                  "layout": {
+                    "margin": {
+                      "t": 30,
+                      "l": 0,
+                      "r": 0,
+                      "b": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "id": "joint-caption",
+              "role": "caption",
+              "type": "text",
+              "x": 76,
+              "y": 625,
+              "width": 574,
+              "height": 20,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "Interlocking wood joints, assembled and apart",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 15,
+              "fontWeight": 400,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.28,
+              "letterSpacing": 0,
+              "color": "#223DC4",
+              "autoHeight": true,
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 574,
+                "margin": {
+                  "t": 30,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              }
+            }
+          ],
+          "autoLayout": {
+            "direction": "column",
+            "gap": 0,
+            "padding": {
+              "t": 80,
+              "r": 76,
+              "b": 65,
+              "l": 76
+            },
+            "align": "start",
+            "justify": "start"
+          },
+          "layout": {
+            "width": "fill",
+            "height": "hug",
+            "minHeight": 780
+          },
+          "responsive": {
+            "tablet": {
+              "autoLayout": {
+                "padding": {
+                  "t": 62,
+                  "l": 40,
+                  "r": 40,
+                  "b": 48
+                }
+              },
+              "layout": {
+                "minHeight": 680
+              }
+            },
+            "phone": {
+              "autoLayout": {
+                "padding": {
+                  "t": 42,
+                  "l": 22,
+                  "r": 22,
+                  "b": 40
+                }
+              },
+              "layout": {
+                "minHeight": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "visit",
+          "role": "section",
+          "section": "contact",
+          "type": "group",
+          "x": 0,
+          "y": 2380,
+          "width": 1440,
+          "height": 610,
+          "rotation": 0,
+          "opacity": 1,
+          "children": [
+            {
+              "id": "visit-kicker",
+              "role": "eyebrow",
+              "type": "text",
+              "x": 76,
+              "y": 78,
+              "width": 560,
+              "height": 22,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "OPEN STUDIO",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 15,
+              "fontWeight": 600,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.2,
+              "letterSpacing": 0.085,
+              "color": "#223DC4",
+              "autoHeight": true,
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 560
+              }
+            },
+            {
+              "id": "visit-title",
+              "role": "heading",
+              "type": "text",
+              "x": 75,
+              "y": 127,
+              "width": 770,
+              "height": 87,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "See it at seat height",
+              "fontFamily": "Instrument Serif",
+              "fontSize": 74,
+              "fontWeight": 400,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.02,
+              "letterSpacing": -0.019,
+              "color": "#223DC4",
+              "autoHeight": true,
+              "responsive": {
+                "phone": {
+                  "fontSize": 64
+                },
+                "tablet": {
+                  "fontSize": 74
+                }
+              },
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 770,
+                "margin": {
+                  "t": 27,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              }
+            },
+            {
+              "id": "visit-copy",
+              "role": "body",
+              "type": "text",
+              "x": 76,
+              "y": 248,
+              "width": 566,
+              "height": 90,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "Pull up a stool beside the study table. You can handle the wood samples and compare the chair with the drawings.",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 20,
+              "fontWeight": 400,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.42,
+              "letterSpacing": 0,
+              "color": "#192840",
+              "autoHeight": true,
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 566,
+                "margin": {
+                  "t": 34,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              },
+              "responsive": {
+                "phone": {
+                  "layout": {
+                    "margin": {
+                      "t": 30,
+                      "l": 0,
+                      "r": 0,
+                      "b": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "id": "hours",
+              "role": "time",
+              "type": "text",
+              "x": 76,
+              "y": 381,
+              "width": 555,
+              "height": 25,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "Saturdays, 11 am to 4 pm",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 19,
+              "fontWeight": 600,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.28,
+              "letterSpacing": 0,
+              "color": "#223DC4",
+              "autoHeight": true,
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 555,
+                "margin": {
+                  "t": 43,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              },
+              "responsive": {
+                "phone": {
+                  "layout": {
+                    "margin": {
+                      "t": 30,
+                      "l": 0,
+                      "r": 0,
+                      "b": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "id": "place",
+              "role": "location",
+              "type": "text",
+              "x": 76,
+              "y": 424,
+              "width": 560,
+              "height": 25,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "Stave Archive, 14 Loom Yard",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 19,
+              "fontWeight": 400,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.28,
+              "letterSpacing": 0,
+              "color": "#192840",
+              "autoHeight": true,
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "maxWidth": 560,
+                "margin": {
+                  "t": 18,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              }
+            },
+            {
+              "id": "email",
+              "type": "group",
+              "x": 76,
+              "y": 487,
+              "width": 220,
+              "height": 50,
+              "rotation": 0,
+              "opacity": 1,
+              "autoLayout": {
+                "direction": "column",
+                "gap": 0,
+                "padding": {
+                  "t": 13,
+                  "r": 8,
+                  "b": 13,
+                  "l": 8
+                },
+                "align": "center",
+                "justify": "center"
+              },
+              "layout": {
+                "width": "fixed",
+                "height": "fixed",
+                "maxWidth": 220,
+                "margin": {
+                  "t": 38,
+                  "l": 0,
+                  "r": 0,
+                  "b": 0
+                }
+              },
+              "link": {
+                "url": "mailto:studio@stave-archive.example"
+              },
+              "children": [
+                {
+                  "id": "email-fill",
+                  "deco": "card",
+                  "type": "shape",
+                  "x": 0,
+                  "y": 0,
+                  "width": 220,
+                  "height": 50,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "shapeId": "rect",
+                  "fill": "#223DC4",
+                  "strokeWidth": 0,
+                  "layout": {
+                    "absolute": true,
+                    "constraints": {
+                      "h": "left-right",
+                      "v": "top-bottom"
+                    }
+                  }
+                },
+                {
+                  "id": "email-text",
+                  "role": "cta",
+                  "type": "text",
+                  "x": 8,
+                  "y": 14,
+                  "width": 204,
+                  "height": 21,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "text": "Ask about a visit",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": 600,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "center",
+                  "lineHeight": 1.28,
+                  "letterSpacing": 0,
+                  "color": "#F7F9F6",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "hug"
+                  }
+                }
+              ],
+              "responsive": {
+                "phone": {
+                  "layout": {
+                    "margin": {
+                      "t": 30,
+                      "l": 0,
+                      "r": 0,
+                      "b": 0
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "autoLayout": {
+            "direction": "column",
+            "gap": 0,
+            "padding": {
+              "t": 78,
+              "r": 76,
+              "b": 65,
+              "l": 76
+            },
+            "align": "start",
+            "justify": "start"
+          },
+          "layout": {
+            "width": "fill",
+            "height": "hug",
+            "minHeight": 610
+          },
+          "responsive": {
+            "tablet": {
+              "autoLayout": {
+                "padding": {
+                  "t": 62,
+                  "l": 40,
+                  "r": 40,
+                  "b": 48
+                }
+              },
+              "layout": {
+                "minHeight": 610
+              }
+            },
+            "phone": {
+              "autoLayout": {
+                "padding": {
+                  "t": 42,
+                  "l": 22,
+                  "r": 22,
+                  "b": 40
+                }
+              },
+              "layout": {
+                "minHeight": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "end",
+          "role": "section",
+          "section": "footer",
+          "type": "group",
+          "x": 0,
+          "y": 2990,
+          "width": 1440,
+          "height": 210,
+          "rotation": 0,
+          "opacity": 1,
+          "children": [
+            {
+              "id": "footer-name",
+              "role": "brand",
+              "type": "text",
+              "x": 76,
+              "y": 88,
+              "width": 368,
+              "height": 34,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "Stave Archive",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 34,
+              "fontWeight": 700,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1,
+              "letterSpacing": -0.04,
+              "color": "#223DC4",
+              "autoHeight": true,
+              "link": {
+                "page": "exhibition"
+              },
+              "layout": {
+                "width": "hug",
+                "height": "hug"
+              }
+            },
+            {
+              "id": "footer-link",
+              "role": "footer",
+              "type": "text",
+              "x": 484,
+              "y": 94.77,
+              "width": 245,
+              "height": 21,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "Back to the exhibition",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 16,
+              "fontWeight": 500,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.28,
+              "letterSpacing": 0,
+              "color": "#223DC4",
+              "autoHeight": true,
+              "link": {
+                "page": "exhibition",
+                "element": "object"
+              },
+              "layout": {
+                "width": "hug",
+                "height": "hug"
+              }
+            },
+            {
+              "id": "footer-credit",
+              "role": "footer",
+              "type": "text",
+              "x": 769,
+              "y": 94.76,
+              "width": 188,
+              "height": 20.48,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "Made with GladOffice",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 16,
+              "fontWeight": 500,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.28,
+              "letterSpacing": 0,
+              "color": "#223DC4",
+              "autoHeight": true,
+              "link": {
+                "url": "https://gladoffice.com/"
+              },
+              "animations": [
+                {
+                  "effect": "hover-underline",
+                  "duration": 160,
+                  "delay": 0,
+                  "trigger": "hover",
+                  "order": 0
+                }
+              ],
+              "layout": {
+                "width": "hug",
+                "height": "hug"
+              }
+            }
+          ],
+          "autoLayout": {
+            "direction": "row",
+            "gap": 40,
+            "padding": {
+              "t": 52,
+              "r": 76,
+              "b": 52,
+              "l": 76
+            },
+            "align": "center",
+            "justify": "start"
+          },
+          "layout": {
+            "width": "fill",
+            "height": "hug",
+            "minHeight": 210
+          },
+          "responsive": {
+            "phone": {
+              "autoLayout": {
+                "direction": "column",
+                "gap": 16,
+                "padding": {
+                  "t": 32,
+                  "r": 22,
+                  "b": 32,
+                  "l": 22
+                },
+                "align": "start",
+                "justify": "start"
+              },
+              "layout": {
+                "minHeight": 0
+              }
+            },
+            "tablet": {
+              "autoLayout": {
+                "padding": {
+                  "t": 40,
+                  "r": 40,
+                  "b": 40,
+                  "l": 40
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "colorScheme": {
+    "light": {"ground": "#e6edf0", "surface": "#d7e0e4", "text": "#192840", "muted": "#223dc4", "primary": "#223dc4", "accent": "#223dc4", "accent2": "#223dc4", "line": "#9baebd"},
+    "dark": {"ground": "#12161f", "surface": "#20242e", "text": "#e5ecf6", "muted": "#afb7cb", "primary": "#5d86ff", "accent": "#5d86ff", "accent2": "#5d86ff", "line": "#323640"},
+    "map": {
+      "exhibition": {
+        "": {"panel": {"#e6edf0": "#12161f"}},
+        "archive-name": {"text": {"#223dc4": "#afb7cb"}},
+        "diagram-line": {"fill": {"#9baebd": "#323640"}},
+        "drawing-caption": {"text": {"#223dc4": "#afb7cb"}},
+        "exhibit-title": {"text": {"#223dc4": "#afb7cb"}},
+        "footer-credit": {"text": {"#223dc4": "#afb7cb"}},
+        "footer-link": {"text": {"#223dc4": "#afb7cb"}},
+        "footer-name": {"text": {"#223dc4": "#afb7cb"}},
+        "front-sketch": {"fill": {"#223dc4": "#5d86ff"}},
+        "hours": {"text": {"#223dc4": "#afb7cb"}},
+        "intro": {"text": {"#192840": "#e5ecf6"}},
+        "joint-caption": {"text": {"#223dc4": "#afb7cb"}},
+        "joint-copy": {"text": {"#192840": "#e5ecf6"}},
+        "joint-kicker": {"text": {"#223dc4": "#afb7cb"}},
+        "joint-title": {"text": {"#223dc4": "#afb7cb"}},
+        "nav-joinery": {"text": {"#223dc4": "#afb7cb"}},
+        "nav-object": {"text": {"#223dc4": "#afb7cb"}},
+        "nav-studio": {"text": {"#223dc4": "#afb7cb"}},
+        "place": {"text": {"#192840": "#e5ecf6"}},
+        "plate-line": {"fill": {"#9baebd": "#323640"}},
+        "shape-copy": {"text": {"#192840": "#e5ecf6"}},
+        "shape-kicker": {"text": {"#223dc4": "#afb7cb"}},
+        "shape-title": {"text": {"#223dc4": "#afb7cb"}},
+        "show-name": {"text": {"#223dc4": "#afb7cb"}},
+        "side-sketch": {"fill": {"#223dc4": "#5d86ff"}},
+        "visit-copy": {"text": {"#192840": "#e5ecf6"}},
+        "visit-kicker": {"text": {"#223dc4": "#afb7cb"}},
+        "visit-title": {"text": {"#223dc4": "#afb7cb"}}
+      }
+    }
+  }
+}

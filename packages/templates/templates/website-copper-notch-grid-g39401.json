@@ -1,0 +1,2404 @@
+{
+  "id": "website-copper-notch-grid-g39401",
+  "created": "2026-11-27T23:44:08Z",
+  "name": "Copper Notch Grid",
+  "category": "website",
+  "author": "GPT 6.2 Astra xhigh",
+  "tags": [
+    "motorsport",
+    "grand prix",
+    "circuit",
+    "single-seater",
+    "spectator guide",
+    "admission",
+    "race programme",
+    "trackside"
+  ],
+  "width": 1440,
+  "height": 900,
+  "palette": [
+    "#FFFBF2",
+    "#19272C",
+    "#FFAC6F",
+    "#344F56",
+    "#D5DEDB"
+  ],
+  "description": "A trackside visitor programme for a fictional single-seater Grand Prix, from the first grid call to the last lap board.",
+  "styles": [
+    "retro-futurism",
+    "transit-wayfinding"
+  ],
+  "looks": [],
+  "uses": [
+    "race-event",
+    "fans-supporters"
+  ],
+  "i18n": {
+    "zh": {
+      "name": "铜峡大奖赛观赛指南",
+      "description": "沿赛道浏览这场虚构单座赛车大奖赛的观赛指南，从发车安排一路看到终点计圈板。",
+      "tags": [
+        "赛车运动",
+        "大奖赛",
+        "赛道",
+        "单座赛车",
+        "观赛指南",
+        "门票",
+        "赛程",
+        "赛道观众席"
+      ],
+      "source": {"name":"3ea1ed18","description":"78c76a6b","tags":"7b946879"}
+    },
+    "fr": {
+      "name": "Le programme de Copper Notch",
+      "description": "Du premier appel en grille au dernier panneau de tours, un guide de piste pour les spectateurs d’un Grand Prix fictif de monoplaces.",
+      "tags": [
+        "sport automobile",
+        "Grand Prix",
+        "circuit",
+        "monoplace",
+        "guide du spectateur",
+        "billetterie",
+        "programme de course",
+        "bord de piste"
+      ],
+      "source": {"name":"3ea1ed18","description":"78c76a6b","tags":"7b946879"}
+    }
+  },
+  "pages": [
+    {
+      "id": "home",
+      "role": "home",
+      "name": "Visitor guide",
+      "height": 4960,
+      "background": "transparent",
+      "autoLayout": {
+        "direction": "column",
+        "gap": 0,
+        "padding": {
+          "t": 0,
+          "r": 0,
+          "b": 0,
+          "l": 0
+        },
+        "align": "start",
+        "justify": "start"
+      },
+      "flyThrough": {
+        "kind": "road",
+        "theme": "circuit",
+        "foreground": "car",
+        "stops": {
+          "grid": {
+            "bend": 0.1,
+            "rise": 0,
+            "gap": 3100,
+            "ease": "cubic-bezier(0.75,0,0.95,0.32)"
+          },
+          "clock": {
+            "bend": -0.38,
+            "rise": 170,
+            "gap": 3650,
+            "ease": "cubic-bezier(0.39,0.45,1,0.075)"
+          },
+          "lookout": {
+            "bend": 0.48,
+            "rise": 370,
+            "gap": 4050,
+            "ease": "cubic-bezier(0.75,0,0.95,0.32)"
+          },
+          "gate": {
+            "bend": -0.29,
+            "rise": 85,
+            "gap": 3240,
+            "ease": "cubic-bezier(0.75,0,0.95,0.32)"
+          },
+          "paddock": {
+            "bend": 0.16,
+            "rise": -70,
+            "gap": 3980,
+            "ease": "cubic-bezier(0.75,0,0.95,0.32)"
+          }
+        }
+      },
+      "elements": [
+        {
+          "id": "grid",
+          "type": "group",
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1520,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "section",
+          "section": "hero",
+          "children": [
+            {
+              "id": "guide-nav",
+              "type": "group",
+              "x": 245,
+              "y": 268,
+              "width": 563,
+              "height": 54,
+              "rotation": 0,
+              "opacity": 1,
+              "role": "section",
+              "section": "nav",
+              "children": [
+                {
+                  "id": "nav-face",
+                  "type": "shape",
+                  "x": 0,
+                  "y": 0,
+                  "width": 563,
+                  "height": 54,
+                  "rotation": 0,
+                  "opacity": 0.94,
+                  "deco": "card",
+                  "shapeId": "rounded-rect",
+                  "adjust": {
+                    "adj": 2200
+                  },
+                  "fill": "#FFAC6F",
+                  "stroke": "#19272C",
+                  "strokeWidth": 0,
+                  "layout": {
+                    "absolute": true,
+                    "constraints": {
+                      "h": "left-right",
+                      "v": "top-bottom"
+                    }
+                  }
+                },
+                {
+                  "id": "guide-brand",
+                  "type": "text",
+                  "x": 17,
+                  "y": 5,
+                  "width": 200,
+                  "height": 44,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "brand",
+                  "text": "COPPER NOTCH",
+                  "fontFamily": "Big Shoulders",
+                  "fontSize": 25,
+                  "fontWeight": 800,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#19272C",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fixed",
+                    "height": "hug",
+                    "minHeight": 44
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 25,
+                      "layout": {
+                        "width": "fill",
+                        "grow": 1
+                      }
+                    },
+                    "phone": {
+                      "fontSize": 21
+                    }
+                  },
+                  "link": {
+                    "page": "home",
+                    "element": "grid"
+                  }
+                },
+                {
+                  "id": "guide-menu",
+                  "type": "group",
+                  "x": 235,
+                  "y": 5,
+                  "width": 292,
+                  "height": 44,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "children": [
+                    {
+                      "id": "go-clock",
+                      "type": "text",
+                      "x": 0,
+                      "y": 0,
+                      "width": 64,
+                      "height": 44,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "nav",
+                      "text": "Times",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": 700,
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "align": "left",
+                      "lineHeight": 1.12,
+                      "letterSpacing": 0,
+                      "color": "#19272C",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fixed",
+                        "height": "hug",
+                        "minHeight": 44
+                      },
+                      "responsive": {
+                        "tablet": {
+                          "fontSize": 18
+                        },
+                        "phone": {
+                          "fontSize": 18
+                        }
+                      },
+                      "link": {
+                        "page": "home",
+                        "element": "clock"
+                      }
+                    },
+                    {
+                      "id": "go-bend",
+                      "type": "text",
+                      "x": 78,
+                      "y": 0,
+                      "width": 78,
+                      "height": 44,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "nav",
+                      "text": "Viewing",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": 700,
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "align": "left",
+                      "lineHeight": 1.12,
+                      "letterSpacing": 0,
+                      "color": "#19272C",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fixed",
+                        "height": "hug",
+                        "minHeight": 44
+                      },
+                      "responsive": {
+                        "tablet": {
+                          "fontSize": 18
+                        },
+                        "phone": {
+                          "fontSize": 18
+                        }
+                      },
+                      "link": {
+                        "page": "home",
+                        "element": "lookout"
+                      }
+                    },
+                    {
+                      "id": "go-gate",
+                      "type": "text",
+                      "x": 170,
+                      "y": 0,
+                      "width": 60,
+                      "height": 44,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "nav",
+                      "text": "Gate",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": 700,
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "align": "left",
+                      "lineHeight": 1.12,
+                      "letterSpacing": 0,
+                      "color": "#19272C",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fixed",
+                        "height": "hug",
+                        "minHeight": 44
+                      },
+                      "responsive": {
+                        "tablet": {
+                          "fontSize": 18
+                        },
+                        "phone": {
+                          "fontSize": 18
+                        }
+                      },
+                      "link": {
+                        "page": "home",
+                        "element": "gate"
+                      }
+                    }
+                  ],
+                  "autoLayout": {
+                    "direction": "row",
+                    "gap": 14,
+                    "padding": {
+                      "t": 0,
+                      "r": 0,
+                      "b": 0,
+                      "l": 0
+                    },
+                    "align": "center",
+                    "justify": "start"
+                  },
+                  "layout": {
+                    "width": "fixed",
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "collapse": true,
+                      "layout": {
+                        "width": "hug",
+                        "height": "hug"
+                      }
+                    }
+                  }
+                }
+              ],
+              "autoLayout": {
+                "direction": "row",
+                "gap": 18,
+                "padding": {
+                  "t": 5,
+                  "r": 17,
+                  "b": 5,
+                  "l": 17
+                },
+                "align": "center",
+                "justify": "start"
+              },
+              "layout": {
+                "width": "fixed",
+                "height": "hug",
+                "minHeight": 54
+              },
+              "responsive": {
+                "tablet": {
+                  "layout": {
+                    "width": "fill",
+                    "maxWidth": 563
+                  },
+                  "autoLayout": {
+                    "gap": 8,
+                    "padding": {
+                      "t": 3,
+                      "r": 13,
+                      "b": 3,
+                      "l": 13
+                    }
+                  }
+                },
+                "phone": {
+                  "layout": {
+                    "width": "fill",
+                    "maxWidth": 470
+                  },
+                  "autoLayout": {
+                    "padding": {
+                      "t": 3,
+                      "r": 11,
+                      "b": 3,
+                      "l": 11
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "id": "entry-pass",
+              "type": "group",
+              "x": 245,
+              "y": 332,
+              "width": 563,
+              "height": 306.28,
+              "rotation": 0,
+              "opacity": 1,
+              "children": [
+                {
+                  "id": "entry-pass-face",
+                  "type": "shape",
+                  "x": 0,
+                  "y": 0,
+                  "width": 563,
+                  "height": 306.28,
+                  "rotation": 0,
+                  "opacity": 0.94,
+                  "deco": "card",
+                  "shapeId": "rounded-rect",
+                  "adjust": {
+                    "adj": 2200
+                  },
+                  "fill": "#19272C",
+                  "stroke": "#19272C",
+                  "strokeWidth": 0,
+                  "layout": {
+                    "absolute": true,
+                    "constraints": {
+                      "h": "left-right",
+                      "v": "top-bottom"
+                    }
+                  }
+                },
+                {
+                  "id": "hero-date",
+                  "type": "text",
+                  "x": 28,
+                  "y": 24,
+                  "width": 507,
+                  "height": 19.03,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "eyebrow",
+                  "text": "GRID OPEN   /   18 OCT 2026",
+                  "fontFamily": "IBM Plex Mono",
+                  "fontSize": 17,
+                  "fontWeight": 600,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#FFAC6F",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "fixed",
+                    "minHeight": 28
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 17,
+                      "layout": {
+                        "height": "hug"
+                      }
+                    },
+                    "phone": {
+                      "fontSize": 15
+                    }
+                  }
+                },
+                {
+                  "id": "hero-title",
+                  "type": "text",
+                  "x": 28,
+                  "y": 54.03,
+                  "width": 507,
+                  "height": 161.25,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "title",
+                  "text": "Copper Notch Grand Prix",
+                  "fontFamily": "Big Shoulders",
+                  "fontSize": 72,
+                  "fontWeight": 800,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#FFFBF2",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 72,
+                      "height": 166,
+                      "layout": {
+                        "height": "fixed"
+                      }
+                    },
+                    "phone": {
+                      "fontSize": 48,
+                      "height": 114,
+                      "layout": {
+                        "height": "fixed"
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "hero-lead",
+                  "type": "text",
+                  "x": 28,
+                  "y": 226.28,
+                  "width": 507,
+                  "height": 56,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "lead",
+                  "text": "A Sunday of single-seater racing at Calder Hollow. Pick a spot before the grid closes.",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 25,
+                  "fontWeight": 500,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#FFFBF2",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 25
+                    },
+                    "phone": {
+                      "fontSize": 19,
+                      "height": 68,
+                      "layout": {
+                        "height": "fixed"
+                      }
+                    }
+                  }
+                }
+              ],
+              "autoLayout": {
+                "direction": "column",
+                "gap": 11,
+                "padding": {
+                  "t": 24,
+                  "r": 28,
+                  "b": 24,
+                  "l": 28
+                },
+                "align": "start",
+                "justify": "start"
+              },
+              "layout": {
+                "width": "fixed",
+                "height": "hug"
+              },
+              "responsive": {
+                "tablet": {
+                  "layout": {
+                    "width": "fill",
+                    "maxWidth": 563
+                  },
+                  "autoLayout": {
+                    "padding": {
+                      "t": 21,
+                      "r": 23,
+                      "b": 21,
+                      "l": 23
+                    }
+                  }
+                },
+                "phone": {
+                  "layout": {
+                    "width": "fill",
+                    "maxWidth": 470
+                  },
+                  "autoLayout": {
+                    "gap": 6,
+                    "padding": {
+                      "t": 15,
+                      "r": 17,
+                      "b": 15,
+                      "l": 17
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "autoLayout": {
+            "direction": "column",
+            "gap": 10,
+            "padding": {
+              "t": 268,
+              "r": 72,
+              "b": 0,
+              "l": 245
+            },
+            "align": "start",
+            "justify": "start"
+          },
+          "layout": {
+            "width": "fill",
+            "height": "fixed"
+          },
+          "responsive": {
+            "tablet": {
+              "height": 1900,
+              "autoLayout": {
+                "padding": {
+                  "t": 345,
+                  "r": 24,
+                  "b": 0,
+                  "l": 28
+                },
+                "gap": 10,
+                "align": "start"
+              },
+              "layout": {
+                "height": "fixed"
+              }
+            },
+            "phone": {
+              "height": 1450,
+              "autoLayout": {
+                "padding": {
+                  "t": 260,
+                  "r": 17,
+                  "b": 0,
+                  "l": 17
+                },
+                "gap": 7,
+                "align": "center"
+              },
+              "layout": {
+                "height": "fixed"
+              }
+            }
+          }
+        },
+        {
+          "id": "clock",
+          "type": "group",
+          "x": 0,
+          "y": 1520,
+          "width": 1440,
+          "height": 860,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "section",
+          "section": "features",
+          "children": [
+            {
+              "id": "times-board",
+              "type": "group",
+              "x": 748,
+              "y": 272,
+              "width": 575,
+              "height": 316.29,
+              "rotation": 0,
+              "opacity": 1,
+              "children": [
+                {
+                  "id": "times-board-face",
+                  "type": "shape",
+                  "x": 0,
+                  "y": 0,
+                  "width": 575,
+                  "height": 316.29,
+                  "rotation": 0,
+                  "opacity": 0.94,
+                  "deco": "card",
+                  "shapeId": "rounded-rect",
+                  "adjust": {
+                    "adj": 2200
+                  },
+                  "fill": "#FFFBF2",
+                  "stroke": "#19272C",
+                  "strokeWidth": 0,
+                  "layout": {
+                    "absolute": true,
+                    "constraints": {
+                      "h": "left-right",
+                      "v": "top-bottom"
+                    }
+                  }
+                },
+                {
+                  "id": "times-kicker",
+                  "type": "text",
+                  "x": 28,
+                  "y": 24,
+                  "width": 519,
+                  "height": 19.03,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "eyebrow",
+                  "text": "SUNDAY PROGRAMME",
+                  "fontFamily": "IBM Plex Mono",
+                  "fontSize": 17,
+                  "fontWeight": 600,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#19272C",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "fixed",
+                    "minHeight": 28
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 17,
+                      "layout": {
+                        "height": "hug"
+                      }
+                    },
+                    "phone": {
+                      "fontSize": 15
+                    }
+                  }
+                },
+                {
+                  "id": "times-title",
+                  "type": "text",
+                  "x": 28,
+                  "y": 52.03,
+                  "width": 519,
+                  "height": 58.23,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "heading",
+                  "text": "By the clock",
+                  "fontFamily": "Big Shoulders",
+                  "fontSize": 52,
+                  "fontWeight": 800,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#19272C",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 52
+                    },
+                    "phone": {
+                      "fontSize": 37,
+                      "height": 48,
+                      "layout": {
+                        "height": "fixed"
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "timing-lines",
+                  "type": "group",
+                  "x": 28,
+                  "y": 119.26,
+                  "width": 519,
+                  "height": 117,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "collection",
+                  "children": [
+                    {
+                      "id": "clock-scrut",
+                      "type": "group",
+                      "x": 0,
+                      "y": 0,
+                      "width": 519,
+                      "height": 24,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "item",
+                      "children": [
+                        {
+                          "id": "clock-scrut-time",
+                          "type": "text",
+                          "x": 0,
+                          "y": 0,
+                          "width": 80,
+                          "height": 20.16,
+                          "rotation": 0,
+                          "opacity": 1,
+                          "role": "label",
+                          "text": "08:00",
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": 18,
+                          "fontWeight": 600,
+                          "italic": false,
+                          "underline": false,
+                          "strike": false,
+                          "align": "left",
+                          "lineHeight": 1.12,
+                          "letterSpacing": 0,
+                          "color": "#19272C",
+                          "autoHeight": true,
+                          "layout": {
+                            "width": "fixed",
+                            "height": "fixed",
+                            "minHeight": 28
+                          },
+                          "responsive": {
+                            "tablet": {
+                              "fontSize": 18,
+                              "layout": {
+                                "height": "hug"
+                              }
+                            },
+                            "phone": {
+                              "fontSize": 17,
+                              "layout": {
+                                "width": "fixed",
+                                "minWidth": 65,
+                                "maxWidth": 65
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "id": "clock-scrut-what",
+                          "type": "text",
+                          "x": 94,
+                          "y": 0,
+                          "width": 425,
+                          "height": 24,
+                          "rotation": 0,
+                          "opacity": 1,
+                          "role": "body",
+                          "text": "Gates at Quarry Yard",
+                          "fontFamily": "Source Sans 3",
+                          "fontSize": 21,
+                          "fontWeight": 600,
+                          "italic": false,
+                          "underline": false,
+                          "strike": false,
+                          "align": "left",
+                          "lineHeight": 1.12,
+                          "letterSpacing": 0,
+                          "color": "#19272C",
+                          "autoHeight": true,
+                          "layout": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "responsive": {
+                            "tablet": {
+                              "fontSize": 21
+                            },
+                            "phone": {
+                              "fontSize": 18
+                            }
+                          }
+                        }
+                      ],
+                      "autoLayout": {
+                        "direction": "row",
+                        "gap": 14,
+                        "padding": {
+                          "t": 0,
+                          "r": 0,
+                          "b": 0,
+                          "l": 0
+                        },
+                        "align": "start",
+                        "justify": "start"
+                      },
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      }
+                    },
+                    {
+                      "id": "clock-qual",
+                      "type": "group",
+                      "x": 0,
+                      "y": 31,
+                      "width": 519,
+                      "height": 24,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "item",
+                      "children": [
+                        {
+                          "id": "clock-qual-time",
+                          "type": "text",
+                          "x": 0,
+                          "y": 0,
+                          "width": 80,
+                          "height": 20.16,
+                          "rotation": 0,
+                          "opacity": 1,
+                          "role": "label",
+                          "text": "10:15",
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": 18,
+                          "fontWeight": 600,
+                          "italic": false,
+                          "underline": false,
+                          "strike": false,
+                          "align": "left",
+                          "lineHeight": 1.12,
+                          "letterSpacing": 0,
+                          "color": "#19272C",
+                          "autoHeight": true,
+                          "layout": {
+                            "width": "fixed",
+                            "height": "fixed",
+                            "minHeight": 28
+                          },
+                          "responsive": {
+                            "tablet": {
+                              "fontSize": 18,
+                              "layout": {
+                                "height": "hug"
+                              }
+                            },
+                            "phone": {
+                              "fontSize": 17,
+                              "layout": {
+                                "width": "fixed",
+                                "minWidth": 65,
+                                "maxWidth": 65
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "id": "clock-qual-what",
+                          "type": "text",
+                          "x": 94,
+                          "y": 0,
+                          "width": 425,
+                          "height": 24,
+                          "rotation": 0,
+                          "opacity": 1,
+                          "role": "body",
+                          "text": "Two qualifying runs",
+                          "fontFamily": "Source Sans 3",
+                          "fontSize": 21,
+                          "fontWeight": 600,
+                          "italic": false,
+                          "underline": false,
+                          "strike": false,
+                          "align": "left",
+                          "lineHeight": 1.12,
+                          "letterSpacing": 0,
+                          "color": "#19272C",
+                          "autoHeight": true,
+                          "layout": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "responsive": {
+                            "tablet": {
+                              "fontSize": 21
+                            },
+                            "phone": {
+                              "fontSize": 18
+                            }
+                          }
+                        }
+                      ],
+                      "autoLayout": {
+                        "direction": "row",
+                        "gap": 14,
+                        "padding": {
+                          "t": 0,
+                          "r": 0,
+                          "b": 0,
+                          "l": 0
+                        },
+                        "align": "start",
+                        "justify": "start"
+                      },
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      }
+                    },
+                    {
+                      "id": "clock-grid",
+                      "type": "group",
+                      "x": 0,
+                      "y": 62,
+                      "width": 519,
+                      "height": 24,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "item",
+                      "children": [
+                        {
+                          "id": "clock-grid-time",
+                          "type": "text",
+                          "x": 0,
+                          "y": 0,
+                          "width": 80,
+                          "height": 20.16,
+                          "rotation": 0,
+                          "opacity": 1,
+                          "role": "label",
+                          "text": "13:40",
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": 18,
+                          "fontWeight": 600,
+                          "italic": false,
+                          "underline": false,
+                          "strike": false,
+                          "align": "left",
+                          "lineHeight": 1.12,
+                          "letterSpacing": 0,
+                          "color": "#19272C",
+                          "autoHeight": true,
+                          "layout": {
+                            "width": "fixed",
+                            "height": "fixed",
+                            "minHeight": 28
+                          },
+                          "responsive": {
+                            "tablet": {
+                              "fontSize": 18,
+                              "layout": {
+                                "height": "hug"
+                              }
+                            },
+                            "phone": {
+                              "fontSize": 17,
+                              "layout": {
+                                "width": "fixed",
+                                "minWidth": 65,
+                                "maxWidth": 65
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "id": "clock-grid-what",
+                          "type": "text",
+                          "x": 94,
+                          "y": 0,
+                          "width": 425,
+                          "height": 24,
+                          "rotation": 0,
+                          "opacity": 1,
+                          "role": "body",
+                          "text": "Grid walk closes",
+                          "fontFamily": "Source Sans 3",
+                          "fontSize": 21,
+                          "fontWeight": 600,
+                          "italic": false,
+                          "underline": false,
+                          "strike": false,
+                          "align": "left",
+                          "lineHeight": 1.12,
+                          "letterSpacing": 0,
+                          "color": "#19272C",
+                          "autoHeight": true,
+                          "layout": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "responsive": {
+                            "tablet": {
+                              "fontSize": 21
+                            },
+                            "phone": {
+                              "fontSize": 18
+                            }
+                          }
+                        }
+                      ],
+                      "autoLayout": {
+                        "direction": "row",
+                        "gap": 14,
+                        "padding": {
+                          "t": 0,
+                          "r": 0,
+                          "b": 0,
+                          "l": 0
+                        },
+                        "align": "start",
+                        "justify": "start"
+                      },
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      }
+                    },
+                    {
+                      "id": "clock-race",
+                      "type": "group",
+                      "x": 0,
+                      "y": 93,
+                      "width": 519,
+                      "height": 24,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "item",
+                      "children": [
+                        {
+                          "id": "clock-race-time",
+                          "type": "text",
+                          "x": 0,
+                          "y": 0,
+                          "width": 80,
+                          "height": 20.16,
+                          "rotation": 0,
+                          "opacity": 1,
+                          "role": "label",
+                          "text": "14:00",
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": 18,
+                          "fontWeight": 600,
+                          "italic": false,
+                          "underline": false,
+                          "strike": false,
+                          "align": "left",
+                          "lineHeight": 1.12,
+                          "letterSpacing": 0,
+                          "color": "#19272C",
+                          "autoHeight": true,
+                          "layout": {
+                            "width": "fixed",
+                            "height": "fixed",
+                            "minHeight": 28
+                          },
+                          "responsive": {
+                            "tablet": {
+                              "fontSize": 18,
+                              "layout": {
+                                "height": "hug"
+                              }
+                            },
+                            "phone": {
+                              "fontSize": 17,
+                              "layout": {
+                                "width": "fixed",
+                                "minWidth": 65,
+                                "maxWidth": 65
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "id": "clock-race-what",
+                          "type": "text",
+                          "x": 94,
+                          "y": 0,
+                          "width": 425,
+                          "height": 24,
+                          "rotation": 0,
+                          "opacity": 1,
+                          "role": "body",
+                          "text": "Grand Prix · 24 laps",
+                          "fontFamily": "Source Sans 3",
+                          "fontSize": 21,
+                          "fontWeight": 600,
+                          "italic": false,
+                          "underline": false,
+                          "strike": false,
+                          "align": "left",
+                          "lineHeight": 1.12,
+                          "letterSpacing": 0,
+                          "color": "#19272C",
+                          "autoHeight": true,
+                          "layout": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "responsive": {
+                            "tablet": {
+                              "fontSize": 21
+                            },
+                            "phone": {
+                              "fontSize": 18
+                            }
+                          }
+                        }
+                      ],
+                      "autoLayout": {
+                        "direction": "row",
+                        "gap": 14,
+                        "padding": {
+                          "t": 0,
+                          "r": 0,
+                          "b": 0,
+                          "l": 0
+                        },
+                        "align": "start",
+                        "justify": "start"
+                      },
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      }
+                    }
+                  ],
+                  "autoLayout": {
+                    "direction": "column",
+                    "gap": 7,
+                    "padding": {
+                      "t": 0,
+                      "r": 0,
+                      "b": 0,
+                      "l": 0
+                    },
+                    "align": "start",
+                    "justify": "start"
+                  },
+                  "layout": {
+                    "width": "fill",
+                    "height": "hug"
+                  }
+                },
+                {
+                  "id": "clock-foot",
+                  "type": "text",
+                  "x": 28,
+                  "y": 245.26,
+                  "width": 519,
+                  "height": 47.03,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "body",
+                  "text": "Times are local. Listen for the marshal’s bell before each session.",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 21,
+                  "fontWeight": 500,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#19272C",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 21
+                    },
+                    "phone": {
+                      "fontSize": 17
+                    }
+                  }
+                }
+              ],
+              "autoLayout": {
+                "direction": "column",
+                "gap": 9,
+                "padding": {
+                  "t": 24,
+                  "r": 28,
+                  "b": 24,
+                  "l": 28
+                },
+                "align": "start",
+                "justify": "start"
+              },
+              "layout": {
+                "width": "fixed",
+                "height": "hug"
+              },
+              "responsive": {
+                "tablet": {
+                  "layout": {
+                    "width": "fill",
+                    "maxWidth": 575
+                  },
+                  "autoLayout": {
+                    "padding": {
+                      "t": 21,
+                      "r": 23,
+                      "b": 21,
+                      "l": 23
+                    }
+                  }
+                },
+                "phone": {
+                  "layout": {
+                    "width": "fill",
+                    "maxWidth": 470
+                  },
+                  "autoLayout": {
+                    "gap": 6,
+                    "padding": {
+                      "t": 15,
+                      "r": 17,
+                      "b": 15,
+                      "l": 17
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "autoLayout": {
+            "direction": "column",
+            "gap": 10,
+            "padding": {
+              "t": 272,
+              "r": 72,
+              "b": 0,
+              "l": 748
+            },
+            "align": "start",
+            "justify": "start"
+          },
+          "layout": {
+            "width": "fill",
+            "height": "fixed"
+          },
+          "responsive": {
+            "tablet": {
+              "height": 1180,
+              "autoLayout": {
+                "padding": {
+                  "t": 405,
+                  "r": 24,
+                  "b": 0,
+                  "l": 226
+                },
+                "gap": 10,
+                "align": "start"
+              },
+              "layout": {
+                "height": "fixed"
+              }
+            },
+            "phone": {
+              "height": 844,
+              "autoLayout": {
+                "padding": {
+                  "t": 245,
+                  "r": 17,
+                  "b": 0,
+                  "l": 17
+                },
+                "gap": 7,
+                "align": "center"
+              },
+              "layout": {
+                "height": "fixed"
+              }
+            }
+          }
+        },
+        {
+          "id": "lookout",
+          "type": "group",
+          "x": 0,
+          "y": 2380,
+          "width": 1440,
+          "height": 860,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "section",
+          "section": "gallery",
+          "children": [
+            {
+              "id": "hairpin-board",
+              "type": "group",
+              "x": 119,
+              "y": 320,
+              "width": 535,
+              "height": 329.29,
+              "rotation": 0,
+              "opacity": 1,
+              "children": [
+                {
+                  "id": "hairpin-board-face",
+                  "type": "shape",
+                  "x": 0,
+                  "y": 0,
+                  "width": 535,
+                  "height": 329.29,
+                  "rotation": 0,
+                  "opacity": 0.94,
+                  "deco": "card",
+                  "shapeId": "rounded-rect",
+                  "adjust": {
+                    "adj": 2200
+                  },
+                  "fill": "#FFFBF2",
+                  "stroke": "#19272C",
+                  "strokeWidth": 0,
+                  "layout": {
+                    "absolute": true,
+                    "constraints": {
+                      "h": "left-right",
+                      "v": "top-bottom"
+                    }
+                  }
+                },
+                {
+                  "id": "view-kicker",
+                  "type": "text",
+                  "x": 28,
+                  "y": 24,
+                  "width": 479,
+                  "height": 19.03,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "eyebrow",
+                  "text": "SPECTATOR GUIDE",
+                  "fontFamily": "IBM Plex Mono",
+                  "fontSize": 17,
+                  "fontWeight": 600,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#19272C",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "fixed",
+                    "minHeight": 28
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 17,
+                      "layout": {
+                        "height": "hug"
+                      }
+                    },
+                    "phone": {
+                      "fontSize": 15
+                    }
+                  }
+                },
+                {
+                  "id": "view-title",
+                  "type": "text",
+                  "x": 28,
+                  "y": 52.03,
+                  "width": 479,
+                  "height": 58.23,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "heading",
+                  "text": "The late apex",
+                  "fontFamily": "Big Shoulders",
+                  "fontSize": 52,
+                  "fontWeight": 800,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#19272C",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 52
+                    },
+                    "phone": {
+                      "fontSize": 37,
+                      "height": 48,
+                      "layout": {
+                        "height": "fixed"
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "hairpin-view",
+                  "type": "image",
+                  "x": 28,
+                  "y": 119.26,
+                  "width": 479,
+                  "height": 130,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "picture",
+                  "src": "asset:img1-g34073-circuit.webp",
+                  "alt": "Two cars negotiate a tight hairpin edged by red and white kerbs.",
+                  "filters": {
+                    "brightness": 100,
+                    "contrast": 100,
+                    "saturate": 100,
+                    "blur": 0,
+                    "grayscale": 0,
+                    "sepia": 0,
+                    "hueRotate": 0
+                  },
+                  "naturalAspect": 1.5,
+                  "cropX": 0.5,
+                  "cropY": 0.57,
+                  "cropScale": 1,
+                  "radius": 4,
+                  "flipH": false,
+                  "flipV": false,
+                  "layout": {
+                    "width": "fill",
+                    "height": "fixed"
+                  },
+                  "responsive": {
+                    "phone": {
+                      "height": 92
+                    },
+                    "tablet": {
+                      "height": 106
+                    }
+                  }
+                },
+                {
+                  "id": "view-desc",
+                  "type": "text",
+                  "x": 28,
+                  "y": 258.26,
+                  "width": 479,
+                  "height": 47.03,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "body",
+                  "text": "From Copper Bank, look past the first marker. The nose turns late, then opens toward the outside kerb.",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 21,
+                  "fontWeight": 500,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#19272C",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 21
+                    },
+                    "phone": {
+                      "fontSize": 18
+                    }
+                  }
+                }
+              ],
+              "autoLayout": {
+                "direction": "column",
+                "gap": 9,
+                "padding": {
+                  "t": 24,
+                  "r": 28,
+                  "b": 24,
+                  "l": 28
+                },
+                "align": "start",
+                "justify": "start"
+              },
+              "layout": {
+                "width": "fixed",
+                "height": "hug"
+              },
+              "responsive": {
+                "tablet": {
+                  "layout": {
+                    "width": "fill",
+                    "maxWidth": 535
+                  },
+                  "autoLayout": {
+                    "padding": {
+                      "t": 21,
+                      "r": 23,
+                      "b": 21,
+                      "l": 23
+                    }
+                  }
+                },
+                "phone": {
+                  "layout": {
+                    "width": "fill",
+                    "maxWidth": 470
+                  },
+                  "autoLayout": {
+                    "gap": 6,
+                    "padding": {
+                      "t": 15,
+                      "r": 17,
+                      "b": 15,
+                      "l": 17
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "autoLayout": {
+            "direction": "column",
+            "gap": 10,
+            "padding": {
+              "t": 320,
+              "r": 72,
+              "b": 0,
+              "l": 119
+            },
+            "align": "start",
+            "justify": "start"
+          },
+          "layout": {
+            "width": "fill",
+            "height": "fixed"
+          },
+          "responsive": {
+            "tablet": {
+              "height": 1180,
+              "autoLayout": {
+                "padding": {
+                  "t": 450,
+                  "r": 24,
+                  "b": 0,
+                  "l": 27
+                },
+                "gap": 10,
+                "align": "start"
+              },
+              "layout": {
+                "height": "fixed"
+              }
+            },
+            "phone": {
+              "height": 844,
+              "autoLayout": {
+                "padding": {
+                  "t": 285,
+                  "r": 17,
+                  "b": 0,
+                  "l": 17
+                },
+                "gap": 7,
+                "align": "center"
+              },
+              "layout": {
+                "height": "fixed"
+              }
+            }
+          }
+        },
+        {
+          "id": "gate",
+          "type": "group",
+          "x": 0,
+          "y": 3240,
+          "width": 1440,
+          "height": 860,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "section",
+          "section": "cta",
+          "children": [
+            {
+              "id": "ticket-board",
+              "type": "group",
+              "x": 625,
+              "y": 366,
+              "width": 530,
+              "height": 248.26,
+              "rotation": 0,
+              "opacity": 1,
+              "children": [
+                {
+                  "id": "ticket-board-face",
+                  "type": "shape",
+                  "x": 0,
+                  "y": 0,
+                  "width": 530,
+                  "height": 248.26,
+                  "rotation": 0,
+                  "opacity": 0.94,
+                  "deco": "card",
+                  "shapeId": "rounded-rect",
+                  "adjust": {
+                    "adj": 2200
+                  },
+                  "fill": "#FFAC6F",
+                  "stroke": "#19272C",
+                  "strokeWidth": 0,
+                  "layout": {
+                    "absolute": true,
+                    "constraints": {
+                      "h": "left-right",
+                      "v": "top-bottom"
+                    }
+                  }
+                },
+                {
+                  "id": "pass-kicker",
+                  "type": "text",
+                  "x": 28,
+                  "y": 24,
+                  "width": 474,
+                  "height": 19.03,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "eyebrow",
+                  "text": "AT QUARRY YARD",
+                  "fontFamily": "IBM Plex Mono",
+                  "fontSize": 17,
+                  "fontWeight": 600,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#19272C",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "fixed",
+                    "minHeight": 28
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 17,
+                      "layout": {
+                        "height": "hug"
+                      }
+                    },
+                    "phone": {
+                      "fontSize": 15
+                    }
+                  }
+                },
+                {
+                  "id": "pass-title",
+                  "type": "text",
+                  "x": 28,
+                  "y": 52.03,
+                  "width": 474,
+                  "height": 58.23,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "heading",
+                  "text": "Gate passes",
+                  "fontFamily": "Big Shoulders",
+                  "fontSize": 52,
+                  "fontWeight": 800,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#19272C",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 52
+                    },
+                    "phone": {
+                      "fontSize": 37,
+                      "height": 48,
+                      "layout": {
+                        "height": "fixed"
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "pass-price",
+                  "type": "text",
+                  "x": 28,
+                  "y": 119.26,
+                  "width": 474,
+                  "height": 25,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "body",
+                  "text": "£18 adult   /   £8 under 16",
+                  "fontFamily": "Big Shoulders",
+                  "fontSize": 22,
+                  "fontWeight": 700,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#19272C",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 22
+                    },
+                    "phone": {
+                      "fontSize": 19
+                    }
+                  }
+                },
+                {
+                  "id": "pass-desc",
+                  "type": "text",
+                  "x": 28,
+                  "y": 153.26,
+                  "width": 474,
+                  "height": 71,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "body",
+                  "text": "Pay at the gate from 08:00. The level path reaches Copper Bank, the start stand and the timing shed. Under-fives enter free.",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 21,
+                  "fontWeight": 500,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#19272C",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 21
+                    },
+                    "phone": {
+                      "fontSize": 18
+                    }
+                  }
+                }
+              ],
+              "autoLayout": {
+                "direction": "column",
+                "gap": 9,
+                "padding": {
+                  "t": 24,
+                  "r": 28,
+                  "b": 24,
+                  "l": 28
+                },
+                "align": "start",
+                "justify": "start"
+              },
+              "layout": {
+                "width": "fixed",
+                "height": "hug"
+              },
+              "responsive": {
+                "tablet": {
+                  "layout": {
+                    "width": "fill",
+                    "maxWidth": 530
+                  },
+                  "autoLayout": {
+                    "padding": {
+                      "t": 21,
+                      "r": 23,
+                      "b": 21,
+                      "l": 23
+                    }
+                  }
+                },
+                "phone": {
+                  "layout": {
+                    "width": "fill",
+                    "maxWidth": 470
+                  },
+                  "autoLayout": {
+                    "gap": 6,
+                    "padding": {
+                      "t": 15,
+                      "r": 17,
+                      "b": 15,
+                      "l": 17
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "autoLayout": {
+            "direction": "column",
+            "gap": 10,
+            "padding": {
+              "t": 366,
+              "r": 72,
+              "b": 0,
+              "l": 625
+            },
+            "align": "start",
+            "justify": "start"
+          },
+          "layout": {
+            "width": "fill",
+            "height": "fixed"
+          },
+          "responsive": {
+            "tablet": {
+              "height": 1180,
+              "autoLayout": {
+                "padding": {
+                  "t": 495,
+                  "r": 24,
+                  "b": 0,
+                  "l": 212
+                },
+                "gap": 10,
+                "align": "start"
+              },
+              "layout": {
+                "height": "fixed"
+              }
+            },
+            "phone": {
+              "height": 844,
+              "autoLayout": {
+                "padding": {
+                  "t": 306,
+                  "r": 17,
+                  "b": 0,
+                  "l": 17
+                },
+                "gap": 7,
+                "align": "center"
+              },
+              "layout": {
+                "height": "fixed"
+              }
+            }
+          }
+        },
+        {
+          "id": "paddock",
+          "type": "group",
+          "x": 0,
+          "y": 4100,
+          "width": 1440,
+          "height": 860,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "section",
+          "section": "footer",
+          "children": [
+            {
+              "id": "finish-board",
+              "type": "group",
+              "x": 463,
+              "y": 152,
+              "width": 530,
+              "height": 382.29,
+              "rotation": 0,
+              "opacity": 1,
+              "children": [
+                {
+                  "id": "finish-board-face",
+                  "type": "shape",
+                  "x": 0,
+                  "y": 0,
+                  "width": 530,
+                  "height": 382.29,
+                  "rotation": 0,
+                  "opacity": 0.94,
+                  "deco": "card",
+                  "shapeId": "rounded-rect",
+                  "adjust": {
+                    "adj": 2200
+                  },
+                  "fill": "#FFFBF2",
+                  "stroke": "#19272C",
+                  "strokeWidth": 0,
+                  "layout": {
+                    "absolute": true,
+                    "constraints": {
+                      "h": "left-right",
+                      "v": "top-bottom"
+                    }
+                  }
+                },
+                {
+                  "id": "exit-kicker",
+                  "type": "text",
+                  "x": 28,
+                  "y": 24,
+                  "width": 474,
+                  "height": 19.03,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "eyebrow",
+                  "text": "AT THE CHEQUERED FLAG",
+                  "fontFamily": "IBM Plex Mono",
+                  "fontSize": 17,
+                  "fontWeight": 600,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#19272C",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "fixed",
+                    "minHeight": 28
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 17,
+                      "layout": {
+                        "height": "hug"
+                      }
+                    },
+                    "phone": {
+                      "fontSize": 15
+                    }
+                  }
+                },
+                {
+                  "id": "exit-title",
+                  "type": "text",
+                  "x": 28,
+                  "y": 52.03,
+                  "width": 474,
+                  "height": 58.23,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "heading",
+                  "text": "The lap board",
+                  "fontFamily": "Big Shoulders",
+                  "fontSize": 52,
+                  "fontWeight": 800,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#19272C",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 52
+                    },
+                    "phone": {
+                      "fontSize": 37,
+                      "height": 48,
+                      "layout": {
+                        "height": "fixed"
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "lap-counter",
+                  "type": "image",
+                  "x": 28,
+                  "y": 119.26,
+                  "width": 474,
+                  "height": 130,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "picture",
+                  "src": "asset:dot-b-4288-art-1.webp",
+                  "alt": "An unlettered flip board rests against a canvas bag beside a roll of tape.",
+                  "filters": {
+                    "brightness": 100,
+                    "contrast": 100,
+                    "saturate": 100,
+                    "blur": 0,
+                    "grayscale": 0,
+                    "sepia": 0,
+                    "hueRotate": 0
+                  },
+                  "naturalAspect": 1.5,
+                  "cropX": 0.5,
+                  "cropY": 0.55,
+                  "cropScale": 1,
+                  "radius": 4,
+                  "flipH": false,
+                  "flipV": false,
+                  "layout": {
+                    "width": "fill",
+                    "height": "fixed"
+                  },
+                  "responsive": {
+                    "phone": {
+                      "height": 92
+                    },
+                    "tablet": {
+                      "height": 106
+                    }
+                  }
+                },
+                {
+                  "id": "exit-copy",
+                  "type": "text",
+                  "x": 28,
+                  "y": 258.26,
+                  "width": 474,
+                  "height": 47.03,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "body",
+                  "text": "The timing shed posts the provisional order at 15:10. Return buses leave Quarry Yard at 15:30 and 16:00.",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 21,
+                  "fontWeight": 500,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#19272C",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 21
+                    },
+                    "phone": {
+                      "fontSize": 18
+                    }
+                  }
+                },
+                {
+                  "id": "back-to-grid",
+                  "type": "text",
+                  "x": 28,
+                  "y": 314.29,
+                  "width": 474,
+                  "height": 44,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "nav",
+                  "text": "Back to the grid",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 18,
+                  "fontWeight": 700,
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "align": "left",
+                  "lineHeight": 1.12,
+                  "letterSpacing": 0,
+                  "color": "#19272C",
+                  "autoHeight": true,
+                  "layout": {
+                    "width": "fill",
+                    "height": "hug",
+                    "minHeight": 44
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "fontSize": 18
+                    },
+                    "phone": {
+                      "fontSize": 17
+                    }
+                  },
+                  "link": {
+                    "page": "home",
+                    "element": "grid"
+                  }
+                }
+              ],
+              "autoLayout": {
+                "direction": "column",
+                "gap": 9,
+                "padding": {
+                  "t": 24,
+                  "r": 28,
+                  "b": 24,
+                  "l": 28
+                },
+                "align": "start",
+                "justify": "start"
+              },
+              "layout": {
+                "width": "fixed",
+                "height": "hug"
+              },
+              "responsive": {
+                "tablet": {
+                  "layout": {
+                    "width": "fill",
+                    "maxWidth": 530
+                  },
+                  "autoLayout": {
+                    "padding": {
+                      "t": 21,
+                      "r": 23,
+                      "b": 21,
+                      "l": 23
+                    }
+                  }
+                },
+                "phone": {
+                  "layout": {
+                    "width": "fill",
+                    "maxWidth": 470
+                  },
+                  "autoLayout": {
+                    "gap": 6,
+                    "padding": {
+                      "t": 15,
+                      "r": 17,
+                      "b": 15,
+                      "l": 17
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "id": "footer-credit",
+              "role": "footer",
+              "type": "text",
+              "x": 491,
+              "y": 550.29,
+              "width": 877,
+              "height": 19.04,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "Made with GladOffice",
+              "fontFamily": "IBM Plex Mono",
+              "fontSize": 17,
+              "fontWeight": 600,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.12,
+              "letterSpacing": 0,
+              "color": "#19272C",
+              "autoHeight": true,
+              "link": {
+                "url": "https://gladoffice.com/"
+              },
+              "animations": [
+                {
+                  "effect": "hover-underline",
+                  "duration": 160,
+                  "delay": 0,
+                  "trigger": "hover",
+                  "order": 0
+                }
+              ],
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "margin": {
+                  "t": 6,
+                  "r": 0,
+                  "b": 12,
+                  "l": 28
+                }
+              },
+              "responsive": {
+                "tablet": {
+                  "fontSize": 17
+                },
+                "phone": {
+                  "fontSize": 15
+                }
+              }
+            }
+          ],
+          "autoLayout": {
+            "direction": "column",
+            "gap": 10,
+            "padding": {
+              "t": 152,
+              "r": 72,
+              "b": 0,
+              "l": 463
+            },
+            "align": "start",
+            "justify": "start"
+          },
+          "layout": {
+            "width": "fill",
+            "height": "fixed"
+          },
+          "responsive": {
+            "tablet": {
+              "height": 1180,
+              "autoLayout": {
+                "padding": {
+                  "t": 168,
+                  "r": 24,
+                  "b": 0,
+                  "l": 36
+                },
+                "gap": 10,
+                "align": "start"
+              },
+              "layout": {
+                "height": "fixed"
+              }
+            },
+            "phone": {
+              "height": 844,
+              "autoLayout": {
+                "padding": {
+                  "t": 112,
+                  "r": 17,
+                  "b": 0,
+                  "l": 17
+                },
+                "gap": 7,
+                "align": "center"
+              },
+              "layout": {
+                "height": "fixed"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "colorScheme": {
+    "light": {"ground": "#ffffff", "surface": "#fffbf2", "text": "#19272c", "muted": "#778084", "primary": "#19272c", "accent": "#19272c", "accent2": "#19272c", "line": "#d6d2d3"},
+    "dark": {"ground": "#141617", "surface": "#222425", "text": "#e1eef2", "muted": "#b0b9bd", "primary": "#7c8d93", "accent": "#7c8d93", "accent2": "#7c8d93", "line": "#333638"}
+  }
+}

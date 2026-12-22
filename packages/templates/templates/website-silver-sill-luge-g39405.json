@@ -1,0 +1,2825 @@
+{
+  "id": "website-silver-sill-luge-g39405",
+  "created": "2026-11-27T23:44:29Z",
+  "name": "Silver Sill Luge",
+  "category": "website",
+  "author": "GPT 6.2 Astra xhigh",
+  "tags": [
+    "luge",
+    "spectator guide",
+    "winter racing",
+    "race programme",
+    "ticketing",
+    "snow",
+    "club",
+    "trackside"
+  ],
+  "width": 1440,
+  "height": 900,
+  "palette": [
+    "#FFF6E8",
+    "#35263E",
+    "#762449",
+    "#42273D",
+    "#FFFFFF",
+    "#F0C7BF"
+  ],
+  "description": "A printed race programme unfolds along a wooded ice track, guiding spectators from the first sled to the last shuttle.",
+  "styles": [
+    "transit-wayfinding",
+    "retro-futurism"
+  ],
+  "looks": [
+    "editorial-layout"
+  ],
+  "uses": [
+    "race-event",
+    "sports-club",
+    "sports-day"
+  ],
+  "i18n": {
+    "zh": {
+      "name": "银槛雪橇赛观赛手册",
+      "tags": [
+        "雪橇",
+        "观赛指南",
+        "冬季赛事",
+        "冰道",
+        "门票"
+      ],
+      "description": "一份沿林间冰道展开的观赛手册，从首位选手出发一直指引到末班接驳车。",
+      "source": {"name":"d96513c0","description":"450824bb","tags":"2c330a78"}
+    },
+    "fr": {
+      "name": "Le programme de luge de Silver Sill",
+      "tags": [
+        "luge",
+        "programme",
+        "sports d’hiver",
+        "billetterie",
+        "spectateurs"
+      ],
+      "description": "Ce programme de course se déroule au fil d’une piste boisée, du départ de la première luge à la dernière navette.",
+      "source": {"name":"d96513c0","description":"450824bb","tags":"2c330a78"}
+    }
+  },
+  "pages": [
+    {
+      "id": "home",
+      "role": "home",
+      "name": "Race programme",
+      "height": 4250,
+      "background": "transparent",
+      "autoLayout": {
+        "direction": "column",
+        "gap": 0,
+        "padding": {
+          "t": 0,
+          "r": 0,
+          "b": 0,
+          "l": 0
+        },
+        "align": "start",
+        "justify": "start"
+      },
+      "flyThrough": {
+        "kind": "road",
+        "theme": "ice-forest",
+        "stops": {
+          "programme": {
+            "bend": 0.25,
+            "rise": 0,
+            "gap": 2950
+          },
+          "heats": {
+            "bend": -0.43,
+            "rise": -180,
+            "gap": 3250
+          },
+          "terrace": {
+            "bend": 0.32,
+            "rise": -440,
+            "gap": 2800
+          },
+          "tickets": {
+            "bend": -0.29,
+            "rise": -730,
+            "gap": 3550
+          },
+          "return": {
+            "bend": 0.37,
+            "rise": -990,
+            "gap": 2950
+          }
+        }
+      },
+      "elements": [
+        {
+          "id": "programme",
+          "type": "group",
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 850,
+          "rotation": 0,
+          "opacity": 1,
+          "children": [
+            {
+              "id": "track-office",
+              "type": "group",
+              "x": 92,
+              "y": 30,
+              "width": 1256,
+              "height": 68,
+              "rotation": 0,
+              "opacity": 1,
+              "children": [
+                {
+                  "id": "masthead-ground",
+                  "type": "shape",
+                  "x": 0,
+                  "y": 0,
+                  "width": 1256,
+                  "height": 68,
+                  "rotation": 0,
+                  "opacity": 0.94,
+                  "deco": "drawing",
+                  "shapeId": "rounded-rect",
+                  "fill": "#FFF6E8",
+                  "strokeWidth": 0,
+                  "layout": {
+                    "absolute": true,
+                    "constraints": {
+                      "h": "left-right",
+                      "v": "top-bottom"
+                    }
+                  }
+                },
+                {
+                  "id": "masthead",
+                  "type": "text",
+                  "x": 22,
+                  "y": 12,
+                  "width": 775,
+                  "height": 44,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "role": "brand",
+                  "text": "SILVER SILL  /  TRACK OFFICE",
+                  "fontFamily": "Public Sans",
+                  "fontSize": 18,
+                  "fontWeight": 800,
+                  "lineHeight": 1.16,
+                  "color": "#35263E",
+                  "align": "left",
+                  "autoHeight": false,
+                  "layout": {
+                    "width": "fill",
+                    "height": "fixed"
+                  },
+                  "insets": {
+                    "t": 10,
+                    "b": 8,
+                    "l": 0,
+                    "r": 0
+                  },
+                  "responsive": {
+                    "phone": {
+                      "fontSize": 15
+                    }
+                  },
+                  "link": {
+                    "page": "home",
+                    "element": "programme"
+                  },
+                  "italic": false,
+                  "underline": false,
+                  "strike": false,
+                  "letterSpacing": 0
+                },
+                {
+                  "id": "site-links",
+                  "type": "group",
+                  "x": 811,
+                  "y": 12,
+                  "width": 423,
+                  "height": 44,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "children": [
+                    {
+                      "id": "nav-heats",
+                      "type": "text",
+                      "x": 0,
+                      "y": 0,
+                      "width": 135,
+                      "height": 44,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "nav",
+                      "text": "Race times",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 18,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#35263E",
+                      "align": "left",
+                      "autoHeight": false,
+                      "layout": {
+                        "width": "fixed",
+                        "height": "fixed"
+                      },
+                      "insets": {
+                        "l": 8,
+                        "r": 8,
+                        "t": 10,
+                        "b": 10
+                      },
+                      "link": {
+                        "page": "home",
+                        "element": "heats"
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0,
+                      "navState": {
+                        "style": "bar",
+                        "color": "#762449",
+                        "active": true
+                      }
+                    },
+                    {
+                      "id": "nav-terrace",
+                      "type": "text",
+                      "x": 144,
+                      "y": 0,
+                      "width": 135,
+                      "height": 44,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "nav",
+                      "text": "Track walk",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 18,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#35263E",
+                      "align": "left",
+                      "autoHeight": false,
+                      "layout": {
+                        "width": "fixed",
+                        "height": "fixed"
+                      },
+                      "insets": {
+                        "l": 8,
+                        "r": 8,
+                        "t": 10,
+                        "b": 10
+                      },
+                      "link": {
+                        "page": "home",
+                        "element": "terrace"
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0,
+                      "navState": {
+                        "style": "bar",
+                        "color": "#762449",
+                        "active": false
+                      }
+                    },
+                    {
+                      "id": "nav-tickets",
+                      "type": "text",
+                      "x": 288,
+                      "y": 0,
+                      "width": 135,
+                      "height": 44,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "nav",
+                      "text": "Admission",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 18,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#35263E",
+                      "align": "left",
+                      "autoHeight": false,
+                      "layout": {
+                        "width": "fixed",
+                        "height": "fixed"
+                      },
+                      "insets": {
+                        "l": 8,
+                        "r": 8,
+                        "t": 10,
+                        "b": 10
+                      },
+                      "link": {
+                        "page": "home",
+                        "element": "tickets"
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0,
+                      "navState": {
+                        "style": "bar",
+                        "color": "#762449",
+                        "active": false
+                      }
+                    }
+                  ],
+                  "autoLayout": {
+                    "direction": "row",
+                    "gap": 9,
+                    "padding": {
+                      "t": 0,
+                      "r": 0,
+                      "b": 0,
+                      "l": 0
+                    },
+                    "align": "start",
+                    "justify": "start"
+                  },
+                  "layout": {
+                    "width": "hug",
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "collapse": true,
+                      "layout": {
+                        "width": "hug"
+                      }
+                    },
+                    "phone": {
+                      "collapse": true
+                    }
+                  }
+                }
+              ],
+              "role": "section",
+              "section": "nav",
+              "layout": {
+                "width": "fill",
+                "height": "hug"
+              },
+              "autoLayout": {
+                "direction": "row",
+                "gap": 14,
+                "padding": {
+                  "t": 12,
+                  "r": 22,
+                  "b": 12,
+                  "l": 22
+                },
+                "align": "center",
+                "justify": "start"
+              },
+              "responsive": {
+                "phone": {
+                  "autoLayout": {
+                    "padding": {
+                      "t": 6,
+                      "r": 14,
+                      "b": 6,
+                      "l": 14
+                    }
+                  }
+                },
+                "tablet": {
+                  "autoLayout": {
+                    "padding": {
+                      "t": 8,
+                      "r": 18,
+                      "b": 8,
+                      "l": 18
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "id": "spread-0",
+              "type": "group",
+              "x": 92,
+              "y": 134,
+              "width": 1256,
+              "height": 281.48,
+              "rotation": 0,
+              "opacity": 1,
+              "children": [
+                {
+                  "id": "programme-card-0",
+                  "type": "group",
+                  "x": 0,
+                  "y": 0,
+                  "width": 656,
+                  "height": 281.48,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "children": [
+                    {
+                      "id": "card-stock-0",
+                      "type": "shape",
+                      "x": 0,
+                      "y": 0,
+                      "width": 656,
+                      "height": 281.48,
+                      "rotation": 0,
+                      "opacity": 0.94,
+                      "deco": "drawing",
+                      "shapeId": "rounded-rect",
+                      "fill": "#FFF6E8",
+                      "strokeWidth": 0,
+                      "layout": {
+                        "absolute": true,
+                        "constraints": {
+                          "h": "left-right",
+                          "v": "top-bottom"
+                        }
+                      }
+                    },
+                    {
+                      "id": "part-0",
+                      "type": "text",
+                      "x": 28,
+                      "y": 28,
+                      "width": 600,
+                      "height": 18.55,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "eyebrow",
+                      "text": "ISSUE 07   /   WINTER PROGRAMME",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 16,
+                      "fontWeight": 800,
+                      "lineHeight": 1.16,
+                      "color": "#762449",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "letterSpacing": 0.04,
+                      "responsive": {
+                        "phone": {
+                          "fontSize": 15
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false
+                    },
+                    {
+                      "id": "head-0",
+                      "type": "text",
+                      "x": 28,
+                      "y": 58.55,
+                      "width": 600,
+                      "height": 71.91,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "title",
+                      "text": "Silver Sill Luge",
+                      "fontFamily": "Fraunces",
+                      "fontSize": 62,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#35263E",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "letterSpacing": -0.025,
+                      "responsive": {
+                        "tablet": {
+                          "fontSize": 52
+                        },
+                        "phone": {
+                          "fontSize": 33,
+                          "height": 45,
+                          "layout": {
+                            "height": "fixed"
+                          }
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false
+                    },
+                    {
+                      "id": "story-0",
+                      "type": "text",
+                      "x": 28,
+                      "y": 142,
+                      "width": 600,
+                      "height": 51.03,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "lead",
+                      "text": "Two heats, one ticket. A trackside guide to the singles race at Silver Sill on Saturday, 12 December 2026.",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 22,
+                      "fontWeight": 500,
+                      "lineHeight": 1.16,
+                      "color": "#35263E",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "responsive": {
+                        "tablet": {
+                          "fontSize": 20
+                        },
+                        "phone": {
+                          "fontSize": 17,
+                          "lineHeight": 1.25,
+                          "height": 92,
+                          "layout": {
+                            "height": "fixed"
+                          }
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    },
+                    {
+                      "id": "action-0",
+                      "type": "text",
+                      "x": 28,
+                      "y": 205.48,
+                      "width": 600,
+                      "height": 48,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "cta",
+                      "text": "See the start times  ›",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 17,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#762449",
+                      "align": "left",
+                      "autoHeight": false,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug",
+                        "minHeight": 48
+                      },
+                      "insets": {
+                        "t": 12,
+                        "r": 0,
+                        "b": 12,
+                        "l": 0
+                      },
+                      "link": {
+                        "page": "home",
+                        "element": "heats"
+                      },
+                      "responsive": {
+                        "phone": {
+                          "fontSize": 16
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    }
+                  ],
+                  "autoLayout": {
+                    "direction": "column",
+                    "gap": 12,
+                    "padding": {
+                      "t": 28,
+                      "r": 28,
+                      "b": 28,
+                      "l": 28
+                    },
+                    "align": "start",
+                    "justify": "start"
+                  },
+                  "layout": {
+                    "width": "fill",
+                    "grow": 656,
+                    "maxWidth": 656,
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 2,
+                        "maxWidth": 1024
+                      },
+                      "autoLayout": {
+                        "padding": {
+                          "t": 22,
+                          "r": 22,
+                          "b": 22,
+                          "l": 22
+                        },
+                        "gap": 10
+                      }
+                    },
+                    "phone": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 1,
+                        "maxWidth": 1024
+                      },
+                      "autoLayout": {
+                        "padding": {
+                          "t": 15,
+                          "r": 18,
+                          "b": 15,
+                          "l": 18
+                        },
+                        "gap": 8
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "ticket-0",
+                  "type": "group",
+                  "x": 926,
+                  "y": 0,
+                  "width": 330,
+                  "height": 144.78,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "children": [
+                    {
+                      "id": "ticket-stock-0",
+                      "type": "shape",
+                      "x": 0,
+                      "y": 0,
+                      "width": 330,
+                      "height": 144.78,
+                      "rotation": 0,
+                      "opacity": 0.94,
+                      "deco": "drawing",
+                      "shapeId": "rounded-rect",
+                      "fill": "#42273D",
+                      "strokeWidth": 0,
+                      "layout": {
+                        "absolute": true,
+                        "constraints": {
+                          "h": "left-right",
+                          "v": "top-bottom"
+                        }
+                      }
+                    },
+                    {
+                      "id": "stub-label-0",
+                      "type": "text",
+                      "x": 20,
+                      "y": 20,
+                      "width": 290,
+                      "height": 17.39,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "eyebrow",
+                      "text": "SPECTATOR PASS",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 15,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#F0C7BF",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    },
+                    {
+                      "id": "stub-value-0",
+                      "type": "text",
+                      "x": 20,
+                      "y": 43.39,
+                      "width": 290,
+                      "height": 55.67,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "stat",
+                      "text": "12 DEC",
+                      "fontFamily": "Fraunces",
+                      "fontSize": 48,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#FFF6E8",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "responsive": {
+                        "phone": {
+                          "fontSize": 32
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    },
+                    {
+                      "id": "stub-foot-0",
+                      "type": "text",
+                      "x": 20,
+                      "y": 105.06,
+                      "width": 290,
+                      "height": 19.72,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "caption",
+                      "text": "Gates open at 09:00",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 17,
+                      "fontWeight": 500,
+                      "lineHeight": 1.16,
+                      "color": "#FFF6E8",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "responsive": {
+                        "phone": {
+                          "fontSize": 15
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    }
+                  ],
+                  "autoLayout": {
+                    "direction": "column",
+                    "gap": 6,
+                    "padding": {
+                      "t": 20,
+                      "r": 20,
+                      "b": 20,
+                      "l": 20
+                    },
+                    "align": "start",
+                    "justify": "start"
+                  },
+                  "layout": {
+                    "width": "fill",
+                    "grow": 330,
+                    "maxWidth": 330,
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 1,
+                        "maxWidth": 1024
+                      }
+                    },
+                    "phone": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 1,
+                        "maxWidth": 1024
+                      },
+                      "autoLayout": {
+                        "padding": {
+                          "t": 12,
+                          "r": 16,
+                          "b": 12,
+                          "l": 16
+                        },
+                        "gap": 2
+                      }
+                    }
+                  }
+                }
+              ],
+              "autoLayout": {
+                "direction": "row",
+                "gap": 30,
+                "padding": {
+                  "t": 0,
+                  "r": 0,
+                  "b": 0,
+                  "l": 0
+                },
+                "align": "start",
+                "justify": "space-between"
+              },
+              "layout": {
+                "width": "fill",
+                "height": "hug"
+              },
+              "responsive": {
+                "tablet": {
+                  "autoLayout": {
+                    "gap": 18
+                  }
+                },
+                "phone": {
+                  "autoLayout": {
+                    "direction": "column",
+                    "gap": 8,
+                    "align": "start",
+                    "justify": "start"
+                  }
+                }
+              }
+            }
+          ],
+          "role": "section",
+          "section": "hero",
+          "autoLayout": {
+            "direction": "column",
+            "gap": 36,
+            "padding": {
+              "t": 30,
+              "r": 92,
+              "b": 0,
+              "l": 92
+            },
+            "align": "start",
+            "justify": "start"
+          },
+          "layout": {
+            "width": "fill",
+            "height": "hug",
+            "minHeight": 850
+          },
+          "responsive": {
+            "tablet": {
+              "layout": {
+                "minHeight": 1180
+              },
+              "autoLayout": {
+                "padding": {
+                  "t": 22,
+                  "r": 36,
+                  "b": 260,
+                  "l": 36
+                },
+                "gap": 24
+              }
+            },
+            "phone": {
+              "layout": {
+                "minHeight": 844
+              },
+              "autoLayout": {
+                "padding": {
+                  "t": 10,
+                  "r": 16,
+                  "b": 245,
+                  "l": 16
+                },
+                "gap": 12
+              }
+            }
+          }
+        },
+        {
+          "id": "heats",
+          "type": "group",
+          "x": 0,
+          "y": 850,
+          "width": 1440,
+          "height": 850,
+          "rotation": 0,
+          "opacity": 1,
+          "children": [
+            {
+              "id": "spread-1",
+              "type": "group",
+              "x": 92,
+              "y": 100,
+              "width": 1256,
+              "height": 265.25,
+              "rotation": 0,
+              "opacity": 1,
+              "children": [
+                {
+                  "id": "programme-card-1",
+                  "type": "group",
+                  "x": 0,
+                  "y": 0,
+                  "width": 656,
+                  "height": 265.25,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "children": [
+                    {
+                      "id": "card-stock-1",
+                      "type": "shape",
+                      "x": 0,
+                      "y": 0,
+                      "width": 656,
+                      "height": 265.25,
+                      "rotation": 0,
+                      "opacity": 0.94,
+                      "deco": "drawing",
+                      "shapeId": "rounded-rect",
+                      "fill": "#FFF6E8",
+                      "strokeWidth": 0,
+                      "layout": {
+                        "absolute": true,
+                        "constraints": {
+                          "h": "left-right",
+                          "v": "top-bottom"
+                        }
+                      }
+                    },
+                    {
+                      "id": "part-1",
+                      "type": "text",
+                      "x": 28,
+                      "y": 28,
+                      "width": 600,
+                      "height": 18.55,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "eyebrow",
+                      "text": "01   /   RACE CLOCK",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 16,
+                      "fontWeight": 800,
+                      "lineHeight": 1.16,
+                      "color": "#762449",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "letterSpacing": 0.04,
+                      "responsive": {
+                        "phone": {
+                          "fontSize": 15
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false
+                    },
+                    {
+                      "id": "head-1",
+                      "type": "text",
+                      "x": 28,
+                      "y": 58.55,
+                      "width": 600,
+                      "height": 55.67,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "heading",
+                      "text": "Watch both heats",
+                      "fontFamily": "Fraunces",
+                      "fontSize": 48,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#35263E",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "letterSpacing": -0.025,
+                      "responsive": {
+                        "tablet": {
+                          "fontSize": 39
+                        },
+                        "phone": {
+                          "fontSize": 29,
+                          "height": 45,
+                          "layout": {
+                            "height": "fixed"
+                          }
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false
+                    },
+                    {
+                      "id": "story-1",
+                      "type": "text",
+                      "x": 28,
+                      "y": 126.22,
+                      "width": 600,
+                      "height": 51.03,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "body",
+                      "text": "First sled at 10:15. The second heat starts at 12:40 in reverse order. Add both times: the lowest total wins.",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 22,
+                      "fontWeight": 500,
+                      "lineHeight": 1.16,
+                      "color": "#35263E",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "responsive": {
+                        "tablet": {
+                          "fontSize": 20
+                        },
+                        "phone": {
+                          "fontSize": 17,
+                          "lineHeight": 1.25,
+                          "height": 98,
+                          "layout": {
+                            "height": "fixed"
+                          }
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    },
+                    {
+                      "id": "action-1",
+                      "type": "text",
+                      "x": 28,
+                      "y": 189.25,
+                      "width": 600,
+                      "height": 48,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "cta",
+                      "text": "Find the viewing terrace  ›",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 17,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#762449",
+                      "align": "left",
+                      "autoHeight": false,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug",
+                        "minHeight": 48
+                      },
+                      "insets": {
+                        "t": 12,
+                        "r": 0,
+                        "b": 12,
+                        "l": 0
+                      },
+                      "link": {
+                        "page": "home",
+                        "element": "terrace"
+                      },
+                      "responsive": {
+                        "phone": {
+                          "fontSize": 16
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    }
+                  ],
+                  "autoLayout": {
+                    "direction": "column",
+                    "gap": 12,
+                    "padding": {
+                      "t": 28,
+                      "r": 28,
+                      "b": 28,
+                      "l": 28
+                    },
+                    "align": "start",
+                    "justify": "start"
+                  },
+                  "layout": {
+                    "width": "fill",
+                    "grow": 656,
+                    "maxWidth": 656,
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 2,
+                        "maxWidth": 1024
+                      },
+                      "autoLayout": {
+                        "padding": {
+                          "t": 22,
+                          "r": 22,
+                          "b": 22,
+                          "l": 22
+                        },
+                        "gap": 10
+                      }
+                    },
+                    "phone": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 1,
+                        "maxWidth": 1024
+                      },
+                      "autoLayout": {
+                        "padding": {
+                          "t": 15,
+                          "r": 18,
+                          "b": 15,
+                          "l": 18
+                        },
+                        "gap": 8
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "inset-1",
+                  "type": "group",
+                  "x": 926,
+                  "y": 0,
+                  "width": 330,
+                  "height": 180,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "children": [
+                    {
+                      "id": "photo-1",
+                      "type": "image",
+                      "x": 0,
+                      "y": 0,
+                      "width": 330,
+                      "height": 180,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "picture",
+                      "src": "asset:b140-g8723-snow-tracks.webp",
+                      "alt": "Parallel tracks curve through dark evergreens and sunlit snow.",
+                      "naturalAspect": 1.5,
+                      "cropX": 0.5,
+                      "cropY": 0.5,
+                      "cropScale": 1,
+                      "radius": 12,
+                      "layout": {
+                        "width": "fill",
+                        "height": "ratio"
+                      },
+                      "flipH": false,
+                      "flipV": false,
+                      "filters": {
+                        "brightness": 100,
+                        "contrast": 100,
+                        "saturate": 100,
+                        "blur": 0,
+                        "grayscale": 0,
+                        "sepia": 0,
+                        "hueRotate": 0
+                      }
+                    }
+                  ],
+                  "autoLayout": {
+                    "direction": "column",
+                    "gap": 0,
+                    "padding": {
+                      "t": 0,
+                      "r": 0,
+                      "b": 0,
+                      "l": 0
+                    },
+                    "align": "start",
+                    "justify": "start"
+                  },
+                  "layout": {
+                    "width": "fill",
+                    "grow": 330,
+                    "maxWidth": 330,
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 1,
+                        "maxWidth": 1024
+                      }
+                    },
+                    "phone": {
+                      "width": 210,
+                      "layout": {
+                        "width": "fixed",
+                        "height": "hug",
+                        "maxWidth": 1024
+                      }
+                    }
+                  }
+                }
+              ],
+              "autoLayout": {
+                "direction": "row",
+                "gap": 30,
+                "padding": {
+                  "t": 0,
+                  "r": 0,
+                  "b": 0,
+                  "l": 0
+                },
+                "align": "start",
+                "justify": "space-between"
+              },
+              "layout": {
+                "width": "fill",
+                "height": "hug"
+              },
+              "responsive": {
+                "tablet": {
+                  "autoLayout": {
+                    "gap": 18
+                  }
+                },
+                "phone": {
+                  "autoLayout": {
+                    "direction": "column",
+                    "gap": 8,
+                    "align": "start",
+                    "justify": "start"
+                  }
+                }
+              }
+            }
+          ],
+          "role": "section",
+          "section": "features",
+          "autoLayout": {
+            "direction": "column",
+            "gap": 0,
+            "padding": {
+              "t": 100,
+              "r": 92,
+              "b": 0,
+              "l": 92
+            },
+            "align": "start",
+            "justify": "start"
+          },
+          "layout": {
+            "width": "fill",
+            "height": "hug",
+            "minHeight": 850
+          },
+          "responsive": {
+            "tablet": {
+              "layout": {
+                "minHeight": 1180
+              },
+              "autoLayout": {
+                "padding": {
+                  "t": 60,
+                  "r": 36,
+                  "b": 260,
+                  "l": 36
+                },
+                "gap": 24
+              }
+            },
+            "phone": {
+              "layout": {
+                "minHeight": 844
+              },
+              "autoLayout": {
+                "padding": {
+                  "t": 30,
+                  "r": 16,
+                  "b": 245,
+                  "l": 16
+                },
+                "gap": 12
+              }
+            }
+          }
+        },
+        {
+          "id": "terrace",
+          "type": "group",
+          "x": 0,
+          "y": 1700,
+          "width": 1440,
+          "height": 850,
+          "rotation": 0,
+          "opacity": 1,
+          "children": [
+            {
+              "id": "spread-2",
+              "type": "group",
+              "x": 92,
+              "y": 100,
+              "width": 1256,
+              "height": 290.77,
+              "rotation": 0,
+              "opacity": 1,
+              "children": [
+                {
+                  "id": "programme-card-2",
+                  "type": "group",
+                  "x": 0,
+                  "y": 0,
+                  "width": 656,
+                  "height": 290.77,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "children": [
+                    {
+                      "id": "card-stock-2",
+                      "type": "shape",
+                      "x": 0,
+                      "y": 0,
+                      "width": 656,
+                      "height": 290.77,
+                      "rotation": 0,
+                      "opacity": 0.94,
+                      "deco": "drawing",
+                      "shapeId": "rounded-rect",
+                      "fill": "#FFF6E8",
+                      "strokeWidth": 0,
+                      "layout": {
+                        "absolute": true,
+                        "constraints": {
+                          "h": "left-right",
+                          "v": "top-bottom"
+                        }
+                      }
+                    },
+                    {
+                      "id": "part-2",
+                      "type": "text",
+                      "x": 28,
+                      "y": 28,
+                      "width": 600,
+                      "height": 18.55,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "eyebrow",
+                      "text": "02   /   TRACKSIDE WALK",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 16,
+                      "fontWeight": 800,
+                      "lineHeight": 1.16,
+                      "color": "#762449",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "letterSpacing": 0.04,
+                      "responsive": {
+                        "phone": {
+                          "fontSize": 15
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false
+                    },
+                    {
+                      "id": "head-2",
+                      "type": "text",
+                      "x": 28,
+                      "y": 58.55,
+                      "width": 600,
+                      "height": 55.67,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "heading",
+                      "text": "Stand at the exit",
+                      "fontFamily": "Fraunces",
+                      "fontSize": 48,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#35263E",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "letterSpacing": -0.025,
+                      "responsive": {
+                        "tablet": {
+                          "fontSize": 39
+                        },
+                        "phone": {
+                          "fontSize": 29,
+                          "height": 45,
+                          "layout": {
+                            "height": "fixed"
+                          }
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false
+                    },
+                    {
+                      "id": "story-2",
+                      "type": "text",
+                      "x": 28,
+                      "y": 126.22,
+                      "width": 600,
+                      "height": 76.55,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "body",
+                      "text": "At Cedar Bend, watch each slider steer feet first into the straight. Take the signed footpath behind the rail, not the service road.",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 22,
+                      "fontWeight": 500,
+                      "lineHeight": 1.16,
+                      "color": "#35263E",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "responsive": {
+                        "tablet": {
+                          "fontSize": 20
+                        },
+                        "phone": {
+                          "fontSize": 17,
+                          "lineHeight": 1.25,
+                          "height": 107,
+                          "layout": {
+                            "height": "fixed"
+                          }
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    },
+                    {
+                      "id": "action-2",
+                      "type": "text",
+                      "x": 28,
+                      "y": 214.77,
+                      "width": 600,
+                      "height": 48,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "cta",
+                      "text": "Check admission  ›",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 17,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#762449",
+                      "align": "left",
+                      "autoHeight": false,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug",
+                        "minHeight": 48
+                      },
+                      "insets": {
+                        "t": 12,
+                        "r": 0,
+                        "b": 12,
+                        "l": 0
+                      },
+                      "link": {
+                        "page": "home",
+                        "element": "tickets"
+                      },
+                      "responsive": {
+                        "phone": {
+                          "fontSize": 16
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    }
+                  ],
+                  "autoLayout": {
+                    "direction": "column",
+                    "gap": 12,
+                    "padding": {
+                      "t": 28,
+                      "r": 28,
+                      "b": 28,
+                      "l": 28
+                    },
+                    "align": "start",
+                    "justify": "start"
+                  },
+                  "layout": {
+                    "width": "fill",
+                    "grow": 656,
+                    "maxWidth": 656,
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 2,
+                        "maxWidth": 1024
+                      },
+                      "autoLayout": {
+                        "padding": {
+                          "t": 22,
+                          "r": 22,
+                          "b": 22,
+                          "l": 22
+                        },
+                        "gap": 10
+                      }
+                    },
+                    "phone": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 1,
+                        "maxWidth": 1024
+                      },
+                      "autoLayout": {
+                        "padding": {
+                          "t": 15,
+                          "r": 18,
+                          "b": 15,
+                          "l": 18
+                        },
+                        "gap": 8
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "inset-2",
+                  "type": "group",
+                  "x": 926,
+                  "y": 0,
+                  "width": 330,
+                  "height": 180,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "children": [
+                    {
+                      "id": "photo-2",
+                      "type": "image",
+                      "x": 0,
+                      "y": 0,
+                      "width": 330,
+                      "height": 180,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "picture",
+                      "src": "asset:img1-g34237-snow.webp",
+                      "alt": "A spruce-lined trail opens toward snowy peaks under a rose-coloured sky.",
+                      "naturalAspect": 1.5,
+                      "cropX": 0.5,
+                      "cropY": 0.5,
+                      "cropScale": 1,
+                      "radius": 12,
+                      "layout": {
+                        "width": "fill",
+                        "height": "ratio"
+                      },
+                      "flipH": false,
+                      "flipV": false,
+                      "filters": {
+                        "brightness": 100,
+                        "contrast": 100,
+                        "saturate": 100,
+                        "blur": 0,
+                        "grayscale": 0,
+                        "sepia": 0,
+                        "hueRotate": 0
+                      }
+                    }
+                  ],
+                  "autoLayout": {
+                    "direction": "column",
+                    "gap": 0,
+                    "padding": {
+                      "t": 0,
+                      "r": 0,
+                      "b": 0,
+                      "l": 0
+                    },
+                    "align": "start",
+                    "justify": "start"
+                  },
+                  "layout": {
+                    "width": "fill",
+                    "grow": 330,
+                    "maxWidth": 330,
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 1,
+                        "maxWidth": 1024
+                      }
+                    },
+                    "phone": {
+                      "width": 210,
+                      "layout": {
+                        "width": "fixed",
+                        "height": "hug",
+                        "maxWidth": 1024
+                      }
+                    }
+                  }
+                }
+              ],
+              "autoLayout": {
+                "direction": "row",
+                "gap": 30,
+                "padding": {
+                  "t": 0,
+                  "r": 0,
+                  "b": 0,
+                  "l": 0
+                },
+                "align": "start",
+                "justify": "space-between"
+              },
+              "layout": {
+                "width": "fill",
+                "height": "hug"
+              },
+              "responsive": {
+                "tablet": {
+                  "autoLayout": {
+                    "gap": 18
+                  }
+                },
+                "phone": {
+                  "autoLayout": {
+                    "direction": "column",
+                    "gap": 8,
+                    "align": "start",
+                    "justify": "start"
+                  }
+                }
+              }
+            }
+          ],
+          "role": "section",
+          "section": "features",
+          "autoLayout": {
+            "direction": "column",
+            "gap": 0,
+            "padding": {
+              "t": 100,
+              "r": 92,
+              "b": 0,
+              "l": 92
+            },
+            "align": "start",
+            "justify": "start"
+          },
+          "layout": {
+            "width": "fill",
+            "height": "hug",
+            "minHeight": 850
+          },
+          "responsive": {
+            "tablet": {
+              "layout": {
+                "minHeight": 1180
+              },
+              "autoLayout": {
+                "padding": {
+                  "t": 60,
+                  "r": 36,
+                  "b": 260,
+                  "l": 36
+                },
+                "gap": 24
+              }
+            },
+            "phone": {
+              "layout": {
+                "minHeight": 844
+              },
+              "autoLayout": {
+                "padding": {
+                  "t": 30,
+                  "r": 16,
+                  "b": 245,
+                  "l": 16
+                },
+                "gap": 12
+              }
+            }
+          }
+        },
+        {
+          "id": "tickets",
+          "type": "group",
+          "x": 0,
+          "y": 2550,
+          "width": 1440,
+          "height": 850,
+          "rotation": 0,
+          "opacity": 1,
+          "children": [
+            {
+              "id": "spread-3",
+              "type": "group",
+              "x": 92,
+              "y": 100,
+              "width": 1256,
+              "height": 290.77,
+              "rotation": 0,
+              "opacity": 1,
+              "children": [
+                {
+                  "id": "programme-card-3",
+                  "type": "group",
+                  "x": 0,
+                  "y": 0,
+                  "width": 656,
+                  "height": 290.77,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "children": [
+                    {
+                      "id": "card-stock-3",
+                      "type": "shape",
+                      "x": 0,
+                      "y": 0,
+                      "width": 656,
+                      "height": 290.77,
+                      "rotation": 0,
+                      "opacity": 0.94,
+                      "deco": "drawing",
+                      "shapeId": "rounded-rect",
+                      "fill": "#FFF6E8",
+                      "strokeWidth": 0,
+                      "layout": {
+                        "absolute": true,
+                        "constraints": {
+                          "h": "left-right",
+                          "v": "top-bottom"
+                        }
+                      }
+                    },
+                    {
+                      "id": "part-3",
+                      "type": "text",
+                      "x": 28,
+                      "y": 28,
+                      "width": 600,
+                      "height": 18.55,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "eyebrow",
+                      "text": "03   /   DAY ADMISSION",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 16,
+                      "fontWeight": 800,
+                      "lineHeight": 1.16,
+                      "color": "#762449",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "letterSpacing": 0.04,
+                      "responsive": {
+                        "phone": {
+                          "fontSize": 15
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false
+                    },
+                    {
+                      "id": "head-3",
+                      "type": "text",
+                      "x": 28,
+                      "y": 58.55,
+                      "width": 600,
+                      "height": 55.67,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "heading",
+                      "text": "Keep your stub",
+                      "fontFamily": "Fraunces",
+                      "fontSize": 48,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#35263E",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "letterSpacing": -0.025,
+                      "responsive": {
+                        "tablet": {
+                          "fontSize": 39
+                        },
+                        "phone": {
+                          "fontSize": 29,
+                          "height": 45,
+                          "layout": {
+                            "height": "fixed"
+                          }
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false
+                    },
+                    {
+                      "id": "story-3",
+                      "type": "text",
+                      "x": 28,
+                      "y": 126.22,
+                      "width": 600,
+                      "height": 76.55,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "body",
+                      "text": "One wristband covers both heats. Adults pay $12; under-16s enter free with an adult. Collect your band at the lower lodge from 09:00.",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 22,
+                      "fontWeight": 500,
+                      "lineHeight": 1.16,
+                      "color": "#35263E",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "responsive": {
+                        "tablet": {
+                          "fontSize": 20
+                        },
+                        "phone": {
+                          "fontSize": 17,
+                          "lineHeight": 1.25,
+                          "height": 112,
+                          "layout": {
+                            "height": "fixed"
+                          }
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    },
+                    {
+                      "id": "action-3",
+                      "type": "text",
+                      "x": 28,
+                      "y": 214.77,
+                      "width": 600,
+                      "height": 48,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "cta",
+                      "text": "Plan your way out  ›",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 17,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#762449",
+                      "align": "left",
+                      "autoHeight": false,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug",
+                        "minHeight": 48
+                      },
+                      "insets": {
+                        "t": 12,
+                        "r": 0,
+                        "b": 12,
+                        "l": 0
+                      },
+                      "link": {
+                        "page": "home",
+                        "element": "return"
+                      },
+                      "responsive": {
+                        "phone": {
+                          "fontSize": 16
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    }
+                  ],
+                  "autoLayout": {
+                    "direction": "column",
+                    "gap": 12,
+                    "padding": {
+                      "t": 28,
+                      "r": 28,
+                      "b": 28,
+                      "l": 28
+                    },
+                    "align": "start",
+                    "justify": "start"
+                  },
+                  "layout": {
+                    "width": "fill",
+                    "grow": 656,
+                    "maxWidth": 656,
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 2,
+                        "maxWidth": 1024
+                      },
+                      "autoLayout": {
+                        "padding": {
+                          "t": 22,
+                          "r": 22,
+                          "b": 22,
+                          "l": 22
+                        },
+                        "gap": 10
+                      }
+                    },
+                    "phone": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 1,
+                        "maxWidth": 1024
+                      },
+                      "autoLayout": {
+                        "padding": {
+                          "t": 15,
+                          "r": 18,
+                          "b": 15,
+                          "l": 18
+                        },
+                        "gap": 8
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "ticket-3",
+                  "type": "group",
+                  "x": 926,
+                  "y": 0,
+                  "width": 330,
+                  "height": 144.78,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "children": [
+                    {
+                      "id": "ticket-stock-3",
+                      "type": "shape",
+                      "x": 0,
+                      "y": 0,
+                      "width": 330,
+                      "height": 144.78,
+                      "rotation": 0,
+                      "opacity": 0.94,
+                      "deco": "drawing",
+                      "shapeId": "rounded-rect",
+                      "fill": "#42273D",
+                      "strokeWidth": 0,
+                      "layout": {
+                        "absolute": true,
+                        "constraints": {
+                          "h": "left-right",
+                          "v": "top-bottom"
+                        }
+                      }
+                    },
+                    {
+                      "id": "stub-label-3",
+                      "type": "text",
+                      "x": 20,
+                      "y": 20,
+                      "width": 290,
+                      "height": 17.39,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "eyebrow",
+                      "text": "AT THE GATE",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 15,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#F0C7BF",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    },
+                    {
+                      "id": "stub-value-3",
+                      "type": "text",
+                      "x": 20,
+                      "y": 43.39,
+                      "width": 290,
+                      "height": 55.67,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "stat",
+                      "text": "$12",
+                      "fontFamily": "Fraunces",
+                      "fontSize": 48,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#FFF6E8",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "responsive": {
+                        "phone": {
+                          "fontSize": 32
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    },
+                    {
+                      "id": "stub-foot-3",
+                      "type": "text",
+                      "x": 20,
+                      "y": 105.06,
+                      "width": 290,
+                      "height": 19.72,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "caption",
+                      "text": "Adult day wristband",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 17,
+                      "fontWeight": 500,
+                      "lineHeight": 1.16,
+                      "color": "#FFF6E8",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "responsive": {
+                        "phone": {
+                          "fontSize": 15
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    }
+                  ],
+                  "autoLayout": {
+                    "direction": "column",
+                    "gap": 6,
+                    "padding": {
+                      "t": 20,
+                      "r": 20,
+                      "b": 20,
+                      "l": 20
+                    },
+                    "align": "start",
+                    "justify": "start"
+                  },
+                  "layout": {
+                    "width": "fill",
+                    "grow": 330,
+                    "maxWidth": 330,
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 1,
+                        "maxWidth": 1024
+                      }
+                    },
+                    "phone": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 1,
+                        "maxWidth": 1024
+                      },
+                      "autoLayout": {
+                        "padding": {
+                          "t": 12,
+                          "r": 16,
+                          "b": 12,
+                          "l": 16
+                        },
+                        "gap": 2
+                      }
+                    }
+                  }
+                }
+              ],
+              "autoLayout": {
+                "direction": "row",
+                "gap": 30,
+                "padding": {
+                  "t": 0,
+                  "r": 0,
+                  "b": 0,
+                  "l": 0
+                },
+                "align": "start",
+                "justify": "space-between"
+              },
+              "layout": {
+                "width": "fill",
+                "height": "hug"
+              },
+              "responsive": {
+                "tablet": {
+                  "autoLayout": {
+                    "gap": 18
+                  }
+                },
+                "phone": {
+                  "autoLayout": {
+                    "direction": "column",
+                    "gap": 8,
+                    "align": "start",
+                    "justify": "start"
+                  }
+                }
+              }
+            }
+          ],
+          "role": "section",
+          "section": "cta",
+          "autoLayout": {
+            "direction": "column",
+            "gap": 0,
+            "padding": {
+              "t": 100,
+              "r": 92,
+              "b": 0,
+              "l": 92
+            },
+            "align": "start",
+            "justify": "start"
+          },
+          "layout": {
+            "width": "fill",
+            "height": "hug",
+            "minHeight": 850
+          },
+          "responsive": {
+            "tablet": {
+              "layout": {
+                "minHeight": 1180
+              },
+              "autoLayout": {
+                "padding": {
+                  "t": 60,
+                  "r": 36,
+                  "b": 260,
+                  "l": 36
+                },
+                "gap": 24
+              }
+            },
+            "phone": {
+              "layout": {
+                "minHeight": 844
+              },
+              "autoLayout": {
+                "padding": {
+                  "t": 30,
+                  "r": 16,
+                  "b": 245,
+                  "l": 16
+                },
+                "gap": 12
+              }
+            }
+          }
+        },
+        {
+          "id": "return",
+          "type": "group",
+          "x": 0,
+          "y": 3400,
+          "width": 1440,
+          "height": 850,
+          "rotation": 0,
+          "opacity": 1,
+          "children": [
+            {
+              "id": "spread-4",
+              "type": "group",
+              "x": 92,
+              "y": 100,
+              "width": 1256,
+              "height": 290.77,
+              "rotation": 0,
+              "opacity": 1,
+              "children": [
+                {
+                  "id": "programme-card-4",
+                  "type": "group",
+                  "x": 0,
+                  "y": 0,
+                  "width": 656,
+                  "height": 290.77,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "children": [
+                    {
+                      "id": "card-stock-4",
+                      "type": "shape",
+                      "x": 0,
+                      "y": 0,
+                      "width": 656,
+                      "height": 290.77,
+                      "rotation": 0,
+                      "opacity": 0.94,
+                      "deco": "drawing",
+                      "shapeId": "rounded-rect",
+                      "fill": "#FFF6E8",
+                      "strokeWidth": 0,
+                      "layout": {
+                        "absolute": true,
+                        "constraints": {
+                          "h": "left-right",
+                          "v": "top-bottom"
+                        }
+                      }
+                    },
+                    {
+                      "id": "part-4",
+                      "type": "text",
+                      "x": 28,
+                      "y": 28,
+                      "width": 600,
+                      "height": 18.55,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "eyebrow",
+                      "text": "04   /   AFTER THE FINISH",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 16,
+                      "fontWeight": 800,
+                      "lineHeight": 1.16,
+                      "color": "#762449",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "letterSpacing": 0.04,
+                      "responsive": {
+                        "phone": {
+                          "fontSize": 15
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false
+                    },
+                    {
+                      "id": "head-4",
+                      "type": "text",
+                      "x": 28,
+                      "y": 58.55,
+                      "width": 600,
+                      "height": 55.67,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "heading",
+                      "text": "Last shuttle, 14:20",
+                      "fontFamily": "Fraunces",
+                      "fontSize": 48,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#35263E",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "letterSpacing": -0.025,
+                      "responsive": {
+                        "tablet": {
+                          "fontSize": 39
+                        },
+                        "phone": {
+                          "fontSize": 29,
+                          "height": 68,
+                          "layout": {
+                            "height": "fixed"
+                          }
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false
+                    },
+                    {
+                      "id": "story-4",
+                      "type": "text",
+                      "x": 28,
+                      "y": 126.22,
+                      "width": 600,
+                      "height": 76.55,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "body",
+                      "text": "Meet at the timber gate below Cedar Bend for the return ride to Sill Crossing. Earlier shuttles leave at 13:40 and 14:00.",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 22,
+                      "fontWeight": 500,
+                      "lineHeight": 1.16,
+                      "color": "#35263E",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "responsive": {
+                        "tablet": {
+                          "fontSize": 20
+                        },
+                        "phone": {
+                          "fontSize": 17,
+                          "lineHeight": 1.25,
+                          "height": 110,
+                          "layout": {
+                            "height": "fixed"
+                          }
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    },
+                    {
+                      "id": "action-4",
+                      "type": "text",
+                      "x": 28,
+                      "y": 214.77,
+                      "width": 600,
+                      "height": 48,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "cta",
+                      "text": "Back to the programme  ›",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 17,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#762449",
+                      "align": "left",
+                      "autoHeight": false,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug",
+                        "minHeight": 48
+                      },
+                      "insets": {
+                        "t": 12,
+                        "r": 0,
+                        "b": 12,
+                        "l": 0
+                      },
+                      "link": {
+                        "page": "home",
+                        "element": "programme"
+                      },
+                      "responsive": {
+                        "phone": {
+                          "fontSize": 16
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    }
+                  ],
+                  "autoLayout": {
+                    "direction": "column",
+                    "gap": 12,
+                    "padding": {
+                      "t": 28,
+                      "r": 28,
+                      "b": 28,
+                      "l": 28
+                    },
+                    "align": "start",
+                    "justify": "start"
+                  },
+                  "layout": {
+                    "width": "fill",
+                    "grow": 656,
+                    "maxWidth": 656,
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 2,
+                        "maxWidth": 1024
+                      },
+                      "autoLayout": {
+                        "padding": {
+                          "t": 22,
+                          "r": 22,
+                          "b": 22,
+                          "l": 22
+                        },
+                        "gap": 10
+                      }
+                    },
+                    "phone": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 1,
+                        "maxWidth": 1024
+                      },
+                      "autoLayout": {
+                        "padding": {
+                          "t": 15,
+                          "r": 18,
+                          "b": 15,
+                          "l": 18
+                        },
+                        "gap": 8
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "ticket-4",
+                  "type": "group",
+                  "x": 926,
+                  "y": 0,
+                  "width": 330,
+                  "height": 144.78,
+                  "rotation": 0,
+                  "opacity": 1,
+                  "children": [
+                    {
+                      "id": "ticket-stock-4",
+                      "type": "shape",
+                      "x": 0,
+                      "y": 0,
+                      "width": 330,
+                      "height": 144.78,
+                      "rotation": 0,
+                      "opacity": 0.94,
+                      "deco": "drawing",
+                      "shapeId": "rounded-rect",
+                      "fill": "#42273D",
+                      "strokeWidth": 0,
+                      "layout": {
+                        "absolute": true,
+                        "constraints": {
+                          "h": "left-right",
+                          "v": "top-bottom"
+                        }
+                      }
+                    },
+                    {
+                      "id": "stub-label-4",
+                      "type": "text",
+                      "x": 20,
+                      "y": 20,
+                      "width": 290,
+                      "height": 17.39,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "eyebrow",
+                      "text": "RETURN SERVICE",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 15,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#F0C7BF",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    },
+                    {
+                      "id": "stub-value-4",
+                      "type": "text",
+                      "x": 20,
+                      "y": 43.39,
+                      "width": 290,
+                      "height": 55.67,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "stat",
+                      "text": "14:20",
+                      "fontFamily": "Fraunces",
+                      "fontSize": 48,
+                      "fontWeight": 700,
+                      "lineHeight": 1.16,
+                      "color": "#FFF6E8",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "responsive": {
+                        "phone": {
+                          "fontSize": 32
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    },
+                    {
+                      "id": "stub-foot-4",
+                      "type": "text",
+                      "x": 20,
+                      "y": 105.06,
+                      "width": 290,
+                      "height": 19.72,
+                      "rotation": 0,
+                      "opacity": 1,
+                      "role": "caption",
+                      "text": "Last bus to Sill Crossing",
+                      "fontFamily": "Public Sans",
+                      "fontSize": 17,
+                      "fontWeight": 500,
+                      "lineHeight": 1.16,
+                      "color": "#FFF6E8",
+                      "align": "left",
+                      "autoHeight": true,
+                      "layout": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "responsive": {
+                        "phone": {
+                          "fontSize": 15
+                        }
+                      },
+                      "italic": false,
+                      "underline": false,
+                      "strike": false,
+                      "letterSpacing": 0
+                    }
+                  ],
+                  "autoLayout": {
+                    "direction": "column",
+                    "gap": 6,
+                    "padding": {
+                      "t": 20,
+                      "r": 20,
+                      "b": 20,
+                      "l": 20
+                    },
+                    "align": "start",
+                    "justify": "start"
+                  },
+                  "layout": {
+                    "width": "fill",
+                    "grow": 330,
+                    "maxWidth": 330,
+                    "height": "hug"
+                  },
+                  "responsive": {
+                    "tablet": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 1,
+                        "maxWidth": 1024
+                      }
+                    },
+                    "phone": {
+                      "layout": {
+                        "width": "fill",
+                        "grow": 1,
+                        "maxWidth": 1024
+                      },
+                      "autoLayout": {
+                        "padding": {
+                          "t": 12,
+                          "r": 16,
+                          "b": 12,
+                          "l": 16
+                        },
+                        "gap": 2
+                      }
+                    }
+                  }
+                }
+              ],
+              "autoLayout": {
+                "direction": "row",
+                "gap": 30,
+                "padding": {
+                  "t": 0,
+                  "r": 0,
+                  "b": 0,
+                  "l": 0
+                },
+                "align": "start",
+                "justify": "space-between"
+              },
+              "layout": {
+                "width": "fill",
+                "height": "hug"
+              },
+              "responsive": {
+                "tablet": {
+                  "autoLayout": {
+                    "gap": 18
+                  }
+                },
+                "phone": {
+                  "autoLayout": {
+                    "direction": "column",
+                    "gap": 8,
+                    "align": "start",
+                    "justify": "start"
+                  }
+                }
+              }
+            },
+            {
+              "id": "footer-credit",
+              "role": "footer",
+              "type": "text",
+              "x": 92,
+              "y": 406.77,
+              "width": 1256,
+              "height": 17.4,
+              "rotation": 0,
+              "opacity": 1,
+              "text": "Made with GladOffice",
+              "fontFamily": "Public Sans",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "italic": false,
+              "underline": false,
+              "strike": false,
+              "align": "left",
+              "lineHeight": 1.16,
+              "letterSpacing": 0,
+              "color": "#F0C7BF",
+              "autoHeight": true,
+              "link": {
+                "url": "https://gladoffice.com/"
+              },
+              "animations": [
+                {
+                  "effect": "hover-underline",
+                  "duration": 160,
+                  "delay": 0,
+                  "trigger": "hover",
+                  "order": 0
+                }
+              ],
+              "layout": {
+                "width": "fill",
+                "height": "hug",
+                "margin": {
+                  "t": 16,
+                  "r": 0,
+                  "b": 0,
+                  "l": 0
+                }
+              }
+            }
+          ],
+          "role": "section",
+          "section": "footer",
+          "autoLayout": {
+            "direction": "column",
+            "gap": 0,
+            "padding": {
+              "t": 100,
+              "r": 92,
+              "b": 0,
+              "l": 92
+            },
+            "align": "start",
+            "justify": "start"
+          },
+          "layout": {
+            "width": "fill",
+            "height": "hug",
+            "minHeight": 850
+          },
+          "responsive": {
+            "tablet": {
+              "layout": {
+                "minHeight": 1180
+              },
+              "autoLayout": {
+                "padding": {
+                  "t": 60,
+                  "r": 36,
+                  "b": 260,
+                  "l": 36
+                },
+                "gap": 24
+              }
+            },
+            "phone": {
+              "layout": {
+                "minHeight": 844
+              },
+              "autoLayout": {
+                "padding": {
+                  "t": 30,
+                  "r": 16,
+                  "b": 245,
+                  "l": 16
+                },
+                "gap": 12
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "colorScheme": {
+    "light": {"ground": "#ffffff", "surface": "#f3f0f1", "text": "#35263e", "muted": "#898090", "primary": "#762449", "accent": "#762449", "accent2": "#762449", "line": "#dad3d5"},
+    "dark": {"ground": "#1e1216", "surface": "#2c2024", "text": "#efe8f3", "muted": "#bdb3c4", "primary": "#c86e91", "accent": "#c86e91", "accent2": "#c86e91", "line": "#3f3236"}
+  }
+}

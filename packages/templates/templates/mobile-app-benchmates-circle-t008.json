@@ -1,0 +1,2621 @@
+{
+  "id": "mobile-app-benchmates-circle-t008",
+  "created": "2026-11-18T18:43:52Z",
+  "importance": 68,
+  "name": "Benchmates Circle",
+  "category": "mobile-app",
+  "author": "GPT 6.2 Astra xhigh",
+  "tags": [
+    "mobile-app",
+    "social and messaging app",
+    "messaging",
+    "community",
+    "makers",
+    "conversation",
+    "profile",
+    "mobile interface"
+  ],
+  "width": 390,
+  "height": 844,
+  "palette": [
+    "#ffffff",
+    "#f4f5f7",
+    "#111827",
+    "#3b5bdb",
+    "#9ca3af"
+  ],
+  "description": "A shared workbench becomes a four-screen social app for swapping tools, meeting local makers and keeping small promises.",
+  "styles": [
+    "prof-saas"
+  ],
+  "looks": [],
+  "uses": [
+    "social-app"
+  ],
+  "i18n": {
+    "zh": {
+      "name": "Benchmates手作圈",
+      "tags": [
+        "社交聊天",
+        "即时通讯",
+        "手作社群",
+        "手艺人",
+        "群聊",
+        "个人主页",
+        "手机界面"
+      ],
+      "description": "四屏社交手机App围绕共享工作台展开：互借工具、认识本地创作者，也记得兑现小小的承诺。",
+      "source": {"tags":"95082818","name":"25a6b6c8","description":"8f73488a"}
+    },
+    "fr": {
+      "name": "Le cercle Benchmates",
+      "tags": [
+        "messagerie sociale",
+        "messagerie instantanée",
+        "communauté d’artisans",
+        "artisans",
+        "discussion de groupe",
+        "profil utilisateur",
+        "interface mobile"
+      ],
+      "description": "Un établi partagé devient une application sociale en quatre écrans pour échanger des outils, rencontrer des artisans locaux et tenir ses petites promesses.",
+      "source": {"tags":"95082818","name":"25a6b6c8","description":"8f73488a"}
+    }
+  },
+  "pages": [
+    {
+      "id": "feed",
+      "background": "#ffffff",
+      "elements": [
+        {
+          "id": "avatar-bg-feed",
+          "type": "shape",
+          "x": 330,
+          "y": 51,
+          "width": 36,
+          "height": 36,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "circle",
+          "fill": "#3b5bdb",
+          "strokeWidth": 0,
+          "deco": "card"
+        },
+        {
+          "id": "head-rule-feed",
+          "type": "line",
+          "x": 24,
+          "y": 102,
+          "width": 342,
+          "height": 1,
+          "rotation": 0,
+          "opacity": 1,
+          "stroke": "#9ca3af",
+          "strokeWidth": 1,
+          "strokeStyle": "solid",
+          "startCap": "none",
+          "endCap": "none",
+          "deco": "divider"
+        },
+        {
+          "id": "tabs-bg-feed",
+          "type": "shape",
+          "x": 0,
+          "y": 760,
+          "width": 390,
+          "height": 84,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "rect",
+          "fill": "#f4f5f7",
+          "strokeWidth": 0,
+          "deco": "ground"
+        },
+        {
+          "id": "active-feed-feed",
+          "type": "shape",
+          "x": 43,
+          "y": 772,
+          "width": 30,
+          "height": 5,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "pill",
+          "fill": "#3b5bdb",
+          "strokeWidth": 0,
+          "deco": "accent"
+        },
+        {
+          "id": "img-rib",
+          "type": "image",
+          "x": 24,
+          "y": 380,
+          "width": 342,
+          "height": 132,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "picture",
+          "src": "asset:img1-g34326-trim.webp",
+          "naturalAspect": 0.6667,
+          "cropX": 0.5,
+          "cropY": 0.55,
+          "cropScale": 1,
+          "radius": 17,
+          "flipH": false,
+          "flipV": false,
+          "filters": {
+            "brightness": 100,
+            "contrast": 100,
+            "saturate": 100,
+            "blur": 0,
+            "grayscale": 0,
+            "sepia": 0,
+            "hueRotate": 0
+          }
+        },
+        {
+          "id": "thread-bg",
+          "type": "shape",
+          "x": 24,
+          "y": 657,
+          "width": 155,
+          "height": 43,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "pill",
+          "fill": "#3b5bdb",
+          "strokeWidth": 0,
+          "deco": "card"
+        },
+        {
+          "id": "status-time-feed",
+          "type": "text",
+          "x": 24,
+          "y": 11,
+          "width": 111,
+          "height": 23,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "9:41",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 13,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "status-right-feed",
+          "type": "text",
+          "x": 244,
+          "y": 11,
+          "width": 122,
+          "height": 24,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "5G    84%",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 13,
+          "fontWeight": 400,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "right",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "brand-feed",
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "width": 270,
+          "height": 36,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "brand",
+          "text": "Benchmates",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 23,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true,
+          "link": {
+            "page": "feed"
+          }
+        },
+        {
+          "id": "avatar-feed",
+          "type": "text",
+          "x": 330,
+          "y": 61,
+          "width": 36,
+          "height": 21,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "name",
+          "text": "LM",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 12,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#ffffff",
+          "autoHeight": true,
+          "link": {
+            "page": "profile"
+          }
+        },
+        {
+          "id": "tab-feed-feed",
+          "type": "text",
+          "x": 17,
+          "y": 792,
+          "width": 82,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "nav",
+          "text": "Feed",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#3b5bdb",
+          "autoHeight": true,
+          "link": {
+            "page": "feed"
+          }
+        },
+        {
+          "id": "tab-chat-feed",
+          "type": "text",
+          "x": 107,
+          "y": 792,
+          "width": 82,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "nav",
+          "text": "Chat",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true,
+          "link": {
+            "page": "chat"
+          }
+        },
+        {
+          "id": "tab-groups-feed",
+          "type": "text",
+          "x": 197,
+          "y": 792,
+          "width": 82,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "nav",
+          "text": "Groups",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true,
+          "link": {
+            "page": "groups"
+          }
+        },
+        {
+          "id": "tab-profile-feed",
+          "type": "text",
+          "x": 287,
+          "y": 792,
+          "width": 82,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "nav",
+          "text": "Profile",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true,
+          "link": {
+            "page": "profile"
+          }
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "x": 24,
+          "y": 136,
+          "width": 344,
+          "height": 50,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "title",
+          "text": "On the bench",
+          "fontFamily": "Schibsted Grotesk",
+          "fontSize": 33,
+          "fontWeight": 800,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.12,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "status",
+          "type": "text",
+          "x": 24,
+          "y": 227,
+          "width": 343,
+          "height": 23,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "ROUND KILN CREW  /  TODAY",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 13,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#3b5bdb",
+          "autoHeight": true
+        },
+        {
+          "id": "post",
+          "type": "text",
+          "x": 24,
+          "y": 272,
+          "width": 341,
+          "height": 37,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "heading",
+          "text": "A rib for the noon session?",
+          "fontFamily": "Schibsted Grotesk",
+          "fontSize": 23,
+          "fontWeight": 800,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.2,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "by",
+          "type": "text",
+          "x": 24,
+          "y": 326,
+          "width": 340,
+          "height": 37,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "body",
+          "text": "Orla Fen  ·  18 minutes ago",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 400,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "ask",
+          "type": "text",
+          "x": 24,
+          "y": 540,
+          "width": 335,
+          "height": 76,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "body",
+          "text": "I left my wooden rib at home. Could I borrow one for the first bowl?",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "thread",
+          "type": "text",
+          "x": 24,
+          "y": 669,
+          "width": 155,
+          "height": 24,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "cta",
+          "text": "Open the thread",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#ffffff",
+          "autoHeight": true,
+          "link": {
+            "page": "chat"
+          }
+        }
+      ],
+      "name": "Feed",
+      "role": "home"
+    },
+    {
+      "id": "chat",
+      "background": "#ffffff",
+      "elements": [
+        {
+          "id": "avatar-bg-chat",
+          "type": "shape",
+          "x": 330,
+          "y": 51,
+          "width": 36,
+          "height": 36,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "circle",
+          "fill": "#3b5bdb",
+          "strokeWidth": 0,
+          "deco": "card"
+        },
+        {
+          "id": "head-rule-chat",
+          "type": "line",
+          "x": 24,
+          "y": 102,
+          "width": 342,
+          "height": 1,
+          "rotation": 0,
+          "opacity": 1,
+          "stroke": "#9ca3af",
+          "strokeWidth": 1,
+          "strokeStyle": "solid",
+          "startCap": "none",
+          "endCap": "none",
+          "deco": "divider"
+        },
+        {
+          "id": "tabs-bg-chat",
+          "type": "shape",
+          "x": 0,
+          "y": 760,
+          "width": 390,
+          "height": 84,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "rect",
+          "fill": "#f4f5f7",
+          "strokeWidth": 0,
+          "deco": "ground"
+        },
+        {
+          "id": "active-chat-chat",
+          "type": "shape",
+          "x": 133,
+          "y": 772,
+          "width": 30,
+          "height": 5,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "pill",
+          "fill": "#3b5bdb",
+          "strokeWidth": 0,
+          "deco": "accent"
+        },
+        {
+          "id": "bubble-0",
+          "type": "shape",
+          "x": 24,
+          "y": 281,
+          "width": 287,
+          "height": 111,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "rounded-rect",
+          "fill": "#f4f5f7",
+          "strokeWidth": 0,
+          "deco": "card"
+        },
+        {
+          "id": "bubble-1",
+          "type": "shape",
+          "x": 66,
+          "y": 408,
+          "width": 300,
+          "height": 111,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "rounded-rect",
+          "fill": "#3b5bdb",
+          "strokeWidth": 0,
+          "deco": "card"
+        },
+        {
+          "id": "bubble-2",
+          "type": "shape",
+          "x": 24,
+          "y": 542,
+          "width": 298,
+          "height": 111,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "rounded-rect",
+          "fill": "#f4f5f7",
+          "strokeWidth": 0,
+          "deco": "card"
+        },
+        {
+          "id": "status-time-chat",
+          "type": "text",
+          "x": 24,
+          "y": 11,
+          "width": 111,
+          "height": 23,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "9:41",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 13,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "status-right-chat",
+          "type": "text",
+          "x": 244,
+          "y": 11,
+          "width": 122,
+          "height": 24,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "5G    84%",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 13,
+          "fontWeight": 400,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "right",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "brand-chat",
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "width": 270,
+          "height": 36,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "brand",
+          "text": "Benchmates",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 23,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true,
+          "link": {
+            "page": "feed"
+          }
+        },
+        {
+          "id": "avatar-chat",
+          "type": "text",
+          "x": 330,
+          "y": 61,
+          "width": 36,
+          "height": 21,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "name",
+          "text": "LM",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 12,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#ffffff",
+          "autoHeight": true,
+          "link": {
+            "page": "profile"
+          }
+        },
+        {
+          "id": "tab-feed-chat",
+          "type": "text",
+          "x": 17,
+          "y": 792,
+          "width": 82,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "nav",
+          "text": "Feed",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true,
+          "link": {
+            "page": "feed"
+          }
+        },
+        {
+          "id": "tab-chat-chat",
+          "type": "text",
+          "x": 107,
+          "y": 792,
+          "width": 82,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "nav",
+          "text": "Chat",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#3b5bdb",
+          "autoHeight": true,
+          "link": {
+            "page": "chat"
+          }
+        },
+        {
+          "id": "tab-groups-chat",
+          "type": "text",
+          "x": 197,
+          "y": 792,
+          "width": 82,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "nav",
+          "text": "Groups",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true,
+          "link": {
+            "page": "groups"
+          }
+        },
+        {
+          "id": "tab-profile-chat",
+          "type": "text",
+          "x": 287,
+          "y": 792,
+          "width": 82,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "nav",
+          "text": "Profile",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true,
+          "link": {
+            "page": "profile"
+          }
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "x": 24,
+          "y": 136,
+          "width": 344,
+          "height": 50,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "title",
+          "text": "Orla Fen",
+          "fontFamily": "Schibsted Grotesk",
+          "fontSize": 33,
+          "fontWeight": 800,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.12,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "threadtime",
+          "type": "text",
+          "x": 24,
+          "y": 221,
+          "width": 340,
+          "height": 23,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "DIRECT MESSAGE  /  TODAY",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 13,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#3b5bdb",
+          "autoHeight": true
+        },
+        {
+          "id": "who-0",
+          "type": "text",
+          "x": 41,
+          "y": 294,
+          "width": 253,
+          "height": 22,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "Orla",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 12,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "message-0",
+          "type": "text",
+          "x": 41,
+          "y": 325,
+          "width": 253,
+          "height": 63,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "body",
+          "text": "Do you have a spare wooden rib?",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 15,
+          "fontWeight": 400,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "who-1",
+          "type": "text",
+          "x": 83,
+          "y": 421,
+          "width": 266,
+          "height": 22,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "Lina",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 12,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#ffffff",
+          "autoHeight": true
+        },
+        {
+          "id": "message-1",
+          "type": "text",
+          "x": 83,
+          "y": 452,
+          "width": 266,
+          "height": 63,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "body",
+          "text": "Yes! I will leave it by the blue towel.",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 15,
+          "fontWeight": 400,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#ffffff",
+          "autoHeight": true
+        },
+        {
+          "id": "who-2",
+          "type": "text",
+          "x": 41,
+          "y": 555,
+          "width": 264,
+          "height": 22,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "Orla",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 12,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "message-2",
+          "type": "text",
+          "x": 41,
+          "y": 586,
+          "width": 264,
+          "height": 63,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "body",
+          "text": "Perfect. I will return it before lunch.",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 15,
+          "fontWeight": 400,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "sent",
+          "type": "text",
+          "x": 24,
+          "y": 698,
+          "width": 342,
+          "height": 37,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "body",
+          "text": "Last reply at 9:41 am",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 13,
+          "fontWeight": 400,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        }
+      ],
+      "name": "Chat",
+      "role": "detail"
+    },
+    {
+      "id": "groups",
+      "background": "#ffffff",
+      "elements": [
+        {
+          "id": "avatar-bg-groups",
+          "type": "shape",
+          "x": 330,
+          "y": 51,
+          "width": 36,
+          "height": 36,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "circle",
+          "fill": "#3b5bdb",
+          "strokeWidth": 0,
+          "deco": "card"
+        },
+        {
+          "id": "head-rule-groups",
+          "type": "line",
+          "x": 24,
+          "y": 102,
+          "width": 342,
+          "height": 1,
+          "rotation": 0,
+          "opacity": 1,
+          "stroke": "#9ca3af",
+          "strokeWidth": 1,
+          "strokeStyle": "solid",
+          "startCap": "none",
+          "endCap": "none",
+          "deco": "divider"
+        },
+        {
+          "id": "tabs-bg-groups",
+          "type": "shape",
+          "x": 0,
+          "y": 760,
+          "width": 390,
+          "height": 84,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "rect",
+          "fill": "#f4f5f7",
+          "strokeWidth": 0,
+          "deco": "ground"
+        },
+        {
+          "id": "active-groups-groups",
+          "type": "shape",
+          "x": 223,
+          "y": 772,
+          "width": 30,
+          "height": 5,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "pill",
+          "fill": "#3b5bdb",
+          "strokeWidth": 0,
+          "deco": "accent"
+        },
+        {
+          "id": "g-line-0",
+          "type": "line",
+          "x": 24,
+          "y": 404,
+          "width": 342,
+          "height": 1,
+          "rotation": 0,
+          "opacity": 1,
+          "stroke": "#9ca3af",
+          "strokeWidth": 1,
+          "strokeStyle": "solid",
+          "startCap": "none",
+          "endCap": "none",
+          "deco": "divider"
+        },
+        {
+          "id": "g-line-1",
+          "type": "line",
+          "x": 24,
+          "y": 541,
+          "width": 342,
+          "height": 1,
+          "rotation": 0,
+          "opacity": 1,
+          "stroke": "#9ca3af",
+          "strokeWidth": 1,
+          "strokeStyle": "solid",
+          "startCap": "none",
+          "endCap": "none",
+          "deco": "divider"
+        },
+        {
+          "id": "g-line-2",
+          "type": "line",
+          "x": 24,
+          "y": 678,
+          "width": 342,
+          "height": 1,
+          "rotation": 0,
+          "opacity": 1,
+          "stroke": "#9ca3af",
+          "strokeWidth": 1,
+          "strokeStyle": "solid",
+          "startCap": "none",
+          "endCap": "none",
+          "deco": "divider"
+        },
+        {
+          "id": "status-time-groups",
+          "type": "text",
+          "x": 24,
+          "y": 11,
+          "width": 111,
+          "height": 23,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "9:41",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 13,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "status-right-groups",
+          "type": "text",
+          "x": 244,
+          "y": 11,
+          "width": 122,
+          "height": 24,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "5G    84%",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 13,
+          "fontWeight": 400,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "right",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "brand-groups",
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "width": 270,
+          "height": 36,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "brand",
+          "text": "Benchmates",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 23,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true,
+          "link": {
+            "page": "feed"
+          }
+        },
+        {
+          "id": "avatar-groups",
+          "type": "text",
+          "x": 330,
+          "y": 61,
+          "width": 36,
+          "height": 21,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "name",
+          "text": "LM",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 12,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#ffffff",
+          "autoHeight": true,
+          "link": {
+            "page": "profile"
+          }
+        },
+        {
+          "id": "tab-feed-groups",
+          "type": "text",
+          "x": 17,
+          "y": 792,
+          "width": 82,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "nav",
+          "text": "Feed",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true,
+          "link": {
+            "page": "feed"
+          }
+        },
+        {
+          "id": "tab-chat-groups",
+          "type": "text",
+          "x": 107,
+          "y": 792,
+          "width": 82,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "nav",
+          "text": "Chat",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true,
+          "link": {
+            "page": "chat"
+          }
+        },
+        {
+          "id": "tab-groups-groups",
+          "type": "text",
+          "x": 197,
+          "y": 792,
+          "width": 82,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "nav",
+          "text": "Groups",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#3b5bdb",
+          "autoHeight": true,
+          "link": {
+            "page": "groups"
+          }
+        },
+        {
+          "id": "tab-profile-groups",
+          "type": "text",
+          "x": 287,
+          "y": 792,
+          "width": 82,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "nav",
+          "text": "Profile",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true,
+          "link": {
+            "page": "profile"
+          }
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "x": 24,
+          "y": 136,
+          "width": 344,
+          "height": 48,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "title",
+          "text": "Your communities",
+          "fontFamily": "Schibsted Grotesk",
+          "fontSize": 32,
+          "fontWeight": 800,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.12,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "g-label",
+          "type": "text",
+          "x": 24,
+          "y": 226,
+          "width": 342,
+          "height": 23,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "THREE SHARED SPACES",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 13,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#3b5bdb",
+          "autoHeight": true
+        },
+        {
+          "id": "g-no-0",
+          "type": "text",
+          "x": 24,
+          "y": 281,
+          "width": 55,
+          "height": 27,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "01",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 15,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#3b5bdb",
+          "autoHeight": true
+        },
+        {
+          "id": "g-name-0",
+          "type": "text",
+          "x": 79,
+          "y": 278,
+          "width": 282,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "heading",
+          "text": "Round Kiln Crew",
+          "fontFamily": "Schibsted Grotesk",
+          "fontSize": 21,
+          "fontWeight": 800,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.2,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "g-about-0",
+          "type": "text",
+          "x": 79,
+          "y": 320,
+          "width": 277,
+          "height": 55,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "body",
+          "text": "Firings, clay bodies and spare tools.",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 15,
+          "fontWeight": 400,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "g-qty-0",
+          "type": "text",
+          "x": 79,
+          "y": 372,
+          "width": 277,
+          "height": 22,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "26 makers",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 12,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "g-no-1",
+          "type": "text",
+          "x": 24,
+          "y": 418,
+          "width": 55,
+          "height": 27,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "02",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 15,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#3b5bdb",
+          "autoHeight": true
+        },
+        {
+          "id": "g-name-1",
+          "type": "text",
+          "x": 79,
+          "y": 415,
+          "width": 282,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "heading",
+          "text": "Repair Table",
+          "fontFamily": "Schibsted Grotesk",
+          "fontSize": 21,
+          "fontWeight": 800,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.2,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "g-about-1",
+          "type": "text",
+          "x": 79,
+          "y": 457,
+          "width": 277,
+          "height": 55,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "body",
+          "text": "A question a week about fixing things.",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 15,
+          "fontWeight": 400,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "g-qty-1",
+          "type": "text",
+          "x": 79,
+          "y": 509,
+          "width": 277,
+          "height": 22,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "18 makers",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 12,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "g-no-2",
+          "type": "text",
+          "x": 24,
+          "y": 555,
+          "width": 55,
+          "height": 27,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "03",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 15,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#3b5bdb",
+          "autoHeight": true
+        },
+        {
+          "id": "g-name-2",
+          "type": "text",
+          "x": 79,
+          "y": 552,
+          "width": 282,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "heading",
+          "text": "Lunch on the Steps",
+          "fontFamily": "Schibsted Grotesk",
+          "fontSize": 21,
+          "fontWeight": 800,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.2,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "g-about-2",
+          "type": "text",
+          "x": 79,
+          "y": 594,
+          "width": 277,
+          "height": 55,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "body",
+          "text": "Who is eating outside today?",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 15,
+          "fontWeight": 400,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "g-qty-2",
+          "type": "text",
+          "x": 79,
+          "y": 646,
+          "width": 277,
+          "height": 22,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "12 makers",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 12,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        }
+      ],
+      "name": "Communities",
+      "role": "list"
+    },
+    {
+      "id": "profile",
+      "background": "#ffffff",
+      "elements": [
+        {
+          "id": "avatar-bg-profile",
+          "type": "shape",
+          "x": 330,
+          "y": 51,
+          "width": 36,
+          "height": 36,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "circle",
+          "fill": "#3b5bdb",
+          "strokeWidth": 0,
+          "deco": "card"
+        },
+        {
+          "id": "head-rule-profile",
+          "type": "line",
+          "x": 24,
+          "y": 102,
+          "width": 342,
+          "height": 1,
+          "rotation": 0,
+          "opacity": 1,
+          "stroke": "#9ca3af",
+          "strokeWidth": 1,
+          "strokeStyle": "solid",
+          "startCap": "none",
+          "endCap": "none",
+          "deco": "divider"
+        },
+        {
+          "id": "tabs-bg-profile",
+          "type": "shape",
+          "x": 0,
+          "y": 760,
+          "width": 390,
+          "height": 84,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "rect",
+          "fill": "#f4f5f7",
+          "strokeWidth": 0,
+          "deco": "ground"
+        },
+        {
+          "id": "active-profile-profile",
+          "type": "shape",
+          "x": 313,
+          "y": 772,
+          "width": 30,
+          "height": 5,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "pill",
+          "fill": "#3b5bdb",
+          "strokeWidth": 0,
+          "deco": "accent"
+        },
+        {
+          "id": "initial-field",
+          "type": "shape",
+          "x": 24,
+          "y": 286,
+          "width": 96,
+          "height": 96,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "circle",
+          "fill": "#3b5bdb",
+          "strokeWidth": 0,
+          "deco": "card"
+        },
+        {
+          "id": "your-groups-bg",
+          "type": "shape",
+          "x": 24,
+          "y": 675,
+          "width": 165,
+          "height": 43,
+          "rotation": 0,
+          "opacity": 1,
+          "shapeId": "pill",
+          "fill": "#3b5bdb",
+          "strokeWidth": 0,
+          "deco": "card"
+        },
+        {
+          "id": "status-time-profile",
+          "type": "text",
+          "x": 24,
+          "y": 11,
+          "width": 111,
+          "height": 23,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "9:41",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 13,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "status-right-profile",
+          "type": "text",
+          "x": 244,
+          "y": 11,
+          "width": 122,
+          "height": 24,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "5G    84%",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 13,
+          "fontWeight": 400,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "right",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "brand-profile",
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "width": 270,
+          "height": 36,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "brand",
+          "text": "Benchmates",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 23,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true,
+          "link": {
+            "page": "feed"
+          }
+        },
+        {
+          "id": "avatar-profile",
+          "type": "text",
+          "x": 330,
+          "y": 61,
+          "width": 36,
+          "height": 21,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "name",
+          "text": "LM",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 12,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#ffffff",
+          "autoHeight": true,
+          "link": {
+            "page": "profile"
+          }
+        },
+        {
+          "id": "tab-feed-profile",
+          "type": "text",
+          "x": 17,
+          "y": 792,
+          "width": 82,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "nav",
+          "text": "Feed",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true,
+          "link": {
+            "page": "feed"
+          }
+        },
+        {
+          "id": "tab-chat-profile",
+          "type": "text",
+          "x": 107,
+          "y": 792,
+          "width": 82,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "nav",
+          "text": "Chat",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true,
+          "link": {
+            "page": "chat"
+          }
+        },
+        {
+          "id": "tab-groups-profile",
+          "type": "text",
+          "x": 197,
+          "y": 792,
+          "width": 82,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "nav",
+          "text": "Groups",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true,
+          "link": {
+            "page": "groups"
+          }
+        },
+        {
+          "id": "tab-profile-profile",
+          "type": "text",
+          "x": 287,
+          "y": 792,
+          "width": 82,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "nav",
+          "text": "Profile",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#3b5bdb",
+          "autoHeight": true,
+          "link": {
+            "page": "profile"
+          }
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "x": 24,
+          "y": 136,
+          "width": 344,
+          "height": 50,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "title",
+          "text": "Lina Mere",
+          "fontFamily": "Schibsted Grotesk",
+          "fontSize": 33,
+          "fontWeight": 800,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.12,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "p-tag",
+          "type": "text",
+          "x": 24,
+          "y": 226,
+          "width": 342,
+          "height": 23,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "COMMUNITY PROFILE",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 13,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#3b5bdb",
+          "autoHeight": true
+        },
+        {
+          "id": "initial",
+          "type": "text",
+          "x": 24,
+          "y": 313,
+          "width": 96,
+          "height": 53,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "name",
+          "text": "LM",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#ffffff",
+          "autoHeight": true
+        },
+        {
+          "id": "p-job",
+          "type": "text",
+          "x": 145,
+          "y": 297,
+          "width": 221,
+          "height": 37,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "heading",
+          "text": "Studio potter",
+          "fontFamily": "Schibsted Grotesk",
+          "fontSize": 23,
+          "fontWeight": 800,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.2,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "p-venue",
+          "type": "text",
+          "x": 145,
+          "y": 347,
+          "width": 218,
+          "height": 65,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "body",
+          "text": "Round Kiln Workshop",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 15,
+          "fontWeight": 400,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "about",
+          "type": "text",
+          "x": 24,
+          "y": 434,
+          "width": 338,
+          "height": 34,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "heading",
+          "text": "About Lina",
+          "fontFamily": "Schibsted Grotesk",
+          "fontSize": 21,
+          "fontWeight": 800,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.2,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "p-copy",
+          "type": "text",
+          "x": 24,
+          "y": 489,
+          "width": 338,
+          "height": 91,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "body",
+          "text": "I make small bowls, keep the spare-tool shelf tidy and usually have a pencil to lend.",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 17,
+          "fontWeight": 400,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#111827",
+          "autoHeight": true
+        },
+        {
+          "id": "p-joined",
+          "type": "text",
+          "x": 24,
+          "y": 618,
+          "width": 342,
+          "height": 23,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "label",
+          "text": "MEMBER SINCE MARCH 2027",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 13,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "left",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#3b5bdb",
+          "autoHeight": true
+        },
+        {
+          "id": "your-groups",
+          "type": "text",
+          "x": 24,
+          "y": 687,
+          "width": 165,
+          "height": 24,
+          "rotation": 0,
+          "opacity": 1,
+          "role": "cta",
+          "text": "See communities",
+          "fontFamily": "Hanken Grotesk",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "italic": false,
+          "underline": false,
+          "strike": false,
+          "align": "center",
+          "lineHeight": 1.28,
+          "letterSpacing": 0,
+          "color": "#ffffff",
+          "autoHeight": true,
+          "link": {
+            "page": "groups"
+          }
+        }
+      ],
+      "name": "Profile",
+      "role": "profile"
+    }
+  ],
+  "colorScheme": {
+    "light": {
+      "ground": "#ffffff",
+      "surface": "#f4f5f7",
+      "text": "#111827",
+      "muted": "#3b5bdb",
+      "primary": "#3b5bdb",
+      "accent": "#3b5bdb",
+      "accent2": "#3b5bdb",
+      "line": "#9ca3af"
+    },
+    "dark": {
+      "ground": "#12161f",
+      "surface": "#20242e",
+      "text": "#e6ebf6",
+      "muted": "#afb7cb",
+      "primary": "#5d83ff",
+      "accent": "#5d83ff",
+      "accent2": "#5d83ff",
+      "line": "#323640"
+    },
+    "map": {
+      "feed": {
+        "": {
+          "panel": {
+            "#ffffff": "#12161f"
+          }
+        },
+        "active-feed-feed": {
+          "fill": {
+            "#3b5bdb": "#5d83ff"
+          }
+        },
+        "ask": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "brand-feed": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "by": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "head-rule-feed": {
+          "fill": {
+            "#9ca3af": "#323640"
+          }
+        },
+        "post": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "status": {
+          "text": {
+            "#3b5bdb": "#afb7cb"
+          }
+        },
+        "status-right-feed": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "status-time-feed": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "tab-chat-feed": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "tab-feed-feed": {
+          "text": {
+            "#3b5bdb": "#afb7cb"
+          }
+        },
+        "tab-groups-feed": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "tab-profile-feed": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "tabs-bg-feed": {
+          "panel": {
+            "#f4f5f7": "#20242e"
+          }
+        },
+        "title": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        }
+      },
+      "chat": {
+        "": {
+          "panel": {
+            "#ffffff": "#12161f"
+          }
+        },
+        "active-chat-chat": {
+          "fill": {
+            "#3b5bdb": "#5d83ff"
+          }
+        },
+        "brand-chat": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "bubble-0": {
+          "panel": {
+            "#f4f5f7": "#20242e"
+          }
+        },
+        "bubble-2": {
+          "panel": {
+            "#f4f5f7": "#20242e"
+          }
+        },
+        "head-rule-chat": {
+          "fill": {
+            "#9ca3af": "#323640"
+          }
+        },
+        "message-0": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "message-2": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "sent": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "status-right-chat": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "status-time-chat": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "tab-chat-chat": {
+          "text": {
+            "#3b5bdb": "#afb7cb"
+          }
+        },
+        "tab-feed-chat": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "tab-groups-chat": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "tab-profile-chat": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "tabs-bg-chat": {
+          "panel": {
+            "#f4f5f7": "#20242e"
+          }
+        },
+        "threadtime": {
+          "text": {
+            "#3b5bdb": "#afb7cb"
+          }
+        },
+        "title": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "who-0": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "who-2": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        }
+      },
+      "groups": {
+        "": {
+          "panel": {
+            "#ffffff": "#12161f"
+          }
+        },
+        "active-groups-groups": {
+          "fill": {
+            "#3b5bdb": "#5d83ff"
+          }
+        },
+        "brand-groups": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "g-about-0": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "g-about-1": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "g-about-2": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "g-label": {
+          "text": {
+            "#3b5bdb": "#afb7cb"
+          }
+        },
+        "g-line-0": {
+          "fill": {
+            "#9ca3af": "#323640"
+          }
+        },
+        "g-line-1": {
+          "fill": {
+            "#9ca3af": "#323640"
+          }
+        },
+        "g-line-2": {
+          "fill": {
+            "#9ca3af": "#323640"
+          }
+        },
+        "g-name-0": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "g-name-1": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "g-name-2": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "g-no-0": {
+          "text": {
+            "#3b5bdb": "#afb7cb"
+          }
+        },
+        "g-no-1": {
+          "text": {
+            "#3b5bdb": "#afb7cb"
+          }
+        },
+        "g-no-2": {
+          "text": {
+            "#3b5bdb": "#afb7cb"
+          }
+        },
+        "g-qty-0": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "g-qty-1": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "g-qty-2": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "head-rule-groups": {
+          "fill": {
+            "#9ca3af": "#323640"
+          }
+        },
+        "status-right-groups": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "status-time-groups": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "tab-chat-groups": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "tab-feed-groups": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "tab-groups-groups": {
+          "text": {
+            "#3b5bdb": "#afb7cb"
+          }
+        },
+        "tab-profile-groups": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "tabs-bg-groups": {
+          "panel": {
+            "#f4f5f7": "#20242e"
+          }
+        },
+        "title": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        }
+      },
+      "profile": {
+        "": {
+          "panel": {
+            "#ffffff": "#12161f"
+          }
+        },
+        "about": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "active-profile-profile": {
+          "fill": {
+            "#3b5bdb": "#5d83ff"
+          }
+        },
+        "brand-profile": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "head-rule-profile": {
+          "fill": {
+            "#9ca3af": "#323640"
+          }
+        },
+        "p-copy": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "p-job": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "p-joined": {
+          "text": {
+            "#3b5bdb": "#afb7cb"
+          }
+        },
+        "p-tag": {
+          "text": {
+            "#3b5bdb": "#afb7cb"
+          }
+        },
+        "p-venue": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "status-right-profile": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "status-time-profile": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "tab-chat-profile": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "tab-feed-profile": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "tab-groups-profile": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        },
+        "tab-profile-profile": {
+          "text": {
+            "#3b5bdb": "#afb7cb"
+          }
+        },
+        "tabs-bg-profile": {
+          "panel": {
+            "#f4f5f7": "#20242e"
+          }
+        },
+        "title": {
+          "text": {
+            "#111827": "#e6ebf6"
+          }
+        }
+      }
+    }
+  }
+}
