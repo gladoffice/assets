@@ -1,0 +1,506 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Copper Thread Refrain",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 112, "key": "Eb major", "timeSig": [4, 4]},
+  "seed": 122210,
+  "form": ["gather", "refrain", "horns", "shade", "home", "wind"],
+  "tracks": [
+    {"id": "mar", "name": "Main melody: marimba", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.55, "decay": 2, "release": 0.5, "noise": 0.03}}, "mix": {"gainDb": -0.903, "pan": 0, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "tpt", "name": "Trumpet", "kind": "notes", "instrument": {"preset": "trumpet", "params": {"attack": 0.05, "release": 0.18, "brightness": 0.34, "vibratoDepth": 6}}, "mix": {"gainDb": -0.903, "pan": 0.2, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "sax", "name": "Saxophone", "kind": "notes", "instrument": {"preset": "saxophone", "params": {"brightness": 0.36, "release": 0.18, "vibrato": 0.8}}, "mix": {"gainDb": -0.403, "pan": -0.18, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "hi", "name": "High guitar", "kind": "notes", "instrument": {"preset": "cleanGuitar", "params": {"brightness": 0.58, "decay": 5, "release": 0.2, "pluckPosition": 0.13, "cutoff": 3900}}, "mix": {"gainDb": -5.403, "pan": 0.48, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "lo", "name": "Low guitar", "kind": "notes", "instrument": {"preset": "cleanGuitar", "params": {"brightness": 0.46, "decay": 4.5, "release": 0.16, "cutoff": 3200}}, "mix": {"gainDb": -8.903, "pan": -0.46, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Bass guitar", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.26, "release": 0.1}}, "mix": {"gainDb": -5.403, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "sh", "name": "Shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0.22,0.07,0.18,0.12,0.38,0.07,0.2,0.1,0.2,0.07,0.18,0.12,0.38,0.09,0.24,0.13", "instrument": {"preset": "shaker", "params": {"decay": 0.8, "brightness": 0.38}}, "mix": {"gainDb": 0.597, "pan": 0.26, "reverbSend": 0.1, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.6, "preDelayMs": 16, "damping": 0.55, "wet": 0.2},
+    "driveDb": 2,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "gather",
+      "name": "The marimba alone, then one by one",
+      "bars": [
+        {
+          "mar": "Eb4/8@0.52 F4/16@0.48 Bb4/4~@0.76 Bb4/16@0.76 Eb4/8@0.51 F4/16@0.47 Ab4/4~@0.7 Ab4/16@0.7",
+          "sh": "silent",
+          "bar": "Eb Ab@3"
+        },
+        {
+          "mar": "Eb4/8@0.5 F4/16@0.47 G4/4.~@0.67 G4/16@0.67 F4/8@0.54 Eb4/8@0.5 C4/8@0.46",
+          "sh": "silent",
+          "bar": "Eb/G Cm7@3"
+        },
+        {
+          "mar": "C4/4@0.52 D4/8@0.56 F4/2@0.7 r/8",
+          "lo": "r/2. D4+F3/8@0.48;chordVel=0.26 Eb4+G3/16@0.4;chordVel=0.25 F4+Ab3/16~@0.54;chordVel=0.36 v2: r/2 Bb2/4@0.27 r/4",
+          "sh": "silent",
+          "bar": "Fm7 Bb7@3"
+        },
+        {
+          "lo": "F4+Ab3/8.@0.53;chordVel=0.35 r/16 G4+Bb3/8@0.48;chordVel=0.36 Ab4+C4/16@0.48;chordVel=0.4 Bb4+D4/4@0.58;chordVel=0.49 r/16 Ab4+C4/8@0.48;chordVel=0.4 F4+Ab3/16@0.44;chordVel=0.29 G4+Bb3/16~@0.53;chordVel=0.4 v2: Bb2/4@0.28 r/4 Bb2/4@0.28 r/4",
+          "sh": "silent",
+          "bar": "Bb7sus4 Bb7@3"
+        },
+        {
+          "mar": "Eb5+Eb4/8@0.54;chordVel=0.37 F5+F4/16@0.5;chordVel=0.34 Bb5+Bb4/4~@0.76;chordVel=0.52 Bb5+Bb4/16@0.76;chordVel=0.52 Eb5+Eb4/8@0.56;chordVel=0.38 F5+F4/16@0.54;chordVel=0.37 C6+C5/4~@0.88;chordVel=0.6 C6+C5/16@0.88;chordVel=0.6",
+          "hi": "r/4 r/16 Eb5/8.@0.32 r/4 r/16 C5/8.@0.36",
+          "lo": "G4+Bb3/8.@0.51;chordVel=0.38 r/16 Eb4+G3/8@0.4;chordVel=0.25 F4+Ab3/16@0.4;chordVel=0.27 Ab4+C4/4@0.48;chordVel=0.41 r/16 G4+Bb3/8@0.45;chordVel=0.33 F4+Ab3/16@0.42;chordVel=0.28 G4+Bb3/16~@0.48;chordVel=0.36 v2: Eb3/4@0.32 r/4 Eb3/4@0.3 r/4",
+          "sh": "silent",
+          "bar": "Eb Ab@3"
+        },
+        {
+          "mar": "Bb5+Bb4/8.@0.74;chordVel=0.5 G5+G4/8.@0.62;chordVel=0.42 F5+F4/4.~@0.58;chordVel=0.39 F5+F4/16@0.58;chordVel=0.39 r/8.",
+          "hi": "r/8 D5/8.@0.39 Bb4/8.@0.46 r/8 Eb5/8.@0.33 G4/8.@0.39",
+          "lo": "G4+Bb3/8.@0.47;chordVel=0.35 r/16 F4+Ab3/8@0.45;chordVel=0.3 D4+F3/16@0.46;chordVel=0.24 Eb4+G3/4@0.49;chordVel=0.31 r/16 F4+Ab3/8@0.42;chordVel=0.28 G4+Bb3/16@0.43;chordVel=0.32 Ab4+C4/16~@0.53;chordVel=0.44 v2: D3/4@0.28 r/4 C3/4@0.27 r/4",
+          "bass": "r/2. Bb2/8@0.46 Eb2/8@0.51",
+          "sh": "silent",
+          "bar": "Gm7 Cm7@3"
+        },
+        {
+          "mar": "Eb5+Eb4/8@0.52;chordVel=0.35 F5+F4/16@0.49;chordVel=0.33 Ab5+Ab4/4~@0.72;chordVel=0.49 Ab5+Ab4/16@0.72;chordVel=0.49 G5+G4/8@0.62;chordVel=0.42 F5+F4/8@0.56;chordVel=0.38 D5+D4/4@0.52;chordVel=0.35",
+          "hi": "r/8 Eb5/8.@0.34 C5/8.@0.48 r/8 D5/8.@0.39 Ab4/8.@0.38",
+          "lo": "Ab4+C4/8.@0.51;chordVel=0.43 r/16 F4+Ab3/8@0.43;chordVel=0.29 Eb4+G3/16@0.43;chordVel=0.27 D4+F3/4@0.55;chordVel=0.29 r/16 D4+F3/8@0.51;chordVel=0.27 F4+Ab3/16@0.43;chordVel=0.29 G4+Bb3/16~@0.52;chordVel=0.39 v2: C3/4@0.27 r/4 Bb2/4@0.31 r/4",
+          "bass": "F2/4.@0.56 C3/8@0.48 Bb1/4~@0.56 Bb1/16@0.56 r/16 D2/8@0.49",
+          "sh": "drums steps=0,0,0,0,0,0,0,0,0.12,0,0.18,0,0.26,0,0.2,0.12",
+          "bar": "Fm7 Bb7@3"
+        },
+        {
+          "mar": "Eb5+Eb4/2@0.6;chordVel=0.41 r/2",
+          "tpt": "r/2 Ab4/2@0.34",
+          "sax": "r/2 D4/2@0.32",
+          "hi": "r/8 Bb4/8.@0.39 Eb5/8.@0.37 r/8 D5/8@0.41 Bb4/16@0.42 D5/8.@0.47",
+          "lo": "G4+Bb3/8.@0.53;chordVel=0.4 r/16 Eb4+G3/8@0.42;chordVel=0.27 F4+Ab3/16@0.44;chordVel=0.29 G4+Bb3/16@0.5;chordVel=0.37 Ab4+C4/8@0.53;chordVel=0.45 F4+Ab3/8@0.49;chordVel=0.33 D4+F3/8@0.5;chordVel=0.27 F4+Ab3/16@0.48;chordVel=0.32 G4+Bb3/16~@0.54;chordVel=0.41 v2: Eb3/4@0.33 r/4 Bb2/4@0.3 r/4",
+          "bass": "Eb2/4.@0.61 Bb2/8@0.5 Bb2/8@0.52 Ab2/8@0.51 F2/8@0.54 D2/8@0.55",
+          "sh": "drums steps=0.16,0,0.2,0,0.32,0,0.2,0,0.16,0,0.2,0,0.32,0,0.22,0.1",
+          "bar": "Eb Bb7@3"
+        }
+      ]
+    },
+    {
+      "id": "refrain",
+      "name": "Refrain",
+      "bars": [
+        {
+          "mar": "Eb5+Eb4/8@0.58;chordVel=0.39 F5+F4/16@0.54;chordVel=0.37 Bb5+Bb4/4~@0.82;chordVel=0.56 Bb5+Bb4/16@0.82;chordVel=0.56 Eb5+Eb4/8@0.57;chordVel=0.39 F5+F4/16@0.53;chordVel=0.36 Ab5+Ab4/4~@0.76;chordVel=0.52 Ab5+Ab4/16@0.76;chordVel=0.52",
+          "hi": "r/8 Eb5/8.@0.37 Bb4/8.@0.49 r/8 Eb5/8.@0.34 Ab4/8.@0.41",
+          "lo": "G4+Bb3/8.@0.55;chordVel=0.41 r/16 Eb4+G3/8@0.46;chordVel=0.29 F4+Ab3/16@0.45;chordVel=0.3 Ab4+C4/4@0.54;chordVel=0.45 r/16 Ab4+C4/8@0.44;chordVel=0.37 F4+Ab3/16@0.44;chordVel=0.29 Eb4+G3/16~@0.49;chordVel=0.31 v2: Eb3/4@0.33 r/4 Eb3/4@0.31 r/4",
+          "bass": "Eb2/4~@0.66 Eb2/16@0.66 r/16 Bb2/8@0.53 Ab2/4~@0.62 Ab2/16@0.62 r/16 Eb2/8@0.53",
+          "sh": "drums steps=0.22,0.07,0.18,0.12,0.38,0.07,0.2,0.1,0.2,0.07,0.18,0.12,0.38,0.09,0.24,0.13",
+          "bar": "Eb Ab@3"
+        },
+        {
+          "mar": "Eb5+Eb4/8@0.56;chordVel=0.38 F5+F4/16@0.52;chordVel=0.35 G5+G4/4.~@0.74;chordVel=0.5 G5+G4/16@0.74;chordVel=0.5 F5+F4/8@0.6;chordVel=0.41 Eb5+Eb4/8@0.56;chordVel=0.38 C5+C4/8@0.52;chordVel=0.35",
+          "hi": "r/8 G4/8.@0.42 Eb5/8.@0.38 r/8 C5/8.@0.41 Eb5/8.@0.36",
+          "lo": "Eb4+G3/8.@0.48;chordVel=0.3 r/16 F4+Ab3/8@0.47;chordVel=0.31 Eb4+G3/16@0.42;chordVel=0.27 G4+Bb3/4@0.51;chordVel=0.38 r/16 Eb4+G3/8@0.45;chordVel=0.28 F4+Ab3/16@0.44;chordVel=0.3 Ab4+C4/16~@0.51;chordVel=0.43 v2: Bb2/4@0.3 r/4 C3/4@0.27 r/4",
+          "bass": "G2/4~@0.61 G2/16@0.61 r/16 Bb2/8@0.52 C3/4@0.61 Bb2/8@0.53 G2/8@0.5",
+          "sh": "drums steps=0.22,0.07,0.18,0.12,0.38,0.07,0.2,0.1,0.2,0.07,0.18,0.12,0.38,0.09,0.24,0.13",
+          "bar": "Eb/G Cm7@3"
+        },
+        {
+          "mar": "C5+C4/4@0.56;chordVel=0.38 D5+D4/8@0.6;chordVel=0.41 F5+F4/2@0.74;chordVel=0.5 r/8",
+          "hi": "r/8 Eb5/8.@0.34 C5/8.@0.47 r/8 D5/8.@0.4 Ab4/8.@0.41",
+          "lo": "Ab4+C4/8.@0.52;chordVel=0.43 r/16 G4+Bb3/8@0.45;chordVel=0.34 F4+Ab3/16@0.42;chordVel=0.28 D4+F3/4@0.55;chordVel=0.29 r/16 D4+F3/8@0.48;chordVel=0.25 Eb4+G3/16@0.44;chordVel=0.27 F4+Ab3/16~@0.52;chordVel=0.35 v2: C3/4@0.28 r/4 Bb2/4@0.3 r/4",
+          "bass": "F2/4~@0.65 F2/16@0.65 r/16 C3/8@0.52 Bb2/4~@0.62 Bb2/16@0.62 r/16 F2/8@0.54",
+          "sh": "drums steps=0.22,0.07,0.18,0.12,0.38,0.07,0.2,0.1,0.2,0.07,0.18,0.12,0.38,0.09,0.24,0.13",
+          "bar": "Fm7 Bb7@3"
+        },
+        {
+          "tpt": "r/8 D5/8@0.52;(1 Eb5/8@0.57 F5/4.@0.7;1) r/4",
+          "sax": "r/8 Bb4/8@0.46;(1 C5/8@0.5 D5/4.@0.6;1) r/4",
+          "hi": "r/2 r/8 Bb4/8.@0.42 D5/8.@0.42",
+          "lo": "F4+Ab3/4~@0.49;chordVel=0.33 F4+Ab3/16@0.49;chordVel=0.33 r/8. r/4 Ab4+C4/8@0.44;chordVel=0.37 F4+Ab3/16@0.46;chordVel=0.31 G4+Bb3/16~@0.53;chordVel=0.4 v2: Bb2/4~@0.32 Bb2/16@0.32 r/8. r/2",
+          "bass": "Bb1/4.@0.64 F2/8@0.51 Bb2/8@0.59 Ab2/8@0.56 F2/8@0.54 D2/8@0.54",
+          "sh": "drums steps=0.22,0.07,0.18,0.12,0.38,0.07,0.2,0.1,0.2,0.07,0.18,0.12,0.38,0.09,0.24,0.13",
+          "bar": "Bb7sus4 Bb7@3"
+        },
+        {
+          "mar": "Eb5+Eb4/8@0.61;chordVel=0.41 F5+F4/16@0.57;chordVel=0.39 Bb5+Bb4/4~@0.84;chordVel=0.57 Bb5+Bb4/16@0.84;chordVel=0.57 Eb5+Eb4/8@0.63;chordVel=0.43 F5+F4/16@0.61;chordVel=0.41 C6+C5/4~@0.94;chordVel=0.64 C6+C5/16@0.94;chordVel=0.64",
+          "hi": "r/8 Eb5/8.@0.36 Bb4/8.@0.47 r/8 Eb5/8.@0.34 Ab4/8.@0.4",
+          "lo": "G4+Bb3/8.@0.54;chordVel=0.4 r/16 F4+Ab3/8@0.47;chordVel=0.31 G4+Bb3/16@0.45;chordVel=0.34 Ab4+C4/4@0.51;chordVel=0.43 r/16 C5+Eb4/8@0.52;chordVel=0.39 Bb4+D4/16@0.44;chordVel=0.37 G4+Bb3/16~@0.51;chordVel=0.38 v2: Eb3/4@0.34 r/4 Eb3/4@0.33 r/4",
+          "bass": "Eb2/4~@0.65 Eb2/16@0.65 r/16 Bb2/8@0.53 Ab2/4@0.61 Eb2/8@0.53 F2/8@0.52",
+          "sh": "drums steps=0.22,0.07,0.18,0.12,0.38,0.07,0.2,0.1,0.2,0.07,0.18,0.12,0.38,0.09,0.24,0.13",
+          "bar": "Eb Ab@3"
+        },
+        {
+          "mar": "Bb5+Bb4/8.@0.82;chordVel=0.56 G5+G4/8.@0.7;chordVel=0.48 F5+F4/4.~@0.66;chordVel=0.45 F5+F4/16@0.66;chordVel=0.45 r/8.",
+          "sax": "r/2 r/8 F4/8@0.42;(1 G4/4@0.5",
+          "hi": "r/4 r/16 D5/8.@0.42 r/4 r/16 C5/8.@0.4",
+          "lo": "G4+Bb3/8.@0.5;chordVel=0.37 r/16 D4+F3/8@0.48;chordVel=0.25 F4+Ab3/16@0.42;chordVel=0.28 G4+Bb3/4@0.54;chordVel=0.4 r/16 Eb4+G3/8@0.45;chordVel=0.28 F4+Ab3/16@0.43;chordVel=0.29 Ab4+C4/16~@0.54;chordVel=0.45 v2: D3/4@0.29 r/4 C3/4@0.26 r/4",
+          "bass": "G2/4~@0.66 G2/16@0.66 r/16 D2/8@0.5 C2/4@0.61 G2/8@0.52 Eb2/8@0.55",
+          "sh": "drums steps=0.22,0.07,0.18,0.12,0.38,0.07,0.2,0.1,0.2,0.07,0.18,0.12,0.38,0.09,0.24,0.13",
+          "bar": "Gm7 Cm7@3"
+        },
+        {
+          "mar": "Eb5+Eb4/8@0.58;chordVel=0.39 F5+F4/16@0.55;chordVel=0.37 Ab5+Ab4/4~@0.79;chordVel=0.54 Ab5+Ab4/16@0.79;chordVel=0.54 G5+G4/8@0.68;chordVel=0.46 F5+F4/8@0.61;chordVel=0.41 D5+D4/4@0.57;chordVel=0.39",
+          "sax": "Ab4/2@0.52 F4/4.@0.44;1) r/8",
+          "hi": "r/16 C5/16@0.36 Eb5/8.@0.35 C5/8.@0.46 r/16 Ab4/16@0.38 D5/8.@0.41 Bb4/8.@0.45",
+          "lo": "Ab4+C4/8.@0.55;chordVel=0.46 r/16 C5+Eb4/8@0.52;chordVel=0.39 Ab4+C4/16@0.47;chordVel=0.4 F4+Ab3/4@0.51;chordVel=0.34 r/16 D4+F3/8@0.51;chordVel=0.27 F4+Ab3/16@0.43;chordVel=0.29 G4+Bb3/16~@0.55;chordVel=0.41 v2: C3/4@0.27 r/4 Bb2/4@0.32 r/4",
+          "bass": "F2/4~@0.62 F2/16@0.62 r/16 Ab2/8@0.53 Bb2/4@0.64 F2/8@0.52 D2/8@0.54",
+          "sh": "drums steps=0.22,0.07,0.18,0.12,0.38,0.07,0.2,0.1,0.2,0.07,0.18,0.12,0.38,0.09,0.24,0.13",
+          "bar": "Fm7 Bb7@3"
+        },
+        {
+          "mar": "Eb5+Eb4/2~@0.66;chordVel=0.45 Eb5+Eb4/16@0.66;chordVel=0.45 r/8. r/4",
+          "tpt": "r/2 r/8 Bb4/8@0.5;(1 C5/8@0.55 D5/8@0.6",
+          "sax": "r/2 r/8 G4/8@0.44;(1 Ab4/8@0.48 Bb4/8@0.52",
+          "hi": "r/4 r/16 Eb5/4~@0.34 Eb5/16@0.34 r/8 r/16 Bb4/8.@0.42",
+          "lo": "G4+Bb3/8.@0.53;chordVel=0.4 r/16 Eb4+G3/8@0.42;chordVel=0.27 F4+Ab3/16@0.45;chordVel=0.3 G4+Bb3/4~@0.53;chordVel=0.4 G4+Bb3/16@0.53;chordVel=0.4 r/4 v2: Eb3/4.@0.35 r/8 r/2",
+          "bass": "Eb2/4.@0.64 r/8 Bb2/4@0.56 Eb2/8@0.53 G2/8@0.54",
+          "sh": "drums steps=0.22,0.07,0.18,0.12,0.38,0.07,0.2,0.1,0.2,0.07,0.18,0.12,0.38,0.09,0.24,0.13",
+          "bar": "Eb"
+        }
+      ]
+    },
+    {
+      "id": "horns",
+      "name": "Horns, a stitch in every rest",
+      "mix": {"tpt": {"gainDb": 0.5}, "sax": {"gainDb": 0.5}},
+      "bars": [
+        {
+          "tpt": "Eb5/4.@0.7 F5/8@0.6 Eb5/4@0.64 C5/4@0.55",
+          "sax": "C5/4.@0.6 D5/8@0.51 C5/4@0.54 Ab4/4@0.48",
+          "hi": "r/8 Eb5/8@0.27 Ab5/16@0.44 C6/4@0.41 C6/8@0.38 Ab5/8.@0.43 Eb5/8@0.25",
+          "lo": "r/8. C4+Ab3/8@0.49;chordVel=0.29 r/16 Eb4+C4/8@0.49;chordVel=0.41 r/8 Eb4+C4/8@0.44;chordVel=0.37 r/16 C4+Ab3/8@0.48;chordVel=0.29 r/16 v2: Ab2/8.@0.44 r/16 r/4 Ab2/8@0.39 r/8 r/4",
+          "bass": "Ab2/8.@0.66 Ab2/8.@0.51 Eb2/8@0.52 Ab2/4@0.58 C3/4@0.53",
+          "sh": "drums steps=0.14,0,0.34,0.08,0.18,0,0.36,0.1,0.14,0,0.34,0.08,0.18,0,0.38,0.14",
+          "bar": "Ab"
+        },
+        {
+          "mar": "r/2 Eb5+Eb4/8@0.55;chordVel=0.37 F5+F4/16@0.51;chordVel=0.35 Bb5+Bb4/4~@0.76;chordVel=0.52 Bb5+Bb4/16@0.76;chordVel=0.52",
+          "tpt": "Bb4/2@0.6;1) r/2",
+          "sax": "G4/2@0.52;1) r/2",
+          "hi": "r/8 Eb5/8@0.26 G5/16@0.34 Bb5/8.@0.4 r/2",
+          "lo": "r/8. Bb3+G3/8@0.41;chordVel=0.26 r/16 Eb4+Bb3/8@0.47;chordVel=0.35 r/2 v2: Bb2/8.@0.32 r/16 r/4 r/2",
+          "bass": "G2/8.@0.63 G2/8.@0.51 Eb2/8@0.5 G2/4@0.56 Bb2/4@0.53",
+          "sh": "drums steps=0.14,0,0.34,0.08,0.18,0,0.36,0.1,0.14,0,0.34,0.08,0.18,0,0.38,0.14",
+          "bar": "Eb/G"
+        },
+        {
+          "tpt": "C5/4.@0.62;(1 D5/8@0.57 Eb5/4@0.64 F5/4@0.7",
+          "sax": "Ab4/4.@0.54;(1 Bb4/8@0.49 C5/4@0.54 D5/4@0.58",
+          "hi": "r/8 F5/8@0.22 Ab5/16@0.42 C6/4@0.39 C6/8@0.38 Ab5/8.@0.43 F5/8@0.22",
+          "lo": "r/8. C4+Ab3/8@0.48;chordVel=0.29 r/16 Eb4+C4/8@0.49;chordVel=0.41 r/8 Eb4+C4/8@0.42;chordVel=0.35 r/16 C4+Ab3/8@0.45;chordVel=0.27 r/16 v2: C3/8.@0.3 r/16 r/4 C3/8@0.27 r/8 r/4",
+          "bass": "F2/8.@0.63 F2/8.@0.51 C3/8@0.52 F2/4@0.61 Ab2/4@0.54",
+          "sh": "drums steps=0.14,0,0.34,0.08,0.18,0,0.36,0.1,0.14,0,0.34,0.08,0.18,0,0.38,0.14",
+          "bar": "Fm7"
+        },
+        {
+          "mar": "r/2 Eb5+Eb4/8@0.54;chordVel=0.37 F5+F4/16@0.5;chordVel=0.34 Ab5+Ab4/4~@0.74;chordVel=0.5 Ab5+Ab4/16@0.74;chordVel=0.5",
+          "tpt": "D5/2@0.62;1) r/2",
+          "sax": "Bb4/2@0.53;1) r/2",
+          "hi": "r/8 F5/8@0.21 Ab5/16@0.43 Bb5/8.@0.41 r/2",
+          "lo": "r/8. D4+Ab3/8@0.47;chordVel=0.28 r/16 F4+D4/8@0.48;chordVel=0.41 r/2 v2: Bb2/8.@0.31 r/16 r/4 r/2",
+          "bass": "Bb2/8.@0.62 Bb2/8.@0.51 F2/8@0.51 Bb1/4@0.59 D2/8@0.54 G2/8@0.52",
+          "sh": "drums steps=0.14,0,0.34,0.08,0.18,0,0.36,0.1,0.14,0,0.34,0.08,0.18,0,0.38,0.14",
+          "bar": "Bb7"
+        },
+        {
+          "tpt": "Eb5/4.@0.7;(1 F5/8@0.65 G5/4@0.75 Ab5/4@0.85",
+          "sax": "C5/4.@0.6;(1 D5/8@0.55 Eb5/4@0.62 C5/4@0.6",
+          "hi": "r/8 Eb5/8@0.28 Ab5/16@0.45 C6/4@0.44 C6/8@0.38 Ab5/8.@0.44 Eb5/8@0.27",
+          "lo": "r/8. C4+Ab3/8@0.5;chordVel=0.3 r/16 Eb4+C4/8@0.51;chordVel=0.43 r/8 Eb4+C4/8@0.46;chordVel=0.39 r/16 C4+Ab3/8@0.49;chordVel=0.29 r/16 v2: Ab2/8.@0.44 r/16 r/4 Ab2/8@0.42 r/8 r/4",
+          "bass": "Ab2/8.@0.67 Ab2/8.@0.53 Eb2/8@0.53 Ab2/4@0.63 Bb2/4@0.58",
+          "sh": "drums steps=0.14,0,0.34,0.08,0.18,0,0.36,0.1,0.14,0,0.34,0.08,0.18,0,0.38,0.14",
+          "bar": "Ab"
+        },
+        {
+          "mar": "r/2 D5+D4/8@0.57;chordVel=0.39 F5+F4/16@0.54;chordVel=0.37 B5+B4/4~@0.82;chordVel=0.56 B5+B4/16@0.82;chordVel=0.56",
+          "tpt": "G5/2@0.76;1) r/2",
+          "sax": "B4/2@0.6;1) r/2",
+          "hi": "r/8 D5/8@0.32 G5/16@0.33 B5/8.@0.43 r/2",
+          "lo": "r/8. B3+F3/8@0.44;chordVel=0.26 r/16 D4+B3/8@0.55;chordVel=0.37 r/2 v2: D3/8.@0.34 r/16 r/4 r/2",
+          "bass": "B2/8.@0.66 B2/8.@0.53 G2/8@0.54 D3/4@0.61 B2/4@0.59",
+          "sh": "drums steps=0.14,0,0.34,0.08,0.18,0,0.36,0.1,0.14,0,0.34,0.08,0.18,0,0.38,0.14",
+          "bar": "G7/B"
+        },
+        {
+          "tpt": "G5/4.@0.76;(1 F5/8@0.65 Eb5/4@0.66 C5/4@0.57",
+          "sax": "Eb5/4.@0.64;(1 D5/8@0.54 C5/4@0.56 A4/4@0.52",
+          "hi": "r/8 Eb5/8@0.25 G5/16@0.34 C6/8.@0.43 r/16 C6/8@0.36 A5/8.@0.4 Eb5/8@0.25",
+          "lo": "r/8. C4+G3/8@0.47;chordVel=0.26 r/16 Eb4+Bb3/8@0.46;chordVel=0.35 r/8 Eb4+C4/8@0.43;chordVel=0.36 r/16 C4+A3/8@0.45;chordVel=0.3 r/16 v2: C3/8.@0.29 r/16 r/4 C3/8@0.26 r/8 r/4",
+          "bass": "C3/8.@0.65 C3/8.@0.51 G2/8@0.51 F2/4@0.61 A2/4@0.54",
+          "sh": "drums steps=0.14,0,0.34,0.08,0.18,0,0.36,0.1,0.14,0,0.34,0.08,0.18,0,0.38,0.14",
+          "bar": "Cm7 F7@3"
+        },
+        {
+          "tpt": "Bb4/4@0.54 C5/8@0.52 Eb5/4@0.6 D5/4~@0.52 D5/16@0.52;1) r/16",
+          "sax": "F4/4.@0.46 Ab4/2~@0.46 Ab4/16@0.46;1) r/16",
+          "hi": "r/8 F5/8@0.21 Ab5/16@0.38 Bb5/8.@0.36 r/2",
+          "lo": "r/8. Eb4+Ab3/8@0.4;chordVel=0.27 r/16 F4+Bb3/8@0.45;chordVel=0.34 r/2 v2: Bb2/8.@0.33 r/16 r/4 r/2",
+          "bass": "Bb2/4.@0.59 F2/8@0.49 Bb1/4@0.55 Bb1/8@0.49 B1/8@0.5",
+          "sh": "drums steps=0.22,0,0.18,0,0.34,0,0,0,0,0,0,0,0,0,0,0",
+          "bar": "Bb7sus4 Bb7@3"
+        }
+      ]
+    },
+    {
+      "id": "shade",
+      "name": "Half speed, C minor and G flat",
+      "mix": {"mar": {"gainDb": -3.5}, "tpt": {"gainDb": -1}, "sax": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "mar": "C5/16@0.26 D5/16@0.28 Eb5/16@0.31 G5/16@0.35 Bb5/16@0.39 C6/8.@0.46 Bb5/16@0.36 G5/16@0.32 Eb5/16@0.3 D5/16@0.28 C5/4@0.32",
+          "sax": "C4/4@0.54;(1 D4/8@0.56 G4/2~@0.72 G4/8@0.72;1)",
+          "lo": "C3+G3+Bb3/2~@0.27;arp=up;chordVel=0.29,0.35 C3+G3+Bb3/8@0.27;chordVel=0.29,0.35 Eb4+Bb3/4.@0.35;chordVel=0.26",
+          "bass": "C2/2~@0.62 C2/8@0.62 G2/4.@0.46",
+          "sh": "silent",
+          "bar": "Cm9"
+        },
+        {
+          "mar": "Bb4/16@0.26 C5/16@0.28 Eb5/16@0.31 G5/16@0.35 Bb5/4@0.43 r/4 G5/16@0.32 Eb5/16@0.3 C5/8@0.3",
+          "sax": "C4/4@0.54;(1 D4/8@0.55 F4/2~@0.67 F4/16@0.67;1) r/16",
+          "lo": "Bb2+G3+C4/2~@0.32;arp=up;chordVel=0.3,0.4 Bb2+G3+C4/8@0.32;chordVel=0.3,0.4 Eb4+C4/4.@0.33;chordVel=0.28",
+          "bass": "Bb1/2~@0.58 Bb1/8@0.58 G2/4.@0.45",
+          "sh": "silent",
+          "bar": "Cm7/Bb"
+        },
+        {
+          "mar": "Ab4/16@0.27 C5/16@0.29 Eb5/16@0.33 G5/16@0.37 Ab5/16@0.41 C6/8.@0.48 G5/16@0.36 Eb5/16@0.33 C5/16@0.31 G4/4~@0.33 G4/16@0.33",
+          "sax": "C4/4@0.56;(1 D4/8@0.57 Eb4/4@0.64 F4/8@0.66 G4/4@0.74",
+          "lo": "Ab2+Eb3+C4+G4/2~@0.37;arp=up;chordVel=0.23,0.37,0.33 Ab2+Eb3+C4+G4/8@0.37;chordVel=0.23,0.37,0.33 G4+C4/4.@0.33;chordVel=0.28",
+          "bass": "Ab1/2~@0.57 Ab1/8@0.57 Eb2/4.@0.44",
+          "sh": "silent",
+          "bar": "Abmaj7"
+        },
+        {
+          "mar": "Ab4/16@0.27 B4/16@0.29 Eb5/16@0.33 F5/16@0.36 Ab5/16@0.4 B5/8.@0.47 r/4 Ab5/16@0.35 F5/16@0.32 Eb5/8@0.32",
+          "sax": "Ab4/4.@0.8 F4/8@0.64 Eb4/2@0.58;1)",
+          "lo": "Ab2+Eb3+B3+F4/2~@0.38;arp=up;chordVel=0.24,0.34,0.34 Ab2+Eb3+B3+F4/8@0.38;chordVel=0.24,0.34,0.34 F4+B3/4.@0.32;chordVel=0.24",
+          "bass": "Ab1/2~@0.57 Ab1/8@0.57 Eb2/4@0.47 F2/8@0.5",
+          "sh": "silent",
+          "bar": "Abm6"
+        },
+        {
+          "mar": "Gb4/16@0.28 Bb4/16@0.3 Db5/16@0.34 F5/16@0.38 Gb5/16@0.41 Bb5/8.@0.48 F5/16@0.36 Db5/16@0.33 Bb4/4@0.33 r/8",
+          "tpt": "Eb4/4@0.54;(1 F4/8@0.57 Bb4/2~@0.72 Bb4/8@0.72;1)",
+          "sax": "Bb3/4.@0.46;(1 Db4/2~@0.54 Db4/8@0.54;1)",
+          "lo": "Gb2+Db3+Bb3+F4/2~@0.44;arp=up;chordVel=0.21,0.33,0.33 Gb2+Db3+Bb3+F4/8@0.44;chordVel=0.21,0.33,0.33 F4+Bb3/4.@0.35;chordVel=0.26",
+          "bass": "Gb2/2~@0.59 Gb2/8@0.59 Db2/4.@0.46",
+          "sh": "silent",
+          "bar": "Gbmaj7"
+        },
+        {
+          "mar": "Ab4/16@0.29 B4/16@0.32 Eb5/16@0.36 Gb5/16@0.4 Ab5/4@0.46 r/4 Eb5/16@0.35 Gb5/16@0.38 Ab5/8@0.43",
+          "tpt": "Eb4/4@0.56;(1 F4/8@0.58 Ab4/2~@0.7 Ab4/8@0.7;1)",
+          "sax": "B3/4.@0.47;(1 Eb4/2~@0.54 Eb4/8@0.54;1)",
+          "hi": "r/4 r/16 Eb5/4~@0.3 Eb5/16@0.3 r/8 r/16 B4/8.@0.31",
+          "lo": "Ab2+Eb3+B3/2~@0.41;arp=up;chordVel=0.26,0.37 Ab2+Eb3+B3/8@0.41;chordVel=0.26,0.37 Gb4+B3/4.@0.37;chordVel=0.28",
+          "bass": "Ab1/2~@0.61 Ab1/8@0.61 Eb2/4@0.49 Bb1/8@0.52",
+          "sh": "silent",
+          "bar": "Abm7"
+        },
+        {
+          "mar": "B4/16@0.34 Eb5/16@0.37 Gb5/16@0.41 Bb5/4@0.5 r/16 B4/16@0.38 Eb5/16@0.41 Gb5/16@0.45 Bb5/4~@0.56 Bb5/16@0.56",
+          "tpt": "Eb4/4@0.6;(1 F4/8@0.62 Gb4/4@0.7 Ab4/8@0.72 Bb4/4@0.8",
+          "sax": "B3/4.@0.5;(1 Eb4/4.@0.57 Gb4/4@0.64",
+          "hi": "r/8 Eb5/8.@0.3 Bb4/8.@0.43 r/8 Eb5/8.@0.31 Gb4/8.@0.34",
+          "lo": "B2+Gb3+Eb4/2@0.48;arp=up;chordVel=0.36,0.36 r/8 Eb4+Bb3/8@0.41;chordVel=0.31 Gb4+Eb4/4@0.43;chordVel=0.32",
+          "bass": "B1/4@0.63 B1/8@0.52 Gb2/4@0.58 B1/4@0.59 B1/8@0.53",
+          "sh": "drums steps=0.16,0,0.2,0,0.32,0,0.2,0,0.16,0,0.2,0,0.32,0,0.22,0.1",
+          "bar": "Cbmaj7"
+        },
+        {
+          "mar": "r/2 D4/16@0.55 Eb4/16@0.6 F4/16@0.66 G4/16@0.72 Ab4/16@0.79 Bb4/16@0.86 C5/16@0.93 D5/16@1",
+          "tpt": "C5/4@0.78 D5/8@0.8 F5/2~@0.94 F5/16@0.94;1) r/16",
+          "sax": "Eb4/4@0.62 F4/8@0.64 Ab4/2~@0.74 Ab4/16@0.74;1) r/16",
+          "hi": "r/8 Ab4/8.@0.4 Eb5/8.@0.37 r/8 Bb4/8.@0.42 D5/8.@0.39",
+          "lo": "F4+Ab3/8.@0.52;chordVel=0.34 r/16 Eb4+G3/8@0.45;chordVel=0.28 D4+F3/16@0.51;chordVel=0.27 F4+Ab3/4@0.56;chordVel=0.38 r/16 Ab4+C4/8@0.55;chordVel=0.47 F4+Ab3/16@0.54;chordVel=0.36 G4+Bb3/16~@0.6;chordVel=0.45 v2: Bb2/4@0.34 r/4 Bb2/4@0.34 r/4",
+          "bass": "Bb1/4@0.63 Bb1/8@0.56 Bb1/8@0.56 Bb1/8@0.6 Bb1/8@0.63 Bb1/8@0.65 D2/8@0.7",
+          "sh": "drums steps=0.1,0,0.14,0.08,0.18,0.1,0.2,0.14,0.26,0.16,0.3,0.2,0.38,0.26,0.44,0.36",
+          "bar": "Bb7sus4 Bb7@3"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Refrain, everybody",
+      "mix": {"tpt": {"gainDb": -1}, "sax": {"gainDb": -1}},
+      "bars": [
+        {
+          "mar": "Eb5+Eb4/8@0.7;chordVel=0.48 F5+F4/16@0.66;chordVel=0.45 Bb5+G5+Bb4/4~@0.92;chordVel=0.63,0.63 Bb5+G5+Bb4/16@0.92;chordVel=0.63,0.63 Eb5+Eb4/8@0.69;chordVel=0.47 F5+F4/16@0.65;chordVel=0.44 Ab5+Eb5+Ab4/4~@0.87;chordVel=0.59,0.59 Ab5+Eb5+Ab4/16@0.87;chordVel=0.59,0.59",
+          "tpt": "r/8. G4/4~@0.6 G4/16@0.6 r/8. Ab4/4~@0.6 Ab4/16@0.6",
+          "sax": "r/8. Eb4/4~@0.54 Eb4/16@0.54 r/8. C4/4~@0.54 C4/16@0.54",
+          "hi": "r/8 Eb5+Bb4/8.@0.36;chordVel=0.36 Bb4+G4/8.@0.51;chordVel=0.41 r/8 Eb5+C5/8.@0.36;chordVel=0.36 Eb5+Ab4/8.@0.36;chordVel=0.36",
+          "lo": "G4+Bb3/8.@0.62;chordVel=0.47 r/16 Eb4+G3/8@0.52;chordVel=0.33 F4+Ab3/16@0.49;chordVel=0.33 Ab4+C4/4@0.59;chordVel=0.49 r/16 Ab4+C4/8@0.54;chordVel=0.45 F4+Ab3/16@0.47;chordVel=0.31 Eb4+G3/16~@0.55;chordVel=0.35 v2: Eb3/4@0.4 r/4 Eb3/4@0.37 r/4",
+          "bass": "Eb2/4~@0.75 Eb2/16@0.75 r/16 Bb2/8@0.61 Ab2/8.@0.71 C3/8.@0.6 Ab2/8@0.59",
+          "sh": "drums steps=0.32,0.1,0.24,0.18,0.5,0.1,0.28,0.16,0.3,0.1,0.24,0.18,0.5,0.12,0.32,0.2",
+          "bar": "Eb Ab@3"
+        },
+        {
+          "mar": "Eb5+Eb4/8@0.68;chordVel=0.46 F5+F4/16@0.64;chordVel=0.44 G5+Eb5+G4/4.~@0.85;chordVel=0.58,0.58 G5+Eb5+G4/16@0.85;chordVel=0.58,0.58 F5+F4/8@0.7;chordVel=0.48 Eb5+Eb4/8@0.66;chordVel=0.45 C5+C4/8@0.62;chordVel=0.42",
+          "tpt": "r/8. Bb4/4.~@0.64;(1 Bb4/16@0.64 C5/4~@0.6 C5/16@0.6;1) r/16",
+          "sax": "r/8. G4/4.~@0.56;(1 G4/16@0.56 Eb4/4~@0.52 Eb4/16@0.52;1) r/16",
+          "hi": "r/8 Bb4+G4/8.@0.41;chordVel=0.33 Eb5+Bb4/8.@0.39;chordVel=0.4 r/16 C5/16@0.38 Eb5/8.@0.36 C5+G4/8.@0.47;chordVel=0.38",
+          "lo": "Eb4+G3/8.@0.55;chordVel=0.35 r/16 F4+Ab3/8@0.51;chordVel=0.34 Eb4+G3/16@0.47;chordVel=0.3 G4+Bb3/4@0.58;chordVel=0.43 r/16 Eb4+G3/8@0.5;chordVel=0.32 F4+Ab3/16@0.51;chordVel=0.34 Ab4+C4/16~@0.58;chordVel=0.49 v2: Bb2/4@0.36 r/4 C3/4@0.31 r/4",
+          "bass": "G2/4~@0.72 G2/16@0.72 r/16 Eb2/8@0.59 C3/8.@0.69 Bb2/8.@0.62 G2/8@0.58",
+          "sh": "drums steps=0.32,0.1,0.24,0.18,0.5,0.1,0.28,0.16,0.3,0.1,0.24,0.18,0.5,0.12,0.32,0.2",
+          "bar": "Eb/G Cm7@3"
+        },
+        {
+          "mar": "C5+Ab4/4@0.68;chordVel=0.46 D5+Ab4/8@0.72;chordVel=0.49 F5+D5+Ab4/2@0.86;chordVel=0.58,0.58 r/8",
+          "sax": "r/2 F4/4.@0.52;1);(1 r/8",
+          "hi": "r/16 C5/16@0.43 Eb5/8.@0.38 C5/8.@0.5 r/16 Ab4/16@0.41 D5/8.@0.45 Bb4/8.@0.46",
+          "lo": "Ab4+C4/8.@0.59;chordVel=0.5 r/16 F4+Ab3/8@0.53;chordVel=0.36 Eb4+G3/16@0.51;chordVel=0.32 D4+F3/4@0.65;chordVel=0.34 r/16 D4+F3/8@0.56;chordVel=0.3 Eb4+G3/16@0.5;chordVel=0.31 F4+Ab3/16~@0.59;chordVel=0.4 v2: C3/4@0.31 r/4 Bb2/4@0.35 r/4",
+          "bass": "F2/4~@0.72 F2/16@0.72 r/16 C3/8@0.59 Bb2/8.@0.71 F2/8.@0.61 Ab2/8@0.6",
+          "sh": "drums steps=0.32,0.1,0.24,0.18,0.5,0.1,0.28,0.16,0.3,0.1,0.24,0.18,0.5,0.12,0.32,0.2",
+          "bar": "Fm7 Bb7@3"
+        },
+        {
+          "tpt": "r/8 D5/8@0.64;(1 Eb5/8@0.7 F5/4@0.8 G5/8@0.8 Ab5/4@0.9;1)",
+          "sax": "r/8 Bb4/8@0.56;(1 C5/8@0.6 D5/4@0.68 Eb5/8@0.68 D5/4@0.7;1)",
+          "hi": "r/2 r/8 Bb4/8.@0.44 D5/8.@0.44",
+          "lo": "F4+Ab3/4~@0.56;chordVel=0.37 F4+Ab3/16@0.56;chordVel=0.37 r/8. r/4 Ab4+C4/8@0.53;chordVel=0.44 F4+Ab3/16@0.49;chordVel=0.33 G4+Bb3/16~@0.63;chordVel=0.47 v2: Bb2/4~@0.34 Bb2/16@0.34 r/8. r/2",
+          "bass": "Bb2/4~@0.72 Bb2/16@0.72 r/16 F2/8@0.58 D2/4@0.7 F2/8@0.61 D2/8@0.61",
+          "sh": "drums steps=0.32,0.1,0.24,0.18,0.5,0.1,0.28,0.2,0.36,0.24,0.38,0.24,0.5,0.3,0.42,0.34",
+          "bar": "Bb7sus4 Bb7/D@3"
+        },
+        {
+          "mar": "Eb5+Eb4/8@0.71;chordVel=0.48 F5+F4/16@0.68;chordVel=0.46 Bb5+G5+Bb4/4~@0.93;chordVel=0.63,0.63 Bb5+G5+Bb4/16@0.93;chordVel=0.63,0.63 Eb5+Eb4/8@0.73;chordVel=0.5 F5+F4/16@0.71;chordVel=0.48 C6+Ab5+C5/4~@0.98;chordVel=0.67,0.67 C6+Ab5+C5/16@0.98;chordVel=0.67,0.67",
+          "tpt": "r/8. G4/4~@0.6 G4/16@0.6 r/8. C5/4~@0.66 C5/16@0.66",
+          "sax": "r/8. Eb4/4~@0.54 Eb4/16@0.54 r/8. Ab4/4~@0.58 Ab4/16@0.58",
+          "hi": "r/8 Eb5+Bb4/8.@0.39;chordVel=0.39 Bb4+G4/8.@0.5;chordVel=0.4 r/8 Eb5+C5/8.@0.38;chordVel=0.38 Eb5+Ab4/8.@0.39;chordVel=0.39",
+          "lo": "G4+Bb3/8.@0.62;chordVel=0.46 r/16 F4+Ab3/8@0.51;chordVel=0.34 G4+Bb3/16@0.52;chordVel=0.39 Ab4+C4/4@0.61;chordVel=0.51 r/16 C5+Eb4/8@0.55;chordVel=0.41 Ab4+C4/16@0.5;chordVel=0.42 G4+B3/16~@0.56;chordVel=0.42 v2: Eb3/4@0.39 r/4 Eb3/4@0.35 r/4",
+          "bass": "Eb2/4~@0.75 Eb2/16@0.75 r/16 G2/8@0.62 Ab2/8.@0.7 Eb2/8.@0.6 Bb2/8@0.61",
+          "sh": "drums steps=0.32,0.1,0.24,0.18,0.5,0.1,0.28,0.16,0.3,0.1,0.24,0.18,0.5,0.12,0.32,0.2",
+          "bar": "Eb Ab@3"
+        },
+        {
+          "mar": "B5+G5+B4/8.@0.95;chordVel=0.65,0.65 G5+D5+G4/8.@0.8;chordVel=0.54,0.54 F5+F4/8@0.7;chordVel=0.48 Eb5+C5+Eb4/4.~@0.76;chordVel=0.52,0.52 Eb5+C5+Eb4/16@0.76;chordVel=0.52,0.52 r/16",
+          "tpt": "D5/2@0.66;(1 C5/4.~@0.58 C5/16@0.58;1) r/16",
+          "sax": "F4/2@0.58;(1 Eb4/4.~@0.52 Eb4/16@0.52;1) r/16",
+          "hi": "r/8 B4+G4/8.@0.44;chordVel=0.35 D5+B4/8.@0.47;chordVel=0.41 r/16 C5/16@0.41 Eb5/8.@0.38 C5+G4/8.@0.47;chordVel=0.38",
+          "lo": "G4+B3/8.@0.57;chordVel=0.43 r/16 F4+B3/8@0.5;chordVel=0.38 D4+B3/16@0.56;chordVel=0.37 Eb4+G3/4@0.57;chordVel=0.36 r/16 F4+Ab3/8@0.5;chordVel=0.33 G4+Bb3/16@0.51;chordVel=0.38 Ab4+C4/16~@0.59;chordVel=0.5 v2: D3/4@0.35 r/4 C3/4@0.3 r/4",
+          "bass": "B2/4~@0.75 B2/16@0.75 r/16 G2/8@0.61 C3/8.@0.7 Bb2/8.@0.63 Eb2/8@0.6",
+          "sh": "drums steps=0.32,0.1,0.24,0.18,0.5,0.1,0.28,0.16,0.3,0.1,0.24,0.18,0.5,0.12,0.32,0.2",
+          "bar": "G7/B Cm7@3"
+        },
+        {
+          "mar": "Eb5+Eb4/8@0.69;chordVel=0.47 F5+F4/16@0.66;chordVel=0.45 Ab5+F5+Ab4/4~@0.89;chordVel=0.61,0.61 Ab5+F5+Ab4/16@0.89;chordVel=0.61,0.61 G5+G4/8@0.78;chordVel=0.53 F5+F4/8@0.71;chordVel=0.48 D5+Ab4/4@0.67;chordVel=0.46",
+          "tpt": "r/8. C5/4~@0.62;(1 C5/16@0.62 Bb4/4@0.56 Ab4/4@0.52",
+          "sax": "r/8. Ab4/4~@0.55;(1 Ab4/16@0.55 F4/2@0.5",
+          "hi": "r/16 C5/16@0.41 Eb5/8.@0.38 C5/8.@0.51 r/16 Ab4/16@0.42 D5/8.@0.45 Bb4/8.@0.47",
+          "lo": "Ab4+C4/8.@0.59;chordVel=0.5 r/16 C5+Eb4/8@0.57;chordVel=0.43 Ab4+C4/16@0.51;chordVel=0.43 F4+Ab3/4@0.58;chordVel=0.39 r/16 D4+F3/8@0.57;chordVel=0.3 F4+Ab3/16@0.51;chordVel=0.34 G4+Bb3/16~@0.59;chordVel=0.44 v2: C3/4@0.32 r/4 Bb2/4@0.35 r/4",
+          "bass": "F2/4~@0.74 F2/16@0.74 r/16 Ab2/8@0.62 Bb2/8.@0.69 F2/8.@0.61 B1/8@0.63",
+          "sh": "drums steps=0.32,0.1,0.24,0.18,0.5,0.1,0.28,0.16,0.3,0.1,0.24,0.18,0.5,0.12,0.32,0.2",
+          "bar": "Fm7 Bb7@3"
+        },
+        {
+          "mar": "Eb5+G4/2@0.74;chordVel=0.5 r/2",
+          "tpt": "G4/4.~@0.5 G4/16@0.5;1) r/16 Bb4/8@0.58;(1 C5/8@0.64 Db5/4@0.74",
+          "sax": "Eb4/4.~@0.46 Eb4/16@0.46;1) r/16 G4/8@0.5;(1 Ab4/8@0.55 Bb4/4@0.62",
+          "hi": "r/4 r/16 Eb5/8.@0.4 r/4 r/16 Bb4/8.@0.41",
+          "lo": "G4+Bb3/8.@0.56;chordVel=0.42 r/16 Eb4+G3/8@0.48;chordVel=0.3 F4+Ab3/16@0.49;chordVel=0.33 G4+Bb3/8.@0.57;chordVel=0.43 r/8 r/8. Ab4+C4/16~@0.6;chordVel=0.5 v2: C3/4@0.31 r/4 Bb2/4@0.33 r/4",
+          "bass": "C2/4~@0.75 C2/16@0.75 r/16 G2/8@0.59 Bb2/4@0.66 Db3/8@0.6 Bb2/8@0.64",
+          "sh": "drums steps=0.32,0.1,0.24,0.18,0.5,0.1,0.28,0.2,0.36,0.24,0.38,0.24,0.5,0.3,0.42,0.34",
+          "bar": "Cm7 Eb7/Bb@3"
+        },
+        {
+          "mar": "Eb5+Eb4/8@0.72;chordVel=0.49 F5+F4/16@0.7;chordVel=0.48 C6+Ab5+C5/4~@0.95;chordVel=0.65,0.65 C6+Ab5+C5/16@0.95;chordVel=0.65,0.65 Eb5+Eb4/8@0.75;chordVel=0.51 F5+F4/16@0.74;chordVel=0.5 Eb6+C6+Eb5/4~@1;chordVel=0.68,0.68 Eb6+C6+Eb5/16@1;chordVel=0.68,0.68",
+          "tpt": "C5/2@0.66;1) r/8. F5/4~@0.76;(1 F5/16@0.76",
+          "sax": "Ab4/2@0.58;1) r/8. A4/4~@0.64;(1 A4/16@0.64",
+          "hi": "r/8 Eb5+C5/8.@0.4;chordVel=0.41 C5+Ab4/8.@0.53;chordVel=0.42 r/8 Eb5+C5/8.@0.37;chordVel=0.38 Eb5+A4/8.@0.38;chordVel=0.38",
+          "lo": "Ab4+C4/8.@0.59;chordVel=0.49 r/16 C5+Eb4/8@0.57;chordVel=0.43 Ab4+C4/16@0.54;chordVel=0.45 F4+A3/4@0.62;chordVel=0.46 r/16 Eb4+C4/8@0.53;chordVel=0.44 F4+A3/16@0.49;chordVel=0.37 G4+Bb3/16~@0.59;chordVel=0.45 v2: Eb3/4@0.37 r/4 C3/4@0.32 r/4",
+          "bass": "Ab2/4~@0.75 Ab2/16@0.75 r/16 Eb2/8@0.61 A2/4~@0.73 A2/16@0.73 r/16 F2/8@0.61",
+          "sh": "drums steps=0.32,0.1,0.24,0.18,0.5,0.1,0.28,0.16,0.3,0.1,0.24,0.18,0.5,0.12,0.32,0.2",
+          "bar": "Ab F7/A@3"
+        },
+        {
+          "mar": "D6+Bb5+D5/8.@0.94;chordVel=0.64,0.64 Bb5+G5+Bb4/8.@0.84;chordVel=0.57,0.57 G5+Eb5+G4/4.~@0.8;chordVel=0.54,0.54 G5+Eb5+G4/16@0.8;chordVel=0.54,0.54 r/8.",
+          "tpt": "Bb4/2@0.64 C5/4.~@0.58 C5/16@0.58;1) r/16",
+          "sax": "G4/2@0.56 Eb4/4.~@0.51 Eb4/16@0.51;1) r/16",
+          "hi": "r/8 Bb4+G4/8.@0.46;chordVel=0.37 Eb5+Bb4/8.@0.43;chordVel=0.43 r/16 C5/16@0.4 Eb5/8.@0.35 C5+G4/8.@0.46;chordVel=0.37",
+          "lo": "G4+Bb3/8.@0.59;chordVel=0.45 r/16 F4+Ab3/8@0.5;chordVel=0.34 Eb4+G3/16@0.51;chordVel=0.32 G4+Bb3/4@0.57;chordVel=0.43 r/16 Eb4+G3/8@0.5;chordVel=0.31 F4+Ab3/16@0.51;chordVel=0.34 Ab4+C4/16~@0.57;chordVel=0.48 v2: Bb2/4@0.34 r/4 C3/4@0.3 r/4",
+          "bass": "Bb2/4~@0.74 Bb2/16@0.74 r/16 G2/8@0.59 C3/4@0.68 Bb2/8@0.62 G2/8@0.6",
+          "sh": "drums steps=0.32,0.1,0.24,0.18,0.5,0.1,0.28,0.16,0.3,0.1,0.24,0.18,0.5,0.12,0.32,0.2",
+          "bar": "Eb/Bb Cm7@3"
+        },
+        {
+          "mar": "Eb5+Eb4/8@0.67;chordVel=0.46 F5+F4/16@0.64;chordVel=0.44 Ab5+F5+Ab4/4~@0.86;chordVel=0.58,0.58 Ab5+F5+Ab4/16@0.86;chordVel=0.58,0.58 G5+G4/8@0.75;chordVel=0.51 F5+F4/8@0.69;chordVel=0.47 D5+Ab4/4@0.65;chordVel=0.44",
+          "tpt": "r/8. C5/4~@0.6;(1 C5/16@0.6 Bb4/4@0.54 Ab4/4@0.5",
+          "sax": "r/8. Ab4/4~@0.53;(1 Ab4/16@0.53 F4/2@0.48",
+          "hi": "r/8 Eb5/8.@0.38 C5/8.@0.49 r/8 D5/8.@0.43 Ab4/8.@0.41",
+          "lo": "Ab4+C4/8.@0.55;chordVel=0.46 r/16 F4+Ab3/8@0.49;chordVel=0.33 Eb4+G3/16@0.5;chordVel=0.32 D4+F3/4@0.6;chordVel=0.32 r/16 D4+F3/8@0.53;chordVel=0.28 F4+Ab3/16@0.51;chordVel=0.34 G4+Bb3/16~@0.57;chordVel=0.43 v2: C3/4@0.3 r/4 Bb2/4@0.34 r/4",
+          "bass": "F2/4~@0.74 F2/16@0.74 r/16 C3/8@0.62 Bb2/8.@0.69 F2/8.@0.62 D2/8@0.61",
+          "sh": "drums steps=0.32,0.1,0.24,0.18,0.5,0.1,0.28,0.16,0.3,0.1,0.24,0.18,0.5,0.12,0.32,0.2",
+          "bar": "Fm7 Bb7@3"
+        },
+        {
+          "mar": "Eb5+Bb4+Eb4/2.@0.74;chordVel=0.5,0.5 r/4",
+          "tpt": "G4/2~@0.5 G4/16@0.5;1) r/8. r/4",
+          "sax": "Eb4/2~@0.46 Eb4/16@0.46;1) r/8. r/4",
+          "hi": "r/8 Eb5/8.@0.34 Bb4/8.@0.47 r/8 Eb5/8.@0.33 G4/8.@0.41",
+          "lo": "G4+Bb3/8.@0.56;chordVel=0.42 r/16 Eb4+G3/8@0.44;chordVel=0.28 F4+Ab3/16@0.45;chordVel=0.3 G4+Bb3/4@0.55;chordVel=0.41 r/16 Eb4+G3/8@0.47;chordVel=0.3 F4+Ab3/16@0.47;chordVel=0.31 G4+Bb3/16~@0.53;chordVel=0.4 v2: Eb3/4@0.34 r/4 Eb3/4@0.33 r/4",
+          "bass": "Eb2/4.@0.71 Bb2/8@0.58 Eb3/4@0.6 Bb2/8@0.55 F2/8@0.53",
+          "sh": "drums steps=0.22,0.07,0.18,0.12,0.38,0.07,0.2,0.1,0.2,0.07,0.18,0.12,0.38,0.09,0.24,0.13",
+          "bar": "Eb"
+        }
+      ]
+    },
+    {
+      "id": "wind",
+      "name": "The thread is wound up",
+      "bars": [
+        {
+          "tpt": "Eb4/4@0.54;(1 F4/8@0.56 Bb4/2~@0.68 Bb4/8@0.68;1)",
+          "sax": "Bb3/4.@0.46;(1 G4/2~@0.54 G4/8@0.54;1)",
+          "hi": "r/8 Eb5/8.@0.34 Bb4/8.@0.46 r/8 Eb5/8.@0.31 G4/8.@0.35",
+          "lo": "G4+Bb3/8.@0.54;chordVel=0.4 r/16 Eb4+G3/8@0.44;chordVel=0.28 F4+Ab3/16@0.42;chordVel=0.28 G4+Bb3/4@0.5;chordVel=0.37 r/16 Eb4+G3/8@0.44;chordVel=0.28 F4+Ab3/16@0.43;chordVel=0.29 Ab4+C4/16~@0.51;chordVel=0.43 v2: Eb3/4@0.33 r/4 Bb2/4@0.3 r/4",
+          "bass": "Eb2/4.@0.62 Bb2/8@0.48 Eb2/4@0.55 Bb1/4@0.48",
+          "sh": "drums steps=0.22,0.07,0.18,0.12,0.38,0.07,0.2,0.1,0.2,0.07,0.18,0.12,0.38,0.09,0.24,0.13",
+          "bar": "Eb"
+        },
+        {
+          "tpt": "Eb4/4@0.52;(1 F4/8@0.54 Ab4/2~@0.64 Ab4/8@0.64;1)",
+          "sax": "C4/4.@0.45;(1 Eb4/2~@0.51 Eb4/8@0.51;1)",
+          "hi": "r/8 Ab4/8.@0.34 Eb5/8.@0.34 r/8 C5/8.@0.37 Eb5/8.@0.33",
+          "lo": "Ab4+C4/8.@0.51;chordVel=0.43 r/16 F4+Ab3/8@0.45;chordVel=0.3 G4+Bb3/16@0.43;chordVel=0.32 Ab4+C4/4@0.47;chordVel=0.4 r/16 Ab4+C4/8@0.43;chordVel=0.36 F4+Ab3/16@0.41;chordVel=0.28 Eb4+G3/16~@0.46;chordVel=0.29 v2: Eb3/4@0.31 r/4 Ab2/4@0.35 r/4",
+          "bass": "Ab2/4.@0.59 Eb2/8@0.48 Ab2/4@0.55 Bb2/4@0.51",
+          "sh": "drums steps=0.16,0,0.2,0,0.32,0,0.2,0,0.16,0,0.2,0,0.32,0,0.22,0.1",
+          "bar": "Ab"
+        },
+        {
+          "tpt": "Eb4/4@0.5;(1 F4/8@0.51 G4/2~@0.6 G4/8@0.6",
+          "sax": "C4/4.@0.43;(1 Eb4/2~@0.48 Eb4/8@0.48",
+          "hi": "r/4 r/16 Eb5/4~@0.32 Eb5/16@0.32 r/8 r/16 C5/8.@0.35",
+          "lo": "Eb4+G3/8.@0.49;chordVel=0.31 r/16 F4+Ab3/8@0.42;chordVel=0.28 Eb4+G3/16@0.4;chordVel=0.25 G4+Bb3/4@0.45;chordVel=0.34 r/16 Eb4+G3/8@0.4;chordVel=0.25 D4+F3/16@0.46;chordVel=0.24 F4+Ab3/16~@0.46;chordVel=0.31 v2: C3/4@0.26 r/4 r/2",
+          "bass": "C3/4.@0.57 G2/8@0.46 C2/4.~@0.51 C2/16@0.51 r/16",
+          "sh": "drums steps=0.16,0,0.2,0,0.32,0,0.2,0,0.16,0,0.2,0,0.32,0,0.22,0.1",
+          "bar": "Cm7"
+        },
+        {
+          "tpt": "F4/2.~@0.5 F4/16@0.5;1) r/8.",
+          "sax": "C4/2.~@0.4 C4/16@0.4;1) r/8.",
+          "lo": "F4+Ab3/2.@0.46;chordVel=0.31 r/4 v2: Bb2/2.@0.29 r/4",
+          "bass": "Bb1/2.@0.52 r/4",
+          "sh": "silent",
+          "bar": "Bb7sus4"
+        },
+        {
+          "mar": "Eb4/8@0.54 F4/16@0.5 Bb4/4~@0.78 Bb4/16@0.78 Eb4/8@0.52 F4/16@0.48 Ab4/4~@0.72 Ab4/16@0.72",
+          "sh": "silent",
+          "bar": "Eb Ab@3"
+        },
+        {
+          "mar": "Eb4/8@0.56 F4/16@0.56 G5+Eb5+Bb4+G4/2.~@0.82;chordVel=0.56,0.56,0.56 G5+Eb5+Bb4+G4/16@0.82;chordVel=0.56,0.56,0.56",
+          "tpt": "r/8. Bb4/2~@0.56 Bb4/8.@0.56 r/8",
+          "sax": "r/8. G4/2~@0.5 G4/8.@0.5 r/8",
+          "hi": "r/8. Eb5+Bb4+G4/2.~@0.39;chordVel=0.39,0.39 Eb5+Bb4+G4/16@0.39;chordVel=0.39,0.39",
+          "lo": "r/8. Eb3+Bb3+Eb4+G4/2.~@0.42;arp=up;chordVel=0.45,0.45,0.45 Eb3+Bb3+Eb4+G4/16@0.42;chordVel=0.45,0.45,0.45",
+          "bass": "r/8. Eb2/2.~@0.7 Eb2/16@0.7",
+          "sh": "drums steps=0,0,0,0.5,0,0,0,0,0,0,0,0,0,0,0,0",
+          "bar": "Eb"
+        }
+      ]
+    }
+  ]
+}

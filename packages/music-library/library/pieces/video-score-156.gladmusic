@@ -1,0 +1,154 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Day’s Last Trip",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 124, "key": "D minor", "timeSig": [4, 4]},
+  "seed": 122156,
+  "form": ["film"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody (filtered square pulse)", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"width": 0.5, "cutoff": 1500, "attack": 0.006, "release": 0.1, "vibratoDepth": 9, "vibratoRate": 5.2}}, "mix": {"gainDb": -2.874, "pan": -0.05, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "box", "name": "Music-box echoes", "kind": "notes", "instrument": {"preset": "musicBox", "params": {"brightness": 0.26, "decay": 1.7, "release": 0.5, "noise": 0.015}}, "mix": {"gainDb": 1.626, "pan": 0.38, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "low", "name": "Second pulse, dark", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"width": 0.5, "cutoff": 850, "attack": 0.008, "release": 0.09, "vibratoDepth": 5, "vibratoRate": 4.8}}, "mix": {"gainDb": -6.874, "pan": -0.34, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "sub", "name": "Rounded sub", "kind": "notes", "instrument": {"preset": "sub808", "params": {"glide": 1, "glideTime": 0.03, "decay": 5, "drive": 0.8, "attack": 0.03, "release": 0.08}}, "mix": {"gainDb": -2.874, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "kick", "name": "Soft chip kick", "kind": "notes", "instrument": {"preset": "kick", "params": {"pitch": 50, "sweep": 130, "sweepDecay": 40, "decay": 13}}, "mix": {"gainDb": -7.374, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}},
+    {"id": "snare", "name": "Noise-channel snare", "kind": "notes", "instrument": {"preset": "snare", "params": {"tone": 188, "noise": 0.72, "body": 0.32, "noiseDecay": 21, "toneDecay": 29}}, "mix": {"gainDb": -9.374, "pan": 0.08, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "hat", "name": "Ticking hat", "kind": "notes", "instrument": {"preset": "hat", "params": {"decay": 90, "level": 0.22}}, "mix": {"gainDb": -5.874, "pan": 0.24, "reverbSend": 0.08, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 0.64, "preDelayMs": 14, "damping": 0.62, "wet": 0.12},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": false
+  },
+  "sections": [
+    {
+      "id": "film",
+      "name": "The last trip",
+      "bars": [
+        {
+          "lead": "F5/8.@0.415 D5/4~@0.341 D5/16@0.341 r/8 D5/8@0.278",
+          "box": "r/4 F6/8.@0.343 D6/4~@0.275 D6/16@0.275",
+          "sub": "r/2 D2/4~@0.348",
+          "bar": "timeSig=6/8 Dm"
+        },
+        {
+          "lead": "E5/8@0.319 F5/8@0.351 E5/4.@0.449 C5/8@0.327 A4/8~@0.286",
+          "box": "r/2 E6/4.@0.319",
+          "low": "r/2. E4/8~@0.209",
+          "sub": "D2/16@0.348 r/16 D2/8@0.253 C2/4.@0.375 r/8 A1/8~@0.31",
+          "kick": "r/4 C2/8@0.273 r/2",
+          "hat": "r/2 C2/8@0.206 r/4",
+          "bar": "timeSig=7/8 Dm Am7/C@3"
+        },
+        {
+          "lead": "A4/8@0.286 r/4 F5/8.@0.804 D5/16~@0.597",
+          "box": "C6/8@0.251 A5/4@0.24 r/4",
+          "low": "E4/16@0.209 G4/8.@0.222;staccato r/8 Bb3/8.@0.524;staccato F4/16~@0.398",
+          "sub": "A1/8@0.31 r/4 Bb1/4~@0.817",
+          "kick": "r/4. C2/8@0.817 r/8",
+          "hat": "r/8 C2/8@0.228 C2/8@0.162 r/8 C2/8@0.269",
+          "bar": "timeSig=5/8 Am7/C Bbmaj7@4"
+        },
+        {
+          "lead": "D5/4@0.597 r/16 C5/16@0.385 D5/8@0.477;staccato E5/8@0.486;staccato F5/8@0.521;staccato G5/4~@0.855",
+          "box": "F6/8.@0.526 D6/8.@0.432 A5/4.@0.356 r/4",
+          "low": "F4/8@0.398 A4/8@0.428;staccato D4/8.@0.407;staccato A4/8.@0.358;staccato r/8 C4/8.@0.551;staccato G4/16~@0.415",
+          "sub": "Bb1/8@0.817 F2/8@0.502 Bb1/4@0.596 r/8 B1/8@0.395 C2/4~@0.855",
+          "kick": "r/8 C2/8@0.433 r/8 C2/8@0.399 r/4 C2/8@0.855 r/8",
+          "snare": "r/4 C2/8@0.647 r/2 r/8",
+          "hat": "C2/8@0.42 C2/8@0.251 r/4 C2/8@0.434 C2/8@0.283 r/8 C2/8@0.262",
+          "bar": "timeSig=8/8 Bbmaj7 C@7"
+        },
+        {
+          "lead": "G5/16@0.855 F5/16@0.54 E5/8@0.599 C5/4@0.528 r/4 A5/8.@0.874 F5/16~@0.681",
+          "box": "G6/8.@0.55 E6/4~@0.455 E6/16@0.455 C6/16@0.294 E6/16@0.35 G6/8@0.381 r/4",
+          "low": "G4/8@0.415 E4/8@0.456;staccato D4/8.@0.408;staccato G4/8.@0.376;staccato r/8 A3/8.@0.569;staccato C4/16~@0.432",
+          "sub": "C2/8@0.855 G2/8@0.512 C2/4@0.614 r/8 E2/8@0.422 F2/4~@0.874",
+          "kick": "r/8 C2/8@0.45 r/8 C2/8@0.46 r/4 C2/8@0.883 r/8",
+          "snare": "r/4 C2/8@0.696 r/16 C2/8@0.263 r/4..",
+          "hat": "C2/8@0.461 C2/16@0.273 C2/8@0.219 r/8. C2/8@0.441 C2/8@0.313 r/8 C2/8@0.284",
+          "bar": "C F@7"
+        },
+        {
+          "lead": "F5/4@0.681 r/16 C5/16@0.426 F5/8@0.52;staccato G5/8@0.512;staccato A5/8@0.527;staccato",
+          "box": "A6/8.@0.586 F6/2~@0.476 F6/16@0.476",
+          "low": "C4/8@0.432 F4/8@0.473;staccato A4/8.@0.452;staccato F4/8.@0.397;staccato r/8",
+          "sub": "F2/8@0.874 C2/8@0.532 F2/4@0.594 r/8 E2/8@0.318",
+          "kick": "r/8 C2/8@0.486 r/8 C2/16@0.447 C2/8@0.359 r/8.",
+          "snare": "r/4 C2/8@0.725 r/4.",
+          "hat": "C2/8@0.492 C2/8@0.265 r/8 C2/8@0.305 C2/8@0.465 C2/8@0.273",
+          "bar": "timeSig=6/8 F"
+        },
+        {
+          "lead": "Bb5/4.@0.855 G5/8@0.528 D5/4.@0.427 r/8",
+          "box": "r/8. D6/8.@0.48 G6/8.@0.532 F6/8.@0.467 D6/4@0.398",
+          "low": "G3+Bb3+D4/2..@0.318 r/8",
+          "sub": "Eb2/2..@0.855 r/8",
+          "kick": "C2/8@0.864 r/2..",
+          "snare": "C2/8@0.445 r/2..",
+          "hat": "r/4 C2/8@0.348 r/4. C2/8@0.329 r/8",
+          "bar": "timeSig=8/8 Ebmaj7"
+        },
+        {
+          "lead": "r/4 E5/8.@0.427 C#5/4~@0.358 C#5/16@0.358 r/4",
+          "box": "E6/8.@0.555 C#6/4~@0.457 C#6/16@0.457 r/2",
+          "low": "G3+C#4/2~@0.202 G3+C#4/8.@0.202 r/4 r/16",
+          "sub": "C#2/2~@0.494 C#2/8.@0.494 r/4 r/16",
+          "hat": "r/4 C2/8@0.258 r/4. C2/8@0.341 C2/8@0.249",
+          "bar": "A7/C#"
+        },
+        {
+          "lead": "F5/8.@0.98 D5/4~@0.777 D5/16@0.777 r/8 D5/8@0.664;staccato F5/8@0.746;staccato A5/8@0.831;staccato",
+          "box": "r/4 F6/8.@0.719 D6/4~@0.558 D6/16@0.558 r/4",
+          "low": "A4/8.@0.706 F4/4~@0.578 F4/16@0.578 r/8 F4/8@0.496;staccato A4/8@0.543;staccato D5/8@0.556;staccato",
+          "sub": "D2/4.@0.98 A2/8@0.594 D3/8@0.682 A2/8@0.579 F2/8@0.594 C2/8@0.616",
+          "kick": "C2/8@0.98 r/4 C2/8@0.575 r/8 C2/8@0.6 r/4",
+          "snare": "C2/8@0.461 r/4. C2/8@0.863 r/4.",
+          "hat": "r/8 C2/8@0.396 C2/8@0.598 C2/8@0.36 r/8 C2/8@0.402 C2/16@0.609 C2/16@0.298 C2/8@0.429",
+          "bar": "Dm"
+        },
+        {
+          "lead": "D6/4~@1",
+          "low": "F5/4~@0.634",
+          "sub": "Bb1/4~@0.96",
+          "kick": "C2/8@0.98 r/16 C2/16@0.485",
+          "hat": "r/8 C2/8@0.404",
+          "bar": "timeSig=2/8 Bbmaj7"
+        },
+        {
+          "lead": "D6/8@1 C6/16@0.716 Bb5/16@0.712 A5/4~@0.764 A5/16@0.764 r/8. Bb5/8~@0.752",
+          "box": "r/4 F6/4@0.509 A6/8.@0.651 F6/16@0.529 r/8",
+          "low": "F5/8@0.634 E5/16@0.462 D5/16@0.454 C5/4~@0.494 C5/16@0.494 r/8. D5/8~@0.482",
+          "sub": "Bb1/8@0.96 D2/8@0.613 F2/8@0.692 D2/8@0.61 Bb1/8@0.608 A1/8@0.608 G1/8~@0.792",
+          "kick": "r/8 C2/8@0.607 r/8 C2/8@0.589 r/4 C2/8@0.766",
+          "snare": "r/4 C2/8@0.857 r/4 C2/16@0.333 C2/8@0.406 r/16",
+          "hat": "C2/8@0.615 C2/16@0.373 C2/8@0.285 r/16 C2/8@0.414 C2/8@0.59 r/4",
+          "bar": "timeSig=7/8 Bbmaj7 Gm7@7"
+        },
+        {
+          "lead": "Bb5/4@0.752 A5/8@0.571 G5/8@0.562 E5/8@0.516 C#5/8@0.473 r/8",
+          "box": "r/16 D6/8.@0.462 G6/2~@0.516 G6/8@0.516",
+          "low": "D5/4@0.482 C5/8@0.375 C#4+G4/4.@0.38 r/8",
+          "sub": "G1/4@0.792 D2/8@0.543 A1/4.@0.673 r/8",
+          "kick": "r/4. C2/8@0.519 r/4.",
+          "snare": "r/4. C2/8@0.501 r/4.",
+          "hat": "r/8 C2/8@0.417 C2/8@0.257 r/4 C2/8@0.34 r/8",
+          "bar": "Gm7 A7@4"
+        },
+        {
+          "lead": "F5/8.@0.534 D5/4..@0.411 r/8",
+          "box": "r/4 F6/8.@0.388 D6/4~@0.294 D6/16@0.294",
+          "low": "D4+F4+A4/2@0.284 r/4",
+          "sub": "D2/2~@0.557 D2/16@0.557 r/8.",
+          "kick": "C2/8@0.537 r/2 r/8",
+          "hat": "r/4 C2/8@0.217 r/4.",
+          "bar": "timeSig=6/8 Dm"
+        }
+      ]
+    }
+  ]
+}

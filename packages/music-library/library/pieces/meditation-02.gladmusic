@@ -1,0 +1,315 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Paper Boats Rest",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 66, "key": "F minor", "timeSig": [3, 4]},
+  "seed": 20266,
+  "form": ["launch", "drift", "shore", "breath", "rest"],
+  "tracks": [
+    {"id": "rh", "name": "Main melody: felt piano, right hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.25, "decay": 3, "release": 0.5}}, "mix": {"gainDb": 9.381, "pan": 0.06, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "lh", "name": "Felt piano, left hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.2, "decay": 2.4, "release": 0.5}}, "mix": {"gainDb": 5.381, "pan": -0.1, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bell", "name": "Distant bells", "kind": "notes", "instrument": {"preset": "bell", "params": {"decay": 1.2, "release": 1.4}}, "mix": {"gainDb": 2.381, "pan": 0.36, "reverbSend": 0.7, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "cello", "name": "Low drone: cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.3, "release": 0.9, "vibrato": 4}}, "mix": {"gainDb": 4.881, "pan": -0.16, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "viola", "name": "Upper drone: viola", "kind": "notes", "instrument": {"preset": "viola", "params": {"brightness": 0.28, "release": 0.9, "vibrato": 5}}, "mix": {"gainDb": 2.881, "pan": 0.2, "reverbSend": 0.38, "mute": false, "solo": false}, "clef": "alto"},
+    {"id": "choir", "name": "Humming voices", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.6, "release": 1.1, "detune": 7, "vibratoDepth": 5, "breath": 0.015, "tone": 0.9}}, "mix": {"gainDb": -1.119, "pan": -0.06, "reverbSend": 0.5, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.4, "preDelayMs": 26, "damping": 0.5, "wet": 0.4},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "launch",
+      "name": "Launch: the piano over a low F",
+      "bars": [
+        {
+          "rh": "F4/4@0.353;pedal=change C5/2@0.49",
+          "lh": "F2/4@0.35;pedal=change C3+G3/4@0.24 Ab3/4@0.26",
+          "cello": "F2/2.~@0.36",
+          "bar": "Fmadd9"
+        },
+        {
+          "rh": "Bb4/8@0.65;pedal=up Ab4/8@0.488 G4/2@0.511;pedal=change",
+          "lh": "r/4;pedal=change Eb3+Bb3/2@0.25",
+          "cello": "F2/2.~@0.36",
+          "bar": "Eb/F"
+        },
+        {
+          "rh": "Ab4/4@0.534;pedal=change Eb5/2@0.505",
+          "lh": "F2/4@0.33;pedal=change Db3+Ab3/4@0.26 C4/4@0.26",
+          "cello": "F2/2.~@0.36",
+          "bar": "Dbmaj9/F"
+        },
+        {
+          "rh": "Db5/8@0.368;pedal=up C5/8@0.428 Bb4/2@0.678;pedal=change",
+          "lh": "r/8;pedal=change Bb2/8@0.27 F3/8@0.24 Ab3/4.@0.25",
+          "bell": "r/2 F5/4@0.27",
+          "cello": "F2/2.@0.36",
+          "bar": "Bbm7/F"
+        },
+        {
+          "rh": "C5/4@0.481;pedal=change Ab5/2@0.85",
+          "lh": "F2+C3/4@0.39;pedal=change Ab3/8@0.3 Eb4/4.@0.33",
+          "cello": "F2/2.~@0.42",
+          "viola": "C3/2.~@0.3",
+          "bar": "Fm7"
+        },
+        {
+          "rh": "G5/8@0.867;pedal=up F5/8@0.666 Eb5/4@0.471;pedal=change C5/4@0.428",
+          "lh": "Eb3+Bb3/2@0.32;pedal=change G3/4@0.26",
+          "cello": "F2/2.~@0.42",
+          "viola": "C3/2.@0.3",
+          "bar": "Cm7/F"
+        },
+        {
+          "rh": "Db5/4@0.368;pedal=change Bb4/4@0.65 Ab4/4@0.488;pedal=change",
+          "lh": "Bb2+F3/4.@0.32;pedal=change Db4/4.@0.26",
+          "cello": "F2/2.~@0.42",
+          "viola": "Db3/2.@0.3;(1",
+          "bar": "Bbm7/F"
+        },
+        {
+          "rh": "G4/2.@0.488;pedal=change",
+          "lh": "r/8;pedal=change C3/8@0.24 F3/8@0.23 Bb3/8@0.25 C4/4@0.27",
+          "bell": "r/4 G4/4@0.404 C5/4@0.38",
+          "cello": "F2/2.@0.42",
+          "viola": "C3/2.@0.28;1)",
+          "bar": "tempo=64 C7sus4/F"
+        }
+      ]
+    },
+    {
+      "id": "drift",
+      "name": "Drift: bells answer, the drone walks to A flat",
+      "bars": [
+        {
+          "rh": "F4/4@0.395;pedal=change C5/2@0.535",
+          "lh": "F2/8@0.38;pedal=change C3/8@0.27 G3/8@0.28 Ab3/8@0.3 C4/4@0.3",
+          "cello": "F2/2.~@0.4",
+          "viola": "C3/2.~@0.36",
+          "bar": "tempo=66 Fmadd9"
+        },
+        {
+          "rh": "Bb4/8@0.72;pedal=up Ab4/8@0.534 G4/2@0.557;pedal=change",
+          "lh": "F2/8@0.33;pedal=change Eb3/8@0.27 Bb3/4@0.3 Eb3/4@0.25",
+          "bell": "r/4. Bb4/8@0.381 Eb5/4@0.471",
+          "cello": "F2/2.~@0.4",
+          "viola": "C3/2.@0.36",
+          "bar": "Eb/F"
+        },
+        {
+          "rh": "Ab4/4@0.592;pedal=change Eb5/4.@0.547 F5/8@0.689;pedal=up",
+          "lh": "F2/8@0.37;pedal=change Db3/8@0.28 Ab3/8@0.3 C4/4@0.32 Ab3/8@0.26",
+          "cello": "F2/2.~@0.4",
+          "viola": "Db3/2.~@0.36",
+          "bar": "Dbmaj9/F"
+        },
+        {
+          "rh": "Db5/8@0.404;pedal=up C5/8@0.463 Bb4/2@0.749;pedal=change",
+          "lh": "Bb2/4@0.35;pedal=change F3+Ab3/4@0.27 Db4/4@0.29",
+          "bell": "r/4. Db5/8@0.565 F5/4@0.365",
+          "cello": "F2/2.@0.4",
+          "viola": "Db3/2.@0.36",
+          "bar": "Bbm7/F"
+        },
+        {
+          "rh": "C5/4@0.499;pedal=change Ab5+C5/4.@0.824;chordVel=0.285 Bb5/8@0.809;pedal=up",
+          "lh": "Db2+Ab2/8@0.42;pedal=change F3/8@0.3 C4/8@0.33 Ab3/8@0.3 F3/4@0.28",
+          "cello": "Db3/2.@0.46;(1",
+          "viola": "F3/2.@0.42;(1",
+          "bar": "Dbmaj7"
+        },
+        {
+          "rh": "C6+Eb5/4.@0.595;pedal=change;chordVel=0.265 Bb5/8@0.755;pedal=up Ab5/4@0.721;pedal=change",
+          "lh": "C3+Ab3/4@0.38;pedal=change Eb4/8@0.33 C4/8@0.3 Ab3/4@0.28",
+          "cello": "C3/2.@0.46",
+          "viola": "Ab3/2.@0.31",
+          "bar": "Ab/C"
+        },
+        {
+          "rh": "G5/8@0.795;pedal=up F5/8@0.618 Eb5/2@0.446;pedal=change",
+          "lh": "Eb2+Bb2/4@0.37;pedal=change G3+Db4/4@0.28 Bb3/4@0.26",
+          "cello": "Eb3/2.@0.44;1)",
+          "viola": "G3/2.@0.38;1)",
+          "bar": "Eb7"
+        },
+        {
+          "rh": "C5/2@0.41;pedal=change r/4",
+          "lh": "Ab2+Eb3/4@0.33;pedal=change Bb3/2@0.26",
+          "bell": "r/4 Ab4/4@0.449 Eb5/4@0.539",
+          "cello": "Ab2/2.@0.4",
+          "viola": "Eb3/2.@0.34",
+          "bar": "tempo=64 Abadd9"
+        }
+      ]
+    },
+    {
+      "id": "shore",
+      "name": "Far shore: the piano leaps, the bells drift",
+      "mix": {"bell": {"gainDb": 4}},
+      "bars": [
+        {
+          "rh": "Ab4/4@0.557;pedal=change Eb5/2@0.488",
+          "lh": "r/4;pedal=change Eb3+C4/4@0.28 Eb3+Bb3/4@0.23",
+          "cello": "Ab2/2.~@0.4",
+          "viola": "Eb3/2.~@0.34",
+          "choir": "Eb4+C4/2.@0.28;chordVel=0.3",
+          "bar": "tempo=66 Abadd9"
+        },
+        {
+          "rh": "r/2.;pedal=up",
+          "lh": "Ab2/4@0.27;pedal=change Eb3+Bb3/4@0.23 Eb3+G3/4@0.2",
+          "bell": "Db5/8@0.848 C5/8@0.54 Bb4/2@0.636",
+          "cello": "Ab2/2.~@0.4",
+          "viola": "Eb3/2.@0.34",
+          "choir": "Eb4+Bb3/2.@0.27;chordVel=0.29",
+          "bar": "Eb/Ab"
+        },
+        {
+          "rh": "C5/4@0.463;pedal=change F5/2@0.749",
+          "lh": "r/4;pedal=change F3+Db4/4@0.29 F3+Ab3/4@0.24",
+          "cello": "Ab2/2.~@0.4",
+          "viola": "F3/2.@0.4",
+          "choir": "F4+Db4/2.@0.32;chordVel=0.32",
+          "bar": "Db/Ab"
+        },
+        {
+          "rh": "Eb5/4@0.404;pedal=change r/2",
+          "lh": "Ab2/4@0.29;pedal=change Eb3+C4/4@0.24 Eb3+Ab3/4@0.21",
+          "bell": "Eb5/8@0.696 Db5/8@0.819 C5/2@0.62",
+          "cello": "Ab2/2.@0.4",
+          "viola": "Eb3/2.@0.34",
+          "choir": "Eb4+C4/2.@0.3;chordVel=0.32",
+          "bar": "Ab"
+        },
+        {
+          "rh": "Db5/8@0.368;pedal=up Eb5/8@0.454 F5/4@0.689;pedal=change Ab5/4@0.824",
+          "lh": "Bb2+F3/4@0.36;pedal=change Ab3+Db4/2@0.28",
+          "cello": "Bb2/2.@0.48;(1",
+          "viola": "F3/2.@0.42;(1",
+          "choir": "F4+Db4/2.@0.36;chordVel=0.36",
+          "bar": "Bbm7"
+        },
+        {
+          "rh": "Bb5/2@0.809;pedal=change r/4",
+          "lh": "C3/4@0.36;pedal=change G3/8@0.3 Bb3/8@0.32 Eb4/8@0.35 G4/8@0.38",
+          "cello": "C3/2.@0.48",
+          "viola": "G3/2.@0.42",
+          "choir": "G4+Eb4/2.@0.4;chordVel=0.36",
+          "bar": "Cm7"
+        },
+        {
+          "rh": "Eb5/8@0.488;pedal=up F5/8@0.713 G5/4@0.896;pedal=change Bb5/4@0.863",
+          "lh": "Db3+Bb3/4@0.38;pedal=change Eb4/4@0.33 G3/4@0.3",
+          "cello": "Db3/2.@0.5",
+          "viola": "Bb3/2.@0.29",
+          "choir": "Bb4+G4+Eb4/2.@0.44;chordVel=0.42,0.36",
+          "bar": "Eb7/Db"
+        },
+        {
+          "rh": "C6+F5/4@0.614;pedal=change;chordVel=0.386 Eb6+Eb5/2@0.623;chordVel=0.311",
+          "lh": "Db2+Ab2/8@0.45;pedal=change F3/8@0.33 C4/8@0.37 Ab3/8@0.33 C4/4@0.33",
+          "bell": "r/4 Eb5/2@0.673",
+          "cello": "Db3/2.@0.54;1)",
+          "viola": "Ab3/2.@0.37;1)",
+          "choir": "C5+Ab4+F4/2.@0.4;chordVel=0.46,0.4",
+          "bar": "tempo=63 Dbmaj9"
+        }
+      ]
+    },
+    {
+      "id": "breath",
+      "name": "Held breath on C",
+      "bars": [
+        {
+          "rh": "Db6/8@0.548;pedal=up C6/8@0.51 Bb5/2@0.742;pedal=change",
+          "lh": "C2+G2/4@0.4;pedal=change F3+Bb3/4@0.28 G3/4@0.25",
+          "cello": "C3/2.~@0.46",
+          "viola": "G3/2.@0.38",
+          "choir": "Bb4+F4/2.@0.36;chordVel=0.34",
+          "bar": "C7sus4"
+        },
+        {
+          "rh": "Ab5/8@0.644;pedal=up G5/8@0.665 E5/2@0.48;pedal=change",
+          "lh": "r/4;pedal=change C3+Bb3/4@0.26;arp=up G3/4@0.22",
+          "bell": "r/2 C5/4@0.38",
+          "cello": "C3/2.@0.46",
+          "bar": "tempo=59 C7"
+        }
+      ]
+    },
+    {
+      "id": "rest",
+      "name": "Rest: the bells follow the piano home",
+      "bars": [
+        {
+          "rh": "F4/4@0.353;pedal=change C5/2@0.49",
+          "lh": "F2+C3/2@0.33;pedal=change Ab3/4@0.24",
+          "cello": "F2/2.~@0.38",
+          "bar": "tempo=66 Fmadd9"
+        },
+        {
+          "rh": "Bb4/8@0.65;pedal=up Ab4/8@0.488 G4/2@0.511;pedal=change",
+          "lh": "r/4.;pedal=change Eb3+Bb3/4.@0.24",
+          "bell": "r/4 Bb4/8@0.508 Ab4/8@0.482 G4/4@0.57",
+          "cello": "F2/2.~@0.38",
+          "bar": "Eb/F"
+        },
+        {
+          "rh": "Ab4/4@0.557;pedal=change Eb5/2@0.513",
+          "lh": "F2/4@0.33;pedal=change Db3+Ab3/4@0.26 C4/4@0.27",
+          "cello": "F2/2.~@0.38",
+          "viola": "Db3/2.~@0.32",
+          "bar": "Dbmaj9/F"
+        },
+        {
+          "rh": "Db5/8@0.375;pedal=up C5/8@0.437 Bb4/2@0.706;pedal=change",
+          "lh": "Bb2+F3/4.@0.32;pedal=change Ab3/4.@0.25",
+          "bell": "r/4 Db5/8@0.735 C5/8@0.47 Bb4/4@0.551",
+          "cello": "F2/2.@0.38",
+          "viola": "Db3/2.@0.32",
+          "bar": "Bbm7/F"
+        },
+        {
+          "rh": "C5/4@0.508;pedal=change Ab5+C5/2@0.863;chordVel=0.299",
+          "lh": "Db3+Ab3/4@0.4;pedal=change F4/8@0.32 C4/8@0.31 Ab3/4@0.29",
+          "cello": "Db3/2.@0.5;(1",
+          "viola": "F3/2.@0.44;(1",
+          "choir": "Ab4+F4/2.@0.4;chordVel=0.36",
+          "bar": "Dbmaj7"
+        },
+        {
+          "rh": "G5/8@0.867;pedal=up F5/8@0.666 Eb5/4@0.463;pedal=change C5/4@0.419",
+          "lh": "C3+G3/4@0.35;pedal=change Bb3/2@0.28",
+          "cello": "C3/2.@0.44",
+          "viola": "G3/2.@0.38",
+          "choir": "G4+Eb4/2.@0.36;chordVel=0.32",
+          "bar": "Cm7"
+        },
+        {
+          "rh": "Db5/4@0.354;pedal=change Bb4/4@0.622 G4/4@0.465;pedal=change",
+          "lh": "Bb2+F3/4@0.31;pedal=change Db4/2@0.25",
+          "cello": "Bb2/2.@0.42;1)",
+          "viola": "F3/2.@0.36;1)",
+          "choir": "Db4+Bb3/2.@0.27;chordVel=0.28",
+          "bar": "tempo=64 Bbm6"
+        },
+        {
+          "rh": "F4/2.@0.353;pedal=change;pedalAt=143:up",
+          "lh": "F2+C3/4.@0.3;pedal=change G3/8@0.21 Ab3/4@0.23;pedalAt=47:up",
+          "bell": "r/4 F4/4@0.426 C5/4@0.42",
+          "cello": "F2/2.@0.36",
+          "viola": "C3/2.@0.28",
+          "bar": "tempo=62 Fmadd9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Lanterns Behind Frost",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 96, "key": "Db major", "timeSig": [4, 4]},
+  "seed": 2601,
+  "form": ["intro", "a", "a2", "b", "a3"],
+  "tracks": [
+    {"id": "bells", "name": "Main melody (glass bells)", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.55, "decay": 1.7, "release": 0.5, "noise": 0.03}}, "mix": {"gainDb": 3.839, "pan": -0.06, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "glass", "name": "High glass bell", "kind": "notes", "instrument": {"preset": "bell", "params": {"ratio": 3.5, "index": 1.1, "indexDecay": 5, "decay": 1.3, "release": 1.4}}, "mix": {"gainDb": 3.139, "pan": 0.3, "reverbSend": 0.42, "mute": false, "solo": false}},
+    {"id": "clar", "name": "Clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.42, "vibrato": 0.35}}, "mix": {"gainDb": 3.139, "pan": 0.12, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.42, "decay": 1.5, "release": 0.6}}, "mix": {"gainDb": -1.861, "pan": -0.32, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "choir", "name": "Low choir", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.35, "detune": 6, "vibratoDepth": 6, "breath": 0.03, "tone": 0.92}}, "mix": {"gainDb": -5.361, "pan": 0, "reverbSend": 0.38, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.35, "vibrato": 11}}, "mix": {"gainDb": 1.839, "pan": -0.12, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "timp", "name": "Timpani", "kind": "notes", "instrument": {"preset": "timpani", "params": {"decay": 3.6, "brightness": 0.4, "noise": 0.08}}, "mix": {"gainDb": -0.861, "pan": 0.18, "reverbSend": 0.24, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.6, "preDelayMs": 26, "damping": 0.5, "wet": 0.26},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.15
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Frost",
+      "bars": [
+        {
+          "glass": "r/4 Ab5/4@0.4 F6/2@0.52",
+          "harp": "r/2 Db3+Ab3/2@0.34;arp=up",
+          "cello": "Db2/4@0.6;pizz r/4 Ab2/4@0.44 r/4",
+          "timp": "Db3/4@0.44 r/4 Ab2/4@0.3 r/8 Ab2/8@0.24",
+          "bar": "Db"
+        },
+        {
+          "glass": "r/4 A5/4@0.42 E6/2@0.48",
+          "harp": "r/4 Db3+A3/4@0.36;arp=up r/4 Gb3/8@0.34 C4/8@0.4",
+          "cello": "Db2/4@0.56 r/4 A2/4@0.44 Ab2/4@0.4",
+          "timp": "Db3/4@0.38 r/2 Ab2/8@0.26 Ab2/8@0.32",
+          "bar": "A/C# Ab7@4"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "First lanterns",
+      "bars": [
+        {
+          "bells": "Db5/8@0.6 F5/8@0.68 A5/4.@0.88 Ab5/8@0.7 F5/4@0.6",
+          "harp": "Db3/4@0.48 F3/8@0.32 Db4/8@0.36 F4/4@0.38 Ab3/4@0.3",
+          "cello": "Db2/4@0.6 r/4 F2/4@0.46 r/4",
+          "timp": "Db3/4@0.36 r/2.",
+          "bar": "Db"
+        },
+        {
+          "bells": "E5/2.@0.76 Db5/4@0.5",
+          "glass": "r/2 A6/4@0.34 E6/4@0.28",
+          "harp": "Db3/4@0.44 r/8 A3/8@0.34 E4/8@0.42 A4/8@0.48 E4/4@0.36",
+          "cello": "Db2/4@0.56 r/4 A2/4@0.46 r/8 A2/8@0.38",
+          "bar": "A/C#"
+        },
+        {
+          "bells": "Eb5/8@0.64 Gb5/8@0.73 Bb5/4.@0.93 A5/8@0.74 Gb5/4@0.64",
+          "harp": "Db3/4@0.48 Bb3/8@0.32 Eb4/8@0.36 Gb4/4@0.4 Bb3/4@0.3",
+          "cello": "Db2/4@0.6 r/4 Bb2/4@0.48 r/4",
+          "timp": "Db3/4@0.36 r/2 r/8 Db3/8@0.26",
+          "bar": "Ebm/Db"
+        },
+        {
+          "bells": "F5/2@0.76 r/8 F5/8@0.52 Gb5/8@0.6 Ab5/8@0.7",
+          "harp": "F3/4@0.46 Db4/8@0.34 Ab4/8@0.42 Db5/4@0.44 r/4",
+          "cello": "F2/4@0.58 r/4 Db2/4@0.44 r/8 F2/8@0.4",
+          "bar": "Db/F"
+        },
+        {
+          "bells": "A5/2@0.92 Gb5/4@0.7 E5/4@0.66",
+          "harp": "Gb2+Db3/2@0.44;arp=up r/8 A3/8@0.3 Db4/8@0.34 E4/8@0.36",
+          "choir": "Gb3+A3+Db4/1@0.44",
+          "cello": "Gb2/4@0.6 r/4 Db2/4@0.44 r/4",
+          "bar": "Gbm"
+        },
+        {
+          "bells": "Gb5/4.@0.82 E5/8@0.62 D5/2@0.66",
+          "glass": "r/2. A6/4@0.3",
+          "harp": "Gb2/4@0.4 r/8 A3/8@0.3 D4/8@0.36 Gb4/8@0.42 D4/4@0.32",
+          "choir": "Gb3+A3+D4/1@0.48",
+          "cello": "Gb2/4@0.56 r/4 A2/4@0.46 r/8 A2/8@0.42",
+          "bar": "D/F#"
+        },
+        {
+          "bells": "Ab4/8@0.6 C5/8@0.67 E5/4.@0.84 Eb5/8@0.68 C5/4@0.56",
+          "harp": "Ab2+Gb3/2@0.42;arp=up r/2",
+          "choir": "Gb3+Ab3+C4/1@0.46",
+          "cello": "Ab2/4@0.6 r/4 Eb2/4@0.44 Ab2/4@0.5",
+          "timp": "Ab2/4@0.36 r/4 r/4 Ab2/8@0.26 Ab2/8@0.32",
+          "bar": "Ab7"
+        },
+        {
+          "bells": "Db5/2.@0.62 r/4",
+          "glass": "r/2. F6/4@0.34",
+          "harp": "Db3/8@0.42 Ab3/8@0.34 Db4/8@0.38 F4/8@0.42 Ab4/8@0.46 Db5/8@0.5 F5/4@0.46",
+          "choir": "F3+Ab3+Db4/2.@0.4 r/4",
+          "cello": "Db2/4@0.58 r/4 Ab2/4@0.44 Db2/4@0.48",
+          "timp": "Db3/4@0.38 r/2.",
+          "bar": "Db"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "The procession nears",
+      "bars": [
+        {
+          "clar": "Db4/8@0.6;(1 F4/8@0.67 A4/4.@0.84 Ab4/8@0.7 F4/4@0.62;1)",
+          "harp": "Bb2/8@0.48 F3/8@0.34 Bb3/8@0.38 Db4/8@0.42 Bb3/8@0.34 F3/8@0.3 r/4",
+          "cello": "Bb2/4@0.62 r/4 F2/4@0.48 r/4",
+          "bar": "BbmM7 Bbm7@4"
+        },
+        {
+          "bells": "r/4 A5/8@0.5 Db6/8@0.56 F6/4@0.72 E6/4@0.54",
+          "clar": "E4/2.@0.76 Db4/4@0.56",
+          "harp": "A2/8@0.46 E3/8@0.32 A3/8@0.36 E3/8@0.3 Db4/4@0.36 r/4",
+          "cello": "A2/4@0.6 r/4 E2/4@0.46 r/8 A2/8@0.42",
+          "bar": "A"
+        },
+        {
+          "clar": "Eb4/8@0.64;(1 Gb4/8@0.72 Bb4/4.@0.9 A4/8@0.74 Gb4/4@0.66;1)",
+          "harp": "Ab2/8@0.48 Eb3/8@0.34 Gb3/8@0.38 Bb3/8@0.42 Gb3/8@0.34 Eb3/8@0.3 r/8 Gb3/8@0.34",
+          "choir": "Gb3+Bb3+Eb4/1@0.42",
+          "cello": "Ab2/4@0.62 r/4 Eb2/4@0.48 r/4",
+          "timp": "Ab2/4@0.38 r/2 Ab2/8@0.26 Ab2/8@0.32",
+          "bar": "Ebm/Ab"
+        },
+        {
+          "bells": "r/4 Bb5/8@0.52 Db6/8@0.58 G6/4@0.74 F6/4@0.56",
+          "clar": "F4/2@0.76 r/8 F4/8@0.56 Gb4/8@0.64 Ab4/8@0.74",
+          "harp": "G2/8@0.46 Db3/8@0.32 F3/8@0.36 Bb3/8@0.4 F3/4@0.34 r/4",
+          "choir": "F3+Bb3+Db4/1@0.44",
+          "cello": "G2/4@0.6 r/4 Db2/4@0.46 r/8 G2/8@0.44",
+          "bar": "Gm7b5"
+        },
+        {
+          "bells": "A5/4@0.8 Db6/8@0.7 A5/8@0.62 Gb5/4@0.62 E5/4@0.58",
+          "clar": "A4/2@0.92 Gb4/4@0.74 E4/4@0.7",
+          "harp": "Gb2/8@0.5 Db3/8@0.36 A3/8@0.4 Db4/8@0.46 A3/8@0.38 Db3/8@0.32 E3/8@0.34 A3/8@0.4",
+          "choir": "Gb3+A3+Db4/1@0.5",
+          "cello": "Gb2/4@0.64 r/4 Db2/4@0.48 Gb2/4@0.5",
+          "timp": "Gb2/4@0.36 r/2.",
+          "bar": "Gbm"
+        },
+        {
+          "bells": "Gb5/4.@0.72 E5/8@0.54 D5/2@0.56",
+          "clar": "Gb4/4.@0.84 E4/8@0.66 D4/2@0.7",
+          "harp": "D3/8@0.46 A3/8@0.34 D4/8@0.4 Gb4/8@0.46 D4/8@0.36 A3/8@0.32 r/4",
+          "choir": "Gb3+A3+D4/1@0.5",
+          "cello": "D2/4@0.62 r/4 A2/4@0.48 r/8 A2/8@0.44",
+          "bar": "D"
+        },
+        {
+          "glass": "r/2 C6/2@0.34",
+          "clar": "Ab3/8@0.62;(1 C4/8@0.68 E4/4.@0.86 Eb4/8@0.72 C4/4@0.6;1)",
+          "harp": "Ab2/4@0.46 r/8 Gb3/8@0.34 C4/4@0.38 r/4",
+          "choir": "Gb3+Ab3+C4/2.@0.46 r/4",
+          "cello": "Ab2/4@0.62 r/4 Eb2/4@0.44 r/4",
+          "timp": "Ab2/4@0.38 r/4 Ab2/8@0.26 r/4.",
+          "bar": "Ab7"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Behind the frost",
+      "bars": [
+        {
+          "glass": "r/4 E6/2.@0.42",
+          "harp": "A2/8@0.46 E4/16@0.3 A4/16@0.34 C#5/16@0.4 E5/16@0.46 C#5/16@0.36 A4/16@0.32 E4/8@0.32 A4/16@0.34 C#5/16@0.4 E5/8@0.44 r/8",
+          "cello": "C#4/2.@0.66;arco E4/4@0.72",
+          "bar": "key={A major} A"
+        },
+        {
+          "bells": "r/2. E6/8@0.46 G#5/8@0.38",
+          "glass": "r/4 B5/2.@0.38",
+          "harp": "G#2/8@0.44 E4/16@0.3 G#4/16@0.34 B4/16@0.4 E5/16@0.44 B4/16@0.36 G#4/16@0.32 E4/8@0.34 r/8 B4/8@0.38 r/8",
+          "cello": "B3/4.@0.7 C#4/8@0.6 B3/4@0.62 G#3/4@0.54",
+          "bar": "E/G#"
+        },
+        {
+          "glass": "r/4 C#6/2.@0.42",
+          "harp": "F#2/8@0.46 C#4/16@0.3 F#4/16@0.34 A4/16@0.4 C#5/16@0.46 A4/16@0.36 F#4/16@0.32 C#4/8@0.32 F#4/16@0.36 A4/16@0.42 E5/8@0.46 r/8",
+          "cello": "A3/2.@0.68 C#4/4@0.74",
+          "bar": "F#m"
+        },
+        {
+          "glass": "r/4 A5/4@0.38 F6/2@0.46",
+          "harp": "D3/8@0.48 D4/16@0.32 F#4/16@0.36 A4/16@0.42 D5/16@0.48 A4/16@0.38 F#4/16@0.34 D3/8@0.42 A4/16@0.36 D5/16@0.42 F5/8@0.48 r/8",
+          "cello": "F#4/2@0.84 F4/2@0.7",
+          "bar": "D Dm@3"
+        },
+        {
+          "clar": "Bb4/8@0.62;(1 Db5/8@0.68 Gb5/4.@0.84 F5/8@0.7 Db5/4@0.64;1)",
+          "harp": "Bb2/8@0.5 F3/8@0.38 Bb3/8@0.42 Db4/8@0.46 F4/8@0.5 Db4/8@0.42 Bb3/8@0.38 F3/8@0.34",
+          "choir": "F3+Bb3+Db4/1@0.5",
+          "cello": "Bb2/4@0.62 r/8 Bb2/8@0.5 Bb2/4@0.56 F2/4@0.52",
+          "timp": "r/2. Bb2/8@0.3 Bb2/8@0.36",
+          "bar": "key={Db major} Bbm"
+        },
+        {
+          "glass": "r/4 Ab6/4.@0.4 Gb6/8@0.32 Eb6/4@0.3",
+          "clar": "C5/8@0.68;(1 Eb5/8@0.75 Ab5/4.@0.9 Gb5/8@0.76 Eb5/4@0.7;1)",
+          "harp": "C3/8@0.54 Gb3/8@0.42 C4/8@0.46 Eb4/8@0.5 Gb4/8@0.56 Eb4/8@0.46 C4/8@0.42 Gb3/8@0.4",
+          "choir": "Gb3+C4+Eb4/1@0.6",
+          "cello": "C3/4@0.7 r/8 C3/8@0.56 C3/4@0.62 Gb2/4@0.58",
+          "timp": "C3/4@0.42 r/4 r/4 C3/8@0.36 C3/8@0.42",
+          "bar": "Cm7b5"
+        },
+        {
+          "bells": "D6/8@0.68 Gb6/8@0.74 Bb6/4.@0.9 A6/8@0.76 Gb6/4@0.7",
+          "clar": "D5/8@0.76;(1 Gb5/8@0.83 Bb5/4.@0.97 A5/8@0.84 Gb5/4@0.78;1)",
+          "harp": "D3/8@0.6 A3/8@0.48 D4/8@0.52 Gb4/8@0.56 A4/8@0.62 Gb4/8@0.52 D4/8@0.5 A3/8@0.5",
+          "choir": "A3+D4+Gb4/1@0.7",
+          "cello": "D3/4@0.8 D3/8@0.6 D3/8@0.64 D3/4@0.72 A2/4@0.68",
+          "timp": "D3/4@0.52 r/8 D3/8@0.4 D3/4@0.46 D3/8@0.44 D3/8@0.5",
+          "bar": "D"
+        },
+        {
+          "bells": "C6/4@0.95 A5/8@0.82 Gb5/8@0.76 Eb5/8@0.7 C5/8@0.64 r/4",
+          "clar": "Eb5/2.@0.92 r/4",
+          "harp": "Ab2/16@0.6 Eb3/16@0.46 Gb3/16@0.48 C4/16@0.5 Eb4/16@0.52 Gb4/16@0.54 A4/16@0.56 C5/16@0.58 Eb5/16@0.6 Gb5/16@0.62 A5/16@0.64 C6/16@0.68 r/4",
+          "choir": "C4+Eb4+Gb4/2.@0.8 r/4",
+          "cello": "Ab2/2.@0.88 r/4",
+          "timp": "Ab2/16@0.32 Ab2/16@0.36 Ab2/16@0.41 Ab2/16@0.46 Ab2/16@0.5 Ab2/16@0.54 Ab2/16@0.59 Ab2/16@0.64 Ab2/16@0.68 Ab2/16@0.72 Ab2/16@0.77 Ab2/16@0.81 r/4",
+          "bar": "Ab7b9"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "The procession passes",
+      "bars": [
+        {
+          "bells": "Db5+Db6/8@0.76;chordVel=0.5 F5+F6/8@0.84;chordVel=0.55 A5+A6/4.@1;chordVel=0.7 Ab5+Ab6/8@0.84;chordVel=0.55 F5+F6/4@0.74;chordVel=0.5",
+          "glass": "F6/1@0.5",
+          "clar": "Db5/8@0.74;(1 F5/8@0.8 A5/4.@0.96 Ab5/8@0.8 F5/4@0.74;1)",
+          "harp": "Db3/8@0.62 F3/8@0.46 Db4/8@0.5 F4/8@0.54 Db5/8@0.58 F4/8@0.48 Db4/8@0.46 Ab3/8@0.44",
+          "choir": "F3+Db4+F4/1@0.78",
+          "cello": "Db2/2.@0.9 Db2/4@0.7",
+          "timp": "Db3/4@0.85 r/4 Db3/4@0.5 r/8 Db3/8@0.44",
+          "bar": "Db"
+        },
+        {
+          "bells": "E5+E6/2.@0.88;chordVel=0.6 Db5/4@0.6",
+          "glass": "E6/1@0.44",
+          "clar": "E5/2.@0.86 Db5/4@0.66",
+          "harp": "Db3/8@0.56 A3/8@0.44 E4/8@0.5 A4/8@0.56 Db5/8@0.6 A4/8@0.5 E4/8@0.44 A3/8@0.4",
+          "choir": "E3+A3+Db4+E4/1@0.74",
+          "cello": "Db2/2@0.84 A2/2@0.76",
+          "timp": "Db3/4@0.6 r/2 A2/8@0.44 A2/8@0.5",
+          "bar": "A/C#"
+        },
+        {
+          "bells": "Eb5+Eb6/8@0.8;chordVel=0.5 Gb5+Gb6/8@0.88;chordVel=0.55 Bb5+Bb6/4.@1;chordVel=0.72 A5+A6/8@0.86;chordVel=0.55 Gb5+Gb6/4@0.76;chordVel=0.5",
+          "glass": "r/2 Gb6/2@0.4",
+          "clar": "Eb5/8@0.78;(1 Gb5/8@0.85 Bb5/4.@1 A5/8@0.84 Gb5/4@0.78;1)",
+          "harp": "Db3/8@0.62 Gb3/8@0.46 Bb3/8@0.5 Eb4/8@0.56 Gb4/8@0.6 Eb4/8@0.5 Bb3/8@0.46 Gb3/8@0.44",
+          "choir": "Gb3+Bb3+Eb4+Gb4/1@0.82",
+          "cello": "Db2/2.@0.9 Bb2/4@0.76",
+          "timp": "Db3/4@0.8 r/4 Db3/4@0.5 Db3/8@0.42 Db3/8@0.5",
+          "bar": "Ebm/Db"
+        },
+        {
+          "bells": "F5+F6/2@0.88;chordVel=0.6 r/8 Ab5/8@0.8 Bb5/8@0.88 C6/8@0.95",
+          "clar": "F5/2@0.86 r/8 Ab5/8@0.8 Bb5/8@0.87 C6/8@0.94",
+          "harp": "F3/8@0.6 Ab3/8@0.46 Db4/8@0.5 F4/8@0.56 Ab4/8@0.6 Db5/8@0.64 F5/8@0.68 r/8",
+          "choir": "F3+Ab3+Db4+F4/2.@0.8 r/4",
+          "cello": "F2/2.@0.86 F2/4@0.76",
+          "timp": "F2/4@0.62 r/4 r/8 F2/8@0.44 F2/8@0.52 F2/8@0.6",
+          "bar": "Db/F"
+        },
+        {
+          "bells": "Db6+Db7/2@1;chordVel=0.55 A5/4@0.8 Gb5/4@0.7",
+          "glass": "r/1",
+          "clar": "Db6/2@1 A5/4@0.76 Gb5/4@0.64",
+          "harp": "Gb2+Db3+A3/2@0.62;arp=up r/8 A3/8@0.4 Db4/8@0.4 A3/8@0.34",
+          "choir": "Gb3+A3+Db4+E4/2@0.86 Gb3+A3+Db4/2@0.56",
+          "cello": "Gb2/2@0.92 Gb2/4@0.64 r/4",
+          "timp": "Gb2/4@0.88 r/2.",
+          "bar": "Gbm"
+        },
+        {
+          "bells": "Gb5/4.@0.72 E5/8@0.56 D5/2@0.56",
+          "glass": "r/2. A6/4@0.3",
+          "harp": "r/4 A3/8@0.32 D4/8@0.36 Gb4/4@0.38 r/4",
+          "choir": "Gb3+A3+D4/1@0.44",
+          "cello": "Gb2/4@0.54;pizz r/4 A2/4@0.44 r/4",
+          "bar": "D/F#"
+        },
+        {
+          "clar": "Ab3/8@0.54;(1 C4/8@0.6 E4/4.@0.76 Eb4/8@0.62 C4/4@0.52;1)",
+          "harp": "Ab2+Gb3/2@0.36;arp=up r/2",
+          "choir": "Gb3+Ab3+C4/2.@0.38 r/4",
+          "cello": "Ab2/4@0.54 r/4 Eb2/4@0.4 r/4",
+          "timp": "Ab2/4@0.34 r/4 r/4 Ab2/4@0.26",
+          "bar": "ramp=80:2 Ab7"
+        },
+        {
+          "bells": "Db5/8@0.5 F5/8@0.56 A5/2.@0.7",
+          "harp": "r/2 Db3/8@0.32 F3/8@0.32 Db4/8@0.34 F4/8@0.36",
+          "cello": "Db2/4@0.5 r/2.",
+          "timp": "Db3/4@0.32 r/2.",
+          "bar": "Db"
+        },
+        {
+          "bells": "Ab5/4@0.5 F5/2.@0.46",
+          "glass": "r/2 Db7/2@0.3",
+          "harp": "r/2 Db2+Ab2+F3+Db4/2@0.44;arp=up",
+          "choir": "F3+Ab3+Db4/1@0.4",
+          "cello": "Db2/1@0.5;arco",
+          "timp": "r/2 Db3/2@0.3",
+          "bar": "tempo=72 Db"
+        }
+      ]
+    }
+  ]
+}

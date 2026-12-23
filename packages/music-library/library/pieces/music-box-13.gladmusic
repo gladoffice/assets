@@ -1,0 +1,178 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Buttonwood Keepsake",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 73, "key": "F major", "timeSig": [4, 4]},
+  "seed": 131073,
+  "form": ["refrain1", "episode1", "refrain2", "episode2", "refrain3"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody, thumb piano (kalimba tines)", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 0.35, "indexDecay": 10, "decay": 1.7, "release": 0.3, "tine": 0.3}}, "mix": {"gainDb": 4.097, "pan": 0.06, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "low", "name": "Thumb piano, low tines of the left thumb", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 0.35, "indexDecay": 10, "decay": 1.7, "release": 0.5, "tine": 0.22}}, "mix": {"gainDb": 1.097, "pan": -0.16, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "box", "name": "Little music box, the answer", "kind": "notes", "instrument": {"preset": "musicBox", "params": {"brightness": 0.55, "decay": 1.6, "release": 0.8, "noise": 0.03}}, "mix": {"gainDb": 3.097, "pan": 0.36, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "cl", "name": "Clarinet, softly", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.34, "release": 0.28, "vibrato": 0.25}}, "mix": {"gainDb": 0.597, "pan": 0.2, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vc", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.35}}, "mix": {"gainDb": 0.097, "pan": -0.1, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "gtr", "name": "Nylon guitar, fingertips", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.36, "decay": 1.3, "release": 0.4}}, "mix": {"gainDb": -0.903, "pan": -0.32, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.36, "release": 0.5}}, "mix": {"gainDb": 0.097, "pan": 0, "reverbSend": 0.1, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2, "preDelayMs": 22, "damping": 0.52, "wet": 0.24},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "refrain1",
+      "name": "Refrain: the thumb piano alone",
+      "bars": [
+        {
+          "mel": "C5/4@0.5 F5/16@0.64 E5/8.@0.58 A4/2@0.49",
+          "low": "F3/4.@0.44 C4/8@0.28 r/8 C4/8@0.3 E4/8@0.35 F4/8@0.3",
+          "bar": "tempo=73 Fmaj7"
+        },
+        {
+          "mel": "D5/4@0.54 G5/16@0.7 F5/8.@0.62 Bb4/2@0.52",
+          "low": "G3/4.@0.44 D4/8@0.29 r/8 D4/8@0.31 F4/8@0.36 D4/8@0.29",
+          "bar": "Gm7"
+        },
+        {
+          "mel": "F5/4@0.6 Bb5/16@0.78 A5/8.@0.71 C6/4.@0.8 A5/8@0.62",
+          "low": "Bb3/4@0.44 F4/8@0.32 D4/8@0.28 A3/4@0.44 C4/8@0.31 F4/8@0.35",
+          "bass": "Bb1/2@0.46;pizz A1/2@0.44",
+          "bar": "Bbmaj7 F/A@3"
+        },
+        {
+          "mel": "G5/4@0.65 F5/16@0.6 E5/8.@0.54 Bb4/2@0.47",
+          "low": "G3/4@0.42 C4/4@0.38 r/8 E4/8@0.33 G4/8@0.31 r/8",
+          "bass": "G1/4@0.46 C2/2@0.46 r/4",
+          "bar": "tempoAt=144:69 Gm7 C7@2"
+        }
+      ]
+    },
+    {
+      "id": "episode1",
+      "name": "Episode in D minor: the cello climbs",
+      "bars": [
+        {
+          "mel": "r/2. A5/16@0.42 G5/8.@0.37",
+          "vc": "A3/4@0.52;(1 D4/8@0.58 E4/8@0.62 F4/4.@0.72 E4/8@0.6;1)",
+          "gtr": "r/8 A3/8@0.227 F4/8@0.39 C4/8@0.35 A4/8@0.39 D4/8@0.34 C4/8@0.32 A3/8@0.189",
+          "bass": "D2/4.@0.52 r/8 C2/4.@0.47 r/8",
+          "bar": "tempo=73 Dm7 Dm/C@3"
+        },
+        {
+          "vc": "A4/4.@0.78;(1 G4/8@0.66 F4/4@0.62 E4/4@0.52;1)",
+          "gtr": "r/8 F3/8@0.371 D4/8@0.38 Bb3/8@0.215 r/8 Bb3/8@0.215 G3+Bb3+E4/4@0.255;arp=up;chordVel=0.163,0.258",
+          "bass": "Bb1/4.@0.5 F2/8@0.38 C2/4.@0.48 r/8",
+          "bar": "Bbmaj7 C7sus4@3 C7@4"
+        }
+      ]
+    },
+    {
+      "id": "refrain2",
+      "name": "Refrain, half: D turns to D flat",
+      "bars": [
+        {
+          "mel": "C5/4@0.55 F5/16@0.7 E5/8.@0.63 A4/4.@0.53 C5/8@0.49",
+          "low": "A3/4.@0.43 F4/8@0.3 r/8 C4/8@0.3 E4/8@0.34 C4/8@0.28",
+          "vc": "F4/2@0.42;(1 E4/2@0.38",
+          "bass": "A1/2@0.48 r/2",
+          "bar": "Fmaj7/A"
+        },
+        {
+          "mel": "D5/4@0.57 G5/16@0.72 F5/8.@0.63 Bb4/2@0.52",
+          "low": "Bb3/4.@0.43 F4/8@0.3 Db4/4@0.46 G4/8@0.35 Db4/8@0.3",
+          "cl": "r/2. C5/8@0.42;(1 Db5/8@0.48",
+          "vc": "D4/2@0.44 Db4/2@0.52;1)",
+          "bass": "Bb1/2@0.48 r/4 Eb2/4@0.46",
+          "bar": "tempoAt=144:70 Bb6 Bbm7@3 Eb7@4"
+        }
+      ]
+    },
+    {
+      "id": "episode2",
+      "name": "Episode in A flat: clarinet and cello in tenths",
+      "mix": {"vc": {"gainDb": -2}},
+      "bars": [
+        {
+          "cl": "Eb5/2@0.58 Ab5/4.@0.74 G5/8@0.61;1)",
+          "vc": "C4/2@0.48;(1 Eb4/2@0.52",
+          "gtr": "Ab2/8@0.269;3:2/8 Eb3/8@0.403 Ab3/8@0.221 C4/8@0.36;3:2/8 Eb4/8@0.37 G4/8@0.4 Eb4/8@0.34;3:2/8 C4/8@0.31 Ab3/8@0.189 Eb3/4@0.352",
+          "bass": "Ab1/2@0.5 r/4 Eb2/4@0.4",
+          "bar": "tempo=73 Abmaj7"
+        },
+        {
+          "cl": "F5/2@0.66;(1 Eb5/4@0.57 Db5/4@0.51;1)",
+          "vc": "Ab3/2@0.54 C4/4@0.49 Bb3/4@0.45;1)",
+          "gtr": "Db3/8@0.586;3:2/8 F3/8@0.339 Ab3/8@0.215 C4/8@0.36;3:2/8 F4/8@0.38 Ab4/8@0.41 F4/8@0.34;3:2/8 C4/8@0.31 Ab3/8@0.189 F3/4@0.297",
+          "bass": "Db2/2@0.49 r/4 Ab1/4@0.4",
+          "bar": "Dbmaj7"
+        },
+        {
+          "cl": "C5/4.@0.52;(1 Db5/8@0.55 Eb5/4@0.64 F5/4@0.71",
+          "vc": "Ab3/4.@0.47;(1 Bb3/8@0.5 C4/4@0.56 Db4/4@0.61",
+          "gtr": "Bb2/8@0.32;3:2/8 F3/8@0.35 Ab3/8@0.227 Db4/8@0.37;3:2/8 F4/8@0.39 Db4/8@0.35 Db3/8@0.602;3:2/8 F3/8@0.381 Ab3/8@0.246 F4/8@0.4;3:2/8 Ab4/8@0.43 F4/8@0.38",
+          "bass": "Bb1/2@0.5 Db2/2@0.48",
+          "bar": "Bbm7 Dbmaj7@3"
+        },
+        {
+          "mel": "r/2 r/8 Bb5/8@0.41 G5/8@0.45 E5/8@0.48",
+          "low": "r/2 C4/2@0.36",
+          "cl": "G5/2@0.77;1) r/2",
+          "vc": "F4/2@0.52 E4/2@0.44;1)",
+          "gtr": "C3/8@0.551;3:2/8 G3/8@0.27 Bb3/8@0.24 F4/8@0.4;3:2/8 Bb3/8@0.215 G3/8@0.232 G3+Bb3+E4/2@0.24;arp=up;chordVel=0.153,0.243",
+          "bass": "C2/2@0.52 r/2",
+          "bar": "tempoAt=96:69,144:62 C7sus4 C7@3"
+        }
+      ]
+    },
+    {
+      "id": "refrain3",
+      "name": "Refrain, home: the hook and the cello's tune together",
+      "bars": [
+        {
+          "mel": "C5+A4/4@0.62;chordVel=0.471 F5/16@0.76 E5/8.@0.68 A4/2@0.56",
+          "low": "F3/4@0.5 C4/8@0.34 E4/8@0.36 r/8 C4/8@0.34 F4/8@0.38 C4/8@0.33",
+          "box": "r/2 C6/4@0.34 F6/16@0.46 E6/8.@0.39",
+          "vc": "A3/4@0.5;(1 D4/8@0.55 E4/8@0.59 F4/4.@0.66 E4/8@0.56",
+          "gtr": "A3+C4+E4/2@0.202;arp=up;chordVel=0.243,0.243 r/2",
+          "bass": "F1/2@0.54 r/4 C2/4@0.42",
+          "bar": "tempo=73 Fmaj7"
+        },
+        {
+          "mel": "D5+F4/4@0.66;chordVel=0.502 G5/16@0.82 F5/8.@0.73 Bb4/2@0.6",
+          "low": "G3/4@0.5 D4/8@0.34 F4/8@0.37 r/8 D4/8@0.34 E4/8@0.38 C4/8@0.33",
+          "box": "r/2 D6/4@0.37 G6/16@0.5 E6/8.@0.42",
+          "vc": "A4/4.@0.7 G4/8@0.61 F4/4@0.57 E4/4@0.52;1)",
+          "gtr": "Bb3+D4+F4/2@0.208;arp=up;chordVel=0.251,0.251 r/2",
+          "bass": "G1/2@0.54 r/4 C2/4@0.47",
+          "bar": "Gm9 C7@4"
+        },
+        {
+          "mel": "F5+C5/4@0.67;chordVel=0.509 Bb5/16@0.84 A5/8.@0.76 C6+F5/4@0.79;chordVel=0.6 F6/16@0.92 D6/8.@0.8",
+          "low": "A3/4@0.52 F4/8@0.37 C4/8@0.34 Bb3/4@0.54 F4/8@0.4 D4/8@0.37",
+          "box": "r/2 C7/4@0.33 F7/16@0.42 D7/8.@0.36",
+          "cl": "C5/2@0.46;(1 D5/2@0.54",
+          "vc": "F4/2@0.6;(1 D4/2@0.62",
+          "gtr": "r/8 C4/8@0.35 F4/8@0.38 A4/8@0.41 r/8 D4/8@0.38 F4/8@0.41 A4/8@0.42",
+          "bass": "A1/2@0.57 Bb1/2@0.6",
+          "bar": "tempoAt=144:69 F/A Bbmaj7@3"
+        },
+        {
+          "mel": "G5/4@0.66 F5/16@0.59 E5/8.@0.53 F5/2@0.5",
+          "low": "G3/4@0.44 C4/4@0.4 F3+C4+A4/2@0.42;arp=up;chordVel=0.319,0.319",
+          "box": "r/2 r/8 C6/8@0.29 G6/16@0.38 F6/8.@0.33",
+          "cl": "D5/4@0.46 C5/2.@0.4;1)",
+          "vc": "Bb3/2@0.5 A3/2@0.43;1)",
+          "bass": "G1/4@0.48 C2/4@0.46 F1/2@0.5",
+          "bar": "tempo=67 tempoAt=96:60,144:54 Gm7 C7@2 F@3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "First Spoonful",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 106, "key": "A major", "timeSig": [4, 4]},
+  "seed": 1731,
+  "form": ["a"],
+  "tracks": [
+    {"id": "mar", "name": "Main melody: marimba", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.5, "decay": 2, "release": 0.35}}, "mix": {"gainDb": 1.3, "pan": -0.08, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "uke", "name": "Ukulele shells", "kind": "notes", "instrument": {"preset": "ukulele", "params": {"brightness": 0.2, "decay": 1.8, "release": 0.14, "pluckPosition": 0.3}}, "mix": {"gainDb": -9, "pan": 0.3, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "bas", "name": "Dry finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.18, "decay": 8, "release": 0.08, "cutoff": 1000, "damping": 0.05}}, "mix": {"gainDb": -3.4, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}},
+    {"id": "cla", "name": "Clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.35, "release": 0.15, "vibrato": 0.4}}, "mix": {"gainDb": 1.1, "pan": -0.28, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "glo", "name": "Glockenspiel", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.25, "decay": 1.4}}, "mix": {"gainDb": -5.5, "pan": 0.18, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "caj", "name": "Cajon", "kind": "notes", "instrument": {"preset": "cajon", "params": {"brightness": 0.35, "buzz": 0.35, "body": 0.85}}, "mix": {"gainDb": -2.5, "pan": 0.05, "reverbSend": 0.08, "mute": false, "solo": false}},
+    {"id": "sha", "name": "Shaker", "kind": "notes", "instrument": {"preset": "shaker", "params": {"decay": 1.5, "brightness": 0.2}}, "mix": {"gainDb": -5.5, "pan": 0.36, "reverbSend": 0.1, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 0.66, "preDelayMs": 15, "damping": 0.65, "wet": 0.25},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": false
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "First Spoonful",
+      "bars": [
+        {
+          "mar": "A4/8@0.57 C#5/16@0.475 B4/16@0.437 A4/8@0.513 E5/4@0.741 r/8",
+          "uke": "r/2 C#4+G#4/8@0.62;staccato C#4+G#4/8@0.48;staccato",
+          "bas": "A1/8@0.634 r/4. A2/8@0.546 r/8",
+          "bar": "timeSig=6/8 Amaj7"
+        },
+        {
+          "mar": "A4/8@0.589 C#5/16@0.494 B4/16@0.456 A4/8@0.551 F#5/4@0.798 E5/8@0.589",
+          "uke": "r/2 E4+A4/16@0.6 E4+A4/16@0.44 E4+A4/8@0.56;staccato",
+          "bas": "F#2/8@0.616 r/4. F#2/8@0.528 r/8",
+          "bar": "F#m7"
+        },
+        {
+          "mar": "D5/8@0.6 F#5/16@0.55 E5/16@0.49 D5/8@0.48 B4/8@0.42 B4+E5/8@0.96;accent",
+          "uke": "r/8 D4+A4/8@0.5;staccato r/4 D4+E4+G#4+B4/8@0.95;accent;arp=up",
+          "bas": "B1/8@0.68 r/4. E2/8@1;accent",
+          "glo": "r/2 E6/8@0.62",
+          "caj": "r/2 C4+G4/8@0.9",
+          "bar": "timeSig=5/8 tempoAt=96:62.4097 Bm7 E7@5"
+        },
+        {
+          "mar": "C#5/8@0.478 E5/16@0.432 D5/16@0.396 C#5/8@0.442 B4/4@0.423",
+          "uke": "r/4 C#4+G#4/8@0.361;staccato r/8 C#4+G#4/8@0.447;staccato",
+          "bas": "A1/8@0.443 r/4 A2/8@0.377 r/8",
+          "sha": "C4/8@0.44 C4/8@0.26 C4/8@0.36 C4/8@0.26 C4/8@0.32",
+          "bar": "tempo=106 Amaj7"
+        },
+        {
+          "mar": "A4/8@0.513 C#5/16@0.456 B4/16@0.437 A4/8@0.532 G5/8@0.722 A5/16@0.532 G5/16@0.57",
+          "uke": "r/8 C#4+G4/8@0.44;staccato C#4+G4/8@0.51;staccato r/4",
+          "bas": "A1/8@0.504 r/8 A1/8@0.521 r/4",
+          "sha": "C4/8@0.46 C4/8@0.28 C4/8@0.4 r/4",
+          "bar": "A7"
+        },
+        {
+          "mar": "D5+F#5/4.@0.98;accent D5/8@0.64 E5/8@0.7 F#5/8@0.77",
+          "uke": "D4+F#4+A4+D5/8@0.92;accent;arp=up r/8 F#4+B4/8@0.6 F#4+B4/8@0.72 r/8 F#4+B4/8@0.62",
+          "bas": "D2/4@1;accent r/8 D2/8@0.72 r/8 D3/8@0.62",
+          "cla": "F#4/2.@0.627;(1",
+          "glo": "F#6/4.@0.6 r/4.",
+          "caj": "C4/8@1 r/4 G4/8@0.62 r/8 G4/8@0.34",
+          "sha": "C4/8@0.78 C4/8@0.4 C4/8@0.5 C4/8@0.66 C4/16@0.34 C4/16@0.28 C4/8@0.48",
+          "bar": "timeSig=6/8 D6"
+        },
+        {
+          "mar": "D5+F5/4.@0.9 D5/8@0.55 E5/8@0.6 F5/8@0.66 F5+G#5/4@1;accent",
+          "uke": "D4+F4+A4+B4/8@0.88;arp=up r/8 F4+B4/8@0.55 F4+B4/8@0.62 r/4 C#4+F4+G#4+B4/8@1;accent;arp=up F4+B4/8@0.6",
+          "bas": "D2/4@0.92 r/8 D2/8@0.68 r/4 C#2/8@1;accent C#2/8@0.7",
+          "cla": "F4/2.@0.532;1) B4/4@0.817",
+          "glo": "r/2. G#6/4@0.62",
+          "caj": "C4/8@0.92 r/4 G4/8@0.6 r/4 C4+G4/8@1 G4/8@0.38",
+          "sha": "C4/8@0.74 C4/8@0.4 C4/8@0.48 C4/8@0.6 r/4 C4/8@0.82 C4/8@0.44",
+          "bar": "timeSig=8/8 tempoAt=96:94,120:86.337,144:108.8929 Dm6 C#7@7"
+        },
+        {
+          "mar": "r/8 A#4/8@0.386 C#5/8@0.445 F#5/4@0.571 E5/8@0.437",
+          "uke": "E4+A#4/8@0.426;staccato r/4. E4+A#4/8@0.38;staccato E4+A#4/16@0.319 E4+A#4/16@0.274",
+          "bas": "F#2/8@0.461 r/2 F#2/8@0.374",
+          "cla": "A#4/2~@0.487;(1 A#4/8@0.487 r/8",
+          "bar": "timeSig=6/8 tempo=106 F#7"
+        },
+        {
+          "mar": "B4/8@0.454 D#5/16@0.412 C#5/16@0.378 B4/8@0.437 F#5/8@0.571 E5/8@0.504 D5/8@0.445 B4/8@0.386 G#4/8@0.353",
+          "uke": "r/4 D#4+A4/8@0.385;staccato D#4+A4/8@0.326;staccato D4+G#4/8@0.37;staccato r/4.",
+          "bas": "B1/8@0.446 r/8 B2/8@0.374 r/8 E2/8@0.446 r/4.",
+          "cla": "A4/2@0.443;1) G#4/4@0.394 r/4",
+          "bar": "timeSig=8/8 B7 E7@5"
+        },
+        {
+          "mar": "A3+A4/8@0.94;accent C#4+C#5/16@0.68 B3+B4/16@0.64 A3+A4/8@0.74 E4+E5/4@0.96 r/8",
+          "uke": "C#4+E4+A4+C#5/8@0.96;accent;arp=up r/4. C#4+G#4/8@0.76 C#4+G#4/16@0.6 C#4+G#4/16@0.52",
+          "bas": "A1/4@1;accent A2/8@0.66 r/8 A1/8@0.8 A2/8@0.62",
+          "cla": "A4/4.@0.84 r/4.",
+          "glo": "A5/4.@0.52 E6/4@0.54 r/8",
+          "caj": "C4+G4/8@0.96 r/4 G4/8@0.66 C4/8@0.56 G4/8@0.36",
+          "sha": "C4/8@0.8 C4/16@0.38 C4/16@0.3 C4/8@0.48 C4/8@0.68 C4/8@0.42 C4/16@0.46 C4/16@0.34",
+          "bar": "timeSig=6/8 Amaj7"
+        },
+        {
+          "mar": "A3+A4/8@0.78 C#4+C#5/16@0.66 B3+B4/16@0.62 A3+A4/8@0.74 F#4+F#5/4@0.97",
+          "uke": "F#4+B4/8@0.66 r/8 F#4+B4/8@0.54 r/8 F#4+B4/8@0.72",
+          "bas": "D2/8@0.8 r/8 D3/8@0.6 r/8 D2/8@0.74",
+          "glo": "r/4. F#6/4@0.56",
+          "caj": "C4/8@0.82 r/4 G4/8@0.7 G4/16@0.3 G4/16@0.42",
+          "sha": "C4/8@0.72 C4/8@0.4 C4/8@0.5 C4/8@0.66 C4/16@0.42 C4/16@0.34",
+          "bar": "timeSig=5/8 D6"
+        },
+        {
+          "mar": "B3+B4/8@0.82 D4+D5/16@0.7 C#4+C#5/16@0.66 B4/8@0.74 G#5/16@0.6 G#5/16@0.42 G#5/16@0.48 G#5/16@0.56",
+          "uke": "D4+G#4/8@0.7;staccato D4+G#4/8@0.56;staccato D4+G#4/16@0.5 r/4 r/16",
+          "bas": "E2/8@0.82 E3/8@0.62 E2/8@0.72 r/4",
+          "glo": "r/4. G#6/4@0.34",
+          "caj": "C4/8@0.84 r/8 G4/16@0.52 G4/16@0.64 r/4",
+          "sha": "C4/8@0.72 C4/8@0.42 C4/8@0.54 r/4",
+          "bar": "E7"
+        },
+        {
+          "mar": "F#5+A5/4.@1;accent A4+F#5/8@0.76 E5+G#5/4@0.92 B4+E5/8@0.74",
+          "uke": "D4+F#4+A4+C#5/8@0.9;accent;arp=up r/8 F#4+C#5/8@0.66 F#4+C#5/8@0.74 G#4+D5/8@0.82 r/8 G#4+D5/8@0.64",
+          "bas": "D2/4@1;accent D3/8@0.66 D2/8@0.74 E2/8@0.9 r/8 E3/8@0.66",
+          "cla": "F#4/2@0.84;(1 G#4/4.@0.82;1)",
+          "glo": "A6/4.@0.66 r/8 G#6/4@0.5 r/8",
+          "caj": "C4+G4/8@0.86 r/8 G4/8@0.6 r/8 C4/8@0.84 r/8 G4/8@0.56",
+          "sha": "C4/8@0.86 C4/16@0.42 C4/16@0.34 C4/8@0.54 C4/8@0.46 C4/8@0.72 C4/16@0.42 C4/16@0.34 C4/8@0.52",
+          "bar": "timeSig=7/8 Dmaj7 E7@5"
+        },
+        {
+          "mar": "E5/8@0.82 G#5/16@0.72 F#5/16@0.66 E5/8@0.72 C#5/8@0.62 C#5+F#5/4.@0.9",
+          "uke": "E4+B4/8@0.8 r/8 E4+B4/8@0.62 r/8 E4+A4/8@0.76 E4+A4/16@0.54 E4+A4/16@0.46 E4+A4/8@0.64",
+          "bas": "C#2/8@0.86 r/8 C#3/8@0.64 r/8 F#2/8@0.86 r/8 F#2/8@0.68",
+          "cla": "G#4/2@0.72 A4/8@0.84 C#5/16@0.74 B4/16@0.7 A4/8@0.76",
+          "glo": "r/2 F#6/4.@0.5",
+          "caj": "C4/8@0.86 r/8 G4/8@0.6 r/8 C4/8@0.82 r/16 G4/16@0.36 G4/8@0.6",
+          "sha": "C4/8@0.78 C4/16@0.4 C4/16@0.32 C4/8@0.52 C4/8@0.44 C4/8@0.7 C4/8@0.42 C4/16@0.46 C4/16@0.38",
+          "bar": "C#m7 F#m7@5"
+        },
+        {
+          "mar": "D5/8@0.76 F#5/16@0.67 E5/16@0.6 D5/8@0.66 B4/8@0.58 G#4/8@0.55 B4/8@0.62",
+          "uke": "D4+A4/8@0.74 r/8 D4+A4/8@0.6 r/8 D4+G#4/8@0.68 r/8",
+          "bas": "B1/8@0.8 r/8 B2/8@0.64 r/8 E2/8@0.8 r/8",
+          "cla": "F#4/2@0.7;(1 G#4/4@0.74;1)",
+          "caj": "C4/8@0.8 r/8 G4/8@0.58 r/8 C4/8@0.72 G4/16@0.46 G4/16@0.58",
+          "sha": "C4/8@0.7 C4/8@0.36 C4/8@0.54 C4/8@0.34 C4/8@0.58 C4/8@0.36",
+          "bar": "timeSig=6/8 Bm7 E7@5"
+        },
+        {
+          "mar": "A4/8@0.78 C#5/16@0.66 B4/16@0.62 A4/8@0.74 E5+A5/4.@0.92;accent",
+          "uke": "C#4+E4+A4/8@0.72;staccato r/4 C#4+E4+A4+C#5/4.@0.78;arp=up",
+          "bas": "A1/8@0.86 r/4 A1+A2/4.@0.68",
+          "cla": "A4/8@0.74 r/4 C#5/4.@0.9",
+          "glo": "r/4. E6+A6/4.@0.54",
+          "caj": "C4/8@0.8 r/4 C4/4.@0.72",
+          "sha": "r/4. C4/4.@0.74",
+          "bar": "A"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Copper Mileposts",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 127, "key": "Db major", "timeSig": [2, 4]},
+  "seed": 1010,
+  "form": ["call", "roll", "detour", "swap", "coda"],
+  "tracks": [
+    {"id": "acc", "name": "Main melody: accordion", "kind": "notes", "instrument": {"preset": "accordion", "params": {"attack": 0.008, "release": 0.07, "detune": 9, "brightness": 0.8, "tone": 2300, "swell": 0.12}}, "mix": {"gainDb": 4.567, "pan": 0.08, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "pf", "name": "Keyboard riff: piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.7, "release": 0.16}}, "mix": {"gainDb": -0.633, "pan": -0.14, "reverbSend": 0.13, "mute": false, "solo": false}},
+    {"id": "gt", "name": "Electric guitar", "kind": "notes", "instrument": {"preset": "cleanGuitar", "params": {"brightness": 0.55, "release": 0.06}}, "mix": {"gainDb": -5.433, "pan": 0.34, "reverbSend": 0.1, "mute": false, "solo": false}},
+    {"id": "bs", "name": "Bass guitar", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.34}}, "mix": {"gainDb": -1.733, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "rb", "name": "Rubboard", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0", "instrument": {"preset": "shaker", "params": {"decay": 0.5, "brightness": 0.8}}, "mix": {"gainDb": 3.067, "pan": -0.3, "reverbSend": 0.06, "mute": false, "solo": false}},
+    {"id": "kd", "name": "Kick drum", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0", "instrument": {"preset": "kickDrum", "params": {"head": 2, "decay": 0.7, "brightness": 0.45}}, "mix": {"gainDb": 2.067, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}},
+    {"id": "sd", "name": "Snare drum", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0", "instrument": {"preset": "snareDrum", "params": {"snare": 2, "decay": 0.6, "brightness": 0.45}}, "mix": {"gainDb": 3.067, "pan": 0.05, "reverbSend": 0.1, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.1, "preDelayMs": 12, "damping": 0.55, "wet": 0.16},
+    "driveDb": 0,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "call",
+      "name": "The riff and its answer",
+      "mix": {"acc": {"gainDb": -1}, "pf": {"gainDb": -1}},
+      "bars": [
+        {
+          "pf": "Db3+Db4/8@0.565 Db4+Db5/8@0.811;accent B3+B4/8@0.672 Bb3+Bb4/8@0.607",
+          "rb": "drums steps=0.398,0,0.612,0,0.418,0,0.645,0",
+          "kd": "silent",
+          "sd": "silent",
+          "bar": "Db Db7@2"
+        },
+        {
+          "pf": "Ab3+Ab4/8.@0.731 F3+F4/16@0.51 Ab3+Ab4/4@0.64",
+          "rb": "drums steps=0.42,0,0.632,0,0.422,0,0.652,0.339",
+          "kd": "silent",
+          "sd": "silent",
+          "bar": "Db"
+        },
+        {
+          "acc": "r/8 E5/16@0.406;acciaccatura F5/8@0.757;staccato Eb5/16@0.57 Db5/16@0.541 Bb4/8@0.501;staccato",
+          "pf": "F3+Ab3+Db4/8@0.434;staccato r/8 Gb3+Bb3+Db4/8@0.446;staccato r/8",
+          "rb": "drums steps=0.452,0.22,0.67,0.272,0.447,0.232,0.686,0.273",
+          "kd": "drums steps=0.598,0,0,0,0.525,0,0,0",
+          "sd": "silent",
+          "bar": "Db Gb@2"
+        },
+        {
+          "acc": "Db5/8.@0.708 Ab4/16@0.469 Db5/8@0.63;staccato r/8",
+          "pf": "F3+Ab3+Db4/8@0.426;staccato r/8 r/4",
+          "bs": "r/4 Ab1/8@0.561 C2/8@0.643",
+          "rb": "drums steps=0.462,0.209,0.669,0.253,0.43,0,0.704,0",
+          "kd": "drums steps=0.602,0,0,0,0,0,0,0",
+          "sd": "silent",
+          "bar": "Db"
+        },
+        {
+          "pf": "Db3+Db4/8@0.592 Db4+Db5/8@0.821;accent B3+B4/8@0.711 Bb3+Bb4/8@0.649",
+          "gt": "r/8 Db4+F4+Ab4/8@0.518;staccato r/8 B3+F4+Ab4/8@0.524;staccato",
+          "bs": "Db2/8.@0.759 Db2/16@0.534 F2/8@0.606 Ab2/8@0.65",
+          "rb": "drums steps=0.523,0.246,0.728,0.289,0.469,0.229,0.743,0.291",
+          "kd": "drums steps=0.749,0,0,0,0.591,0,0,0",
+          "sd": "silent",
+          "bar": "Db Db7@2"
+        },
+        {
+          "acc": "r/4 r/8 Db5/16@0.448 Eb5/16@0.53",
+          "pf": "Ab3+Ab4/8.@0.767 F3+F4/16@0.533 Ab3+Ab4/8@0.68 r/8",
+          "gt": "r/8 Db4+F4+Ab4/8@0.498;staccato r/4",
+          "bs": "Db2/4@0.732 Ab2/8@0.606 F2/8@0.567",
+          "rb": "drums steps=0.511,0.228,0.724,0.27,0.491,0.301,0.743,0.428",
+          "kd": "drums steps=0.719,0,0,0.389,0,0,0.554,0",
+          "sd": "drums steps=0,0,0,0,0,0,0.293,0.403",
+          "bar": "Db"
+        },
+        {
+          "acc": "F5/8@0.727;staccato Gb5/16@0.65 F5/16@0.596 Eb5/8@0.661;staccato Db5/8@0.554;staccato",
+          "pf": "F3+Ab3+Db4/8@0.48 r/8 Gb3+Bb3+Db4/8@0.485 r/8",
+          "gt": "r/8 Db4+F4+Bb4/8@0.518;staccato r/8 Db4+Gb4+Bb4/8@0.545;staccato",
+          "bs": "Bb1/8.@0.744 F2/16@0.538 Eb2/8@0.71 Gb2/8@0.612",
+          "rb": "drums steps=0.539,0.27,0.731,0.302,0.494,0.268,0.753,0.351",
+          "kd": "drums steps=0.734,0,0,0,0.585,0,0,0",
+          "sd": "drums steps=0,0,0,0,0.62,0,0,0",
+          "bar": "Bbm7 Ebm7@2"
+        },
+        {
+          "acc": "Eb5/8.@0.758 C5/16@0.529 Eb5/4@0.702",
+          "pf": "Gb3+C4+Eb4/8.@0.582 r/16 Ab3/16@0.524 Bb3/16@0.576 B3/16@0.629 C4/16@0.712",
+          "gt": "r/8 C4+Gb4+Ab4/8@0.569;staccato r/8 C4+Gb4+Ab4/16@0.5;staccato C4+Gb4+Ab4/16@0.581;staccato",
+          "bs": "Ab2/8.@0.791 Eb2/16@0.537 Ab1/8@0.707 C2/8@0.707",
+          "rb": "drums steps=0.561,0.288,0.75,0.329,0.609,0.447,0.697,0.79",
+          "kd": "drums steps=0.759,0,0,0,0.658,0,0.69,0",
+          "sd": "drums steps=0,0,0,0,0.595,0.34,0.515,0.71",
+          "bar": "Ab7"
+        }
+      ]
+    },
+    {
+      "id": "roll",
+      "name": "Rolling",
+      "bars": [
+        {
+          "pf": "Db3+Db4/8@0.657 Db4+Db5/8@0.856;accent B3+B4/8@0.77 Bb3+Bb4/8@0.701",
+          "gt": "r/8 Db4+F4+Ab4/8@0.611;staccato r/8 B3+F4+Ab4/8@0.643;staccato",
+          "bs": "Db2/8.@0.852 Db2/16@0.569 Ab2/8@0.748 B2/8@0.688",
+          "rb": "drums steps=0.599,0.282,0.82,0.338,0.564,0.283,0.852,0.409",
+          "kd": "drums steps=0.89,0,0,0.466,0,0,0.621,0",
+          "sd": "drums steps=0,0,0,0,0.83,0,0,0.26",
+          "bar": "Db Db7@2"
+        },
+        {
+          "pf": "Ab3+Ab4/8.@0.794 F3+F4/16@0.551 Ab3+Ab4/4@0.728",
+          "gt": "r/8 Db4+F4+Ab4/8@0.602;staccato r/8 Db4+F4+Ab4/16@0.49;staccato Db4+F4+Ab4/16@0.6;staccato",
+          "bs": "Db3/8.@0.794 Ab2/16@0.563 F2/8@0.714 Db2/8@0.665",
+          "rb": "drums steps=0.6,0.268,0.813,0.347,0.558,0.456,0.861,0.564",
+          "kd": "drums steps=0.87,0,0,0.451,0,0,0.593,0.474",
+          "sd": "drums steps=0,0,0,0,0.814,0,0,0.252",
+          "bar": "Db"
+        },
+        {
+          "acc": "r/8 E5/16@0.45;acciaccatura F5/8@0.821;staccato Eb5/16@0.671 Db5/16@0.589 Bb4/8@0.551;staccato",
+          "pf": "F3+Ab3+Db4/8.@0.51;staccato F3+Ab3+Db4/8.@0.467;staccato Gb3+Bb3+Db4/8@0.529;staccato",
+          "gt": "r/8 Db4+F4+Ab4/8@0.619;staccato r/8 Db4+Gb4+Bb4/8@0.629;staccato",
+          "bs": "Db2/8.@0.822 F2/16@0.57 Gb2/8@0.774 Bb2/8@0.651",
+          "rb": "drums steps=0.594,0.283,0.831,0.33,0.571,0.273,0.851,0.412",
+          "kd": "drums steps=0.889,0,0,0.454,0,0,0.623,0",
+          "sd": "drums steps=0,0,0.223,0,0.802,0,0,0.232",
+          "bar": "Db Gb@2"
+        },
+        {
+          "acc": "F4+Db5/8.@0.775 Ab4/16@0.494 F4+Db5/8@0.682;staccato r/8",
+          "pf": "F3+Ab3+Db4/8@0.513;staccato r/8 r/8 F4/8@0.534",
+          "gt": "r/8 Db4+F4+Ab4/8@0.606;staccato Db4+F4+Ab4/16@0.43;staccato Db4+F4+Ab4/16@0.519;staccato Db4+F4+Ab4/8@0.621;staccato",
+          "bs": "Db3/8@0.781 Ab2/8@0.623 r/8 F2/8@0.699",
+          "rb": "drums steps=0.596,0.285,0.817,0.345,0.632,0.627,0.4,0.851",
+          "kd": "drums steps=0.882,0,0,0,0.498,0,0.621,0",
+          "sd": "drums steps=0,0,0,0,0.829,0,0.288,0.45",
+          "bar": "Db"
+        },
+        {
+          "pf": "Gb3+Gb4/8@0.674 Gb4+Gb5/8@0.87;accent E4+E5/8@0.784 Eb4+Eb5/8@0.731",
+          "gt": "r/8 Db4+Gb4+Bb4/8@0.654;staccato r/8 Db4+E4+Bb4/8@0.699;staccato",
+          "bs": "Gb2/8.@0.846 Gb2/16@0.592 Db2/8@0.735 E2/8@0.688",
+          "rb": "drums steps=0.599,0.274,0.809,0.331,0.567,0.282,0.85,0.4",
+          "kd": "drums steps=0.903,0,0,0.465,0,0,0.616,0",
+          "sd": "drums steps=0,0,0,0,0.82,0,0,0.249",
+          "bar": "Gb Gb7@2"
+        },
+        {
+          "acc": "r/4 r/8 Eb5/16@0.519 F5/16@0.602",
+          "pf": "Db4+Db5/8.@0.807 Bb3+Bb4/16@0.571 Db4+Db5/4@0.731",
+          "gt": "r/8 Db4+Gb4+Bb4/8@0.639;staccato r/8 Db4+Gb4+Bb4/16@0.531;staccato Db4+Gb4+Bb4/16@0.582;staccato",
+          "bs": "Gb2/8.@0.817 Db2/16@0.546 Bb1/8@0.734 Db2/8@0.653",
+          "rb": "drums steps=0.608,0.289,0.815,0.329,0.556,0.31,0.889,0",
+          "kd": "drums steps=0.89,0,0,0.461,0,0,0.62,0",
+          "sd": "drums steps=0,0,0,0,0.827,0,0.261,0",
+          "bar": "Gb"
+        },
+        {
+          "acc": "Gb5/8@0.738;staccato Bb5/8@0.841 Ab5/16@0.744 Gb5/16@0.68 Eb5/8@0.632;staccato",
+          "pf": "Gb3+Bb3+Eb4/8@0.535;staccato r/16 Gb3+Bb3+Eb4/16@0.45;staccato r/8 Gb3+Bb3+Db4/8@0.511;staccato",
+          "gt": "r/8 Db4+Gb4+Bb4/8@0.62;staccato r/16 Db4+Gb4+Bb4/16@0.494;staccato Db4+Gb4+Bb4/8@0.661;staccato",
+          "bs": "Gb2/8.@0.834 Bb2/16@0.565 Db3/8@0.759 Bb2/8@0.657",
+          "rb": "drums steps=0.611,0.274,0.831,0.334,0.561,0.281,0.851,0.408",
+          "kd": "drums steps=0.882,0,0.527,0,0,0,0.651,0",
+          "sd": "drums steps=0,0,0,0,0.82,0,0,0.256",
+          "bar": "Gb"
+        },
+        {
+          "acc": "Ab4+F5/8.@0.806 Db5/16@0.554 Ab4+F5/8@0.749;staccato r/8",
+          "pf": "Ab3+Db4+F4/8@0.516;staccato r/8 Ab3/16@0.47 Bb3/16@0.495 Ab3/16@0.472 F3/16@0.452",
+          "gt": "r/8 Db4+F4+Ab4/8@0.638;staccato r/8 Db4+F4+Ab4/8@0.652;staccato",
+          "bs": "Ab2/8.@0.8 F2/16@0.569 Db2/8@0.733 F2/8@0.685",
+          "rb": "drums steps=0.612,0.278,0.824,0.338,0.643,0.446,0.66,0.874",
+          "kd": "drums steps=0.887,0,0,0.463,0,0,0.65,0",
+          "sd": "drums steps=0,0,0.247,0,0.811,0.273,0.393,0.562",
+          "bar": "Db/Ab Db@2"
+        },
+        {
+          "acc": "C5+Ab5/8.@0.824;accent Gb5/16@0.656 Eb5/8@0.708;staccato C5/8@0.593;staccato",
+          "pf": "Gb3+C4+Eb4/8.@0.667;staccato Gb3+C4/16@0.471 Gb3+C4+Eb4/8@0.555;staccato r/8",
+          "gt": "r/8 C4+Gb4+Ab4/8@0.671;staccato r/8 C4+Gb4+Ab4/8@0.635;staccato",
+          "bs": "Ab2/8.@0.868 Eb2/16@0.572 Ab1/8@0.773 C2/8@0.671",
+          "rb": "drums steps=0.631,0.283,0.849,0.355,0.575,0.285,0.883,0.411",
+          "kd": "drums steps=0.909,0,0,0.453,0,0,0.63,0",
+          "sd": "drums steps=0,0,0,0,0.862,0,0,0.268",
+          "bar": "Ab7"
+        },
+        {
+          "acc": "Bb4+Gb5/8.@0.817;accent E5/16@0.628 Db5/8@0.653;staccato Bb4/8@0.549;staccato",
+          "pf": "E3+Bb3+Db4/8.@0.632;staccato E3+Bb3/16@0.473 E3+Bb3+Db4/8@0.532;staccato r/8",
+          "gt": "r/8 Db4+E4+Bb4/8@0.664;staccato r/8 Db4+E4+Bb4/8@0.605;staccato",
+          "bs": "Gb2/8.@0.858 Db2/16@0.566 Gb1/8@0.773 Bb1/8@0.678",
+          "rb": "drums steps=0.645,0.272,0.859,0.364,0.591,0.272,0.872,0.402",
+          "kd": "drums steps=0.891,0,0,0.46,0,0,0.63,0",
+          "sd": "drums steps=0,0,0,0,0.816,0,0,0.258",
+          "bar": "Gb7"
+        },
+        {
+          "acc": "Db5/16@0.601 Eb5/16@0.676 F5/8@0.787 Eb5/16@0.691 C5/16@0.594 Ab4/8@0.552;staccato",
+          "pf": "F3+Ab3+Db4/8@0.582;staccato r/8 Gb3+C4+Eb4/8@0.617;staccato r/8",
+          "gt": "r/8 Db4+F4+Ab4/8@0.605;staccato r/8 C4+Gb4+Ab4/8@0.689;staccato",
+          "bs": "Db2/8@0.779 F2/8@0.691 Ab2/8@0.746 Ab1/8@0.728",
+          "rb": "drums steps=0.623,0.276,0.85,0.345,0.599,0.301,0.86,0.434",
+          "kd": "drums steps=0.887,0,0,0,0.589,0,0.651,0",
+          "sd": "drums steps=0,0,0,0,0.824,0,0,0.269",
+          "bar": "Db Ab7@2"
+        },
+        {
+          "acc": "F4+Db5/8@0.807;accent r/8 r/4",
+          "pf": "F3+Ab3+Db4/8@0.733;accent r/8 Eb3+A3+C4+F4/8@0.813;accent r/8",
+          "gt": "Db4+F4+Ab4/8@0.72;accent r/8 C4+F4+A4/8@0.754;accent r/8",
+          "bs": "Db2/8@0.856;accent r/8 F2/8@0.878;accent A1/8@0.713",
+          "rb": "drums steps=0.869,0,0,0,0.869,0,0.443,0.658",
+          "kd": "drums steps=0.943,0,0,0,0.927,0,0,0",
+          "sd": "drums steps=0.848,0,0,0,0,0,0.47,0.672",
+          "bar": "Db F7@2"
+        }
+      ]
+    },
+    {
+      "id": "detour",
+      "name": "Minor detour",
+      "mix": {"acc": {"gainDb": -1.8}, "pf": {"gainDb": 0.5}, "rb": {"gainDb": -1}},
+      "bars": [
+        {
+          "acc": "Bb4/8@0.499;(1 Bb5/4.@0.738;tenuto",
+          "pf": "Bb3/16@0.511 Db4/16@0.356 F4/16@0.431 Bb3/16@0.473 Db4/16@0.35 F4/16@0.428 Db4/16@0.385 F4/16@0.407",
+          "bs": "Bb1/4.@0.657 F2/8@0.485",
+          "rb": "drums steps=0,0,0.463,0,0,0,0.493,0",
+          "kd": "drums steps=0.549,0,0,0,0,0,0,0",
+          "sd": "silent",
+          "bar": "Bbm"
+        },
+        {
+          "acc": "Ab5/4@0.658 Gb5/4@0.591;1)",
+          "pf": "Ab3/16@0.48 C4/16@0.348 F4/16@0.411 C4/16@0.374 Gb3/16@0.455 Bb3/16@0.349 Eb4/16@0.425 Bb3/16@0.349",
+          "bs": "F2/4@0.602 Eb2/4@0.566",
+          "rb": "drums steps=0,0,0.453,0,0,0,0.505,0",
+          "kd": "drums steps=0.557,0,0,0,0,0,0,0",
+          "sd": "silent",
+          "bar": "Fm7 Ebm7@2"
+        },
+        {
+          "acc": "F5/4.@0.639;(1 Db5/8@0.463",
+          "pf": "F3/16@0.485 Ab3/16@0.327 Db4/16@0.409 F3/16@0.449 Ab3/16@0.348 Db4/16@0.409 Ab3/16@0.368 Db4/16@0.396",
+          "bs": "Db2/4.@0.618 Ab1/8@0.469",
+          "rb": "drums steps=0,0,0.47,0,0,0,0.506,0",
+          "kd": "drums steps=0.565,0,0,0,0,0,0,0",
+          "sd": "silent",
+          "bar": "Db"
+        },
+        {
+          "acc": "F5/4.@0.563;1) r/8",
+          "pf": "F3/16@0.456 A3/16@0.394 Eb4/16@0.464 F3/16@0.454 A3/16@0.389 Eb4/16@0.473 C4/16@0.452 A3/16@0.436",
+          "bs": "F2/4.@0.586 A1/8@0.532",
+          "rb": "drums steps=0,0,0.457,0,0,0.312,0.492,0.338",
+          "kd": "drums steps=0.554,0,0,0,0,0,0,0",
+          "sd": "silent",
+          "bar": "F7"
+        },
+        {
+          "acc": "r/4 Db5/4~@0.402",
+          "pf": "Bb2+Bb3/8@0.576 Bb3+Bb4/8@0.781;accent Ab3+Ab4/8@0.676 Gb3+Gb4/8@0.606",
+          "gt": "F4/16@0.443 Bb4/16@0.359 Db5/16@0.404 F4/16@0.433 Bb4/16@0.359 Db5/16@0.394 Bb4/16@0.354 Db5/16@0.397",
+          "bs": "Bb1/4.@0.657 Bb1/8@0.489",
+          "rb": "drums steps=0.511,0.213,0.265,0.456,0.219,0.262,0.482,0.247",
+          "kd": "drums steps=0.603,0,0,0.417,0,0,0.41,0",
+          "sd": "silent",
+          "bar": "Bbm"
+        },
+        {
+          "acc": "Db5/4@0.445;(1 C5/4@0.507",
+          "pf": "F3+F4/8.@0.722 Db3+Db4/16@0.492 F3+F4/4@0.633",
+          "gt": "F4/16@0.441 Bb4/16@0.345 Db5/16@0.4 Bb4/16@0.336 F4/16@0.457 Ab4/16@0.357 C5/16@0.419 Ab4/16@0.336",
+          "bs": "Ab1/4.@0.633 Ab1/8@0.514",
+          "rb": "drums steps=0.526,0.211,0.252,0.464,0.222,0.253,0.486,0.233",
+          "kd": "drums steps=0.606,0,0,0.413,0,0,0.401,0",
+          "sd": "silent",
+          "bar": "Bbm/Ab Fm/Ab@2"
+        },
+        {
+          "acc": "Bb4/2@0.449;1)",
+          "pf": "Gb2+Gb3/8@0.538 Gb3+Gb4/8@0.746 F3+F4/8@0.618 Eb3+Eb4/8@0.567",
+          "gt": "Gb4/16@0.466 Bb4/16@0.331 Db5/16@0.386 Gb4/16@0.442 Bb4/16@0.359 Db5/16@0.419 Bb4/16@0.373 Db5/16@0.394",
+          "bs": "Gb1/4.@0.653 Gb1/8@0.516",
+          "rb": "drums steps=0.531,0.213,0.25,0.468,0.223,0.267,0.471,0.245",
+          "kd": "drums steps=0.596,0,0,0.412,0,0,0.391,0",
+          "sd": "silent",
+          "bar": "Gb"
+        },
+        {
+          "acc": "A4/4.@0.538 r/8",
+          "pf": "C3+C4/8.@0.666 A2+A3/16@0.48 C3+C4/4@0.632",
+          "gt": "F4/16@0.478 A4/16@0.377 C5/16@0.452 F4/16@0.478 A4/16@0.391 Eb5/16@0.501 C5/16@0.46 A4/16@0.406",
+          "bs": "F1/4@0.67 A1/8@0.571 C2/8@0.61",
+          "rb": "drums steps=0.518,0.213,0.263,0.451,0.258,0.319,0.492,0.412",
+          "kd": "drums steps=0.604,0,0,0.427,0,0,0.408,0",
+          "sd": "drums steps=0,0,0,0,0,0,0.253,0.343",
+          "bar": "F7"
+        },
+        {
+          "acc": "Bb4/8.@0.582 Gb4/16@0.425 Bb4/8@0.533;staccato r/8",
+          "pf": "Gb3+Bb3+Db4/8@0.453 Gb3+Bb3+Db4/8@0.415 Gb3+Bb3+Db4/8@0.444 Eb4+Bb4/8@0.584",
+          "gt": "r/8 Db4+Gb4+Bb4/8@0.444;staccato r/8 Db4+Gb4+Bb4/8@0.489;staccato",
+          "bs": "Eb2/8@0.65 Eb2/8@0.531 Eb2/8@0.607 Eb2/8@0.56",
+          "rb": "drums steps=0.46,0.25,0.576,0.248,0.462,0.236,0.614,0.306",
+          "kd": "drums steps=0.616,0,0,0,0.548,0,0,0",
+          "sd": "drums steps=0,0,0,0,0.436,0,0,0",
+          "bar": "Ebm7"
+        },
+        {
+          "acc": "C5/8.@0.669 Ab4/16@0.481 C5/8@0.624;staccato r/8",
+          "pf": "Gb3+C4+Eb4/8@0.489 Gb3+C4+Eb4/8@0.461 Gb3+C4+Eb4/8@0.49 Gb4+C5/8@0.636",
+          "gt": "r/8 C4+Gb4+Ab4/8@0.546;staccato r/8 C4+Gb4+Ab4/8@0.591;staccato",
+          "bs": "Ab1/8@0.718 Ab1/8@0.583 Ab1/8@0.676 C2/8@0.651",
+          "rb": "drums steps=0.511,0.27,0.654,0.294,0.524,0.282,0.694,0.354",
+          "kd": "drums steps=0.675,0,0,0,0.596,0,0,0",
+          "sd": "drums steps=0,0,0,0,0.516,0,0.344,0",
+          "bar": "Ab7"
+        },
+        {
+          "acc": "Bb4+Db5/8.@0.735 Bb4/16@0.546 Bb4+Db5/8@0.699;staccato Db5/8@0.665;staccato",
+          "pf": "F3+Bb3+Db4/8@0.571 F3+Bb3+Db4/8@0.544 Gb3+Bb3+Db4/8@0.622 Gb3+Bb3+Eb4/8@0.667",
+          "gt": "r/8 Db4+F4+Bb4/8@0.619;staccato Db4+Gb4+Bb4/16@0.52;staccato Db4+Gb4+Bb4/16@0.559;staccato Db4+Gb4+Bb4/8@0.665;staccato",
+          "bs": "Bb1/8@0.788 Bb1/8@0.632 Gb2/8@0.784 Gb2/8@0.708",
+          "rb": "drums steps=0.58,0.331,0.74,0.411,0.613,0.448,0.78,0.567",
+          "kd": "drums steps=0.751,0,0.59,0,0.697,0,0.629,0",
+          "sd": "drums steps=0.389,0.274,0.442,0.313,0.522,0.39,0.584,0.486",
+          "bar": "Bbm Gb@2"
+        },
+        {
+          "acc": "C5+Eb5/8.@0.819;accent C5/16@0.618 Eb5+Gb5/8@0.862;accent;staccato r/8",
+          "pf": "Gb3+C4+Eb4/8.@0.795;accent Gb3+C4/16@0.591 Gb3+C4+Gb4/8@0.823;accent r/8",
+          "gt": "C4+Gb4+Ab4/8.@0.771;accent C4+Gb4+Ab4/16@0.57;staccato C4+Gb4+Ab4/8@0.856;accent r/8",
+          "bs": "Ab2/8.@0.878;accent Eb2/16@0.654 Ab1/8@0.907;accent r/8",
+          "rb": "drums steps=0.889,0,0,0.611,0.889,0,0,0",
+          "kd": "drums steps=0.94,0,0,0.592,0.965,0,0,0",
+          "sd": "drums steps=0.857,0,0,0.547,0.912,0,0.663,0.825",
+          "bar": "Ab7"
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "name": "Return, roles swapped",
+      "mix": {"acc": {"gainDb": 0.6}, "gt": {"gainDb": 0.5}},
+      "bars": [
+        {
+          "acc": "Db4/8@0.661;staccato Ab4+Db5/8@0.852;accent Ab4+B4/8@0.795;staccato Gb4+Bb4/8@0.709;staccato",
+          "pf": "F3+Ab3+Db4/8@0.573;staccato r/8 F3+Ab3+B3/8@0.559;staccato r/8",
+          "gt": "r/8 Db4+F4+Ab4/8@0.688;staccato r/8 B3+F4+Ab4/8@0.729;staccato",
+          "bs": "Db2/8.@0.935 Db2/16@0.624 Ab2/16@0.73 Ab2/16@0.549 Bb2/8@0.735",
+          "rb": "drums steps=0.635,0.305,0.868,0.366,0.6,0.295,0.914,0.439",
+          "kd": "drums steps=0.942,0,0,0.499,0,0,0.67,0",
+          "sd": "drums steps=0,0,0,0,0.869,0,0,0.273",
+          "bar": "Db Db7@2"
+        },
+        {
+          "acc": "F4+Ab4/8.@0.81 Db4+F4/16@0.597 F4+Ab4/4@0.757",
+          "pf": "F3+Ab3+Db4/8@0.542;staccato r/8 Db5+F5/16@0.573 Eb5+Gb5/16@0.608 F5+Ab5/8@0.703;staccato",
+          "gt": "r/8 Db4+F4+Ab4/8@0.674;staccato r/16 Db4+F4+Ab4/16@0.529;staccato Db4+F4+Ab4/8@0.667;staccato",
+          "bs": "Db3/8.@0.849 Ab2/16@0.612 F2/8@0.731 Db2/8@0.668",
+          "rb": "drums steps=0.629,0.292,0.887,0.353,0.602,0.491,0.892,0.602",
+          "kd": "drums steps=0.91,0,0,0.503,0,0,0.63,0.531",
+          "sd": "drums steps=0,0,0,0,0.88,0,0,0.291",
+          "bar": "Db"
+        },
+        {
+          "acc": "F4+Ab4/8@0.437;staccato r/8 Gb4+Bb4/8@0.457;staccato r/8",
+          "pf": "r/8 E5/16@0.513;acciaccatura F4+F5/8@0.856;accent Eb4+Eb5/16@0.727 Db4+Db5/16@0.68 Bb3+Bb4/8@0.632",
+          "gt": "r/8 Db4+F4+Ab4/8@0.642;staccato r/8 Db4+Gb4+Bb4/8@0.68;staccato",
+          "bs": "Db2/8.@0.864 F2/16@0.611 Gb2/8@0.808 Bb2/8@0.701",
+          "rb": "drums steps=0.638,0.294,0.884,0.366,0.609,0.293,0.913,0.43",
+          "kd": "drums steps=0.93,0,0,0.501,0,0,0.669,0",
+          "sd": "drums steps=0,0,0.241,0,0.858,0,0,0.258",
+          "bar": "Db Gb@2"
+        },
+        {
+          "acc": "F4+Ab4/8@0.433;staccato r/8 r/4",
+          "pf": "Db4+Db5/8.@0.833 Ab3+Ab4/16@0.586 Db4+Db5/8@0.755 r/8",
+          "gt": "r/8 Db4+F4+Ab4/8@0.644;staccato Db4+F4+Ab4/16@0.462;staccato Db4+F4+Ab4/16@0.558;staccato Db4+F4+Ab4/8@0.678;staccato",
+          "bs": "Db3/8.@0.825 Ab2/16@0.588 Db2/8@0.746 F2/8@0.705",
+          "rb": "drums steps=0.637,0.307,0.878,0.349,0.656,0.66,0.442,0.911",
+          "kd": "drums steps=0.925,0,0,0,0.535,0,0.667,0",
+          "sd": "drums steps=0,0,0,0,0.873,0,0.33,0.49",
+          "bar": "Db"
+        },
+        {
+          "acc": "Gb4/8@0.675;staccato Db5+Gb5/8@0.868;accent Db5+E5/8@0.803;staccato B4+Eb5/8@0.735;staccato",
+          "pf": "Gb2+Gb3/8@0.661 Gb3+Gb4/8@0.809;accent E3+E4/8@0.711 Eb3+Eb4/8@0.663",
+          "gt": "r/8 Db4+Gb4+Bb4/8@0.676;staccato r/8 Db4+E4+Bb4/8@0.737;staccato",
+          "bs": "Gb2/8.@0.931 Gb2/16@0.613 Db3/8@0.77 Bb2/8@0.721",
+          "rb": "drums steps=0.643,0.304,0.89,0.351,0.589,0.291,0.93,0.452",
+          "kd": "drums steps=0.93,0,0,0.512,0,0,0.667,0",
+          "sd": "drums steps=0,0,0,0,0.87,0,0,0.269",
+          "bar": "Gb Gb7@2"
+        },
+        {
+          "acc": "Bb4+Db5/8.@0.815 Gb4+Bb4/16@0.623 Bb4+Db5/4@0.774",
+          "pf": "Db3+Db4/8.@0.742 Bb2+Bb3/16@0.547 Gb4+Bb4/16@0.554 Bb4+Db5/16@0.607 Db5+Gb5/8@0.733;staccato",
+          "gt": "r/8 Db4+Gb4+Bb4/8@0.661;staccato r/8 Db4+Gb4+Bb4/8@0.695;staccato",
+          "bs": "Gb2/8.@0.838 Db2/16@0.587 Gb1/8@0.764 Bb1/8@0.696",
+          "rb": "drums steps=0.64,0.299,0.874,0.37,0.602,0.32,0.942,0",
+          "kd": "drums steps=0.929,0,0,0.491,0,0,0.67,0",
+          "sd": "drums steps=0,0,0,0,0.863,0,0.276,0",
+          "bar": "Gb"
+        },
+        {
+          "acc": "r/8 G5/16@0.449;acciaccatura Ab5/8@0.819;staccato F5/16@0.706 Eb5/16@0.631 Db5/8@0.61;staccato",
+          "pf": "F3+Ab3+Db4/8.@0.546;staccato F3+Ab3+Db4/8.@0.496;staccato F3+Ab3+Db4/8@0.532;staccato",
+          "gt": "r/8 Db4+F4+Ab4/8@0.641;staccato r/16 Db4+F4+Ab4/16@0.515;staccato Db4+F4+Ab4/8@0.684;staccato",
+          "bs": "Db2/8.@0.832 F2/16@0.576 Ab2/8@0.766 Bb2/8@0.689",
+          "rb": "drums steps=0.641,0.304,0.87,0.368,0.604,0.297,0.91,0.449",
+          "kd": "drums steps=0.911,0,0.555,0,0,0,0.667,0",
+          "sd": "drums steps=0,0,0,0,0.88,0,0,0.275",
+          "bar": "Db"
+        },
+        {
+          "acc": "Db5+F5/8.@0.782 Ab4+Db5/16@0.583 Db5+F5/8@0.745;staccato r/8",
+          "pf": "F3+Ab3+Db4/8@0.509;staccato r/8 Ab3/16@0.513 F3/16@0.498 Eb3/16@0.488 Db3/16@0.534",
+          "gt": "r/8 Db4+F4+Ab4/8@0.646;staccato r/8 Db4+F4+Ab4/16@0.551;staccato Db4+F4+Ab4/16@0.636;staccato",
+          "bs": "Ab2/8.@0.797 F2/16@0.592 Db2/8@0.737 Bb1/8@0.705",
+          "rb": "drums steps=0.639,0.311,0.871,0.367,0.669,0.481,0.719,0.909",
+          "kd": "drums steps=0.928,0,0,0.504,0,0,0.648,0",
+          "sd": "drums steps=0,0,0.261,0,0.844,0.289,0.432,0.632",
+          "bar": "Db/Ab Db@2"
+        },
+        {
+          "acc": "C5/8.@0.693 Eb5/16@0.662 Gb5/8@0.772;staccato Ab5/8@0.825;staccato",
+          "pf": "Gb3+C4+Eb4/8.@0.632;staccato Gb3+C4/16@0.505 Gb3+C4+Eb4/8@0.632;staccato Ab3+C4+Gb4/8@0.666;staccato",
+          "gt": "r/8 C4+Gb4+Ab4/8@0.695;staccato C4+Gb4+Ab4/16@0.546;staccato C4+Gb4+Ab4/16@0.569;staccato C4+Gb4+Ab4/8@0.725;staccato",
+          "bs": "Ab1/8.@0.834 C2/16@0.622 Eb2/8@0.745 Gb2/8@0.797",
+          "rb": "drums steps=0.638,0.309,0.891,0.354,0.607,0.299,0.915,0.441",
+          "kd": "drums steps=0.943,0,0,0.507,0,0,0.659,0",
+          "sd": "drums steps=0,0,0,0,0.865,0,0.295,0.398",
+          "bar": "Ab7"
+        },
+        {
+          "acc": "Db5+Bb5/8.@0.877;accent Ab5/16@0.759 F5/8@0.771;staccato Db5/8@0.653;staccato",
+          "pf": "F3+Bb3+Db4/8.@0.792;accent F3+Bb3/16@0.549 F3+Bb3+Db4/8@0.608;staccato r/8",
+          "gt": "Db4+F4+Bb4/8.@0.788;accent Db4+F4+Bb4/16@0.534;staccato r/8 Db4+F4+Bb4/8@0.695;staccato",
+          "bs": "Bb2/8.@0.944;accent F2/16@0.631 Db2/8@0.767 Bb1/8@0.702",
+          "rb": "drums steps=0.931,0.359,0.811,0.37,0.588,0.294,0.891,0.451",
+          "kd": "drums steps=0.981,0,0,0.518,0,0,0.621,0",
+          "sd": "drums steps=0.711,0,0,0,0.89,0,0,0.287",
+          "bar": "Bbm"
+        },
+        {
+          "acc": "Bb4/16@0.598 Db5/16@0.666 Gb5/8@0.807 F5/16@0.744 Eb5/16@0.684 C5/8@0.613;staccato",
+          "pf": "Gb3+Bb3+Db4/8@0.603;staccato r/8 Gb3+C4+Eb4/8@0.662;staccato r/8",
+          "gt": "r/8 Db4+Gb4+Bb4/8@0.654;staccato r/8 C4+Gb4+Ab4/8@0.708;staccato",
+          "bs": "Gb2/8.@0.81 Bb2/16@0.608 Ab2/8@0.795 C2/8@0.72",
+          "rb": "drums steps=0.637,0.304,0.871,0.354,0.603,0.307,0.92,0.442",
+          "kd": "drums steps=0.911,0,0,0,0.591,0,0.703,0",
+          "sd": "drums steps=0,0,0,0,0.891,0,0,0.286",
+          "bar": "Gb Ab7@2"
+        },
+        {
+          "acc": "F4+Db5/8.@0.802 Ab4/16@0.536 F4+Db5/8@0.73;staccato r/8",
+          "pf": "F3+Ab3+Db4/8@0.709 r/8 r/16 Ab3/16@0.534 Bb3/16@0.605 C4/16@0.668",
+          "gt": "r/8 Db4+F4+Ab4/8@0.636;staccato Db4+F4+Ab4/8@0.642;staccato r/8",
+          "bs": "Db2/8.@0.844 Ab1/16@0.577 Db2/8@0.787 r/8",
+          "rb": "drums steps=0.671,0.299,0.869,0.403,0.904,0,0.504,0.697",
+          "kd": "drums steps=0.917,0,0,0.533,0.799,0,0,0",
+          "sd": "drums steps=0,0,0,0,0.862,0,0,0",
+          "bar": "Db"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Last mileposts",
+      "bars": [
+        {
+          "acc": "Db4/8@0.655;staccato Db5/8@0.847;accent B4/8@0.778;staccato Bb4/8@0.697;staccato",
+          "pf": "Db3+Db4/8@0.673 Db4+Db5/8@0.869;accent B3+B4/8@0.791 Bb3+Bb4/8@0.735",
+          "gt": "Db4+F4+Ab4/8@0.758;accent r/8 r/4",
+          "bs": "Db2/8@0.905;accent r/8 r/4",
+          "rb": "drums steps=0.887,0,0,0,0,0,0,0",
+          "kd": "drums steps=0.943,0,0,0,0,0,0,0",
+          "sd": "drums steps=0.868,0,0,0,0,0,0,0",
+          "bar": "Db Db7@2"
+        },
+        {
+          "acc": "Ab4/8.@0.784 F4/16@0.553 Ab4/8@0.729;staccato r/8",
+          "pf": "Ab3+Ab4/8.@0.811 F3+F4/16@0.593 Ab3+Ab4/8@0.735 r/8",
+          "gt": "Db4+F4+Ab4/8.@0.694 Db4+F4+Ab4/16@0.519;staccato Db4+F4+Ab4/8@0.643;staccato r/8",
+          "bs": "Ab2/8.@0.795 F2/16@0.59 Ab2/8@0.735 r/8",
+          "rb": "drums steps=0.805,0,0,0.562,0.762,0,0.602,0.763",
+          "kd": "drums steps=0.806,0,0,0.532,0.735,0,0,0",
+          "sd": "drums steps=0.592,0,0,0.444,0.709,0,0.438,0.592",
+          "bar": "Db"
+        },
+        {
+          "acc": "Bb4+Db5/8.@0.595 Gb4+Bb4/16@0.409 Bb4+Db5/8@0.543;staccato r/8",
+          "gt": "Db4+Gb4+Bb4/2@0.436;arp=up",
+          "bs": "Gb2/4.@0.566 r/8",
+          "rb": "drums steps=0,0,0.436,0,0,0,0.49,0",
+          "kd": "silent",
+          "sd": "silent",
+          "bar": "Gb"
+        },
+        {
+          "pf": "Db4+Db5/8.@0.544 A3+A4/16@0.392 Db4+Db5/4@0.49",
+          "gt": "Db4+Gb4+A4/2@0.415;arp=up",
+          "bs": "Gb1/4.@0.554 r/8",
+          "rb": "drums steps=0,0,0.41,0,0,0,0.436,0.255",
+          "kd": "silent",
+          "sd": "silent",
+          "bar": "Gbm"
+        },
+        {
+          "acc": "r/8 E5/16@0.345;acciaccatura F5/8@0.59;staccato Eb5/16@0.523 Db5/16@0.49 Bb4/8@0.511;staccato",
+          "pf": "F3+Ab3+Db4/8@0.423;staccato r/8 Gb3+Bb3+Db4/8@0.475;staccato r/8",
+          "gt": "r/8 Db4+F4+Ab4/8@0.457;staccato r/8 Db4+Gb4+Bb4/8@0.49;staccato",
+          "bs": "Ab1/4@0.586 Eb2/4@0.627",
+          "rb": "drums steps=0.399,0.192,0.571,0.232,0.418,0.223,0.59,0.288",
+          "kd": "drums steps=0.504,0,0,0,0.477,0,0,0",
+          "sd": "drums steps=0,0,0,0,0.33,0,0,0",
+          "bar": "Db/Ab Ebm7@2"
+        },
+        {
+          "acc": "Eb5/8.@0.697 C5/16@0.51 Eb5/4@0.71",
+          "pf": "Gb3+C4+Eb4/8@0.544;staccato r/8 C4/16@0.505 Eb4/16@0.549 Gb4/16@0.62 Ab4/16@0.647",
+          "gt": "r/8 C4+Gb4+Ab4/8@0.585;staccato r/8 C4+Gb4+Ab4/8@0.628;staccato",
+          "bs": "Ab2/8.@0.71 Eb2/16@0.536 Ab1/4@0.711",
+          "rb": "drums steps=0.48,0.258,0.652,0.32,0.51,0.33,0.718,0.436",
+          "kd": "drums steps=0.627,0,0,0,0.584,0,0,0",
+          "sd": "drums steps=0,0,0,0,0.547,0,0.312,0.391",
+          "bar": "Ab7"
+        },
+        {
+          "acc": "Ab4/16@0.627 Bb4/16@0.654 C5/16@0.705 Db5/16@0.75 Eb5/8@0.811;staccato C5/8@0.828;staccato",
+          "pf": "Gb3+C4+Eb4/8@0.647;staccato r/8 Gb3+C4+Eb4/8@0.738;staccato Ab3+C4+Gb4/8@0.814;staccato",
+          "gt": "C4+Gb4+Ab4/8@0.662;staccato r/8 C4+Gb4+Ab4/8@0.77;staccato C4+Gb4+Ab4/8@0.817;staccato",
+          "bs": "Ab1/8@0.77 Bb1/8@0.728 B1/8@0.791 C2/8@0.851",
+          "rb": "drums steps=0.605,0.408,0.772,0.468,0.694,0.542,0.838,0.655",
+          "kd": "drums steps=0.702,0,0.618,0,0.747,0,0.808,0",
+          "sd": "drums steps=0.45,0.333,0.498,0.41,0.595,0.479,0.718,0.601",
+          "bar": "Ab7"
+        },
+        {
+          "acc": "Db4/8@0.777;staccato F4+Ab4+Db5/8@0.87;accent r/4",
+          "pf": "Db3+Db4/8@0.777 Db4+F4+Ab4+Db5/8@0.882;accent r/4",
+          "gt": "r/8 Db4+F4+Ab4/8@0.932;accent r/4",
+          "bs": "Db2/8@0.86 Db3/8@0.933;accent r/4",
+          "rb": "drums steps=0.849,0,0.947,0,0,0,0,0",
+          "kd": "drums steps=0.863,0,0.99,0,0,0,0,0",
+          "sd": "drums steps=0,0,0.909,0,0,0,0,0",
+          "bar": "Db"
+        }
+      ]
+    }
+  ]
+}

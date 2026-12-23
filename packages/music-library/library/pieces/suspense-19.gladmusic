@@ -1,0 +1,409 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "A Thread of Iron",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 97, "key": "G minor", "timeSig": [4, 4]},
+  "seed": 190197,
+  "form": ["thread", "theme", "light", "pull", "full", "exhale", "home"],
+  "tracks": [
+    {"id": "cello", "name": "Main melody: cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.56, "release": 0.28, "vibrato": 11}}, "mix": {"gainDb": 5.324, "pan": -0.12, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "violin", "name": "Violin", "kind": "notes", "instrument": {"preset": "violin", "params": {"brightness": 0.48, "release": 0.3, "vibrato": 11}}, "mix": {"gainDb": 2.324, "pan": 0.16, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "strings", "name": "String section", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.4}}, "mix": {"gainDb": -4.676, "pan": 0.1, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Pulsing bass (synth)", "kind": "notes", "instrument": {"preset": "fmBass", "params": {"index": 1.9, "damping": 0.22, "decay": 5, "release": 0.1}}, "mix": {"gainDb": -4.676, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}},
+    {"id": "glint", "name": "Glints (celesta)", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.55, "decay": 1.4, "release": 0.4}}, "mix": {"gainDb": 2.324, "pan": 0.36, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "taiko", "name": "Taiko", "kind": "notes", "instrument": {"preset": "taiko", "params": {"pitch": 190, "decay": 2.6}}, "mix": {"gainDb": 0.324, "pan": -0.06, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "toms", "name": "Low toms", "kind": "notes", "instrument": {"preset": "toms", "params": {"decay": 1, "brightness": 0.4}}, "mix": {"gainDb": -0.176, "pan": -0.34, "reverbSend": 0.22, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.4, "preDelayMs": 24, "damping": 0.45, "wet": 0.34},
+    "driveDb": 1,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "thread",
+      "name": "The phrase alone",
+      "mix": {"cello": {"gainDb": -4.5}, "violin": {"gainDb": -6}},
+      "bars": [
+        {
+          "cello": "G2/4.@0.62 G2/8@0.56;(1 D3/2@0.76;1)",
+          "bar": "Gm"
+        },
+        {
+          "cello": "C3/4@0.66;(1 Bb2/8@0.54 C3/8@0.58 A2/4.@0.6;1) r/8",
+          "violin": "r/2 D5/2~@0.34",
+          "bar": "F6"
+        },
+        {
+          "cello": "Bb2/4.@0.66 Bb2/8@0.6;(1 G3/2@0.84;1)",
+          "violin": "D5/1~@0.34",
+          "bar": "Ebmaj7"
+        },
+        {
+          "cello": "F3/4@0.74;(1 Eb3/8@0.6 F3/8@0.64 D3/4.@0.64;1) r/8",
+          "violin": "D5/2. r/4",
+          "bar": "Bb/D"
+        }
+      ]
+    },
+    {
+      "id": "theme",
+      "name": "The theme gathers",
+      "mix": {"cello": {"gainDb": -3}, "bass": {"gainDb": -2.5}},
+      "bars": [
+        {
+          "cello": "G3/4.@0.66 G3/8@0.6;(1 D4/2@0.82;1)",
+          "bass": "G2/8@0.78;staccato r/8 r/8 G2/8@0.5;staccato G2/8@0.7;staccato r/8 r/8 G2/8@0.46;staccato",
+          "bar": "Gm"
+        },
+        {
+          "cello": "C4/4@0.72;(1 Bb3/8@0.58 C4/8@0.62 A3/4.@0.64;1) r/8",
+          "bass": "F2/8@0.78;staccato r/8 F2/8@0.42;staccato F2/8@0.54;staccato F2/8@0.7;staccato r/8 F2/8@0.42;staccato C2/8@0.5;staccato",
+          "bar": "F"
+        },
+        {
+          "cello": "Bb3/4.@0.7 Bb3/8@0.66;(1 G4/2@0.88;1)",
+          "bass": "Eb2/8@0.8;staccato Eb2/8@0.4;staccato Eb2/8@0.46;staccato Eb2/8@0.66;staccato Eb2/8@0.74;staccato Eb2/8@0.4;staccato Eb2/8@0.46;staccato Eb2/8@0.52;staccato",
+          "glint": "r/8 r/8 r/8 r/8 r/8 G5/8@0.4 D6/8@0.56 Bb5/8@0.42",
+          "bar": "Eb"
+        },
+        {
+          "cello": "F4/4@0.78;(1 Eb4/8@0.62 F4/8@0.66 D4/4.@0.66;1) r/8",
+          "bass": "D2/8@0.82;staccato D2/8@0.42;staccato D2/8@0.48;staccato D2/8@0.68;staccato D2/8@0.72;staccato D2/8@0.42;staccato F2/8@0.58;staccato r/8",
+          "glint": "r/8 r/8 r/8 r/8 r/8 F5/8@0.38 F6/8@0.54 r/8",
+          "bar": "Bb/D"
+        },
+        {
+          "cello": "C4/4.@0.76 C4/8@0.72;(1 Ab4/2~@0.94",
+          "strings": "r/16 Eb3+Ab3/16@0.3;(1 Eb3+Ab3/4.@0.4 Eb3+Ab3/2@0.44;1)",
+          "bass": "C2/8@0.8;staccato C2/8@0.4;staccato C2/8@0.46;staccato C2/8@0.66;staccato C2/8@0.74;staccato C2/8@0.4;staccato C2/8@0.46;staccato C2/8@0.52;staccato",
+          "glint": "r/2 r/8 Ab5/16@0.38 C6/16@0.42 Eb6/8@0.58 C6/8@0.44",
+          "taiko": "C4/16@0.72 r/16 r/16 r/16 r/16 r/16 C4/16@0.36 r/16 C4/16@0.6 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "bar": "Ab/C"
+        },
+        {
+          "cello": "Ab4/8 G4/8@0.84 F4/8@0.7 G4/8@0.74 Eb4/2@0.7;1)",
+          "strings": "C3+G3/1@0.42",
+          "bass": "C2/8@0.82;staccato C2/8@0.42;staccato C2/8@0.48;staccato C2/8@0.68;staccato C2/8@0.72;staccato C2/8@0.42;staccato G2/8@0.58;staccato Eb2/8@0.5;staccato",
+          "glint": "r/2 r/8 G5/16@0.36 C6/16@0.4 Eb6/4@0.54",
+          "taiko": "C4/16@0.7 r/16 r/16 r/16 r/16 r/16 C4/16@0.36 r/16 C4/16@0.58 r/16 r/16 r/16 C4/16@0.44 r/16 r/16 r/16",
+          "bar": "Cm"
+        },
+        {
+          "cello": "D4/4.@0.76;(1 Eb4/8@0.7 D4/4@0.72 Bb3/4@0.62;1)",
+          "strings": "D3+G3+Bb3/1@0.46",
+          "bass": "D2/8@0.8;staccato D2/8@0.4;staccato D2/8@0.46;staccato D2/8@0.66;staccato D2/8@0.74;staccato D2/8@0.4;staccato D2/8@0.46;staccato D2/8@0.52;staccato",
+          "glint": "r/8 r/8 r/8 D6/8@0.46 r/8 Bb5/8@0.36 G5/8@0.32 r/8",
+          "taiko": "C4/16@0.74 r/16 r/16 r/16 r/16 r/16 C4/16@0.38 r/16 C4/16@0.62 r/16 r/16 r/16 r/16 r/16 C4/16@0.4 r/16",
+          "toms": "r/16 r/16 r/16 r/16 G2/16@0.3 r/16 r/16 r/16 r/16 r/16 r/16 r/16 G2/16@0.36 r/16 r/16 r/16",
+          "bar": "Gm/D"
+        },
+        {
+          "cello": "C4/4@0.72;(1 Bb3/8@0.58 C4/8@0.62 A3/4.@0.66;1) r/8",
+          "strings": "D3+F#3+C4/2.@0.5 r/4",
+          "bass": "D2/8@0.8;staccato D2/8@0.44;staccato D2/8@0.5;staccato D2/8@0.66;staccato D2/8@0.72;staccato F#2/8@0.56;staccato A2/8@0.62;staccato r/8",
+          "glint": "r/2 r/8 F#5/16@0.36 A5/16@0.4 C6/8@0.5 r/8",
+          "taiko": "C4/16@0.78 r/16 r/16 r/16 r/16 r/16 C4/16@0.42 r/16 C4/16@0.7 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "toms": "r/16 r/16 r/16 r/16 G2/16@0.36 r/16 r/16 r/16 r/16 r/16 r/16 G2/16@0.3 G2/16@0.4 r/16 G2/16@0.5 r/16",
+          "bar": "D7"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "name": "The light changes",
+      "mix": {
+        "cello": {"gainDb": -2.5},
+        "violin": {"gainDb": -0.5},
+        "strings": {"gainDb": -1},
+        "bass": {"gainDb": -1}
+      },
+      "bars": [
+        {
+          "violin": "Bb4/4@0.8;(1 C5/8@0.54 Bb4/8@0.56 D5/2@0.74",
+          "strings": "G3+Bb3+Eb4/1@0.4",
+          "bass": "Eb2/2.@0.6 Bb1/4@0.4",
+          "glint": "r/8 G5/8@0.3 Bb5/8@0.34 D6/8@0.4 r/8 Bb5/8@0.3 G5/8@0.28 r/8",
+          "bar": "Ebmaj7"
+        },
+        {
+          "violin": "D5/4@0.66 Eb5/8@0.6 D5/8@0.58 F5/2@0.82;1)",
+          "strings": "F3+Bb3+D4/1@0.4",
+          "bass": "D2/2.@0.58 F2/4@0.4",
+          "glint": "r/8 F5/8@0.3 Bb5/8@0.34 F6/8@0.42 r/8 D6/8@0.32 Bb5/8@0.28 r/8",
+          "bar": "Bb/D"
+        },
+        {
+          "violin": "G5/4.@0.92;(1 F5/8@0.74 Eb5/4@0.7 D5/4@0.64;1)",
+          "strings": "G3+Bb3+Eb4/1@0.44",
+          "bass": "C2/2@0.62 G2/4@0.42 Eb2/4@0.44",
+          "glint": "r/8 G5/8@0.32 C6/8@0.36 Eb6/8@0.44 G6/8@0.48 r/8 Eb6/8@0.34 r/8",
+          "bar": "Cm7"
+        },
+        {
+          "violin": "C5/2@0.74;(1 A4/4@0.54;1) r/4",
+          "strings": "F3+A3+C4/1@0.42",
+          "bass": "F2/2.@0.58 r/4",
+          "glint": "r/8 r/8 r/8 A5/8@0.32 C6/8@0.36 F6/8@0.44 r/8 r/8",
+          "bar": "F"
+        },
+        {
+          "cello": "D4/4@0.66;(1 Eb4/8@0.6 D4/8@0.6 F4/2@0.8;1)",
+          "violin": "r/2 D5/2@0.42",
+          "strings": "F3+Bb3/1@0.4",
+          "bass": "Bb1/2.@0.6 F2/4@0.42",
+          "glint": "r/8 r/8 r/8 r/8 r/8 D6/8@0.38 Bb5/8@0.32 F5/8@0.28",
+          "bar": "Bb"
+        },
+        {
+          "cello": "F#4/4.@0.86;(1 F4/8@0.7 Eb4/4@0.68 Bb3/4@0.6;1)",
+          "violin": "Eb5/1@0.46",
+          "strings": "Eb3+Bb3/1@0.42",
+          "bass": "F#2/2.@0.58 r/4",
+          "glint": "r/8 r/8 r/8 r/8 r/8 r/8 Eb6/8@0.42 Bb5/8@0.34",
+          "bar": "Ebm/Gb"
+        },
+        {
+          "cello": "D4/4@0.68;(1 C4/8@0.56 D4/8@0.58 Bb3/4.@0.6;1) r/8",
+          "violin": "D5/1@0.42",
+          "strings": "F3+Bb3/1@0.38",
+          "bass": "F2/2.@0.54 r/4",
+          "glint": "r/2. D6/4@0.36",
+          "bar": "Bb/F"
+        },
+        {
+          "cello": "C4/4@0.64;(1 Bb3/8@0.54 C4/8@0.56 G3/4.@0.6;1) r/8",
+          "violin": "C5/2.@0.4 r/4",
+          "strings": "E3+Bb3/1@0.36",
+          "bass": "E2/8@0.56;staccato r/8 r/8 E2/8@0.34;staccato E2/8@0.5;staccato r/8 r/8 E2/8@0.38;staccato",
+          "glint": "r/2 r/8 E6/8@0.4 C6/8@0.32 r/8",
+          "taiko": "C4/16@0.4 r/16 r/16 r/16 r/16 r/16 r/16 r/16 C4/16@0.34 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "bar": "C7/E"
+        }
+      ]
+    },
+    {
+      "id": "pull",
+      "name": "The pull, and a stop",
+      "mix": {"cello": {"gainDb": -1.5}, "violin": {"gainDb": -1}, "bass": {"gainDb": -1}},
+      "bars": [
+        {
+          "cello": "G3/4.@0.6 G3/8@0.56;(1 D4/2@0.72;1)",
+          "violin": "D5/1@0.46",
+          "strings": "G3+Bb3/1@0.34",
+          "bass": "Eb2/8@0.62;staccato r/8 r/8 Eb2/8@0.42;staccato Eb2/8@0.58;staccato r/8 Eb2/8@0.36;staccato Eb2/8@0.44;staccato",
+          "taiko": "C4/16@0.5 r/16 r/16 r/16 r/16 r/16 C4/16@0.3 r/16 C4/16@0.46 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "bar": "Ebmaj7"
+        },
+        {
+          "cello": "A3/4.@0.68 A3/8@0.64;(1 Eb4/2@0.8;1)",
+          "violin": "Eb5/1@0.56",
+          "strings": "F#3+C4/1@0.42",
+          "bass": "D2/8@0.7;staccato D2/8@0.4;staccato D2/8@0.42;staccato D2/8@0.56;staccato D2/8@0.66;staccato D2/8@0.4;staccato D2/8@0.46;staccato D2/8@0.52;staccato",
+          "glint": "r/2. A5/8@0.36 Eb6/8@0.46",
+          "taiko": "C4/16@0.58 r/16 r/16 r/16 r/16 r/16 C4/16@0.36 r/16 C4/16@0.54 r/16 r/16 r/16 C4/16@0.4 r/16 r/16 r/16",
+          "toms": "r/16 r/16 r/16 r/16 G2/16@0.3 r/16 r/16 r/16 r/16 r/16 r/16 r/16 G2/16@0.34 r/16 G2/16@0.3 r/16",
+          "bar": "D7b9"
+        },
+        {
+          "cello": "Bb3/4.@0.76 Bb3/8@0.72;(1 F#4/2@0.84;1)",
+          "violin": "F#5/1@0.68",
+          "strings": "F#3+Bb3+D4/1@0.5",
+          "bass": "D2/8@0.8;staccato D2/8@0.5;staccato D3/8@0.54;staccato D2/8@0.66;staccato D2/8@0.76;staccato D2/8@0.5;staccato D3/8@0.58;staccato D2/8@0.64;staccato",
+          "glint": "r/8 A5/8@0.34 C6/8@0.4 r/8 r/8 Bb5/8@0.4 D6/8@0.46 F#6/8@0.52",
+          "taiko": "C4/16@0.68 r/16 r/16 r/16 r/16 r/16 C4/16@0.46 r/16 C4/16@0.64 r/16 r/16 r/16 C4/16@0.5 r/16 C4/16@0.44 r/16",
+          "toms": "r/16 r/16 G2/16@0.26 r/16 G2/16@0.4 r/16 r/16 r/16 r/16 r/16 G2/16@0.3 r/16 G2/16@0.44 r/16 G2/16@0.36 G2/16@0.4",
+          "bar": "D7#5"
+        },
+        {
+          "cello": "C4/8.@0.84 C4/16@0.8;(1 A4/4@0.96;1) F#4/8.@0.86 A4/16@0.88;(1 C5/8@0.8;1) r/8",
+          "violin": "A5/2@0.84 A5/8@0.9 r/4.",
+          "strings": "F#3+C4+A4/2@0.62 F#3+C4+A4/8@0.72 r/4.",
+          "bass": "D2/8@0.9;staccato D2/8@0.62;staccato D3/8@0.66;staccato D2/8@0.8;staccato D2/8@0.94;staccato r/8 r/8 r/8",
+          "glint": "D5/16@0.4 F#5/16@0.42 A5/16@0.44 C6/16@0.48 D6/16@0.5 F#6/16@0.54 A6/16@0.58 C7/16@0.62 D7/8@0.66 r/4.",
+          "taiko": "C4/16@0.8 r/16 r/16 C4/16@0.5 C4/16@0.6 r/16 C4/16@0.62 r/16 C4/16@0.92 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "toms": "G2/16@0.4 G2/16@0.3 G2/16@0.44 G2/16@0.36 G2/16@0.5 G2/16@0.4 G2/16@0.56 G2/16@0.6 G2/16@0.8 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "bar": "D7"
+        }
+      ]
+    },
+    {
+      "id": "full",
+      "name": "The theme in octaves",
+      "mix": {
+        "cello": {"gainDb": 0.5},
+        "violin": {"gainDb": 3},
+        "strings": {"gainDb": 2.5},
+        "bass": {"gainDb": 0.5},
+        "glint": {"gainDb": -1}
+      },
+      "bars": [
+        {
+          "cello": "G3/4.@0.86 G3/8@0.78;(1 D4/2@0.98;1)",
+          "violin": "G4/4.@0.86 G4/8@0.78;(1 D5/2@1;1)",
+          "strings": "G3+Bb3+D4/2@0.6 Bb3+D4+G4/2@0.64",
+          "bass": "G1/8@0.96;staccato G1/8@0.56;staccato G2/8@0.72;staccato G1/8@0.86;staccato G1/8@0.92;staccato G1/8@0.56;staccato G2/8@0.74;staccato G1/8@0.62;staccato",
+          "glint": "G6/8@0.6 D6/8@0.4 Bb5/8@0.36 G6/8@0.54 D6/8@0.4 Bb5/8@0.36 G6/8@0.54 D6/8@0.42",
+          "taiko": "C4/16@1 r/16 r/16 r/16 r/16 r/16 C4/16@0.7 r/16 C4/16@0.92 r/16 r/16 r/16 r/16 r/16 C4/16@0.5 r/16",
+          "toms": "r/16 r/16 G2/16@0.44 G2/16@0.3 D3/16@0.6 r/16 G2/16@0.36 G2/16@0.3 r/16 r/16 G2/16@0.46 G2/16@0.32 D3/16@0.64 r/16 G2/16@0.42 G2/16@0.36",
+          "bar": "Gm"
+        },
+        {
+          "cello": "C4/4@0.9;(1 Bb3/8@0.74 C4/8@0.78 A3/4.@0.68;1) r/8",
+          "violin": "C5/4@1;(1 Bb4/8@0.8 C5/8@0.82 A4/4.@0.9;1) r/8",
+          "strings": "A3+C4+F4/2@0.62 F3+A3+C4/2@0.58",
+          "bass": "F1/8@0.96;staccato F1/8@0.56;staccato F2/8@0.72;staccato F1/8@0.86;staccato F1/8@0.92;staccato F1/8@0.56;staccato F2/8@0.74;staccato C2/8@0.62;staccato",
+          "glint": "F6/8@0.58 C6/8@0.4 A5/8@0.36 F6/8@0.52 C6/8@0.4 A5/8@0.36 r/8 r/8",
+          "taiko": "C4/16@0.92 r/16 r/16 r/16 r/16 r/16 C4/16@0.66 r/16 C4/16@0.84 r/16 r/16 r/16 C4/16@0.6 r/16 r/16 r/16",
+          "toms": "r/16 r/16 G2/16@0.44 G2/16@0.3 D3/16@0.6 r/16 G2/16@0.36 G2/16@0.3 r/16 r/16 G2/16@0.46 G2/16@0.32 D3/16@0.64 r/16 G2/16@0.42 G2/16@0.36",
+          "bar": "F"
+        },
+        {
+          "cello": "Bb3/4.@0.88 Bb3/8@0.82;(1 G4/2@1;1)",
+          "violin": "Bb4/4.@0.88 Bb4/8@0.82;(1 G5/2@1;1)",
+          "strings": "G3+Bb3+Eb4/2@0.62 Eb3+G3+Bb3/2@0.6",
+          "bass": "Eb2/8@0.96;staccato Eb2/8@0.56;staccato Eb3/8@0.72;staccato Eb2/8@0.86;staccato Eb2/8@0.92;staccato Eb2/8@0.56;staccato Eb3/8@0.74;staccato Eb2/8@0.62;staccato",
+          "glint": "G6/8@0.6 Eb6/8@0.42 Bb5/8@0.36 G6/8@0.54 Eb6/8@0.42 Bb5/8@0.36 G6/8@0.54 Eb6/8@0.42",
+          "taiko": "C4/16@0.96 r/16 r/16 r/16 r/16 r/16 C4/16@0.7 r/16 C4/16@0.9 r/16 r/16 r/16 r/16 r/16 C4/16@0.52 r/16",
+          "toms": "r/16 r/16 G2/16@0.44 G2/16@0.3 D3/16@0.6 r/16 G2/16@0.36 G2/16@0.3 r/16 r/16 G2/16@0.46 G2/16@0.32 D3/16@0.64 r/16 G2/16@0.42 G2/16@0.36",
+          "bar": "Eb"
+        },
+        {
+          "cello": "F4/4@0.94;(1 Eb4/8@0.78 F4/8@0.82 D4/4.@0.84;1) r/8",
+          "violin": "F5/4@0.96;(1 Eb5/8@0.8 F5/8@0.84 D5/4.@0.86;1) r/8",
+          "strings": "F3+Bb3+D4/2@0.6 Bb3+D4+F4/2@0.64",
+          "bass": "D2/8@0.96;staccato D2/8@0.56;staccato D3/8@0.72;staccato D2/8@0.86;staccato D2/8@0.92;staccato D2/8@0.56;staccato Bb1/8@0.74;staccato Bb1/8@0.62;staccato",
+          "glint": "F6/8@0.58 D6/8@0.4 Bb5/8@0.36 F6/8@0.52 D6/8@0.4 Bb5/8@0.36 r/8 r/8",
+          "taiko": "C4/16@0.92 r/16 r/16 r/16 r/16 r/16 C4/16@0.66 r/16 C4/16@0.84 r/16 r/16 r/16 C4/16@0.66 r/16 C4/16@0.6 r/16",
+          "toms": "r/16 r/16 G2/16@0.44 G2/16@0.3 D3/16@0.6 r/16 G2/16@0.36 G2/16@0.3 r/16 G2/16@0.34 G2/16@0.46 r/16 D3/16@0.64 G2/16@0.4 G2/16@0.52 G2/16@0.6",
+          "bar": "Bb/D"
+        },
+        {
+          "cello": "C4/4.@0.92 C4/8@0.88;(1 Ab4/2~@1",
+          "violin": "C5/4.@1 C5/8@0.96;(1 Ab5/2~@1",
+          "strings": "Eb4+Ab4+C5/4.@0.72 Eb4+Ab4+C5/8@0.7;(1 C5+Eb5+Ab5/2~@0.9",
+          "bass": "Ab1/8@0.96;staccato Ab1/8@0.56;staccato Ab2/8@0.72;staccato Ab1/8@0.86;staccato Ab1/8@0.92;staccato Ab1/8@0.56;staccato Ab2/8@0.74;staccato Ab1/8@0.62;staccato",
+          "glint": "Ab6/8@0.62 Eb6/8@0.44 C6/8@0.38 Ab6/8@0.56 Eb6/8@0.44 C6/8@0.38 Ab6/8@0.58 Eb6/8@0.46",
+          "taiko": "C4/16@1 r/16 r/16 r/16 r/16 r/16 C4/16@0.74 r/16 C4/16@0.96 r/16 r/16 r/16 r/16 r/16 C4/16@0.56 r/16",
+          "toms": "G2/16@0.7 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 G2/16@0.46 G2/16@0.34 D3/16@0.66 r/16 G2/16@0.46 G2/16@0.4",
+          "bar": "Ab"
+        },
+        {
+          "cello": "Ab4/8 G4/8@0.9 F4/8@0.82 G4/8@0.88 Bb4/2@1;1)",
+          "violin": "Ab5/8 G5/8@0.9 F5/8@0.84 G5/8@0.9 Bb5/2@1;1)",
+          "strings": "C5+Eb5+Ab5/8 Bb4+Eb5+G5/8@0.76 Bb4+D5+F5/8@0.74 Bb4+Eb5+G5/8@0.8 Eb5+G5+Bb5/2@1;1)",
+          "bass": "G1/8@0.96;staccato G1/8@0.56;staccato G2/8@0.72;staccato G1/8@0.86;staccato G1/8@0.92;staccato G1/8@0.56;staccato G2/8@0.74;staccato Bb1/8@0.62;staccato",
+          "glint": "G6/8@0.6 Eb6/8@0.44 Bb5/8@0.38 G6/8@0.56 Bb6/8@0.62 G6/8@0.46 Eb6/8@0.42 Bb5/8@0.38",
+          "taiko": "C4/16@0.94 r/16 r/16 r/16 r/16 r/16 C4/16@0.7 r/16 C4/16@0.94 r/16 r/16 r/16 C4/16@0.66 r/16 C4/16@0.56 r/16",
+          "toms": "r/16 r/16 G2/16@0.44 G2/16@0.3 D3/16@0.6 r/16 G2/16@0.36 G2/16@0.3 r/16 G2/16@0.34 G2/16@0.46 r/16 D3/16@0.64 G2/16@0.4 G2/16@0.52 G2/16@0.6",
+          "bar": "Eb/G"
+        },
+        {
+          "cello": "A4/4.@1;(1 G4/8@0.88 Eb4/4@0.86 C4/4@0.8;1)",
+          "violin": "A5/4.@1;(1 G5/8@0.88 Eb5/4@0.86 C5/4@0.8;1)",
+          "strings": "C5+Eb5+A5/4.@1;(1 C5+Eb5+G5/8@0.8 A4+C5+Eb5/4@0.78 Eb4+A4+C5/4@0.74;1)",
+          "bass": "C2/8@0.96;staccato C2/8@0.56;staccato C3/8@0.72;staccato C2/8@0.86;staccato C2/8@0.92;staccato C2/8@0.56;staccato Eb2/8@0.74;staccato C2/8@0.62;staccato",
+          "glint": "A6/8@0.6 G6/8@0.46 Eb6/8@0.42 A6/8@0.54 r/8 Eb6/8@0.42 C6/8@0.38 A5/8@0.36",
+          "taiko": "C4/16@0.94 r/16 r/16 r/16 r/16 r/16 C4/16@0.66 r/16 C4/16@0.8 r/16 r/16 r/16 C4/16@0.6 r/16 r/16 r/16",
+          "toms": "r/16 r/16 G2/16@0.44 G2/16@0.3 D3/16@0.6 r/16 G2/16@0.36 G2/16@0.3 r/16 r/16 G2/16@0.46 G2/16@0.32 D3/16@0.64 r/16 G2/16@0.42 G2/16@0.36",
+          "bar": "Am7b5/C"
+        },
+        {
+          "cello": "D4/4@0.84;(1 C4/8@0.76 D4/8@0.82 F#4/2@0.86;1)",
+          "violin": "D5/4@0.98;(1 C5/8@0.78 D5/8@0.84 F#5/2@0.96;1)",
+          "strings": "F#4+A4+D5/4@0.8;(1 F#4+A4+C5/8@0.72 F#4+A4+D5/8@0.76 A4+C5+F#5/2@0.88",
+          "bass": "D2/8@0.96;staccato D2/8@0.58;staccato D3/8@0.72;staccato D2/8@0.86;staccato D2/8@0.9;staccato D2/8@0.7;staccato E2/8@0.82;staccato F#2/8@0.9;staccato",
+          "glint": "r/8 F#5/8@0.38 A5/8@0.42 C6/8@0.46 D6/8@0.5 F#6/8@0.54 A6/8@0.58 C7/8@0.62",
+          "taiko": "C4/16@0.94 r/16 r/16 r/16 r/16 r/16 C4/16@0.7 r/16 C4/16@0.9 r/16 C4/16@0.6 r/16 C4/16@0.8 r/16 C4/16@0.84 C4/16@0.7",
+          "toms": "r/16 r/16 G2/16@0.44 G2/16@0.3 D3/16@0.6 r/16 G2/16@0.4 G2/16@0.4 G2/16@0.56 G2/16@0.44 G2/16@0.6 G2/16@0.5 D3/16@0.7 G2/16@0.6 G2/16@0.8 G2/16@0.86",
+          "bar": "D7"
+        }
+      ]
+    },
+    {
+      "id": "exhale",
+      "name": "Exhale",
+      "mix": {"violin": {"gainDb": -1}, "strings": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "cello": "G4/2@0.86 r/2",
+          "violin": "G5/2.@0.96 r/4",
+          "strings": "Bb4+D5+G5/2.@0.66;1) r/4",
+          "bass": "G1/8@1;staccato r/8 r/8 G1/8@0.5;staccato G1/8@0.56;staccato r/8 r/8 G1/8@0.4;staccato",
+          "glint": "G6/8@0.62 r/8 D6/8@0.46 r/8 Bb5/8@0.4 r/8 G5/8@0.34 r/8",
+          "taiko": "C4/16@1 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "toms": "G2/16@0.7 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "bar": "Gm"
+        },
+        {
+          "violin": "D5/4@0.92;(1 C5/8@0.54 D5/8@0.56 Bb4/4.@0.6;1) r/8",
+          "strings": "G3+Bb3+Eb4/1@0.44",
+          "bass": "Eb2/8@0.62;staccato r/8 r/8 Eb2/8@0.38;staccato Eb2/8@0.5;staccato r/8 r/8 r/8",
+          "glint": "r/8 r/8 r/8 r/8 r/8 Bb5/8@0.34 G5/8@0.32 D6/8@0.42",
+          "taiko": "C4/16@0.44 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "bar": "Ebmaj7"
+        },
+        {
+          "violin": "C5/4@0.8;(1 Bb4/8@0.44 C5/8@0.46 Ab4/4.@0.48;1) r/8",
+          "strings": "G3+C4+Eb4/1@0.4",
+          "bass": "Ab1/2.@0.56 r/4",
+          "glint": "r/8 r/8 r/8 r/8 r/8 G5/8@0.3 Eb6/8@0.4 r/8",
+          "bar": "Abmaj7"
+        },
+        {
+          "violin": "G4/2@0.46;(1 F#4/4.@0.36;1) r/8",
+          "strings": "G3+C4+D4/2@0.4;(1 F#3+C4+D4/2@0.38;1)",
+          "bass": "D2/2.@0.52 r/4",
+          "glint": "r/8 r/8 r/8 r/8 r/8 C6/8@0.3 A5/8@0.28 r/8",
+          "bar": "D7sus4 D7@3"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home, alone",
+      "mix": {
+        "cello": {"gainDb": -5},
+        "violin": {"gainDb": -7},
+        "strings": {"gainDb": -2},
+        "bass": {"gainDb": -1}
+      },
+      "bars": [
+        {
+          "cello": "G2/4.@0.6 G2/8@0.54;(1 D3/2@0.72;1)",
+          "violin": "r/2 D5/2~@0.34",
+          "bass": "G1/2.@0.5 r/4",
+          "bar": "Gm"
+        },
+        {
+          "cello": "C3/4@0.62;(1 Bb2/8@0.5 C3/8@0.54 A2/4.@0.56;1) r/8",
+          "violin": "D5/1~",
+          "bass": "F1/2.@0.44 r/4",
+          "glint": "r/2. A5/4@0.28",
+          "bar": "tempo=93 F6"
+        },
+        {
+          "cello": "Bb2/4@0.58;(1 A2/8@0.46 Bb2/8@0.48 G2/2@0.46",
+          "violin": "D5/2. r/4",
+          "strings": "D3+F#3+C4/2@0.32;(1 D3+G3+Bb3/2~@0.32",
+          "bass": "D2/2@0.42 G1/2~@0.46",
+          "taiko": "r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 C4/16@0.34 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "bar": "tempo=86 D7#5 Gm@3"
+        },
+        {
+          "cello": "G2/4@0.32 G2/2@0.2;1) r/4",
+          "strings": "D3+G3+Bb3/2.;1) r/4",
+          "bass": "G1/2. r/4",
+          "glint": "r/4 D6/4@0.34 G6/2@0.4",
+          "bar": "tempo=78 Gm"
+        }
+      ]
+    }
+  ]
+}

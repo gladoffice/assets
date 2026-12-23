@@ -1,0 +1,296 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Letters in Linen Interlude",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 80, "key": "C major", "timeSig": [3, 4]},
+  "seed": 800306,
+  "form": ["intro", "a", "a2", "b", "r"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody (nylon guitar)", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.5, "decay": 2, "release": 0.35}}, "mix": {"gainDb": 8.853, "pan": -0.12, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "viola", "name": "Second nylon guitar (accompaniment)", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.3, "decay": 1.5, "release": 0.4}}, "mix": {"gainDb": 8.853, "pan": 0.3, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "clarinet", "name": "Clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {}}, "mix": {"gainDb": 8.853, "pan": 0.14, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {}}, "mix": {"gainDb": 8.853, "pan": -0.28, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bass", "name": "Double bass (pizzicato)", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"release": 0.3}}, "mix": {"gainDb": 8.853, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.1, "preDelayMs": 24, "damping": 0.52, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: the letter is unfolded",
+      "bars": [
+        {
+          "viola": "C3/8@0.49 G3/8@0.22 D4/8@0.34 E4/4.@0.31",
+          "bar": "Cadd9"
+        },
+        {
+          "lead": "r/4. E4/8@0.24 E4/8@0.25 E4/8@0.28",
+          "viola": "C3/8@0.46 G#3/8@0.2 D4/8@0.32 r/8 G3/4@0.16",
+          "bar": "Fm6/C C@3"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the first reading, guitar alone with the viola",
+      "bars": [
+        {
+          "lead": "F4/4.@0.46 E4/8@0.33 B3/4@0.21",
+          "viola": "C3/8@0.33 G3/8@0.11 C4/4@0.16 G3/4@0.12",
+          "bar": "C"
+        },
+        {
+          "lead": "C4/4.@0.35 G4/8@0.33 G4/8@0.34 G4/8@0.35",
+          "viola": "C3/8@0.33 E3/8@0.25 G3/8@0.13 r/4.",
+          "bar": "C"
+        },
+        {
+          "lead": "G#4/4.@0.39 G4/8@0.38 D4/4@0.39",
+          "viola": "C3/8@0.33 G#3/8@0.09 C4/4@0.2 F3/4@0.22",
+          "bar": "Fm6/C"
+        },
+        {
+          "lead": "E4/4.@0.33 B4/8@0.35 B4/8@0.37 B4/8@0.45",
+          "viola": "C3/8@0.35 G3/8@0.13 C4/8@0.16 G3/4.@0.11",
+          "bar": "tempoAt=120:77 C"
+        },
+        {
+          "lead": "C5/4.@0.76 B4/8@0.76 F#4/4@0.43",
+          "viola": "A2/8@0.13 E3/8@0.28 A3/8@0.12 E4/8@0.26 C4/4@0.23",
+          "bass": "A1/2@0.29;pizz E2/4@0.2",
+          "bar": "tempo=80 Am6"
+        },
+        {
+          "lead": "G4/4.@0.4 A4/8@0.65 B4/8@0.63 D5/8@0.37",
+          "viola": "G2/8@0.18 E3/8@0.29 B3/8@0.15 E4/8@0.22 B3/8@0.15 G3/8@0.14",
+          "bass": "G1/2@0.26 B1/4@0.24",
+          "bar": "Em/G"
+        },
+        {
+          "lead": "E5/4@0.92 D5/8@0.41 C5/8@0.44 B4/8@0.58 A4/8@0.65",
+          "viola": "F2/8@0.28 C3/8@0.34 A3/8@0.12 C4/8@0.26 A3/4@0.1",
+          "bass": "F1/2@0.27 A1/4@0.24",
+          "bar": "Fmaj7"
+        },
+        {
+          "lead": "G4/2.@0.35",
+          "viola": "G2/8@0.13 D3/8@0.37 F3/8@0.22 C4/8@0.21 B3/4@0.1",
+          "clarinet": "r/4. E4/8@0.41;tenuto E4/8@0.43;tenuto E4/8@0.49;tenuto",
+          "bass": "G1/2@0.26 r/4",
+          "bar": "tempoAt=96:75 G7sus4 G7@3"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': the reply, guitar in sixths and clarinet",
+      "bars": [
+        {
+          "lead": "A3+F4/4@0.18;chordVel=0.61 G4/16@0.37 F4/16@0.37 G3+E4/8@0.2;chordVel=0.43 D3+B3/4@0.39;chordVel=0.25",
+          "viola": "C3/2@0.38 G3/4@0.14",
+          "bass": "C2/2@0.33 G1/4@0.25",
+          "bar": "tempo=80 C"
+        },
+        {
+          "lead": "E3+C4/4.@0.33;chordVel=0.37 r/4.",
+          "viola": "C3/4@0.34 G3/8@0.16 E4/4@0.21 G3/8@0.13",
+          "clarinet": "r/4. G4/8@0.43;tenuto G4/8@0.44;tenuto G4/8@0.51;tenuto",
+          "bass": "C2/2@0.33 C2/4@0.27",
+          "bar": "C"
+        },
+        {
+          "viola": "G#2/8@0.18 F3/8@0.28 C4/8@0.25 D4/8@0.32 G#3/8@0.11 F3/8@0.29",
+          "clarinet": "G#4/4.@0.61;(1 G4/8@0.53 D4/4@0.43;1)",
+          "bass": "G#1/2@0.33 C2/4@0.28",
+          "bar": "Fm6/Ab"
+        },
+        {
+          "lead": "r/4. B4/8@0.4 B4/8@0.4 B4/8@0.5",
+          "viola": "G2/8@0.2 E3/8@0.33 G3/8@0.2 C4/8@0.27 G3/8@0.18 E3/8@0.29",
+          "clarinet": "E4/4.@0.49 r/4.",
+          "bass": "G1/2.@0.31",
+          "bar": "tempoAt=120:78 C/G"
+        },
+        {
+          "lead": "E4+C5/4.@0.32;chordVel=0.49 D4+B4/8@0.33;chordVel=0.55 F#4/4@0.38",
+          "viola": "F#2/4@0.24 E3/8@0.27 A3/4@0.11 E3/8@0.26",
+          "clarinet": "r/4 A3/2@0.4;(1",
+          "bass": "F#1/2@0.32 A1/4@0.29",
+          "bar": "tempo=81 Am6/F#"
+        },
+        {
+          "lead": "B3+G4/4.@0.18;chordVel=0.39 D5/8@0.29 D5/8@0.32 D5/8@0.34",
+          "viola": "E2/8@0.2 B2/8@0.24 E3/8@0.29 G3/8@0.15 B3/8@0.13 G3/8@0.15",
+          "clarinet": "G3/2@0.41 B3/4@0.43",
+          "bass": "E1/2@0.32 B1/4@0.27",
+          "bar": "Em"
+        },
+        {
+          "lead": "G4+E5/4.@0.36;chordVel=0.79 F4+D5/8@0.33;chordVel=0.37 D4+B4/4@0.31;chordVel=0.47",
+          "viola": "F2/8@0.3 C3/8@0.32 A3/4@0.14 G2/8@0.19 F3/8@0.28",
+          "clarinet": "C4/2@0.45 B3/4@0.41",
+          "bass": "F1/2@0.33 G1/4@0.31",
+          "bar": "tempoAt=96:78 Fmaj7 G7@3"
+        },
+        {
+          "lead": "E4+C5/2@0.26;chordVel=0.4 r/4",
+          "viola": "C3/8@0.36 G3/8@0.16 C4/8@0.21 E4/8@0.17 r/4",
+          "clarinet": "G3/2@0.39;1) r/4",
+          "cello": "r/2 C3/4@0.27;(1",
+          "bass": "C2/4.@0.32 r/4.",
+          "bar": "tempo=78 C"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the photographs, clarinet over a sinking bass",
+      "bars": [
+        {
+          "viola": "C3/8@0.35;3:2/8 G3/8@0.13 C4/8@0.2 Eb4/8@0.21;3:2/8 C4/8@0.19 G3/8@0.14 C4/8@0.19;3:2/8 Eb4/8@0.2 C4/8@0.17",
+          "clarinet": "G4/2@0.38;(1 C5/4@0.45",
+          "cello": "C3/2.@0.41",
+          "bar": "key={C minor} tempo=80 Cm"
+        },
+        {
+          "viola": "Bb2/8@0.22;3:2/8 G3/8@0.14 C4/8@0.2 Eb4/8@0.21;3:2/8 C4/8@0.2 G3/8@0.13 Bb3/8@0.11;3:2/8 G3/8@0.12 Eb3/8@0.33",
+          "clarinet": "Bb4/2@0.46 Ab4/8@0.42 G4/8@0.41;1)",
+          "cello": "Bb2/2.@0.44",
+          "bar": "Cm7/Bb"
+        },
+        {
+          "viola": "Ab2/8@0.17;3:2/8 Eb3/8@0.32 C4/8@0.17 Eb4/8@0.22;3:2/8 C4/8@0.18 G3/8@0.13 Ab3/8@0.11;3:2/8 C4/8@0.16 Eb4/8@0.18",
+          "clarinet": "C5/2@0.49;(1 Eb5/4@0.55",
+          "cello": "Ab2/2@0.44 C3/4@0.41",
+          "bar": "Abmaj7"
+        },
+        {
+          "viola": "G2/8@0.16;3:2/8 Eb3/8@0.3 Bb3/8@0.11 D4/8@0.28;3:2/8 Bb3/8@0.1 G3/8@0.12 Eb3/4@0.27",
+          "clarinet": "D5/4.@0.57 C5/8@0.5;1) C5/8@0.46;tenuto C5/8@0.53;tenuto",
+          "cello": "G2/2@0.42 Eb3/4@0.41",
+          "bar": "Eb/G"
+        },
+        {
+          "viola": "F2/8@0.27;3:2/8 C3/8@0.31 Ab3/8@0.1 C4/8@0.22;3:2/8 Ab3/8@0.11 F3/8@0.26 C4/8@0.23;3:2/8 Ab3/8@0.11 C3/8@0.32",
+          "clarinet": "Db5/4.@0.65;(1 C5/8@0.56 G4/4@0.48",
+          "cello": "F2/2.@0.46",
+          "bass": "F1/2@0.26 C2/4@0.21",
+          "bar": "Fm"
+        },
+        {
+          "lead": "r/4. Eb5/8@0.32 Eb5/8@0.34 Eb5/8@0.38",
+          "viola": "Eb3/8@0.44;3:2/8 Ab3/8@0.12 C4/8@0.23 Eb4/8@0.28;3:2/8 C4/8@0.2 Ab3/8@0.1 F3/8@0.29;3:2/8 Ab3/8@0.11 C4/8@0.22",
+          "clarinet": "Ab4/4.@0.5;1) r/4.",
+          "cello": "Eb2/2@0.46 Ab2/4@0.45",
+          "bass": "Eb2/2@0.27 Eb2/4@0.21",
+          "bar": "Fm7/Eb"
+        },
+        {
+          "lead": "Ab4/4@0.36 r/2",
+          "viola": "Db3/8@0.54;3:2/8 Ab3/8@0.12 C4/8@0.26 F4/8@0.3;3:2/8 C4/8@0.24 Ab3/8@0.15 F3/8@0.35;3:2/8 Ab3/8@0.14 C4/8@0.26",
+          "clarinet": "F5/4.@0.73;(1 Eb5/8@0.67 Db5/8@0.57 C5/8@0.52",
+          "cello": "Db2/2@0.56 F2/4@0.46",
+          "bass": "Db2/2@0.3 Ab1/4@0.23",
+          "bar": "tempo=81 Dbmaj7"
+        },
+        {
+          "lead": "G4/8@0.35 G4/8@0.36 G4/8@0.33 E4/8@0.26 E4/8@0.28 E4/8@0.32",
+          "viola": "G2+D3+B3/2@0.12;arp=up;chordVel=0.39,0.14 r/4",
+          "clarinet": "B4/2@0.42;1) r/4",
+          "cello": "G2/2@0.43;1) r/4",
+          "bass": "G1/2@0.27 r/4",
+          "bar": "tempo=74 ramp=66:1 G7"
+        }
+      ]
+    },
+    {
+      "id": "r",
+      "name": "Return: the same words in another light",
+      "bars": [
+        {
+          "lead": "F4/4.@0.37 E4/8@0.25 B3/4@0.17",
+          "cello": "D3/2.@0.41;(1",
+          "bar": "key={C major} tempo=76 Dm6"
+        },
+        {
+          "lead": "C4/4.@0.33 G4/8@0.32 G4/8@0.35 G4/8@0.35",
+          "viola": "r/4 E3/8@0.29 A3/4.@0.09",
+          "cello": "C3/2@0.4 E3/4@0.41;1)",
+          "bar": "tempo=78 Am/C"
+        },
+        {
+          "lead": "C4+G#4/4@0.31;chordVel=0.4 A#4/16@0.63 G#4/16@0.34 A#3+G4/8@0.16;chordVel=0.39 F3+D4/4@0.29;chordVel=0.45",
+          "viola": "G#2/4@0.19 F3/8@0.27 C4/4@0.24 G#3/8@0.13",
+          "cello": "F3/2@0.4;(1 D3/4@0.43",
+          "bass": "G#1/2@0.32 C2/4@0.28",
+          "bar": "tempo=80 Fm6/Ab"
+        },
+        {
+          "lead": "G3+E4/4.@0.22;chordVel=0.53 B4/8@0.48 B4/8@0.49 B4/8@0.55",
+          "viola": "G2/8@0.19 E3/8@0.31 G3/8@0.2 C4/8@0.28 G3/8@0.19 E3/8@0.33",
+          "clarinet": "r/4. D5/8@0.38;tenuto D5/8@0.43;tenuto D5/8@0.48;tenuto",
+          "cello": "E3/2@0.42 G3/4@0.45",
+          "bass": "G1/2@0.32 G1/4@0.3",
+          "bar": "C/G"
+        },
+        {
+          "lead": "C5/4.@0.8 B4/8@0.8 F#4/4@0.44",
+          "viola": "F#2/8@0.27 C3/8@0.4 E3/8@0.36 A3/8@0.16 E3/8@0.38 C3/8@0.4",
+          "clarinet": "E5/4.@0.63;(1 D5/8@0.51 A4/4@0.47",
+          "cello": "A3/2@0.37 C4/4@0.43",
+          "bass": "F#1/2@0.34 A1/4@0.32",
+          "bar": "tempo=81 Am6/F#"
+        },
+        {
+          "lead": "G4/4.@0.43 D5/8@0.36 D5/8@0.37 D5/8@0.39",
+          "viola": "E2/8@0.29 B2/8@0.29 G3/8@0.2 B3/8@0.22 G3/8@0.25 B3/8@0.22",
+          "clarinet": "B4/4.@0.51 D5/8@0.55 E5/8@0.57 F#5/8@0.6",
+          "cello": "B3/2@0.46 G3/4@0.46",
+          "bass": "E1/2@0.34 B1/4@0.32",
+          "bar": "Em"
+        },
+        {
+          "lead": "G4+E5/4.@0.39;chordVel=0.96 F4+D5/8@0.4;chordVel=0.42 D4+B4/4@0.38;chordVel=0.8",
+          "viola": "F2/8@0.31 C3/8@0.42 A3/8@0.15 C4/8@0.31 G2/8@0.21 F3/8@0.37",
+          "clarinet": "G5/4.@0.69 F5/8@0.65 D5/4@0.53;1)",
+          "cello": "A3/2@0.42 B3/4@0.46",
+          "bass": "F1/2@0.39 G1/4@0.35",
+          "bar": "tempo=79 tempoAt=96:74 Fmaj7 G7@3"
+        },
+        {
+          "lead": "C5/4.@0.47 E4/8@0.28 E4/8@0.27 E4/8@0.3",
+          "viola": "G#2/8@0.15 F3/8@0.26 C4/8@0.24 r/4.",
+          "cello": "G#3/4.@0.35 G3/4.@0.31;1)",
+          "bass": "G#1/2@0.3 G1/4@0.25",
+          "bar": "tempo=74 tempoAt=96:68 Fm6/Ab C/G@3"
+        },
+        {
+          "lead": "F4/4.@0.39 E4/4.@0.31",
+          "viola": "C3+G#3+D4/4.@0.25;arp=up;chordVel=0.08,0.22 G3/4.@0.13",
+          "cello": "C3/2.@0.29",
+          "bar": "tempo=70 Fm6/C C@3"
+        },
+        {
+          "viola": "C3/8@0.36 G3/8@0.14 D4/8@0.29 E4/4.@0.22",
+          "bar": "ramp=60:2 Cadd9"
+        },
+        {
+          "lead": "r/4 E4/2@0.28",
+          "viola": "C3+G3+C4/2.@0.2;arp=up;chordVel=0.09,0.14",
+          "cello": "C3/2.@0.27",
+          "bass": "C2/2.@0.26",
+          "bar": "C"
+        }
+      ]
+    }
+  ]
+}

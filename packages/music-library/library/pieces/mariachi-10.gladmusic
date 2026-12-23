@@ -1,0 +1,663 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Lanterns After Rain Revisited",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 124, "key": "B major", "timeSig": [3, 4]},
+  "seed": 101224,
+  "form": [
+    "intro",
+    "plucked",
+    "trumpets1",
+    "trumpets2",
+    "middle1",
+    "middle2",
+    "return1",
+    "return2",
+    "climax",
+    "coda1",
+    "coda2"
+  ],
+  "tracks": [
+    {"id": "trumpet1", "name": "Main melody: first trumpet", "kind": "notes", "instrument": {"preset": "trumpet", "params": {"attack": 0.035, "release": 0.2, "brightness": 0.34, "vibratoDepth": 7}}, "mix": {"gainDb": 3.925, "pan": 0.08, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "trumpet2", "name": "Second trumpet, in thirds", "kind": "notes", "instrument": {"preset": "trumpet", "params": {"attack": 0.038, "release": 0.2, "brightness": 0.3, "vibratoDepth": 6}}, "mix": {"gainDb": 2.425, "pan": 0.3, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "violins", "name": "Violins", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.4, "release": 0.35, "vibrato": 13, "players": 6, "spread": 7}}, "mix": {"gainDb": 1.925, "pan": -0.34, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "guitar", "name": "Guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.42, "decay": 1.6, "release": 0.3}}, "mix": {"gainDb": 1.925, "pan": -0.14, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.42, "decay": 1.6, "release": 0.4}}, "mix": {"gainDb": 0.925, "pan": 0.24, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vihuela", "name": "Vihuela strums", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.68, "decay": 0.5, "release": 0.06}}, "mix": {"gainDb": -5.075, "pan": 0.42, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "guitarron", "name": "Guitarron", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.2, "decay": 7, "release": 0.12, "cutoff": 1200, "damping": 0.32}}, "mix": {"gainDb": -1.075, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 1.9, "preDelayMs": 20, "damping": 0.55, "wet": 0.21},
+    "driveDb": 1,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: drips on one note, guitar chords",
+      "mix": {"guitar": {"gainDb": -2}, "harp": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "guitar": "B2/4@0.437;pedal=down F#3/8@0.342 B3/8@0.331 D#4/4@0.386",
+          "harp": "r/2;pedal=down F#5/4@0.346",
+          "bar": "B"
+        },
+        {
+          "guitar": "r/4 F#3/8@0.314 B3/8@0.319 C#4/4@0.368",
+          "harp": "r/4 F#5/4@0.323 r/4",
+          "bar": "B"
+        },
+        {
+          "guitar": "E2/4@0.446;pedal=change B2/8@0.343 G#3/8@0.33 D#4/4@0.399",
+          "harp": "r/2 F#5/8@0.333 F#5/8@0.387",
+          "bar": "Emaj7"
+        },
+        {
+          "guitar": "F#2/4@0.444;pedal=change C#3/8@0.343 E3/8@0.333 B3/4@0.393",
+          "harp": "r/4 F#5/4@0.398 F#6/4@0.346",
+          "bar": "F#7sus4"
+        }
+      ]
+    },
+    {
+      "id": "plucked",
+      "name": "Plucked waltz: the guitar has the tune",
+      "mix": {"guitar": {"gainDb": -1}, "harp": {"gainDb": -2}},
+      "bars": [
+        {
+          "guitar": "F#3/4@0.539;pedal=change A#3/2@0.61",
+          "harp": "B2/4@0.384;pedal=change r/4 D#5+F#5/4@0.306",
+          "bar": "Bmaj7"
+        },
+        {
+          "guitar": "F#3/4@0.559;pedal=change B3/2@0.642",
+          "harp": "E3/4@0.39;pedal=change r/4 D#5+G#5/4@0.305",
+          "bar": "Emaj7"
+        },
+        {
+          "guitar": "F#3/4@0.622;pedal=change D#4/2@0.947",
+          "harp": "G#2/4@0.377;pedal=change r/4 B4+F#5/4@0.338",
+          "bar": "G#m7"
+        },
+        {
+          "guitar": "C#4/2@0.772;pedal=change r/4",
+          "harp": "F#2/4@0.392;pedal=change r/4 A#4/8@0.299 C#5/8@0.334",
+          "bar": "F#"
+        },
+        {
+          "guitar": "E4/4.@0.966;pedal=change D#4/8@0.599 B3/4@0.486",
+          "harp": "r/4;pedal=change B4+G#5/2@0.278",
+          "guitarron": "E2/2.@0.46",
+          "bar": "Emaj7"
+        },
+        {
+          "guitar": "D#4/4.@0.885;pedal=change C#4/8@0.601 A#3/4@0.458",
+          "harp": "r/4;pedal=change A#4+F#5/2@0.275",
+          "guitarron": "D#2/2.@0.451",
+          "bar": "Bmaj7/D#"
+        },
+        {
+          "guitar": "C#4/4.@0.907;pedal=change B3/8@0.42 G#3/4@0.395",
+          "harp": "r/4;pedal=change G#4+E5/2@0.292",
+          "guitarron": "C#2/2.@0.426",
+          "bar": "C#m7"
+        },
+        {
+          "guitar": "F#3+A#3/4@0.446;pedal=change A#3+C#4/2@0.62",
+          "harp": "r/2;pedal=change C#5/8@0.291 F#5/8@0.338",
+          "guitarron": "F#2/2@0.472 C#2/4@0.38",
+          "bar": "F#7"
+        }
+      ]
+    },
+    {
+      "id": "trumpets1",
+      "name": "Trumpets in thirds: the swing widens to a sixth, then a seventh",
+      "mix": {"guitar": {"gainDb": -5}},
+      "bars": [
+        {
+          "trumpet1": "F#4/4@0.434;(1 A#4/2@0.554;1)",
+          "trumpet2": "D#4/4@0.383;(1 F#4/2@0.497;1)",
+          "guitar": "B2/4@0.406;pedal=change A#3/8@0.321 D#4/8@0.352 F#4/8@0.374 D#4/8@0.324",
+          "harp": "r/2.;pedal=up",
+          "guitarron": "B1/2@0.527 F#2/4@0.411",
+          "bar": "Bmaj7"
+        },
+        {
+          "trumpet1": "F#4/4@0.462;(1 B4/2@0.622;1)",
+          "trumpet2": "D#4/4@0.399;(1 G#4/2@0.555;1)",
+          "guitar": "E2/4@0.428;pedal=change G#3/8@0.306 D#4/8@0.343 B3/8@0.316 G#3/8@0.289",
+          "guitarron": "E2/2@0.527 B1/4@0.411",
+          "bar": "Emaj7"
+        },
+        {
+          "trumpet1": "F#4/4@0.497;(1 D#5/2@0.736",
+          "trumpet2": "D#4/4@0.444;(1 B4/2@0.677",
+          "guitar": "G#2/4@0.432;pedal=change F#3/8@0.32 B3/8@0.355 D#4/8@0.357 B3/8@0.324",
+          "guitarron": "G#2/2@0.529 D#2/4@0.41",
+          "bar": "G#m7"
+        },
+        {
+          "trumpet1": "C#5/2@0.534;1) r/4",
+          "trumpet2": "A#4/2@0.474;1) r/4",
+          "guitar": "F#2/4@0.418;pedal=change C#3/8@0.318 F#3/8@0.349 A#3/8@0.39 C#4/8@0.42",
+          "harp": "r/2;pedal=down F#5/8@0.309 F#5/8@0.367",
+          "guitarron": "F#2/2@0.506 r/4",
+          "bar": "F#"
+        },
+        {
+          "trumpet1": "F#4/4@0.455;(1 A#4/2@0.554;1)",
+          "trumpet2": "D#4/4@0.397;(1 F#4/2@0.494;1)",
+          "guitar": "D#3/4@0.428;pedal=change A#3/4@0.354 F#4/4@0.349",
+          "harp": "r/2.;pedal=up",
+          "guitarron": "D#2/2@0.515 F#2/4@0.405",
+          "bar": "Bmaj7/D#"
+        },
+        {
+          "trumpet1": "F#4/4@0.484;(1 B4/4@0.567 C#5/4@0.618;1)",
+          "trumpet2": "D#4/4@0.425;(1 G#4/4@0.503 A#4/4@0.545;1)",
+          "guitar": "E2/4@0.412;pedal=change G#3/8@0.313 C#4/8@0.351 E4/8@0.344 C#4/8@0.323",
+          "guitarron": "E2/2@0.52 B1/4@0.409",
+          "bar": "E6"
+        },
+        {
+          "trumpet1": "F#4/4@0.522;(1 E5/2@0.782",
+          "trumpet2": "D#4/4@0.458;(1 C#5/2@0.695",
+          "guitar": "C#3/4@0.423;pedal=change G#3/8@0.334 B3/8@0.321 E4/8@0.371 B3/8@0.324",
+          "guitarron": "C#2/2@0.552 G#2/4@0.453",
+          "bar": "C#m7"
+        },
+        {
+          "trumpet1": "D#5/4.@0.659 C#5/8@0.545;1) r/4",
+          "trumpet2": "B4/4.@0.574 A#4/8@0.477;1) r/4",
+          "guitar": "F#2/8@0.43;pedal=change C#3/8@0.351 E3/8@0.349 A#3/8@0.393 C#4/8@0.416 F#4/8@0.473",
+          "harp": "r/2;pedal=down F#5/8@0.339 A#5/8@0.35",
+          "guitarron": "F#2/2@0.53 C#2/4@0.426",
+          "bar": "F#7"
+        }
+      ]
+    },
+    {
+      "id": "trumpets2",
+      "name": "The falling answer, then the octave",
+      "mix": {"guitar": {"gainDb": -5}, "harp": {"gainDb": -3}, "vihuela": {"gainDb": 2}},
+      "bars": [
+        {
+          "trumpet1": "E5/4.@0.693;(1 D#5/8@0.575 B4/4@0.515;1)",
+          "trumpet2": "C#5/4.@0.619;(1 B4/8@0.507 G#4/4@0.446;1)",
+          "violins": "B3/2.@0.4;(1",
+          "guitar": "E2/4@0.421;pedal=change C#4/4@0.307 E4/4@0.344",
+          "harp": "r/2.;pedal=up",
+          "vihuela": "r/4 G#3+B3+C#4+E4/4@0.287 G#3+B3+C#4+E4/4@0.28",
+          "guitarron": "E2/2@0.53 B1/4@0.413",
+          "bar": "E6"
+        },
+        {
+          "trumpet1": "D#5/4.@0.658;(1 C#5/8@0.537 A#4/4@0.483;1)",
+          "trumpet2": "B4/4.@0.586;(1 A#4/8@0.474 F#4/4@0.421;1)",
+          "violins": "C#4/2.@0.42",
+          "guitar": "D#3/4@0.397;pedal=change A#3/4@0.326 D#4/4@0.315",
+          "vihuela": "r/4 F#3+A#3+D#4+F#4/4@0.24 F#3+A#3+D#4+F#4/4@0.239",
+          "guitarron": "D#2/2@0.52 F#2/4@0.41",
+          "bar": "Bmaj7/D#"
+        },
+        {
+          "trumpet1": "C#5/4.@0.626;(1 B4/8@0.502 G#4/4@0.445;1)",
+          "trumpet2": "G#4/4.@0.534;(1 F#4/8@0.439 E4/4@0.39;1)",
+          "violins": "E4/2.@0.46",
+          "guitar": "C#3/4@0.393;pedal=change B3/4@0.308 E4/4@0.34",
+          "vihuela": "r/4 G#3+B3+C#4+E4/4@0.237 G#3+B3+C#4+E4/8@0.253 B3+C#4+E4/8@0.186",
+          "guitarron": "C#2/2@0.523 G#2/4@0.435",
+          "bar": "C#m7"
+        },
+        {
+          "trumpet1": "B4/4@0.515;(1 A#4/4.@0.583;1) r/8",
+          "trumpet2": "G#4/4@0.448;(1 F#4/4.@0.515;1) r/8",
+          "violins": "F#4/2@0.48 E4/4@0.4",
+          "guitar": "F#2/8@0.428;pedal=change C#3/8@0.33 E3/8@0.319 A#3/8@0.352 C#4/4@0.349",
+          "vihuela": "r/4 F#3+A#3+C#4+E4/4@0.235 r/4",
+          "guitarron": "F#2/2@0.514 F#2/8@0.405 C#2/8@0.436",
+          "bar": "F#7"
+        },
+        {
+          "trumpet1": "F#4/4@0.453;(1 A#4/2@0.582;1)",
+          "trumpet2": "D#4/4@0.404;(1 F#4/2@0.507;1)",
+          "violins": "D#4/2.@0.38;1)",
+          "guitar": "B2/4@0.406;pedal=change A#3/8@0.328 D#4/8@0.335 F#4/8@0.346 D#4/8@0.319",
+          "vihuela": "r/4 F#3+A#3+D#4+F#4/4@0.281 F#3+A#3+D#4+F#4/4@0.272",
+          "guitarron": "B1/2@0.546 F#2/4@0.432",
+          "bar": "Bmaj7"
+        },
+        {
+          "trumpet1": "F#4/4@0.495;(1 B4/2@0.662;1)",
+          "trumpet2": "D#4/4@0.434;(1 G#4/2@0.585;1)",
+          "guitar": "G#2/4@0.427;pedal=change B3/8@0.337 E4/8@0.371 B3/8@0.317 G#3/8@0.308",
+          "vihuela": "r/4 G#3+B3+E4+G#4/4@0.305 G#3+B3+E4+G#4/8@0.273 B3+E4+G#4/8@0.224",
+          "guitarron": "G#2/2@0.571 E2/4@0.427",
+          "bar": "E/G#"
+        },
+        {
+          "trumpet1": "F#4/4@0.558;(1 F#5/2~@0.864",
+          "trumpet2": "D#4/4@0.496;(1 D#5/2~@0.785",
+          "guitar": "F#2/8@0.438;pedal=change D#3/8@0.352 B3/8@0.37 D#4/8@0.381 F#4/8@0.414 D#4/8@0.355",
+          "harp": "F#3/8@0.394;pedal=down B3/8@0.356 D#4/8@0.377 F#4/8@0.398 B4/8@0.433 D#5/8@0.426",
+          "vihuela": "F#3+B3+D#4+F#4/4@0.404 F#3+B3+D#4+F#4/4@0.34 F#3+B3+D#4+F#4/8@0.324 B3+D#4+F#4/8@0.268",
+          "guitarron": "F#2/2@0.629 D#2/4@0.469",
+          "bar": "B/F#"
+        },
+        {
+          "trumpet1": "F#5/4 E5/8@0.654 D#5/8@0.606 C#5/4@0.538;1)",
+          "trumpet2": "D#5/4 C#5/8@0.578 B4/8@0.516 A#4/4@0.466;1)",
+          "guitar": "F#2/4@0.429;pedal=change A#3/4@0.331 E4/4@0.354",
+          "harp": "F#5/2@0.41 r/4",
+          "vihuela": "r/4 F#3+A#3+C#4+E4/4@0.292 F#3+A#3+C#4+E4/4@0.281",
+          "guitarron": "F#2/2@0.573 F#2/4@0.481",
+          "bar": "F#7"
+        }
+      ]
+    },
+    {
+      "id": "middle1",
+      "name": "Another light: D major, violins and harp",
+      "mix": {"violins": {"gainDb": 2.5}, "harp": {"gainDb": -3}},
+      "bars": [
+        {
+          "trumpet1": "B4/2.~@0.533",
+          "trumpet2": "G4/2.~@0.469",
+          "violins": "r/2 D5/4@0.5;(1",
+          "guitar": "r/2.;pedal=up",
+          "harp": "G2/8@0.431;pedal=change D3/8@0.368 B3/8@0.363 D4/8@0.373 G4/8@0.404 B4/8@0.418",
+          "guitarron": "G2/2.@0.533",
+          "bar": "G"
+        },
+        {
+          "trumpet1": "B4/4 r/2",
+          "trumpet2": "G4/4 r/2",
+          "violins": "C#5/4@0.26 D5/4@0.4 E5/4@0.48",
+          "harp": "A2/8@0.41;pedal=change E3/8@0.351 C#4/8@0.349 E4/8@0.393 G4/4@0.413",
+          "guitarron": "A1/2.@0.487",
+          "bar": "A7"
+        },
+        {
+          "violins": "F#5/4@0.5 A5/2@0.6",
+          "harp": "D3/8@0.454;pedal=change A3/8@0.353 C#4/8@0.354 F#4/8@0.404 A4/4@0.389",
+          "bar": "Dmaj7"
+        },
+        {
+          "violins": "F#5/4@0.5 B5/2@0.64",
+          "harp": "G2/8@0.442;pedal=change D3/8@0.356 B3/8@0.37 D4/8@0.384 F#4/8@0.401 B4/8@0.407",
+          "bar": "Gmaj7"
+        },
+        {
+          "violins": "F#5/4@0.52 D6/2~@0.72",
+          "harp": "B2/8@0.463;pedal=change F#3/8@0.393 D4/8@0.402 F#4/8@0.413 A4/8@0.438 D5/8@0.47",
+          "bar": "Bm7"
+        },
+        {
+          "violins": "D6/8 C#6/8@0.6 B5/4@0.56 A5/4@0.52",
+          "harp": "A2/4@0.442;pedal=change A4/8@0.415 E4/8@0.378 C#4/4@0.36",
+          "bar": "A"
+        },
+        {
+          "violins": "B5/4.@0.72 A5/8@0.4 F#5/4@0.46",
+          "harp": "G2/4@0.433;pedal=change B3+D4/4@0.333 D4+F#4/4@0.296",
+          "guitarron": "G2/2.@0.464",
+          "bar": "Gmaj7"
+        },
+        {
+          "violins": "A5/4.@0.64 G5/8@0.38 E5/4@0.44",
+          "harp": "F#2/4@0.393;pedal=change A3+C#4/4@0.304 C#4+E4/4@0.289",
+          "guitarron": "F#2/2.@0.449",
+          "bar": "F#m7"
+        },
+        {
+          "violins": "G5/4.@0.58 F#5/8@0.34 D5/4@0.42",
+          "harp": "E3/4@0.397;pedal=change G3+B3/4@0.3 B3+D4/4@0.295",
+          "guitarron": "E2/2.@0.439",
+          "bar": "Em7"
+        },
+        {
+          "violins": "C#5+E5/2.@0.44",
+          "harp": "A2/8@0.387;pedal=change E3/8@0.337 A3/8@0.348 C#4/8@0.374 E4/4@0.382",
+          "guitarron": "A1/2@0.467 C#2/4@0.388",
+          "bar": "A7"
+        }
+      ]
+    },
+    {
+      "id": "middle2",
+      "name": "One trumpet alone, and the drips again",
+      "mix": {"guitar": {"gainDb": -1.5}, "harp": {"gainDb": 2}},
+      "bars": [
+        {
+          "trumpet1": "F#4/4@0.401;(1 B4/2@0.506;1)",
+          "violins": "B4+D5/2@0.38;1) r/4",
+          "guitar": "B2/4@0.409;pedal=down F#3+D4/4@0.31 F#3+D4/4@0.273",
+          "harp": "r/2.;pedal=up",
+          "guitarron": "B1/2.@0.486",
+          "bar": "Bm"
+        },
+        {
+          "trumpet1": "F#4/4@0.438;(1 C#5/2@0.573;1)",
+          "guitar": "E2/4@0.43;pedal=change G3+C#4/4@0.312 B3+E4/4@0.27",
+          "guitarron": "E2/2.@0.474",
+          "bar": "Em6"
+        },
+        {
+          "trumpet1": "F#4/4@0.481;(1 E5/2@0.674",
+          "guitar": "C#3/4@0.431;pedal=change G3+B3/4@0.32 B3+E4/4@0.287",
+          "guitarron": "C#2/2@0.503 E2/4@0.419",
+          "bar": "C#m7b5"
+        },
+        {
+          "trumpet1": "D5/2@0.579 C#5/4@0.506",
+          "trumpet2": "B4/2@0.479;(1 A#4/4@0.43",
+          "guitar": "F#2/4@0.451;pedal=change B3+D4/4@0.334 A#3+C#4/4@0.287",
+          "guitarron": "F#2/2.@0.505",
+          "bar": "Bm/F# F#7@3"
+        },
+        {
+          "trumpet1": "A#4/2@0.439;1) r/4",
+          "trumpet2": "F#4/2@0.379;1) r/4",
+          "guitar": "F#2/8@0.433;pedal=change C#3/8@0.355 E3/8@0.35 A#3/8@0.364 C#4/4@0.361",
+          "harp": "r/2;pedal=down F#5/4@0.351",
+          "guitarron": "F#2/2@0.444 r/4",
+          "bar": "ramp=106:2 F#7"
+        },
+        {
+          "guitar": "r/2.;pedal=up",
+          "harp": "r/4 F#5/4@0.369 F#5/4@0.334",
+          "bar": "F#7"
+        }
+      ]
+    },
+    {
+      "id": "return1",
+      "name": "Return: trumpets home, the violins sing above",
+      "mix": {"violins": {"gainDb": -1.5}, "guitar": {"gainDb": -5}, "vihuela": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "trumpet1": "F#4/4@0.494;(1 A#4/2@0.647;1)",
+          "trumpet2": "D#4/4@0.446;(1 F#4/2@0.576;1)",
+          "violins": "F#5/2.@0.56;(1",
+          "guitar": "B2/4@0.455;pedal=down A#3/8@0.36 D#4/8@0.358 F#4/8@0.398 D#4/8@0.35",
+          "harp": "r/2.;pedal=up",
+          "vihuela": "r/4 F#3+A#3+D#4+F#4/4@0.283 F#3+A#3+D#4+F#4/4@0.292",
+          "guitarron": "B1/2@0.618 F#2/4@0.475",
+          "bar": "tempo=124 Bmaj7"
+        },
+        {
+          "trumpet1": "F#4/4@0.527;(1 B4/2@0.697;1)",
+          "trumpet2": "D#4/4@0.461;(1 G#4/2@0.626;1)",
+          "violins": "G#5/2@0.5 F#5/4@0.46",
+          "guitar": "E2/4@0.465;pedal=change G#3/8@0.361 D#4/8@0.372 B3/8@0.337 G#3/8@0.316",
+          "vihuela": "r/4 G#3+B3+D#4+G#4/4@0.306 G#3+B3+D#4+G#4/8@0.312 B3+D#4+G#4/8@0.255",
+          "guitarron": "E2/2@0.62 B1/4@0.476",
+          "bar": "Emaj7"
+        },
+        {
+          "trumpet1": "F#4/4@0.56;(1 D#5/2@0.817",
+          "trumpet2": "D#4/4@0.497;(1 B4/2@0.742",
+          "violins": "B5/2.@0.54",
+          "guitar": "G#2/8@0.448;pedal=change D#3/8@0.339 F#3/8@0.361 B3/8@0.371 D#4/8@0.393 B3/8@0.339",
+          "vihuela": "r/4 G#3+B3+D#4+F#4/4@0.321 G#3+B3+D#4+F#4/4@0.322",
+          "guitarron": "G#2/2@0.625 D#2/4@0.486",
+          "bar": "G#m7"
+        },
+        {
+          "trumpet1": "C#5/2@0.626;1) r/4",
+          "trumpet2": "A#4/2@0.556;1) r/4",
+          "violins": "A#5/2@0.58 G#5/4@0.52;1)",
+          "guitar": "A#2/4@0.441;pedal=change C#4/8@0.358 F#4/8@0.409 C#4/8@0.36 A#3/8@0.341",
+          "vihuela": "r/4 F#3+A#3+C#4+F#4/8@0.321 r/8 F#3+A#3+C#4+F#4/8@0.305 A#3+C#4+F#4/8@0.255",
+          "guitarron": "A#1/2@0.605 C#2/4@0.475",
+          "bar": "F#/A#"
+        }
+      ]
+    },
+    {
+      "id": "return2",
+      "name": "The violins take the swing",
+      "mix": {
+        "violins": {"gainDb": 1.5},
+        "guitar": {"gainDb": -4.5},
+        "harp": {"gainDb": -5},
+        "vihuela": {"gainDb": 1.5}
+      },
+      "bars": [
+        {
+          "violins": "D#5+F#5/4@0.56;(1 F#5+A#5/2@0.66",
+          "guitar": "B2/4@0.447;pedal=change D#4/4@0.346 F#4/4@0.346",
+          "harp": "B2/8@0.419;pedal=down F#3/8@0.348 A#3/8@0.355 D#4/8@0.385 F#4/8@0.395 A#4/8@0.419",
+          "vihuela": "r/4 F#3+A#3+D#4+F#4/4@0.289 F#3+A#3+D#4+F#4/4@0.302",
+          "guitarron": "B1/2@0.591 F#2/4@0.453",
+          "bar": "Bmaj7"
+        },
+        {
+          "violins": "D#5+F#5/4@0.3 G#5+B5/4@0.62 A#5+C#6/4@0.74",
+          "guitar": "E2/4@0.432;pedal=change C#4/4@0.349 E4/4@0.362",
+          "harp": "E3/8@0.414;pedal=change G#3/8@0.358 C#4/8@0.374 E4/8@0.376 G#4/8@0.409 C#5/8@0.43",
+          "vihuela": "r/4 G#3+B3+C#4+E4/4@0.319 G#3+B3+C#4+E4/8@0.295 B3+C#4+E4/8@0.248",
+          "guitarron": "E2/2@0.591 B1/4@0.449",
+          "bar": "E6"
+        },
+        {
+          "violins": "D#5+F#5/4@0.34 C#6+E6/2@0.88",
+          "guitar": "C#3/4@0.442;pedal=change B3/4@0.363 E4/4@0.355",
+          "harp": "C#3/8@0.434;pedal=change G#3/8@0.365 B3/8@0.377 E4/8@0.398 G#4/8@0.421 B4/8@0.448",
+          "vihuela": "r/4 G#3+B3+C#4+E4/4@0.336 G#3+B3+C#4+E4/4@0.336",
+          "guitarron": "C#2/2@0.598 G#2/4@0.468",
+          "bar": "C#m7"
+        },
+        {
+          "trumpet1": "r/4 A#4/4@0.587;(1 C#5/4@0.655;1)",
+          "trumpet2": "r/4 F#4/4@0.522;(1 A#4/4@0.593;1)",
+          "violins": "B5+D#6/4.@0.72 A#5+C#6/8@0.62 F#5+A#5/4@0.56;1)",
+          "guitar": "F#2/4@0.459;pedal=change A#3/4@0.372 E4/4@0.394",
+          "harp": "F#3/8@0.455;pedal=change A#3/8@0.414 C#4/8@0.408 E4/8@0.453 F#4/8@0.487 A#4/8@0.507",
+          "vihuela": "F#3+A#3+C#4+E4/4@0.434 F#3+A#3+C#4+E4/4@0.362 F#3+A#3+C#4+E4/8@0.364 A#3+C#4+E4/8@0.278",
+          "guitarron": "F#2/2@0.638 F#2/4@0.547",
+          "bar": "F#7"
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "name": "The swing a fourth higher, then the falling answer",
+      "mix": {
+        "violins": {"gainDb": -1},
+        "guitar": {"gainDb": -4},
+        "harp": {"gainDb": -5},
+        "vihuela": {"gainDb": -1}
+      },
+      "bars": [
+        {
+          "trumpet1": "B4/4@0.603;(1 D#5/2@0.758;1)",
+          "trumpet2": "G#4/4@0.524;(1 B4/2@0.682;1)",
+          "violins": "G#5+B5/2.@0.62;(1",
+          "guitar": "E2/8@0.484;pedal=change B2/8@0.372 G#3/8@0.392 B3/8@0.397 D#4/8@0.433 B3/8@0.384",
+          "harp": "E3+B3+G#4+D#5/2.@0.562;pedal=change;arp=up",
+          "vihuela": "G#3+B3+D#4+G#4/4@0.536 G#3+B3+D#4+G#4/4@0.448 G#3+B3+D#4+G#4/8@0.412 B3+D#4+G#4/8@0.348",
+          "guitarron": "E2/2@0.688 B1/4@0.574",
+          "bar": "Emaj7"
+        },
+        {
+          "trumpet1": "B4/4@0.631;(1 E5/2@0.84;1)",
+          "trumpet2": "G#4/4@0.563;(1 C#5/2@0.767;1)",
+          "violins": "E5+C#6/2.@0.66",
+          "guitar": "A2/8@0.478;pedal=change E3/8@0.382 A3/8@0.387 C#4/8@0.402 E4/8@0.445 C#4/8@0.373",
+          "harp": "A2/8@0.466;pedal=change E3/8@0.39 A3/8@0.409 C#4/8@0.43 E4/8@0.453 A4/8@0.485",
+          "vihuela": "A3+C#4+E4+G#4/4@0.547 A3+C#4+E4+G#4/8@0.457 C#4+E4+G#4/8@0.341 A3+C#4+E4+G#4/8@0.449 C#4+E4+G#4/8@0.338",
+          "guitarron": "A1/2@0.714 E2/4@0.552",
+          "bar": "Amaj7"
+        },
+        {
+          "trumpet1": "B4/4@0.707;(1 G#5/2~@0.975",
+          "trumpet2": "G#4/4@0.627;(1 E5/2~@0.907",
+          "violins": "G#5+E6/2.~@0.76",
+          "guitar": "C#3/8@0.489;pedal=change G#3/8@0.386 B3/8@0.406 E4/8@0.432 G#4/8@0.461 E4/8@0.387",
+          "harp": "C#3/8@0.515;pedal=change G#3/8@0.44 C#4/8@0.471 E4/8@0.476 G#4/8@0.518 C#5/8@0.557",
+          "vihuela": "G#3+B3+C#4+E4/4@0.573 G#3+B3+C#4+E4/8@0.48 B3+C#4+E4/8@0.385 G#3+B3+C#4+E4/8@0.469 B3+C#4+E4/8@0.375",
+          "guitarron": "C#2/2@0.727 G#2/4@0.605",
+          "bar": "C#m7"
+        },
+        {
+          "trumpet1": "G#5/4 F#5/2@0.835;1)",
+          "trumpet2": "E5/4 D#5/2@0.753;1)",
+          "violins": "G#5+E6/4 F#5+D#6/2@0.68",
+          "guitar": "F#2/4@0.488;pedal=change B3/8@0.405 D#4/8@0.445 F#4/8@0.462 D#4/8@0.393",
+          "harp": "F#3/4@0.478;pedal=change D#4+B4+F#5/2@0.547;arp=up",
+          "vihuela": "r/4 F#3+B3+D#4+F#4/4@0.559 F#3+B3+D#4+F#4/4@0.468",
+          "guitarron": "F#2/2@0.729 D#2/4@0.58",
+          "bar": "B/F#"
+        },
+        {
+          "trumpet1": "E5/4.@0.783;(1 D#5/8@0.664 B4/4@0.586;1)",
+          "trumpet2": "C#5/4.@0.704;(1 B4/8@0.583 G#4/4@0.522;1)",
+          "violins": "G#5+B5/2.@0.62",
+          "guitar": "E2/4@0.492;pedal=change B3/8@0.375 E4/8@0.406 G#3/4@0.369",
+          "harp": "E5/8@0.471;pedal=change B4/8@0.418 G#4/8@0.413 E4/8@0.38 B3/4@0.366",
+          "vihuela": "G#3+B3+C#4+E4/4@0.499 G#3+B3+C#4+E4/4@0.428 G#3+B3+C#4+E4/8@0.434 B3+C#4+E4/8@0.323",
+          "guitarron": "E2/2@0.7 B1/4@0.557",
+          "bar": "E6"
+        },
+        {
+          "trumpet1": "D#5/4.@0.715;(1 C#5/8@0.599 A#4/4@0.534;1)",
+          "trumpet2": "B4/4.@0.643;(1 A#4/8@0.523 F#4/4@0.465;1)",
+          "violins": "F#5+B5/4.@0.58 F#5+A#5/4.@0.54",
+          "guitar": "D#3/4@0.47;pedal=change A#3/8@0.347 D#4/8@0.371 F#3/4@0.351",
+          "harp": "D#5/8@0.435;pedal=change F#4/8@0.39 D#4/8@0.384 F#4/8@0.371 A#3/4@0.349",
+          "vihuela": "r/4 F#3+A#3+D#4+F#4/4@0.397 F#3+A#3+D#4+F#4/4@0.383",
+          "guitarron": "D#2/2@0.646 F#2/4@0.55",
+          "bar": "Bmaj7/D#"
+        },
+        {
+          "trumpet1": "C#5/4.@0.661;(1 B4/8@0.546 G#4/4@0.484;1)",
+          "trumpet2": "G#4/4.@0.584;(1 F#4/8@0.474 E4/4@0.434;1)",
+          "violins": "E5+G#5/2.@0.54",
+          "guitar": "C#3/4@0.445;pedal=change B3/8@0.353 E4/8@0.377 G#3/4@0.345",
+          "harp": "C#5/8@0.423;pedal=change G#4/8@0.382 E4/8@0.374 C#4/8@0.354 G#3/4@0.306",
+          "vihuela": "r/4 G#3+B3+C#4+E4/4@0.326 G#3+B3+C#4+E4/4@0.357",
+          "guitarron": "C#2/2@0.622 G#2/4@0.486",
+          "bar": "C#m7"
+        },
+        {
+          "trumpet1": "A#4/4@0.533;(1 C#5/2@0.634",
+          "trumpet2": "F#4/4@0.467;(1 A#4/2@0.57",
+          "violins": "C#5+E5/2.@0.52",
+          "guitar": "F#2/4@0.434;pedal=change E3+A#3/4@0.354 A#3+E4/4@0.332",
+          "harp": "r/2.;pedal=up",
+          "vihuela": "F#3+A#3+C#4+E4/4@0.405 r/4 F#3+A#3+C#4+E4/4@0.328",
+          "guitarron": "F#2/2@0.615 F#2/4@0.494",
+          "bar": "F#7"
+        }
+      ]
+    },
+    {
+      "id": "coda1",
+      "name": "Coda: the swings narrow and come to rest",
+      "mix": {"guitar": {"gainDb": -3}, "harp": {"gainDb": -1}},
+      "bars": [
+        {
+          "trumpet1": "D#5/2.~@0.602",
+          "trumpet2": "B4/2.~@0.535",
+          "violins": "D#5+F#5/2.@0.52",
+          "guitar": "B2/4@0.452;pedal=change F#3/8@0.327 B3/8@0.345 D#4/8@0.37 F#4/8@0.394",
+          "harp": "B2+F#3+D#4+B4/2.@0.455;pedal=down;arp=up",
+          "vihuela": "F#3+B3+D#4+F#4/2.@0.438;arp=down",
+          "guitarron": "B1/2.@0.603",
+          "bar": "B"
+        },
+        {
+          "trumpet1": "D#5/4;1) r/2",
+          "trumpet2": "B4/4;1) r/2",
+          "violins": "B4+G#5/2.@0.5",
+          "guitar": "r/4;pedal=change G#3/8@0.327 B3/8@0.331 E4/4@0.348",
+          "harp": "r/2.;pedal=up",
+          "guitarron": "B1/2.@0.515",
+          "bar": "E/B"
+        },
+        {
+          "trumpet1": "F#4/4@0.445;(1 D#5/2@0.582;1)",
+          "trumpet2": "D#4/4@0.376;(1 B4/2@0.517;1)",
+          "violins": "D#5+F#5/2.@0.44",
+          "guitar": "B2/4@0.431;pedal=change D#4/4@0.338 F#3/4@0.306",
+          "guitarron": "B1/2@0.525 F#2/4@0.414",
+          "bar": "B"
+        },
+        {
+          "trumpet1": "F#4/4@0.425;(1 B4/2@0.498;1)",
+          "trumpet2": "r/4 G4/2@0.413",
+          "violins": "E5/4@0.38 E5+G5/2@0.42",
+          "guitar": "E2/4@0.423;pedal=change C#4/4@0.346 G3/4@0.29",
+          "guitarron": "E2/2.@0.511",
+          "bar": "Em6"
+        },
+        {
+          "trumpet1": "F#4/4@0.387;(1 A#4/2@0.441;1)",
+          "trumpet2": "D#4/4@0.327;(1 F#4/2@0.392;1)",
+          "violins": "D#5+F#5/2.@0.38;1)",
+          "guitar": "B2/4@0.413;pedal=change A#3/4@0.32 F#3/4@0.282",
+          "guitarron": "B1/2.@0.49",
+          "bar": "Bmaj7"
+        },
+        {
+          "trumpet1": "F#4/2.~@0.353",
+          "trumpet2": "D#4/2.~@0.315",
+          "guitar": "E2/4@0.392;pedal=change G#3/4@0.298 D#4/4@0.328",
+          "harp": "r/2;pedal=down F#5/4@0.324",
+          "guitarron": "E2/2.@0.464",
+          "bar": "Emaj7"
+        }
+      ]
+    },
+    {
+      "id": "coda2",
+      "name": "The guitar has the last swing",
+      "mix": {"guitar": {"gainDb": -1.5}, "harp": {"gainDb": 1}},
+      "bars": [
+        {
+          "trumpet1": "F#4/4 r/2",
+          "trumpet2": "D#4/4 r/2",
+          "guitar": "B2+F#3/4@0.48;pedal=change A#3/2@0.528",
+          "harp": "r/2.;pedal=up",
+          "bar": "Bmaj7"
+        },
+        {
+          "guitar": "E2+F#3/4@0.47;pedal=change B3/2@0.549",
+          "harp": "r/2;pedal=down F#5/4@0.295",
+          "bar": "Emaj7"
+        },
+        {
+          "guitar": "F#2+F#3/4@0.373;pedal=change C#4/2@0.645",
+          "harp": "r/2.;pedal=up",
+          "guitarron": "F#2/2.@0.431",
+          "bar": "ramp=94:3 F#7sus4"
+        },
+        {
+          "guitar": "F#3/2.@0.426;pedal=change",
+          "harp": "r/4;pedal=down F#5/4@0.335 F#5/4@0.284",
+          "bar": "F#7"
+        },
+        {
+          "guitar": "F#3/4@0.439;pedal=change B2+B3+D#4/2@0.538;arp=up",
+          "harp": "B2/2.@0.402;pedal=change",
+          "guitarron": "B1/2.~@0.504",
+          "bar": "B"
+        },
+        {
+          "guitar": "r/2.",
+          "harp": "r/4 F#5/4@0.304 F#6/4@0.248",
+          "guitarron": "B1/2.",
+          "bar": "B"
+        }
+      ]
+    }
+  ]
+}

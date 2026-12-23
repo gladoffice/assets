@@ -1,0 +1,450 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Rye and Rosemary",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 94, "key": "C major", "timeSig": [3, 4]},
+  "seed": 940808,
+  "form": ["vamp", "a", "a2", "b", "c", "a3", "tag"],
+  "tracks": [
+    {"id": "fiddle", "name": "Main melody (fiddle)", "kind": "notes", "instrument": {"preset": "fiddle", "params": {"brightness": 0.62, "release": 0.16}}, "mix": {"gainDb": 4.898, "pan": -0.22, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "clarinet", "name": "Clarinet, the reply", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"release": 0.12, "vibrato": 0.35}}, "mix": {"gainDb": 6.398, "pan": 0.24, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "banjo", "name": "Banjo", "kind": "notes", "instrument": {"preset": "banjo", "params": {"brightness": 0.42, "decay": 1.8}}, "mix": {"gainDb": 2.898, "pan": 0.08, "reverbSend": 0.12, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Plucked double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": 1.398, "pan": -0.04, "reverbSend": 0.04, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello, inner voice", "kind": "notes", "instrument": {"preset": "cello", "params": {"release": 0.3}}, "mix": {"gainDb": 1.398, "pan": -0.1, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "shaker", "name": "Soft shaker", "kind": "notes", "instrument": {"preset": "shaker", "params": {"brightness": 0.4}}, "mix": {"gainDb": 3.898, "pan": 0.32, "reverbSend": 0.1, "mute": false, "solo": false}},
+    {"id": "triangle", "name": "Triangle at the shop door", "kind": "notes", "instrument": {"preset": "triangle", "params": {"decay": 0.4}}, "mix": {"gainDb": -6.102, "pan": -0.34, "reverbSend": 0.26, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.3, "preDelayMs": 14, "damping": 0.55, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "vamp",
+      "name": "The shop opens",
+      "mix": {
+        "fiddle": {"gainDb": -1.5},
+        "clarinet": {"gainDb": -1.5},
+        "banjo": {"gainDb": -1.5},
+        "bass": {"gainDb": -1.5},
+        "cello": {"gainDb": -1.5},
+        "shaker": {"gainDb": -1.5},
+        "triangle": {"gainDb": -1.5}
+      },
+      "bars": [
+        {
+          "banjo": "C3/4@0.48 C4+E4/8@0.294;chordVel=0.409 G4/8@0.278 C4+E4/8@0.336;chordVel=0.467 G4/8@0.306",
+          "triangle": "C5/4@0.34 r/2",
+          "bar": "C"
+        },
+        {
+          "fiddle": "r/2 G4/16@0.42;(1 A4/16@0.47 B4/16@0.52 D5/16@0.57;1)",
+          "banjo": "C3/4@0.498 C4+E4/8@0.311;chordVel=0.433 G4/8@0.288 B3+F4/8@0.362;chordVel=0.358 G4/8@0.309",
+          "bass": "C2/4@0.56;pizz r/4 G2/8@0.46;staccato B1/8@0.4;staccato",
+          "bar": "C G7@3"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: call and mirrored reply",
+      "mix": {
+        "fiddle": {"gainDb": -1.5},
+        "clarinet": {"gainDb": -1.5},
+        "banjo": {"gainDb": -1.5},
+        "bass": {"gainDb": -1.5},
+        "cello": {"gainDb": -1.5},
+        "shaker": {"gainDb": -1.5},
+        "triangle": {"gainDb": -1.5}
+      },
+      "bars": [
+        {
+          "fiddle": "E5/8.@0.64;(1 F5/16@0.52 E5/8@0.58 D5/8@0.55;1) G5/4@0.8",
+          "banjo": "C3/4@0.534 C4+E4/8@0.326;chordVel=0.454 G4/8@0.309 C4+E4/8@0.373;chordVel=0.519 G4/8@0.34",
+          "bass": "C2/4@0.6 r/4 G2/4@0.44;staccato",
+          "bar": "C"
+        },
+        {
+          "clarinet": "A4/8.@0.6;(1 G4/16@0.48 A4/8@0.54 B4/8@0.58;1) E4/4@0.66",
+          "banjo": "A3/4@0.497 C4+E4/8@0.307;chordVel=0.427 G4/8@0.29 C4+E4/8@0.35;chordVel=0.488 G4/8@0.319",
+          "bass": "A1/4@0.58 r/4 E2/4@0.42;staccato",
+          "bar": "Am7"
+        },
+        {
+          "fiddle": "F5/8.@0.68;(1 G5/16@0.55 F5/8@0.62 E5/8@0.58;1) A5/4@0.85",
+          "banjo": "D3/4@0.577 C4+F4/8@0.326;chordVel=0.342 A4/8@0.439 C4+F4/8@0.373;chordVel=0.391 A4/8@0.483",
+          "bass": "D2/4@0.6 r/4 A2/4@0.44;staccato",
+          "bar": "Dm7"
+        },
+        {
+          "clarinet": "B4/8@0.6;staccato B4/8@0.5;staccato C5/8@0.57;(1 D5/8@0.64;1) F4/4@0.7",
+          "banjo": "G3/4@0.666 B3+D4/8@0.325;chordVel=0.419 G4/8@0.29 B3+D4/8@0.372;chordVel=0.478 D4/8@0.329",
+          "bass": "G2/4@0.58 r/8 G2/8@0.34;staccato D2/4@0.46;staccato",
+          "bar": "G7"
+        },
+        {
+          "fiddle": "G5/8.@0.72;(1 A5/16@0.6 G5/8@0.67 F5/8@0.63;1) C6/4@0.92",
+          "banjo": "E3/4@0.528 C4+E4/8@0.326;chordVel=0.454 G4/8@0.33 E4/8@0.497 C4/8@0.35",
+          "bass": "E2/4@0.62 r/4 G2/4@0.48;staccato",
+          "bar": "C/E"
+        },
+        {
+          "fiddle": "A5/4.@0.84 G5/8@0.72;(1 F5/8@0.66 E5/8@0.61;1)",
+          "clarinet": "r/4 A4/4@0.42 C5/4@0.48",
+          "banjo": "F3/4@0.539 A3+C4/8@0.296;chordVel=0.408 F4/8@0.244 A3+C4/8@0.338;chordVel=0.466 E4/8@0.357",
+          "bass": "F2/4@0.62 r/8 F2/8@0.36;staccato C3/4@0.46;staccato",
+          "bar": "F"
+        },
+        {
+          "fiddle": "D5/4.@0.64 E5/8@0.6;(1 F#5/8@0.68 A5/8@0.77;1)",
+          "clarinet": "C5/2@0.52 A4/4@0.46",
+          "banjo": "F#3/8@0.441 A3/8@0.317 D4/8@0.424 A3/8@0.335 C4/8@0.466 D4/8@0.382",
+          "bass": "F#2/4@0.62 r/4 A2/4@0.48;staccato",
+          "bar": "D7/F#"
+        },
+        {
+          "fiddle": "G5/2@0.76 r/4",
+          "clarinet": "r/4 r/8 D5/8@0.6;staccato C5/8@0.52;staccato B4/8@0.46;staccato",
+          "banjo": "G3/4@0.661 B3+D4/8@0.346;chordVel=0.445 F4/8@0.326 D4/8@0.382 B3/8@0.412",
+          "bass": "G2/4@0.58 r/8 D2/8@0.38;staccato B1/4@0.48;staccato",
+          "bar": "G7"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A: again, with a full close",
+      "bars": [
+        {
+          "fiddle": "D5/8@0.42;acciaccatura E5/8@0.72 E5/16@0.58;(1 F5/16@0.6 E5/8@0.64 D5/8@0.6;1) G5/4@0.87",
+          "banjo": "C3/8@0.516 E4/8@0.389 G4/8@0.412 C4/8@0.369 E4/8@0.519 G4/8@0.371",
+          "bass": "C2/4@0.66 r/8 C2/8@0.38;staccato G2/4@0.5;staccato",
+          "shaker": "r/4 C4/4@0.4 C4/8@0.46 C4/8@0.26",
+          "bar": "C"
+        },
+        {
+          "fiddle": "r/2 C5/16@0.5;(1 D5/16@0.54 E5/8@0.6;1)",
+          "clarinet": "A4/8@0.67 A4/16@0.52;(1 G4/16@0.54 A4/8@0.59 B4/8@0.64;1) E4/4@0.72",
+          "banjo": "A3/8@0.485 C4/8@0.332 G4/8@0.391 E4/8@0.39 C4/8@0.443 E4/8@0.37",
+          "bass": "A1/4@0.62 r/4 E2/8@0.48;staccato G2/8@0.4;staccato",
+          "shaker": "r/4 C4/4@0.38 C4/4@0.42",
+          "bar": "Am7"
+        },
+        {
+          "fiddle": "F5/8@0.76 F5/16@0.61;(1 G5/16@0.63 F5/8@0.67 E5/8@0.63;1) A5/4@0.9",
+          "banjo": "D3/8@0.558 A3/8@0.317 F4/8@0.326 C4/8@0.369 D4/8@0.509 F4/8@0.293",
+          "bass": "D2/4@0.66 r/8 D2/8@0.38;staccato A2/4@0.5;staccato",
+          "shaker": "r/4 C4/4@0.4 C4/8@0.46 C4/8@0.26",
+          "bar": "Dm7"
+        },
+        {
+          "fiddle": "r/2 E5/16@0.55;(1 F#5/16@0.6 G#5/8@0.67;1)",
+          "clarinet": "B4/8@0.66;staccato B4/8@0.56;staccato C5/8@0.62;(1 D5/8@0.69;1) G#4/4@0.76",
+          "banjo": "E3/8@0.485 B3/8@0.352 D4/8@0.403 G#3/8@0.303 B3/8@0.47 E4/8@0.37",
+          "bass": "E2/4@0.64 r/4 B1/8@0.48;staccato G#1/8@0.44;staccato",
+          "shaker": "r/4 C4/4@0.38 C4/8@0.3 C4/8@0.42",
+          "bar": "E7"
+        },
+        {
+          "fiddle": "A5/8@0.82 A5/16@0.68;(1 B5/16@0.7 A5/8@0.75 G5/8@0.71;1) C6/4@0.97",
+          "banjo": "A3/8@0.536 C4/8@0.367 E4/8@0.454 A3/8@0.351 C4/8@0.489 G4/8@0.389",
+          "bass": "A1/4@0.68 r/8 E2/8@0.42;staccato A2/4@0.54;staccato",
+          "shaker": "r/4 C4/4@0.44 C4/8@0.5 C4/8@0.28",
+          "bar": "Am"
+        },
+        {
+          "fiddle": "A5/4.@0.86 G5/8@0.74;(1 F5/8@0.68 E5/8@0.63;1)",
+          "clarinet": "r/4 F4/4@0.46 A4/4@0.52",
+          "banjo": "F3/4@0.539 A3+C4/8@0.296;chordVel=0.408 F4/8@0.244 A3+C4/8@0.338;chordVel=0.466 E4/8@0.357",
+          "bass": "F2/4@0.66 r/8 F2/8@0.38;staccato C2/4@0.5;staccato",
+          "shaker": "r/4 C4/4@0.4 C4/4@0.4",
+          "bar": "F"
+        },
+        {
+          "fiddle": "D5/4.@0.68 E5/8@0.63;(1 F5/8@0.68 B4/8@0.57;1)",
+          "clarinet": "G4/2@0.54 F4/4@0.48",
+          "banjo": "G3/4@0.652 B3+D4/8@0.318;chordVel=0.409 G4/8@0.284 B3+D4/8@0.364;chordVel=0.469 F4/8@0.248",
+          "bass": "G2/4@0.62 r/4 D2/8@0.48;staccato B1/8@0.42;staccato",
+          "shaker": "r/4 C4/4@0.34 C4/8@0.36 C4/8@0.22",
+          "bar": "G7"
+        },
+        {
+          "fiddle": "C5/2@0.66 r/4",
+          "clarinet": "E4/4@0.5 r/8 C4/8@0.44;(1 E4/8@0.5 G4/8@0.56;1)",
+          "banjo": "C3/8@0.48 G3/8@0.425 C4/8@0.388 E4/8@0.454 G4/4@0.412",
+          "bass": "C2/4@0.6 r/4 r/4",
+          "triangle": "r/4 C5/4@0.3 r/4",
+          "bar": "C"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the clarinet takes its time",
+      "mix": {
+        "fiddle": {"gainDb": -1.5},
+        "clarinet": {"gainDb": -1.5},
+        "banjo": {"gainDb": -1.5},
+        "bass": {"gainDb": -1.5},
+        "cello": {"gainDb": -1.5},
+        "shaker": {"gainDb": -1.5},
+        "triangle": {"gainDb": -1.5}
+      },
+      "bars": [
+        {
+          "clarinet": "A4/4.@0.62;(1 B4/8@0.57 A4/4@0.55;1)",
+          "banjo": "F3/4@0.431 C4/8@0.35 E4/8@0.454 r/4",
+          "bass": "F2/2@0.52 r/4",
+          "cello": "C4/2.@0.4",
+          "bar": "Fmaj7"
+        },
+        {
+          "fiddle": "r/4 G5/16@0.42;(1 A5/16@0.46 G5/16@0.42 F5/16@0.38 G5/8@0.44;1) r/8",
+          "clarinet": "G4/4@0.54 D5/2@0.7",
+          "banjo": "F3/4@0.395 B3/8@0.371 D4/8@0.424 G4/4@0.33",
+          "bass": "F2/2@0.48 G2/4@0.36",
+          "cello": "B3/2.@0.4",
+          "bar": "G/F"
+        },
+        {
+          "clarinet": "B4/4.@0.66;(1 C5/8@0.61 B4/4@0.59;1)",
+          "banjo": "E3/4@0.423 B3/8@0.371 D4/8@0.424 r/4",
+          "bass": "E2/2@0.52 B1/4@0.4",
+          "cello": "B3/2.@0.42",
+          "bar": "Em7"
+        },
+        {
+          "fiddle": "r/4 A5/16@0.47;(1 B5/16@0.52 A5/16@0.48 G5/16@0.45;1) C6/4@0.62",
+          "clarinet": "A4/4@0.58 E5/2@0.76",
+          "banjo": "A3/4@0.405 C4/8@0.35 E4/8@0.454 G4/4@0.35",
+          "bass": "A1/2@0.52 E2/4@0.4",
+          "cello": "C4/2.@0.46",
+          "bar": "Am7"
+        },
+        {
+          "clarinet": "F5/4.@0.84 E5/8@0.72;(1 D5/4@0.66;1)",
+          "banjo": "D3/8@0.481 A3/8@0.317 C4/8@0.388 F4/8@0.375 C4/8@0.35 A3/8@0.291",
+          "bass": "D2/2@0.58 A2/4@0.44",
+          "cello": "A3/2.@0.5",
+          "bar": "Dm7"
+        },
+        {
+          "fiddle": "r/4 G#5/2@0.52",
+          "clarinet": "C5/2@0.66 G#4/4@0.58",
+          "banjo": "F3/8@0.431 G#3/8@0.319 D4/8@0.445 F4/8@0.358 D4/4@0.382",
+          "bass": "F2/2@0.56 C2/4@0.42",
+          "cello": "G#3/2.@0.52",
+          "bar": "Fm6"
+        },
+        {
+          "fiddle": "G5/2.@0.48",
+          "clarinet": "G4/4.@0.6;(1 A4/8@0.56 G4/4@0.54;1)",
+          "banjo": "G3/4@0.52 C4/8@0.35 E4/8@0.433 r/4",
+          "bass": "G2/2@0.52 r/4",
+          "cello": "G3/2.@0.46",
+          "bar": "C/G"
+        },
+        {
+          "clarinet": "F4/4@0.54 B4/2@0.68",
+          "banjo": "G3/4@0.52 B3+D4/8@0.297;chordVel=0.382 F4/8@0.293 r/4",
+          "bass": "G2/4@0.52 r/4 F2/4@0.44;staccato",
+          "cello": "F3/2@0.44 r/4",
+          "shaker": "r/2 C4/8@0.24 C4/8@0.34",
+          "bar": "G7"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C: naming the goods",
+      "bars": [
+        {
+          "fiddle": "G#5/16@0.72;(1 A5/16@0.64 G#5/16@0.66 F#5/16@0.62;1) B5/8@0.82;staccato r/8 r/4",
+          "clarinet": "r/2 D5/8@0.7;staccato B4/8@0.58;staccato",
+          "banjo": "E3+B3+D4+G#4/8@0.316;arp=up;chordVel=0.369,0.38,0.625 r/8 r/2",
+          "bass": "E2/8@0.66;staccato r/8 r/2",
+          "bar": "E7"
+        },
+        {
+          "fiddle": "r/2 G5/8@0.72;staccato E5/8@0.6;staccato",
+          "clarinet": "C#5/16@0.68;(1 D5/16@0.6 C#5/16@0.62 B4/16@0.58;1) E5/8@0.78;staccato r/8 r/4",
+          "banjo": "E3+A3+C#4+G4/8@0.304;arp=up;chordVel=0.304,0.374,0.445 r/8 r/2",
+          "bass": "A2/8@0.64;staccato r/8 r/2",
+          "bar": "A7"
+        },
+        {
+          "fiddle": "F#5/16@0.74;(1 G5/16@0.66 F#5/16@0.68 E5/16@0.64;1) A5/8@0.86;staccato r/8 r/4",
+          "clarinet": "r/2 C5/8@0.72;staccato A4/8@0.6;staccato",
+          "banjo": "D3+A3+C4+F#4/8@0.345;arp=up;chordVel=0.316,0.348,0.398 r/8 C4+F#4/8@0.295;staccato;chordVel=0.338 r/8 r/4",
+          "bass": "D2/8@0.66;staccato r/8 A2/8@0.46;staccato r/8 r/4",
+          "shaker": "r/4 C4/4@0.36 r/4",
+          "bar": "D7"
+        },
+        {
+          "fiddle": "r/2 F5/8@0.74;staccato D5/8@0.62;staccato",
+          "clarinet": "B4/16@0.7;(1 C5/16@0.62 B4/16@0.64 A4/16@0.6;1) D5/8@0.8;staccato r/8 r/4",
+          "banjo": "G3+B3+D4+F4/8@0.423;arp=up;chordVel=0.369,0.38,0.365 r/8 B3+F4/8@0.33;staccato;chordVel=0.326 r/8 r/8 B3/8@0.371",
+          "bass": "G2/8@0.66;staccato r/8 D2/8@0.46;staccato r/8 r/4",
+          "shaker": "r/4 C4/4@0.38 r/8 C4/8@0.3",
+          "bar": "G7"
+        },
+        {
+          "fiddle": "A5/2@0.78 C6/4@0.88",
+          "clarinet": "F4/8@0.56;(1 A4/8@0.61 C5/8@0.66 A4/8@0.62 C5/8@0.7 D#5/8@0.78;1)",
+          "banjo": "F3/8@0.467 A3/8@0.352 C4/8@0.427 F4/8@0.375 F#3/8@0.411 C4/8@0.447",
+          "bass": "F2/4@0.62 F2/4@0.52;staccato F#2/4@0.62;staccato",
+          "cello": "A3/2@0.46 A3/4@0.54",
+          "shaker": "C4/8@0.26 r/8 C4/8@0.36 C4/8@0.28 C4/8@0.42 C4/8@0.34",
+          "bar": "F F#dim7@3"
+        },
+        {
+          "fiddle": "B5/8@0.92;staccato r/8 r/4 G4/16@0.52;(1 A4/16@0.58 B4/16@0.65 D5/16@0.72;1)",
+          "clarinet": "D5/8@0.84;staccato r/8 r/2",
+          "banjo": "G3+B3+D4+F4/8@0.454;arp=up;chordVel=0.395,0.407,0.391 r/8 r/4 r/4",
+          "bass": "G2/8@0.72;staccato r/8 r/4 B1/4@0.52;staccato",
+          "cello": "G3/8@0.6;staccato r/8 r/2",
+          "triangle": "r/4 C5/4@0.42 r/4",
+          "bar": "G7"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A: both at once",
+      "mix": {
+        "fiddle": {"gainDb": 1},
+        "clarinet": {"gainDb": 1},
+        "banjo": {"gainDb": 1},
+        "bass": {"gainDb": 1},
+        "cello": {"gainDb": 1},
+        "shaker": {"gainDb": 1},
+        "triangle": {"gainDb": 1}
+      },
+      "bars": [
+        {
+          "fiddle": "E5/8.@0.78;(1 F5/16@0.64 E5/8@0.71 D5/8@0.67;1) G5/4~@0.96",
+          "clarinet": "C5/8.@0.68;(1 B4/16@0.55 C5/8@0.61 D5/8@0.64;1) G4/4@0.76",
+          "banjo": "C3/4@0.576 G3+C4+E4/8@0.343;arp=up;chordVel=0.282,0.393 G4/8@0.334 G3+C4+E4/8@0.392;arp=up;chordVel=0.322,0.448 G4/8@0.367",
+          "bass": "C2/4@0.72 r/8 C2/8@0.42;staccato G2/4@0.56;staccato",
+          "cello": "E3/2.@0.44",
+          "shaker": "C4/8@0.3 r/8 C4/8@0.48 C4/8@0.28 C4/8@0.52 C4/8@0.3",
+          "bar": "C"
+        },
+        {
+          "fiddle": "G5/8@0.9 r/8 E5/4.@0.6 r/8",
+          "clarinet": "A4/8.@0.68;(1 G4/16@0.55 A4/8@0.61 B4/8@0.65;1) E4/4@0.74",
+          "banjo": "A3/8@0.511 C4/8@0.35 G4/8@0.412 E4/8@0.411 C4/8@0.466 G4/8@0.371",
+          "bass": "A1/4@0.66 r/8 A1/8@0.4;staccato E2/4@0.52;staccato",
+          "cello": "G3/2.@0.42",
+          "shaker": "r/4 C4/4@0.42 C4/8@0.46 C4/8@0.26",
+          "bar": "Am7"
+        },
+        {
+          "fiddle": "F5/8.@0.82;(1 G5/16@0.68 F5/8@0.75 E5/8@0.71;1) A5/4@0.98",
+          "clarinet": "D5/8.@0.7;(1 C5/16@0.57 D5/8@0.63 E5/8@0.66;1) A4/4@0.76",
+          "banjo": "D3/4@0.623 A3+C4+F4/8@0.256;arp=up;chordVel=0.282,0.296 A4/8@0.475 A3+C4+F4/8@0.292;arp=up;chordVel=0.322,0.337 A4/8@0.521",
+          "bass": "D2/4@0.72 r/8 D2/8@0.42;staccato A2/4@0.56;staccato",
+          "cello": "F3/2.@0.46",
+          "shaker": "C4/8@0.3 r/8 C4/8@0.48 C4/8@0.28 C4/8@0.52 C4/8@0.3",
+          "bar": "Dm7"
+        },
+        {
+          "fiddle": "G#5/4.@0.72 r/8 E5/16@0.62;(1 F#5/16@0.68 G#5/8@0.76;1)",
+          "clarinet": "B4/8@0.7;staccato B4/8@0.6;staccato C5/8@0.65;(1 D5/8@0.72;1) G#4/4@0.78",
+          "banjo": "E3/8@0.511 B3/8@0.371 D4/8@0.424 G#3/8@0.319 B3/8@0.494 E4/8@0.389",
+          "bass": "E2/4@0.68 r/4 B1/8@0.52;staccato G#1/8@0.48;staccato",
+          "cello": "G#3/2.@0.48",
+          "shaker": "r/4 C4/4@0.42 C4/8@0.34 C4/8@0.46",
+          "bar": "E7"
+        },
+        {
+          "fiddle": "A5/8.@0.88;(1 B5/16@0.75 A5/8@0.82 G5/8@0.78;1) C6/4@1",
+          "clarinet": "C5/8.@0.74;(1 B4/16@0.62 C5/8@0.68 D5/8@0.72;1) A4/4@0.8",
+          "banjo": "A3/4@0.592 A3+C4+E4/8@0.265;arp=up;chordVel=0.292,0.407 G4/8@0.346 A3+C4+E4/8@0.303;arp=up;chordVel=0.334,0.465 G4/8@0.381",
+          "bass": "A1/4@0.76 r/8 E2/8@0.46;staccato A2/4@0.6;staccato",
+          "cello": "A3/2.@0.54",
+          "shaker": "C4/8@0.34 r/8 C4/8@0.52 C4/8@0.3 C4/8@0.58 C4/8@0.34",
+          "bar": "Am"
+        },
+        {
+          "fiddle": "A5/4.@0.92 G5/8@0.8;(1 F5/8@0.74 E5/8@0.69;1)",
+          "clarinet": "C5/4.@0.74 B4/8@0.66;(1 A4/8@0.61 G4/8@0.57;1)",
+          "banjo": "F3/8@0.547 A3/8@0.333 C4/8@0.408 F4/8@0.325 C4/8@0.489 A3/8@0.333",
+          "bass": "F2/4@0.72 r/8 F2/8@0.42;staccato C2/4@0.56;staccato",
+          "cello": "A3/2@0.5 C4/4@0.5",
+          "shaker": "r/4 C4/4@0.46 C4/8@0.46 C4/8@0.26",
+          "bar": "F"
+        },
+        {
+          "fiddle": "D5/4.@0.74 E5/8@0.68;(1 F5/8@0.73 B4/8@0.62;1)",
+          "clarinet": "F4/4.@0.62 G4/8@0.57;(1 A4/8@0.6 D4/8@0.52;1)",
+          "banjo": "G3/4@0.68 B3+D4/8@0.332;chordVel=0.427 G4/8@0.297 B3+D4/8@0.38;chordVel=0.489 G4/8@0.326",
+          "bass": "G2/4@0.66 r/4 D2/8@0.5;staccato G2/8@0.46;staccato",
+          "cello": "B3/2.@0.46",
+          "shaker": "r/4 C4/4@0.36 C4/8@0.36 C4/8@0.22",
+          "bar": "G7"
+        },
+        {
+          "fiddle": "C5/2.@0.6",
+          "clarinet": "G#4/8.@0.6;(1 G4/16@0.48 G#4/8@0.54 A#4/8@0.58;1) D#4/4@0.66",
+          "banjo": "G#3+C4+D#4/2@0.247;arp=up;chordVel=0.286,0.383 r/4",
+          "bass": "G#2/2@0.58 D#2/4@0.42",
+          "cello": "G#3/2.@0.46",
+          "bar": "Ab"
+        }
+      ]
+    },
+    {
+      "id": "tag",
+      "name": "One more thing",
+      "mix": {
+        "fiddle": {"gainDb": -1.5},
+        "clarinet": {"gainDb": -1.5},
+        "banjo": {"gainDb": -1.5},
+        "bass": {"gainDb": -1.5},
+        "cello": {"gainDb": -1.5},
+        "shaker": {"gainDb": -1.5},
+        "triangle": {"gainDb": -1.5}
+      },
+      "bars": [
+        {
+          "fiddle": "E5/8.@0.54;(1 F5/16@0.43 E5/8@0.48 D5/8@0.45;1) G5/4@0.66",
+          "clarinet": "E4/2@0.46 r/4",
+          "banjo": "G3/4@0.52 C4+E4/8@0.28;chordVel=0.389 G4/8@0.288 r/4",
+          "bass": "G2/2@0.5 r/4",
+          "cello": "G3/2.@0.4",
+          "bar": "C/G"
+        },
+        {
+          "clarinet": "A4/8.@0.54;(1 G4/16@0.43 A4/8@0.48 C5/8@0.54;1) B4/4@0.6",
+          "banjo": "F#3/4@0.335 C4+D4/8@0.264;chordVel=0.361 A3/8@0.264 B3+F4/4@0.297;chordVel=0.293",
+          "bass": "F#2/4@0.52 r/4 G2/4@0.46",
+          "cello": "F#3/2@0.4 F3/4@0.38",
+          "bar": "D7/F# G7@3"
+        },
+        {
+          "fiddle": "C5/2@0.56 r/4",
+          "clarinet": "C5/8@0.5;staccato r/8 r/4 r/4",
+          "banjo": "C3/4@0.462 C4+E4/8@0.311;chordVel=0.433 G4/8@0.33 C4/8@0.35 E4/8@0.411",
+          "bass": "C2/4@0.58 r/4 G2/4@0.42;staccato",
+          "cello": "E3/4@0.38 r/2",
+          "triangle": "r/4 C5/4@0.28 r/4",
+          "bar": "C"
+        },
+        {
+          "banjo": "G3/8@0.591 B3/8@0.391 D4/8@0.445 F4/8@0.375 D4/8@0.403 B3/8@0.412",
+          "bass": "G2/4@0.54 r/8 D2/8@0.36;staccato B1/4@0.46;staccato",
+          "shaker": "r/2 C4/8@0.3 C4/8@0.22",
+          "bar": "G7"
+        }
+      ]
+    }
+  ]
+}

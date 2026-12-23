@@ -1,0 +1,269 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Moon Behind Curtains",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 127, "key": "C minor", "timeSig": [4, 4]},
+  "seed": 101222,
+  "form": ["a1", "b", "a2", "c", "a3"],
+  "tracks": [
+    {"id": "cel", "name": "Main melody: celesta", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.38, "decay": 1.6, "release": 0.6, "noise": 0.03}}, "mix": {"gainDb": 5.568, "pan": 0.04, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "acc", "name": "Soft accordion", "kind": "notes", "instrument": {"preset": "accordion", "params": {"attack": 0.03, "release": 0.18, "detune": 7, "brightness": 0.42, "swell": 0.25}}, "mix": {"gainDb": 5.068, "pan": 0.24, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "hp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.42, "release": 0.85}}, "mix": {"gainDb": 1.568, "pan": -0.32, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vc", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.38, "release": 0.3}}, "mix": {"gainDb": 2.568, "pan": -0.14, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.42}}, "mix": {"gainDb": 0.068, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "tri", "name": "Triangle", "kind": "notes", "instrument": {"preset": "triangle", "params": {"size": 6, "brightness": 0.35}}, "mix": {"gainDb": -0.932, "pan": 0.4, "reverbSend": 0.35, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.4, "preDelayMs": 20, "damping": 0.55, "wet": 0.24},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "a1",
+      "name": "A: celesta theme, accordion answers",
+      "bars": [
+        {
+          "cel": "G5/4.@0.432 Eb5/8@0.331 C5/4@0.36 D5/4@0.389",
+          "hp": "r/8 G3/8@0.256 C4/8@0.198 Eb4/4@0.166 C4/8@0.186 G3/4@0.273",
+          "bass": "C2/2@0.331;pizz r/4 G2/4@0.23",
+          "bar": "Cm"
+        },
+        {
+          "cel": "Eb5/2.@0.456 r/4",
+          "acc": "r/4 C5/4.@0.304;(1 Bb4/8@0.289 G4/4@0.274",
+          "hp": "r/8 Ab3/8@0.166 C4/8@0.233 Eb4/8@0.195 G4/4@0.359 Eb4/4@0.208",
+          "bass": "Ab1/2@0.35 Eb2/4@0.258 r/4",
+          "bar": "Abmaj7"
+        },
+        {
+          "cel": "Ab5/4.@0.528 F5/8@0.4 D5/4@0.432 Eb5/4@0.464",
+          "acc": "Ab4/2.@0.288;1) r/4",
+          "hp": "r/8 F3/8@0.29 Ab3/8@0.172 C4/4@0.212 Ab3/8@0.162 F3/4@0.31",
+          "bass": "D2/2@0.376 r/4 Ab2/4@0.272",
+          "bar": "Dm7b5"
+        },
+        {
+          "cel": "F5/2.@0.546 r/4",
+          "acc": "r/4 D5/4.@0.37;(1 C5/8@0.353 B4/4@0.336",
+          "hp": "r/8 D3/8@0.304 G3/8@0.375 B3/8@0.344 D4/8@0.336 F4/8@0.312 D4/4@0.317",
+          "bass": "G1/2@0.403 D2/4@0.311 G2/4@0.336",
+          "bar": "G7"
+        },
+        {
+          "cel": "Bb5/4.@0.718 G5/8@0.534 Eb5/4@0.552 F5/4@0.607",
+          "acc": "G4+Bb4/1~@0.276;1)",
+          "hp": "Eb3/8@0.473 r/8 G3+Bb3/4@0.371;chordVel=0.286 r/8 G3+Bb3/8@0.348;chordVel=0.269 Eb4/8@0.279 Bb3/8@0.313",
+          "vc": "G3/1@0.331;(1",
+          "bass": "Eb2/4.@0.497 Bb2/8@0.331 Eb2/4@0.423 Bb1/4@0.368",
+          "bar": "Eb"
+        },
+        {
+          "cel": "G5/2@0.7 Ab5/8@0.66 Bb5/8@0.74 C6/8@0.82 Db6/8@0.9",
+          "acc": "G4+Bb4/2.@0.3 r/4",
+          "hp": "r/4 G3+Bb3/4@0.441;chordVel=0.341 C4/8@0.394 E4/8@0.42 G4/8@0.538 Bb4/8@0.459",
+          "vc": "G3/2@0.42 Bb3/2@0.5",
+          "bass": "E2/2@0.56 C2/4@0.46 E2/4@0.5",
+          "bar": "C7b9/E"
+        },
+        {
+          "cel": "Eb6/2@1 D6/4@0.882 B5/4@0.735",
+          "acc": "Ab4+C5/2@0.42;(1 F4+B4/2@0.357;1)",
+          "hp": "Ab3+C4+Eb4+Ab4/2@0.33;arp=up;chordVel=0.434,0.387,0.547 G3+D4+F4/2@0.555;arp=up;chordVel=0.469,0.492",
+          "vc": "C4/2@0.588 D4/2@0.504",
+          "bass": "F2/2@0.63 G2/2@0.525",
+          "bar": "Fm7 G7@3"
+        },
+        {
+          "cel": "C6/2.@0.563 r/4",
+          "acc": "Eb4+G4/2@0.334 r/4 Eb4/8@0.422;(1 F4/8@0.493",
+          "hp": "C3/8@0.424 G3/8@0.369 C4/8@0.284 Eb4/8@0.238 G4/4@0.437 r/4",
+          "vc": "Eb4/2.@0.352;1) r/4",
+          "bass": "C2/4.@0.44 G2/8@0.299 C2/4@0.352 r/4",
+          "bar": "Cm"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the motif upside down, accordion sings in E flat",
+      "bars": [
+        {
+          "acc": "G4/4.@0.583 Bb4/8@0.564 F5/16@0.376;acciaccatura Eb5/4@0.658 D5/4@0.62",
+          "hp": "r/4 G3+Bb3+Eb4/4@0.397;chordVel=0.306,0.257 r/8 G3+Bb3/8@0.372;chordVel=0.288 r/4",
+          "vc": "G3/1@0.376;(1",
+          "bass": "Eb2/4.@0.526 Bb2/8@0.357 G2/4@0.432 Bb2/4@0.395",
+          "bar": "Eb"
+        },
+        {
+          "cel": "r/2 Eb6/8@0.414 D6/8@0.378 C6/4@0.378",
+          "acc": "C5/2.@0.558;1) r/4",
+          "hp": "r/4 Ab3+C4/4@0.19;chordVel=0.25 Eb4/4@0.275 r/4",
+          "vc": "Ab3/2@0.378 C4/2@0.414",
+          "bass": "Ab2/4.@0.486 Eb2/8@0.342 Ab2/4@0.405 C3/4@0.378",
+          "bar": "Ab"
+        },
+        {
+          "acc": "Ab4/4.@0.64;(1 C5/8@0.66 F5/8@0.8 G5/8@0.86 F5/8@0.8 Eb5/8@0.74",
+          "hp": "r/4 F3+Ab3+C4/4@0.438;chordVel=0.243,0.32 r/8 F3+Ab3/8@0.411;chordVel=0.228 C4/4@0.372",
+          "vc": "C4/2@0.5 Ab3/2@0.44",
+          "bass": "F2/4.@0.58 C3/8@0.4 Ab2/4@0.47 F2/4@0.45",
+          "bar": "Fm7"
+        },
+        {
+          "cel": "r/4 F6/4@0.423 D6/4@0.46 B5/4@0.497",
+          "acc": "D5/2.@0.57;1) r/4",
+          "hp": "r/8 F3/8@0.382 Bb3/8@0.317 D4/8@0.325 B3+F4/4@0.365;chordVel=0.332 r/4",
+          "vc": "Ab3/2@0.405 G3/2@0.331;1)",
+          "bass": "Bb1/4.@0.497 F2/8@0.331 G1/4@0.423 B1/4@0.386",
+          "bar": "Bb7 G7@3"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A: refrain over a sinking bass",
+      "bars": [
+        {
+          "cel": "G5/4.@0.502 Eb5/8@0.38 C5/4@0.41 D5/4@0.441",
+          "hp": "r/8 G3+C4/8@0.274;chordVel=0.198 r/8 Eb4/8@0.206 r/8 G3+C4/8@0.274;chordVel=0.198 r/8 Eb4/8@0.206",
+          "bass": "C2/2@0.38 r/4 Bb1/4@0.274",
+          "bar": "Cm"
+        },
+        {
+          "cel": "Eb5/2.@0.512 F5/8@0.432 G5/8@0.496",
+          "acc": "r/4 C5/4.@0.352;(1 Bb4/8@0.336 A4/4@0.336",
+          "hp": "r/8 A3+C4/8@0.209;chordVel=0.219 r/8 Eb4/8@0.227 r/8 A3+C4/8@0.209;chordVel=0.219 r/8 F4/8@0.312",
+          "bass": "A1/2@0.4 r/4 C2/4@0.288",
+          "bar": "F7/A"
+        },
+        {
+          "cel": "Ab5/4.@0.636 F5/8@0.482 D5/4@0.516 Eb5/4@0.542",
+          "acc": "Ab4/2.@0.344;1) r/4",
+          "hp": "r/8 Ab3+C4/8@0.179;chordVel=0.236 r/8 D4/8@0.319 r/8 F3+Ab3/8@0.323;chordVel=0.179 r/8 C4/8@0.273",
+          "bass": "Ab1/2@0.447 F2/4@0.327 Ab1/4@0.344",
+          "bar": "Fm6/Ab"
+        },
+        {
+          "cel": "F5/2.@0.626 r/4",
+          "acc": "G4/4@0.368 r/8 G4/8@0.478;(1 A4/8@0.534 B4/8@0.589 C5/8@0.644 D5/8@0.718",
+          "hp": "r/8 G3+B3/8@0.348;chordVel=0.339 r/8 D4/8@0.341 F4/4@0.405 r/4",
+          "bass": "G1/2@0.478 r/2",
+          "bar": "G7"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C: C major, the curtain opens",
+      "bars": [
+        {
+          "acc": "E5/2@0.73 G5/4.@0.672 C6/8@0.73",
+          "hp": "C3/8@0.532 G3/8@0.462 C4/8@0.357 E4/8@0.403 G4/8@0.548 E4/8@0.403 C4/8@0.357 G3/8@0.462",
+          "vc": "C3/1@0.422;(1",
+          "bass": "C2/1@0.538",
+          "tri": "C4/4@0.192 r/2.",
+          "bar": "key={C major} C"
+        },
+        {
+          "acc": "B5/2.@0.82 G5/4@0.64;1)",
+          "hp": "B2/8@0.651 E3/8@0.462 G3/8@0.513 B3/8@0.47 E4/8@0.475 G4/8@0.505 E4/8@0.447 B3/8@0.47",
+          "vc": "B2/1@0.46",
+          "bass": "B1/2.@0.54 B1/4@0.34",
+          "bar": "Em7/B"
+        },
+        {
+          "cel": "C6/4@0.714 B5/4@0.639 A5/4.@0.677 E5/8@0.508",
+          "acc": "E4+C5/1@0.263",
+          "hp": "A2/8@0.495 E3/8@0.397 A3/8@0.304 C4/8@0.299 E4/8@0.407 C4/8@0.299 G3/8@0.44 E3/8@0.397",
+          "vc": "A2/2@0.414 E3/4@0.414 A3/4@0.451;1)",
+          "bass": "A1/2.@0.508 E2/4@0.357",
+          "bar": "Am7"
+        },
+        {
+          "cel": "G5/2.@0.686 r/4",
+          "acc": "r/4 E5/4.@0.51;(1 D5/8@0.51 A#4/4@0.529",
+          "hp": "G2/8@0.71 E3/8@0.473 A#3/8@0.405 C4/8@0.357 E4/8@0.485 G4/8@0.516 E4/8@0.458 C4/8@0.357",
+          "vc": "A#3/1@0.51;(1",
+          "bass": "G1/2@0.539 C2/4@0.451 E2/4@0.51",
+          "bar": "C7/G"
+        },
+        {
+          "cel": "A5/4.@0.941 C6/8@0.918 F6/4@1 E6/4@1",
+          "acc": "C5/4.@0.694 E5/8@0.739 A5/4@0.874 G5/4@0.806",
+          "hp": "F2/8@0.885 C3/8@0.665 A3/8@0.517 C4/8@0.51 E4/8@0.693 A4/8@0.623 C5/4@0.832",
+          "vc": "A3/1@0.672",
+          "bass": "F2/4.@0.739 C3/8@0.515 F2/4@0.627 A2/4@0.582",
+          "tri": "r/2 C4/2@0.269",
+          "bar": "Fmaj7"
+        },
+        {
+          "cel": "D6/2@0.915 B5/4@0.77 G#5/4@0.645",
+          "acc": "F5/2@0.686 D5/4@0.582 B4/4@0.478;1)",
+          "hp": "G#3+D4+F4/2@0.314;arp=up;chordVel=0.482,0.504 G3+B3+F4/2@0.529;arp=up;chordVel=0.517,0.469",
+          "vc": "G#3/2@0.562 G3/2@0.458;1)",
+          "bass": "F2/2@0.603 G2/4@0.499 G1/4@0.437",
+          "bar": "Fm6 G7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A and coda: both tunes together, then E natural",
+      "bars": [
+        {
+          "cel": "G5+G6/4.@0.725;chordVel=0.522 Eb5+Eb6/8@0.549;chordVel=0.395 C5+C6/4@0.588;chordVel=0.423 D5+D6/4@0.627;chordVel=0.452",
+          "acc": "G4/4.@0.49;(1 Bb4/8@0.49 Eb5/4@0.568 D5/4@0.529",
+          "hp": "C3+G3+Eb4/4@0.447;arp=up;chordVel=0.472,0.306 r/8 G3+C4/8@0.388;chordVel=0.281 r/8 Eb4/8@0.292 G3+C4/4@0.414;chordVel=0.3",
+          "vc": "Eb3/1@0.412;(1",
+          "bass": "C2/4.@0.568 G2/8@0.372 C3/4@0.451 G2/4@0.412",
+          "tri": "C4/4@0.176 r/2.",
+          "bar": "key={C minor} Cm7"
+        },
+        {
+          "cel": "Eb5+Eb6/2.@0.658;chordVel=0.474 r/4",
+          "acc": "C5/2.@0.489;1) r/4",
+          "hp": "r/8 Ab3/8@0.239 C4/8@0.334 Eb4/8@0.28 G4/8@0.513 C5/8@0.48 G4/8@0.484 Eb4/8@0.28",
+          "vc": "Eb3/2@0.395 Ab3/2@0.432",
+          "bass": "Ab1/4.@0.526 Eb2/8@0.357 Ab2/4@0.423 Eb2/4@0.376",
+          "bar": "Abmaj7"
+        },
+        {
+          "cel": "Ab5+Ab6/4.@0.733;chordVel=0.528 F5+F6/8@0.564;chordVel=0.406 D5+D6/4@0.583;chordVel=0.419 Eb5+Eb6/4@0.602;chordVel=0.433",
+          "acc": "Ab4/4.@0.47;(1 C5/8@0.47 F5/4@0.545 Eb5/4@0.508",
+          "hp": "r/4 Ab3+C4/4@0.209;chordVel=0.274 r/8 F3/8@0.41 Ab3+C4/4@0.209;chordVel=0.274",
+          "vc": "Ab3/1@0.432",
+          "bass": "D2/4.@0.517 Ab2/8@0.348 F2/4@0.404 D2/4@0.376",
+          "bar": "Dm7b5"
+        },
+        {
+          "cel": "F5+F6/2.@0.508;chordVel=0.335 r/4",
+          "acc": "D5/2@0.377 B4/2@0.295;1)",
+          "hp": "r/8 F4/8@0.274 D4/8@0.278 B3/8@0.302 G3/4@0.349 r/4",
+          "vc": "F3/1@0.312",
+          "bass": "G1/2.@0.394 r/4",
+          "bar": "G7"
+        },
+        {
+          "cel": "G5/4.@0.391 Eb5/8@0.298 C5/4@0.323 D5/4@0.34",
+          "vc": "Eb3/1@0.221",
+          "bar": "ramp=98:1 Cm"
+        },
+        {
+          "cel": "E5/4@0.51 E6/2@0.289",
+          "acc": "G4+C5/2@0.204 r/4",
+          "hp": "C3+G3+C4+E4/2.@0.264;arp=up;chordVel=0.28,0.202,0.244",
+          "vc": "E3/2.@0.238;1)",
+          "bass": "C2/2.@0.34",
+          "bar": "partial=144 C"
+        }
+      ]
+    }
+  ]
+}

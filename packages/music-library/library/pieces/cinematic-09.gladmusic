@@ -1,0 +1,234 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Kites Above Slate",
+    "authors": [{"name": "Gemini 4 Neon xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 88, "key": "C minor", "timeSig": [4, 4]},
+  "seed": 904218,
+  "form": ["opening", "rise", "bridge", "close"],
+  "tracks": [
+    {"id": "organ", "name": "Main melody: organ", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 8, "d513": 0, "d8": 8, "d4": 1, "d223": 0, "d2": 0, "d135": 0, "d113": 0, "d1": 0, "attack": 0.045, "release": 0.16}}, "mix": {"gainDb": 10.472, "pan": -0.06, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "flute", "name": "Flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.065, "release": 0.18, "brightness": 0.07, "embouchure": 0.35, "breath": 0.06, "vibratoDepth": 6, "vibratoRate": 4.8}}, "mix": {"gainDb": -0.028, "pan": 0.22, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "pno", "name": "Soft piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.09, "decay": 1.2, "release": 0.26}}, "mix": {"gainDb": 1.972, "pan": -0.24, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "str", "name": "Warm strings", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 4, "detune": 10, "cutoff": 580, "attack": 0.48, "release": 0.42}}, "mix": {"gainDb": -1.028, "pan": -0.14, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "pad", "name": "Air pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 8, "harmonics": 3, "rolloff": 2.6, "attack": 0.65, "release": 0.46}}, "mix": {"gainDb": -19.528, "pan": 0.26, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.2, "release": 0.28, "vibrato": 4, "vibratoRate": 4.6, "vibratoDelay": 0.25}}, "mix": {"gainDb": 4.972, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}},
+    {"id": "timp", "name": "Timpani", "kind": "notes", "instrument": {"preset": "timpani", "params": {"attack": 0.006, "decay": 1.9, "release": 0.18, "brightness": 0.18, "body": 0.12, "noise": 0.05, "strike": 0.55, "level": 0.78}}, "mix": {"gainDb": 3.472, "pan": 0.06, "reverbSend": 0.22, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.65, "preDelayMs": 18, "damping": 0.58, "wet": 0.25},
+    "driveDb": 0.8,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "opening",
+      "name": "Opening",
+      "mix": {
+        "organ": {"gainDb": 2},
+        "flute": {"gainDb": -2.5},
+        "pno": {"gainDb": -2.5},
+        "str": {"gainDb": -4.5},
+        "pad": {"gainDb": -4},
+        "bass": {"gainDb": -3}
+      },
+      "bars": [
+        {
+          "organ": "G4/4@0.562;(1 D5/4.@0.63 Eb5/8@0.561 C5/4@0.561;1)",
+          "pno": "C3/8@0.327;pedal=change G3/8@0.3 D4/4@0.341 r/8 Eb4/8@0.306 G3/4@0.306",
+          "str": "Eb3+G3/1@0.262",
+          "bass": "C2/1@0.368",
+          "bar": "Cmadd9"
+        },
+        {
+          "organ": "G4/4@0.544;(1 Eb4/8@0.1 F4/8@0.381 G4/4.@0.577 Ab4/8@0.575;1)",
+          "flute": "r/2 C4/4@0.42;(1 Eb4/4@0.448;1)",
+          "pno": "C3/8@0.354;pedal=change Ab3/8@0.33 Eb4/4@0.353 G4/4@0.32 Eb4/4@0.315",
+          "str": "Eb3+Ab3+C4/1@0.288",
+          "pad": "C3+G3/1@0.246",
+          "bass": "C2/2.@0.392 Eb2/4@0.34",
+          "bar": "Abmaj7/C"
+        },
+        {
+          "organ": "G4/2@0.605;(1 F4/8@0.38 Eb4/8@0.127 D4/4@0.1;1)",
+          "flute": "r/4 C4/4@0.436;(1 F4/4@0.472 Bb4/4@0.444;1)",
+          "pno": "F3/8@0.368;pedal=change C4/8@0.347 Ab3/4@0.329 D3/8@0.356;pedal=change Bb3/8@0.34 F4/4@0.326",
+          "str": "F3+Ab3+C4/2@0.327 F3+Bb3+D4/2@0.341",
+          "pad": "C3+G3/2@0.263 D3+Bb3/2@0.292",
+          "bass": "F2/2@0.393 D2/2@0.389",
+          "bar": "Fm9 Bb/D@3"
+        },
+        {
+          "organ": "Eb4/4@0.1;(1 G4/8@0.583 Bb4/8@0.664 F4/4@0.413 C4/4@0.105;1)",
+          "flute": "G4/2@0.456;(1 D4/4@0.428 F4/4@0.488;1)",
+          "pno": "Eb3/8@0.397;pedal=change Bb3/8@0.361 G4/4@0.363 G3/8@0.403;pedal=change C4/8@0.39 D4/8@0.388 F4/8@0.399",
+          "str": "Eb3+G3+Bb3/2@0.398 G3+C4+D4/2@0.429",
+          "pad": "Eb3+Bb3/2@0.331 G3+D4/2@0.369",
+          "bass": "Eb2/2@0.409 G1/2@0.47",
+          "timp": "r/2. G2/16@0.249 G2/16@0.326 G2/16@0.386 G2/16@0.455",
+          "bar": "Ebmaj7 G7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "rise",
+      "name": "Rise",
+      "mix": {"organ": {"gainDb": 5.5}, "str": {"gainDb": 0.5}},
+      "bars": [
+        {
+          "organ": "G4/4@0.712;(1 D5/4@0.799 Eb5/8@0.722 F5/8@0.775 G5/4@0.826;1)",
+          "flute": "Eb4/4@0.531;(1 G4/4.@0.577 Bb4/8@0.542 D4/4@0.51;1)",
+          "pno": "C3/8@0.469;pedal=change G3/8@0.427 Bb3/8@0.446 D4/8@0.471 Eb4/8@0.478 D4/8@0.424 Bb3/8@0.418 G3/8@0.413",
+          "str": "Eb3+G3+Bb3+D4/1@0.563",
+          "pad": "C3+G3+D4/1@0.464",
+          "bass": "C2/2.@0.612 Bb1/4@0.563",
+          "timp": "C3/4@0.486 r/2.",
+          "bar": "Cm9"
+        },
+        {
+          "organ": "Eb5/4.@0.757;(1 Bb4/8@0.755 C5/4@0.818 G5/4@0.806;1)",
+          "flute": "G4/4@0.577;(1 Bb4/4@0.607 Ab4/4@0.579 Eb4/4@0.544;1)",
+          "pno": "G3/8@0.493;pedal=change Bb3/8@0.46 Eb4/8@0.481 G4/8@0.46 Ab2/8@0.527;pedal=change Eb3/8@0.489 C4/8@0.497 G4/8@0.481",
+          "str": "G3+Bb3+Eb4/2@0.628 Ab3+C4+Eb4+G4/2@0.686",
+          "pad": "G3+Eb4/2@0.502 Ab3+Eb4/2@0.57",
+          "bass": "G1/2@0.656 Ab1/2@0.681",
+          "bar": "Eb/G Abmaj9@3"
+        },
+        {
+          "organ": "Ab5/4@0.878;(1 G5/8@0.825 Eb5/8@0.761 F5/4@0.816 D5/4@0.823;1)",
+          "flute": "C5/4@0.623;(1 Bb4/8@0.597 G4/8@0.57 Ab4/4@0.611 F4/4@0.59;1)",
+          "pno": "F3/8@0.552;pedal=change C4/8@0.484 Eb4/8@0.502 G4/8@0.501 D3/8@0.532;pedal=change Ab3/8@0.498 C4/8@0.513 F4/8@0.496",
+          "str": "F3+Ab3+C4+Eb4/2@0.683 F3+Ab3+C4+D4/2@0.723",
+          "pad": "F3+C4/2@0.556 D3+Ab3/2@0.575",
+          "bass": "F1/2@0.678 D2/2@0.69",
+          "bar": "Fm11 Dm7b5@3"
+        },
+        {
+          "organ": "Eb5/4@0.798;(1 F5/4@0.839 G5/8@0.896 Ab5/8@0.903 F5/4@0.867;1)",
+          "flute": "Bb4/4.@0.637;(1 Ab4/8@0.639 G4/4@0.676 D4/4@0.59;1)",
+          "pno": "Bb2/8@0.571;pedal=change F3/8@0.51 Bb3/8@0.541 Eb4/8@0.531 Bb2/8@0.574;pedal=change Ab3/8@0.558 D4/8@0.541 G4/8@0.582",
+          "str": "F3+Bb3+Eb4/2@0.74 Ab3+D4+G4/2@0.818",
+          "pad": "F3+Bb3/2@0.582 Ab3+D4/2@0.661",
+          "bass": "Bb1/2@0.718 Bb1/4@0.753 D2/4@0.76",
+          "timp": "r/2 Bb2/16@0.309 Bb2/16@0.361 Bb2/16@0.403 Bb2/16@0.454 Bb2/16@0.491 Bb2/16@0.511 Bb2/16@0.568 Bb2/16@0.632",
+          "bar": "Bbsus4 Bb13@3"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "E-flat bridge",
+      "mix": {"organ": {"gainDb": 6}, "str": {"gainDb": 1}},
+      "bars": [
+        {
+          "organ": "Bb5/2@0.915;(1 G5/8@0.849 F5/8@0.826 D5/4@0.841;1)",
+          "flute": "G4/4.@0.707;(1 Bb4/8@0.716 C5/4@0.684 Bb4/4@0.679;1)",
+          "pno": "Eb3/8@0.627;pedal=change Bb3/8@0.551 F4/8@0.567 G4/8@0.556 Bb3/8@0.544 D4/8@0.534 F4/8@0.542 G4/8@0.559",
+          "str": "G3+Bb3+D4+F4/1@0.847",
+          "pad": "Eb3+Bb3+F4/1@0.683",
+          "bass": "Eb2/2.@0.827 Bb1/4@0.707",
+          "timp": "Eb3/2@0.656 r/2",
+          "bar": "Ebmaj9"
+        },
+        {
+          "organ": "Eb5/4@0.82;(1 G5/4@0.898 Ab5/8@0.853 G5/8@0.831 D5/4@0.825;1)",
+          "flute": "C5/4@0.699;(1 Bb4/4@0.634 G4/4.@0.632 Ab4/8@0.62;1)",
+          "pno": "Ab2/8@0.594;pedal=change Eb3/8@0.531 C4/8@0.547 D4/8@0.589 G4/8@0.564 D4/8@0.526 C4/8@0.518 Eb3/8@0.51",
+          "str": "Ab3+C4+D4+G4/1@0.784",
+          "pad": "Ab3+Eb4+G4/1@0.651",
+          "bass": "Ab1/2.@0.767 G1/4@0.641",
+          "bar": "Abmaj7#11"
+        },
+        {
+          "organ": "F5/4@0.404;(1 D5/4@0.407 Eb5/8@0.394 C5/8@0.396 Bb4/4@0.372;1)",
+          "flute": "r/4 D4/4@0.384;(1 G4/4@0.374 Eb4/4@0.359;1)",
+          "pno": "G3/4@0.249;pedal=change D4/4@0.236 C3/4@0.224;pedal=change G3/4@0.204",
+          "bass": "G1/2@0.276 C2/2@0.267",
+          "bar": "Gm7 Cm7@3"
+        },
+        {
+          "organ": "Ab4/4@0.39;(1 C5/4.@0.454 Eb5/8@0.435 F5/4@0.488;1)",
+          "flute": "C4/4.@0.362;(1 Eb4/8@0.376 F4/4@0.41 Ab4/4@0.434;1)",
+          "pno": "F3/4@0.254;pedal=change C4/8@0.241 Eb4/8@0.251 Ab3/4@0.292;pedal=change F4/4@0.297",
+          "str": "r/2 Eb3+F3+C4/2@0.256",
+          "bass": "F1/2@0.296 Ab1/2@0.371",
+          "bar": "Fm7 Ab6@3"
+        },
+        {
+          "organ": "Eb5/4@0.638;(1 Bb4/8@0.623 C5/8@0.674 B4/4@0.701 Ab4/4@0.667;1)",
+          "flute": "F4/4@0.49;(1 Eb4/4@0.451 D4/4@0.511 F4/4@0.538;1)",
+          "pno": "Bb2/8@0.444;pedal=change F3/8@0.396 Ab3/8@0.437 Eb4/8@0.419 G2/8@0.469;pedal=change F3/8@0.45 B3/8@0.442 Ab4/8@0.457",
+          "str": "Eb3+Ab3+Bb3/2@0.48 F3+Ab3+B3+D4/2@0.568",
+          "pad": "F3+Bb3/2@0.419 G3+D4/2@0.492",
+          "bass": "Bb1/2@0.56 G1/2@0.619",
+          "timp": "r/2. G2/16@0.229 G2/16@0.304 G2/16@0.393 G2/16@0.453",
+          "bar": "Bb7sus4 G7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "name": "Close",
+      "mix": {
+        "organ": {"gainDb": 4.5},
+        "pno": {"gainDb": -1},
+        "str": {"gainDb": -0.5},
+        "bass": {"gainDb": -0.5}
+      },
+      "bars": [
+        {
+          "organ": "G4/4@0.711;(1 D5/4@0.789 F5/8@0.762 Eb5/8@0.753 C5/4@0.779;1)",
+          "flute": "Eb4/4@0.571;(1 G4/4@0.586 Bb4/4@0.599 G4/4@0.548;1)",
+          "pno": "C3/8@0.492;pedal=change G3/8@0.44 Bb3/8@0.486 F4/8@0.479 Eb4/8@0.455 D4/8@0.451 Bb3/4@0.453",
+          "str": "Eb3+G3+Bb3+F4/1@0.67",
+          "pad": "C3+G3+D4/1@0.556",
+          "bass": "C2/2.@0.663 G1/4@0.572",
+          "timp": "C3/4@0.537 r/2.",
+          "bar": "Cm11"
+        },
+        {
+          "organ": "Eb5/4@0.768;(1 G5/4@0.804 F5/8@0.773 D5/8@0.784 C5/4@0.75;1)",
+          "flute": "Ab4/4@0.573;(1 C5/4@0.638 Bb4/4@0.594 F4/4@0.544;1)",
+          "pno": "Ab2/8@0.528;pedal=change Eb3/8@0.483 C4/8@0.506 G4/8@0.495 Bb2/8@0.533;pedal=change F3/8@0.478 C4/8@0.516 D4/8@0.473",
+          "str": "Eb3+Ab3+C4+G4/2@0.663 F3+Bb3+C4+D4/2@0.692",
+          "pad": "Ab3+Eb4/2@0.557 Bb3+F4/2@0.555",
+          "bass": "Ab1/2@0.656 Bb1/2@0.666",
+          "bar": "Abmaj7 Bbadd9@3"
+        },
+        {
+          "organ": "Bb4/4@0.687;(1 F5/8@0.666 Eb5/8@0.64 D5/4@0.659 Ab4/4@0.57;1)",
+          "flute": "G4/4.@0.505;(1 Bb4/8@0.484 Ab4/4@0.484 F4/4@0.456;1)",
+          "pno": "Eb3/8@0.422;pedal=change Bb3/8@0.398 F4/4@0.428 F3/8@0.437;pedal=change Ab3/8@0.406 C4/8@0.382 D4/8@0.39",
+          "str": "Eb3+G3+Bb3+F4/2@0.539 F3+Ab3+C4+D4/2@0.491",
+          "pad": "Eb3+Bb3/2@0.448 F3+C4/2@0.387",
+          "bass": "Eb2/2@0.552 F1/2@0.536",
+          "bar": "Ebadd9 Fm6@3"
+        },
+        {
+          "organ": "C5/4@0.597;(1 Eb5/4@0.583 E5/8@0.581 D5/8@0.573 G4/4@0.512;1)",
+          "flute": "Eb4/4@0.453;(1 Ab4/4@0.457 G4/4@0.439 F4/4@0.405;1)",
+          "pno": "C3/8@0.396;pedal=change Ab3/8@0.355 Eb4/4@0.381 G2/8@0.406;pedal=change D3/8@0.366 C4/8@0.367 E4/8@0.366",
+          "str": "Eb3+Ab3+C4/2@0.445 F3+C4+D4+E4/2@0.434",
+          "pad": "C3+Ab3/2@0.36 G3+D4/2@0.331",
+          "bass": "C2/2@0.489 G1/2@0.464",
+          "timp": "r/2. G2/16@0.173 G2/16@0.22 G2/16@0.29 G2/16@0.348",
+          "bar": "Ab/C G13sus4@3"
+        },
+        {
+          "organ": "E4/8@0.148;(1 G4/8@0.513 C5/2@0.532;1) r/4",
+          "flute": "E4/4@0.392;(1 G4/2@0.398;1) r/4",
+          "pno": "C3+G3+D4+E4/2@0.41;pedal=up;arp=up r/2",
+          "str": "C3+E3+G3+D4/2.@0.419 r/4",
+          "pad": "C3+G3+D4/2.@0.309 r/4",
+          "bass": "C2/2.@0.448 r/4",
+          "timp": "C3/2@0.37 r/2",
+          "bar": "ramp=78:1 Cadd9"
+        }
+      ]
+    }
+  ]
+}

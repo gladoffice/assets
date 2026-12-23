@@ -1,0 +1,278 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Velvet Night Courier",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 104, "key": "Db major", "timeSig": [4, 4]},
+  "seed": 171224,
+  "form": ["intro", "tune", "lights", "return"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody, pulse synth", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"width": 0.45, "cutoff": 2200, "attack": 0.006, "release": 0.07, "vibratoDepth": 7, "vibratoRate": 5}}, "mix": {"gainDb": -6.576, "pan": 0, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "bells", "name": "Silver bells (glockenspiel)", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.2, "decay": 1.5, "release": 0.4}}, "mix": {"gainDb": 1.424, "pan": 0.28, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "str", "name": "Strings, plucked and bowed", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.4, "release": 0.25}}, "mix": {"gainDb": -1.576, "pan": -0.22, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Walking bass (electric bass)", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.34, "decay": 6, "cutoff": 1700}}, "mix": {"gainDb": -4.076, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}},
+    {"id": "kick", "name": "Kick drum", "kind": "notes", "instrument": {"preset": "kickDrum", "params": {"decay": 0.7, "brightness": 0.45}}, "mix": {"gainDb": 4.924, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}},
+    {"id": "snare", "name": "Snare drum, light", "kind": "notes", "instrument": {"preset": "snareDrum", "params": {"decay": 0.6, "brightness": 0.4}}, "mix": {"gainDb": 2.424, "pan": 0.08, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "sleigh", "name": "Sleigh bells", "kind": "notes", "instrument": {"preset": "tambourine", "params": {"variant": 1, "decay": 0.6, "brightness": 0.45}}, "mix": {"gainDb": 1.424, "pan": -0.3, "reverbSend": 0.14, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.5, "preDelayMs": 16, "damping": 0.5, "wet": 0.2},
+    "driveDb": 1,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "The bell gives the signal",
+      "bars": [
+        {
+          "bells": "Ab5/8@0.62 Ab5/16@0.44 Ab5/16@0.5 r/8 Ab5/8@0.58 F6/2@0.74",
+          "bass": "Db2/2@0.84 Gb2/4@0.64 G2/4@0.68",
+          "kick": "C2/8@0.8 r/8 r/4 r/2",
+          "sleigh": "r/4 C4/8@0.4 r/8 r/4 C4/8@0.4 r/8",
+          "bar": "Db6"
+        },
+        {
+          "bells": "r/4 Ab5/8@0.5 Ab5/16@0.36 Ab5/16@0.42 r/8 D6/8~@0.68 D6/4@0.68",
+          "bass": "Ab2/4@0.8 G2/4@0.66 Gb2/4@0.7 D2/4@0.76",
+          "kick": "C2/8@0.7 r/8 r/4 C2/8@0.5 r/8 r/4",
+          "snare": "r/2 r/4 D3/16@0.2 D3/16@0.2 D3/16@0.3 D3/16@0.4",
+          "sleigh": "r/4 C4/8@0.4 r/8 r/4 C4/8@0.4 C4/8@0.3",
+          "bar": "Ab7b5"
+        }
+      ]
+    },
+    {
+      "id": "tune",
+      "name": "The courier: pulses, a leap, a slide down",
+      "mix": {"lead": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "lead": "Ab3/8@0.5;staccato Ab3/16@0.38 Ab3/16@0.44 r/8 Ab3/8@0.56;staccato F4/4@0.8 E4/8@0.6 Eb4/8@0.54",
+          "bass": "Db2/4@0.8 F2/4@0.62 Gb2/4@0.67 G2/4@0.64",
+          "kick": "C2/8@0.7 r/8 r/8 C2/8@0.4 r/8 C2/8@0.5 r/4",
+          "sleigh": "C4/8@0.4 C4/8@0.2 C4/8@0.5 C4/8@0.2 C4/8@0.4 C4/8@0.2 C4/8@0.5 C4/8@0.2",
+          "bar": "Db6"
+        },
+        {
+          "lead": "D4/4.@0.68 C4/8@0.48 r/2",
+          "bells": "r/2 Ab5/8@0.56 Ab5/16@0.4 Ab5/16@0.46 D6/4@0.7",
+          "str": "r/4. C4+Gb4/8@0.62;pizz r/2",
+          "bass": "Ab2/4@0.77 G2/4@0.62 Gb2/4@0.67 E2/4@0.66",
+          "kick": "C2/8@0.7 r/8 r/8 C2/8@0.4 r/8 C2/8@0.5 r/16 C2/16@0.3 r/8",
+          "snare": "r/2 r/4 D3/8@0.4 r/8",
+          "sleigh": "C4/8@0.4 C4/8@0.2 C4/8@0.5 C4/8@0.2 C4/8@0.4 C4/8@0.2 C4/8@0.5 C4/16@0.2 C4/16@0.3",
+          "bar": "D7/Ab"
+        },
+        {
+          "lead": "Ab3/8@0.52;staccato Ab3/16@0.4 Ab3/16@0.47 r/8 Ab3/8@0.6;staccato Ab4/4@0.88 G4/8@0.65 Gb4/8@0.58",
+          "str": "B3/1@0.44;arco v2: Ab3/2.@0.44 G3/4@0.46",
+          "bass": "F2/4@0.8 Ab2/4@0.63 B2/4@0.7 G2/4@0.66",
+          "kick": "C2/8@0.7 r/8 r/8 C2/8@0.4 r/8 C2/8@0.5 r/4",
+          "snare": "r/4 D3/8@0.5 r/8 r/4 D3/8@0.5 r/8",
+          "sleigh": "C4/8@0.4 C4/8@0.2 C4/8@0.5 C4/8@0.2 C4/8@0.4 C4/8@0.2 C4/8@0.5 C4/8@0.2",
+          "bar": "Db7/F"
+        },
+        {
+          "lead": "F4/4.@0.74 E4/8@0.55 Eb4/4@0.5 r/4",
+          "bells": "r/2. A5/8@0.5 A5/16@0.38 A5/16@0.46",
+          "str": "Gb3+A3+Db4/2.@0.48 r/4",
+          "bass": "Gb2/4@0.8 A2/4@0.65 Db3/4@0.72 D3/4@0.69",
+          "kick": "C2/8@0.7 r/8 r/8 C2/8@0.4 r/8 C2/8@0.5 r/16 C2/16@0.3 r/8",
+          "snare": "r/4 D3/8@0.5 r/16 D3/16@0.2 r/4 D3/8@0.5 r/16 D3/16@0.2",
+          "sleigh": "C4/8@0.4 C4/8@0.2 C4/8@0.5 C4/8@0.2 C4/8@0.4 C4/8@0.2 C4/16@0.5 C4/16@0.2 C4/16@0.2 C4/16@0.3",
+          "bar": "GbmMaj7"
+        },
+        {
+          "lead": "Eb4/8@0.52 Gb4/8@0.6 A4/8@0.68 Db5/8~@0.84 Db5/4@0.84 Eb5/8@0.74 Db5/8@0.66",
+          "bells": "Db6/4@0.68 r/2.",
+          "str": "A3+Eb4/1@0.48",
+          "bass": "Eb3/4@0.82 Db3/4@0.67 Gb2/4@0.7 A2/4@0.68",
+          "kick": "C2/8@0.7 r/8 r/8 C2/8@0.4 r/8 C2/8@0.5 r/4",
+          "snare": "r/4 D3/8@0.5 r/8 r/4 D3/8@0.5 r/8",
+          "sleigh": "C4/8@0.4 C4/8@0.2 C4/8@0.5 C4/8@0.3 C4/8@0.4 C4/8@0.3 C4/8@0.6 C4/8@0.3",
+          "bar": "Ebm7b5"
+        },
+        {
+          "lead": "C5/4.@0.8 A4/8@0.58 Ab3/8@0.5;staccato Ab3/16@0.38 Ab3/16@0.45 r/8 Ab3/8@0.6;staccato",
+          "str": "Gb3+C4+Eb4/4.@0.55 r/8 r/2",
+          "bass": "Ab2/4@0.82 Gb2/4@0.66 r/4 E2/4@0.74",
+          "kick": "C2/8@0.7 r/8 r/8 C2/8@0.4 r/2",
+          "snare": "r/4 D3/8@0.5 r/8 r/2",
+          "sleigh": "C4/8@0.5 C4/8@0.2 C4/8@0.5 r/8 r/2",
+          "bar": "Ab7b9"
+        },
+        {
+          "lead": "E4/16@0.56;acciaccatura F4/4@0.84 E4/8@0.62 Eb4/8@0.58 D4/4@0.7 C4/4@0.62",
+          "str": "F3+Ab3+Db4/4@0.58 r/4 F3+B3+D4/4@0.56 Gb3+C4+Eb4/4@0.58",
+          "bass": "F2/4@0.84 Gb2/4@0.68 G2/4@0.75 Ab2/4@0.77",
+          "kick": "C2/8@0.7 r/8 r/4 C2/8@0.6 r/8 C2/8@0.6 r/8",
+          "snare": "r/4 D3/8@0.5 r/8 D3/8@0.6 r/8 D3/8@0.6 r/8",
+          "sleigh": "C4/8@0.5 r/8 C4/8@0.5 r/8 C4/8@0.6 r/8 C4/8@0.6 r/8",
+          "bar": "Db6/F G7@3 Ab7@4"
+        },
+        {
+          "lead": "Db4/2@0.74 r/2",
+          "bells": "r/4 Ab5/8@0.56 Ab5/16@0.42 Ab5/16@0.48 r/8 F6/8~@0.72 F6/4@0.72",
+          "str": "F3+Ab3+Db4/2@0.52 r/2",
+          "bass": "Db2/4@0.84 Db3/8@0.62 Ab2/8@0.52 F2/4@0.64 Bb2/4@0.66",
+          "kick": "C2/8@0.7 r/8 r/8 C2/8@0.4 r/8 C2/8@0.4 r/4",
+          "snare": "r/4 D3/8@0.5 r/8 r/2",
+          "sleigh": "C4/8@0.4 C4/8@0.2 C4/8@0.5 C4/8@0.2 C4/8@0.4 C4/8@0.2 C4/8@0.5 r/8",
+          "bar": "Db6"
+        }
+      ]
+    },
+    {
+      "id": "lights",
+      "name": "Lit windows, A major: the bells sing",
+      "mix": {"lead": {"gainDb": -1}, "str": {"gainDb": -2}},
+      "bars": [
+        {
+          "bells": "E5/4@0.6 E5/8@0.47 E5/8@0.54 Db6/2@0.73",
+          "str": "E4/4@0.52 E4/8@0.43 E4/8@0.48 Db5/2@0.68 v2: A3+Db4/1@0.38",
+          "bass": "A2/2.@0.68 E2/4@0.54",
+          "kick": "C2/8@0.5 r/8 r/4 r/2",
+          "sleigh": "C4/8@0.5 r/8 C4/8@0.3 r/8 C4/8@0.5 r/8 C4/8@0.3 r/8",
+          "bar": "A"
+        },
+        {
+          "lead": "r/2 E4/8@0.46;staccato E4/16@0.34 E4/16@0.4 Ab4/4@0.56",
+          "bells": "B5/4.@0.66 A5/8@0.51 Ab5/2@0.56",
+          "str": "B4/4.@0.58 A4/8@0.46 Ab4/2@0.5 v2: B3+E4/1@0.38",
+          "bass": "Ab2/2.@0.66 E2/4@0.56",
+          "kick": "C2/8@0.5 r/8 r/4 r/2",
+          "sleigh": "C4/8@0.5 r/8 C4/8@0.3 r/8 C4/8@0.5 r/8 C4/8@0.3 C4/8@0.3",
+          "bar": "E/G#"
+        },
+        {
+          "bells": "E5/4@0.64 E5/8@0.49 E5/8@0.57 E6/4.@0.76 Db6/8@0.62",
+          "str": "E4/4@0.55 E4/8@0.45 E4/8@0.5 E5/4.@0.74 Db5/8@0.54 v2: A3+Db4/1@0.42",
+          "bass": "Gb2/2@0.68 Db3/4@0.58 E2/4@0.6",
+          "kick": "C2/8@0.5 r/8 r/4 C2/8@0.4 r/8 r/4",
+          "sleigh": "C4/8@0.5 r/8 C4/8@0.3 r/8 C4/8@0.5 r/8 C4/8@0.3 r/8",
+          "bar": "F#m7"
+        },
+        {
+          "lead": "r/2 Gb4/8@0.48;staccato Gb4/16@0.36 Gb4/16@0.43 A4/4@0.6",
+          "bells": "D6/4.@0.72 Db6/8@0.57 A5/2@0.6",
+          "str": "D5/4.@0.65 Db5/8@0.5 A4/2@0.54 v2: D4+Gb4/1@0.38",
+          "bass": "D2/2.@0.8 Gb2/4@0.58",
+          "kick": "C2/8@0.5 r/8 r/4 r/2",
+          "sleigh": "C4/8@0.5 r/8 C4/8@0.3 r/8 C4/8@0.5 r/8 C4/8@0.3 C4/8@0.3",
+          "bar": "Dmaj7"
+        },
+        {
+          "lead": "r/2 r/8 Eb4/8@0.54 Gb4/8@0.63 A4/8@0.73",
+          "bells": "A5/4@0.62 Db6/4@0.7 Gb6/2@0.76",
+          "str": "A4/4@0.56 Db5/4@0.63 Gb5/2@0.76 v2: A3+Eb4/1@0.46",
+          "bass": "Eb2/2@0.72 A2/2@0.7",
+          "kick": "C2/8@0.6 r/8 r/4 C2/8@0.5 r/8 r/4",
+          "snare": "r/2 r/4 D3/16@0.2 D3/16@0.2 D3/16@0.2 D3/16@0.3",
+          "sleigh": "C4/8@0.5 r/8 C4/8@0.4 r/8 C4/8@0.5 C4/8@0.4 C4/8@0.5 C4/16@0.5 C4/16@0.5",
+          "bar": "Ebm7b5"
+        },
+        {
+          "lead": "C4+C5/8@0.88 r/8 r/2.",
+          "bells": "r/4 Ab5/8@0.58 Ab5/16@0.44 Ab5/16@0.52 Gb6/4.@0.74 r/8",
+          "str": "Gb3+C4+Eb4/8@0.78 r/8 r/2.",
+          "bass": "Ab2/8@0.9 r/8 r/4 Ab2/8@0.62 G2/8@0.67 Eb2/8@0.73 D2/8@0.8",
+          "kick": "C2/8@0.9 r/8 r/4 r/2",
+          "snare": "D3/8@0.8 r/8 r/4 r/4 D3/16@0.3 D3/16@0.4 D3/16@0.5 D3/16@0.7",
+          "sleigh": "C4/8@0.8 r/8 r/4 r/2",
+          "bar": "Ab7b9"
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "name": "The tune in octaves, the signal passed around, delivered",
+      "bars": [
+        {
+          "lead": "Ab3/8@0.62;staccato Ab3/16@0.48 Ab3/16@0.55 r/8 Ab3/8@0.72;staccato F4+F5/4@0.9 E4+E5/8@0.7 Eb4+Eb5/8@0.64",
+          "bells": "r/2 F6/4@0.62 r/4",
+          "str": "r/2 Db4+Ab4/8@0.66;pizz Db4+Ab4/16@0.5 Db4+Ab4/16@0.58 r/8 Db4+Ab4/8@0.72",
+          "bass": "Db2/4@0.9 F2/8@0.69 Db2/8@0.56 Gb2/4@0.75 G2/4@0.73",
+          "kick": "C2/8@0.9 r/8 r/8 C2/8@0.6 r/8 C2/8@0.7 r/4",
+          "snare": "r/4 D3/8@0.7 r/16 D3/16@0.3 r/4 D3/8@0.7 r/8",
+          "sleigh": "C4/16@0.6 C4/16@0.3 C4/16@0.2 C4/16@0.3 C4/16@0.7 C4/16@0.3 C4/16@0.2 C4/16@0.3 C4/16@0.6 C4/16@0.3 C4/16@0.2 C4/16@0.3 C4/16@0.7 C4/16@0.3 C4/16@0.2 C4/16@0.3",
+          "bar": "Db6"
+        },
+        {
+          "lead": "D4+D5/4.@0.8 C4+C5/8@0.58 r/2",
+          "bells": "r/2 Ab5/8@0.66 Ab5/16@0.5 Ab5/16@0.58 D6+Gb6/4@0.74",
+          "str": "C4+Gb4/8@0.55 C4+Gb4/16@0.42 C4+Gb4/16@0.49 r/8 C4+Gb4/8@0.63 r/2",
+          "bass": "Ab2/4@0.87 G2/4@0.7 Gb2/4@0.75 E2/8@0.72 E2/8@0.6",
+          "kick": "C2/8@0.9 r/8 r/8 C2/8@0.6 r/8 C2/8@0.7 r/16 C2/16@0.5 r/8",
+          "snare": "r/4 D3/8@0.7 r/16 D3/16@0.3 r/16 D3/16@0.2 r/8 D3/8@0.7 r/16 D3/16@0.4",
+          "sleigh": "C4/16@0.6 C4/16@0.3 C4/16@0.2 C4/16@0.3 C4/16@0.7 C4/16@0.3 C4/16@0.2 C4/16@0.3 C4/16@0.6 C4/16@0.3 r/16 C4/16@0.3 C4/8@0.7 C4/8@0.4",
+          "bar": "D7/Ab"
+        },
+        {
+          "lead": "Ab3/8@0.64;staccato Ab3/16@0.5 Ab3/16@0.57 r/8 Ab3/8@0.75;staccato Ab4+Ab5/4@0.95 G4+G5/8@0.74 Gb4+Gb5/8@0.67",
+          "bells": "r/2 Ab6/4@0.64 r/4",
+          "str": "r/2 B3+F4/8@0.58 B3+F4/16@0.44 B3+F4/16@0.51 r/8 G3+B3/8@0.62",
+          "bass": "F2/4@0.89 Ab2/8@0.69 F2/8@0.56 B2/4@0.78 G2/4@0.73",
+          "kick": "C2/8@0.9 r/8 r/8 C2/8@0.6 r/8 C2/8@0.7 r/4",
+          "snare": "r/4 D3/8@0.7 r/16 D3/16@0.3 r/4 D3/8@0.7 r/8",
+          "sleigh": "C4/16@0.6 C4/16@0.3 C4/16@0.2 C4/16@0.3 C4/16@0.7 C4/16@0.3 C4/16@0.2 C4/16@0.3 C4/16@0.6 C4/16@0.3 C4/16@0.2 C4/16@0.3 C4/16@0.7 C4/16@0.3 C4/16@0.2 C4/16@0.4",
+          "bar": "Db7/F"
+        },
+        {
+          "lead": "F4+F5/4.@0.84 E4+E5/8@0.64 Eb4+Eb5/4@0.58 r/4",
+          "bells": "r/2 A5/8@0.66 A5/16@0.5 A5/16@0.58 Db6+E6/4@0.74",
+          "str": "A3+Db4/8@0.44 A3+Db4/16@0.34 A3+Db4/16@0.39 r/8 A3+Db4/8@0.51 r/2",
+          "bass": "Gb2/4@0.89 A2/4@0.72 Db3/8@0.8 Gb2/8@0.58 D3/4@0.76",
+          "kick": "C2/8@0.9 r/8 r/8 C2/8@0.6 r/8 C2/8@0.7 r/16 C2/16@0.5 r/8",
+          "snare": "r/4 D3/8@0.7 r/16 D3/16@0.3 r/16 D3/16@0.2 r/8 D3/8@0.7 r/16 D3/16@0.4",
+          "sleigh": "C4/16@0.6 C4/16@0.3 C4/16@0.2 C4/16@0.3 C4/16@0.7 C4/16@0.3 C4/16@0.2 C4/16@0.4 C4/16@0.6 C4/16@0.3 r/16 C4/16@0.2 C4/8@0.7 C4/16@0.4 C4/16@0.4",
+          "bar": "GbmMaj7"
+        },
+        {
+          "lead": "Eb4/8@0.62 Gb4/8@0.68 A4/8@0.74 Db5/8@0.8 Eb5/8@0.87 Gb5/8~@0.98 Gb5/4@0.98",
+          "bells": "r/2 A5/16@0.46 Db6/16@0.52 Eb6/16@0.58 Gb6/16@0.66 A6/4@0.74",
+          "str": "A3+Db4+Gb4/2@0.55;arco A3+Eb4+Gb4/4@0.64 Db4+Eb4+A4/4@0.73",
+          "bass": "Eb3/4@0.92 D3/4@0.76 Db3/4@0.8 A2/4@0.78",
+          "kick": "C2/8@0.9 r/8 r/8 C2/8@0.6 C2/8@0.7 r/8 C2/8@0.7 C2/8@0.7",
+          "snare": "r/4 D3/8@0.7 r/16 D3/16@0.3 r/8 D3/8@0.3 D3/8@0.7 D3/8@0.7",
+          "sleigh": "C4/16@0.6 C4/16@0.3 C4/16@0.2 C4/16@0.3 C4/16@0.7 C4/16@0.4 C4/16@0.3 C4/16@0.4 C4/16@0.6 C4/16@0.3 C4/16@0.4 C4/16@0.3 C4/16@0.7 C4/16@0.4 C4/16@0.5 C4/16@0.4",
+          "bar": "Ebm7b5"
+        },
+        {
+          "lead": "F5/8@0.86 Eb5/8@0.77 C5/8@0.7 A4/8@0.62 Ab3/8@0.58;staccato Ab3/16@0.46 Ab3/16@0.54 r/8 Ab3/8@0.74;staccato",
+          "str": "C4+Gb4+A4/4.@0.76 r/8 r/2",
+          "bass": "Ab2/4@0.92 Gb2/4@0.76 r/4 E2/4@0.82",
+          "kick": "C2/8@0.9 r/8 r/8 C2/8@0.6 r/2",
+          "snare": "r/4 D3/8@0.7 r/8 r/2",
+          "sleigh": "C4/8@0.6 C4/8@0.3 C4/8@0.7 r/8 r/2",
+          "bar": "Ab7b9"
+        },
+        {
+          "lead": "F4+F5/4@0.92 E4+E5/8@0.74 Eb4+Eb5/8@0.7 D4+D5/4@0.84 C4+C5/4@0.82",
+          "bells": "F6/4@0.71 r/4 D6/4@0.7 C6/4@0.68",
+          "str": "F3+Ab3+Db4/4@0.76 r/4 F3+B3+D4/4@0.76 Gb3+C4+Eb4/4@0.76",
+          "bass": "F2/4@0.95 Gb2/4@0.8 G2/4@0.92 Ab2/4@0.92",
+          "kick": "C2/8@0.9 r/8 r/4 C2/8@0.9 r/8 C2/8@0.9 r/8",
+          "snare": "D3/8@0.6 r/8 r/4 D3/8@0.8 r/8 D3/8@0.8 r/8",
+          "sleigh": "C4/8@0.7 r/8 r/4 C4/8@0.8 r/8 C4/8@0.8 r/8",
+          "bar": "Db6/F G7@3 Ab7@4"
+        },
+        {
+          "lead": "Db4+Db5/4@0.92 r/2.",
+          "bells": "r/4 Ab5/8@0.68 Ab5/16@0.5 Ab5/16@0.58 Db6+F6/2@0.76",
+          "str": "F3+Ab3+Db4/4@0.8 r/4 Ab3+Db4+F4/2@0.46",
+          "bass": "Db2/4@0.97 r/4 Db2/2@0.82",
+          "kick": "C2/8@0.9 r/8 r/4 C2/8@0.7 r/8 r/4",
+          "snare": "D3/8@0.8 r/8 r/4 r/2",
+          "sleigh": "C4/8@0.8 r/8 r/4 C4/8@0.6 C4/8@0.2 C4/8@0.2 r/8",
+          "bar": "Db6"
+        }
+      ]
+    }
+  ]
+}

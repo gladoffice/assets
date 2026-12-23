@@ -1,0 +1,312 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Kites Above Rain",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 76, "key": "D major", "timeSig": [3, 4]},
+  "seed": 760222,
+  "form": ["a", "a2", "b", "a3"],
+  "tracks": [
+    {"id": "harp", "name": "Main melody, harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.22, "decay": 2.5, "release": 1, "pluckPosition": 0.42, "level": 0.9}}, "mix": {"gainDb": -7.706, "pan": 0.05, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "low", "name": "Harp, left hand", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.15, "decay": 2.5, "release": 1, "pluckPosition": 0.42}}, "mix": {"gainDb": -10.706, "pan": -0.1, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "str", "name": "Warm strings, violins and violas", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.45, "release": 0.7}}, "mix": {"gainDb": -16.506, "pan": -0.22, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.4, "release": 0.6}}, "mix": {"gainDb": -13.206, "pan": 0.24, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, pizzicato", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -12.706, "pan": 0.08, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "rain", "name": "Violins, pizzicato: the rain", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"players": 4}}, "mix": {"gainDb": -11.706, "pan": -0.42, "reverbSend": 0.42, "mute": false, "solo": false}},
+    {"id": "flute", "name": "Flute", "kind": "notes", "instrument": {"preset": "flute", "params": {}}, "mix": {"gainDb": -17.206, "pan": 0.36, "reverbSend": 0.42, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.2, "preDelayMs": 22, "damping": 0.5, "wet": 0.36},
+    "driveDb": 6,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.35
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: the kite, harp over strings",
+      "bars": [
+        {
+          "harp": "A4/8@0.32 D5/4@0.48 E5/8@0.29 A5/4@0.47",
+          "low": "D3/4@0.4 A3/4@0.23 F#4/4@0.29",
+          "str": "E4/2.@0.38;(1 v2: F#3+A3/2.@0.45;chordVel=0.43",
+          "bar": "Dadd9"
+        },
+        {
+          "harp": "F#5/2@0.44 r/4",
+          "low": "G2/8@0.5 D3/8@0.27 B3/8@0.27 D4/8@0.3 F#4/8@0.33 B4/8@0.25",
+          "str": "D4/2@0.36 F#4/4@0.35 v2: F#3+B3/2.@0.46;chordVel=0.43",
+          "bar": "Gmaj7"
+        },
+        {
+          "harp": "G5/4@0.39 F#5/8@0.35 E5/4@0.29 D5/8@0.38",
+          "low": "E3/4@0.37 G3/8@0.24 B3/4.@0.27",
+          "str": "G4/2@0.36 D4/4@0.37 v2: G3+B3/2.@0.29;chordVel=0.44",
+          "bar": "Em7"
+        },
+        {
+          "harp": "E5/2@0.28 r/4",
+          "low": "A2/4@0.4 r/8 G4/8@0.24 E4/8@0.22 D4/8@0.22",
+          "str": "E4/2.@0.35;1) v2: G3+D4/2.@0.26;chordVel=0.31",
+          "bar": "A7sus4"
+        },
+        {
+          "harp": "A4/8@0.33 D5/4@0.48 E5/8@0.31 B5/4@0.5",
+          "low": "r/4 A3/4@0.24 D4/4@0.3",
+          "str": "F#4/2.@0.36;(1 v2: A3+D4/2.@0.46;chordVel=0.35",
+          "cello": "F#2/2.@0.41;(1",
+          "bar": "D/F#"
+        },
+        {
+          "harp": "A5/2@0.46 r/4",
+          "low": "G2/8@0.49 D3/8@0.29 A3/8@0.24 B3/8@0.28 F#4/8@0.34 D4/8@0.28",
+          "str": "F#4/2@0.39 A4/4@0.37 v2: B3+D4/2.@0.47;chordVel=0.36",
+          "cello": "G2/2.@0.48;1)",
+          "bar": "Gmaj9"
+        },
+        {
+          "harp": "G5/4@0.39 F#5/8@0.38 E5/4@0.3 B4/8@0.39",
+          "low": "r/4 B3/8@0.25 D4/4.@0.29",
+          "str": "G4/2.@0.38 v2: B3+D4/2.@0.49;chordVel=0.38",
+          "cello": "E2/2.@0.44;(1",
+          "bar": "Em9"
+        },
+        {
+          "harp": "D5/2@0.46 C#5/4@0.31",
+          "low": "r/8 E3/8@0.26 G3/8@0.26 D4/8@0.31 r/4",
+          "str": "G4/2.@0.34;1) v2: A3+D4/2@0.47;chordVel=0.36 A3+C#4/4@0.46;chordVel=0.4",
+          "cello": "A2/2.@0.56;1)",
+          "bar": "A7sus4 A7@3"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': higher, on a rising bass; the cello answers",
+      "bars": [
+        {
+          "harp": "A4/8@0.34 D5/4@0.51 E5/8@0.32 A5/4@0.51",
+          "low": "r/8 A3/8@0.24 D4/8@0.3 F#4/8@0.31 D4/8@0.28 A3/8@0.21",
+          "str": "F#4/2.@0.39;(1 v2: A3+D4/2.@0.5;chordVel=0.38",
+          "cello": "A3/2.@0.46",
+          "bass": "D2/4@0.53;pizz r/4 A2/4@0.38",
+          "bar": "Dadd9"
+        },
+        {
+          "harp": "F#5/4.@0.49 E5/8@0.28 F#5/4@0.41",
+          "low": "r/8 C#4/8@0.23 E4/8@0.23 A4/8@0.23 r/4",
+          "str": "F#4/2.@0.39 v2: A3+C#4/2.@0.48;chordVel=0.42",
+          "cello": "r/4 C#4/8@0.65;(1 B3/8@0.65 A3/4@0.57;1)",
+          "bass": "F#2/4@0.5 r/2",
+          "bar": "F#m7"
+        },
+        {
+          "harp": "A5/4@0.48 F#5/8@0.4 E5/4@0.33 D5/8@0.42",
+          "low": "r/8 D3/8@0.29 B3/8@0.28 D4/4.@0.31",
+          "str": "F#4/2@0.4 G4/4@0.4 v2: B3+D4/2.@0.5;chordVel=0.38",
+          "cello": "B3/2@0.54 D4/4@0.53",
+          "bass": "G2/4@0.52 r/4 D3/4@0.36",
+          "bar": "Gmaj7"
+        },
+        {
+          "harp": "E5/2@0.32 r/4",
+          "low": "r/8 E3/8@0.27 A3/8@0.24 C#4/8@0.24 r/4",
+          "str": "E4/2.@0.41;1) v2: A3+C#4/2.@0.47;chordVel=0.41",
+          "cello": "r/4 A3/8@0.57;(1 C#4/8@0.63 E4/4@0.66;1)",
+          "bass": "A2/4@0.47 r/2",
+          "rain": "r/2 A5/8@0.34;pizz E5/8@0.3",
+          "bar": "A"
+        },
+        {
+          "harp": "B4/8@0.47 D5/4@0.53 F#5/8@0.46 B5/4@0.5",
+          "low": "B2/8@0.4 F#3/8@0.24 B3/8@0.29 D4/8@0.33 B3/8@0.28 F#3/8@0.22",
+          "str": "F#4/2.@0.42;(1 v2: B3+D4/2.@0.53;chordVel=0.41",
+          "cello": "D4/2@0.56 B3/4@0.55",
+          "bass": "B2/4@0.54 r/4 F#2/4@0.4",
+          "bar": "Bm7"
+        },
+        {
+          "harp": "A5/2@0.51 r/4",
+          "low": "r/8 D3/8@0.32 B3/8@0.31 F#4/8@0.33 A4/8@0.27 F#4/8@0.28",
+          "str": "A4/2.@0.4 v2: B3+D4/2.@0.52;chordVel=0.4",
+          "cello": "r/4 B3/8@0.64;(1 D4/8@0.63 F#4/4@0.63;1)",
+          "bass": "G2/4@0.54 r/2",
+          "bar": "Gmaj9"
+        },
+        {
+          "harp": "G5/4@0.41 F#5/8@0.4 E5/4@0.32 C#5/8@0.31",
+          "low": "r/8 B3/8@0.28 G4/4@0.25 r/4",
+          "str": "G4/2.@0.41 v2: B3+E4/2@0.5;chordVel=0.4 A3+E4/4@0.48;chordVel=0.38",
+          "cello": "E4/4.@0.55 D4/8@0.5 C#4/4@0.54",
+          "bass": "E2/4@0.52 r/4 A2/4@0.45",
+          "bar": "Em7 A7@3"
+        },
+        {
+          "harp": "D5/2.@0.49",
+          "low": "r/8 A3/8@0.23 D4/8@0.3 F#4/8@0.29 D4/8@0.27 B3/8@0.23",
+          "str": "F#4/2.@0.35;1) v2: A3+D4/2.@0.46;chordVel=0.35",
+          "cello": "D4/2.@0.47",
+          "bass": "D2/4@0.47 r/2",
+          "rain": "r/2 r/8 F#5/8@0.3",
+          "bar": "Dadd9"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: under the cloud; rain on pizzicato violins, the flute looks up",
+      "bars": [
+        {
+          "harp": "D5/4@0.46 C#5/8@0.28 B4/4@0.42 F#4/8@0.36",
+          "low": "B2+F#3/2@0.41;arp=up;chordVel=0.25 r/4",
+          "str": "D4/2.@0.33;(1 v2: F#3+B3/2.@0.41;chordVel=0.38",
+          "cello": "B2/2.@0.45;(1",
+          "rain": "r/4 F#5/8@0.36;pizz F#5/8@0.29 r/8 D5/8@0.32",
+          "bar": "Bm7"
+        },
+        {
+          "harp": "A4/2@0.39 r/4",
+          "low": "A2+E3/2@0.31;arp=up;chordVel=0.26 r/4",
+          "str": "C#4/2@0.37 E4/4@0.36 v2: F#3+A3/2.@0.41;chordVel=0.39",
+          "cello": "A2/2.@0.51",
+          "rain": "r/8 E5/8@0.32 r/2",
+          "flute": "r/4 C#5/8@0.4;(1 E5/8@0.45 A5/4@0.5",
+          "bar": "F#m7/A"
+        },
+        {
+          "harp": "B4/4@0.46 A4/8@0.31 G4/4@0.35 D4/8@0.35",
+          "low": "G2+D3/2@0.4;arp=up;chordVel=0.29 r/4",
+          "str": "D4/2.@0.35 v2: G3+B3/2.@0.26;chordVel=0.39",
+          "cello": "G2/2.@0.42",
+          "rain": "r/8 F#5/8@0.31 D5/8@0.34 r/8 F#5/8@0.36 D5/8@0.27",
+          "flute": "F#5/2.@0.42;1)",
+          "bar": "Gmaj7"
+        },
+        {
+          "harp": "F#4/2@0.49 r/4",
+          "low": "F#2+D3/4@0.3;arp=up;chordVel=0.27 r/2",
+          "str": "D4/2.@0.35;1) v2: F#3+A3/2.@0.42;chordVel=0.4",
+          "cello": "F#2/2.@0.38;1)",
+          "rain": "r/8 D5/8@0.32 r/2",
+          "flute": "r/4 D5/8@0.43;(1 F#5/8@0.49 A5/4@0.55",
+          "bar": "D/F#"
+        },
+        {
+          "harp": "G4/8@0.34 C5/4@0.66 D5/8@0.48 G5/4@0.43",
+          "low": "C3/8@0.39 G3/8@0.25 E4/4@0.25 r/4",
+          "str": "E4/2.@0.4;(1 v2: G3+C4/2.@0.3;chordVel=0.45",
+          "cello": "C3/2.@0.46;(1",
+          "bass": "C3/4@0.46;pizz r/2",
+          "rain": "r/8 E5/8@0.34 r/8 G5/8@0.37 E5/8@0.32 r/8",
+          "flute": "G5/2@0.46;1) r/4",
+          "bar": "Cadd9"
+        },
+        {
+          "harp": "E5/4.@0.37 G5/8@0.39 B5/4@0.5",
+          "low": "B2/8@0.44 G3/8@0.27 B3/8@0.31 E4/8@0.29 G4/8@0.28 E4/8@0.24",
+          "str": "G4/2.@0.4 v2: B3+E4/2.@0.52;chordVel=0.41",
+          "cello": "B2/2.@0.55",
+          "bass": "B2/4@0.5 r/4 B2/4@0.37",
+          "rain": "r/8 E5/8@0.36 G5/8@0.41 r/8 E5/8@0.37 r/8",
+          "bar": "Em/B"
+        },
+        {
+          "harp": "A#5/4@0.5 A5/8@0.48 G5/4@0.42 E5/8@0.33",
+          "low": "A#2/8@0.44 G3/8@0.28 D4/8@0.34 E4/8@0.3 D4/8@0.29 G3/8@0.27",
+          "str": "G4/2.@0.43 v2: A#3+D4/2.@0.52;chordVel=0.41",
+          "cello": "A#2/2.@0.64",
+          "bass": "A#2/4@0.51 r/2",
+          "rain": "r/4 D5/8@0.38 r/8 D5/8@0.31 r/8",
+          "bar": "Gm6/Bb"
+        },
+        {
+          "harp": "F#5/2.@0.49",
+          "low": "A2/8@0.41 r/8 D3/16@0.24 E3/16@0.24 G3/16@0.25 A3/16@0.23 B3/16@0.29 D4/16@0.31 E4/16@0.28 G4/16@0.28",
+          "str": "G4/2.@0.39;1) v2: B3+D4/2.@0.5;chordVel=0.39",
+          "cello": "A2/2.@0.55;1)",
+          "bass": "A2/4@0.46 r/2",
+          "bar": "tempoAt=96:72 Gmaj7/A"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A'': home over the falling bass, up to the high D, then the long glide",
+      "bars": [
+        {
+          "harp": "A4+A3/8@0.39;chordVel=0.26 D5+D4/4@0.55;chordVel=0.37 E5+E4/8@0.37;chordVel=0.3 A5+A4/4@0.55;chordVel=0.33",
+          "low": "D2/8@0.45 A2/8@0.33 D3/8@0.34 F#3/8@0.29 D3/8@0.31 A2/8@0.29",
+          "str": "F#4/2.@0.43;(1 v2: A3+D4/2.@0.55;chordVel=0.42",
+          "cello": "F#3/2@0.49 A3/4@0.55",
+          "bass": "D3/4@0.51;pizz r/4 A2/4@0.41",
+          "bar": "tempo=76 Dadd9"
+        },
+        {
+          "harp": "F#5+F#4/2@0.49;chordVel=0.37 r/4",
+          "low": "C3/8@0.45 F#3/8@0.25 A3/8@0.27 D4/8@0.35 A3/8@0.25 F#3/8@0.25",
+          "str": "F#4/2@0.42 A4/4@0.39 v2: A3+D4/2.@0.56;chordVel=0.42",
+          "cello": "A3/2.@0.5",
+          "bass": "C3/4@0.52 r/2",
+          "flute": "r/4 A5/8@0.46;(1 B5/8@0.51 D6/4@0.56",
+          "bar": "D/C"
+        },
+        {
+          "harp": "G5+B4/4@0.43;chordVel=0.37 F#5+A4/8@0.43;chordVel=0.25 E5+G4/4@0.36;chordVel=0.28 D5+G4/8@0.46;chordVel=0.23",
+          "low": "B2/8@0.47 D3/8@0.31 G3/8@0.32 D4/4.@0.33",
+          "str": "B4/2.@0.6 v2: D4+G4/2.@0.41;chordVel=0.38",
+          "cello": "D4/2@0.58 B3/4@0.58",
+          "bass": "B2/4@0.56 r/4 D3/4@0.41",
+          "flute": "B5/2.@0.47;1)",
+          "bar": "G/B"
+        },
+        {
+          "harp": "E5/8@0.37 F#5/4@0.5 A5+A4/8@0.51;chordVel=0.31 B5+B4/4@0.5;chordVel=0.46",
+          "low": "A2/8@0.43 E3/8@0.31 A3/8@0.28 D4/8@0.34 E4/4@0.3",
+          "str": "A4/2.@0.42;1) v2: D4+E4/2@0.44;chordVel=0.46 C#4+E4/4@0.56;chordVel=0.5",
+          "cello": "A3/4@0.54;(1 D4/4@0.62 E4/4@0.63;1)",
+          "bass": "A2/4@0.57 r/4 A2/4@0.45",
+          "flute": "r/4 A5/8@0.5;(1 B5/8@0.54 C#6/4@0.58",
+          "bar": "A7sus4 A@3"
+        },
+        {
+          "harp": "D6+D5/4.@0.5;chordVel=0.47 C#6+C#5/8@0.48;chordVel=0.28 B5+B4/4@0.5;chordVel=0.4",
+          "low": "G2/8@0.59 D3/8@0.36 G3/8@0.34 B3/8@0.38 F#4/8@0.37 D4/8@0.32",
+          "str": "B4/2.@0.7;(1 v2: D4+F#4/2.@0.49;chordVel=0.45",
+          "cello": "D4/2.@0.62",
+          "bass": "G2/4@0.6 r/4 D3/4@0.44",
+          "flute": "D6/4.@0.59 C#6/8@0.51 B5/4@0.55",
+          "bar": "Gmaj7"
+        },
+        {
+          "harp": "A5/4@0.53 F#5/8@0.45 E5/4@0.37 D5/8@0.45",
+          "low": "r/8 D3/8@0.32 A3/8@0.27 D4/4.@0.32",
+          "str": "A4/2.@0.39 v2: D4+F#4/2.@0.41;chordVel=0.38",
+          "cello": "A3/2.@0.49",
+          "bass": "F#2/4@0.53 r/2",
+          "flute": "A5/2.@0.47",
+          "bar": "D/F#"
+        },
+        {
+          "harp": "B4/4.@0.51 D5/8@0.43 E5/4@0.32",
+          "low": "E2/8@0.42 B2/8@0.35 G3/8@0.28 B3/8@0.29 r/4",
+          "str": "G4/2.@0.39 v2: B3+D4/2.@0.47;chordVel=0.36",
+          "cello": "G3/2@0.48 B3/4@0.48",
+          "bass": "E2/4@0.45 r/2",
+          "flute": "G5/2@0.39;1) r/4",
+          "bar": "Em7"
+        },
+        {
+          "harp": "D5/2@0.45 C#5/4@0.28",
+          "low": "A2/4@0.37 E3/8@0.25 G3/4.@0.25",
+          "str": "G4/2.@0.34;1) v2: A3+D4/2@0.43;chordVel=0.32 A3+C#4/4@0.41;chordVel=0.35",
+          "cello": "A3/2@0.4 E3/4@0.4",
+          "bar": "A7sus4 A7@3"
+        }
+      ]
+    }
+  ]
+}

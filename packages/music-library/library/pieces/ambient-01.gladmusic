@@ -1,0 +1,174 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Paper Moonmobile",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 60, "key": "Eb major", "timeSig": [4, 4]},
+  "seed": 600101,
+  "form": ["wheel", "higher", "mirror", "both"],
+  "tracks": [
+    {"id": "bell", "name": "Main melody: glass bells", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.3, "decay": 2, "release": 1, "noise": 0.02, "attack": 0.003}}, "mix": {"gainDb": 5.089, "pan": 0.06, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "vib", "name": "Second wheel: soft vibraphone", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.3, "decay": 1.8, "release": 0.9, "noise": 0.02, "attack": 0.006}}, "mix": {"gainDb": -1.411, "pan": -0.26, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "flute", "name": "Flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.09, "release": 0.4, "brightness": 0.36, "breath": 0.1, "vibratoDepth": 8, "vibratoRate": 4.6}}, "mix": {"gainDb": 0.089, "pan": 0.24, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "pad", "name": "Breathing pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 6, "harmonics": 5, "rolloff": 1.7, "attack": 1.7, "release": 1.5}}, "mix": {"gainDb": -14.411, "pan": -0.08, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "strings", "name": "High pad: the second breath", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 3, "detune": 9, "cutoff": 2600, "attack": 1.4, "release": 1.8}}, "mix": {"gainDb": -6.911, "pan": 0.14, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.34, "release": 0.8, "vibrato": 9, "vibratoDelay": 0.5}}, "mix": {"gainDb": 1.589, "pan": -0.12, "reverbSend": 0.24, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 3, "preDelayMs": 28, "damping": 0.55, "wet": 0.28},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "wheel",
+      "name": "Wheel: the motif turns over one breathing pad",
+      "mix": {"bell": {"gainDb": -1.5}, "vib": {"gainDb": -1}, "pad": {"gainDb": -2.5}},
+      "bars": [
+        {
+          "bell": "Eb5/8@0.395 Bb5/8@0.627 G5/4@0.743 Ab5/8@0.482 F5/8@0.381 G5/4@0.54",
+          "vib": "r/4. Bb4/4.@0.36 r/8 F4/8@0.3",
+          "pad": "Eb3+G3+Bb3+F4/2.@0.62 r/4",
+          "bar": "Ebadd9"
+        },
+        {
+          "bell": "D5/2.@0.497 r/4",
+          "vib": "r/4 G4/8@0.38 Bb4/8@0.46 F4/2@0.5",
+          "pad": "D3+G3+Bb3+F4/2.@0.58 r/4",
+          "bar": "Gm7/D"
+        },
+        {
+          "bell": "C5/8@0.366 G5/8@0.569 Eb5/4@0.656 F5/8@0.468 D5/8@0.352 Eb5/4@0.526",
+          "vib": "r/4. Ab4/4.@0.38 r/8 G4/8@0.32",
+          "pad": "C3+Ab3+Eb4+G4/2.@0.64 r/4",
+          "bar": "Abmaj7/C"
+        },
+        {
+          "bell": "F5/2.@0.685 C5/8@0.308 D5/8@0.395",
+          "vib": "r/4 Eb4/8@0.4 Ab4/8@0.48 C5/4@0.52 r/4",
+          "pad": "Bb2+F3+Ab3+Eb4/2.@0.68 r/4",
+          "strings": "r/2 C5+F5/2@0.4",
+          "bar": "Bb9sus4 Bb9@4"
+        }
+      ]
+    },
+    {
+      "id": "higher",
+      "name": "Higher: the wheel runs in threes, cello below",
+      "bars": [
+        {
+          "bell": "Eb5/8@0.497 Bb5/8@0.743 G5/4@0.8 Ab5/8@0.598 F5/8@0.497 G5/4@0.714",
+          "vib": "Bb3/8@0.5 F4/8@0.34 G4/8@0.4 Bb3/8@0.46 F4/8@0.34 G4/8@0.42 Bb3/8@0.48 F4/8@0.36",
+          "pad": "G3+Bb3+D4+F4/2.@0.7 r/4",
+          "strings": "r/1",
+          "cello": "Eb3/2.@0.62 F3/4@0.5",
+          "bar": "Ebmaj9"
+        },
+        {
+          "bell": "D6/2@0.8 C6/8@0.627 Bb5/8@0.54 G5/4@0.598",
+          "vib": "Bb4/8@0.46 G3/8@0.46 D4/8@0.36 Bb4/8@0.44 G3/8@0.44 D4/8@0.36 F4/8@0.42 G3/8@0.42",
+          "pad": "F3+Bb3+D4+G4/2.@0.74 r/4",
+          "strings": "r/2 D5+F5/2~@0.46",
+          "cello": "D3/2.@0.66 Bb2/4@0.52",
+          "bar": "Gm7/D"
+        },
+        {
+          "bell": "Ab5/4.@0.714 Eb5/8@0.424 F5/2@0.627",
+          "vib": "Eb4/8@0.4 Ab4/8@0.46 C4/8@0.44 Eb4/8@0.36 B3/8@0.46 Ab4/8@0.42 F4/8@0.36 B3/8@0.4",
+          "pad": "Ab3+C4+Eb4+G4/2@0.68 Ab3+B3+Eb4+F4/2@0.62",
+          "strings": "C5+Eb5/2@0.44 r/2",
+          "cello": "C3/2@0.62 B2/2@0.58",
+          "bar": "Abmaj7/C Abm6/Cb@3"
+        },
+        {
+          "bell": "Eb5/2.@0.482 r/4",
+          "vib": "r/4 Bb3/8@0.42 Eb4/8@0.46 G4/4@0.5 r/4",
+          "pad": "G3+Bb3+Eb4/2.@0.54 r/4",
+          "strings": "r/2 Bb4+Eb5/2@0.36",
+          "cello": "Bb2/2.@0.54 r/4",
+          "bar": "Eb/Bb"
+        }
+      ]
+    },
+    {
+      "id": "mirror",
+      "name": "Mirror: the wheel turns the other way in the shade",
+      "bars": [
+        {
+          "bell": "G5/8@0.54 C5/8@0.308 Eb5/4@0.569 D5/8@0.337 F5/8@0.497 Eb5/4@0.424",
+          "vib": "r/1",
+          "strings": "Eb4+G4+D5/2.@0.56 r/4",
+          "cello": "C3/2.@0.6 G2/4@0.5",
+          "bar": "Cm9"
+        },
+        {
+          "bell": "Gb5/2.@0.627 r/4",
+          "vib": "r/4 Gb4+Bb4/4@0.4 r/4 Eb4+Bb4/4@0.34",
+          "flute": "r/4 Bb4/8@0.5;(1 Db5/8@0.58 Eb5/2~@0.7",
+          "strings": "Eb4+Gb4+Bb4/2.@0.62 r/4",
+          "cello": "B2/1@0.62",
+          "bar": "Cbmaj7"
+        },
+        {
+          "bell": "Bb5/8@0.685 Eb5/8@0.424 G5/4@0.743 F5/8@0.511 Ab5/8@0.685 G5/4@0.772",
+          "vib": "r/4 Eb4+G4/4@0.42 r/4 Eb4+Bb4/4@0.42",
+          "flute": "Eb5/4.@0.7 D5/8@0.56 Bb4/2@0.62;1)",
+          "pad": "G3+Bb3+Eb4/2.@0.62 r/4",
+          "strings": "Eb4+G4+Bb4/2.@0.62 r/4",
+          "cello": "Bb2/2.@0.64 G2/4@0.54",
+          "bar": "Eb/Bb"
+        },
+        {
+          "bell": "A5/8@0.714 C6/8@0.8 Eb6/4@0.8 C6/8@0.714 Bb5/8@0.598 F5/4@0.482",
+          "vib": "F4/8@0.42 A4/8@0.5 C5/4@0.56 r/2",
+          "flute": "C5/2@0.74;(1 Bb4/4@0.6 Ab4/4@0.52;1)",
+          "pad": "G3+C4+Eb4+F4/2@0.78 Ab3+C4+Eb4+F4/2@0.66",
+          "strings": "Eb4+G4+C5/2@0.68 F4+Ab4+C5/2@0.58",
+          "cello": "A2/2@0.7 Bb2/2@0.6",
+          "bar": "F9/A Bb9sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "name": "Both: motif and mirror together, then the breath alone",
+      "mix": {"pad": {"gainDb": -1}},
+      "bars": [
+        {
+          "bell": "Eb5/8@0.482 Bb5/8@0.714 G5/4@0.8 Ab5/8@0.569 F5/8@0.453 G5/4@0.627",
+          "vib": "Bb4/8@0.64 Eb4/8@0.5 G4/4@0.62 F4/8@0.5 Ab4/8@0.6 G4/4@0.58",
+          "flute": "G4/2.@0.6 r/4",
+          "pad": "Eb3+Bb3+F4+G4/2.@0.72 r/4",
+          "cello": "Eb2/1@0.66",
+          "bar": "Ebadd9"
+        },
+        {
+          "bell": "D5+D6/2.@0.569;chordVel=0.4 r/4",
+          "vib": "r/4 G4/8@0.38 Bb4/8@0.46 F4/2@0.48",
+          "pad": "D3+G3+Bb3+F4/2.@0.64 r/4",
+          "strings": "r/2 Bb4+F5/2@0.42",
+          "bar": "Gm7/D"
+        },
+        {
+          "bell": "C5/8@0.352 G5/8@0.526 Eb5/4@0.598 F5/2@0.453",
+          "vib": "G4/8@0.42 C4/8@0.36 Eb4/4@0.44 r/8 Ab4/8@0.36 B4/8@0.42 Ab4/8@0.36",
+          "pad": "Ab3+C4+Eb4+G4/2@0.62 Ab3+B3+Eb4+F4/2@0.56",
+          "cello": "C3/2@0.58 B2/2@0.54",
+          "bar": "Abmaj7/C Abm6/Cb@3"
+        },
+        {
+          "bell": "Eb5/2.@0.337 r/4",
+          "vib": "r/4 Eb4/8@0.34 G4/8@0.38 F4/4@0.38 C4/8@0.3 F4/8@0.32",
+          "pad": "G3+Bb3+Eb4/2@0.5 Bb2+F3+Ab3+C4+Eb4/4@0.44 r/4",
+          "cello": "Bb2/2@0.48 r/2",
+          "bar": "Eb/Bb Bb9sus4@3"
+        }
+      ]
+    }
+  ]
+}

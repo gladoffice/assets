@@ -1,0 +1,344 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Kites Over Slate",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 82, "key": "Eb major", "timeSig": [2, 4]},
+  "seed": 161616,
+  "form": ["intro", "verse", "middle", "home", "coda"],
+  "tracks": [
+    {"id": "erhu", "name": "Main melody: erhu", "kind": "notes", "instrument": {"preset": "erhu", "params": {"attack": 0.035, "brightness": 0.52, "glide": 0.06, "noise": 0.05, "vibratoDepth": 22}}, "mix": {"gainDb": 8.809, "pan": -0.04, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "pipa", "name": "Springing silk plucks: pipa", "kind": "notes", "instrument": {"preset": "pipa", "params": {"brightness": 0.62, "decay": 2.4, "release": 0.3, "pluckPosition": 0.17, "body": 0.35}}, "mix": {"gainDb": -1.191, "pan": 0.28, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "gz", "name": "Guzheng, low strings and sweeps", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.45, "release": 0.6, "pluckPosition": 0.2, "body": 0.2, "detune": 0}}, "mix": {"gainDb": -5.191, "pan": -0.3, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "chime", "name": "Sky chimes: celesta", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.45, "decay": 2, "release": 1, "noise": 0.02}}, "mix": {"gainDb": 0.809, "pan": 0.16, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "str", "name": "String section", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.4, "release": 0.7}}, "mix": {"gainDb": -3.191, "pan": -0.1, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Cello, plucked, bowed in the middle", "kind": "notes", "instrument": {"preset": "cello", "params": {"release": 0.5}}, "mix": {"gainDb": -2.191, "pan": 0.05, "reverbSend": 0.08, "mute": false, "solo": false}},
+    {"id": "taiko", "name": "Taiko drums, soft", "kind": "notes", "instrument": {"preset": "taiko", "params": {"pitch": 200, "decay": 2.6, "brightness": 0.35, "noise": 0.18}}, "mix": {"gainDb": 2.809, "pan": 0, "reverbSend": 0.16, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.9, "preDelayMs": 18, "damping": 0.45, "wet": 0.22},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "The hook: tug, tug, spring",
+      "mix": {"pipa": {"gainDb": 1}},
+      "bars": [
+        {
+          "pipa": "Eb4/16@0.54 Eb4/16@0.42 Bb4/8.@0.64 C5/16@0.47 Eb5/8@0.59",
+          "gz": "Eb3+Bb3/2@0.48;arp=up",
+          "bar": "Eb"
+        },
+        {
+          "pipa": "Eb4/16@0.57 Eb4/16@0.44 C5/8.@0.69 Eb5/16@0.51 F5/8@0.63",
+          "gz": "Ab2+Eb3/2@0.49;arp=up",
+          "chime": "r/4 r/8 F6/8@0.39",
+          "bar": "Ab6"
+        },
+        {
+          "pipa": "F4/16@0.65 F4/16@0.52 C5/8.@0.72 Eb5/16@0.57 G5/8@0.67",
+          "gz": "F3+C4/2@0.52;arp=up",
+          "chime": "r/8 C6/8@0.4 r/8 G6/8@0.49",
+          "bass": "F2/4@0.53 r/8 C3/8@0.39",
+          "taiko": "C3/4.@0.39 C3/8@0.3",
+          "bar": "Fm9"
+        },
+        {
+          "pipa": "Bb4/16@0.67 Bb4/16@0.48 F5/4@0.8 r/8",
+          "gz": "Bb2+F3/4@0.54;arp=up r/4",
+          "chime": "r/8 Bb5/16@0.43 C6/16@0.45 Eb6/16@0.54 F6/16@0.56 Bb6/8@0.69",
+          "bass": "Bb2/4@0.57 r/8 D3/8@0.45",
+          "taiko": "C3/4@0.43 C3/8@0.26 C3/16@0.35 C3/16@0.44",
+          "bar": "Bb7sus4"
+        }
+      ]
+    },
+    {
+      "id": "verse",
+      "name": "Theme: erhu over a lower spring",
+      "mix": {"erhu": {"gainDb": 1.5}, "pipa": {"gainDb": -2}},
+      "bars": [
+        {
+          "erhu": "Bb4/8.@0.19;(1 C5/8.@0.27;1) Eb5/8@0.53",
+          "pipa": "Bb3/16@0.46 Bb3/16@0.31 Eb4/8.@0.56 F4/16@0.36 G4/8@0.51",
+          "gz": "Eb3/8.@0.48 Bb3/8.@0.32 Eb4/8@0.35",
+          "bass": "Eb2/4@0.61 r/8 Bb2/8@0.43",
+          "taiko": "C3/4.@0.45 C3/8@0.27",
+          "bar": "Eb"
+        },
+        {
+          "erhu": "G5/4.@0.71;(1 F5/8@0.48;1)",
+          "pipa": "C4/16@0.44 C4/16@0.33 Eb4/8.@0.57 G4/16@0.4 C5/8@0.52",
+          "gz": "Ab2+Eb3+C4/2@0.44;arp=up",
+          "bass": "Ab2/4.@0.57 Ab2/8@0.37",
+          "taiko": "C3/8.@0.38 C3/4@0.2 r/16",
+          "bar": "Abmaj7"
+        },
+        {
+          "erhu": "Eb5/8.@0.5;(1 F5/8.@0.53;1) C5/8@0.26",
+          "pipa": "C4/16@0.43 C4/16@0.29 F4/8.@0.54 Eb4/16@0.36 Ab4/8@0.48",
+          "gz": "F3/8.@0.47 C4/8.@0.31 F4/8@0.33",
+          "bass": "F2/4@0.61 r/8 C3/8@0.44",
+          "taiko": "C3/4.@0.44 C3/8@0.27",
+          "bar": "Fm7"
+        },
+        {
+          "erhu": "Bb4/4.@0.19 r/8",
+          "pipa": "Bb3/16@0.42 Bb3/16@0.33 F4/8@0.53 r/4",
+          "chime": "r/4 Bb5/16@0.39 C6/16@0.47 D6/16@0.51 F6/16@0.59",
+          "bass": "Bb2/4@0.57 F2/8@0.41 D3/8@0.46",
+          "taiko": "C3/4.@0.37 C3/16@0.28 C3/16@0.23",
+          "bar": "Bb7sus4 Bb7@2"
+        },
+        {
+          "erhu": "Bb4/8.@0.23;(1 C5/8.@0.33;1) Eb5/8@0.67",
+          "pipa": "Bb3/16@0.46 Eb4/16@0.35 G4/8.@0.59 F4/16@0.39 Bb4/8@0.53",
+          "gz": "G3/8.@0.5 Bb3/8.@0.33 Eb4/8@0.37",
+          "str": "Bb3+Eb4/2@0.35",
+          "bass": "G2/4@0.62 r/8 G2/8@0.46",
+          "taiko": "C3/8.@0.47 C3/8.@0.24 C3/8@0.31",
+          "bar": "Eb/G"
+        },
+        {
+          "erhu": "G5/16@0.62;acciaccatura Bb5/4@0.98;(1 G5/8@0.74 F5/8@0.53;1)",
+          "pipa": "C4/16@0.48 C4/16@0.37 Eb4/8.@0.6 G4/16@0.41 C5/8@0.52",
+          "gz": "Ab2+Eb3+C4+G4/2@0.49;arp=up",
+          "chime": "r/8 Bb6/8@0.44 r/4",
+          "str": "C4+Eb4/2@0.4",
+          "bass": "Ab2/4.@0.62 Eb2/8@0.4",
+          "taiko": "C3/4.@0.4 C3/8@0.28",
+          "bar": "Abmaj9"
+        },
+        {
+          "erhu": "G5/8.@0.67;(1 F5/8.@0.5;1) C5/8@0.24",
+          "pipa": "C4/16@0.43 C4/16@0.33 F4/8@0.54 Eb4/16@0.38 F4/16@0.39 Ab4/8@0.48",
+          "gz": "F3/4@0.45 Bb2+F3/4@0.4",
+          "str": "C4+Eb4/4@0.38 C4+F4/4@0.33",
+          "bass": "F2/4@0.59 Bb2/4@0.54",
+          "taiko": "C3/4@0.42 C3/8@0.28 C3/8@0.25",
+          "bar": "Fm7 Bb9sus4@2"
+        },
+        {
+          "erhu": "Eb5/4.@0.49 r/8",
+          "pipa": "Eb4/16@0.57 Eb4/16@0.41 Bb4/8.@0.67 C5/16@0.48 Eb5/8@0.58",
+          "gz": "Eb3+Bb3+G4/2@0.46;arp=up",
+          "chime": "r/4 r/8 Bb6/8@0.42",
+          "str": "Bb3+Eb4/2@0.32",
+          "bass": "Eb2/4@0.58 r/4",
+          "taiko": "C3/2@0.38",
+          "bar": "Eb"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle: the theme turned down, plucks ask, erhu answers",
+      "mix": {"pipa": {"gainDb": 1}},
+      "bars": [
+        {
+          "pipa": "G5/8.@0.71 F5/8.@0.63 Eb5/8@0.59",
+          "gz": "C3/8@0.45 G3/8@0.32 C4/8@0.35 Eb4/8@0.35",
+          "chime": "G6/8.@0.46 F6/8.@0.41 Eb6/8@0.38",
+          "str": "G3+Eb4/2@0.34",
+          "bass": "C3/2@0.4;arco",
+          "bar": "Cm7"
+        },
+        {
+          "pipa": "D5/8.@0.66 Bb4/16@0.48 C5/16@0.55 D5/8.@0.64",
+          "gz": "Bb2/8@0.44 F3/8@0.31 Bb3/8@0.3 D4/8@0.33",
+          "chime": "D6/4@0.4 r/4",
+          "str": "F3+D4/2@0.31",
+          "bass": "Bb2/2@0.37",
+          "bar": "Gm7/Bb"
+        },
+        {
+          "erhu": "C5/8@0.18;(1 Eb5/8@0.59 G5/4@0.81;1)",
+          "pipa": "r/4 r/8 C4/16@0.34 Eb4/16@0.4",
+          "gz": "Ab2/8@0.45 Eb3/8@0.34 Ab3/8@0.36 C4/8@0.37",
+          "str": "Eb3+C4/2@0.34",
+          "bass": "Ab2/2@0.42",
+          "bar": "Abmaj7"
+        },
+        {
+          "erhu": "F5/8@0.62;(1 Eb5/8@0.59 Bb4/4@0.23;1)",
+          "pipa": "G4/8@0.43 r/8 r/4",
+          "gz": "G3/8@0.44 Bb3/8@0.3 Eb4/8@0.38 Bb3/8@0.32",
+          "chime": "r/4 Eb6/8@0.38 Bb6/8@0.48",
+          "str": "Eb3+Bb3/2@0.33",
+          "bass": "G2/2@0.39",
+          "bar": "Eb/G"
+        },
+        {
+          "pipa": "Ab5/8.@0.78 G5/8.@0.69 F5/8@0.66",
+          "gz": "F3/8@0.45 C4/8@0.33 Eb4/8@0.36 Ab4/8@0.41",
+          "chime": "Ab6/8.@0.5 G6/8.@0.44 F6/8@0.44",
+          "str": "C4+Eb4/2@0.39",
+          "bass": "F2/2@0.44",
+          "bar": "Fm7"
+        },
+        {
+          "pipa": "Eb5/8.@0.7 B4/16@0.52 Db5/16@0.58 Eb5/8.@0.67",
+          "gz": "Ab2/8@0.46 Eb3/8@0.35 B3/8@0.37 F4/8@0.39",
+          "chime": "Eb6/4@0.45 r/4",
+          "str": "B3+Eb4/2@0.43",
+          "bass": "Ab2/2@0.44",
+          "taiko": "C3/2@0.32",
+          "bar": "Abm6"
+        },
+        {
+          "erhu": "Eb5/8@0.37;(1 Gb5/8@0.68 Bb5/4@0.98;1)",
+          "pipa": "r/4 Gb4/16@0.43 Bb4/16@0.5 Eb5/8@0.55",
+          "gz": "B2/8@0.48 Gb3/8@0.37 B3/8@0.41 Eb4/8@0.46",
+          "chime": "r/4 Gb6/8@0.44 Bb6/8@0.54",
+          "str": "Eb4+Gb4/2@0.48",
+          "bass": "B2/2@0.47",
+          "taiko": "C3/4.@0.4 C3/8@0.26",
+          "bar": "Cbmaj7"
+        },
+        {
+          "erhu": "Ab5/4.@0.9 r/8",
+          "gz": "Db3/4@0.55 Ab3/32@0.38 Bb3/32@0.38 Db4/32@0.45 Eb4/32@0.47 F4/32@0.54 Ab4/32@0.57 Bb4/32@0.63 Db5/32@0.72",
+          "chime": "r/8 Ab5/8@0.44 Db6/8@0.53 F6/8@0.62",
+          "str": "Db4+F4+Ab4/2@0.57",
+          "bass": "Db3/4.@0.51 Db3/8@0.57;pizz",
+          "taiko": "C3/4@0.44 C3/16@0.36 C3/16@0.33 C3/16@0.47 C3/16@0.57",
+          "bar": "Dbadd9"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Return: theme and hook together",
+      "mix": {
+        "erhu": {"gainDb": 3},
+        "pipa": {"gainDb": -0.5},
+        "chime": {"gainDb": -1.5},
+        "str": {"gainDb": -1.5},
+        "bass": {"gainDb": -1}
+      },
+      "bars": [
+        {
+          "erhu": "Bb4/8.@0.26;(1 C5/8.@0.37;1) Eb5/8@0.71",
+          "pipa": "Eb4/16@0.64 Eb4/16@0.46 Bb4/8.@0.72 C5/16@0.56 Eb5/8@0.65",
+          "gz": "Eb3/8.@0.61 Bb3/8.@0.42 Eb4/8@0.47",
+          "chime": "Bb5/8.@0.51 C6/8.@0.54 Eb6/8@0.62",
+          "str": "Bb3+Eb4+G4/2@0.53",
+          "bass": "Eb2/8.@0.74 Eb2/8.@0.48 Bb2/8@0.54",
+          "taiko": "C3/8.@0.66 C3/8.@0.36 C3/8@0.45",
+          "bar": "Eb"
+        },
+        {
+          "erhu": "G5/4@0.86;(1 Bb5/16@0.87 G5/16@0.59 F5/8@0.58;1)",
+          "pipa": "Eb4/16@0.62 Eb4/16@0.48 C5/8.@0.72 Eb5/16@0.54 F5/8@0.66",
+          "gz": "C3+G3+Eb4/2@0.57;arp=up",
+          "chime": "G6/4@0.66 r/8 F6/8@0.52",
+          "str": "C4+Eb4+G4/2@0.52",
+          "bass": "C3/8.@0.68 G2/8.@0.47 C3/8@0.52",
+          "taiko": "C3/8.@0.52 C3/8.@0.31 C3/16@0.39 C3/16@0.27",
+          "bar": "Cm7"
+        },
+        {
+          "erhu": "Eb5/8.@0.64;(1 F5/8.@0.67;1) C5/8@0.32",
+          "pipa": "F4/16@0.63 F4/16@0.49 C5/8.@0.76 Eb5/16@0.57 G5/8@0.66",
+          "gz": "F3/8.@0.58 C4/8.@0.43 F4/8@0.44",
+          "chime": "Eb6/8.@0.53 F6/8.@0.61 C6/8@0.48",
+          "str": "C4+F4/2@0.51",
+          "bass": "F2/8.@0.73 F2/8.@0.48 C3/8@0.54",
+          "taiko": "C3/8.@0.64 C3/8.@0.36 C3/8@0.45",
+          "bar": "Fm9"
+        },
+        {
+          "erhu": "Bb4/4.@0.26 r/8",
+          "pipa": "Bb4/16@0.65 Bb4/16@0.51 F5/4@0.79 r/8",
+          "gz": "Bb2+F3/4@0.55;arp=up r/4",
+          "chime": "r/8 Bb5/16@0.48 C6/16@0.51 D6/16@0.58 F6/16@0.64 Bb6/8@0.74",
+          "str": "Eb4+F4/4@0.49 D4+F4/4@0.45",
+          "bass": "Bb2/8.@0.73 Bb2/16@0.47 F2/8@0.51 D3/8@0.57",
+          "taiko": "C3/4@0.54 C3/8@0.35 C3/16@0.41 C3/16@0.49",
+          "bar": "Bb7sus4 Bb7@2"
+        },
+        {
+          "erhu": "Bb4/8.@0.3;(1 C5/8.@0.43;1) Eb5/8@0.85",
+          "pipa": "G4/16@0.64 G4/16@0.54 Bb4/8.@0.75 C5/16@0.56 Eb5/8@0.69",
+          "gz": "G3/8.@0.61 Bb3/8.@0.45 Eb4/8@0.49",
+          "chime": "Bb5/8.@0.55 C6/8.@0.61 Eb6/8@0.72",
+          "str": "Bb3+Eb4+G4/2@0.58",
+          "bass": "G2/8.@0.79 G2/8.@0.5 G2/8@0.61",
+          "taiko": "C3/8.@0.7 C3/8.@0.41 C3/16@0.52 C3/16@0.36",
+          "bar": "Eb/G"
+        },
+        {
+          "erhu": "Bb5/16@0.98;acciaccatura C6/4@0.98;(1 Bb5/8@0.98 G5/8@0.83;1)",
+          "pipa": "Ab4/16@0.74 Ab4/16@0.56 C6/8.@0.84 Bb5/16@0.65 G5/8@0.74",
+          "gz": "Ab2+Eb3+C4+Eb4/2@0.65;arp=up",
+          "chime": "C6+C7/4@0.81 Bb6/8@0.69 G6/8@0.61",
+          "str": "C4+Eb4+Bb4/2@0.62",
+          "bass": "Ab2/8.@0.8 Ab2/8.@0.54 Eb2/8@0.6",
+          "taiko": "C3/8.@0.76 C3/8.@0.41 C3/8@0.48",
+          "bar": "Ab"
+        },
+        {
+          "erhu": "G5/8.@0.86;(1 F5/8.@0.66;1) D5/8@0.4",
+          "pipa": "C4/16@0.55 C4/16@0.41 F4/8@0.69 D4/16@0.5 F4/16@0.51 Ab4/8@0.6",
+          "gz": "F3+C4/4@0.57 Bb2+F3/4@0.55",
+          "chime": "G6/8.@0.64 F6/8.@0.55 D6/8@0.5",
+          "str": "C4+Eb4/4@0.56 D4+F4+Ab4/4@0.53",
+          "bass": "F2/4@0.77 Bb2/8@0.66 D3/8@0.62",
+          "taiko": "C3/4@0.59 C3/8@0.38 C3/16@0.45 C3/16@0.4",
+          "bar": "Fm7 Bb7@2"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Lift through C-flat and D-flat, last spring",
+      "mix": {"erhu": {"gainDb": 2}, "str": {"gainDb": -1.5}, "bass": {"gainDb": -1}},
+      "bars": [
+        {
+          "erhu": "Eb5/2@0.66;(1",
+          "pipa": "Eb4/16@0.58 Eb4/16@0.46 Gb4/8.@0.7 B4/16@0.52 Eb5/8@0.63",
+          "gz": "B2+Gb3+Eb4/2@0.61;arp=up",
+          "chime": "r/4 Gb6/8@0.51 B6/8@0.61",
+          "str": "B3+Eb4+Gb4/2@0.6",
+          "bass": "B2/8.@0.77 B2/8.@0.49 Gb2/8@0.55",
+          "taiko": "C3/4.@0.63 C3/8@0.41",
+          "bar": "Cb"
+        },
+        {
+          "erhu": "F5/4.@0.7 Ab5/8@0.95;1)",
+          "pipa": "F4/16@0.64 F4/16@0.51 Ab4/8.@0.73 Db5/16@0.55 F5/8@0.68",
+          "gz": "Db3/4@0.61 Ab3/32@0.38 Bb3/32@0.43 Db4/32@0.5 Eb4/32@0.53 F4/32@0.56 Ab4/32@0.6 Bb4/32@0.64 Db5/32@0.69",
+          "chime": "r/8 Ab5/8@0.54 Db6/8@0.58 F6/8@0.68",
+          "str": "Db4+F4+Ab4/2@0.67",
+          "bass": "Db3/8.@0.76 Db3/8.@0.52 Db3/8@0.58",
+          "taiko": "C3/8.@0.57 C3/16@0.36 C3/8@0.39 C3/16@0.51 C3/16@0.61",
+          "bar": "Dbadd9"
+        },
+        {
+          "erhu": "G5/2~@0.98",
+          "pipa": "Eb4+Bb4+Eb5/4@0.75;arp=up r/4",
+          "gz": "Eb3+Bb3+Eb4+G4+Bb4/2@0.68;arp=up",
+          "chime": "Bb6/4@0.71 r/4",
+          "str": "Eb4+G4+Bb4/2@0.6",
+          "bass": "Eb2/2@0.78",
+          "taiko": "C3/2@0.73",
+          "bar": "Eb"
+        },
+        {
+          "erhu": "G5/4@0.98 r/4",
+          "pipa": "Eb4/16@0.52 Eb4/16@0.37 Bb4/8.@0.59 C5/16@0.45 Eb5/8@0.57",
+          "chime": "r/4 r/8 Eb6+Bb6/8@0.58",
+          "str": "Eb4+G4/2@0.29",
+          "bar": "Eb"
+        }
+      ]
+    }
+  ]
+}

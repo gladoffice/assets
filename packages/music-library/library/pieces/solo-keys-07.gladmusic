@@ -1,0 +1,291 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Pocket Carousel Afterglow",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 68, "key": "F major", "timeSig": [4, 4]},
+  "seed": 70707,
+  "form": ["in", "tune", "round", "glow", "back", "out"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody (flute organ)", "kind": "notes", "instrument": {"preset": "organ", "params": {"d8": 8, "d4": 2, "d223": 1, "d2": 1, "attack": 0.012, "release": 0.06}}, "mix": {"gainDb": 5.184, "pan": 0, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "cel", "name": "Celesta", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.4, "decay": 1.4, "release": 0.4, "noise": 0.01}}, "mix": {"gainDb": -11.316, "pan": 0.3, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "duo", "name": "Second organ, soft flute stop", "kind": "notes", "instrument": {"preset": "organ", "params": {"d8": 8, "d4": 2, "d223": 0, "attack": 0.02, "release": 0.1}}, "mix": {"gainDb": 1.184, "pan": -0.3, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "pno", "name": "Piano, the little waltz steps", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.38, "decay": 1, "release": 0.18}}, "mix": {"gainDb": -10.316, "pan": 0.16, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "ep", "name": "Electric piano, the afterglow", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.5, "indexDecay": 4, "decay": 0.8, "release": 0.6, "tine": 0.03}}, "mix": {"gainDb": -10.816, "pan": -0.12, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "ped", "name": "Organ pedals", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 4, "d8": 8, "d4": 2, "d223": 0, "attack": 0.015, "release": 0.08}}, "mix": {"gainDb": -1.816, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 1.7, "preDelayMs": 18, "damping": 0.55, "wet": 0.18},
+    "driveDb": 10,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "in",
+      "name": "In: the key winds the toy up",
+      "bars": [
+        {
+          "cel": "D6/8@0.5;3:2/8;(1 C6/8@0.42 B5/8@0.42 C6/4@0.52;1) r/2",
+          "pno": "r/2 F3+A3+C4/8@0.37;staccato r/8 r/8;3:2/8 F3+A3+C4/8@0.36;staccato A3+C4/8@0.28;staccato",
+          "ped": "r/2 F2/8@0.803 r/8 r/4",
+          "bar": "F"
+        },
+        {
+          "pno": "r/4 E3+Bb3+C4/4@0.4;3:2/8;staccatissimo E3+Bb3+C4/8@0.32;staccato r/4 r/8;3:2/8 E3+Bb3+D4/8@0.44;staccato E3+Bb3+C4/8@0.35;staccato",
+          "ped": "C3/8@0.52 r/8 r/4 G2/8@0.662 r/8 C3/4@0.52;3:2/8;staccato E3/8@0.356",
+          "bar": "C7"
+        }
+      ]
+    },
+    {
+      "id": "tune",
+      "name": "Tune: two skips and a turn, and a wink in D flat",
+      "bars": [
+        {
+          "mel": "A4/4@0.761;3:2/8;staccato C5/8@0.591 A4/4@0.812;3:2/8;staccato C5/8@0.64 D5/8@0.873;3:2/8;(1 C5/8@0.738 B4/8@0.721 C5/4@0.812;1)",
+          "pno": "r/4 F3+A3+C4/4@0.39;3:2/8;staccatissimo F3+A3+C4/8@0.3;staccato r/4 r/8;3:2/8 F3+A3+C4/8@0.35;staccato A3+C4/8@0.3;staccato",
+          "ped": "F2/8@0.803 r/8 r/4 C3/8@0.468 r/8 r/4",
+          "bar": "F"
+        },
+        {
+          "mel": "A4/4@0.761;3:2/8;staccato C5/8@0.615 A4/4@0.812;3:2/8;staccato F5/8@0.632 G5/8@0.736;3:2/8;(1 F5/8@0.614 E5/8@0.41 F5/4@0.632;1)",
+          "pno": "r/4 F3+A3+D4/4@0.39;3:2/8;staccatissimo A3+C4+D4/8@0.32;staccato r/4;3:2/8 F3+A3+D4/8@0.36;staccato r/8;3:2/8 A3+C4+D4/8@0.37;staccato F3+A3+D4/8@0.32;staccato",
+          "ped": "D3/8@0.46 r/8 r/4 A2/8@0.562 r/8 r/4",
+          "bar": "Dm7"
+        },
+        {
+          "mel": "Bb4/4@0.804;3:2/8;staccato D5/8@0.661 Bb4/4@0.879;3:2/8;staccato A5/8@0.721 G5/8@0.718;3:2/8 F5/8@0.651 E5/8@0.436 D5/8@0.755;3:2/8;(1 C5/8@0.714 B4/8@0.696",
+          "pno": "r/4;3:2/8 F3+Bb3+D4/8@0.37;staccato r/4;3:2/8 F3+Bb3+D4/8@0.4;staccato r/4;3:2/8 F3+B3+D4/8@0.41;staccato r/4;3:2/8 F3+B3+D4/8@0.34;staccato",
+          "ped": "Bb2/8@0.586 r/8 D3/8@0.414 r/8 B2/8@0.55 r/8 G2/8@0.638 r/8",
+          "bar": "Bbmaj7 G7/B@3"
+        },
+        {
+          "mel": "C5/4@0.837;1) r/2.",
+          "cel": "r/4 E6/4@0.42;3:2/8;staccato G6/8@0.38 A6/8@0.48;3:2/8;(1 G6/8@0.4 Gb6/8@0.38 G6/4@0.44;1)",
+          "pno": "E3+G3+C4/8@0.41;staccato r/8 r/2 r/8;3:2/8 E3+Bb3+C4/8@0.37;staccato E3+Bb3+C4/8@0.3;staccato",
+          "ped": "C3/8@0.537 r/8 r/2 C3/4@0.433;3:2/8;staccato E3/8@0.315",
+          "bar": "C C7@4"
+        },
+        {
+          "mel": "A4/4@0.787;3:2/8;staccato C5/8@0.615 A4/4@0.838;3:2/8;staccato C5/8@0.664 D5/8@0.897;3:2/8;(1 C5/8@0.763 B4/8@0.746 C5/4@0.837;1)",
+          "pno": "r/4;3:2/8 F3+A3+C4/8@0.33;staccato F3+A3+C4/4@0.41;3:2/8;staccatissimo A3+C4+F4/8@0.34;staccato r/4;3:2/8 F3+A3+C4/8@0.34;staccato r/8;3:2/8 A3+C4/8@0.36;staccato F3+A3+C4/8@0.35;staccato",
+          "ped": "F2/8@0.829 r/8 r/4 C3/8@0.485 r/8 r/4",
+          "bar": "F"
+        },
+        {
+          "mel": "Ab4/4@0.635;3:2/8;staccato C5/8@0.517 Ab4/4@0.66;3:2/8;staccato F5/8@0.521 Gb5/8@0.577;3:2/8;(1 F5/8@0.502 E5/8@0.33 F5/4@0.521;1)",
+          "ep": "Db3+Ab3+C4+F4/1@0.4;arp=up",
+          "bar": "Dbmaj7"
+        },
+        {
+          "mel": "Bb4/4@0.879;3:2/8;staccato D5/8@0.708 Bb4/4@0.955;3:2/8;staccato Bb5/8@0.803 A5/8@0.757;3:2/8 G5/8@0.7 E5/8@0.462 D5/8@0.803;3:2/8 C5/8@0.763 Bb4/8@0.754",
+          "pno": "r/8;3:2/8 G3+Bb3+D4/8@0.44;staccato G3+Bb3+D4/8@0.37;staccato r/8;3:2/8 G3+Bb3+D4/8@0.43;staccato G3+Bb3+D4/8@0.38;staccato r/8;3:2/8 E3+Bb3+D4/8@0.43;staccato E3+Bb3+C4/8@0.38;staccato r/8;3:2/8 E3+Bb3+C4/8@0.38;staccato E3+Bb3+C4/8@0.36;staccato",
+          "ped": "G2/8@0.756 r/8 D3/8@0.43 r/8 C3/8@0.554 r/8 G2/8@0.638 r/8",
+          "bar": "Gm7 C7@3"
+        },
+        {
+          "mel": "A4/4@0.838;staccato G4/8@0.787;3:2/8;(1 F4/8@0.507 E4/8@0.263 F4/4@0.545;1) r/4",
+          "cel": "r/2. Bb5/8@0.46;3:2/8;(1 A5/8@0.4 Ab5/8@0.4",
+          "pno": "F3+A3+C4/8@0.43;staccato r/8 r/4 F3+A3+C4/4@0.37;3:2/8;staccatissimo A3+C4/8@0.33;staccato r/4",
+          "ped": "F2/8@0.803 r/8 r/4 F2/8@0.751 r/8 r/4",
+          "bar": "F"
+        }
+      ]
+    },
+    {
+      "id": "round",
+      "name": "Other way round: the skips fall, the parts answer",
+      "bars": [
+        {
+          "mel": "r/4 E5/4@0.41;3:2/8;staccato Db5/8@0.627 E5/4@0.449;3:2/8;staccato Db5/8@0.675 r/4",
+          "cel": "A5/4@0.46;1) r/2.",
+          "duo": "r/2. Ab4/8@0.813;3:2/8;(1 A4/8@0.853 Bb4/8@0.864",
+          "pno": "r/4 r/4;3:2/8 G3+A3+E4/8@0.38;staccato G3+A3+E4/4@0.34;3:2/8;staccatissimo G3+A3+E4/8@0.27;staccato r/4",
+          "ped": "Db3/8@0.488 r/8 r/4 A2/8@0.541 r/8 r/4",
+          "bar": "A7/C#"
+        },
+        {
+          "mel": "r/4 F5/4@0.614;3:2/8;staccato D5/8@0.637 F5/4@0.67;3:2/8;staccato D5/8@0.685 r/4",
+          "cel": "r/2. E6/8@0.44;3:2/8;(1 F6/8@0.46 G6/8@0.48",
+          "duo": "A4/4@0.825;1) r/2.",
+          "pno": "r/4 r/4;3:2/8 F3+A3+D4/8@0.38;staccato F3+A3+D4/4@0.37;3:2/8;staccatissimo F3+A3+D4/8@0.32;staccato r/4",
+          "ped": "D3/8@0.46 r/8 r/4 F2/8@0.7 r/8 r/4",
+          "bar": "Dm"
+        },
+        {
+          "mel": "F5/4@0.632;3:2/8;staccato D5/8@0.661 B4/8@0.721;3:2/8 C5/8@0.738 D5/8@0.744 E5/8@0.449;3:2/8 F5/8@0.67 G5/8@0.7 A5/8@0.721;3:2/8 Bb5/8@0.75 B5/8@0.777",
+          "cel": "F6/4@0.48;1) r/2.",
+          "duo": "r/2 G4/8@0.839;3:2/8 A4/8@0.853 B4/8@0.873 C5/8@0.909;3:2/8 Db5/8@0.952 D5/8@0.985",
+          "pno": "F3+B3+D4/8@0.39;staccato r/8 r/8;3:2/8 F3+B3+D4/8@0.4;staccato F3+B3+D4/8@0.3;staccato r/8;3:2/8 F3+B3+D4/8@0.42;staccato F3+B3+D4/8@0.35;staccato r/8;3:2/8 F3+B3+D4/8@0.48;staccato F3+B3+D4/8@0.39;staccato",
+          "ped": "B2/8@0.55 r/8 G2/8@0.662 r/8 A2/8@0.645 r/8 B2/8@0.624 r/8",
+          "bar": "G7/B"
+        },
+        {
+          "mel": "C6/2@0.752;tenuto r/2",
+          "cel": "r/2 C7/8@0.42;3:2/8 Bb6/8@0.38 Ab6/8@0.35 Gb6/8@0.34;3:2/8 Eb6/8@0.31 C6/8@0.29",
+          "duo": "E5/2@0.589 r/2",
+          "pno": "E3+Bb3+C4+G4/8@0.49;staccato r/8 r/4 r/2",
+          "ep": "r/2 Ab2+Gb3+C4/2@0.36;arp=up",
+          "ped": "C3/4@0.589 r/4 r/2",
+          "bar": "tempoAt=96:66 C7 Ab7@3"
+        }
+      ]
+    },
+    {
+      "id": "glow",
+      "name": "Afterglow: the wink at half speed",
+      "mix": {
+        "mel": {"gainDb": -3},
+        "duo": {"gainDb": -1.5},
+        "ep": {"gainDb": -2},
+        "ped": {"gainDb": -4.5}
+      },
+      "bars": [
+        {
+          "mel": "Ab4/2@0.635;3:2/4;(1 C5/4@0.566 Ab4/2@0.66;3:2/4 F5/4@0.558",
+          "ep": "Db3/8@0.42;3:2/8 Ab3/8@0.3 C4/8@0.32 Eb4/8@0.33;3:2/8 F4/8@0.38 C4/8@0.29 Ab3/8@0.42;3:2/8 C4/8@0.27 Eb4/8@0.28 F4/8@0.3;3:2/8 Eb4/8@0.34 C4/8@0.29",
+          "ped": "Db3/1@0.325",
+          "bar": "tempo=65 Dbmaj9"
+        },
+        {
+          "mel": "Gb5/4@0.632;3:2/4 F5/4@0.558 E5/4@0.357 F5/2@0.539;1)",
+          "duo": "r/2 Db4/4@0.185;(1 C4/4@0.209",
+          "ep": "Bb2/8@0.4;3:2/8 F3/8@0.29 Ab3/8@0.31 Db4/8@0.34;3:2/8 C4/8@0.3 Ab3/8@0.28 F3/8@0.39;3:2/8 Ab3/8@0.25 C4/8@0.28 Db4/8@0.35;3:2/8 C4/8@0.32 Ab3/8@0.29",
+          "ped": "Bb2/1@0.391",
+          "bar": "Bbm9"
+        },
+        {
+          "mel": "Bb4/2@0.703;3:2/4;(1 Db5/4@0.627 Bb4/2@0.754;3:2/4 Ab5/4@0.674",
+          "duo": "Bb3/2@0.252 Db4/2@0.201",
+          "ep": "Gb2/8@0.42;3:2/8 Db3/8@0.3 Bb3/8@0.3 F4/8@0.36;3:2/8 Db4/8@0.33 Bb3/8@0.27 Db3/8@0.44;3:2/8 Bb3/8@0.3 Db4/8@0.3 F4/8@0.34;3:2/8 Db4/8@0.31 Bb3/8@0.28",
+          "ped": "Gb2/1@0.569",
+          "bar": "Gbmaj7"
+        },
+        {
+          "mel": "Gb5/4@0.707;3:2/4 F5/4@0.632 Eb5/4@0.548 C5/2@0.714",
+          "duo": "Eb4/2@0.222 Gb4/2@0.681",
+          "ep": "Eb3/8@0.4;3:2/8 Bb3/8@0.29 Db4/8@0.34 Gb4/8@0.36;3:2/8 Db4/8@0.31 Bb3/8@0.25 Ab2/8@0.41;3:2/8 Gb3/8@0.29 Bb3/8@0.32 C4/8@0.34;3:2/8 Bb3/8@0.28 Gb3/8@0.27",
+          "ped": "Eb3/2@0.319 Ab2/2@0.488",
+          "bar": "Ebm7 Ab9@3"
+        },
+        {
+          "mel": "Db5/2.@0.651;1) r/4",
+          "cel": "r/2 Eb6/8@0.4;3:2/8;(1 Db6/8@0.34 C6/8@0.33 Db6/4@0.38;1)",
+          "duo": "F4/1@0.532",
+          "ep": "Db3/8@0.38;3:2/8 Ab3/8@0.27 C4/8@0.3 F4/8@0.3;3:2/8 C4/8@0.28 Ab3/8@0.26 G2+F3+Bb3/2@0.3;arp=up",
+          "ped": "Db3/2@0.325 G2/2@0.449",
+          "bar": "Dbmaj7 Gm7b5@3"
+        },
+        {
+          "mel": "Db5/4@0.675;3:2/4;(1 C5/4@0.615 B4/4@0.597 C5/2@0.64;1)",
+          "duo": "E4/2.@0.271;1) r/4",
+          "pno": "r/2 r/4;3:2/8 E3+Bb3+C4/8@0.32;staccato r/8;3:2/8 E3+Bb3+C4/8@0.37;staccato E3+Bb3+C4/8@0.31;staccato",
+          "ep": "C3+G3/2@0.34;arp=up r/2",
+          "ped": "C3/2@0.364 C3/8@0.433 r/8 C3/4@0.45;3:2/8;staccato E3/8@0.342",
+          "bar": "tempoAt=96:67 C C7@3"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "Tune again: two flutes side by side",
+      "bars": [
+        {
+          "mel": "A4/4@0.838;3:2/8;staccato C5/8@0.664 A4/4@0.888;3:2/8;staccato C5/8@0.714 D5/8@0.991;3:2/8;(1 C5/8@0.837 B4/8@0.82 C5/4@0.91;1)",
+          "duo": "F4/4@0.578;3:2/8;staccato A4/8@0.597 F4/4@0.624;3:2/8;staccato A4/8@0.64 Bb4/8@0.836;3:2/8;(1 A4/8@0.74 Ab4/8@0.726 A4/4@0.797;1)",
+          "pno": "r/8;3:2/8 F3+A3+C4/8@0.4;staccato A3+C4/8@0.32;staccato r/8;3:2/8 F3+A3+C4/8@0.42;staccato A3+C4/8@0.32;staccato r/4 r/8;3:2/8 F3+A3+C4/8@0.41;staccato A3+C4/8@0.38;staccato",
+          "ped": "F2/8@0.881 r/8 A2/8@0.583 r/8 C3/8@0.537 r/8 r/4",
+          "bar": "tempo=68 F"
+        },
+        {
+          "mel": "A4/8@0.812;3:2/8 Bb4/8@0.779 C5/8@0.812 D5/4@0.873;3:2/8;staccato F5/8@0.707 G5/8@0.81;3:2/8;(1 F5/8@0.67 E5/8@0.449 F5/4@0.707;1)",
+          "duo": "F4/8@0.578;3:2/8 G4/8@0.719 A4/8@0.711 A4/4@0.797;3:2/8;staccato D5/8@0.726 E5/8@0.494;3:2/8;(1 D5/8@0.7 Db5/8@0.688 D5/4@0.751;1)",
+          "pno": "r/8;3:2/8 F3+A3+D4/8@0.36;staccato A3+C4+D4/8@0.32;staccato r/8;3:2/8 F3+A3+D4/8@0.38;staccato A3+C4+D4/8@0.32;staccato r/4 A3+C4+D4/4@0.4;3:2/8;staccatissimo F3+A3+D4/8@0.34;staccato",
+          "ped": "D3/8@0.506 r/8 A2/8@0.583 r/8 F2/8@0.777 r/8 r/4",
+          "bar": "Dm7"
+        },
+        {
+          "mel": "Bb4/4@0.879;3:2/8;staccato D5/8@0.732 Bb4/4@0.955;3:2/8;staccato A5/8@0.793 G5/8@0.792;3:2/8 F5/8@0.725 E5/8@0.476 D5/8@0.826;3:2/8;(1 C5/8@0.787 B4/8@0.771",
+          "duo": "r/4 D4/8@0.172;staccato r/8 F4/8@0.624;staccato r/8 G4/8@0.839;staccato r/8",
+          "pno": "r/4;3:2/8 F3+Bb3+D4/8@0.42;staccato r/8;3:2/8 F3+Bb3+D4/8@0.43;staccato F3+Bb3+D4/8@0.37;staccato r/4;3:2/8 F3+B3+D4/8@0.44;staccato r/8;3:2/8 F3+B3+D4/8@0.39;staccato F3+B3+D4/8@0.35;staccato",
+          "ped": "Bb2/8@0.625 r/8 D3/8@0.445 r/8 B2/8@0.587 r/8 G2/8@0.685 r/8",
+          "bar": "Bbmaj7 G7/B@3"
+        },
+        {
+          "mel": "C5/4@0.91;1) r/2.",
+          "cel": "r/4 A6/8@0.5;3:2/8;(1 G6/8@0.42 Gb6/8@0.4 G6/4@0.42;1) r/4",
+          "duo": "E4/8@0.307;staccato r/8 r/4 A5/8@0.446;3:2/8;(1 G5/8@0.398 Gb5/8@0.39 G5/4@0.415;1)",
+          "pno": "E3+G3+C4/8@0.46;staccato r/8 r/2 A3/8@0.57;3:2/8 G3/8@0.47 Gb3/8@0.46",
+          "ped": "C3/8@0.572 r/8 r/2.",
+          "bar": "C C7@4"
+        },
+        {
+          "mel": "A5/4@0.685;3:2/8;staccato C6/8@0.577 A5/4@0.721;3:2/8;staccato C6/8@0.612 D6/8@0.796;3:2/8;(1 C6/8@0.682 B5/8@0.653 C6/4@0.717;1)",
+          "duo": "A4/4@0.882;3:2/8;staccato C5/8@0.722 A4/4@0.939;3:2/8;staccato C5/8@0.748 D5/8@0.959;3:2/8;(1 C5/8@0.829 B4/8@0.819 C5/4@0.855;1)",
+          "pno": "G3/8@0.49;3:2/8 F3+A3+C4/8@0.4 A3+C4/8@0.4 r/8;3:2/8 A3+C4+F4/8@0.44;staccato A3+C4+F4/8@0.39;staccato r/8;3:2/8 F3+A3+C4/8@0.43;staccato A3+C4+F4/8@0.39;staccato r/8;3:2/8 A3+C4+F4/8@0.45;staccato F3+A3+C4/8@0.38;staccato",
+          "ped": "F2/8@0.933 r/8 C3/8@0.52 r/8 F2/8@0.881 r/8 C3/8@0.502 r/8",
+          "bar": "F"
+        },
+        {
+          "mel": "Ab4/4@0.635;3:2/8;staccato C5/8@0.517 Ab4/4@0.66;3:2/8;staccato F5/8~@0.558 F5/2@0.558",
+          "cel": "r/2 Gb6/8@0.44;3:2/8;(1 F6/8@0.38 E6/8@0.37 F6/4@0.42;1)",
+          "ep": "Db3+Ab3+C4+F4/1@0.42;arp=up",
+          "bar": "Dbmaj7"
+        },
+        {
+          "mel": "Bb4/4@0.929;3:2/8;staccato D5/8@0.803 D5/4@0.968;3:2/8;staccato D6/8@0.83 C6/8@0.804;3:2/8 Bb5/8@0.767 A5/8@0.721 G5/8@0.7;3:2/8 F5/8@0.67 E5/8@0.462",
+          "duo": "r/4 Bb4/8@0.78;staccato r/8 E5/4@0.494 Bb4/4@0.808",
+          "pno": "r/8;3:2/8 G3+Bb3+D4/8@0.46;staccato G3+Bb3+D4/8@0.39;staccato r/8;3:2/8 G3+Bb3+D4/8@0.46;staccato Bb3+D4+G4/8@0.41;staccato r/8;3:2/8 E3+Bb3+D4/8@0.49;staccato E3+Bb3+C4/8@0.41;staccato r/8;3:2/8 E3+Bb3+C4/8@0.43;staccato E3+Bb3+C4/8@0.39;staccato",
+          "ped": "G2/8@0.827 r/8 Bb2/8@0.606 r/8 C3/8@0.606 r/8 C3/8@0.52 r/8",
+          "bar": "Gm7 C7@3"
+        },
+        {
+          "mel": "F5/4@0.688;staccato r/2.",
+          "cel": "r/2 E6/8@0.46;3:2/8;(1 D6/8@0.4 Db6/8@0.38 D6/4@0.42;1)",
+          "pno": "A3+C4+D4/8@0.44;staccato r/8 r/4 r/4;3:2/8 Gb3+C4+D4/8@0.34;staccato Gb3+C4+D4/4@0.32;3:2/8;staccatissimo Gb3+C4+D4/8@0.27;staccato",
+          "ped": "D3/8@0.506 r/8 r/4 Gb2/8@0.693 r/8 r/4",
+          "bar": "Dm7 D7/F#@3"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "name": "Out: home, a last wink, a hop",
+      "bars": [
+        {
+          "mel": "Bb4/4@0.804;3:2/8;staccato D5/8@0.637 Bb4/4@0.854;3:2/8;staccato Bb5/8@0.714 A5/8@0.667;3:2/8 G5/8@0.607 E5/8@0.396 D5/8@0.685;3:2/8 C5/8@0.664 Bb4/8@0.653",
+          "duo": "G4/4@0.719;3:2/8;staccato Bb4/8@0.557 G4/4@0.749;3:2/8;staccato G5/8@0.465 F5/8@0.467;3:2/8 E5/8@0.382 C5/8@0.588 Bb4/8@0.585;3:2/8 A4/8@0.569 G4/8@0.569",
+          "pno": "r/4;3:2/8 G3+Bb3+D4/8@0.36;staccato G3+Bb3+D4/4@0.34;3:2/8;staccatissimo G3+Bb3+D4/8@0.31;staccato r/4;3:2/8 E3+Bb3+D4/8@0.35;staccato r/4;3:2/8 E3+Bb3+C4/8@0.32;staccato",
+          "ped": "G2/8@0.709 r/8 r/4 C3/8@0.502 r/8 r/4",
+          "bar": "Gm7 C7@3"
+        },
+        {
+          "mel": "A4/4@0.761;staccato G4/8@0.736;3:2/8;(1 F4/8@0.47 E4/8@0.242 F4/4@0.507;1) r/4",
+          "duo": "F4/4@0.509;staccato r/2.",
+          "pno": "F3+A3+C4/8@0.39;staccato r/8 r/4 F3+A3+C4/4@0.31;3:2/8;staccatissimo A3+C4/8@0.26;staccato r/4",
+          "ped": "F2/8@0.751 r/8 r/4 F2/8@0.674 r/8 r/4",
+          "bar": "F"
+        },
+        {
+          "mel": "r/2 Gb5/8@0.502;3:2/8;(1 F5/8@0.437 E5/8@0.291 F5/4~@0.465",
+          "cel": "Ab5/4@0.42;3:2/8;staccato C6/8@0.36 Ab5/4@0.42;3:2/8;staccato F6/8@0.44 r/2",
+          "ep": "Db3+Ab3+C4+F4/1@0.38;arp=up",
+          "bar": "tempo=62 ramp=56:1 Dbmaj7"
+        },
+        {
+          "mel": "F5/4@0.465;1) r/4 r/4 F5/8@0.577;staccato r/8",
+          "cel": "r/2 D6/8@0.42;3:2/8;(1 C6/8@0.36 B5/8@0.35 C6/4@0.46;1)",
+          "duo": "r/2. A4/8@0.711;staccato r/8",
+          "ep": "F2+C3+A3/2@0.34;arp=up r/4 F3+A3+C4/8@0.4;staccato r/8",
+          "ped": "r/2. F2/8@0.803;staccato r/8",
+          "bar": "F"
+        }
+      ]
+    }
+  ]
+}

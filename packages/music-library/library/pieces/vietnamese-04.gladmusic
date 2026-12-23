@@ -1,0 +1,441 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Porcelain Rain",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 65, "key": "C minor", "timeSig": [2, 4]},
+  "seed": 40465,
+  "form": ["drops", "theme", "song", "variation", "together"],
+  "tracks": [
+    {"id": "cello", "name": "Main melody: low string (cello)", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.32, "vibrato": 12, "vibratoRate": 5}}, "mix": {"gainDb": 7.296, "pan": -0.06, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "flute", "name": "Bamboo flute (sao truc)", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.06, "release": 0.28, "brightness": 0.38, "breath": 0.16, "vibratoDepth": 12, "vibratoRate": 4.7}}, "mix": {"gainDb": 4.296, "pan": 0.1, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "zither", "name": "Zither (dan tranh)", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.5, "decay": 8, "release": 0.6, "body": 0.45, "detune": 1}}, "mix": {"gainDb": 4.296, "pan": 0.28, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "harp", "name": "Harp, soft broken chords", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.38, "decay": 1.3, "release": 0.4}}, "mix": {"gainDb": 0.296, "pan": -0.28, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "strings", "name": "Strings, far back", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.3, "release": 0.8, "vibrato": 7}}, "mix": {"gainDb": -1.704, "pan": 0.04, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": 0.296, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}},
+    {"id": "cups", "name": "Porcelain drops (glockenspiel)", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.18, "decay": 1.2, "release": 0.8, "noise": 0.01}}, "mix": {"gainDb": 2.296, "pan": 0.4, "reverbSend": 0.45, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.2, "preDelayMs": 26, "damping": 0.5, "wet": 0.24},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.35
+  },
+  "sections": [
+    {
+      "id": "drops",
+      "name": "First drops: the tune falls note by note",
+      "bars": [
+        {
+          "zither": "r/8 G5/4.@0.42",
+          "harp": "C3+G3+Eb4/2@0.26;arp=up",
+          "cups": "r/4 r/8 G6/8@0.3",
+          "bar": "Cm9"
+        },
+        {
+          "zither": "F5/4@0.34 r/8 C5/8@0.36",
+          "bar": "Cm9"
+        },
+        {
+          "zither": "G5/8@0.45 F5/8@0.35 r/8 Bb5/8@0.5",
+          "harp": "Ab2+Eb3+C4/2@0.28;arp=up",
+          "strings": "Eb4+C5/2~@0.24",
+          "bass": "Ab1/2@0.4;pizz",
+          "cups": "r/8 r/16 C7/16@0.24 r/4",
+          "bar": "Abmaj7"
+        },
+        {
+          "zither": "C6/16@0.5 Bb5/16@0.45 G5/16@0.39 F5/16@0.33 D5/8@0.32 r/8",
+          "strings": "Eb4+C5/8 D4+C5/4@0.24 r/8",
+          "bass": "G1/2@0.4",
+          "bar": "G7sus4"
+        }
+      ]
+    },
+    {
+      "id": "theme",
+      "name": "The theme, low: cello",
+      "bars": [
+        {
+          "cello": "G3/8@0.78;(1 F3/8@0.54 C3/4@0.69;1)",
+          "harp": "G3+C4+Eb4/2@0.21;arp=up",
+          "bass": "C2/2@0.46",
+          "bar": "Cm"
+        },
+        {
+          "cello": "G3/8@0.81;(1 F3/8@0.57 Bb3/4~@0.64",
+          "zither": "r/4 r/8 D5/8@0.25",
+          "harp": "r/8 G3/8@0.24 Bb3/8@0.23 D4/8@0.28",
+          "bass": "Bb1/2@0.44",
+          "bar": "Gm7/Bb"
+        },
+        {
+          "cello": "Bb3/8 C4/8@0.66 Bb3/8@0.6 G3/8@0.54",
+          "harp": "Ab2+Eb3+C4/2@0.24;arp=up",
+          "bass": "Ab1/2@0.46",
+          "bar": "Abmaj7"
+        },
+        {
+          "cello": "F3/4.@0.54;1) r/8",
+          "zither": "r/4 G4/16@0.25 C5/16@0.25 D5/16@0.32 F5/16@0.34",
+          "harp": "r/8 C4/8@0.21 D4/8@0.26 F4/8@0.32",
+          "bass": "G1/4.@0.44 G1/8@0.32",
+          "cups": "r/4 r/8 G6/8@0.24",
+          "bar": "G7sus4"
+        },
+        {
+          "cello": "G3/8@0.84;(1 F3/8@0.58 C3/4@0.74;1)",
+          "harp": "G3/8@0.32 C4/8@0.22 Eb4/8@0.23 G4/8@0.33",
+          "strings": "G4+C5/2@0.28;(1",
+          "bass": "Eb2/2@0.48",
+          "bar": "Cm/Eb"
+        },
+        {
+          "cello": "G3/8@0.9;(1 F3/8@0.65 Bb3/16@0.5;acciaccatura C4/4~@0.74",
+          "harp": "r/8 C4/8@0.23 Eb4/8@0.23 Ab4/8@0.34",
+          "strings": "F4+C5/2@0.3",
+          "bass": "F2/4.@0.5 C2/8@0.36",
+          "bar": "Fm9"
+        },
+        {
+          "cello": "C4/8 Eb4/8@0.78 D4/8@0.7 Bb3/8@0.62",
+          "harp": "Bb3/8@0.28 F4/8@0.3 D4/4@0.3",
+          "strings": "F4+D5/2@0.32",
+          "bass": "Bb1/4@0.5 D2/4@0.42",
+          "bar": "Bb"
+        },
+        {
+          "cello": "G3/4.@0.56;1) r/8",
+          "zither": "r/4 Bb4/16@0.2 D5/16@0.29 Eb5/16@0.32 G5/16@0.39",
+          "harp": "Eb3/8@0.32 Bb3/8@0.24 D4/8@0.28 G4/8@0.33",
+          "strings": "G4+D5/4.@0.3;1) r/8",
+          "bass": "Eb2/2@0.46",
+          "bar": "Ebmaj7"
+        },
+        {
+          "cello": "Ab3/4.@0.96;(1 G3/8@0.6",
+          "harp": "C4+Eb4/8@0.21 r/8 G4/8@0.32 Eb4/8@0.21",
+          "strings": "Eb4+C5/2@0.32;(1",
+          "bass": "Ab1/4.@0.5 Eb2/8@0.38",
+          "bar": "Abmaj7"
+        },
+        {
+          "cello": "Eb3/4@0.62 C3/8@0.66 Eb3/8@0.64",
+          "zither": "r/4 r/8 G5/8@0.27",
+          "harp": "G3/8@0.3 Eb4/8@0.21 C4/4@0.24",
+          "strings": "Eb4+C5/2@0.3",
+          "bass": "G1/2@0.46",
+          "bar": "Cm/G"
+        },
+        {
+          "cello": "F3/4.@0.67 Ab3/8@0.68",
+          "harp": "Ab3/8@0.22 D4/8@0.27 C4/8@0.24 F4/8@0.33",
+          "strings": "D4+C5/2@0.32",
+          "bass": "F2/4.@0.5 F2/8@0.38",
+          "bar": "Fm6"
+        },
+        {
+          "cello": "G3/4.@0.64;1) r/8",
+          "zither": "r/4 r/8 D6/8@0.32",
+          "harp": "G3/16@0.32 B3/16@0.28 D4/16@0.28 F4/16@0.33 G4/4@0.36",
+          "strings": "D4+B4/4.@0.3;1) r/8",
+          "bass": "G2/4@0.48 G1/4@0.44",
+          "bar": "G7"
+        },
+        {
+          "cello": "r/8 G3/16@0.72;(1 F3/16@0.48 C3/4@0.66;1)",
+          "bass": "C2/2@0.44",
+          "cups": "r/4 r/8 G6/8@0.26",
+          "bar": "Cm9"
+        },
+        {
+          "cello": "G3/8@0.9;(1 F3/8@0.67 Eb4/4~@0.86",
+          "harp": "Ab2+Eb3+C4+G4/2@0.38;arp=up",
+          "strings": "C4+G4/2@0.32;(1",
+          "bass": "Ab1/4.@0.52 Eb2/8@0.4",
+          "bar": "Abmaj7"
+        },
+        {
+          "cello": "Eb4/8 D4/8@0.76 C4/8@0.68 G3/8@0.6",
+          "harp": "Ab3/8@0.23 C4/8@0.24 G3/8@0.32 D4/8@0.28",
+          "strings": "C4+Ab4/4@0.32 C4+F4/4@0.28;1)",
+          "bass": "F2/4@0.5 G2/4@0.48",
+          "bar": "Fm9 G7sus4@2"
+        },
+        {
+          "cello": "C3/4.@0.71;1) r/8",
+          "flute": "r/4 G5/8@0.51;(1 Bb5/8@0.47",
+          "harp": "r/8 G3/8@0.28 C4/8@0.24 Eb4/8@0.24",
+          "bass": "C2/2@0.46",
+          "bar": "Cm7"
+        }
+      ]
+    },
+    {
+      "id": "song",
+      "name": "The song: the flute floats it at half speed",
+      "mix": {"cello": {"gainDb": -5}},
+      "bars": [
+        {
+          "flute": "C6/4.@0.56 Bb5/8@0.52",
+          "harp": "Ab2/8@0.36 Eb3/8@0.28 Bb3/8@0.26 C4/8@0.26",
+          "strings": "C4+G4/2@0.3;(1",
+          "bass": "Ab1/2@0.48",
+          "bar": "tempo=68 Abmaj9"
+        },
+        {
+          "cello": "r/4 F3/8@0.61;(1 Ab3/8@0.46",
+          "flute": "G5/16@0.42;acciaccatura F5/4.@0.56;1) r/8",
+          "zither": "r/8 D5/16@0.25 F5/16@0.25 Bb5/8@0.34 F5/8@0.23",
+          "harp": "Ab2/8@0.34 F3/8@0.28 D4/4@0.3",
+          "strings": "D4+F4/2@0.3",
+          "bass": "Ab1/2@0.44",
+          "bar": "Bb/Ab"
+        },
+        {
+          "cello": "G3/2@0.44;1)",
+          "flute": "C6/4.@0.76;(1 Bb5/8@0.58",
+          "harp": "G2/8@0.36 Eb3/8@0.28 Bb3/8@0.26 Eb4/8@0.24",
+          "strings": "Eb4+G4/2@0.32",
+          "bass": "G1/2@0.48",
+          "bar": "Eb/G"
+        },
+        {
+          "cello": "r/8 C3/8@0.64;(1 Eb3/8@0.55 G3/8@0.52",
+          "flute": "Eb6/2~@0.72",
+          "zither": "G5/16@0.32 Eb5/16@0.25 G5/16@0.27 Bb5/16@0.34 C6/8@0.37 r/8",
+          "harp": "C3/8@0.35 G3/8@0.28 Bb3/8@0.25 Eb4/8@0.24",
+          "strings": "Eb4+Bb4/2@0.26",
+          "bass": "C2/4.@0.48 G1/8@0.36",
+          "bar": "Cm7"
+        },
+        {
+          "cello": "Ab3/2@0.54",
+          "flute": "Eb6/8 F6/8@0.76 Eb6/8@0.7 C6/8@0.64",
+          "harp": "F2/8@0.38 C3/8@0.3 Ab3/8@0.21 Eb4/8@0.26",
+          "strings": "F4+C5/2@0.34",
+          "bass": "F2/4.@0.5 C2/8@0.38",
+          "bar": "Fm9"
+        },
+        {
+          "cello": "F3/2@0.5;1)",
+          "flute": "Bb5/4.@0.62;1) r/8",
+          "zither": "r/8 Eb5/16@0.27 F5/16@0.27 Ab5/16@0.34 Bb5/16@0.37 Eb6/8@0.46",
+          "harp": "Bb2/8@0.36 F3/8@0.29 Ab3/8@0.21 Eb4/8@0.25",
+          "strings": "Eb4+Ab4/2@0.32;1)",
+          "bass": "Bb1/2@0.48",
+          "cups": "r/4 r/8 r/16 F6/16@0.26",
+          "bar": "Bb7sus4"
+        },
+        {
+          "cello": "C3/2@0.75;(1",
+          "flute": "Ab5/8@0.76;(1 Bb5/8@0.68 Eb6/4@0.8",
+          "zither": "r/4 C5/16@0.28 Eb5/16@0.34 Ab5/16@0.39 C6/16@0.45",
+          "harp": "C3/8@0.4 Ab3/8@0.23 Eb4/8@0.26 Ab4/8@0.38",
+          "strings": "Eb4+C5/2@0.36;(1",
+          "bass": "C2/4.@0.54 Eb2/8@0.42",
+          "bar": "Ab/C"
+        },
+        {
+          "cello": "Db3/8@0.67 Ab3/8@0.6 F4/4@0.72",
+          "flute": "Bb5/8@0.72 C6/8@0.8 F6/4~@0.95",
+          "zither": "r/4 F5/16@0.39 Ab5/16@0.45 C6/16@0.5 F6/16@0.62",
+          "harp": "Db3+Ab3+F4/2@0.44;arp=up",
+          "strings": "F4+C5/2@0.42",
+          "bass": "Db2/4.@0.58 Ab1/8@0.44",
+          "cups": "r/4 F6/4@0.3",
+          "bar": "Dbmaj7"
+        },
+        {
+          "cello": "Eb4/4@0.64 C4/4@0.56",
+          "flute": "F6/8 Eb6/8@0.84 C6/8@0.74 Ab5/8@0.66",
+          "harp": "F2/8@0.4 C3/8@0.31 Ab3/8@0.23 Eb4/8@0.26",
+          "strings": "F4+C5/2@0.38",
+          "bass": "F2/4.@0.54 F2/8@0.42",
+          "bar": "Fm9"
+        },
+        {
+          "cello": "C4/4@0.54 B3/4@0.5;1)",
+          "flute": "C6/4@0.72 B5/8.@0.64;1) r/16",
+          "zither": "r/4 r/8 D5/8@0.29",
+          "harp": "G2/8@0.38 D3/8@0.3 F3/8@0.3 D4/8@0.31",
+          "strings": "F4+D5/2@0.34",
+          "bass": "G1/2@0.5",
+          "bar": "G7sus4 G7@2"
+        },
+        {
+          "cello": "r/4 G3/8@0.9;(1 F3/8@0.65",
+          "flute": "G5/2~@0.56",
+          "harp": "C3/8@0.34 G3/8@0.27 Eb4/4@0.23",
+          "strings": "Eb4+D5/4.@0.28;1) r/8",
+          "bass": "C2/2@0.46",
+          "bar": "Cm9"
+        },
+        {
+          "cello": "C3/4.@0.79;1) r/8",
+          "flute": "G5/4 r/4",
+          "zither": "r/4 r/8 C5/32@0.23 Eb5/32@0.32 F5/32@0.34 G5/32@0.42",
+          "cups": "r/8 G6/8@0.26 r/4",
+          "bar": "tempoAt=48:62 Cm9"
+        }
+      ]
+    },
+    {
+      "id": "variation",
+      "name": "The variation: the zither breaks it into small notes",
+      "mix": {"cello": {"gainDb": -5}, "zither": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "zither": "G5/16@0.59 Bb5/16@0.45 G5/16@0.47 F5/16@0.42 C5/8@0.46 r/8",
+          "harp": "r/4 r/8 G3+Eb4/8@0.2",
+          "bass": "C2/2@0.4",
+          "bar": "tempo=65 Cm"
+        },
+        {
+          "zither": "G5/16@0.59 Bb5/16@0.47 G5/16@0.47 F5/16@0.44 Bb5/8.@0.65 C6/16@0.47",
+          "harp": "r/8 G3+Eb4/4.@0.2",
+          "bass": "Bb1/2@0.38",
+          "bar": "Cm7/Bb"
+        },
+        {
+          "zither": "Bb5/16@0.59 C6/16@0.59 Eb6/16@0.76 C6/16@0.53 Bb5/16@0.56 G5/16@0.45 F5/16@0.37 G5/16@0.42",
+          "harp": "C4+Eb4/2@0.21;arp=up",
+          "bass": "Ab1/2@0.4",
+          "bar": "Abmaj7"
+        },
+        {
+          "zither": "F5/8.@0.47 Eb5/16@0.34 D5/8@0.39 r/8",
+          "harp": "r/8 Bb3/8@0.23 D4/8@0.25 F4/8@0.31",
+          "bass": "G1/2@0.38",
+          "cups": "r/4 r/8 D6/8@0.24",
+          "bar": "Gm7"
+        },
+        {
+          "cello": "Eb2/2@0.52;(1",
+          "zither": "r/16 G5/16@0.53 Bb5/16@0.47 G5/16@0.47 F5/16@0.42 Eb5/16@0.37 C5/8@0.44",
+          "harp": "G3+C4/4@0.23 r/4",
+          "bar": "Cm/Eb"
+        },
+        {
+          "cello": "F2/2@0.4",
+          "zither": "G5/16@0.59 Bb5/16@0.5 G5/16@0.5 F5/16@0.47 C6/32@0.32 C6/32@0.34 C6/32@0.38 C6/32@0.42 C6/32@0.47 C6/32@0.53 C6/32@0.59 C6/32@0.65",
+          "harp": "r/8 Ab3+Eb4/4.@0.21",
+          "bar": "Fm9"
+        },
+        {
+          "cello": "Bb2/2@0.44",
+          "zither": "C6/16@0.65 D6/16@0.59 Eb6/8@0.9 D6/16@0.62 C6/16@0.53 Bb5/16@0.5 F5/16@0.37",
+          "harp": "F3+D4/2@0.28;arp=up",
+          "cups": "r/4 r/8 F6/8@0.26",
+          "bar": "Bb"
+        },
+        {
+          "cello": "Eb3/4.@0.46;1) r/8",
+          "zither": "G5/8.@0.53 F5/16@0.34 G5/8@0.42 r/8",
+          "harp": "r/8 G3/8@0.27 Bb3/8@0.24 D4/8@0.28",
+          "bar": "Ebmaj7"
+        },
+        {
+          "zither": "Ab5/8.@0.56 G5/16@0.42 Eb5/16@0.39 C5/16@0.32 Eb5/8@0.42",
+          "harp": "C4+Eb4/4@0.21 r/4",
+          "bass": "Ab1/2@0.4",
+          "bar": "Abmaj7"
+        },
+        {
+          "zither": "F5/8@0.42 Ab5/8@0.5 G5/4@0.42",
+          "harp": "r/4 G3+B3+F4/4@0.27;arp=up",
+          "bass": "G1/4@0.4 r/4",
+          "bar": "tempoAt=48:60,72:54 G7"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "name": "Together: the theme under its own song",
+      "bars": [
+        {
+          "cello": "G3/8@0.84;(1 F3/8@0.58 C3/4@0.74;1)",
+          "flute": "G5/4.@0.61;(1 F5/8@0.47",
+          "harp": "C3/8@0.34 G3/8@0.27 C4/8@0.23 Eb4/8@0.24",
+          "bass": "C2/2@0.46",
+          "bar": "tempo=65 Cm"
+        },
+        {
+          "cello": "G3/8@0.9;(1 F3/8@0.64 Bb3/4~@0.7",
+          "flute": "C5/2@0.48;1)",
+          "zither": "r/4 G5/8@0.27 Eb5/8@0.23",
+          "harp": "Bb2/8@0.34 G3/8@0.28 Eb4/4@0.24",
+          "strings": "Eb4+G4/2@0.28;(1",
+          "bass": "Bb1/2@0.46",
+          "bar": "Cm7/Bb"
+        },
+        {
+          "cello": "Bb3/8 C4/8@0.72 Bb3/8@0.66 G3/8@0.6",
+          "flute": "G5/4.@0.67;(1 F5/8@0.52",
+          "harp": "Ab2/8@0.36 Eb3/8@0.29 C4/8@0.24 Eb4/8@0.24",
+          "strings": "Eb4+C5/2@0.32",
+          "bass": "Ab1/4.@0.5 Eb2/8@0.38",
+          "bar": "Abmaj7"
+        },
+        {
+          "cello": "F3/4.@0.6;1) r/8",
+          "flute": "Bb5/2~@0.64",
+          "zither": "r/4 r/16 D5/16@0.29 F5/16@0.3 G5/16@0.37",
+          "harp": "G2/8@0.35 D3/8@0.28 Bb3/8@0.26 F4/8@0.33",
+          "strings": "D4+F4/2@0.32",
+          "bass": "G1/2@0.48",
+          "bar": "Gm7"
+        },
+        {
+          "cello": "G3/8@0.93;(1 F3/8@0.67 C3/4@0.82;1)",
+          "flute": "Bb5/8 C6/8@0.68 Bb5/8@0.62 G5/8@0.58",
+          "harp": "Eb3/8@0.37 G3/8@0.29 C4/8@0.25 G4/8@0.35",
+          "strings": "Eb4+G4/2@0.34",
+          "bass": "Eb2/4.@0.52 G1/8@0.4",
+          "bar": "Cm7/Eb"
+        },
+        {
+          "cello": "G3/8@0.96;(1 F3/8@0.78 F4/4~@0.92",
+          "flute": "F5/2~@0.66",
+          "zither": "r/4 F5/16@0.37 Ab5/16@0.42 C6/16@0.45 Eb6/16@0.56",
+          "harp": "Db3+C4+F4/2@0.44;arp=up",
+          "strings": "F4+C5/2@0.4",
+          "bass": "Db2/4.@0.58 Ab1/8@0.44",
+          "bar": "Dbmaj7"
+        },
+        {
+          "cello": "F4/8 Eb4/8@0.8 C4/8@0.7 G3/8@0.6",
+          "flute": "F5/8 Eb5/8@0.56 D5/4@0.5",
+          "harp": "F2/8@0.36 Ab3/8@0.21 G3/8@0.3 D4/8@0.28",
+          "strings": "F4+C5/2@0.32;1)",
+          "bass": "F2/4@0.5 G2/4@0.46",
+          "bar": "ramp=54:4 Fm9 G7sus4@2"
+        },
+        {
+          "cello": "C3/2@0.69;1)",
+          "flute": "C5/4.@0.42;1) r/8",
+          "harp": "r/8 G3/8@0.27 C4/8@0.22 Eb4/8@0.22",
+          "bass": "C2/2@0.42",
+          "bar": "Cm"
+        },
+        {
+          "cello": "C2/2~@0.36",
+          "zither": "G5/8@0.42 r/8 F5/8@0.32 r/8",
+          "cups": "r/4 r/8 G6/8@0.24",
+          "bar": "Cm9"
+        },
+        {
+          "cello": "C2/2",
+          "zither": "C5/2@0.34",
+          "harp": "C3+G3+Eb4+D5/2@0.28;arp=up",
+          "cups": "r/4 G6/4@0.18",
+          "bar": "Cm9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Moss After Rain",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 68, "key": "E minor", "timeSig": [4, 4]},
+  "seed": 151223,
+  "form": ["moss", "light", "after"],
+  "tracks": [
+    {"id": "cello", "name": "Main melody: cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.55, "vibrato": 12, "vibratoDelay": 0.35}}, "mix": {"gainDb": 4.536, "pan": -0.08, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "tenor"},
+    {"id": "viola", "name": "Second bowed voice: viola", "kind": "notes", "instrument": {"preset": "viola", "params": {"brightness": 0.34, "release": 0.6, "vibrato": 10, "vibratoDelay": 0.3}}, "mix": {"gainDb": 5.536, "pan": 0.26, "reverbSend": 0.44, "mute": false, "solo": false}, "clef": "alto"},
+    {"id": "pad", "name": "Dark pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 6, "harmonics": 4, "rolloff": 1.7, "attack": 0.8, "release": 1.5}}, "mix": {"gainDb": -19.964, "pan": 0.12, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "low", "name": "Dark pad: low strings", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 5, "detune": 7, "cutoff": 750, "attack": 0.7, "release": 1.4}}, "mix": {"gainDb": -0.464, "pan": 0, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "vibes", "name": "Low droplets: vibraphone", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.38, "decay": 1.5, "release": 0.9, "noise": 0.01}}, "mix": {"gainDb": 0.536, "pan": -0.34, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "drops", "name": "High droplets: celesta", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.46, "decay": 2, "release": 1, "noise": 0.012}}, "mix": {"gainDb": 1.536, "pan": 0.38, "reverbSend": 0.5, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bell", "name": "Far bell", "kind": "notes", "instrument": {"preset": "bell", "params": {"decay": 1.1, "release": 1.8}}, "mix": {"gainDb": -3.964, "pan": 0.18, "reverbSend": 0.6, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.7, "preDelayMs": 26, "damping": 0.5, "wet": 0.42},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "moss",
+      "name": "Moss: the cello alone, the drops in its breaths",
+      "bars": [
+        {
+          "cello": "F#4/4.@0.5;(1 G4/8@0.38 B3/4@0.58 D4/4@0.52",
+          "pad": "B2+E3+G3/1~E3+G3@0.42",
+          "low": "E2+B2/1@0.42",
+          "bell": "E5/1@0.4",
+          "bar": "Em9"
+        },
+        {
+          "cello": "E4/2.@0.54;1) r/4",
+          "pad": "E3+G3+B3/1@0.42",
+          "low": "C2+G2/1@0.42",
+          "drops": "r/4 E6/8@0.42 G5/4.@0.36 B5/4@0.28",
+          "bar": "Cmaj7"
+        },
+        {
+          "cello": "E4/4.@0.5;(1 F#4/8@0.39 A3/4@0.56 C4/4@0.55",
+          "pad": "D3+A3+C4/1~D3@0.4",
+          "low": "F#2+D3/1~D3@0.42",
+          "vibes": "r/2 r/8 F#5/4.@0.34",
+          "bar": "D7/F#"
+        },
+        {
+          "cello": "D4/2@0.57;1) r/4 G4/4@0.55;(1",
+          "pad": "D3+G3+B3/1~D3+B3@0.42",
+          "low": "G2+D3/2.@0.44 A2/4@0.36",
+          "drops": "r/4. D6/8@0.42 F#5/4.@0.36 A5/8@0.28",
+          "bar": "G"
+        },
+        {
+          "cello": "A4/4.@0.62 B4/8@0.62 D4/4@0.61 F#4/4@0.48",
+          "pad": "D3+F#3+B3/1~B3@0.46",
+          "low": "B1+G2/1~G2@0.46",
+          "vibes": "r/8 D5/4.@0.4 B5/8@0.42 D5/4.@0.34",
+          "bell": "D5/1@0.36",
+          "bar": "Gmaj7/B"
+        },
+        {
+          "cello": "G4/2@0.58 F#4/4@0.49 E4/4@0.55;1)",
+          "pad": "E3+G3+B3/1~E3+G3@0.46",
+          "low": "C2+G2/1@0.46",
+          "vibes": "r/4 G5/8@0.42 r/8 r/8 E5/8@0.38 B4/4@0.36",
+          "bar": "Cmaj7"
+        },
+        {
+          "cello": "D4/4.@0.54;(1 C4/8@0.44 B3/4@0.52 A3/4@0.48",
+          "pad": "C3+E3+G3/1@0.42",
+          "low": "A1+E2/1@0.44",
+          "vibes": "r/8 C5/8@0.36 r/4 E5/4@0.34 r/8 G4/8@0.3",
+          "bar": "Am9"
+        },
+        {
+          "cello": "B3/2.@0.51;1) r/4",
+          "pad": "D3+F#3+A3/1@0.38",
+          "low": "B1+F#2/1@0.42",
+          "drops": "r/8 F#6/8@0.42 D6/4@0.4 A5/4.@0.34 F#5/8@0.28",
+          "bar": "Bm7"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "name": "Light: the bass climbs, running water",
+      "bars": [
+        {
+          "cello": "r/8 G3/8@0.63;(1 B3/8@0.48 E4/8@0.49 D4/2@0.59;1)",
+          "low": "C2+G2/1@0.46",
+          "vibes": "C4/8@0.42 G4/8@0.32 B4/8@0.34 E5/8@0.42 D5/8@0.34 B4/8@0.3 G4/8@0.38 E4/8@0.28",
+          "bell": "E5/1@0.36",
+          "bar": "Cmaj9"
+        },
+        {
+          "cello": "r/8 A3/8@0.62;(1 C#4/8@0.5 F#4/8@0.45 E4/2@0.6;1)",
+          "low": "C#2+A2/1@0.48",
+          "vibes": "C#4/8@0.44 A4/8@0.34 B4/8@0.36 E5/8@0.44 C#5/8@0.36 B4/8@0.32 A4/4@0.38",
+          "bar": "A/C#"
+        },
+        {
+          "cello": "r/8 B3/8@0.69;(1 D4/8@0.54 G4/8@0.49 F#4/2@0.52;1)",
+          "viola": "r/2 D5/2@0.2;(1",
+          "low": "D2+B2/1~B2@0.5",
+          "vibes": "D4/8@0.46 B4/8@0.36 D5/8@0.38 G5/8@0.46 F#5/8@0.4 D5/8@0.34 B4/8@0.4 r/8",
+          "bar": "Gmaj7/D"
+        },
+        {
+          "cello": "r/8 D#4/8@0.74;(1 F#4/8@0.47 B4/8@0.66 A4/4.@0.82 F#4/8@0.52",
+          "viola": "D#5/2.@0.15 F#5/4@0.27",
+          "low": "D#2+B2/1~B2@0.54",
+          "vibes": "D#4/8@0.5 A4/8@0.4 D#5/8@0.42 F#5/8@0.5 B5/8@0.5 A5/8@0.42 F#5/8@0.42 D#5/8@0.36",
+          "bar": "B7/D#"
+        },
+        {
+          "cello": "G4/8@0.6 B4/8@0.74 D5/2@0.84 B4/4@0.68;1)",
+          "viola": "G5/1@0.24",
+          "pad": "E3+G3+B3/1~E3+G3@0.52",
+          "low": "E2+B2/1~E2@0.56",
+          "vibes": "E4/8@0.5 B4/8@0.4 E5/8@0.42 B5/8@0.5 G5/8@0.42 E5/8@0.36 B4/4@0.34",
+          "drops": "r/4 G6/8@0.5 E6/4@0.44 D6/8@0.42 B5/4@0.38",
+          "bar": "Em7"
+        },
+        {
+          "cello": "A4/4.@0.76;(1 G4/8@0.46 E4/2@0.56;1)",
+          "viola": "E5/2@0.2 C#5/2@0.23",
+          "pad": "E3+G3+C#4/1~E3+G3@0.48",
+          "low": "E2+A2/1~@0.52",
+          "vibes": "E4/8@0.42 A4/4@0.32 C#5/4@0.36 E5/4.@0.32",
+          "bar": "A7/E"
+        },
+        {
+          "cello": "G4/4.@0.56;(1 E4/8@0.48 C4/2@0.48;1)",
+          "viola": "C5/2.@0.23;1) r/4",
+          "pad": "E3+G3+C4/1@0.42",
+          "low": "E2+A2/1@0.46",
+          "vibes": "r/4. C5/4.@0.3 A4/4@0.26",
+          "bar": "Am7/E"
+        },
+        {
+          "cello": "B3/4.@0.49;(1 E4/8@0.46 F#4/2@0.43",
+          "pad": "F#3+A3+E4/2@0.4 F#3+A3+D#4/2@0.38",
+          "low": "B1+F#2/1@0.42",
+          "bar": "B7sus4 B7@3"
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "name": "After: the tune over C, the viola answers",
+      "bars": [
+        {
+          "cello": "F#4/4.@0.51 G4/8@0.45 B3/4@0.66 D4/4@0.57",
+          "pad": "E3+G3+B3/1~E3+G3@0.44",
+          "low": "C2+G2/1@0.48",
+          "drops": "r/2 r/8 G6/8@0.42 B5/4@0.38",
+          "bell": "E5/1@0.42",
+          "bar": "Cmaj7#11"
+        },
+        {
+          "cello": "E4/2.@0.59;1) r/4",
+          "viola": "B4/4.@0.46;(1 C5/8@0.36 E4/4@0.39 G4/4@0.2",
+          "pad": "E3+G3+C4/1~C4@0.42",
+          "low": "A1+E2/1@0.46",
+          "vibes": "r/8 E5/8@0.34 r/4 r/2",
+          "bar": "Am9"
+        },
+        {
+          "cello": "E4/4.@0.57;(1 F#4/8@0.44 A3/4@0.59 C4/4@0.6",
+          "viola": "A4/2.@0.26;1) r/4",
+          "pad": "D3+A3+C4/1~D3@0.44",
+          "low": "F#2+D3/1~D3@0.46",
+          "vibes": "r/8 D5/4.@0.36 r/8 F#5/4.@0.34",
+          "bar": "D7/F#"
+        },
+        {
+          "cello": "D4/2@0.61;1) r/4 G4/4@0.63;(1",
+          "viola": "A4/4.@0.3;(1 B4/8@0.4 D4/4@0.44 E4/4@0.34",
+          "pad": "D3+G3+B3/1~@0.46",
+          "low": "G2+D3/2.@0.48 A2/4@0.4",
+          "drops": "r/4. D6/8@0.44 F#5/4.@0.38 r/8",
+          "bar": "Gmaj7"
+        },
+        {
+          "cello": "A4/4.@0.73 B4/8@0.72 D5/4@0.83 B4/4@0.73",
+          "viola": "G4/2@0.2 B4/4@0.4 G4/4@0.2",
+          "pad": "D3+G3+B3/1~G3+B3@0.5",
+          "low": "B1+G2/1~G2@0.52",
+          "vibes": "r/8 G5/8@0.4 r/4 r/8 D5/8@0.4 B5/4@0.42",
+          "drops": "r/4 B5/8@0.42 D6/4@0.46 F#6/4.@0.44",
+          "bar": "G/B"
+        },
+        {
+          "cello": "G4/2@0.63 F#4/4@0.5 E4/4@0.57;1)",
+          "viola": "B4/2@0.43 A4/4@0.25 G4/4@0.18",
+          "pad": "E3+G3+B3/1~E3+G3@0.46",
+          "low": "C2+G2/1@0.5",
+          "vibes": "r/8 G5/8@0.42 r/4 r/8 E5/8@0.38 B4/4@0.36",
+          "drops": "G6/2@0.36 r/2",
+          "bar": "Cmaj7"
+        },
+        {
+          "cello": "D4/4.@0.54;(1 C4/8@0.46 B3/4@0.51 A3/4@0.48",
+          "viola": "E4/2@0.28 D4/4@0.34 C4/4@0.25",
+          "pad": "C3+E3+G3/1~E3@0.42",
+          "low": "A1+E2/1@0.46",
+          "vibes": "r/8 C5/4.@0.36 E5/4@0.34 r/8 G4/8@0.28",
+          "bar": "Am9"
+        },
+        {
+          "cello": "F#3/2.@0.41;1) r/4",
+          "viola": "B3/2.@0.19;1) r/4",
+          "pad": "B2+E3+A3/1@0.38",
+          "low": "B1+F#2/1@0.42",
+          "drops": "r/8 E6/8@0.42 B5/4@0.4 A5/4.@0.34 F#5/8@0.3",
+          "bar": "B7sus4"
+        }
+      ]
+    }
+  ]
+}

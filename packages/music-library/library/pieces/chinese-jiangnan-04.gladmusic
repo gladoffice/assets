@@ -1,0 +1,289 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Mist Below Eaves",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 64, "key": "Eb minor", "timeSig": [2, 4]},
+  "seed": 40412,
+  "form": ["intro", "a", "link", "b", "a2", "coda"],
+  "tracks": [
+    {"id": "fl", "name": "Main melody (Low bamboo flute)", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.07, "release": 0.28, "brightness": 0.32, "breath": 0.26, "chiff": 0.08, "vibratoDepth": 14, "vibratoRate": 4.2}}, "mix": {"gainDb": 3.621, "pan": 0.04, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "zh", "name": "Guzheng", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.55, "decay": 8, "release": 0.8}}, "mix": {"gainDb": 0.621, "pan": -0.24, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "eh", "name": "Erhu", "kind": "notes", "instrument": {"preset": "erhu", "params": {"attack": 0.1, "release": 0.26, "brightness": 0.4, "glide": 0.09, "noise": 0.04, "vibratoDepth": 20}}, "mix": {"gainDb": 2.621, "pan": 0.3, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "sh", "name": "Sheng (soft accordion reeds)", "kind": "notes", "instrument": {"preset": "accordion", "params": {"attack": 0.2, "release": 0.7, "detune": 1.5, "brightness": 0.22, "tone": 900, "swell": 0.9}}, "mix": {"gainDb": -0.379, "pan": 0.14, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "vc", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.22, "release": 0.35}}, "mix": {"gainDb": 0.621, "pan": -0.08, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bl", "name": "Eave bell (soft glockenspiel)", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.18, "decay": 1.6, "release": 0.8}}, "mix": {"gainDb": -0.379, "pan": 0.42, "reverbSend": 0.45, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.1, "preDelayMs": 24, "damping": 0.55, "wet": 0.23},
+    "driveDb": 0.5,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Zither alone: one inner note darkens",
+      "bars": [
+        {
+          "zh": "r/8;pedal=down Bb3/8@0.36 Eb4/8@0.43 F4/8@0.46 v2: Eb2/2@0.56",
+          "bl": "r/4. Bb5/8@0.34",
+          "bar": "Ebm9"
+        },
+        {
+          "zh": "C4/4@0.5;pedal=change Bb4/8@0.46 Ab4/8@0.47 v2: Eb3/2@0.46",
+          "bar": "Ab/Eb"
+        },
+        {
+          "zh": "Cb4+Eb4/4.@0.48;pedal=change;arp=up Gb4/8@0.34 v2: r/8 Ab2/4.@0.4",
+          "bl": "r/4 Eb6/4@0.3",
+          "bar": "Abm/Eb"
+        },
+        {
+          "fl": "r/4. Ab4/8@0.44;(1",
+          "zh": "Bb3/8@0.44;pedal=change F4/4.@0.38 v2: Eb2/2@0.46",
+          "bar": "Ebm9"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "The tune: it hangs, then drops",
+      "bars": [
+        {
+          "fl": "Bb4/4.@0.6 Db5/8@0.56",
+          "zh": "r/8;pedal=change Bb3/8@0.34 F4/4@0.36 v2: Eb2/2@0.5",
+          "bar": "Ebm9"
+        },
+        {
+          "fl": "Bb4/8@0.57 Ab4/8@0.52 Eb4/4~@0.62",
+          "zh": "r/4.;pedal=change Bb3/8@0.34 v2: Cb3/2@0.48",
+          "bar": "Cbmaj7"
+        },
+        {
+          "fl": "Eb4/8@0.62;1) r/8 Gb4/8@0.5;(1 Ab4/8@0.56",
+          "zh": "r/8;pedal=change Eb3/8@0.41 Cb4/4@0.38 v2: Ab2/2@0.48",
+          "bar": "Abm9"
+        },
+        {
+          "fl": "Bb4/4@0.62;1) r/8 Ab4/8@0.52;(1",
+          "zh": "r/8;pedal=change Bb5/8@0.42 Ab5/8@0.45 Eb5/8@0.5 v2: Bb2/2@0.46",
+          "bar": "Bbm7"
+        },
+        {
+          "fl": "Bb4/4.@0.64 Db5/8@0.66",
+          "zh": "r/8;pedal=change Db4/16@0.38 F4/16@0.37 Bb4/4@0.4 v2: Gb2/2@0.65",
+          "vc": "Gb2/2@0.5;(1",
+          "bar": "Gbmaj7"
+        },
+        {
+          "fl": "Db5/16@0.56;acciaccatura Eb5/4.@0.76 Db5/8@0.66;1)",
+          "zh": "r/4;pedal=change Db4/8@0.43 Ab4/8@0.4 v2: F2/2@0.57",
+          "vc": "F2/2@0.54",
+          "bar": "Dbadd9/F"
+        },
+        {
+          "fl": "Bb4/8@0.66;(1 Ab4/8@0.6 F4/8@0.56 Gb4/8@0.54",
+          "zh": "r/8;pedal=change Gb3/8@0.34 r/8;pedal=change Eb4/8@0.37 v2: Ab2/4@0.48 Bb2/4@0.48",
+          "vc": "Ab2/4@0.56 Bb2/4@0.54",
+          "bar": "Abm7 Bb7sus4@2"
+        },
+        {
+          "fl": "Eb4/4.@0.58;1) r/8",
+          "zh": "r/8;pedal=change Eb4/16@0.39 Gb4/16@0.38 Ab4/16@0.47 Bb4/16@0.46 Db5/8@0.54 v2: Eb2/2@0.5",
+          "vc": "Eb2/4.@0.5;1) r/8",
+          "bar": "Ebm9"
+        }
+      ]
+    },
+    {
+      "id": "link",
+      "name": "Zither answers a fourth higher, erhu a step lower",
+      "bars": [
+        {
+          "zh": "Eb5+Eb4/4.@0.72;pedal=change;chordVel=0.52 Gb5+Gb4/8@0.71;chordVel=0.44 v2: Ab2/4@0.5 Cb4/4@0.34",
+          "bar": "Abm9"
+        },
+        {
+          "zh": "Eb5+Eb4/8@0.66;pedal=change;chordVel=0.48 Db5+Db4/8@0.6;chordVel=0.44 Ab4+Ab3/4@0.67;chordVel=0.42 v2: Db3/2@0.44",
+          "eh": "r/4. Ab4/8@0.4;(1",
+          "bar": "Dbadd9"
+        },
+        {
+          "zh": "r/8;pedal=change Db4/8@0.38 F4/8@0.36 Bb3/8@0.3 v2: Gb2/2@0.62",
+          "eh": "Db5/4.@0.71 F5/8@0.63",
+          "sh": "Bb3+F4/2@0.36",
+          "vc": "r/4 Gb2/4@0.44;(1",
+          "bar": "Gbmaj7"
+        },
+        {
+          "fl": "r/4. Db5/8@0.52;(1",
+          "zh": "r/8;pedal=change Gb3/8@0.34 r/8 Eb4/8@0.39 v2: Cb3/2@0.48",
+          "eh": "Db5/8@0.71 Cb5/8@0.48 Gb4/4@0.52;1)",
+          "sh": "Gb3+Eb4/2@0.4",
+          "vc": "Cb3/4.@0.5;1) r/8",
+          "bar": "Cbmaj7"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Light (C natural), then shade (C flat)",
+      "bars": [
+        {
+          "fl": "Eb5/4.@0.68 Db5/8@0.62",
+          "zh": "r/8;pedal=change Db3/16@0.36 Gb3/16@0.36 Bb3/16@0.38 F4/8.@0.44 v2: Gb2/2@0.68",
+          "sh": "Bb3+F4+Ab4/2@0.44",
+          "vc": "Gb2/2@0.54;(1",
+          "bl": "r/8 Bb5/4.@0.32",
+          "bar": "tempo=67 Gbmaj9"
+        },
+        {
+          "fl": "C5/4.@0.7 Ab4/8@0.58;1)",
+          "zh": "r/8;pedal=change Eb3/16@0.41 Ab3/16@0.38 C4/16@0.44 Eb4/8.@0.52 v2: Gb2/2@0.62",
+          "sh": "C4+Eb4+Ab4/2@0.5",
+          "vc": "Gb2/2@0.52",
+          "bar": "Ab/Gb"
+        },
+        {
+          "fl": "Bb4/8@0.6;(1 C5/8@0.66 Db5/8@0.72 F5/8@0.8",
+          "zh": "r/8;pedal=change Ab3/8@0.38 Eb4/4@0.45 v2: F2/4@0.6 C3/4@0.42",
+          "sh": "Eb4+Ab4/2@0.48",
+          "vc": "F2/4@0.54 C3/4@0.56",
+          "bar": "Fm7"
+        },
+        {
+          "fl": "Eb5/4@0.8;1) r/8 Db5/8@0.72;(1",
+          "zh": "r/8;pedal=change Ab3/16@0.4 Db4/16@0.47 F4/16@0.46 Ab4/16@0.56 Db5/8@0.54 v2: Db3/2@0.52",
+          "sh": "Db4+F4+Ab4/4.@0.52 r/8",
+          "vc": "Db3/4.@0.6 Db3/8@0.62",
+          "bar": "Dbadd9"
+        },
+        {
+          "fl": "Gb5/4.@0.92 Eb5/8@0.8",
+          "zh": "Cb3+Gb3+Bb3+Eb4+Gb4/4.@0.62;pedal=change;arp=up Bb4/8@0.44",
+          "sh": "Bb3+Eb4+Gb4/2@0.58",
+          "vc": "Cb3/2@0.66",
+          "bl": "r/4 Bb5/4@0.36",
+          "bar": "Cbmaj7"
+        },
+        {
+          "fl": "Cb5/4.@0.78 Db5/8@0.74;1)",
+          "zh": "r/8;pedal=change Eb3/16@0.44 Gb3/16@0.38 Cb4/16@0.42 Eb4/8.@0.5 v2: Ab2/2@0.52",
+          "sh": "Cb4+Eb4+Gb4/2@0.52",
+          "vc": "Ab2/2@0.6",
+          "bar": "Abm7"
+        },
+        {
+          "fl": "Cb5/8@0.74;(1 Bb4/8@0.66 Ab4/8@0.6 F4/8~@0.58",
+          "zh": "r/4;pedal=change Ab3/8@0.36 Cb4/8@0.4 v2: F2/2@0.57",
+          "sh": "Cb4+Eb4+Ab4/2@0.46",
+          "vc": "F2/2@0.56",
+          "bar": "Fm7b5"
+        },
+        {
+          "fl": "F4/4@0.58;1) r/8 Ab4/8@0.54;(1",
+          "zh": "r/8;pedal=change Eb4/8@0.41 D4/4@0.46;pedal=change v2: Bb2/2@0.48",
+          "sh": "Bb3+Eb4+Ab4/4@0.44 Bb3+D4+Ab4/4@0.46",
+          "vc": "Bb2/2@0.54;1)",
+          "bar": "tempoAt=48:60,72:56 Bb7sus4 Bb7@2"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "The tune in flower over a sinking bass; the last drop goes deeper",
+      "bars": [
+        {
+          "fl": "Bb4/4@0.74 Db5/16@0.66 Eb5/16@0.74 Db5/8@0.68",
+          "zh": "r/8;pedal=change Gb3/16@0.38 Bb3/16@0.4 Eb4/16@0.48 Gb4/8.@0.48 v2: Cb3/2@0.54",
+          "sh": "Bb3+Eb4+Gb4/2@0.48",
+          "vc": "Cb3/2@0.6;(1",
+          "bl": "r/8 Eb6/4.@0.34",
+          "bar": "tempo=65 Cbmaj7"
+        },
+        {
+          "fl": "Bb4/8@0.66 Ab4/8@0.6 Eb4/4~@0.72",
+          "zh": "r/8;pedal=change Gb3/8@0.36 Db4/8@0.43 r/8 v2: Bb2/2@0.5",
+          "eh": "r/4 Db5/8@0.56;(1 F5/8@0.55",
+          "sh": "r/4 Gb3+Db4/4@0.44",
+          "vc": "Bb2/2@0.58",
+          "bar": "Ebm7/Bb"
+        },
+        {
+          "fl": "Eb4/8@0.72;1) Gb4/8@0.6;(1 Ab4/16@0.62 Bb4/16@0.66 Db5/8@0.74",
+          "zh": "r/4;pedal=change Eb3/16@0.41 Ab3/16@0.38 Cb4/8@0.42 v2: Ab2/2@0.5",
+          "eh": "Eb5/2@0.62",
+          "sh": "Gb3+Cb4+Eb4/2@0.44",
+          "vc": "Ab2/2@0.58",
+          "bar": "Abm9"
+        },
+        {
+          "fl": "Bb4/4@0.72;1) r/8 Ab4/8@0.54;(1",
+          "zh": "r/8;pedal=change Bb5/16@0.43 Ab5/16@0.45 Eb5/8@0.5 Db5/8@0.4 v2: Gb2/2@0.65",
+          "eh": "Db5/4.@0.59;1) r/8",
+          "sh": "F3+Bb3+Db4/4.@0.42 r/8",
+          "vc": "Gb2/4.@0.56;1) r/8",
+          "bar": "Gbmaj7"
+        },
+        {
+          "fl": "Bb4/4.@0.66 Db5/8@0.62",
+          "zh": "C3+Ab3+Eb4/2@0.44;pedal=change;arp=up",
+          "sh": "Eb3+Ab3/2@0.42",
+          "vc": "C3/2@0.54;(1",
+          "bar": "Ab/C"
+        },
+        {
+          "fl": "Bb4/8@0.59 Ab4/8@0.54 Db4/4~@0.66;1)",
+          "zh": "r/4.;pedal=change Gb3/8@0.34 v2: Cb3/2@0.46",
+          "sh": "Eb3+Gb3+Bb3/2@0.38",
+          "vc": "Cb3/2@0.52",
+          "bar": "Cbmaj9"
+        },
+        {
+          "fl": "Db4/4@0.66 F4/8@0.54;(1 Gb4/8@0.52",
+          "zh": "r/8;pedal=change Ab3/4.@0.34 v2: Bb2/2@0.44",
+          "vc": "Bb2/4.@0.48;1) r/8",
+          "bar": "Bbm7"
+        },
+        {
+          "fl": "Eb4/4.@0.56;1) r/8",
+          "zh": "r/8;pedal=change Bb3/8@0.34 Gb4/4@0.38 v2: Eb2/2@0.48",
+          "bar": "Ebm9"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "The inner note darkens again; the tune once more, whispered",
+      "bars": [
+        {
+          "fl": "r/4. Ab4/8@0.42;(1",
+          "zh": "C4/4@0.46;pedal=change Bb5/8@0.41 Ab5/8@0.43 v2: Eb3/2@0.44",
+          "bar": "Ab/Eb"
+        },
+        {
+          "fl": "Bb4/4.@0.54 Db5/8@0.48",
+          "zh": "Cb4+Eb5/4.@0.44;pedal=change;chordVel=0.44 r/8 v2: r/8 Ab2/4.@0.38",
+          "bl": "r/4 Eb6/4@0.28",
+          "bar": "Abm/Eb"
+        },
+        {
+          "fl": "Bb4/8@0.48 Ab4/8@0.44 Eb4/4~@0.52",
+          "zh": "Bb3/8@0.38;pedal=change Gb4/4.@0.32 v2: Eb3/2@0.39",
+          "bar": "tempoAt=48:60,72:56 Ebm9"
+        },
+        {
+          "fl": "Eb4/4.@0.52;1) r/8",
+          "zh": "Eb2+Bb2+Gb3+Bb3+F4/2@0.38;pedal=change;arp=up",
+          "bl": "r/4 Bb5/4@0.26",
+          "bar": "tempo=46 Ebm9"
+        }
+      ]
+    }
+  ]
+}

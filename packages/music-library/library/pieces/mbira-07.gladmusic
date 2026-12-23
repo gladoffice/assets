@@ -1,0 +1,245 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Window Seat Thread",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 104, "key": "D major", "timeSig": [12, 8]},
+  "seed": 1222077,
+  "form": ["thread", "window", "dusk", "home"],
+  "tracks": [
+    {"id": "box", "name": "Main melody: rounded music box", "kind": "notes", "instrument": {"preset": "musicBox", "params": {"brightness": 0.6, "decay": 1.9, "release": 0.6, "noise": 0.02}}, "mix": {"gainDb": 1.591, "pan": 0.03, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "marimba", "name": "Marimba weave", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.4, "decay": 1.8, "release": 0.4, "noise": 0.03}}, "mix": {"gainDb": -4.409, "pan": -0.32, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "guitar", "name": "Nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.42, "decay": 1.3, "release": 0.35}}, "mix": {"gainDb": -3.909, "pan": 0.34, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "flute", "name": "Flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.07, "release": 0.22, "brightness": 0.3, "breath": 0.07, "vibratoDepth": 7, "vibratoRate": 4.8}}, "mix": {"gainDb": -4.409, "pan": 0.12, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4}}, "mix": {"gainDb": -4.409, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "shaker", "name": "Gourd shaker", "kind": "notes", "instrument": {"preset": "shaker", "params": {"decay": 0.7, "brightness": 0.3, "level": 0.7}}, "mix": {"gainDb": 0.591, "pan": -0.18, "reverbSend": 0.1, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.7, "preDelayMs": 18, "damping": 0.55, "wet": 0.24},
+    "driveDb": 4,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "thread",
+      "name": "The thread: a climb, a sigh, an answer",
+      "bars": [
+        {
+          "box": "F#4/4@0.52 A4/4@0.58 D5/4@0.65 C#5/2.@0.59",
+          "marimba": "r/4 A3/4@0.39 D4/8@0.34 A3/4@0.42 C#4/4@0.38 A3/4@0.37 E4/8@0.35 v2: D3/2.@0.52 C#3/2.@0.53",
+          "shaker": "C4/8@0.45 C4/8@0.21 r/8 C4/8@0.3 r/4 C4/8@0.4 C4/8@0.18 r/8 C4/8@0.27 r/8 C4/8@0.21",
+          "bar": "D F#m7/C#@4"
+        },
+        {
+          "box": "r/8 B4/8@0.52 A4/8@0.47 F#4/4.@0.52 E4/2@0.44 r/4",
+          "marimba": "r/2 F#3/8@0.36 A3/4@0.39 E3/4@0.36 A3/8@0.38 C#4/8@0.38 E4/8@0.43 v2: B2/2.@0.57 A2/2.@0.57",
+          "shaker": "C4/8@0.43 C4/8@0.2 r/8 C4/8@0.29 r/4 C4/8@0.41 C4/8@0.18 r/8 C4/8@0.28 r/8 C4/8@0.19",
+          "bar": "Bm7 A@4"
+        },
+        {
+          "box": "G4/4@0.56 B4/4@0.62 E5/4@0.7 D5/2.@0.63",
+          "marimba": "G3/4@0.47 B3/4@0.37 D4/8@0.34 B3/4@0.42 F#3/4@0.4 A3/4@0.38 D4/8@0.33",
+          "bass": "G2/2.@0.5;pizz F#2/2.@0.47",
+          "shaker": "C4/8@0.45 C4/8@0.19 r/8 C4/8@0.29 r/4 C4/8@0.4 C4/8@0.18 r/8 C4/8@0.29 r/8 C4/8@0.2",
+          "bar": "G D/F#@4"
+        },
+        {
+          "box": "r/8 C#5/8@0.53 B4/8@0.51 G4/4.@0.55 F#4/2@0.47 r/4",
+          "marimba": "G3/2@0.45 B3/8@0.33 D4/4@0.39 A3/4@0.37 C#4/8@0.34 E4/8@0.43 C#4/8@0.35",
+          "bass": "E2/2.@0.5 F#2/2~@0.47 F#2/8@0.47 F#2/8@0.32",
+          "shaker": "C4/8@0.43 C4/8@0.2 r/8 C4/8@0.29 r/4 C4/8@0.4 C4/8@0.18 r/8 C4/8@0.28 r/8 C4/8@0.2",
+          "bar": "Em7 F#m7@4"
+        },
+        {
+          "box": "A4/4@0.62 D5/4@0.67 F#5/4@0.86 E5/2.@0.72",
+          "marimba": "G3/4@0.45 B3/4@0.39 D4/8@0.37 F#4/4@0.47 E4/4@0.41 A3/4@0.38 C#4/8@0.37",
+          "guitar": "r/2. A3/4@0.25 C#4/4@0.49 E4/4@0.68",
+          "bass": "G2/2~@0.57 G2/8@0.57 G2/8@0.34 A2/2~@0.56 A2/8@0.56 A2/8@0.35",
+          "shaker": "C4/8@0.45 C4/8@0.2 r/8 C4/8@0.3 r/4 C4/8@0.4 C4/8@0.18 r/8 C4/8@0.28 r/8 C4/8@0.21",
+          "bar": "Gmaj7 A@4"
+        },
+        {
+          "box": "r/8 D5/8@0.6 C#5/8@0.54 A4/4.@0.61 B4/2@0.54 r/4",
+          "marimba": "A3/2@0.48 C#4/8@0.35 E4/4@0.41 D4/4@0.39 F#4/8@0.41 D4/8@0.36 B3/8@0.33",
+          "guitar": "F#3+A3+C#4/2.@0.35;arp=up;chordVel=0.21,0.46 F#3+B3+D4/2@0.31;arp=up;chordVel=0.22,0.42 r/4",
+          "bass": "F#2/2.@0.51 B1/2.@0.46",
+          "shaker": "C4/8@0.45 C4/8@0.2 r/8 C4/8@0.29 r/4 C4/8@0.41 C4/8@0.18 r/8 C4/8@0.28 r/8 C4/8@0.2",
+          "bar": "F#m7 Bm7@4"
+        },
+        {
+          "box": "B4/4.@0.58 A4/4@0.52 G4/8@0.46 F#4/4@0.52 E4/2@0.46",
+          "marimba": "G3/4.@0.45 D4/4@0.37 B3/4@0.37 G3/4@0.4 D4/4@0.36 A3/8@0.32",
+          "guitar": "E3+B3+D4/2.@0.44;arp=up;chordVel=0.25,0.47 E3+G3+D4/2.@0.39;arp=up;chordVel=0.23,0.42",
+          "bass": "E2/2~@0.48 E2/8@0.48 E2/8@0.31 A2/2.@0.51",
+          "shaker": "C4/8@0.43 C4/8@0.2 r/8 C4/8@0.3 r/4 C4/8@0.41 C4/8@0.18 r/8 C4/8@0.29 r/8 C4/8@0.2",
+          "bar": "Em7 A7sus4@4"
+        },
+        {
+          "box": "D4/2.@0.48 r/2.",
+          "marimba": "F#3/4@0.41 A3/4@0.38 E4/8@0.35 A3/4@0.33 F#3/2~@0.33 F#3/8@0.33",
+          "guitar": "D3+A3+F#4/2.@0.49;arp=up;chordVel=0.18,0.4 r/2.",
+          "flute": "r/2. A4/4@0.41 D5/4@0.43 E5/4@0.46",
+          "bass": "D3/2.@0.52 C#3/2.@0.45",
+          "shaker": "C4/8@0.41 C4/8@0.18 r/8 C4/8@0.26 r/4 C4/8@0.31 r/4 C4/8@0.21 r/4",
+          "bar": "D D/C#@4"
+        }
+      ]
+    },
+    {
+      "id": "window",
+      "name": "At the window: the flute takes the thread",
+      "bars": [
+        {
+          "guitar": "F#3/8@0.4 B3/8@0.27 D4/2@0.59 F#3/8@0.38 A3/8@0.2 D4/8@0.47 A3/4.@0.19",
+          "flute": "F#5/2.@0.56 E5/4.@0.51 D5/4.@0.5",
+          "bass": "B2/2.@0.53 A2/2.@0.45",
+          "shaker": "C4/8@0.3 r/4 C4/8@0.16 r/4 C4/8@0.28 r/4 C4/8@0.17 r/4",
+          "bar": "Bm Bm7/A@4"
+        },
+        {
+          "box": "r/8 A4/8@0.42 G4/8@0.4 D4/4.@0.42 r/2.",
+          "guitar": "D3/8@0.56 F#3/8@0.35 B3/2@0.32 D3/8@0.53 A3/8@0.2 D4/8@0.45 A3/4.@0.19",
+          "flute": "B4/2.@0.47 A4/4.@0.47 D5/4.@0.5",
+          "bass": "G2/2.@0.51 F#2/2.@0.46",
+          "shaker": "C4/8@0.31 r/4 C4/8@0.17 r/4 C4/8@0.28 r/4 C4/8@0.17 r/4",
+          "bar": "Gmaj7 D/F#@4"
+        },
+        {
+          "box": "r/8 B4/8@0.46 A4/8@0.43 E4/4.@0.46 r/2.",
+          "guitar": "E3/8@0.51 B3/8@0.27 D4/2@0.59 E3/8@0.48 A#3/8@0.24 C#4/8@0.5 A#3/4.@0.23",
+          "flute": "G5/2.@0.6 F#5/4@0.53 E5/4@0.5 C#5/4@0.48",
+          "bass": "E2/2.@0.52 F#2/2~@0.48 F#2/8@0.48 F#2/8@0.33",
+          "shaker": "C4/8@0.31 r/4 C4/8@0.17 r/4 C4/8@0.28 r/4 C4/8@0.17 r/4",
+          "bar": "Em7 F#7@4"
+        },
+        {
+          "box": "r/8 B4/8@0.5 A4/8@0.47 F#4/4.@0.5 G#4/2.@0.46",
+          "guitar": "D3/8@0.55 F#3/8@0.34 A3/2@0.26 D3/8@0.54 G#3/8@0.21 B3/8@0.27 D4/4.@0.45",
+          "flute": "D5/2.~@0.48 D5/4.@0.48 r/4.",
+          "bass": "B1/2.@0.46 E2/2.@0.44",
+          "shaker": "C4/8@0.3 r/4 C4/8@0.17 r/4 C4/8@0.28 r/4 C4/8@0.17 r/4",
+          "bar": "Bm7 E7@4"
+        }
+      ]
+    },
+    {
+      "id": "dusk",
+      "name": "Dusk outside: a small waltz, B flat, D sharp",
+      "bars": [
+        {
+          "box": "B4/4@0.56 D5/4@0.61 F#5/4@0.79 E5/2.@0.65",
+          "marimba": "r/8 B3+D4/8@0.29;chordVel=0.33 B3+D4/8@0.24;chordVel=0.27 r/8 B3+D4/4@0.26;chordVel=0.29 r/8 A#3+D4/8@0.32;chordVel=0.35 A#3+D4/8@0.26;chordVel=0.29 r/8 A#3+D4/4@0.26;chordVel=0.29",
+          "flute": "B4/2.@0.33 A#4/2~@0.4 A#4/8@0.4 r/8",
+          "bass": "G2/4.@0.51 D2/4.@0.36 G2/4.@0.48 E2/4.@0.37",
+          "shaker": "C4/8@0.36 C4/8@0.17 r/8 C4/8@0.24 r/4 C4/8@0.35 C4/8@0.17 r/8 C4/8@0.24 r/4",
+          "bar": "Gmaj7 Gm6@4"
+        },
+        {
+          "box": "r/8 D5/8@0.56 C#5/8@0.51 A4/4.@0.58 B4/4.@0.56 D#5/4.@0.63",
+          "marimba": "r/8 A3+D4/8@0.29;chordVel=0.32 A3+D4/8@0.25;chordVel=0.28 r/8 A3+D4/4@0.26;chordVel=0.29 r/8 A3+D#4/8@0.33;chordVel=0.36 A3+D#4/8@0.28;chordVel=0.31 r/8 A3+D#4/4@0.29;chordVel=0.32",
+          "flute": "A4/2.~@0.37 A4/2~@0.37 A4/8@0.37 r/8",
+          "bass": "F#2/4.@0.49 D2/4.@0.36 D#2/2.@0.49",
+          "shaker": "C4/8@0.35 C4/8@0.16 r/8 C4/8@0.24 r/4 C4/8@0.35 C4/8@0.16 r/8 C4/8@0.24 r/4",
+          "bar": "D/F# B7/D#@4"
+        },
+        {
+          "box": "E5/4.@0.7 B4/4.@0.58 D5/2.@0.62",
+          "marimba": "r/8 G3+E4/8@0.34;chordVel=0.39 G3+E4/8@0.29;chordVel=0.33 r/8 G3+E4/4@0.32;chordVel=0.36 r/8 G3+D4/8@0.33;chordVel=0.35 G3+D4/8@0.26;chordVel=0.27 r/8 G3+D4/4@0.28;chordVel=0.3",
+          "flute": "G4/2.~@0.36 G4/2~@0.36 G4/8@0.36 r/8",
+          "bass": "E2/4.@0.51 B1/4.@0.41 A1/2.@0.47",
+          "shaker": "C4/8@0.37 C4/8@0.16 r/8 C4/8@0.24 r/4 C4/8@0.33 C4/8@0.16 r/8 C4/8@0.24 r/4",
+          "bar": "Em7 A7sus4@4"
+        },
+        {
+          "box": "C#5/2.@0.48 r/2.",
+          "marimba": "r/8 G3+C#4/8@0.28;chordVel=0.3 G3+C#4/8@0.23;chordVel=0.25 r/8 G3+C#4/4@0.21;chordVel=0.22 r/2.",
+          "guitar": "r/2. E3/8@0.44 G3/8@0.23 C#4/2@0.41",
+          "bass": "A1/2.@0.39 r/2.",
+          "shaker": "C4/8@0.28 C4/8@0.13 r/8 C4/8@0.18 r/4 r/2.",
+          "bar": "tempoAt=144:97,216:87 A7"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home: the tune in two voices, up to its high A",
+      "bars": [
+        {
+          "box": "F#4/4@0.58 A4/4@0.64 D5+F#4/4@0.73;chordVel=0.47 C#5+A4/2.@0.64;chordVel=0.42",
+          "marimba": "D3/4@0.52 A3/4@0.45 D4/8@0.38 F#3/4@0.45 E4/4@0.45 A3/4@0.41 C#4/8@0.38",
+          "guitar": "r/2. A3/4@0.26 C#4/4@0.54 F#4/4@0.53",
+          "bass": "D2/2~@0.57 D2/8@0.57 D2/8@0.34 C#2/2~@0.52 C#2/8@0.52 C#2/8@0.32",
+          "shaker": "C4/8@0.5 C4/8@0.22 r/8 C4/8@0.33 r/8 C4/8@0.22 C4/8@0.45 C4/8@0.19 r/8 C4/8@0.32 r/8 C4/8@0.24",
+          "bar": "tempo=104 D F#m7/C#@4"
+        },
+        {
+          "box": "r/8 B4/8@0.58 A4/8@0.53 F#4/4@0.57 D4/8@0.45 E4+C#4/2@0.5;chordVel=0.31 r/4",
+          "marimba": "F#3/2@0.47 D4/8@0.37 B3/4@0.43 E3/4@0.44 A3/8@0.41 C#4/8@0.43 E4/8@0.45",
+          "guitar": "E4/8@0.48 F#3+D4/4.@0.34;arp=up;chordVel=0.46 r/4 E3+C#4/2@0.42;arp=up;chordVel=0.42 r/4",
+          "flute": "r/2. r/4. E5/4.@0.4",
+          "bass": "B1/2~@0.53 B1/8@0.53 B1/8@0.31 A1/2.@0.54",
+          "shaker": "C4/8@0.5 C4/8@0.22 r/8 C4/8@0.34 r/8 C4/8@0.22 C4/8@0.45 C4/8@0.21 r/8 C4/8@0.31 r/8 C4/8@0.24",
+          "bar": "Bm7 A@4"
+        },
+        {
+          "box": "G4/4@0.62 B4/4@0.68 E5+G4/4@0.78;chordVel=0.5 D5+A4/2.@0.69;chordVel=0.45",
+          "marimba": "G3/4@0.49 B3/4@0.46 D4/8@0.4 B3/4@0.46 F#4/4@0.46 A3/4@0.43 D4/8@0.4",
+          "guitar": "r/2. A3/4@0.27 D4/4@0.64 F#4/4@0.52",
+          "flute": "G5/2.@0.43 F#5/2~@0.43 F#5/8@0.43 r/8",
+          "bass": "G2/2~@0.57 G2/8@0.57 G2/8@0.36 F#2/2.@0.52",
+          "shaker": "C4/8@0.48 C4/8@0.22 r/8 C4/8@0.34 r/8 C4/8@0.22 C4/8@0.45 C4/8@0.2 r/8 C4/8@0.32 r/8 C4/8@0.24",
+          "bar": "Gmaj7 D/F#@4"
+        },
+        {
+          "box": "r/8 C#5/8@0.6 B4/8@0.58 G4+E4/4.@0.62;chordVel=0.38 F#4+C#4/2@0.55;chordVel=0.34 r/4",
+          "marimba": "G3/2@0.48 D4/8@0.4 B3/4@0.43 A#3/4@0.44 C#4/8@0.41 E4/8@0.48 C#4/8@0.4",
+          "guitar": "G3+E4/2@0.3;arp=up;chordVel=0.46 r/4 F#3+A#3+E4/2@0.37;arp=up;chordVel=0.25,0.46 r/4",
+          "flute": "E5/2~@0.44 E5/8@0.44 r/8 C#5/2~@0.42 C#5/8@0.42 r/8",
+          "bass": "E2/2.@0.55 F#2/2~@0.55 F#2/8@0.55 F#2/8@0.37",
+          "shaker": "C4/8@0.51 C4/8@0.22 r/8 C4/8@0.33 r/8 C4/8@0.22 C4/8@0.47 C4/8@0.2 r/8 C4/8@0.32 r/8 C4/8@0.24",
+          "bar": "Em7 F#7@4"
+        },
+        {
+          "box": "A4/4@0.72 D5/4@0.78 F#5+A4/4@0.92;chordVel=0.55 A5+C#5/2.@0.93;chordVel=0.54",
+          "marimba": "G3/8@0.5 B3/8@0.44 D4/8@0.42 F#4/8@0.52 D4/8@0.4 B3/8@0.43 A3/8@0.52 C#4/8@0.42 E4/8@0.45 A4/8@0.54 E4/8@0.45 C#4/8@0.42",
+          "guitar": "G3+B3+F#4/2.@0.36;arp=up;chordVel=0.34,0.53 A3+C#4+E4/2.@0.26;arp=up;chordVel=0.51,0.68",
+          "flute": "D5/2.@0.5 A5/2.@0.55",
+          "bass": "G2/4.@0.67 D2/4.@0.48 A2/4.@0.67 E2/4.@0.48",
+          "shaker": "C4/8@0.51 C4/8@0.22 r/8 C4/8@0.34 r/8 C4/8@0.22 C4/8@0.47 C4/8@0.2 r/8 C4/8@0.33 r/8 C4/8@0.24",
+          "bar": "Gmaj7 A@4"
+        },
+        {
+          "box": "r/8 F#5/8@0.82 E5/8@0.7 C#5+A4/4@0.7;chordVel=0.46 B4/8@0.6 D5+F#4/2@0.64;chordVel=0.41 r/4",
+          "marimba": "A3/2@0.48 C#4/8@0.37 E4/4@0.44 D4/4@0.38 F#4/8@0.44 D4/8@0.36 B3/8@0.35",
+          "guitar": "F#3+C#4+E4/2.@0.39;arp=up;chordVel=0.46,0.67 F#3+B3+D4/2@0.36;arp=up;chordVel=0.27,0.5 r/4",
+          "flute": "C#5/2~@0.47 C#5/8@0.47 r/8 B4/2~@0.4 B4/8@0.4 r/8",
+          "bass": "F#2/2.@0.57 B1/2.@0.49",
+          "shaker": "C4/8@0.44 C4/8@0.2 r/8 C4/8@0.29 r/4 C4/8@0.39 C4/8@0.18 r/8 C4/8@0.27 r/8 C4/8@0.19",
+          "bar": "F#m7 Bm7@4"
+        },
+        {
+          "box": "D5/4.@0.64 B4/4@0.58 G4/8@0.5 F#4/4@0.55 E4/2@0.47",
+          "marimba": "G3/4.@0.44 D4/4@0.38 B3/4@0.35 G3/4@0.39 D4/4@0.35 C#4/8@0.33",
+          "guitar": "E3+B3+D4/2.@0.45;arp=up;chordVel=0.25,0.47 E3+G3+D4/2@0.39;arp=up;chordVel=0.23,0.42 r/4",
+          "flute": "G4/2.@0.38 r/2.",
+          "bass": "E2/2~@0.52 E2/8@0.52 E2/8@0.3 A1/2.@0.48",
+          "shaker": "C4/8@0.45 C4/8@0.21 r/8 C4/8@0.3 r/4 C4/8@0.41 C4/8@0.17 r/8 C4/8@0.29 r/8 C4/8@0.19",
+          "bar": "Em9 A7sus4@4"
+        },
+        {
+          "box": "D4/2.@0.46 r/2.",
+          "marimba": "r/4 A3/4@0.37 F#3/8@0.33 A3/4@0.36 G3/4@0.37 B3/8@0.33 D4/8@0.36 E4/8@0.41 v2: D3/2.@0.48 A2/2.@0.5",
+          "guitar": "D3+A3+F#4/2.@0.48;arp=up;chordVel=0.18,0.4 r/2.",
+          "bass": "D2/2.@0.45 A1/2.@0.4",
+          "shaker": "C4/8@0.43 C4/8@0.2 r/8 C4/8@0.31 r/4 C4/8@0.4 C4/8@0.19 r/8 C4/8@0.29 r/8 C4/8@0.21",
+          "bar": "D G/A@4"
+        }
+      ]
+    }
+  ]
+}

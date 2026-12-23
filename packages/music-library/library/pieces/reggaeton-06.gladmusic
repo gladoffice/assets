@@ -1,0 +1,245 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Lanterns in Mist",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 95, "key": "C minor", "timeSig": [4, 4]},
+  "seed": 950622,
+  "form": ["a", "b", "c"],
+  "tracks": [
+    {"id": "glass", "name": "Main melody: struck glass", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 0.9, "indexDecay": 3, "decay": 0.8, "release": 0.55, "tine": 0.24}}, "mix": {"gainDb": -4.669, "pan": 0.06, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "halo", "name": "Singing glass (soft synth)", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"width": 0.5, "cutoff": 520, "attack": 0.12, "release": 0.5, "vibratoDepth": 6, "vibratoRate": 4.4}}, "mix": {"gainDb": -10.669, "pan": -0.16, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "guitar", "name": "Nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.42, "decay": 1.4, "release": 0.45}}, "mix": {"gainDb": -4.669, "pan": 0.28, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Deep 808 bass", "kind": "notes", "instrument": {"preset": "sub808", "params": {"glide": 0, "decay": 6, "drive": 0.9, "release": 0.16}}, "mix": {"gainDb": -5.169, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "kick", "name": "Soft kick", "kind": "auto", "role": "drums", "pattern": "drums steps=0.8,0,0,0,0.44,0,0,0,0.66,0,0,0,0.44,0,0,0", "instrument": {"preset": "kick", "params": {"pitch": 50, "sweep": 95, "sweepDecay": 38, "decay": 11}}, "mix": {"gainDb": -4.669, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}},
+    {"id": "rim", "name": "Gentle dembow snare", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0.42,0,0,0.62,0,0,0,0,0.42,0,0,0.6,0", "instrument": {"preset": "snare", "params": {"tone": 215, "noise": 0.42, "body": 0.42, "noiseDecay": 26, "toneDecay": 30}}, "mix": {"gainDb": -5.169, "pan": -0.1, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "shaker", "name": "Shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0.2,0,0.46,0,0.18,0,0.42,0,0.2,0,0.46,0,0.18,0,0.42,0", "instrument": {"preset": "shaker", "params": {"decay": 0.7, "brightness": 0.35}}, "mix": {"gainDb": -4.669, "pan": -0.34, "reverbSend": 0.1, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.75, "preDelayMs": 24, "damping": 0.5, "wet": 0.36},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: the glass tune, guitar and dembow join",
+      "bars": [
+        {
+          "glass": "r/8. D5/8.@0.54 G5/8@0.68 Eb5/2@0.76",
+          "halo": "Bb3+Eb4/1@0.42;chordVel=0.38",
+          "bass": "C2/2.@0.72 r/4",
+          "kick": "silent",
+          "rim": "silent",
+          "shaker": "silent",
+          "bar": "Cm9"
+        },
+        {
+          "glass": "r/8. C5/8.@0.5 F5/8@0.63 D5/2@0.68",
+          "halo": "C4+F4/1@0.44;chordVel=0.4",
+          "guitar": "r/2 r/8. F3/16@0.41 Bb3/8@0.34 D4/8@0.54",
+          "bass": "D2/2@0.68 r/4 Bb1/8@0.52 D2/8@0.56",
+          "kick": "drums steps=0,0,0,0,0,0,0,0,0.4,0,0,0,0.44,0,0,0",
+          "rim": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.36,0",
+          "shaker": "silent",
+          "bar": "Bbadd9/D"
+        },
+        {
+          "glass": "r/8. F5/8.@0.6 Bb5/8@0.78 G5/4@0.74 F5/8@0.56 G5/8@0.66",
+          "halo": "D4+G4/1@0.48;chordVel=0.43",
+          "guitar": "G3/8.@0.46 D4+F4/8.@0.49;chordVel=0.4 D4+F4/8@0.43;chordVel=0.35 Bb3/8.@0.37 D4+F4/8.@0.47;chordVel=0.39 Bb3/8@0.29",
+          "bass": "Eb2/4.@0.8 Eb2/8@0.52 Bb2/4@0.62 r/8 Eb2/8@0.52",
+          "kick": "drums steps=0.76,0,0,0,0.4,0,0,0,0.62,0,0,0,0.42,0,0,0",
+          "rim": "drums steps=0,0,0,0.38,0,0,0.58,0,0,0,0,0.38,0,0,0.56,0",
+          "shaker": "silent",
+          "bar": "Ebmaj9"
+        },
+        {
+          "glass": "Ab5/4@0.82 G5/8@0.62 F5/8@0.54 C5/4.@0.58 r/8",
+          "halo": "Eb4+Ab4/2.@0.46;chordVel=0.41 r/4",
+          "guitar": "Ab3/8.@0.39 C4+Eb4/8.@0.46;chordVel=0.4 C4+Eb4/8@0.4;chordVel=0.35 Ab3/8@0.3 C4/16@0.4 Eb4/16@0.48 G4/8@0.43 Eb4/8@0.45",
+          "bass": "F2/4.@0.78 F2/8@0.52 C3/4@0.6 r/8 G2/8@0.56",
+          "kick": "drums steps=0.74,0,0,0,0.4,0,0,0,0.6,0,0,0,0.44,0,0,0",
+          "rim": "drums steps=0,0,0,0.38,0,0,0.58,0,0,0,0,0.4,0,0,0.54,0.3",
+          "shaker": "silent",
+          "bar": "Fm9"
+        },
+        {
+          "glass": "r/8. D5/8.@0.56 G5/8@0.72 Eb5/2@0.78",
+          "halo": "r/2 G4/2@0.42",
+          "guitar": "C4+Eb4/8.@0.53;chordVel=0.46 r/4 r/16 G3/16@0.33 C4/16@0.44 Eb4/8@0.52 G4/8@0.43 Eb4/8@0.43",
+          "bass": "Ab2/4.@0.78 Eb2/8@0.54 Ab2/4@0.62 r/4",
+          "kick": "drums steps=0.8,0,0,0,0.44,0,0,0,0.66,0,0,0,0.44,0,0,0",
+          "rim": "drums steps=0,0,0,0.42,0,0,0.62,0,0,0,0,0.42,0,0,0.6,0",
+          "shaker": "drums steps=0.18,0,0.41,0,0.16,0,0.38,0,0.18,0,0.41,0,0.16,0,0.38,0",
+          "bar": "Abmaj9"
+        },
+        {
+          "glass": "r/8. C5/8.@0.52 F5/8@0.66 D5/4@0.7 Eb5/8@0.6 F5/8@0.68",
+          "halo": "r/2 F4/4.@0.42 r/8",
+          "guitar": "Bb3+D4/8.@0.38;chordVel=0.46 r/8. F3/8@0.44 Bb3/16@0.32 D4/16@0.49 F4/8@0.56 Bb3/8@0.34 C4/8@0.44",
+          "bass": "G2/4.@0.76 D2/8@0.54 G2/4@0.6 r/8 G2/8@0.52",
+          "kick": "drums steps=0.78,0,0,0,0.42,0,0,0,0.64,0,0,0,0.46,0,0,0",
+          "rim": "drums steps=0,0,0,0.42,0,0,0.62,0,0,0,0,0.42,0,0.3,0.58,0",
+          "shaker": "drums steps=0.2,0,0.46,0,0.18,0,0.42,0,0.2,0,0.46,0,0.18,0,0.42,0",
+          "bar": "Gm7"
+        },
+        {
+          "glass": "Ab5/8.@0.78 G5/8.@0.66 C6/8~@0.94 C6/4.@0.94 Bb5/8@0.74",
+          "halo": "Ab3+Eb4/1@0.46;chordVel=0.41",
+          "guitar": "Ab3/8@0.37 C4/16@0.44 Eb4/16@0.5 G4/8@0.45 Eb4/8@0.48 Ab3/8@0.36 C4/16@0.46 Eb4/16@0.54 Ab4/8@0.53 G4/8@0.43",
+          "bass": "F2/8.@0.8 F2/8.@0.62 C3/8@0.6 F2/4@0.68 C2/8@0.56 F2/8@0.6",
+          "kick": "drums steps=0.82,0,0,0,0.46,0,0,0,0.68,0,0,0,0.48,0,0,0",
+          "rim": "drums steps=0,0,0,0.44,0,0,0.66,0,0,0,0,0.46,0,0,0.64,0",
+          "shaker": "drums steps=0.31,0.13,0.47,0.18,0.27,0.13,0.45,0.16,0.31,0.11,0.47,0.18,0.27,0.14,0.43,0.22",
+          "bar": "Fm9"
+        },
+        {
+          "glass": "Ab5/8@0.7 G5/4@0.74 F5/8@0.56 D5/8@0.52 B4/4.@0.64",
+          "halo": "C4+F4/2@0.48;chordVel=0.43 B3+F4/4.@0.42;chordVel=0.38 r/8",
+          "guitar": "F3/8.@0.62 C4+D4/8.@0.48;chordVel=0.44 C4+D4/8@0.42;chordVel=0.38 F3+B3+D4/2@0.57;arp=up;chordVel=0.4,0.48",
+          "bass": "G1/2@0.86 G1/4.@0.72 r/8",
+          "kick": "drums steps=0.8,0,0,0,0.4,0,0,0,0.5,0,0,0,0,0,0,0",
+          "rim": "drums steps=0,0,0,0.42,0,0,0.56,0,0,0,0,0.34,0,0,0,0",
+          "shaker": "drums steps=0.27,0.11,0.42,0.16,0.24,0.11,0.4,0.14,0.27,0,0,0,0,0,0,0",
+          "bar": "G7sus4 G7@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: D flat major, the singing glass has the hook at half speed",
+      "mix": {"halo": {"gainDb": 3}, "guitar": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "halo": "C5/4@0.48 G4/4~@0.5 G4/4@0.5 C5/4@0.64",
+          "guitar": "Ab3/8@0.33 C4/8@0.38 F4/8@0.45 Eb4/8~@0.5 Eb4/8@0.5 C4/8@0.36 F4/8@0.43 C4/8@0.36",
+          "bass": "Db2/1@0.68",
+          "kick": "drums steps=0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "rim": "silent",
+          "shaker": "drums steps=0.12,0,0.28,0,0.11,0,0.25,0,0.12,0,0.28,0,0.11,0,0.25,0",
+          "bar": "Dbmaj9"
+        },
+        {
+          "glass": "r/4. Eb6/8@0.46 C6/8@0.38 G5/4.@0.42",
+          "halo": "Ab4/2.@0.62 r/4",
+          "guitar": "Ab3/8@0.32 Bb3/8@0.29 Eb4/8@0.45 C4/8~@0.46 C4/8@0.46 Bb3/8@0.27 Eb4/8@0.43 C4/8@0.36",
+          "bass": "C2/2.@0.66 r/4",
+          "kick": "silent",
+          "rim": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.34,0",
+          "shaker": "drums steps=0.14,0,0.32,0,0.13,0,0.29,0,0.14,0,0.32,0,0.13,0,0.29,0",
+          "bar": "Ab/C"
+        },
+        {
+          "halo": "r/4 Bb4/4~@0.56 Bb4/8@0.56 Eb5/4.@0.76",
+          "guitar": "Ab3/8@0.35 C4/8@0.4 G4/8@0.37 Eb4/8~@0.52 Eb4/8@0.52 C4/8@0.38 Ab3/8@0.27 C4/8@0.42",
+          "bass": "F1/4.@0.76 r/8 F2/4@0.56 r/4",
+          "kick": "drums steps=0.62,0,0,0,0,0,0,0,0.48,0,0,0,0,0,0,0",
+          "rim": "drums steps=0,0,0,0,0,0,0.46,0,0,0,0,0,0,0,0.48,0",
+          "shaker": "drums steps=0.17,0,0.39,0,0.15,0,0.36,0,0.17,0,0.39,0,0.15,0,0.36,0",
+          "bar": "Fm9"
+        },
+        {
+          "glass": "r/8. Bb5/16@0.36 D6/4@0.5 Bb5/8@0.38 G5/4.@0.42",
+          "halo": "C5/2@0.7 Bb4/8@0.56 C5/8@0.62 D5/4@0.74",
+          "guitar": "G3/8@0.43 D4/8@0.47 F4/8@0.52 G4/8~@0.42 G4/8@0.42 D4/8@0.45 Bb3/8@0.32 D4/8@0.49",
+          "bass": "Bb1/4.@0.76 r/8 Bb1/4@0.6 r/8 Bb1/8@0.54",
+          "kick": "drums steps=0.66,0,0,0,0,0,0,0,0.52,0,0,0,0.4,0,0,0",
+          "rim": "drums steps=0,0,0,0.36,0,0,0.52,0,0,0,0,0,0,0,0.52,0",
+          "shaker": "drums steps=0.19,0,0.44,0,0.17,0,0.4,0,0.19,0,0.44,0,0.17,0,0.4,0",
+          "bar": "Ebmaj9/Bb"
+        },
+        {
+          "halo": "F5/4.@0.9 Eb5/8@0.74 F5/4@0.84 Ab5/4@1",
+          "guitar": "F3/16@0.6 Ab3/16@0.3 C4/16@0.48 D4/16@0.54 F4/8@0.63 C4/8@0.48 F3/16@0.62 Ab3/16@0.32 C4/16@0.53 D4/16@0.58 Ab4/8@0.54 F4/8@0.6",
+          "bass": "Ab1/4.@0.82 Ab1/8@0.58 Ab2/4@0.64 Ab1/4@0.64",
+          "kick": "drums steps=0.76,0,0,0,0.46,0,0,0,0.64,0,0,0,0.48,0,0,0",
+          "rim": "drums steps=0,0,0,0.42,0,0,0.6,0,0,0,0,0.44,0,0,0.6,0",
+          "shaker": "drums steps=0.32,0.13,0.49,0.19,0.28,0.13,0.47,0.17,0.32,0.11,0.49,0.19,0.28,0.15,0.46,0.23",
+          "bar": "Dm7b5/Ab"
+        },
+        {
+          "glass": "r/2 B4/8@0.52 D5/8@0.6 F5/8@0.7 Ab5/8@0.8",
+          "halo": "G5/2@0.96 F5/4@0.72 r/4",
+          "guitar": "F3/16@0.64 G3/16@0.4 C4/16@0.55 D4/16@0.6 G4/8@0.53 D4/8@0.6 F3+B3+D4/4@0.69;arp=up;chordVel=0.48,0.57 r/4",
+          "bass": "G1/4.@0.86 G1/8@0.62 G1/4@0.72 r/4",
+          "kick": "drums steps=0.82,0,0,0,0.5,0,0,0,0.66,0,0,0,0,0,0,0",
+          "rim": "drums steps=0,0,0,0.46,0,0,0.64,0,0,0,0.38,0.46,0.54,0.62,0.7,0",
+          "shaker": "drums steps=0.34,0.14,0.52,0.2,0.3,0.14,0.5,0.18,0.34,0.12,0.52,0.2,0,0,0,0",
+          "bar": "G7sus4 G7@3"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "A': the hook comes home, the leap opens to an octave, E flat lifts to E",
+      "bars": [
+        {
+          "glass": "G5+Bb4/8.@0.88;chordVel=0.48 D5/8.@0.66 G5+Bb4/8@0.82;chordVel=0.45 Eb5+G4/2@0.9;chordVel=0.5",
+          "halo": "r/8. D4/8.@0.5 G4/8@0.56 Eb4/2@0.6",
+          "guitar": "G3+Bb3+D4/8.@0.46;chordVel=0.37,0.51 Bb3+D4/8.@0.37;chordVel=0.44 Bb3+D4/8@0.34;chordVel=0.4 G3/16@0.36 Bb3/16@0.37 C4/8@0.55 G4/8@0.48 Eb4/8@0.5",
+          "bass": "C2/4.@0.92 G2/8@0.62 C2/4@0.72 r/8 C2/8@0.6",
+          "kick": "drums steps=0.92,0,0,0,0.5,0,0,0,0.74,0,0,0,0.5,0,0,0",
+          "rim": "drums steps=0,0,0,0.48,0,0,0.72,0,0,0,0,0.48,0,0,0.7,0",
+          "shaker": "drums steps=0.36,0.15,0.55,0.21,0.32,0.15,0.53,0.19,0.36,0.13,0.55,0.21,0.32,0.17,0.5,0.25",
+          "bar": "Cm9"
+        },
+        {
+          "glass": "F5+Bb4/8.@0.8;chordVel=0.44 C5/8.@0.6 F5+Bb4/8@0.76;chordVel=0.42 D5+F4/4@0.8;chordVel=0.44 Eb5/8@0.68 F5/8@0.76",
+          "halo": "r/8. C4/8.@0.48 F4/8@0.54 D4/4@0.58 r/4",
+          "guitar": "F3+Bb3+F4/8.@0.6;chordVel=0.35,0.48 r/8. Bb3+F4/8@0.37;chordVel=0.42 F3/16@0.48 Bb3/16@0.37 C4/8@0.55 F4/4@0.58",
+          "bass": "D2/4.@0.88 F2/8@0.62 D2/4@0.7 r/8 D2/8@0.6",
+          "kick": "drums steps=0.88,0,0,0,0.5,0,0,0,0.72,0,0,0,0.52,0,0,0",
+          "rim": "drums steps=0,0,0,0.48,0,0,0.7,0,0,0,0,0.48,0,0,0.7,0.36",
+          "shaker": "drums steps=0.36,0.15,0.55,0.21,0.32,0,0.53,0.19,0.36,0.13,0.55,0.21,0.32,0.17,0.5,0.25",
+          "bar": "Bbadd9/D"
+        },
+        {
+          "glass": "G5+Bb4/8.@0.84;chordVel=0.46 F5/8.@0.72 Bb5+F5/8@0.86;chordVel=0.47 Eb6+G5/4.@1;chordVel=0.55 D6/8@0.8",
+          "halo": "G4+Bb4/1@0.58;chordVel=0.52",
+          "guitar": "G3+Bb3+F4/8.@0.49;chordVel=0.39,0.52 Bb3+F4/8.@0.4;chordVel=0.46 Bb3+F4/8@0.37;chordVel=0.42 G3/16@0.4 Bb3/16@0.38 Eb4/16@0.58 F4/16@0.63 G4/8@0.53 Bb4/8@0.78",
+          "bass": "Eb2/8.@0.92 Eb2/8.@0.68 Bb2/8@0.66 Eb2/4@0.74 r/8 Eb2/8@0.6",
+          "kick": "drums steps=0.94,0,0,0,0.54,0,0,0,0.76,0,0,0,0.52,0,0,0",
+          "rim": "drums steps=0,0,0,0.5,0,0,0.74,0,0,0,0,0.5,0,0.36,0.7,0",
+          "shaker": "drums steps=0.39,0.16,0.6,0.23,0.34,0.16,0.57,0.21,0.39,0.14,0.6,0.23,0.34,0.18,0.55,0.28",
+          "bar": "Ebmaj9"
+        },
+        {
+          "glass": "C6+Eb5/4@0.86;chordVel=0.47 Bb5/8@0.66 G5/8@0.6 Eb5+G4/4.@0.68;chordVel=0.37 r/8",
+          "halo": "Eb4+G4/2@0.52;chordVel=0.47 C4+Eb4/2@0.44;chordVel=0.4",
+          "guitar": "Ab3+Eb4+G4/8.@0.39;chordVel=0.5,0.37 C4+Eb4/8.@0.48;chordVel=0.42 C4+Eb4/8@0.42;chordVel=0.37 r/8 C4/8@0.4 Eb4/8@0.45 G4/8@0.35",
+          "bass": "Ab1/4.@0.88 Eb2/8@0.58 Ab1/4.@0.68 r/8",
+          "kick": "drums steps=0.84,0,0,0,0.44,0,0,0,0.62,0,0,0,0,0,0,0",
+          "rim": "drums steps=0,0,0,0.44,0,0,0.62,0,0,0,0,0.38,0,0,0.44,0",
+          "shaker": "drums steps=0.29,0.12,0.44,0.17,0.26,0.12,0.42,0.15,0.29,0.1,0.44,0.17,0.26,0,0.41,0",
+          "bar": "Abmaj9"
+        },
+        {
+          "glass": "r/8. D5/8.@0.46 G5/8@0.56 Eb5/2@0.6",
+          "halo": "Ab3+Eb4/1@0.42;chordVel=0.38",
+          "guitar": "F3/4@0.53 C4/4@0.4 r/2",
+          "bass": "F1/2.~@0.68 F1/8@0.68 r/8",
+          "kick": "drums steps=0.46,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "rim": "silent",
+          "shaker": "silent",
+          "bar": "tempoAt=48:92,96:88,144:84 Fm9"
+        },
+        {
+          "glass": "E5+G4/8.@0.64;chordVel=0.35 G5/8.@0.44 D6/8~@0.38 D6/4.@0.38 r/8",
+          "halo": "G3+E4/2.~@0.44;chordVel=0.4 G3+E4/8@0.44;chordVel=0.4 r/8",
+          "guitar": "C3+G3+E4/2.~@0.46;arp=up;chordVel=0.34,0.41 C3+G3+E4/8@0.46;chordVel=0.34,0.41 r/8",
+          "bass": "C2/2.~@0.68 C2/8@0.68 r/8",
+          "kick": "drums steps=0.4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "rim": "silent",
+          "shaker": "silent",
+          "bar": "Cadd9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Lanterns on Still Water",
+    "authors": [{"name": "Claude Fable 5.2 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 68, "key": "D major", "timeSig": [4, 4]},
+  "seed": 61127,
+  "form": ["a", "b", "a2"],
+  "tracks": [
+    {"id": "bell", "name": "Bell motif", "kind": "notes", "instrument": {"preset": "bell", "params": {"ratio": 3.5, "index": 3, "indexDecay": 4, "decay": 1.1, "release": 3}}, "mix": {"gainDb": -15.226, "pan": 0.18, "reverbSend": 0.75, "mute": false, "solo": false}},
+    {"id": "vibes", "name": "Vibraphone counter-motif", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.35, "decay": 1.6, "release": 0.6, "tremolo": 0.3, "tremoloRate": 3.6}}, "mix": {"gainDb": -14.619, "pan": -0.28, "reverbSend": 0.65, "mute": false, "solo": false}},
+    {"id": "piano", "name": "Piano (low motif)", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.3, "decay": 1.6, "release": 0.8}}, "mix": {"gainDb": -14.619, "pan": -0.1, "reverbSend": 0.65, "mute": false, "solo": false}},
+    {"id": "pad", "name": "Pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 9, "harmonics": 4, "rolloff": 2, "attack": 1.3, "release": 3}}, "mix": {"gainDb": -24.619, "pan": -0.15, "reverbSend": 0.7, "mute": false, "solo": false}},
+    {"id": "strings", "name": "String pad", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 5, "detune": 14, "cutoff": 1700, "attack": 1.6, "release": 3.2}}, "mix": {"gainDb": -27.619, "pan": 0.3, "reverbSend": 0.8, "mute": false, "solo": false}},
+    {"id": "drone", "name": "Bass drone", "kind": "notes", "instrument": {"preset": "bass", "params": {"second": 0.4, "decay": 0.3, "release": 1.2}}, "mix": {"gainDb": -18.619, "pan": 0, "reverbSend": 0.15, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 6, "preDelayMs": 35, "damping": 0.4, "wet": 1},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A (pads, drone, bell motif)",
+      "bars": [
+        {
+          "bell": "F#5/4.@0.66 A5/8@0.56 E5/2@0.62",
+          "vibes": "r/1",
+          "pad": "D3+A3+E4+F#4/1@0.54",
+          "strings": "A4+D5/1@0.51",
+          "drone": "D2/1@0.85",
+          "bar": "Dadd9"
+        },
+        {
+          "bell": "r/4 G#5/4@0.56 B5/2@0.64",
+          "vibes": "r/1",
+          "pad": "D3+B3+E4+G#4/1@0.58",
+          "strings": "B4+E5/1@0.54",
+          "drone": "D2/1@0.86",
+          "bar": "E/D"
+        },
+        {
+          "bell": "A5/4.@0.72 C#6/8@0.62 G#5/2@0.7",
+          "vibes": "r/1",
+          "pad": "D3+A3+C#4+F#4/1@0.63",
+          "strings": "A4+C#5/1@0.59",
+          "drone": "D2/1@0.88",
+          "bar": "Dmaj7"
+        },
+        {
+          "bell": "r/4 F#5/4@0.58 E5/2@0.62",
+          "vibes": "r/1",
+          "pad": "F#3+A3+C#4+E4/1@0.65",
+          "strings": "A4+C#5/1@0.61",
+          "drone": "F#2/1@0.88",
+          "bar": "F#m7"
+        },
+        {
+          "bell": "D5/4.@0.7 F#5/8@0.62 C#5/4@0.64 E5/4@0.68",
+          "vibes": "r/1",
+          "pad": "F#3+A3+C#4+D4/1@0.68",
+          "strings": "A4+D5/1@0.65",
+          "drone": "B2/1@0.89",
+          "bar": "Bm9"
+        },
+        {
+          "bell": "G#5/2.@0.76 B5/4@0.68",
+          "vibes": "r/2 B4/2@0.46",
+          "pad": "E3+G#3+B3+E4/1@0.72",
+          "strings": "G#4+B4/1@0.68",
+          "drone": "G#2/1@0.9",
+          "bar": "E/G#"
+        },
+        {
+          "bell": "B5/4.@0.7 A5/8@0.6 E5/2@0.62",
+          "vibes": "r/1",
+          "pad": "E3+A3+B3+E4/1@0.67",
+          "strings": "A4+B4/1@0.63",
+          "drone": "A2/1@0.89",
+          "bar": "Asus2"
+        },
+        {
+          "bell": "r/2 E5/2@0.52",
+          "vibes": "A4/2@0.46 r/2",
+          "pad": "E3+A3+D4+E4/1@0.59",
+          "strings": "A4+D5/1@0.56",
+          "drone": "A1/1@0.86",
+          "bar": "Asus4"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B (F# minor area, vibraphone counter-motif)",
+      "bars": [
+        {
+          "bell": "r/1",
+          "vibes": "C#5/2@0.74 B4/4@0.62 A4/4@0.66",
+          "pad": "F#3+A3+B3+E4/1@0.63",
+          "strings": "C#5+E5/1@0.59",
+          "drone": "F#2/1@0.88",
+          "bar": "F#m11"
+        },
+        {
+          "bell": "r/2 C#6/2@0.5",
+          "vibes": "F#4/2.@0.7 A4/4@0.62",
+          "pad": "F#3+A3+C#4+D4/1@0.65",
+          "strings": "C#5+F#5/1@0.61",
+          "drone": "F#2/1@0.88",
+          "bar": "Dmaj7/F#"
+        },
+        {
+          "bell": "r/1",
+          "vibes": "B4/2@0.74 G#4/4@0.62 E4/4@0.64",
+          "pad": "C#3+G#3+B3+E4/1@0.68",
+          "strings": "B4+E5/1@0.65",
+          "drone": "C#2/1@0.89",
+          "bar": "C#m7"
+        },
+        {
+          "bell": "r/2 E6/4@0.5 B5/4@0.46",
+          "vibes": "B4/2.@0.7 C#5/4@0.66",
+          "pad": "C#3+A3+B3+E4/1@0.7",
+          "strings": "C#5+E5/1@0.66",
+          "drone": "C#2/1@0.9",
+          "bar": "Aadd9/C#"
+        },
+        {
+          "bell": "r/1",
+          "vibes": "D5/2@0.8 C#5/4@0.66 A4/4@0.68",
+          "pad": "F#3+A3+C#4+D4/1@0.74",
+          "strings": "C#5+F#5/1@0.7",
+          "drone": "B1/1@0.9",
+          "bar": "Bm9"
+        },
+        {
+          "bell": "r/1",
+          "vibes": "B4/4@0.68 D5/4@0.74 F#5/2@0.8",
+          "pad": "E3+A3+B3+D4/1@0.77",
+          "strings": "D5+F#5/1@0.73",
+          "drone": "E2/1@0.91",
+          "bar": "E7sus4"
+        },
+        {
+          "bell": "C#6/4.@0.78 B5/8@0.66 F#5/2@0.72",
+          "vibes": "F#5/2.@0.78 D5/4@0.68",
+          "pad": "D3+G3+B3+F#4/1@0.85",
+          "strings": "C#5+F#5+A5/1@0.8",
+          "drone": "G2/1@0.93",
+          "bar": "Gmaj7#11"
+        },
+        {
+          "bell": "r/2 A5/2@0.56",
+          "vibes": "E5/2@0.68 C#5/2@0.6",
+          "pad": "E3+A3+D4/2@0.68 E3+A3+C#4/2@0.68",
+          "strings": "D5+E5/2@0.65 C#5+E5/2@0.65",
+          "drone": "A1/1@0.89",
+          "bar": "Asus4 A@3"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A' (motif in the piano)",
+      "bars": [
+        {
+          "bell": "r/2. A5/4@0.5",
+          "vibes": "r/1",
+          "piano": "F#4/4.@0.7;pedal=down A4/8@0.6 E4/2@0.66",
+          "pad": "D3+A3+E4+F#4/1@0.67",
+          "strings": "A4+D5+F#5/1@0.63",
+          "drone": "D2/1@0.89",
+          "bar": "Dadd9"
+        },
+        {
+          "bell": "B5/2@0.56 r/2",
+          "vibes": "r/1",
+          "piano": "r/4 G#4/4@0.6;pedal=change B4/2@0.68",
+          "pad": "D3+B3+E4+G#4/1@0.7",
+          "strings": "B4+E5+G#5/1@0.66",
+          "drone": "D2/1@0.9",
+          "bar": "E/D"
+        },
+        {
+          "bell": "r/2. C#6/4@0.52",
+          "vibes": "r/1",
+          "piano": "A4/4.@0.74;pedal=change C#5/8@0.64 G#4/2@0.72",
+          "pad": "D3+A3+C#4+F#4/1@0.72",
+          "strings": "A4+C#5+F#5/1@0.68",
+          "drone": "D2/1@0.9",
+          "bar": "Dmaj7"
+        },
+        {
+          "bell": "A5/2@0.56 r/2",
+          "vibes": "r/2 C#5/2@0.5",
+          "piano": "r/4 F#4/4@0.6;pedal=change E4/2@0.64",
+          "pad": "F#3+A3+C#4+E4/1@0.72",
+          "strings": "A4+C#5+E5/1@0.68",
+          "drone": "F#2/1@0.9",
+          "bar": "F#m7"
+        },
+        {
+          "bell": "r/2. A5/4@0.54",
+          "vibes": "r/1",
+          "piano": "D4/4.@0.74;pedal=change F#4/8@0.64 C#4/4@0.66 E4/4@0.7",
+          "pad": "F#3+A3+C#4+D4/1@0.76",
+          "strings": "A4+D5+F#5/1@0.71",
+          "drone": "B2/1@0.91",
+          "bar": "Bm9"
+        },
+        {
+          "bell": "E6/2@0.6 B5/2@0.54",
+          "vibes": "r/2 E5/2@0.5",
+          "piano": "G#4/2.@0.78;pedal=change B4/4@0.7",
+          "pad": "E3+G#3+B3+E4/1@0.79",
+          "strings": "G#4+B4+E5/1@0.75",
+          "drone": "G#2/1@0.92",
+          "bar": "E/G#"
+        },
+        {
+          "bell": "r/2 E6/2@0.48",
+          "vibes": "r/1",
+          "piano": "B4/4.@0.7;pedal=change A4/8@0.6 E4/2@0.62",
+          "pad": "E3+A3+B3+E4/1@0.67",
+          "strings": "A4+B4+E5/1@0.63",
+          "drone": "A2/1@0.89",
+          "bar": "Asus2"
+        },
+        {
+          "bell": "r/2. E5/4@0.5",
+          "vibes": "A4/2@0.44 r/2",
+          "piano": "r/4 D4/4@0.54;pedal=change E4/2@0.56",
+          "pad": "E3+G3+A3+D4/1@0.56",
+          "strings": "A4+D5/1@0.53",
+          "drone": "A1/1@0.85",
+          "bar": "A7sus4"
+        }
+      ]
+    }
+  ]
+}

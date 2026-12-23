@@ -1,0 +1,178 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Porcelain in Sunlight",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 68, "key": "G major", "timeSig": [4, 4]},
+  "seed": 70768,
+  "form": ["pickup", "a", "a2", "b", "a3"],
+  "tracks": [
+    {"id": "rn", "name": "Main melody (Zhongruan)", "kind": "notes", "instrument": {"preset": "pipa", "params": {"brightness": 0.42, "decay": 4, "release": 0.35, "pluckPosition": 0.4, "body": 0.7}}, "mix": {"gainDb": 5.398, "pan": -0.06, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "fl", "name": "Bamboo flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.055, "release": 0.24, "brightness": 0.4, "breath": 0.2, "vibratoDepth": 11, "vibratoRate": 4.6}}, "mix": {"gainDb": 1.398, "pan": 0.24, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "gz", "name": "Guzheng", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.6, "decay": 5.5, "release": 0.6}}, "mix": {"gainDb": 0.398, "pan": -0.3, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "pp", "name": "Pipa", "kind": "notes", "instrument": {"preset": "pipa", "params": {"brightness": 0.7, "decay": 2, "release": 0.15, "pluckPosition": 0.16}}, "mix": {"gainDb": -1.102, "pan": 0.36, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "vc", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.38, "vibrato": 8}}, "mix": {"gainDb": 0.398, "pan": 0.06, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bw", "name": "Porcelain bowls (glockenspiel)", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.16, "decay": 1.6, "release": 0.8, "noise": 0.02}}, "mix": {"gainDb": -3.602, "pan": 0.12, "reverbSend": 0.4, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.8, "preDelayMs": 20, "damping": 0.55, "wet": 0.2},
+    "driveDb": 1.2,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.35
+  },
+  "sections": [
+    {
+      "id": "pickup",
+      "name": "Pickup: one rising curve from the lowest string into the tune",
+      "bars": [
+        {
+          "rn": "r/2 A4/8@0.48 B4/8@0.57",
+          "gz": "G2/8@0.42;pedal=down D3/8@0.36 G3/8@0.4 D4/8@0.45 r/4",
+          "bar": "partial=144 G"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the ruan calls, the bamboo answers",
+      "bars": [
+        {
+          "rn": "E5+G4/4.@0.7;chordVel=0.32 D5/16@0.52 B4/16@0.45 D5/2@0.59",
+          "fl": "r/2. E5/8@0.44;(1 G5/8@0.48",
+          "gz": "G2+D3/4@0.41;pedal=change;arp=up;chordVel=0.35 r/4 B3/8@0.29 D4/8@0.32 E4/8@0.34 D4/8@0.29",
+          "bar": "G6"
+        },
+        {
+          "rn": "r/2. G4/8@0.41 A4/8@0.49",
+          "fl": "B5/4.@0.6 A5/16@0.46 G5/16@0.42 A5/4@0.48;1) r/4",
+          "gz": "C3/8@0.41;pedal=change G3/8@0.32 B3/8@0.34 E4/8@0.39 D4/4@0.32 r/4",
+          "bw": "r/2 D6/2@0.34",
+          "bar": "Cmaj7"
+        },
+        {
+          "rn": "D5+G4/4.@0.65;chordVel=0.29 B4/16@0.49 A4/16@0.42 B4/2@0.54",
+          "gz": "r/4;pedal=change G3/4@0.31 D4/8@0.31 G4/8@0.34 D4/8@0.31 B3/8@0.27",
+          "vc": "B2/4.@0.52;pizz r/8 G2/4@0.4 r/4",
+          "bar": "G/B"
+        },
+        {
+          "rn": "r/2. A4/8@0.47 B4/8@0.54",
+          "fl": "r/8 E5/8@0.44;(1 G5/8@0.49 A5/8@0.55 E6/16@0.44;acciaccatura D6/8.@0.62 B5/16@0.46 A5/4@0.44;1)",
+          "gz": "A2+E3/4@0.38;pedal=change;arp=up;chordVel=0.32 C4/8@0.31 G3/8@0.29 D3/8@0.38;pedal=change A3/8@0.32 C4/8@0.34 D4/8@0.36",
+          "vc": "A2/4@0.5 r/4 D3/4@0.48 r/4",
+          "bw": "r/2 A6/2@0.26",
+          "bar": "Am7 D7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': the call grows into one long line and comes down home",
+      "bars": [
+        {
+          "rn": "E5+B4/4.@0.82;chordVel=0.37 D5/16@0.62 B4/16@0.54 D5/4@0.7 E5/8@0.66 G5/8@0.76",
+          "gz": "E3/8@0.46;pedal=change B3/8@0.37 D4/8@0.4 G4/8@0.44 D4/8@0.38 B3/8@0.36 G3/8@0.34 B3/8@0.38",
+          "pp": "r/2 r/8 G4/8@0.36 r/4",
+          "vc": "E2/4.@0.55 B2/8@0.4 E3/4@0.46 r/4",
+          "bar": "Em7"
+        },
+        {
+          "rn": "G5/16@0.5;acciaccatura A5+E5/4@0.95;chordVel=0.47 G5/8@0.74 E5/8@0.64 G5+D5/4.@0.76;chordVel=0.34 D5/8@0.56",
+          "gz": "C3/8@0.5;pedal=change G3/8@0.4 E4/8@0.46 G3/8@0.37 B2/8@0.46;pedal=change G3/8@0.38 D4/8@0.43 G3/8@0.35",
+          "pp": "r/8 G4/8@0.38 r/8 B4/8@0.4 r/8 G4/8@0.36 B4/8@0.4 G4/8@0.34",
+          "vc": "C3/4@0.56 r/8 G2/8@0.42 B2/4@0.52 r/4",
+          "bw": "E6/1@0.36",
+          "bar": "Cmaj7 G/B@3"
+        },
+        {
+          "rn": "E5+A4/4@0.7;chordVel=0.32 D5/8@0.6 B4/8@0.54 A4/2@0.6",
+          "fl": "r/2 r/8 E5/8@0.38;(1 G5/8@0.44 A5/8@0.5",
+          "gz": "A2/8@0.46;pedal=change E3/8@0.37 C4/8@0.42 G3/8@0.35 D3+A3/2@0.42;pedal=change;arp=up;chordVel=0.36",
+          "pp": "r/8 E4/8@0.36 r/8 G4/8@0.34 r/2",
+          "vc": "A2/4@0.52 r/4 D3/4@0.5 D2/4@0.46",
+          "bar": "Am7 D7sus4@3"
+        },
+        {
+          "rn": "G4+D4/2@0.56;chordVel=0.34 r/4 B4/8@0.42 A4/8@0.46",
+          "fl": "B5/4.@0.56 A5/16@0.44 G5/16@0.4 F#5/2@0.42;1)",
+          "gz": "r/4;pedal=change B3/8@0.34 G3/8@0.32 D4/4@0.34 r/4",
+          "vc": "G2/2@0.52 r/2",
+          "bw": "r/2 F#6/2@0.3",
+          "bar": "G Gmaj7@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: F sharp for G, the motif mirrored; C natural leads home",
+      "bars": [
+        {
+          "rn": "F#4+D4/4.@0.53;chordVel=0.26 A4/16@0.42 B4/16@0.46 A4/2@0.49",
+          "fl": "r/2. E6/8@0.4;(1 D6/8@0.44",
+          "gz": "r/4;pedal=change A4+D5/4@0.32;chordVel=0.25 r/4 F#5/8@0.28 E5/8@0.25",
+          "vc": "F#2/1@0.62;(1;arco",
+          "bar": "D/F#"
+        },
+        {
+          "rn": "r/2 A4/8@0.42 B4/8@0.48 C#5/8@0.55 E5/8@0.63",
+          "fl": "B5/4.@0.52 D6/16@0.46 E6/16@0.5 D6/4@0.54 C#6/4@0.48;1)",
+          "gz": "r/4;pedal=change B4+E5/4@0.32;chordVel=0.25 r/8 G4/8@0.3;pedal=change E4/8@0.32 G4/8@0.35",
+          "pp": "r/2 E4/32@0.2 E4/32@0.18 E4/32@0.21 E4/32@0.19 E4/32@0.22 E4/32@0.25 E4/32@0.22 E4/32@0.25 A4/32@0.27 A4/32@0.24 A4/32@0.28 A4/32@0.26 A4/32@0.29 A4/32@0.33 A4/32@0.3 A4/32@0.34",
+          "vc": "E2/2@0.66 A2/2@0.6",
+          "bw": "r/2. E6/4@0.3",
+          "bar": "Em7 A7@3"
+        },
+        {
+          "rn": "F#5+A4/4@0.74;chordVel=0.37 E5/8@0.62 D5/8@0.58 C5/4@0.6 A4/8@0.42 B4/8@0.49",
+          "fl": "D6/4@0.46;1);(1 r/2.",
+          "gz": "D3+A3+D4/4.@0.42;pedal=change;arp=up;chordVel=0.36,0.36 r/8 D3/16@0.33;pedal=change A3/16@0.3 C4/16@0.33 D4/16@0.35 F#4/4@0.35",
+          "pp": "F#4/32@0.38 F#4/32@0.31 F#4/32@0.32 F#4/32@0.27 F#4/32@0.28 F#4/32@0.29 F#4/32@0.23 F#4/32@0.24 F#4/32@0.2 F#4/32@0.19 F#4/32@0.2 F#4/32@0.15 r/8 r/2",
+          "vc": "D3/2@0.66 D2/4@0.62;1) r/4",
+          "bar": "tempoAt=96:66,144:60 D D7@3"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A: home; a bar behind, the bamboo has the tune itself",
+      "bars": [
+        {
+          "rn": "E5+E4/4.@0.91;chordVel=0.5 D5/16@0.68 B4/16@0.6 D5+D4/4@0.78;chordVel=0.43 E5/8@0.74 G5/8@0.85",
+          "fl": "r/2. A5/8@0.58;(1 B5/8@0.66",
+          "gz": "G2+D3+G3/4@0.59;pedal=change;arp=up;chordVel=0.5,0.5 B3/8@0.45 D4/8@0.47 G4/8@0.49 D4/8@0.42 B3/8@0.4 D4/8@0.45",
+          "pp": "r/8 B4/16@0.4 G4/16@0.35 D4/8@0.37 r/8 r/8 G4/8@0.38 B4/8@0.42 r/8",
+          "vc": "G2/2@0.76;(1 D3/4@0.62 B2/4@0.64;1)",
+          "bar": "tempo=68 G"
+        },
+        {
+          "rn": "B5+B4/4.@0.99;chordVel=0.49 A5/16@0.76 G5/16@0.7 A5+A4/4@0.83;chordVel=0.41 G5/8@0.72 E5/8@0.64",
+          "fl": "E6/4.@0.8 D6/16@0.6 B5/16@0.56 D6/2@0.64;1)",
+          "gz": "C3/8@0.57;pedal=change G3/8@0.45 D4/8@0.49 E4/8@0.51 G4/8@0.51 E4/8@0.45 D4/8@0.42 B3/8@0.39",
+          "pp": "r/8 G4/16@0.4 B4/16@0.43 D5/8@0.45 r/8 r/8 D5/16@0.4 B4/16@0.36 G4/8@0.36 r/8",
+          "vc": "C3/2@0.76;(1 G2/2@0.66;1)",
+          "bw": "E6/2@0.42 D6/2@0.32",
+          "bar": "Cmaj7"
+        },
+        {
+          "rn": "D5+G4/4@0.74;chordVel=0.37 B4/8@0.6 A4/8@0.54 B4/4@0.6 A4/4@0.53",
+          "gz": "D3/8@0.47;pedal=change G3/8@0.38 B3/4@0.4 D3+A3/4@0.4;pedal=change;arp=up;chordVel=0.34 C4/4@0.35",
+          "pp": "r/4. G4/8@0.34 r/2",
+          "vc": "D3/2@0.66;(1 D2/2@0.58",
+          "bar": "tempoAt=96:63,144:58 G/D D7sus4@3"
+        },
+        {
+          "rn": "G4+D4+G3/1@0.55;chordVel=0.39,0.39",
+          "fl": "r/4 D5/4@0.32;(1 G5/2@0.36;1)",
+          "gz": "G2+D3+B3/1@0.47;pedal=change;arp=up;chordVel=0.4,0.4",
+          "vc": "G2/1@0.56;1)",
+          "bw": "r/2 A5/8@0.34 B5/8@0.38 E6/4@0.46",
+          "bar": "G6"
+        }
+      ]
+    }
+  ]
+}

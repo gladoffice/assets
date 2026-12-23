@@ -1,0 +1,341 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Apricot Footbridge",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 76, "key": "A major", "timeSig": [2, 4]},
+  "seed": 760642,
+  "form": ["intro", "a", "a2", "b", "back", "coda"],
+  "tracks": [
+    {"id": "koto", "name": "Main melody: koto, the call", "kind": "notes", "instrument": {"preset": "koto", "params": {"brightness": 0.45, "decay": 5.5, "release": 0.6, "pluckPosition": 0.28}}, "mix": {"gainDb": 7.293, "pan": -0.22, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "flute", "name": "Bamboo flute, airy answers", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.07, "release": 0.28, "brightness": 0.35, "breath": 0.6, "chiff": 0.22, "vibratoDepth": 10, "vibratoRate": 4.5}}, "mix": {"gainDb": 4.793, "pan": 0.28, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "low", "name": "Bass koto", "kind": "notes", "instrument": {"preset": "koto", "params": {"brightness": 0.38, "decay": 5, "release": 0.6, "pluckPosition": 0.3}}, "mix": {"gainDb": 3.293, "pan": 0.06, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "sham", "name": "Shamisen, soft", "kind": "notes", "instrument": {"preset": "banjo", "params": {"brightness": 0.34, "decay": 2, "release": 0.3, "pluckPosition": 0.16}}, "mix": {"gainDb": 6.293, "pan": 0.42, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "sho", "name": "Sho (mouth organ), far back", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 0, "d513": 0, "d8": 7, "d4": 3, "d223": 1, "d2": 1, "d135": 0, "d113": 0, "d1": 0, "attack": 0.6, "release": 0.8}}, "mix": {"gainDb": 10.393, "pan": -0.4, "reverbSend": 0.45, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Plucked double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4}}, "mix": {"gainDb": 2.293, "pan": 0, "reverbSend": 0.1, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.1, "preDelayMs": 22, "damping": 0.55, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.35
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Steps: the bass koto alone",
+      "bars": [
+        {
+          "low": "A2/8.@0.46 E3/8.@0.4 B3/8@0.4",
+          "bar": "Aadd9"
+        },
+        {
+          "low": "A2/8.@0.43 F#3/8.@0.38 A3/8@0.36",
+          "bar": "D/A"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "Call and answer: koto, then flute",
+      "bars": [
+        {
+          "koto": "E5/4@0.7 C#5/8@0.56 A4/8@0.66",
+          "low": "A2/8.@0.48 E3/8.@0.42 B3/8@0.45",
+          "bar": "Aadd9"
+        },
+        {
+          "koto": "F#5/4.@0.92 E5/8@0.66",
+          "low": "D3/8.@0.51 A3/8.@0.49 C#4/8@0.48",
+          "bar": "Dmaj9"
+        },
+        {
+          "koto": "C#5/2@0.58",
+          "flute": "r/8 A4/8@0.62;(1 C#5/8@0.64 E5/8@0.74",
+          "low": "C#3/8.@0.4 A3/8.@0.36 E3/8@0.34",
+          "bar": "A/C#"
+        },
+        {
+          "flute": "C#5/16@0.42;acciaccatura B4/4.@0.66;1) r/8",
+          "low": "B2/8.@0.39 F#3/8.@0.32 D4/8@0.31",
+          "bar": "Bm7"
+        },
+        {
+          "koto": "E5/4@0.76 C#5/8@0.6 A4/8@0.72",
+          "low": "F#3/8.@0.48 C#4/8.@0.45 A3/8@0.44",
+          "bass": "F#2/2@0.53;pizz",
+          "bar": "F#m7"
+        },
+        {
+          "koto": "A4+A5/4.@0.56;chordVel=0.86 F#5/8@0.72",
+          "low": "D3/8.@0.55 A3/8.@0.5 B3/16@0.51 D4/16@0.41",
+          "bass": "D2/2@0.53",
+          "bar": "D6"
+        },
+        {
+          "koto": "E5/2@0.64",
+          "flute": "r/8 C#5/8@0.68;(1 E5/8@0.68 G#5/8@0.8",
+          "low": "C#3/8.@0.41 G#3/8.@0.36 B3/8@0.39",
+          "bass": "C#2/2@0.5",
+          "bar": "C#m7"
+        },
+        {
+          "koto": "r/4 F#4/8@0.46 E4/8@0.42",
+          "flute": "F#5/4@0.72 E5/8@0.56;1) r/8",
+          "low": "E3/8.@0.44 B3/8.@0.36 D4/8@0.38",
+          "bass": "E2/4.@0.5 E2/8@0.45",
+          "bar": "E7sus4"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "Halfway: the call walks home",
+      "bars": [
+        {
+          "koto": "E4+E5/4@0.5;chordVel=0.84 C#5/8@0.66 A4/8@0.78",
+          "low": "A2/16@0.54 E3/16@0.39 A3/16@0.39 C#4/16@0.46 A3/16@0.4 E3/16@0.4 A3/16@0.47 E3/16@0.41",
+          "bass": "A1/2@0.55",
+          "bar": "tempo=78 A"
+        },
+        {
+          "koto": "F#5/4@0.96 E5/16@0.66 F#5/16@0.76 E5/16@0.68 D5/16@0.6",
+          "low": "D3/16@0.57 A3/16@0.4 C#4/16@0.42 E4/16@0.5 C#4/16@0.41 A3/16@0.43 C#4/16@0.48 A3/16@0.41",
+          "bass": "D2/2@0.57",
+          "bar": "Dmaj9"
+        },
+        {
+          "koto": "C#5/4.@0.64 r/8",
+          "flute": "r/8 E5/8@0.72;(1 G#5/8@0.74 B5/8@0.86",
+          "low": "C#3/8.@0.45 G#3/8.@0.4 B3/8@0.38",
+          "sham": "r/8 G#4/8@0.32 r/4",
+          "bass": "C#2/2@0.52",
+          "bar": "C#m7"
+        },
+        {
+          "flute": "F#5/4.@0.68;1) r/8",
+          "low": "F#3/8.@0.44 C#4/8.@0.38 E4/8@0.39",
+          "sham": "r/8 C#5/16@0.42 E5/16@0.46 C#5/8@0.41 A4/8@0.49",
+          "bass": "F#2/2@0.53",
+          "bar": "F#m7"
+        },
+        {
+          "koto": "F#5/4@0.86 D5/8@0.7 A4/8@0.8",
+          "low": "B2/16@0.56 F#3/16@0.42 A3/16@0.42 D4/16@0.5 A3/16@0.42 F#3/16@0.43 A3/16@0.5 F#3/16@0.43",
+          "bass": "B1/2@0.57",
+          "bar": "Bm7"
+        },
+        {
+          "koto": "A4+A5/4.@0.6;chordVel=0.9 F#5/8@0.82",
+          "flute": "D5/4.@0.5;(1 C#5/8@0.46",
+          "low": "D3/16@0.58 A3/16@0.46 C#4/16@0.46 F#4/16@0.54 C#4/16@0.47 A3/16@0.47 D4/8@0.54",
+          "sham": "r/4 r/8 A4/8@0.37",
+          "bass": "D2/2@0.58",
+          "bar": "Dmaj7"
+        },
+        {
+          "koto": "E5/8@0.86 C#5/8@0.74 F#4/8@0.68 E4/8@0.58",
+          "flute": "C#5/4@0.5 B4/4@0.44;1)",
+          "low": "E3/8.@0.5 A3/8.@0.42 B3/8@0.43",
+          "bass": "E2/4@0.5 E2/4@0.39",
+          "bar": "A/E E7sus4@2"
+        },
+        {
+          "koto": "E4+A4/2@0.5;chordVel=0.9",
+          "flute": "r/8 A4/8@0.58;(1 C#5/8@0.58 E5/8@0.64",
+          "low": "A2/8.@0.49 E3/8.@0.4 A3/8@0.41",
+          "sham": "r/4 E4/16@0.36 E4/16@0.34 A4/8@0.42",
+          "bass": "A1/2@0.52",
+          "bar": "tempo=76 A"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "The quiet bridge: long flute over the sho",
+      "mix": {"flute": {"gainDb": -3.5}, "low": {"gainDb": -5.5}},
+      "bars": [
+        {
+          "flute": "A5/2@0.68;1)",
+          "low": "D3+A3/2@0.47;arp=up",
+          "sho": "A4+C#5+E5/2~A4+E5@0.57",
+          "bass": "D2/2@0.52",
+          "bar": "tempo=75 Dmaj7"
+        },
+        {
+          "koto": "r/8 A5/8@0.44 E5/8@0.38 r/8",
+          "flute": "F#5/4@0.58;(1 D5/4@0.5;1)",
+          "sho": "A4+B4+E5/2~A4@0.57",
+          "bar": "D6"
+        },
+        {
+          "flute": "B5/2~@0.78;(1",
+          "low": "B2+F#3+D4/2@0.49;arp=up",
+          "sho": "A4+D5+F#5/2~A4@0.6",
+          "bass": "B1/2@0.52",
+          "bar": "Bm7"
+        },
+        {
+          "koto": "r/8 E5/8@0.46 C#5/8@0.42 r/8",
+          "flute": "B5/4@0.78 A5/4@0.64",
+          "sho": "A4+C#5+E5/2~A4+C#5+E5@0.63",
+          "bass": "C#2/2@0.5",
+          "bar": "A/C#"
+        },
+        {
+          "flute": "F#5/2@0.52;1)",
+          "low": "F#3+C#4+E4/2@0.51;arp=up",
+          "sho": "A4+C#5+E5+G#5/2~A4+E5@0.55",
+          "bass": "F#2/2@0.51",
+          "bar": "F#m9"
+        },
+        {
+          "koto": "C#5/4@0.68 A4/8@0.68 F#4/8@0.6",
+          "sho": "A4+E5/2~A4@0.48",
+          "bar": "F#m7"
+        },
+        {
+          "koto": "D5/4.@0.82 C#5/8@0.62",
+          "sho": "A4+F#5/2~A4@0.49",
+          "bass": "B1/2@0.47",
+          "bar": "Bm7"
+        },
+        {
+          "koto": "A4/2@0.68",
+          "flute": "r/8 A4/8@0.56;(1 D5/8@0.58 F#5/8@0.68",
+          "sho": "F#4+A4+E5/2~A4@0.52",
+          "bass": "D2/2@0.46",
+          "bar": "Dmaj7"
+        },
+        {
+          "flute": "F5/2@0.74",
+          "low": "D3+A3+F4/2@0.49;arp=up",
+          "sho": "A4+B4+D5/2~A4+B4+D5@0.63",
+          "bass": "D2/2@0.5",
+          "bar": "tempo=70 Dm6"
+        },
+        {
+          "koto": "r/4 E4+E5/4@0.36;chordVel=0.5",
+          "flute": "E5/4@0.5;1) r/4",
+          "sho": "A4+B4+D5/4~B4+D5@0.52 G#4+B4+D5/8@0.51 r/8",
+          "bass": "E2/2@0.51",
+          "bar": "tempo=62 E7sus4 E7@2"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "Crossed over: the flute calls, both climb",
+      "bars": [
+        {
+          "flute": "E5/4@0.7;(1 C#5/8@0.58 A4/8@0.54",
+          "low": "A2/8.@0.39 E3/8.@0.36 B3/8@0.36",
+          "bass": "A1/2@0.52",
+          "bar": "tempo=78 Aadd9"
+        },
+        {
+          "flute": "E5/16@0.56;acciaccatura F#5/4.@0.88 E5/8@0.68",
+          "low": "D3/8.@0.42 A3/8.@0.38 C#4/16@0.37 E4/16@0.3",
+          "sham": "r/8 F#4/16@0.3 F#4/16@0.36 A4/8@0.31 r/8",
+          "bass": "D2/2@0.5",
+          "bar": "Dmaj9"
+        },
+        {
+          "koto": "r/8 A4/8@0.76 C#5/8@0.72 E5/8@0.86",
+          "flute": "C#5/2@0.56;1)",
+          "low": "C#3/8.@0.49 A3/8.@0.44 E3/8@0.43",
+          "bass": "C#2/2@0.53",
+          "bar": "A/C#"
+        },
+        {
+          "koto": "B3+F#4+D5/4.@0.6;arp=up;chordVel=0.6,0.78 A4/8@0.6",
+          "low": "r/8. F#3/8.@0.45 A3/8@0.43",
+          "sham": "r/4 D5/16@0.36 C#5/16@0.36 r/8",
+          "bass": "B1/2@0.5",
+          "bar": "Bm7"
+        },
+        {
+          "koto": "E5/4@0.86 C#5/8@0.7 A4/8@0.8",
+          "flute": "E5/4@0.66;(1 C#5/8@0.56 A4/8@0.54",
+          "low": "F#3/16@0.53 A3/16@0.42 C#4/16@0.41 E4/16@0.47 C#4/16@0.39 A3/16@0.39 C#4/16@0.46 A3/16@0.4",
+          "sham": "r/8 E5/16@0.31 F#5/16@0.37 C#5/8@0.3 A4/8@0.35",
+          "bass": "F#2/2@0.59",
+          "bar": "F#m7"
+        },
+        {
+          "koto": "A4+A5/4.@0.62;chordVel=0.92 F#5/8@0.8",
+          "flute": "A5/4.@0.84 F#5/8@0.68",
+          "low": "D3/16@0.57 A3/16@0.43 C#4/16@0.46 F#4/16@0.53 C#4/16@0.44 A3/16@0.42 D4/8@0.52",
+          "sham": "r/8 A4/16@0.31 A4/16@0.38 F#4/8@0.3 D5/8@0.38",
+          "bass": "D2/2@0.6",
+          "bar": "Dmaj7"
+        },
+        {
+          "koto": "E5/8@0.74 F#5/8@0.8 A5/8@0.88 B5/8@0.95",
+          "flute": "E5/8@0.62 F#5/8@0.7 A5/8@0.78 B5/8@0.86",
+          "low": "E3/16@0.57 B3/16@0.47 D4/16@0.45 F#4/16@0.51 D4/16@0.45 B3/16@0.45 D4/8@0.54",
+          "sho": "A4+B4+D5/2~A4@0.57",
+          "bass": "E2/4@0.6 E2/8@0.45 E2/8@0.53",
+          "bar": "E7sus4"
+        },
+        {
+          "koto": "C#5+C#6/4.@0.68;chordVel=0.98 A5/8@0.82",
+          "flute": "C#6/4.@0.92 A5/8@0.7;1)",
+          "low": "F#3/16@0.59 C#4/16@0.47 E4/16@0.47 A4/16@0.54 E4/16@0.45 C#4/16@0.47 E4/8@0.51",
+          "sham": "r/4 r/8 C#5/8@0.39",
+          "sho": "A4+C#5+E5/2~A4@0.61",
+          "bass": "F#2/2@0.6",
+          "bar": "F#m7"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "The far bank",
+      "bars": [
+        {
+          "koto": "F#5/4@0.76 D5/8@0.64 A4/8@0.72",
+          "low": "B2/8.@0.47 F#3/8.@0.41 A3/8@0.44",
+          "sho": "F#4+A4+D5/2@0.53",
+          "bass": "B1/2@0.52",
+          "bar": "tempo=76 Bm7"
+        },
+        {
+          "koto": "E5/8@0.72 C#5/8@0.64 F#4/8@0.58 E4/8@0.5",
+          "flute": "C#5/4@0.44;(1 B4/4@0.4;1)",
+          "low": "E3/4.@0.48 B3/8@0.43",
+          "bass": "E2/2@0.52",
+          "bar": "tempo=73 A/E E7sus4@2"
+        },
+        {
+          "koto": "E4+A4/2@0.46;chordVel=0.84",
+          "flute": "r/8 A4/8@0.54;(1 C#5/8@0.54 E5/8@0.6",
+          "low": "A2/8.@0.47 E3/8.@0.41 A3/8@0.43",
+          "bass": "A1/2@0.51",
+          "bar": "tempo=72 A"
+        },
+        {
+          "flute": "B4/2@0.52",
+          "low": "A2/8.@0.42 F#3/8.@0.34 A3/8@0.36",
+          "bar": "tempo=68 D/A"
+        },
+        {
+          "koto": "r/8 E5/8@0.5 C#5/8@0.42 A4/8@0.5",
+          "flute": "A4/4.@0.42;1) r/8",
+          "low": "A2/4@0.41 E3/4@0.27",
+          "bass": "A1/2@0.43",
+          "bar": "tempo=62 A"
+        },
+        {
+          "koto": "A3+E4+C#5+A5/2@0.42;arp=up;chordVel=0.42,0.46,0.56",
+          "low": "A2/2@0.42",
+          "bar": "tempo=54 A"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Cedar Ember",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 70, "key": "F minor", "timeSig": [3, 4]},
+  "seed": 181223,
+  "form": ["ember", "glow", "home"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: marimba", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.4, "decay": 2, "release": 0.8, "noise": 0.03}}, "mix": {"gainDb": 8.52, "pan": 0.06, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "low", "name": "Low marimba, the echo", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.3, "decay": 1.8, "release": 0.5, "noise": 0.02}}, "mix": {"gainDb": 5.52, "pan": -0.3, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "gtr", "name": "Nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.3, "decay": 1.5, "release": 0.4}}, "mix": {"gainDb": 1.52, "pan": 0.32, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.3, "release": 0.5}}, "mix": {"gainDb": 2.52, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello, the ember", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.3, "release": 0.6, "vibrato": 9}}, "mix": {"gainDb": 3.02, "pan": -0.14, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "hum", "name": "Velvet drone: humming voices", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.6, "release": 1.2, "breath": 0.015, "tone": 0.9}}, "mix": {"gainDb": -2.48, "pan": 0.16, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "drone", "name": "Velvet drone: low strings", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 5, "detune": 8, "cutoff": 600, "attack": 0.9, "release": 1.4}}, "mix": {"gainDb": 0.02, "pan": -0.04, "reverbSend": 0.2, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.2, "preDelayMs": 18, "damping": 0.62, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "ember",
+      "name": "The tune springs from the drone: a sixth, an octave",
+      "bars": [
+        {
+          "lead": "C4/8@0.448 Ab4/4@0.563 G4/8@0.435 Eb4/4@0.4",
+          "bass": "F2/2@0.502;pizz C2/4@0.31",
+          "drone": "F2+C3/2.~@0.44;chordVel=0.44",
+          "bar": "Fm9"
+        },
+        {
+          "lead": "F4/2@0.495 r/4",
+          "gtr": "r/4 Ab3/8@0.234 C4/8@0.339 Eb4/8@0.387 C4/8@0.293",
+          "bass": "Db2/2.@0.464;pizz",
+          "cello": "r/8 F3/2@0.408 r/8",
+          "drone": "F2+C3/2.~C3@0.447;chordVel=0.447",
+          "bar": "Dbmaj9"
+        },
+        {
+          "lead": "C4/8@0.503 C5/4@0.691 Bb4/8@0.502 G4/4@0.459",
+          "bass": "C2/2@0.496;pizz Eb2/4@0.318",
+          "drone": "Eb2+C3/2.~C3@0.477;chordVel=0.477",
+          "bar": "Abmaj7/C"
+        },
+        {
+          "lead": "Ab4/2@0.549 r/8 Eb4/8@0.336",
+          "gtr": "r/4 Db4/8@0.403 C4/8@0.342 Ab3/8@0.246 F3/8@0.289",
+          "bass": "Bb1/2.@0.475;pizz",
+          "cello": "r/8 Ab3/2@0.447 r/8",
+          "drone": "F2+C3/2.~@0.466;chordVel=0.466",
+          "bar": "Bbm9"
+        },
+        {
+          "lead": "F4/8@0.429 Ab4/8@0.501 C5/4.@0.664 Bb4/8@0.492",
+          "gtr": "F3/8@0.323 C4/8@0.255 Ab3/8@0.198 Eb4/8@0.298 C4/4@0.256",
+          "bass": "Db2/2@0.51;pizz Ab2/4@0.321",
+          "hum": "C4/2.~@0.305",
+          "drone": "F2+C3/2.~C3@0.492;chordVel=0.492",
+          "bar": "Dbmaj9"
+        },
+        {
+          "lead": "Ab4/8@0.536 G4/8@0.463 Eb4/4.@0.486 r/8",
+          "gtr": "Eb3/8@0.325 Ab3/8@0.195 C4/8@0.284 G4/8@0.328 C4/8@0.267 Ab3/8@0.184",
+          "bass": "Eb2/2.@0.458;pizz",
+          "cello": "r/4 Eb3/2@0.426",
+          "hum": "C4/2.@0.315",
+          "drone": "Eb2+C3/2.~C3@0.476;chordVel=0.476",
+          "bar": "Abmaj7/Eb"
+        },
+        {
+          "lead": "Db4/8@0.386 F4/8@0.454 Ab4/4.@0.594 G4/8@0.466",
+          "gtr": "Bb2/8@0.268 F3/8@0.256 Ab3/8@0.213 C4/8@0.3 Ab3/4@0.19",
+          "bass": "Bb1/4.@0.511;pizz F2/4.@0.346",
+          "hum": "Ab3/2.@0.328",
+          "drone": "F2+C3/2.~C3@0.475;chordVel=0.475",
+          "bar": "Bbm9"
+        },
+        {
+          "lead": "F4/8@0.454 Eb4/8@0.408 G4/4.@0.523 r/8",
+          "gtr": "C3+G3+Bb3+Eb4/2.@0.283;arp=up;chordVel=0.216,0.206,0.273",
+          "bass": "C2/2.@0.458;pizz",
+          "cello": "r/4 G3/2@0.441",
+          "hum": "Bb3/2.@0.299",
+          "drone": "G2+C3/2.@0.44;chordVel=0.44",
+          "bar": "Cm7"
+        }
+      ]
+    },
+    {
+      "id": "glow",
+      "name": "The drone rises a semitone; the cello answers",
+      "bars": [
+        {
+          "lead": "F5/8@0.624 Ab4/4@0.51 Bb4/8@0.508 Db5/4@0.585",
+          "gtr": "Db3+Ab3+Eb4/4.@0.296;arp=up;chordVel=0.237,0.329 Ab3+F4/4.@0.209;arp=up;chordVel=0.291",
+          "bass": "Db2/4.@0.544;pizz Ab2/4.@0.367",
+          "hum": "F4/2.~@0.391",
+          "drone": "Ab2+Db3/2.~@0.534;chordVel=0.534",
+          "bar": "Dbadd9"
+        },
+        {
+          "lead": "C5/2@0.605 r/4",
+          "low": "r/4 F3/8@0.303 Ab3/8@0.342 C4/8@0.357 Ab3/8@0.302",
+          "gtr": "F3+C4/4.@0.266;arp=up;chordVel=0.281 r/4.",
+          "bass": "F2/2.@0.501;pizz",
+          "cello": "r/2 Ab3/8@0.42;(1 Bb3/8@0.482",
+          "hum": "F4/2.@0.348",
+          "drone": "Ab2+Db3/2.~Db3@0.539;chordVel=0.539",
+          "bar": "Dbmaj7/F"
+        },
+        {
+          "low": "Gb2/8@0.359 Db3/8@0.279 F3/8@0.291 Bb3/8@0.345 F3/8@0.28 Db3/8@0.264",
+          "bass": "Gb2/2.@0.521;pizz",
+          "cello": "Db4/4@0.555 F4/4.@0.652 Eb4/8@0.56",
+          "drone": "Gb2+Db3/2.~@0.529;chordVel=0.529",
+          "bar": "Gbmaj7"
+        },
+        {
+          "low": "Gb2/8@0.35 Bb2/8@0.264 Eb3/8@0.29 Bb3/8@0.354 Gb3/8@0.29 Eb3/8@0.259",
+          "bass": "Eb2/2@0.476;pizz Gb2/4@0.351",
+          "cello": "Db4/4.@0.557 Bb3/8@0.48 Gb3/4@0.413;1)",
+          "drone": "Gb2+Db3/2.@0.504;chordVel=0.504",
+          "bar": "Ebm7"
+        },
+        {
+          "lead": "Eb5/8@0.661 Gb4/4@0.534 Ab4/8@0.515 C5/4@0.624",
+          "gtr": "Ab2+Eb3+C4/4.@0.318;arp=up;chordVel=0.356,0.354 Gb3+C4/4.@0.266;arp=up;chordVel=0.296",
+          "bass": "Ab1/4.@0.583;pizz Eb2/4.@0.393",
+          "hum": "Gb4/2.@0.406",
+          "drone": "Ab2+Eb3/2.@0.541;chordVel=0.541",
+          "bar": "Ab7"
+        },
+        {
+          "lead": "Bb4/2@0.588 r/4",
+          "low": "r/4 F3/8@0.319 Ab3/8@0.345 Db4/8@0.379 Ab3/8@0.302",
+          "gtr": "Bb2+F3+Db4/4.@0.225;arp=up;chordVel=0.274,0.314 r/4.",
+          "bass": "Bb1/2.@0.528;pizz",
+          "cello": "r/4 Db4/8@0.493;(1 C4/8@0.471 Ab3/4@0.437",
+          "hum": "F4/2.~@0.366",
+          "drone": "Ab2+Db3/2.~Db3@0.525;chordVel=0.525",
+          "bar": "Bbm7"
+        },
+        {
+          "lead": "Db5/8@0.668 F4/4@0.525 Gb4/8@0.537 Bb4/4@0.629",
+          "gtr": "Gb2/8@0.349 Db3/8@0.291 F3/8@0.326 Bb3/4.@0.29",
+          "bass": "Gb1/4.@0.592;pizz Db2/4.@0.396",
+          "cello": "Bb3/2.@0.474",
+          "hum": "F4/2.@0.385",
+          "drone": "Gb2+Db3/2.~Db3@0.537;chordVel=0.537",
+          "bar": "Gbmaj7"
+        },
+        {
+          "lead": "C5/8@0.713 E4/4@0.526 G4/8@0.557 Bb4/8@0.609 r/8",
+          "gtr": "E3/8@0.338 G3/8@0.249 Bb3/8@0.256 E4/4.@0.348",
+          "bass": "C2/2.@0.551;pizz",
+          "cello": "Db4/2@0.53 C4/4@0.409;1)",
+          "hum": "E4/2.@0.352",
+          "drone": "G2+Db3/2@0.491;chordVel=0.491 G2+C3/4@0.431;chordVel=0.431",
+          "bar": "C7b9"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "The return: a tenth, and the low marimba echoes",
+      "bars": [
+        {
+          "lead": "C4/8@0.566 C4+Ab4/4@0.368;chordVel=0.708 G4/8@0.56 G3+Eb4/4@0.256;chordVel=0.492",
+          "gtr": "F2/8@0.357 C3/8@0.34 Ab3/8@0.252 C4/8@0.344 G3/8@0.258 C3/8@0.302",
+          "bass": "F1/2@0.637;pizz C2/4@0.408",
+          "cello": "F3/2.@0.412;(1",
+          "drone": "F2+C3/2.~@0.537;chordVel=0.537",
+          "bar": "Fm9"
+        },
+        {
+          "lead": "Ab3+F4/2@0.325;chordVel=0.625 r/4",
+          "low": "r/4 C3/8@0.406 Ab3/4@0.535 G3/8@0.43",
+          "gtr": "F3+Ab3+C4/4.@0.311;arp=up;chordVel=0.237,0.329 r/4.",
+          "bass": "Db2/2.@0.557;pizz",
+          "cello": "Ab3/2@0.459 Bb3/4@0.488",
+          "drone": "F2+C3/2.~C3@0.546;chordVel=0.546",
+          "bar": "Dbmaj9"
+        },
+        {
+          "lead": "C4/8@0.628 Eb4+C5/4@0.418;chordVel=0.803 Bb4/8@0.607 Eb4+G4/4@0.286;chordVel=0.549",
+          "low": "Eb3/4@0.394 r/2",
+          "gtr": "C3/8@0.447 Eb3/8@0.327 Ab3/8@0.262 Eb4/8@0.351 Ab3/8@0.245 Eb3/8@0.304",
+          "bass": "C2/2@0.611;pizz Eb2/4@0.411",
+          "cello": "C4/2.@0.533",
+          "drone": "Eb2+C3/2.@0.551;chordVel=0.551",
+          "bar": "Abmaj7/C"
+        },
+        {
+          "lead": "F4+Ab4/2@0.36;chordVel=0.692 r/4",
+          "low": "r/4 Db3/8@0.413 C4/4@0.571 Bb3/8@0.457",
+          "gtr": "Bb2+F3+Ab3+Db4/4.@0.269;arp=up;chordVel=0.328,0.25,0.375 r/4.",
+          "bass": "Bb1/2.@0.58;pizz",
+          "cello": "Db4/4.@0.579 Eb4/4.@0.631",
+          "drone": "F2+Db3/2.~Db3@0.561;chordVel=0.561",
+          "bar": "Bbm9"
+        },
+        {
+          "lead": "C4/8@0.683 G4+Eb5/4@0.478;chordVel=0.919 F4+Db5/8@0.367;chordVel=0.706 Db4+Bb4/4@0.328;chordVel=0.63",
+          "low": "G3/4@0.435 r/2",
+          "gtr": "Eb3/8@0.468 Bb3/8@0.277 Db4/8@0.369 G4/8@0.394 Db4/8@0.358 Bb3/8@0.246",
+          "bass": "Eb2/4.@0.673;pizz Bb1/4.@0.46",
+          "cello": "F4/2@0.603 G4/4@0.52",
+          "hum": "r/4 Db4/2@0.454",
+          "drone": "Eb2+Db3/2.~Eb2@0.605;chordVel=0.605",
+          "bar": "Eb9"
+        },
+        {
+          "lead": "Eb4+C5/2@0.424;chordVel=0.816 r/4",
+          "low": "r/4 C3/8@0.432 Eb4/4@0.607 Db4/8@0.482",
+          "gtr": "Ab2+Eb3+C4/4.@0.327;arp=up;chordVel=0.366,0.363 r/4.",
+          "bass": "Ab1/2.@0.629;pizz",
+          "cello": "Eb4/2.@0.609",
+          "hum": "Ab3/2.~@0.443",
+          "drone": "Eb2+C3/2.@0.569;chordVel=0.569",
+          "bar": "Abmaj7"
+        },
+        {
+          "lead": "F4+Db5/8@0.353;chordVel=0.678 C5/8@0.643 F4+Ab4/4@0.32;chordVel=0.614 Db4+F4/4@0.267;chordVel=0.513",
+          "low": "Bb3/4@0.409 r/2",
+          "gtr": "Bb2/8@0.289 F3/8@0.277 Ab3/8@0.227 Db4/8@0.339 Ab3/8@0.214 F3/8@0.246",
+          "bass": "Bb1/2@0.561;pizz F2/4@0.368",
+          "cello": "Db4/2.@0.522",
+          "hum": "Ab3/2.@0.377",
+          "drone": "F2+Db3/2.@0.551;chordVel=0.551",
+          "bar": "Bbm9"
+        },
+        {
+          "lead": "F4/8@0.488 E4/8@0.469 G4/4.@0.571 r/8",
+          "low": "r/2 G3/8@0.299 Bb3/8@0.332",
+          "gtr": "C3+G3+Bb3/2@0.292;arp=up;chordVel=0.224,0.237 r/4",
+          "bass": "C2/2.@0.494;pizz",
+          "cello": "C4/4@0.448 Bb3/4@0.387;1) r/4",
+          "hum": "G3/2@0.321 r/4",
+          "drone": "G2+C3/2.@0.485;chordVel=0.485",
+          "bar": "C7"
+        }
+      ]
+    }
+  ]
+}

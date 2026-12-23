@@ -1,0 +1,303 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Apricot Pendulum",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 77, "key": "Ab major", "timeSig": [4, 4]},
+  "seed": 771604,
+  "form": ["intro", "theme", "middle", "return", "coda"],
+  "tracks": [
+    {"id": "bells", "name": "Main melody: brass bells", "kind": "notes", "instrument": {"preset": "bell", "params": {"index": 3.4, "indexDecay": 2.2, "decay": 0.95, "release": 0.85}}, "mix": {"gainDb": 5.917, "pan": 0.04, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "chimes", "name": "Small brass bells", "kind": "notes", "instrument": {"preset": "bell", "params": {"index": 2.6, "indexDecay": 3, "decay": 1.6, "release": 1.2}}, "mix": {"gainDb": 0.917, "pan": 0.36, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "marimba", "name": "Marimba", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.55, "decay": 1.35, "release": 0.3}}, "mix": {"gainDb": 0.917, "pan": -0.2, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "guitar", "name": "Nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {}}, "mix": {"gainDb": -3.583, "pan": 0.28, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "clar", "name": "Clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {}}, "mix": {"gainDb": -1.583, "pan": -0.3, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"release": 0.5}}, "mix": {"gainDb": 0.917, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "block", "name": "Woodblock", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"size": 8.6, "decay": 0.8, "brightness": 0.35}}, "mix": {"gainDb": 0.917, "pan": 0.42, "reverbSend": 0.2, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2, "preDelayMs": 20, "damping": 0.5, "wet": 0.22},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.5
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Pendulum",
+      "bars": [
+        {
+          "chimes": "r/2 Eb6/2@0.4",
+          "marimba": "Ab2/8@0.54 Eb3/8@0.41 C4/8@0.47 Eb3/8@0.44 Ab2/8@0.55 Eb3/8@0.44 Bb3/8@0.51 Eb3/8@0.48",
+          "block": "r/4 C5/4@0.5 r/4 C5/4@0.41",
+          "bar": "Ab"
+        },
+        {
+          "chimes": "r/2 F6/2@0.36",
+          "marimba": "Ab2/8@0.6 F3/8@0.47 Db4/8@0.52 F3/8@0.47 Ab2/8@0.57 F3/8@0.46 Db4/4@0.48",
+          "block": "r/4 C5/4@0.5 r/4 C5/8@0.41 C5/8@0.31",
+          "bar": "Db/Ab"
+        }
+      ]
+    },
+    {
+      "id": "theme",
+      "name": "Theme",
+      "bars": [
+        {
+          "bells": "Eb5/4.@0.57;(1 Db5/16@0.41 C5/16@0.45 Ab5/4.@0.67 G5/8@0.51",
+          "marimba": "Ab2/8@0.52 Eb3/8@0.4 C4/8@0.46 Eb3/8@0.4 Ab2/8@0.49 Eb3/8@0.39 C4/8@0.44 Eb3/8@0.39",
+          "block": "r/4 C5/4@0.42 r/4 C5/4@0.34",
+          "bar": "Ab"
+        },
+        {
+          "bells": "F5/2.@0.55;1) r/4",
+          "marimba": "Db3/8@0.5 Ab3/8@0.37 C4/8@0.43 Ab3/8@0.41 Db3/8@0.51 Ab3/8@0.43 Ab3/16@0.47 C4/16@0.41 F4/8@0.44",
+          "block": "r/4 C5/4@0.4 r/4 C5/4@0.33",
+          "bar": "Dbmaj7"
+        },
+        {
+          "bells": "F5/4.@0.6;(1 Eb5/16@0.44 Db5/16@0.48 Bb5/4.@0.73 Ab5/8@0.55",
+          "marimba": "Bb2/8@0.55 F3/8@0.4 Db4/8@0.48 F3/8@0.42 Bb2/8@0.52 F3/8@0.41 Ab3/8@0.46 F3/8@0.44",
+          "bass": "Bb1/2@0.64;pizz F2/2@0.61",
+          "block": "r/4 C5/4@0.43 r/4 C5/4@0.35",
+          "bar": "Bbm7"
+        },
+        {
+          "bells": "G5/2@0.61;1) r/8 Eb5/8@0.49;(1 G5/8@0.56 Bb5/8@0.64",
+          "marimba": "G2/8@0.52 Eb3/8@0.4 Bb3/8@0.45 Eb3/8@0.43 G2/8@0.52 Eb3/8@0.44 Db4/8@0.49 Bb3/8@0.45",
+          "bass": "G1/2@0.6 Bb1/2@0.59",
+          "block": "r/4 C5/4@0.43 r/4 C5/8@0.35 C5/8@0.27",
+          "bar": "Eb7/G"
+        },
+        {
+          "bells": "C6/4.@0.77 Bb5/16@0.57 Ab5/16@0.61 Eb6/4.@0.89 Db6/8@0.7",
+          "marimba": "C3/8@0.58 Ab3+Eb4/8@0.45 Eb3/8@0.51 Ab3+Eb4/8@0.48 C3/8@0.57 Ab3+Eb4/8@0.49 Eb3/8@0.53 Ab3/8@0.51",
+          "clar": "C4/4.@0.44;(1 Db4/8@0.46 Eb4/2@0.52",
+          "bass": "C2/2@0.64 Eb2/2@0.65",
+          "block": "r/4 C5/4@0.48 r/4 C5/4@0.39",
+          "bar": "Ab/C"
+        },
+        {
+          "bells": "C6/4@0.76 Bb5/8@0.62 Ab5/8@0.56 F5/4.@0.59;1) Ab5/8@0.58;(1",
+          "marimba": "F2/8@0.62 Ab3+Eb4/8@0.48 C3/8@0.51 Ab3+Eb4/8@0.47 Db3/8@0.55 Ab3+Db4/8@0.47 F3/8@0.48 Ab3+Db4/8@0.44",
+          "clar": "Ab4/2@0.58 F4/2@0.5;1)",
+          "bass": "F2/2@0.66 Db2/2@0.62",
+          "block": "r/4 C5/4@0.46 r/8 C5/8@0.29 C5/4@0.38",
+          "bar": "Fm7 Db@3"
+        },
+        {
+          "bells": "Bb5/4.@0.72 Ab5/16@0.53 G5/16@0.52 Eb5/8@0.5 F5/8@0.57 G5/4@0.66",
+          "marimba": "Eb3/8@0.58 Ab3+Db4/8@0.45 Bb2/8@0.5 Ab3+Db4/8@0.44 Eb3/8@0.55 G3+Db4/8@0.43 Bb2/8@0.47 G3+Db4/8@0.44",
+          "clar": "F4/4@0.48;(1 Eb4/4@0.46 Db4/2@0.47",
+          "bass": "Eb2/2@0.63 Bb1/4@0.59 Eb2/4@0.54",
+          "block": "r/4 C5/4@0.45 r/4 C5/4@0.37",
+          "bar": "Eb7sus4 Eb7@3"
+        },
+        {
+          "bells": "Ab5/2@0.58;1) r/2",
+          "marimba": "Ab2/8@0.57 Eb3/8@0.41 C4/8@0.47 Eb3/8@0.41 Ab3+C4/4@0.49 r/4",
+          "clar": "C4/1~@0.46",
+          "bass": "Ab1/2.@0.6 r/4",
+          "block": "r/4 C5/4@0.44 C5/4@0.36 C5/4@0.27",
+          "bar": "Ab"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "bars": [
+        {
+          "bells": "G5/8@0.58;(1 C6/8@0.67 E6/2.@0.82",
+          "marimba": "C3/4@0.56 G3+E4/4@0.48 G2/4@0.53 G3+E4/4@0.45",
+          "guitar": "C3/8@0.61 G3/16@0.5 C4/16@0.45 E4/8@0.55 C4/16@0.49 G3/16@0.45 C3/8@0.61 G3/16@0.51 C4/16@0.47 E4/8@0.54 D4/16@0.5 C4/16@0.5",
+          "clar": "C4/2@0.52 E4/4@0.55 G4/4@0.6;1)",
+          "bass": "C3/1@0.52;(1;arco",
+          "bar": "key={C major} C"
+        },
+        {
+          "bells": "D6/2@0.68;1) r/2",
+          "marimba": "B2/4@0.52 G3+D4/4@0.44 D3/4@0.5 G3+D4/4@0.45",
+          "guitar": "B2/8@0.63 G3/16@0.5 B3/16@0.47 D4/8@0.55 B3/16@0.47 G3/16@0.47 D3/8@0.57 G3/16@0.48 B3/16@0.45 D4/4@0.5",
+          "clar": "B4/4.@0.66;(1 C5/8@0.6 D5/4@0.7 B4/4@0.58",
+          "bass": "B2/1@0.49",
+          "bar": "G/B"
+        },
+        {
+          "bells": "E5/8@0.54;(1 A5/8@0.62 C6/2.@0.75",
+          "marimba": "A2/4@0.54 G3+C4/4@0.46 E3/4@0.49 G3+C4/4@0.44",
+          "guitar": "A2/8@0.59 E3/16@0.47 G3/16@0.44 C4/8@0.52 G3/16@0.49 E3/16@0.44 A2/8@0.59 E3/16@0.49 G3/16@0.44 C4/8@0.53 B3/16@0.48 A3/16@0.46",
+          "clar": "C5/2.@0.64;1) A4/8@0.5;(1 G4/8@0.46",
+          "bass": "A2/1@0.51;1)",
+          "bar": "Am7"
+        },
+        {
+          "bells": "A5/2@0.63 G5/2@0.55;1)",
+          "marimba": "F2/4@0.53 A3+C4/4@0.46 G2/4@0.51 B3+D4/8@0.47 G3/8@0.43",
+          "guitar": "F2/8@0.61 C3/16@0.46 F3/16@0.45 A3/8@0.53 F3/16@0.49 C3/16@0.44 G2/8@0.59 D3/16@0.51 G3/16@0.45 B3/4@0.54",
+          "clar": "F4/4@0.5 A4/4@0.56 B4/4@0.62 D5/4@0.68",
+          "bass": "F2/2@0.51;(1 G2/2@0.5",
+          "bar": "F G@3"
+        },
+        {
+          "bells": "G5/4.@0.63;(1 A5/16@0.55 A#5/16@0.6 C6/4.@0.76 E6/8@0.82",
+          "marimba": "E3/8@0.52 G3+C4/8@0.42 C3/8@0.49 G3+C4/8@0.44 E3/8@0.56 A#3+C4/8@0.48 C3/8@0.52 A#3+E4/8@0.5",
+          "guitar": "C3/8@0.58 G3/16@0.49 C4/16@0.46 E4/8@0.54 C4/16@0.51 G3/16@0.48 C3/8@0.61 G3/16@0.53 A#3/16@0.5 E4/8@0.59 C4/16@0.56 E4/16@0.54",
+          "clar": "C5/2@0.66 A#4/2@0.66;1)",
+          "bass": "E2/1@0.58",
+          "block": "r/4 C5/4@0.42 r/4 C5/4@0.34",
+          "bar": "C/E C7/E@3"
+        },
+        {
+          "bells": "F6/2@0.95 Eb6/8@0.76 Db6/8@0.7 C6/4@0.74;1)",
+          "marimba": "F2/8@0.71 Ab3+C4/8@0.56 C3/8@0.6 Ab3+C4/8@0.55 F3/8@0.65 Ab3+Eb4/8@0.53 C3/8@0.55 Ab3+Eb4/8@0.51",
+          "guitar": "F2/8@0.73 C3/16@0.58 Ab3/16@0.56 C4/8@0.63 Ab3/16@0.59 C3/16@0.54 F3/8@0.67 Ab3/16@0.56 C4/16@0.54 Eb4/4@0.61",
+          "clar": "Ab4/2.@0.68;(1 G4/8@0.56 F4/8@0.52",
+          "bass": "F2/1@0.62;1)",
+          "block": "r/4 C5/4@0.5 r/4 C5/4@0.41",
+          "bar": "key={Ab major} Fm7"
+        },
+        {
+          "bells": "Ab5/4.@0.7;(1 G5/16@0.52 F5/16@0.52 Db6/4.@0.77 C6/8@0.6",
+          "marimba": "Db3/8@0.65 Ab3+C4/8@0.5 Ab2/8@0.54 Ab3+C4/8@0.5 Bb2/8@0.57 Ab3+Db4/8@0.48 F3/8@0.51 Ab3+Db4/8@0.44",
+          "guitar": "Db3+Ab3+C4+F4/2@0.67;arp=up Bb2+F3+Ab3+Db4/2@0.59;arp=up",
+          "clar": "F4/4.@0.54 G4/8@0.52 Ab4/2~@0.57",
+          "bass": "Db2/2@0.59;(1 Bb1/2@0.55",
+          "block": "r/4 C5/4@0.46 r/8 C5/8@0.29 C5/4@0.38",
+          "bar": "Dbmaj7 Bbm7@3"
+        },
+        {
+          "bells": "Bb5/2@0.6;1) r/2",
+          "marimba": "Eb3/8@0.62 Ab3+Db4/8@0.48 Bb2/8@0.49 Ab3+Db4/8@0.44 G3+Db4/4@0.52 r/4",
+          "guitar": "Eb3+Ab3+Bb3+Db4/2@0.57;arp=up r/2",
+          "clar": "Ab4/2@0.56 G4/4@0.44;1) r/4",
+          "bass": "Eb2/2@0.53;1) r/2",
+          "block": "C5/4@0.42 C5/4@0.26 C5/4@0.34 C5/4@0.26",
+          "bar": "ramp=70:1 Eb7sus4 Eb7@3"
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "name": "Return",
+      "bars": [
+        {
+          "bells": "Eb5/4.@0.7;(1 Db5/16@0.51 C5/16@0.55 Ab5/4.@0.82 G5/8@0.62",
+          "marimba": "Ab2/8@0.58 Eb3/8@0.45 Ab3+C4/8@0.51 Eb3/8@0.47 Ab2/8@0.58 Eb3/8@0.47 Ab3+C4/8@0.52 Eb3/8@0.47",
+          "bass": "Ab1/2@0.69;pizz Eb2/2@0.66",
+          "block": "r/4 C5/4@0.48 r/4 C5/4@0.39",
+          "bar": "tempo=77 Ab"
+        },
+        {
+          "bells": "F5/2.@0.68;1) r/4",
+          "chimes": "r/4 Ab6/4.@0.5;(1 G6/8@0.38 F6/4@0.44;1)",
+          "marimba": "Db3/8@0.61 Ab3/8@0.47 C4+F4/8@0.52 Ab3/8@0.48 Db3/8@0.55 Ab3/8@0.47 C4/8@0.49 Ab3/8@0.44",
+          "bass": "Db2/2@0.66 Ab1/4@0.64 C2/4@0.57",
+          "block": "r/4 C5/4@0.46 r/4 C5/4@0.38",
+          "bar": "Dbmaj7"
+        },
+        {
+          "bells": "F5/4.@0.71;(1 Eb5/16@0.53 Db5/16@0.57 Bb5/4.@0.86 Ab5/8@0.66",
+          "marimba": "Bb2/8@0.58 F3/8@0.47 Ab3+Db4/8@0.53 F3/8@0.47 Bb2/8@0.59 F3/8@0.47 Ab3+Db4/8@0.53 F3/8@0.5",
+          "clar": "r/2 F4/4@0.46;(1 Ab4/4@0.52",
+          "bass": "Bb1/2@0.69 F2/2@0.66",
+          "block": "r/4 C5/8@0.48 C5/8@0.3 r/4 C5/4@0.39",
+          "bar": "Bbm7"
+        },
+        {
+          "bells": "G5/2@0.72;1) r/8 Eb5/8@0.58;(1 G5/8@0.66 Bb5/8@0.74",
+          "chimes": "r/4 Bb6/4.@0.52;(1 Ab6/8@0.4 G6/4@0.46;1)",
+          "marimba": "G2/8@0.57 Eb3/8@0.46 Bb3+Db4/8@0.5 Eb3/8@0.47 G2/8@0.58 Eb3/8@0.51 Bb3/16@0.55 Db4/16@0.5 Eb4/8@0.52",
+          "clar": "G4/2@0.55 Bb4/2@0.6",
+          "bass": "G1/2@0.66 Bb1/4@0.67 Eb2/4@0.6",
+          "block": "r/4 C5/4@0.48 r/4 C5/8@0.39 C5/8@0.3",
+          "bar": "Eb7/G"
+        },
+        {
+          "bells": "C6/4.@0.82 Bb5/16@0.62 Ab5/16@0.67 Ab6/4.@0.93 G6/8@0.73",
+          "chimes": "Ab5/4.@0.6;(1 G5/16@0.45 F5/16@0.47 C6/4.@0.68 Bb5/8@0.52",
+          "marimba": "C3/8@0.67 Ab3+Eb4/8@0.54 Eb3/8@0.6 Ab3+Eb4/8@0.55 C3/8@0.65 Ab3+Eb4/8@0.56 Eb3/8@0.59 Ab3+Eb4/8@0.55",
+          "guitar": "C3+Ab3+C4+Eb4/2@0.66;arp=up Ab2+Eb3+Ab3+C4/2@0.63;arp=up",
+          "clar": "C5/4.@0.68 Bb4/8@0.6 Ab4/2@0.63",
+          "bass": "C2/2@0.74 Eb2/4@0.71 C2/4@0.66",
+          "block": "r/4 C5/8@0.54 C5/8@0.33 r/4 C5/4@0.44",
+          "bar": "Ab/C"
+        },
+        {
+          "bells": "F6/2@0.8 E6/4.@0.68 Db6/8@0.53",
+          "chimes": "Ab5/2@0.55;1) r/2",
+          "marimba": "F2/8@0.68 Ab3+Eb4/8@0.54 C3/8@0.59 Ab3+Eb4/8@0.52 Db3/8@0.6 E3+Bb3/8@0.5 Ab2/8@0.5 E3+Bb3/8@0.45",
+          "guitar": "F2+C3+Ab3+Eb4/2@0.67;arp=up Db3+Ab3+Bb3+E4/2@0.6;arp=up",
+          "clar": "C5/2@0.62 Bb4/2@0.58;1)",
+          "bass": "F2/2@0.73 Db2/2@0.68",
+          "block": "r/4 C5/4@0.5 r/8 C5/8@0.31 C5/4@0.41",
+          "bar": "Fm7 Dbm6@3"
+        },
+        {
+          "bells": "Bb5/4.@0.7 Ab5/16@0.52 G5/16@0.52 Eb5/8@0.5 F5/8@0.57 G5/4@0.66",
+          "marimba": "Eb3/8@0.58 Ab3+Db4/8@0.47 Bb2/8@0.5 Ab3+Db4/8@0.45 Eb3/8@0.55 G3+Db4/8@0.46 Bb3/8@0.49 Db4/8@0.46",
+          "guitar": "Eb3+Ab3+Bb3+Db4/2@0.62;arp=up Eb3+G3+Db4/2@0.57;arp=up",
+          "clar": "F4/4@0.52;(1 Eb4/4@0.5 Db4/2@0.5",
+          "bass": "Eb2/2@0.66 Bb1/4@0.64 Eb2/4@0.57",
+          "block": "r/4 C5/4@0.47 r/4 C5/4@0.39",
+          "bar": "Eb7sus4 Eb7@3"
+        },
+        {
+          "bells": "Ab5/2@0.6;1) r/8 Ab5/8@0.49;(1 Bb5/8@0.55 C6/8@0.62",
+          "marimba": "F2/8@0.52 C3/8@0.42 Ab3/8@0.46 C3/8@0.4 F3/8@0.52 C3/8@0.43 Ab3/8@0.48 C4/8@0.42",
+          "clar": "C4/2.@0.46;1) r/4",
+          "bass": "F2/2@0.63 C2/4@0.59 Eb2/4@0.54",
+          "block": "r/4 C5/4@0.42 r/4 C5/8@0.34 C5/8@0.26",
+          "bar": "Fm7"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda",
+      "bars": [
+        {
+          "bells": "Db6/4.@0.73 C6/16@0.53 Bb5/16@0.52 Ab5/2@0.61;1)",
+          "marimba": "Db3/8@0.58 Ab3/8@0.44 Db4/8@0.49 Ab3/8@0.42 Db3/8@0.52 E3/8@0.42 Bb3/8@0.46 E3/8@0.39",
+          "guitar": "Db3+Ab3+Db4+F4/2@0.55;arp=up Db3+Ab3+Bb3+E4/2@0.5;arp=up",
+          "clar": "F4/2@0.5;(1 E4/2@0.52",
+          "bass": "Db2/1@0.5;(1;arco",
+          "block": "r/4 C5/4@0.38 r/4 C5/4@0.31",
+          "bar": "Db Dbm6@3"
+        },
+        {
+          "bells": "Eb5/4.@0.53;(1 Db5/16@0.38 C5/16@0.41 Ab5/4.@0.59 G5/8@0.46",
+          "marimba": "Eb3/8@0.55 Ab3/8@0.39 C4/8@0.45 Ab3/8@0.38 Eb3/8@0.48 Bb3/8@0.35 Db4/8@0.39 Bb3/8@0.33",
+          "clar": "Eb4/2@0.46 Db4/2@0.43",
+          "bass": "Eb2/1@0.48",
+          "block": "r/4 C5/4@0.33 r/4 C5/4@0.27",
+          "bar": "ramp=60:3 Ab/Eb Eb7@3"
+        },
+        {
+          "bells": "Ab5/1@0.51;1)",
+          "chimes": "r/4 Eb6/4@0.44 C6/4@0.38 Eb6/4@0.33",
+          "marimba": "Ab2/4@0.53 Eb3/4@0.45 C4/4@0.45 Eb3/4@0.38",
+          "clar": "C4/1~@0.42",
+          "bass": "Ab1/1~@0.47",
+          "block": "r/4 C5/4@0.3 r/2",
+          "bar": "Ab"
+        },
+        {
+          "bells": "Eb5+Ab5+C6/1@0.4;arp=up;chordVel=0.47,0.52",
+          "chimes": "r/2 Ab6/2@0.36",
+          "marimba": "Ab2+Ab3+C4/2@0.46;arp=up r/2",
+          "guitar": "Ab2+Eb3+Ab3+C4/1@0.49;arp=up",
+          "clar": "C4/1@0.36;1)",
+          "bass": "Ab1/1@0.43;1)",
+          "block": "r/2 C5/2@0.25",
+          "bar": "Ab"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Pearls After Firelight",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 120, "key": "Eb major", "timeSig": [4, 4]},
+  "seed": 61224,
+  "form": ["i", "a", "b", "r", "o"],
+  "tracks": [
+    {"id": "bells", "name": "Main melody: bells (soft mallets)", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.85, "decay": 1.5, "release": 0.6, "tremolo": 0.2, "tremoloRate": 4.2}}, "mix": {"gainDb": 5.828, "pan": 0.04, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "small", "name": "Small bells", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.25, "decay": 1.8, "release": 0.9, "noise": 0.02}}, "mix": {"gainDb": 1.328, "pan": 0.32, "reverbSend": 0.42, "mute": false, "solo": false}},
+    {"id": "pipa", "name": "Pipa", "kind": "notes", "instrument": {"preset": "pipa", "params": {"brightness": 0.58, "decay": 2.2, "release": 0.14, "pluckPosition": 0.36, "body": 0.5}}, "mix": {"gainDb": 5.328, "pan": 0.24, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "zheng", "name": "Guzheng", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.6, "decay": 4.6, "release": 0.6, "detune": 2}}, "mix": {"gainDb": 1.828, "pan": -0.28, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "strings", "name": "Strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.36, "release": 0.7}}, "mix": {"gainDb": -0.172, "pan": -0.1, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4, "release": 0.4}}, "mix": {"gainDb": 2.828, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}},
+    {"id": "drum", "name": "Tanggu (soft barrel drum)", "kind": "notes", "instrument": {"preset": "taiko", "params": {"pitch": 150, "decay": 2.8, "brightness": 0.34, "noise": 0.14}}, "mix": {"gainDb": 3.828, "pan": -0.06, "reverbSend": 0.24, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.3, "preDelayMs": 22, "damping": 0.5, "wet": 0.22},
+    "driveDb": 0,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "i",
+      "name": "Intro: a sweep and three pearls",
+      "bars": [
+        {
+          "bells": "r/2. Eb5/4@0.62",
+          "small": "r/2 Bb6/8@0.46 G6/8@0.41 F6/4@0.36",
+          "zheng": "Bb3/16@0.32 C4/16@0.36 Eb4/16@0.4 F4/16@0.44 G4/16@0.48 Bb4/16@0.52 C5/16@0.56 Eb5/16@0.6 r/2 v2: Eb3/1@0.44",
+          "drum": "C3/1@0.34",
+          "bar": "Ebadd9"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the bells leap and fall, the pipa answers",
+      "bars": [
+        {
+          "bells": "C6/2@0.8 Bb5/8@0.6 G5/8@0.54 F5/4@0.5",
+          "small": "C7/2@0.28 r/2",
+          "zheng": "r/8 Bb3/8@0.38 F4/8@0.42 G4/8@0.46 r/2 v2: Eb3/1@0.5",
+          "bass": "Eb2/2.@0.52;pizz r/4",
+          "bar": "Ebadd9"
+        },
+        {
+          "bells": "G5/2.@0.62 Eb5/4@0.52",
+          "pipa": "r/4 G4/8@0.44 Bb4/8@0.5 C5/4@0.56 r/4",
+          "zheng": "r/8 G3/8@0.36 Eb4/4@0.4 r/2 v2: C3/1@0.46",
+          "bass": "C2/2.@0.48 r/4",
+          "bar": "Cm7"
+        },
+        {
+          "bells": "Bb5/2@0.74 G5/8@0.57 F5/8@0.52 C5/4@0.47",
+          "small": "Bb6/2@0.26 r/2",
+          "zheng": "r/8 Eb3/8@0.36 C4/8@0.4 G4/8@0.44 r/2 v2: Ab2/1@0.46",
+          "bass": "Ab1/2.@0.5 r/4",
+          "bar": "Abmaj7"
+        },
+        {
+          "bells": "F5/2.@0.58 Eb5/4@0.56",
+          "pipa": "r/4 C5/8@0.5 Bb4/8@0.46 F4/4@0.42 r/4",
+          "zheng": "r/8 F3/8@0.34 Ab3/4@0.36 r/4 Eb4/8@0.36 F4/8@0.4 v2: Bb2/1@0.44",
+          "bass": "Bb1/2@0.48 r/4 Bb1/4@0.42",
+          "bar": "Bb7sus4"
+        },
+        {
+          "bells": "C6/4.@0.76 Bb5/8@0.64 C6/4@0.74 Eb6/4@0.86",
+          "small": "r/2 C7/4@0.27 Eb7/4@0.32",
+          "zheng": "r/8 Eb3/8@0.4 Bb3/8@0.42 Eb4/8@0.46 G4/8@0.52 F4/8@0.44 Eb4/8@0.42 Bb3/8@0.38 v2: G2/2@0.5 Bb2/2@0.44",
+          "strings": "Bb3+Eb4/1@0.36",
+          "bass": "G1/2@0.52 Bb1/4@0.42 G1/4@0.4",
+          "drum": "C3/2@0.42 r/4 C3/8@0.26 C3/8@0.32",
+          "bar": "Eb/G"
+        },
+        {
+          "bells": "Eb6/4.@0.82 C6/8@0.62 Bb5/2@0.68",
+          "small": "Eb7/4.@0.28 r/8 r/2",
+          "pipa": "r/2 Eb5/8@0.54 C5/8@0.48 Bb4/8@0.46 G4/8@0.42",
+          "zheng": "r/8 Eb4/8@0.42 G4/8@0.44 Bb4/8@0.46 r/2 v2: C3/2@0.48 G2/2@0.4",
+          "strings": "G3+Eb4/1@0.38",
+          "bass": "C2/2@0.5 G1/4@0.4 C2/4@0.42",
+          "drum": "C3/4.@0.4 C3/8@0.26 C3/2@0.32",
+          "bar": "Cm7"
+        },
+        {
+          "bells": "G5/4.@0.66 F5/8@0.54 Eb5/4@0.5 C5/4@0.46",
+          "zheng": "r/8 C4/8@0.38 Eb4/8@0.4 Ab4/8@0.44 r/8 F4/8@0.4 Eb4/4@0.36 v2: F3/2@0.44 Bb2/2@0.42",
+          "strings": "Ab3+C4/2@0.36 F3+Bb3/2@0.32",
+          "bass": "F1/2@0.5 Bb1/2@0.46",
+          "drum": "C3/2@0.36 r/4 C3/4@0.26",
+          "bar": "Fm9 Bb7sus4@3"
+        },
+        {
+          "bells": "Eb5/2.@0.6 r/4",
+          "pipa": "r/4 Eb4/8@0.42 F4/8@0.46 G4/8@0.5 Bb4/8@0.55 C5/4@0.6",
+          "zheng": "G3+Bb3+G4/4@0.44;arp=up r/4 r/2 v2: Eb3/1@0.46",
+          "strings": "G3+Bb3/2@0.3 r/2",
+          "bass": "Eb2/2@0.5 r/2",
+          "drum": "C3/2@0.36 r/2",
+          "bar": "Eb"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the light turns, the pipa sings, bells far off",
+      "bars": [
+        {
+          "pipa": "Eb5/4.@0.7 C5/8@0.56 Bb4/8@0.52 Ab4/8@0.5 F4/4@0.46",
+          "zheng": "r/4 Ab3/8@0.38 C4/8@0.42 F4/4@0.44 Ab3/4@0.36 v2: Db3/1@0.48",
+          "bass": "Db2/2.@0.52 r/4",
+          "bar": "Dbmaj7"
+        },
+        {
+          "bells": "r/2 C6/4@0.56 Eb5/4@0.46",
+          "small": "r/2 C7/4@0.26 Eb6/4@0.24",
+          "pipa": "Ab4/8@0.5 Bb4/8@0.54 C5/16@0.43;6:4/16 C5/16@0.38 C5/16@0.37 C5/16@0.38 C5/16@0.33 C5/16@0.32 C5/16@0.33;6:4/16 C5/16@0.29 C5/16@0.27 C5/16@0.28 C5/16@0.24 C5/16@0.22 r/4",
+          "zheng": "r/8 Ab3/8@0.38 Eb4/4@0.42 r/2 v2: C3/1@0.46",
+          "bass": "C2/2.@0.48 r/4",
+          "bar": "Ab/C"
+        },
+        {
+          "pipa": "F5/4.@0.76 Eb5/8@0.6 C5/8@0.56 Bb4/8@0.52 Ab4/4@0.48",
+          "zheng": "r/4 F3/8@0.38 Db4/8@0.42 F4/4@0.46 Db4/4@0.38 v2: Bb2/1@0.48",
+          "strings": "F3+Db4/1@0.32",
+          "bass": "Bb1/2.@0.52 r/4",
+          "drum": "C3/2@0.34 r/2",
+          "bar": "Bbm7"
+        },
+        {
+          "bells": "r/2. Eb5/4@0.74",
+          "small": "r/8 F6/8@0.52 Eb6/8@0.46 C6/8@0.42 r/2",
+          "pipa": "Bb4/8@0.5 C5/8@0.54 Eb5/4@0.6 r/2",
+          "zheng": "r/4 F3/8@0.38 Ab3/8@0.4 Bb3/16@0.42 C4/16@0.46 Eb4/16@0.51 F4/16@0.55 G4/16@0.59 Bb4/16@0.63 C5/16@0.68 Eb5/16@0.72 v2: Bb2/1@0.46",
+          "strings": "F3+Eb4/2@0.36 Ab3+Eb4/2@0.44",
+          "bass": "Bb1/2@0.5 Bb1/4@0.46 Bb1/4@0.54",
+          "drum": "r/2 C3/8@0.28 C3/8@0.34 C3/8@0.42 C3/16@0.44 C3/16@0.52",
+          "bar": "Bb7sus4"
+        }
+      ]
+    },
+    {
+      "id": "r",
+      "name": "Return: full, over a falling bass",
+      "bars": [
+        {
+          "bells": "C6+C5/2@0.92;chordVel=0.56 Bb5+Bb4/8@0.74;chordVel=0.42 G5+G4/8@0.68;chordVel=0.4 F5+F4/4@0.64;chordVel=0.38",
+          "small": "C7/2@0.4 Bb6/8@0.34 G6/8@0.32 F6/4@0.3",
+          "pipa": "Eb4+Bb4/8@0.5;arp=up r/8 Bb4/8@0.44 C5/8@0.48 Eb5/4@0.54 r/4",
+          "zheng": "r/8 Bb3/8@0.46 Eb4/8@0.48 F4/8@0.5 G4/8@0.56 F4/8@0.46 Eb4/8@0.44 Bb3/8@0.42 v2: Eb3/1@0.6",
+          "strings": "G3+Bb3+Eb4/1@0.42",
+          "bass": "Eb2/4.@0.62 Eb2/8@0.42 Bb1/4@0.5 Eb2/4@0.46",
+          "drum": "C3/4.@0.66 C3/8@0.34 C3/4@0.46 C3/8@0.3 C3/8@0.38",
+          "bar": "Eb"
+        },
+        {
+          "bells": "G5+G4/2.@0.74;chordVel=0.42 Bb4/4@0.64",
+          "small": "G6/2@0.3 r/2",
+          "pipa": "r/4 G4/16@0.48 Bb4/16@0.52 C5/16@0.56 D5/16@0.6 F5/4@0.66 r/4",
+          "zheng": "r/8 G3/8@0.42 Bb3/8@0.44 F4/8@0.46 r/4 D4/8@0.42 F4/8@0.46 v2: D3/1@0.54",
+          "strings": "G3+Bb3+D4/1@0.5",
+          "bass": "D2/4.@0.58 D2/8@0.4 G1/4@0.48 D2/4@0.44",
+          "drum": "C3/4@0.54 r/8 C3/8@0.32 C3/4@0.44 r/4",
+          "bar": "Gm7/D"
+        },
+        {
+          "bells": "Bb5+Bb4/2@0.88;chordVel=0.52 G5+G4/8@0.72;chordVel=0.42 F5+F4/8@0.66;chordVel=0.4 C5/4@0.62",
+          "small": "Bb6/2@0.37 G6/8@0.32 F6/8@0.3 C6/4@0.28",
+          "pipa": "Eb4+G4/8@0.46;arp=up r/8 Eb4/8@0.42 G4/8@0.46 Bb4/4@0.52 r/4",
+          "zheng": "r/8 G3/8@0.44 Eb4/8@0.46 F4/8@0.48 G4/8@0.54 F4/8@0.44 Eb4/8@0.42 G3/8@0.4 v2: C3/1@0.56",
+          "strings": "G3+C4+Eb4/1@0.42",
+          "bass": "C2/4.@0.6 C2/8@0.42 G1/4@0.48 C2/4@0.46",
+          "drum": "C3/4.@0.6 C3/8@0.34 C3/4@0.46 C3/8@0.3 C3/16@0.32 C3/16@0.38",
+          "bar": "Cm7"
+        },
+        {
+          "bells": "F5/4.@0.66 Eb5/8@0.56 G5/4@0.7 Bb5/4@0.78",
+          "small": "r/2 G6/4@0.28 Bb6/4@0.32",
+          "pipa": "r/2 Bb4/16@0.29;6:4/16 Bb4/16@0.28 Bb4/16@0.3 Bb4/16@0.36 Bb4/16@0.35 Bb4/16@0.37 Bb4/16@0.42;6:4/16 Bb4/16@0.41 Bb4/16@0.43 Bb4/16@0.49 Bb4/16@0.48 Bb4/16@0.5",
+          "zheng": "r/8 Eb3/8@0.42 G3/8@0.44 Bb3/8@0.46 Eb4/8@0.5 F4/8@0.54 G4/8@0.58 Bb4/8@0.64 v2: Bb2/1@0.52",
+          "strings": "G3+Bb3+Eb4/2@0.5 Bb3+Eb4+G4/2@0.56",
+          "bass": "Bb1/4.@0.58 Bb1/8@0.42 Bb1/4@0.5 Bb1/4@0.54",
+          "drum": "C3/4@0.5 C3/8@0.3 C3/8@0.32 C3/8@0.38 C3/8@0.42 C3/16@0.46 C3/16@0.5 C3/8@0.56",
+          "bar": "Eb/Bb"
+        },
+        {
+          "bells": "C6+C5/4.@0.88;chordVel=0.52 Eb6+Eb5/8@0.9;chordVel=0.52 F6+F5/4@1;chordVel=0.6 Eb6+Eb5/4@0.84;chordVel=0.48",
+          "small": "C7/4.@0.38 Eb7/8@0.38 F7/4@0.42 Eb7/4@0.34",
+          "pipa": "Eb4+C5/4@0.58;arp=up r/8 C5/8@0.52 Bb4/8@0.56 G4/8@0.48 Eb4/4@0.46",
+          "zheng": "Eb3+C4+Eb4+C5/2@0.5;arp=up Eb3+Bb3+G4+Bb4/2@0.54;arp=up v2: Ab2/2@0.54 G2/2@0.54",
+          "strings": "C4+Eb4+G4/2@0.6 Bb3+Eb4+G4/2@0.6",
+          "bass": "Ab1/2@0.66 G1/2@0.66",
+          "drum": "C3/4@0.74 r/8 C3/8@0.4 C3/4@0.66 C3/8@0.36 C3/8@0.4",
+          "bar": "Abmaj7 Eb/G@3"
+        },
+        {
+          "bells": "C6+C5/4.@0.76;chordVel=0.42 Bb5/8@0.64 G5/4@0.6 F5/4@0.54",
+          "small": "C7/4.@0.32 r/8 r/2",
+          "pipa": "r/4 Ab4/8@0.44 C5/8@0.48 Bb4/4@0.42 r/4",
+          "zheng": "r/8 C4/8@0.44 Eb4/8@0.46 G4/8@0.48 r/8 F4/8@0.42 Eb4/8@0.38 Bb3/8@0.34 v2: F3/2@0.5 Bb2/2@0.46",
+          "strings": "Ab3+C4+Eb4/2@0.5 F3+Ab3+Eb4/2@0.42",
+          "bass": "F1/2@0.58 Bb1/2@0.5",
+          "drum": "C3/2@0.5 C3/4@0.32 r/4",
+          "bar": "Fm9 Bb7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "o",
+      "name": "Outro: the theme at half speed",
+      "bars": [
+        {
+          "bells": "Eb5/2@0.56 C6/2~@0.64",
+          "zheng": "r/4 G3/4@0.36 Bb3/4@0.38 Eb4/4@0.4 v2: C3/1@0.44",
+          "strings": "G3+Eb4/1@0.42",
+          "bass": "C2/1@0.5",
+          "drum": "C3/1@0.34",
+          "bar": "tempo=114 Cm9"
+        },
+        {
+          "bells": "C6/4@0.6 Bb5/4@0.54 G5/2@0.5",
+          "zheng": "r/4 Eb3/4@0.34 C4/4@0.36 G4/4@0.36 v2: Ab2/1@0.42",
+          "strings": "C4+Eb4/1@0.38",
+          "bass": "Ab1/1@0.46",
+          "bar": "ramp=80:2 Abmaj7"
+        },
+        {
+          "bells": "F5/2.@0.48 r/4",
+          "pipa": "r/4 G4/8@0.4 Bb4/8@0.44 C5/4@0.46 r/4",
+          "zheng": "r/4 F3/2.@0.32 v2: Bb2/1@0.4",
+          "strings": "Bb3+Eb4/1@0.34",
+          "bass": "Bb1/2.@0.44 r/4",
+          "bar": "Bbsus4"
+        },
+        {
+          "bells": "Eb5+Eb4/1@0.56;chordVel=0.3",
+          "small": "r/4 F6/8@0.3 Bb6/8@0.28 Eb7/2@0.26",
+          "zheng": "Eb3+Bb3+F4+G4/1@0.42;arp=up",
+          "strings": "G3+Bb3/1@0.32",
+          "bass": "Eb2/1@0.46",
+          "drum": "C3/1@0.28",
+          "bar": "Ebadd9"
+        }
+      ]
+    }
+  ]
+}

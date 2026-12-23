@@ -1,0 +1,448 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Clouds in Porcelain Echoes",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 97, "key": "C major", "timeSig": [4, 4]},
+  "seed": 606,
+  "form": ["intro", "a", "a2", "b", "home", "outro"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: electric piano", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.35, "indexDecay": 3.2, "decay": 0.75, "release": 0.45, "tine": 0.05}}, "mix": {"gainDb": 1.043, "pan": 0, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "keys", "name": "Electric piano, left hand", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 0.9, "indexDecay": 4, "decay": 1, "release": 0.4, "tine": 0.02}}, "mix": {"gainDb": -6.457, "pan": -0.18, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "vibes", "name": "Vibraphone ripples", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.4, "decay": 1.3, "release": 0.7, "tremolo": 0.25, "tremoloRate": 4.2}}, "mix": {"gainDb": 4.043, "pan": 0.32, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "pad", "name": "Warm pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 8, "harmonics": 5, "rolloff": 1.7, "attack": 0.7, "release": 1.4}}, "mix": {"gainDb": -20.957, "pan": 0, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.28, "decay": 6.5, "release": 0.16, "pickupPosition": 0.4, "cutoff": 1300}}, "mix": {"gainDb": -1.957, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "kick", "name": "Soft kick", "kind": "auto", "role": "drums", "pattern": "drums steps=0.7,0,0,0,0,0,0.5,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "kick", "params": {"pitch": 50, "sweep": 70, "sweepDecay": 34, "decay": 11}}, "mix": {"gainDb": -2.957, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}},
+    {"id": "shaker", "name": "Shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0.2,0,0.3,0,0.2,0,0.3,0,0.2,0,0.3,0,0.2,0,0.3,0", "instrument": {"preset": "shaker", "params": {"decay": 0.8, "brightness": 0.4}}, "mix": {"gainDb": 1.543, "pan": 0.22, "reverbSend": 0.14, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.4, "preDelayMs": 26, "damping": 0.55, "wet": 0.22},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.15
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "mix": {"keys": {"gainDb": 3}},
+      "bars": [
+        {
+          "lead": "r/2 E5/4.@0.5;(1 D5/8@0.42",
+          "keys": "C3/8@0.5;pedal=down G3/8@0.4 D4/8@0.42 E4/8@0.47 B4/2@0.5",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Cmaj7"
+        },
+        {
+          "lead": "G5/1@0.56;1)",
+          "keys": "F3/8@0.46;pedal=change C4/8@0.38 E4/8@0.42 A4/8@0.44 C5/2@0.42",
+          "vibes": "r/4 E6/4@0.36 D6/8@0.28 G5/8~@0.38 G5/4",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Fmaj7"
+        },
+        {
+          "lead": "r/2 E5/4.@0.52;(1 D5/8@0.44",
+          "keys": "A2/8@0.5;pedal=change E3/8@0.4 B3/8@0.42 C4/8@0.46 G4/2@0.48",
+          "pad": "G3+C4+E4/1@0.4",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Am7"
+        },
+        {
+          "lead": "A4/2.@0.56;1) r/4",
+          "keys": "F2/8@0.5;pedal=change C3/8@0.4 G3/8@0.42 E4/8@0.46 G2/8@0.46;pedal=change D3/8@0.38 C4/8@0.42 F4/8@0.4",
+          "vibes": "r/4 E6/4@0.36 D6/8@0.28 A5/8~@0.36 A5/4",
+          "pad": "A3+C4+E4/2@0.45 G3+C4+F4/2@0.48",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Fmaj7 G7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "Theme",
+      "bars": [
+        {
+          "lead": "E5/4@0.62;(1 D5/8@0.52 G5/8~@0.72 G5/2;1)",
+          "keys": "C3/8@0.52;pedal=down G3/8@0.4 D4/8@0.42 E4/8~@0.5 E4/4 B3/4@0.4",
+          "vibes": "r/2 B4/16@0.3 D5/16@0.32 E5/16@0.35 B5/16@0.38 D6/4@0.4",
+          "pad": "G3+B3+E4/1@0.5",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Cmaj7"
+        },
+        {
+          "lead": "r/4 E5/8@0.56;(1 D5/8@0.52 B4/2@0.58;1)",
+          "keys": "B2/8@0.48;pedal=change G3/8@0.38 D4/4@0.44 E4/4@0.42 G3/4@0.36",
+          "vibes": "r/2. E6/8@0.36 D6/8@0.3",
+          "pad": "G3+B3+D4/1@0.48",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Em7/B"
+        },
+        {
+          "lead": "C5/4@0.6;(1 B4/8@0.5 E5/8~@0.68 E5/2;1)",
+          "keys": "A2/8@0.52;pedal=change E3/8@0.4 B3/8@0.42 C4/8~@0.5 C4/4 G4/4@0.4",
+          "vibes": "B5/4@0.36 r/4 G4/16@0.3 B4/16@0.32 C5/16@0.34 G5/16@0.36 B5/4@0.4",
+          "pad": "G3+C4+E4/1@0.5",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Am7"
+        },
+        {
+          "lead": "r/4 D5/8@0.54;(1 C5/8@0.5 A4/2@0.56;1)",
+          "keys": "F2/8@0.48;pedal=change C3/8@0.38 A3/4@0.42 E4/4@0.44 C4/4@0.36",
+          "vibes": "r/2. D6/8@0.36 C6/8@0.3",
+          "pad": "A3+C4+E4/1@0.5",
+          "bass": "r/2. C2/8@0.5 D2/8@0.56",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Fmaj7"
+        },
+        {
+          "lead": "E5/4@0.66;(1 D5/8@0.56 G5/8~@0.74 G5/4 A5/8@0.7 B5/8@0.76",
+          "keys": "G3/8@0.46;pedal=change C4/8@0.4 D4/8@0.42 E4/8~@0.48 E4/2",
+          "vibes": "A5/4@0.34 r/2.",
+          "pad": "G3+C4+E4/1@0.54",
+          "bass": "E2/2.@0.66 G2/4@0.54",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "C/E"
+        },
+        {
+          "lead": "A5/4.@0.8 G5/8@0.62 E5/2@0.64;1)",
+          "keys": "A3/8@0.48;pedal=change C4/8@0.42 E4/4~@0.5 E4/4 C4/8@0.4 A3/8@0.36",
+          "vibes": "r/2 A4/16@0.3 C5/16@0.32 G5/16@0.35 C6/16@0.38 E6/4@0.42",
+          "pad": "A3+C4+E4+G4/1@0.56",
+          "bass": "F2/2.@0.66 C3/4@0.52",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Fmaj7"
+        },
+        {
+          "lead": "F5/4@0.64;(1 E5/8@0.54 A5/8~@0.76 A5/4 G5/8@0.62 F5/8@0.56",
+          "keys": "F3/8@0.46;pedal=change A3/8@0.4 C4/8@0.42 F4/8~@0.48 F4/4 D4/4@0.4",
+          "pad": "A3+C4+F4/1@0.55",
+          "bass": "D2/2.@0.66 A2/8@0.52 F2/8@0.5",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Dm7"
+        },
+        {
+          "lead": "E5/4@0.6 D5/2@0.54;1) r/4",
+          "keys": "F3/8@0.44;pedal=change C4/8@0.38 D4/4@0.42 r/2;pedal=up",
+          "vibes": "r/2 G4/16@0.28 C5/16@0.3 D5/16@0.32 F5/16@0.34 G5/16@0.36 C6/16@0.38 D6/16@0.4 F6/16@0.42",
+          "pad": "G3+C4+F4/1@0.5",
+          "bass": "G2/2@0.62 r/4 G1/8@0.54 B1/8@0.58",
+          "kick": "silent",
+          "shaker": "drums steps=0,0,0,0,0,0,0,0,0.2,0,0.12,0,0.2,0.12,0.3,0.12",
+          "bar": "G7sus4"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "Theme over a sinking bass",
+      "bars": [
+        {
+          "lead": "E5/4@0.68;(1 D5/8@0.56 G5/8~@0.78 G5/4. E5/8@0.56",
+          "keys": "E3+B3+D4/4.@0.44 G3+D4+E4/8~@0.5 G3+D4+E4/4. r/8",
+          "vibes": "r/8 B4/8@0.32 r/4 B5/8@0.34 D6/8@0.38 B5/8@0.32 r/8",
+          "pad": "G3+B3+E4/1@0.52",
+          "bass": "C2/4.@0.72 C2/8~@0.66 C2/4 G2/8@0.54 C3/8@0.56",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.5,0,0,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0,0.3,0,0.2,0,0.3,0,0.2,0,0.3,0,0.2,0,0.3,0.12",
+          "bar": "Cmaj7"
+        },
+        {
+          "lead": "F5/4@0.66 E5/8@0.56 D5/8~@0.6 D5/4 B4/4@0.54;1)",
+          "keys": "D3+A3+D4/4.@0.42 D3+G#3+B3/8~@0.48 D3+G#3+B3/2",
+          "vibes": "r/2. G#5/8@0.36 B5/8@0.38",
+          "pad": "B3+D4+F4/2@0.5 G#3+D4+E4/2@0.54",
+          "bass": "B1/4.@0.7 E2/8~@0.66 E2/4 G#2/4@0.56",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.5,0,0,0,0,0,0.3,0,0,0",
+          "shaker": "drums steps=0.2,0,0.3,0,0.2,0,0.3,0,0.2,0,0.3,0,0.2,0,0.3,0",
+          "bar": "Bm7b5 E7@3"
+        },
+        {
+          "lead": "C5/4@0.64;(1 B4/8@0.54 E5/8~@0.74 E5/2;1)",
+          "keys": "E3+G3+C4/4.@0.44 E3+G3+B3/8~@0.5 E3+G3+B3/4 r/8 B3/8@0.38",
+          "vibes": "D6/4@0.34 r/4 G5/8@0.32 B5/8@0.35 C6/8@0.37 E6/8@0.4",
+          "pad": "E3+G3+E4/1@0.54",
+          "bass": "A1/4.@0.72 A1/8~@0.66 A1/4 E2/8@0.54 G2/8@0.56",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.5,0,0,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0,0.3,0,0.2,0,0.3,0,0.2,0,0.3,0,0.2,0.12,0.3,0.12",
+          "bar": "Am7"
+        },
+        {
+          "lead": "r/4 D5/8@0.58;(1 C5/8@0.54 A#4/4@0.6 C5/8@0.56 D5/8@0.62",
+          "keys": "F3+A#3+D4/4.@0.42 E3+A#3+D4/8~@0.47 E3+A#3+D4/4. r/8",
+          "vibes": "D6/4@0.32 r/4 r/4 A#5/4@0.34",
+          "pad": "G3+A#3+D4/2@0.5 G3+A#3+C4/2@0.52",
+          "bass": "G2/4.@0.7 C2/8~@0.66 C2/4 E2/4@0.58",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.5,0,0,0,0.4,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0,0.3,0,0.2,0,0.3,0,0.2,0,0.3,0,0.2,0,0.3,0",
+          "bar": "Gm7 C7@3"
+        },
+        {
+          "lead": "E5/4@0.7 D5/8@0.6 G5/8~@0.82 G5/4 A5/8@0.72 G5/8@0.66",
+          "keys": "E3+A3+C4/4.@0.46 A3+C4+E4/8~@0.52 A3+C4+E4/4. r/8",
+          "vibes": "r/2 C6/8@0.34 E6/8@0.38 r/4",
+          "pad": "A3+C4+E4+G4/1@0.56",
+          "bass": "F2/4.@0.74 F2/8~@0.68 F2/4 A2/8@0.56 C3/8@0.58",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.5,0,0,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0,0.3,0,0.2,0,0.3,0,0.2,0,0.3,0,0.2,0,0.3,0.12",
+          "bar": "Fmaj7"
+        },
+        {
+          "lead": "G#5/4.@0.8 G5/8@0.62 F5/4@0.66 D5/4@0.56;1)",
+          "keys": "F3+G#3+D4/4.@0.44 G#3+C4+D4/8~@0.48 G#3+C4+D4/2",
+          "vibes": "r/4 C6/8@0.34 D6/8@0.38 r/2",
+          "pad": "G#3+C4+D4+F4/1@0.56",
+          "bass": "F2/4.@0.7 F2/8~@0.62 F2/4 C2/8@0.52 D2/8@0.56",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.5,0,0,0,0,0,0.3,0,0,0",
+          "shaker": "drums steps=0.2,0,0.3,0,0.2,0,0.3,0,0.2,0,0.3,0,0.2,0,0.3,0",
+          "bar": "Fm6"
+        },
+        {
+          "lead": "E5/2@0.64 r/8 C5/8@0.5;(1 D5/8@0.56 E5/8@0.62",
+          "keys": "G3+C4+D4/2@0.42 G3+C4+E4/4.@0.44 r/8",
+          "vibes": "r/4 G5/16@0.3 B5/16@0.33 D6/16@0.36 E6/16@0.4 r/2",
+          "pad": "G3+C4+E4/1@0.52",
+          "bass": "E2/4.@0.7 E2/8@0.56 A2/4.@0.64 E2/8@0.52",
+          "kick": "drums steps=0.7,0,0,0,0,0,0,0,0.6,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0,0.3,0,0.2,0,0.3,0,0.2,0,0.3,0,0.2,0.12,0.3,0.12",
+          "bar": "C/E Am7@3"
+        },
+        {
+          "lead": "F5/4@0.68 E5/8@0.56 D5/8~@0.62 D5/2;1)",
+          "keys": "F3+A3+C4/4.@0.42 F3+C4+D4/8~@0.46 F3+C4+D4/2",
+          "vibes": "r/2 A4/16@0.28 C5/16@0.31 F5/16@0.34 G5/16@0.36 C6/4@0.4",
+          "pad": "A3+C4+F4/2@0.52 G3+C4+F4/2@0.5",
+          "bass": "D2/4.@0.7 G2/8~@0.64 G2/4. r/8",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.5,0,0,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0,0.3,0,0.2,0,0.3,0,0.2,0,0,0,0.12,0,0,0",
+          "bar": "Dm7 G7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Cloud shadow",
+      "mix": {"keys": {"gainDb": 2}},
+      "bars": [
+        {
+          "lead": "D#4/2@0.62;(1 F4/4@0.58 C4/4~@0.64",
+          "vibes": "r/4 D#5/8@0.32;3:2/8 G5/8@0.34 C6/8@0.37 D#6/8@0.4;3:2/8 C6/8@0.35 G5/8@0.31 D#5/4@0.3",
+          "pad": "G4+C5+D#5/1@0.36",
+          "bass": "G#1/2.@0.68 D#2/4@0.52",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Abmaj7"
+        },
+        {
+          "lead": "C4/2.;1) r/4",
+          "vibes": "r/2 C6/8@0.38;3:2/8 G#5/8@0.34 F5/8@0.31 C5/4@0.32",
+          "pad": "G#4+C5+D#5/1@0.38",
+          "bass": "F2/2.@0.62 C2/4@0.5",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Fm7"
+        },
+        {
+          "lead": "D4/2@0.62;(1 D#4/4@0.58 A#3/4~@0.64",
+          "vibes": "r/4 D5/8@0.32;3:2/8 F5/8@0.34 A#5/8@0.37 D6/8@0.4;3:2/8 A#5/8@0.35 F5/8@0.31 D5/4@0.3",
+          "pad": "F4+A#4+D5/1@0.36",
+          "bass": "G2/2.@0.64 D2/4@0.52",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Gm7"
+        },
+        {
+          "lead": "A#3/2;1) C4/8@0.5;(1 D4/8@0.54 D#4/8@0.58 F4/8@0.63",
+          "vibes": "r/4 G5/8@0.34;3:2/8 A#5/8@0.36 D6/8@0.38 D#6/4@0.4 r/4",
+          "pad": "G4+A#4+D#5/1@0.42",
+          "bass": "C2/2.@0.64 A#1/4@0.54",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Cm7"
+        },
+        {
+          "lead": "G4/2@0.68 G#4/4@0.64 C5/4@0.7;1)",
+          "keys": "D#3+G#3+C4/2.@0.4;arp=up r/4",
+          "vibes": "r/4 D#5/8@0.33;3:2/8 G5/8@0.35 C6/8@0.38 D6/8@0.41;3:2/8 D#6/8@0.42 C6/8@0.36 r/4",
+          "pad": "G#3+C4+D#4/1@0.52",
+          "bass": "G#1/2@0.68 D#2/4@0.56 G#2/4@0.58",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Abmaj7"
+        },
+        {
+          "lead": "D5/4.@0.72;(1 C5/8@0.6 D5/4@0.66 F5/4@0.74",
+          "keys": "D3+G#3+C4/2.@0.42;arp=up r/4",
+          "vibes": "r/2 A#5/8@0.36;3:2/8 D6/8@0.39 F6/8@0.42 r/4",
+          "pad": "G#3+D4+F4/1@0.55",
+          "bass": "A#1/2@0.68 F2/4@0.56 A#2/4@0.58",
+          "kick": "silent",
+          "shaker": "drums steps=0,0,0,0,0,0,0,0,0.12,0,0,0,0.12,0,0.2,0",
+          "bar": "Bb7"
+        },
+        {
+          "lead": "G#5/4.@0.84 G5/8@0.66 F5/4@0.7 D5/4@0.6;1)",
+          "keys": "F3+G#3+C4/2.@0.44;arp=up r/4",
+          "pad": "G#3+C4+D4+F4/1@0.56",
+          "bass": "D2/2@0.7 G#2/4@0.58 G#1/4@0.6",
+          "kick": "silent",
+          "shaker": "drums steps=0.2,0,0,0,0.2,0,0,0,0.2,0,0.12,0,0.2,0,0.12,0",
+          "bar": "Dm7b5"
+        },
+        {
+          "lead": "r/4 F5/8@0.62;(1 E5/8@0.56 D5/2@0.6;1)",
+          "keys": "F3+C4+D4/2@0.4 F3+B3+D4/2@0.4",
+          "vibes": "r/2 G4/16@0.3 B4/16@0.32 D5/16@0.34 F5/16@0.36 G5/16@0.38 B5/16@0.41 D6/16@0.44 F6/16@0.48",
+          "pad": "G3+C4+F4/2@0.5 G3+B3+F4/2@0.48",
+          "bass": "G2/2@0.66 G1/4@0.62 r/4",
+          "kick": "silent",
+          "shaker": "drums steps=0.2,0,0.12,0,0.2,0,0.12,0,0,0,0,0,0,0,0,0",
+          "bar": "G7sus4 G7@3"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Theme in full light",
+      "bars": [
+        {
+          "lead": "G4+E5/4@0.76;(1;chordVel=0.5 D5/8@0.62 B4+G5/8~@0.84;chordVel=0.55 B4+G5/2;1)",
+          "keys": "C3/8@0.52;pedal=down G3/8@0.42 B3/8@0.44 D4+E4/8~@0.54 D4+E4/4 G3/8@0.4 B3/8@0.42",
+          "vibes": "E6/4@0.44 r/4 B4/16@0.34 D5/16@0.36 E5/16@0.38 B5/16@0.41 D6/4@0.44",
+          "pad": "G3+B3/1@0.55 v2: G4/1@0.55",
+          "bass": "C2/4.@0.8 C2/8~@0.72 C2/4 G2/8@0.58 A2/8@0.6",
+          "kick": "drums steps=0.8,0,0,0,0,0,0.6,0,0,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0.12,0.3,0.12,0.2,0.12,0.3,0.12,0.2,0.12,0.3,0.12,0.2,0.12,0.3,0.12",
+          "bar": "Cmaj7"
+        },
+        {
+          "lead": "r/4 E5/8@0.66;(1 D5/8@0.6 B4/4@0.66 D5/4@0.62;1)",
+          "keys": "B2/8@0.48;pedal=change G3/8@0.4 D4/8@0.42 E4/8~@0.48 E4/2",
+          "vibes": "r/2. E6/8@0.42 D6/8@0.36",
+          "pad": "G3+B3/1@0.52 v2: E4/2@0.54 G4/2@0.56",
+          "bass": "B1/4.@0.76 B1/8~@0.68 B1/4 E2/8@0.56 G2/8@0.58",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.6,0,0,0,0.4,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0,0.3,0,0.2,0.12,0.3,0.12,0.2,0.12,0.3,0,0.2,0.12,0.3,0.12",
+          "bar": "Em7/B"
+        },
+        {
+          "lead": "E4+C5/4@0.74;(1;chordVel=0.5 B4/8@0.6 G4+E5/8~@0.8;chordVel=0.54 G4+E5/2;1)",
+          "keys": "A2/8@0.52;pedal=change E3/8@0.42 G3/8@0.42 B3+E4/8~@0.52 B3+E4/4 E3/8@0.4 G3/8@0.42",
+          "vibes": "B5/4@0.42 r/4 G4/16@0.34 B4/16@0.36 C5/16@0.38 G5/16@0.4 B5/8@0.42 E6/8@0.45",
+          "pad": "E3+G3/1@0.54 v2: E4/2@0.55 D4/2@0.52",
+          "bass": "A1/4.@0.78 A1/8~@0.7 A1/4 E2/8@0.58 G2/8@0.58",
+          "kick": "drums steps=0.8,0,0,0,0,0,0.6,0,0,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0.12,0.3,0.12,0.2,0.12,0.3,0.12,0.2,0.12,0.3,0.12,0.2,0.12,0.3,0.12",
+          "bar": "Am7"
+        },
+        {
+          "lead": "r/4 D5/8@0.64;(1 C5/8@0.58 A4/4@0.66 C5/8@0.62 D5/8@0.68",
+          "keys": "F2/8@0.48;pedal=change C3/8@0.4 A3/8@0.42 C4+E4/8~@0.5 C4+E4/2",
+          "vibes": "r/2 D6/8@0.4 C6/8@0.36 A5/4@0.38",
+          "pad": "A3+C4/1@0.54 v2: E4/2@0.55 D4/2@0.56",
+          "bass": "F2/4.@0.76 F2/8~@0.68 F2/4 C2/8@0.58 D2/8@0.62",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.6,0,0,0,0.4,0,0.4,0,0,0",
+          "shaker": "drums steps=0.2,0,0.3,0,0.2,0.12,0.3,0.12,0.2,0.12,0.3,0,0.2,0.12,0.3,0.12",
+          "bar": "Fmaj7"
+        },
+        {
+          "lead": "G4+E5/4@0.8;chordVel=0.54 D5/8@0.66 B4+G5/8~@0.88;chordVel=0.58 B4+G5/4 A5/8@0.78 B5/8@0.86",
+          "keys": "G3/8@0.52;pedal=change C4/8@0.44 D4/8@0.44 G3+C4+E4/8~@0.54 G3+C4+E4/4 C4/8@0.42 D4/8@0.46",
+          "pad": "G3+C4/1@0.58 v2: G4/2@0.58 E4/4@0.56 G4/4@0.6",
+          "bass": "E2/4.@0.8 E2/8~@0.72 E2/4 G2/4@0.62",
+          "kick": "drums steps=0.8,0,0,0,0,0,0.6,0,0,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0.12,0.3,0.12,0.2,0.12,0.3,0.12,0.2,0.12,0.3,0.12,0.2,0.12,0.3,0.12",
+          "bar": "C/E"
+        },
+        {
+          "lead": "E5+C6/2@0.96;chordVel=0.62 B5/8@0.8 A5/8@0.74 G5/8@0.7 E5/8@0.62;1)",
+          "keys": "A3/8@0.54;pedal=change C4/8@0.46 E4/4~@0.52 E4/4 C4/8@0.42 A3/8@0.4",
+          "vibes": "r/8 G5/8@0.4 E6/4@0.46 r/2",
+          "pad": "A3+C4/1@0.6 v2: A4/2.@0.62 G4/4@0.56",
+          "bass": "F2/4.@0.82 F2/8~@0.74 F2/4 A2/8@0.6 C3/8@0.62",
+          "kick": "drums steps=0.8,0,0,0,0,0,0.6,0,0,0,0.5,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0.12,0.3,0.12,0.2,0.12,0.3,0.12,0.2,0.12,0.3,0.12,0.2,0.12,0.4,0.12",
+          "bar": "Fmaj7"
+        },
+        {
+          "lead": "F5/4@0.72;(1 E5/8@0.6 C5+A5/8~@0.82;chordVel=0.54 C5+A5/4 G5/8@0.68 F5/8@0.62",
+          "keys": "F3/8@0.48;pedal=change A3/8@0.42 C4/8@0.42 D4+F4/8~@0.48 D4+F4/2",
+          "vibes": "r/2 D6/8@0.38 C6/8@0.36 r/4",
+          "pad": "A3+C4/1@0.56 v2: F4/2@0.58 A4/2@0.58",
+          "bass": "D2/4.@0.78 D2/8~@0.68 D2/4 F2/8@0.56 A2/8@0.58",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.6,0,0,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0.12,0.3,0.12,0.2,0.12,0.3,0,0.2,0.12,0.3,0.12,0.2,0.12,0.3,0",
+          "bar": "Dm7"
+        },
+        {
+          "lead": "E5/4.@0.68 D5/8~@0.62 D5/4 B4/4@0.56;1)",
+          "keys": "F3+C4+D4/2@0.44 F3+B3+D4/4.@0.4 r/8",
+          "vibes": "r/2 F5/8@0.34 G5/8@0.36 D6/4@0.38",
+          "pad": "G3+D4/1@0.54 v2: C5/2@0.52 B4/2@0.5",
+          "bass": "G2/2@0.72 G1/4.@0.62 B1/8@0.54",
+          "kick": "drums steps=0.7,0,0,0,0,0,0,0,0.5,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0,0.3,0,0.2,0,0.3,0,0.2,0,0.2,0,0.12,0,0,0",
+          "bar": "G7sus4 G7@3"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "Outro",
+      "mix": {"keys": {"gainDb": 2}, "vibes": {"gainDb": -1}},
+      "bars": [
+        {
+          "lead": "C5/2.@0.62 r/4",
+          "keys": "C3/8@0.46;pedal=change G3/8@0.38 D4/8@0.4 E4/8~@0.46 E4/2",
+          "vibes": "r/4 E6/4@0.42 D6/8@0.33 G5/8~@0.42 G5/4",
+          "pad": "G3+D4+E4/1@0.5",
+          "bass": "C2/1@0.68",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Cmaj7"
+        },
+        {
+          "keys": "F3/8@0.44;pedal=change G#3/8@0.38 C4/8@0.4 D4/8~@0.44 D4/2",
+          "vibes": "r/4 F6/4@0.38 D6/8@0.3 G#5/8~@0.38 G#5/4",
+          "pad": "G#3+C4+F4/1@0.46",
+          "bass": "F2/2@0.58 C2/2@0.5",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "ramp=88:3 Fm6"
+        },
+        {
+          "lead": "E5/4.@0.58;(1 D5/8@0.46 G5/2@0.62",
+          "keys": "C3/8@0.42;pedal=change G3/8@0.36 B3/2.@0.38",
+          "pad": "G3+B3+E4/1@0.4",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Cmaj7"
+        },
+        {
+          "lead": "E4+G4+C5/1@0.52;1);arp=up",
+          "keys": "C3+G3/1@0.4",
+          "vibes": "r/2 G5/8@0.28 D6/8@0.3 E6/4@0.34",
+          "pad": "G3+C4+E4/1@0.32",
+          "bass": "C2/1@0.5",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "C"
+        }
+      ]
+    }
+  ]
+}

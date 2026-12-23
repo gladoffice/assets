@@ -1,0 +1,315 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Ember in Porcelain",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 68, "key": "B major", "timeSig": [2, 4]},
+  "seed": 681036,
+  "form": ["intro", "a", "a2", "b", "a3"],
+  "tracks": [
+    {"id": "shaku", "name": "Main melody: shakuhachi", "kind": "notes", "instrument": {"preset": "shakuhachi", "params": {"attack": 0.1, "release": 0.32, "brightness": 0.2, "breath": 0.6, "vibratoDepth": 16, "vibratoDelay": 0.45}}, "mix": {"gainDb": 3.232, "pan": 0.04, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "koto", "name": "Koto", "kind": "notes", "instrument": {"preset": "koto", "params": {"brightness": 0.5, "decay": 5, "release": 0.6}}, "mix": {"gainDb": 5.232, "pan": 0.32, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "kotobass", "name": "Bass koto", "kind": "notes", "instrument": {"preset": "koto", "params": {"brightness": 0.42, "decay": 5, "release": 0.6}}, "mix": {"gainDb": 0.232, "pan": -0.26, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.45, "vibrato": 11}}, "mix": {"gainDb": 6.732, "pan": 0.14, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bass", "name": "Plucked double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.45}}, "mix": {"gainDb": -1.768, "pan": -0.05, "reverbSend": 0.1, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.2, "preDelayMs": 22, "damping": 0.55, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Embers: two kotos",
+      "bars": [
+        {
+          "kotobass": "r/8 F#3/8@0.43 B3/8@0.45 C#4/8@0.43 v2: B2/2@0.5",
+          "bass": "B1/2@0.46;pizz",
+          "bar": "Badd9"
+        },
+        {
+          "koto": "C#6/4.@0.6 D#6/8@0.66",
+          "kotobass": "r/8 E3/8@0.35 G#3/8@0.4 B3/8@0.33 v2: B2/2@0.45",
+          "bar": "E/B"
+        },
+        {
+          "koto": "F#5/2@0.56",
+          "kotobass": "r/8 B3/8@0.39 C#4/4@0.44 v2: F#3/2@0.47",
+          "bass": "F#2/2@0.39",
+          "bar": "F#sus4"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "Theme: the flute falls low, then opens",
+      "bars": [
+        {
+          "shaku": "C#5/4.@0.6;(1 D#5/8@0.66",
+          "kotobass": "r/8 F#3/8@0.38 B3/4@0.44 v2: B2/2@0.48",
+          "bass": "B1/2@0.45",
+          "bar": "Badd9"
+        },
+        {
+          "shaku": "F#4/4.@0.56;1) r/8",
+          "kotobass": "r/8 F#3/8@0.43 G#3/8@0.49 B3/8@0.42 v2: B2/2@0.53",
+          "bar": "B6"
+        },
+        {
+          "shaku": "G#4/4.@0.54;(1 B4/8@0.6",
+          "kotobass": "r/8 E3/8@0.38 G#3/4@0.42 v2: B2/2@0.46",
+          "bass": "B1/2@0.46",
+          "bar": "E/B"
+        },
+        {
+          "shaku": "C#5/4.@0.65;1) r/8",
+          "kotobass": "r/8 F#3/8@0.44 B3/8@0.5 C#4/8@0.46 v2: B2/2@0.52",
+          "bass": "r/4 B1/8@0.41 C#2/8@0.38",
+          "bar": "Bsus2"
+        },
+        {
+          "shaku": "C#5/4.@0.66;(1 D#5/8@0.72",
+          "kotobass": "r/8 F#3/8@0.43 B3/4@0.48 v2: D#3/2@0.5",
+          "cello": "F#3/2@0.28;(1",
+          "bass": "D#2/2@0.47",
+          "bar": "B/D#"
+        },
+        {
+          "shaku": "F#5/2@0.82",
+          "kotobass": "r/8 G#3/8@0.45 B3/8@0.5 D#4/8@0.46 v2: E3/2@0.57",
+          "cello": "G#3/2~@0.32",
+          "bass": "E2/2@0.48",
+          "bar": "Emaj9"
+        },
+        {
+          "shaku": "D#5/8@0.72 C#5/8@0.66 B4/8@0.6 G#4/8@0.56",
+          "kotobass": "C#3+G#3+B3/2@0.5;arp=up",
+          "cello": "G#3/2@0.29",
+          "bass": "C#2/2@0.45",
+          "bar": "C#m7"
+        },
+        {
+          "shaku": "F#4/4@0.52;1) r/8 G#4/8@0.52;(1",
+          "koto": "r/4 C#6/8@0.42 A#5/8@0.38",
+          "kotobass": "F#3/8@0.43 C#4/8@0.36 r/4",
+          "cello": "B3/4@0.29 A#3/4@0.23;1)",
+          "bass": "F#2/2@0.45",
+          "bar": "F#sus4 F#@2"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "Theme again: the koto answers",
+      "bars": [
+        {
+          "shaku": "C#5/4.@0.68 D#5/8@0.74",
+          "koto": "r/8 F#5+B5/8@0.37 r/4",
+          "kotobass": "r/8 F#3/8@0.47 B3/8@0.5 D#4/8@0.45 v2: B2/2@0.55",
+          "cello": "F#3/2@0.29;(1",
+          "bass": "B1/2@0.52",
+          "bar": "Badd9"
+        },
+        {
+          "shaku": "G#4/16@0.5;acciaccatura F#4/4.@0.64;1) r/8",
+          "koto": "r/8 C#6/16@0.47 A#5/16@0.44 F#5/8@0.53 C#5/8@0.45",
+          "kotobass": "r/8 F#3/8@0.41 C#4/8@0.44 F#3/8@0.43 v2: A#2/2@0.49",
+          "cello": "F#3/4@0.29 C#4/4@0.26",
+          "bass": "A#1/2@0.49",
+          "bar": "F#/A#"
+        },
+        {
+          "shaku": "G#4/8@0.6;(1 B4/8@0.66 C#5/8@0.72 D#5/8@0.78",
+          "kotobass": "G#2+D#3+B3/2@0.54;arp=up",
+          "cello": "B3/2@0.28",
+          "bass": "G#1/2@0.5",
+          "bar": "G#m7"
+        },
+        {
+          "shaku": "F#5/4.@0.82;1) r/8",
+          "koto": "r/8 B5/16@0.49 C#6/16@0.43 B5/8@0.52 F#5/8@0.45",
+          "kotobass": "r/8 B3/8@0.44 C#4/8@0.49 B3/8@0.47 v2: F#3/2@0.52",
+          "cello": "C#4/2@0.3",
+          "bass": "F#2/4.@0.52 C#2/8@0.44",
+          "bar": "F#sus4"
+        },
+        {
+          "shaku": "C#5/4.@0.74;(1 D#5/8@0.8",
+          "koto": "r/8 G#5+B5/8@0.38 r/4",
+          "kotobass": "r/16 G#3/16@0.45 B3/16@0.5 D#4/16@0.47 E4/16@0.51 D#4/16@0.44 B3/16@0.49 G#3/16@0.44 v2: E3/2@0.55",
+          "cello": "B3/2@0.32",
+          "bass": "E2/2@0.51",
+          "bar": "Emaj7"
+        },
+        {
+          "shaku": "F#5/16@0.7;acciaccatura G#5/2@0.9",
+          "koto": "r/8 B5/8@0.5 D#6/8@0.54 B5/8@0.47",
+          "kotobass": "r/16 G#3/16@0.45 B3/16@0.49 D#4/16@0.46 B3/8@0.54 G#3/8@0.52 v2: D#3/2@0.58",
+          "cello": "D#4/2@0.34",
+          "bass": "D#2/4.@0.53 D#2/8@0.48",
+          "bar": "G#m/D#"
+        },
+        {
+          "shaku": "F#5/8.@0.84 D#5/16@0.74 C#5/4@0.7",
+          "kotobass": "C#3+G#3/4@0.54;arp=up D#3+A#3+C#4/4@0.5;arp=up",
+          "cello": "C#4/4@0.32 A#3/4@0.27",
+          "bass": "C#2/4@0.52 D#2/4@0.47",
+          "bar": "C#m7 D#m7@2"
+        },
+        {
+          "shaku": "B4/4.@0.58;1) r/8",
+          "koto": "r/8 B5/8@0.45 A#5/8@0.46 D#5/8@0.42",
+          "kotobass": "r/8 D#3/8@0.41 B3/4@0.43 v2: G#2/2@0.46",
+          "cello": "G#3/4.@0.29;1) r/8",
+          "bass": "G#1/2@0.48",
+          "bar": "G#m"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Shade: the cello sings in the in scale, the flute climbs",
+      "bars": [
+        {
+          "koto": "r/8 D#5/8@0.37 B5/4@0.4",
+          "kotobass": "G#2+D#3/2@0.47",
+          "cello": "A#3/4.@0.7;(1 B3/8@0.76",
+          "bass": "G#1/2@0.46",
+          "bar": "G#madd9"
+        },
+        {
+          "koto": "r/4 r/8 B5/8@0.37",
+          "kotobass": "r/8 G#3/8@0.39 B3/4@0.44",
+          "cello": "D#3/4.@0.76;1) r/8",
+          "bass": "E2/2@0.47",
+          "bar": "Emaj7"
+        },
+        {
+          "koto": "r/8 G#5/8@0.37 E5/8@0.45 r/8",
+          "kotobass": "C#3/2@0.5",
+          "cello": "E3/4.@0.64;(1 G#3/8@0.7",
+          "bass": "C#2/2@0.5",
+          "bar": "C#m7"
+        },
+        {
+          "koto": "r/8 E5/8@0.5 D#5/4@0.42",
+          "kotobass": "r/8 F#3/8@0.39 D#3/4@0.45",
+          "cello": "A#3/2@0.7;1)",
+          "bass": "D#2/4.@0.47 D#2/8@0.42",
+          "bar": "D#m"
+        },
+        {
+          "shaku": "A#4/4.@0.66;(1 B4/8@0.72",
+          "koto": "r/8 D#5/8@0.41 G#5/8@0.43 D#5/8@0.4",
+          "kotobass": "r/8 G#3/8@0.47 B3/8@0.5 D#4/8@0.46 v2: E3/2@0.57",
+          "cello": "G#3/2@0.34;(1",
+          "bass": "E2/2@0.51",
+          "bar": "Emaj7"
+        },
+        {
+          "shaku": "E5/8@0.84 D#5/4@0.78 G#5/8@0.86",
+          "koto": "r/8 D#5/16@0.45 G#5/16@0.41 B5/8@0.48 G#5/8@0.47",
+          "kotobass": "r/16 D#3/16@0.47 G#3/16@0.51 B3/16@0.48 D#4/16@0.55 B3/16@0.49 G#3/16@0.52 D#3/16@0.46 v2: G#2/2@0.57",
+          "cello": "B3/2@0.4",
+          "bass": "G#1/4.@0.54 G#1/8@0.46",
+          "bar": "G#m"
+        },
+        {
+          "shaku": "B5/2@0.9",
+          "koto": "E6/16@0.6 D#6/16@0.49 B5/16@0.52 G#5/16@0.49 E5/16@0.55 D#5/16@0.5 C#5/8@0.54",
+          "kotobass": "r/16 G#3/16@0.51 B3/16@0.54 D#4/16@0.48 E4/16@0.58 D#4/16@0.47 B3/16@0.54 G#3/16@0.5 v2: C#3/2@0.63",
+          "cello": "E4/2~@0.42",
+          "bass": "C#2/4.@0.6 C#2/8@0.52",
+          "bar": "C#m9"
+        },
+        {
+          "shaku": "A#5/8@0.84 F#5/8@0.72 D#5/8@0.6;1) r/8",
+          "kotobass": "F#3+A#3+E4/4@0.51;arp=up r/4",
+          "cello": "E4/4.@0.4;1) r/8",
+          "bass": "F#2/4@0.48 r/4",
+          "bar": "tempo=62 F#7"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "Return: flute and koto together, home to B",
+      "bars": [
+        {
+          "shaku": "C#5/4.@0.5;(1 D#5/8@0.56",
+          "koto": "C#6/4.@0.42 D#6/8@0.46",
+          "kotobass": "r/8 F#3/8@0.36 B3/4@0.4 v2: B2/2@0.44",
+          "bar": "tempo=68 Badd9"
+        },
+        {
+          "shaku": "F#4/4.@0.5;1) r/8",
+          "koto": "F#5/4.@0.42 B5/8@0.36",
+          "kotobass": "r/8 G#3/8@0.39 B3/8@0.41 D#4/8@0.37 v2: E3/2@0.44",
+          "cello": "r/4 B3/4@0.24;(1",
+          "bar": "Emaj9"
+        },
+        {
+          "shaku": "G#4/4.@0.52;(1 B4/8@0.6",
+          "koto": "G#5/4.@0.42 B5/8@0.46",
+          "kotobass": "r/8 G#3/8@0.37 B3/8@0.43 E4/8@0.37 v2: C#3/2@0.47",
+          "cello": "C#4/4@0.3 E4/4@0.26",
+          "bass": "C#2/2@0.47",
+          "bar": "C#m7"
+        },
+        {
+          "shaku": "C#5/4.@0.65;1) r/8",
+          "koto": "C#6/4@0.46 r/16 F#5/16@0.39 G#5/16@0.41 B5/16@0.39",
+          "kotobass": "r/8 B3/8@0.44 C#4/8@0.48 F#3/8@0.44 v2: F#3/2@0.52",
+          "cello": "C#4/4.@0.3 B3/8@0.24",
+          "bass": "F#2/4.@0.48 C#2/8@0.42",
+          "bar": "F#sus4"
+        },
+        {
+          "shaku": "C#5/4.@0.7;(1 D#5/8@0.76",
+          "koto": "r/8 F#5/8@0.41 B5/8@0.46 F#5/8@0.42",
+          "kotobass": "r/16 F#3/16@0.46 B3/16@0.51 C#4/16@0.44 D#4/16@0.52 C#4/16@0.46 B3/16@0.49 F#3/16@0.46 v2: D#3/2@0.56",
+          "cello": "F#3/2@0.29",
+          "bass": "D#2/2@0.51",
+          "bar": "B/D#"
+        },
+        {
+          "shaku": "G#5/4.@0.88 F#5/8@0.76",
+          "koto": "r/8 D#6/16@0.48 B5/16@0.43 G#5/4@0.49",
+          "kotobass": "r/16 G#3/16@0.43 B3/16@0.49 D#4/16@0.46 B3/8@0.51 G#3/8@0.49 v2: E3/2@0.56",
+          "cello": "G#3/4@0.32 B3/4@0.3",
+          "bass": "E2/2@0.52",
+          "bar": "tempo=66 Emaj9"
+        },
+        {
+          "shaku": "C#5/4.@0.64 D#5/8@0.6",
+          "kotobass": "F#3+B3+E4/4@0.5;arp=up F#3+A#3+E4/4@0.44;arp=up",
+          "cello": "B3/4@0.29 A#3/4@0.27",
+          "bass": "F#2/2@0.47",
+          "bar": "tempo=60 F#7sus4 F#7@2"
+        },
+        {
+          "shaku": "B4/2~@0.56",
+          "koto": "C#6/4.@0.56 D#6/8@0.58",
+          "kotobass": "r/8 F#3/8@0.39 B3/8@0.44 D#4/8@0.4 v2: B2/2@0.46",
+          "cello": "B3/4@0.26 F#3/4@0.25",
+          "bass": "B1/2@0.46",
+          "bar": "tempo=55 B"
+        },
+        {
+          "shaku": "B4/4@0.56;1) r/4",
+          "koto": "F#5/2@0.5",
+          "kotobass": "B2+F#3+B3+D#4/2@0.47;arp=up",
+          "cello": "B2/2@0.25;1)",
+          "bass": "B1/2@0.4",
+          "bar": "tempo=44 B"
+        }
+      ]
+    }
+  ]
+}

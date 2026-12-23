@@ -1,0 +1,148 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Dew Abacus",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 60, "key": "E major", "timeSig": [4, 4]},
+  "seed": 131222,
+  "form": ["count", "wander", "clearing", "home"],
+  "tracks": [
+    {"id": "harp", "name": "Main melody: harp, right hand", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.52, "decay": 1.7, "release": 0.8}}, "mix": {"gainDb": 8.987, "pan": 0.1, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "left", "name": "Harp, left hand", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.52, "decay": 1.7, "release": 0.8}}, "mix": {"gainDb": 8.987, "pan": -0.1, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bells", "name": "Dewdrop bells: celesta", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.42, "decay": 1.7, "release": 0.9, "noise": 0.015}}, "mix": {"gainDb": 8.987, "pan": 0.38, "reverbSend": 0.5, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "drop", "name": "One drop: glockenspiel", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.18, "decay": 1.2, "release": 0.9, "noise": 0.01}}, "mix": {"gainDb": 8.987, "pan": -0.42, "reverbSend": 0.55, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "horn", "name": "French horn", "kind": "notes", "instrument": {"preset": "frenchHorn", "params": {"attack": 0.07, "release": 0.4, "brightness": 0.42, "vibratoDepth": 4}}, "mix": {"gainDb": 8.987, "pan": -0.2, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "strings", "name": "Strings, plucked and bowed", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.4, "release": 0.7, "players": 8}}, "mix": {"gainDb": 8.987, "pan": 0.12, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "cello", "name": "Cello, plucked and bowed", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.6}}, "mix": {"gainDb": 8.987, "pan": 0.02, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.1, "preDelayMs": 24, "damping": 0.45, "wet": 0.36},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "count",
+      "name": "A: the harp counts one, two, three; the dew answers",
+      "bars": [
+        {
+          "harp": "B4/4@0.2;pedal=down E5/8@0.13 F#5/8@0.193 G#5/8@0.208;3:2/8 B5/8@0.229 C#6/8@0.217 A#5/4@0.217;pedal=change",
+          "left": "E3+B3/2.@0.133;pedal=down;chordVel=0.142 E3+A#3+C#4/4@0.133;pedal=change;chordVel=0.091,0.098",
+          "bar": "Eadd9 F#/E@4"
+        },
+        {
+          "harp": "B5/2.@0.259;pedal=change r/4",
+          "left": "G#3/8@0.151;pedal=change D#4/8@0.095 F#4/4@0.151 r/4 B3/4@0.108",
+          "bells": "r/2 F#6/8@0.26 D#6/8@0.21 G#6/4@0.28",
+          "bar": "G#m7"
+        },
+        {
+          "harp": "C#5/4@0.155;pedal=change E5/8@0.146 F#5/8@0.217 A5/8@0.206;3:2/8 C#6/8@0.203 E6/8@0.296 D#6/4@0.243;pedal=change",
+          "left": "A2/8@0.2;pedal=change E3/8@0.15 B3/4@0.142 r/4 G#3+C#4/4@0.09;pedal=change;chordVel=0.087",
+          "cello": "A2/4@0.114;pizz r/4 E2/8@0.083 r/4.",
+          "bar": "Amaj9"
+        },
+        {
+          "harp": "E6/8@0.296;3:2/8;pedal=change C#6/8@0.203 B5/8@0.229 A5/8@0.206 G#5/8@0.208;pedal=change F#5/2@0.217;pedal=change",
+          "left": "B2/4@0.241;pedal=change F#3/8@0.117 A3/8@0.107 C#4/8@0.113;pedal=change E4/8@0.123 A3/4@0.083",
+          "bells": "r/2 r/8 C#6/8@0.213 F#6/4@0.26",
+          "cello": "B2/4@0.113;pizz r/4 F#2/8@0.089 r/4.",
+          "bar": "B9sus4"
+        }
+      ]
+    },
+    {
+      "id": "wander",
+      "name": "B: harp and bells lose count among the trees",
+      "bars": [
+        {
+          "harp": "G#5/4@0.236;pedal=change r/4 B4/8@0.214;3:2/8;pedal=change G#4/8@0.185 F#4/8@0.2 r/4",
+          "left": "r/1;pedal=change",
+          "bells": "r/4 E6/8@0.373 D#6/8@0.308 r/4 A#5/4@0.335",
+          "strings": "r/8 E4+G#4/8@0.077;pizz;chordVel=0.183 r/4 r/8 C#4+G#4/8@0.063;pizz;chordVel=0.163 r/8 C#4+E4/8@0.05;pizz;chordVel=0.073",
+          "cello": "C#3/4@0.144;pizz r/8 G#2/8@0.091;pizz C#3/8@0.128;pizz r/8 B2/4@0.1;pizz",
+          "bar": "C#m7"
+        },
+        {
+          "harp": "A#4/4@0.183;pedal=change C#5/8@0.155 E5/8@0.162 G#5/8@0.236;3:2/8;pedal=change A#5/8@0.244 C#6/8@0.231 D#6/4~@0.3;pedal=change",
+          "left": "r/2 D#3/8@0.178;pedal=change A#3/8@0.12 C#4/8@0.113 D#4/8@0.159",
+          "bells": "r/4 r/8 G#6/8@0.247 r/2",
+          "strings": "r/2 G#3+C#4+D#4/4@0.087;(1;arco;chordVel=0.1,0.155 G3+C#4+D#4/4@0.144;1);chordVel=0.133,0.207",
+          "cello": "A#2/4@0.144;pizz r/4 D#3/2@0.347;arco",
+          "bar": "tempoAt=144:55 A#m7b5 D#7sus4@3 D#7@4"
+        }
+      ]
+    },
+    {
+      "id": "clearing",
+      "name": "C: the green clearing, horn and strings count slowly in A flat",
+      "bars": [
+        {
+          "harp": "Eb6/4@0.197 Bb4/16@0.133;pedal=change C5/16@0.178 Eb5/16@0.155 Ab5/16@0.172 Bb5/8@0.185 Ab5/16@0.155 Eb5/16@0.138 C5/8@0.178 Eb5/8@0.155",
+          "left": "Ab2/16@0.269;pedal=change Eb3/16@0.178 Ab3/16@0.167 C4/16@0.178 r/4 Eb3/16@0.178 Bb3/16@0.153 C4/8@0.162 Ab3/8@0.151 r/8",
+          "bells": "r/2 r/8 Eb6/8@0.308 Bb6/4@0.302",
+          "drop": "Eb7/4@0.367 r/2.",
+          "horn": "Eb3/2@0.573;(1 Ab3/4@0.454 Bb3/4@0.475",
+          "strings": "Ab3+C4+Eb4/2@0.097;(1;arco;chordVel=0.12,0.174 C4+Eb4+Ab4/4@0.142;chordVel=0.155,0.185 Eb4+Ab4+Bb4/4@0.174;chordVel=0.156,0.199",
+          "cello": "Ab2/1@0.341;arco",
+          "bar": "key={Ab major} tempo=60 Abadd9"
+        },
+        {
+          "harp": "r/4 Eb5/16@0.138;pedal=change Ab5/16@0.155 C6/16@0.144 Ab5/16@0.155 F5/8@0.131;pedal=change D5/16@0.153 F5/16@0.148 Bb5/8@0.177 F5/8@0.131",
+          "left": "F2/16@0.327;pedal=change C3/16@0.192 Ab3/16@0.167 C4/16@0.178 r/4 Bb2/16@0.303;pedal=change F3/16@0.192 D4/8@0.17 r/8 Bb3/8@0.137",
+          "bells": "r/2 r/8 F6/8@0.3 D6/4@0.344",
+          "horn": "C4/4@0.49;3:2/4 Eb4/4@0.557 F4/4@0.591 D4/2@0.494",
+          "strings": "Eb4+Ab4+C5/4@0.195;3:2/4;chordVel=0.175,0.284 Ab4+C5+Eb5/4@0.196;chordVel=0.24,0.346 Ab4+C5+F5/4@0.233;chordVel=0.284,0.259 F4+Bb4+D5/2@0.139;chordVel=0.149,0.25",
+          "cello": "F2/2@0.389;arco Bb2/2@0.287",
+          "bar": "Fm7 Bb@3"
+        },
+        {
+          "harp": "r/4;pedal=change D#5/16@0.155 G#5/16@0.172 C6/16@0.152 D#6/16@0.197 B5/8@0.167;pedal=change G#5/16@0.138 E5/16@0.087 C#5/8@0.092;pedal=change A4/8@0.105",
+          "left": "C#3/16@0.25;pedal=change G#3/16@0.167 C4/16@0.162 F4/16@0.185 r/4 C#3/8@0.197;pedal=change G#3/8@0.134 B2/8@0.241;pedal=change F#3/8@0.133",
+          "bells": "r/8 C7/8@0.3 r/4 B6/4@0.302 r/4",
+          "horn": "D#4/2@0.557 C#4/2@0.393",
+          "strings": "F4+C5+D#5/2@0.131;chordVel=0.18,0.26 E4+B4+D#5/4@0.111;chordVel=0.154,0.231 E4+A4+C#5/4@0.099;chordVel=0.097,0.168",
+          "cello": "C#3/2.@0.362;arco B2/4@0.276",
+          "bar": "key={E major} tempoAt=144:55 C#maj9 C#m9@3 B9sus4@4"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "A': every count adds a player, then three, two, one",
+      "bars": [
+        {
+          "harp": "B4/4@0.271;pedal=change E5/8@0.206 F#5/8@0.258 G#5/8@0.278;3:2/8 B5/8@0.288 C#6/8@0.274 A#5/4@0.258;pedal=change",
+          "left": "E3/8@0.243;pedal=change B3/8@0.167 E4/8@0.165 B3/8@0.15 G#3/4@0.159 C4+D#4/4@0.12;pedal=change;chordVel=0.134",
+          "bells": "r/4 E6/8@0.29 F#6/8@0.31 G#6/8@0.33;3:2/8 B6/8@0.334 C#7/8@0.36 A#6/4@0.317",
+          "drop": "r/2 r/4;3:2/8 C#7/8@0.293 r/4",
+          "horn": "B3/2.@0.277 G#3/4@0.316;1)",
+          "strings": "E4+G#4+B4/2.@0.105;chordVel=0.124,0.194 D#4+G#4+C5/4@0.164;chordVel=0.147,0.24",
+          "cello": "E2/2.@0.364;arco C3/4@0.301",
+          "bar": "tempo=60 Eadd9 G#/B#@4"
+        },
+        {
+          "harp": "B5/4@0.3;pedal=change E6/8@0.3;3:2/8 C#6/8@0.246 B5/8@0.288 A5/8@0.247;pedal=change G#5/8@0.25;pedal=change F#5/4@0.258;pedal=change",
+          "left": "A2/8@0.244;pedal=change E3/8@0.192 C#4/4@0.138 B2/8@0.256;pedal=change F#3/8@0.158 A3+D#4/4@0.099;pedal=change;chordVel=0.134",
+          "horn": "r/1",
+          "strings": "E4+A4+C#5/2@0.061;chordVel=0.061,0.1 E4+A4+B4/4@0.093;chordVel=0.092,0.173 D#4+A4+B4/4@0.116;chordVel=0.087,0.163",
+          "cello": "A2/2@0.301;arco B2/2@0.292",
+          "bar": "tempo=57 Amaj9 B9sus4@3 B7@4"
+        },
+        {
+          "harp": "E5/1@0.235;pedal=change",
+          "left": "E2+B2+G#3/1@0.195;pedal=change;arp=up;chordVel=0.182,0.159",
+          "bells": "r/4 r/8 A#6/8@0.333 B6/2@0.384",
+          "strings": "E4+G#4+B4/1@0.061;1);chordVel=0.07,0.109",
+          "cello": "E2/1@0.225;arco",
+          "bar": "tempo=50 Eadd9"
+        }
+      ]
+    }
+  ]
+}

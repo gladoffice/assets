@@ -1,0 +1,540 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Light Through Linen",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 80, "key": "Db major", "timeSig": [2, 4]},
+  "seed": 220301,
+  "form": ["intro", "a", "b", "pause", "a2", "coda"],
+  "tracks": [
+    {"id": "main", "name": "Main melody (ukulele)", "kind": "notes", "instrument": {"preset": "ukulele", "params": {"brightness": 0.68, "decay": 2.5, "release": 0.4}}, "mix": {"gainDb": 5.833, "pan": 0.06, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "mando", "name": "Mandolin, high answers", "kind": "notes", "instrument": {"preset": "mandolin", "params": {"brightness": 0.5, "decay": 2.5, "release": 0.18, "pluckPosition": 0.12, "detune": 3}}, "mix": {"gainDb": 1.833, "pan": -0.34, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "koto", "name": "Koto", "kind": "notes", "instrument": {"preset": "koto", "params": {"brightness": 0.5, "decay": 4, "release": 0.35}}, "mix": {"gainDb": 0.333, "pan": 0.3, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello, high strings", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.36, "release": 0.5, "vibrato": 9, "vibratoRate": 5}}, "mix": {"gainDb": 4.833, "pan": -0.16, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.65, "release": 0.25}}, "mix": {"gainDb": -0.167, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}},
+    {"id": "hi", "name": "Small woodblock", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"size": 6.4, "decay": 0.9, "brightness": 0.3}}, "mix": {"gainDb": 0.833, "pan": -0.4, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "lo", "name": "Large woodblock", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"size": 9, "decay": 0.9, "brightness": 0.3}}, "mix": {"gainDb": 0.833, "pan": 0.42, "reverbSend": 0.2, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.9, "preDelayMs": 20, "damping": 0.5, "wet": 0.26},
+    "driveDb": 1,
+    "gainDb": -0.6,
+    "limiter": true,
+    "compression": 0.45
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: wood and koto",
+      "bars": [
+        {
+          "koto": "Db3/8.@0.51 Ab3/16@0.38 r/8 F4/8@0.44",
+          "hi": "r/8. C4/16@0.38 r/8 C4/8@0.46",
+          "lo": "C4/4@0.48 r/4",
+          "bar": "Dbmaj7"
+        },
+        {
+          "koto": "F4/4@0.46 r/8 Ab3/8@0.34",
+          "hi": "r/4 r/8 C4/8@0.39",
+          "lo": "C4/4@0.45 r/4",
+          "bar": "Dbmaj7"
+        },
+        {
+          "mando": "r/8 Ab5/16@0.33 C6/16@0.39 Db6/4@0.44",
+          "koto": "Gb3/8.@0.52 Bb3/16@0.39 r/8 F4/8@0.43",
+          "bass": "Gb2/2@0.42;pizz",
+          "hi": "r/8. C4/16@0.38 r/8 C4/8@0.46",
+          "lo": "C4/4@0.5 r/4",
+          "bar": "Gbmaj7"
+        },
+        {
+          "koto": "Eb4/8@0.46 C4/16@0.36 Gb3/8.@0.4 r/8",
+          "bass": "Ab2/2@0.37;pizz",
+          "lo": "C4/4@0.43 r/4",
+          "bar": "Ab7"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the light falls and climbs back",
+      "bars": [
+        {
+          "main": "Ab5/4.@0.8 F5/8@0.54",
+          "koto": "Db3/8@0.48 C4/16@0.39 F4/16@0.45 r/16 Ab3/16@0.35 C4/8@0.4",
+          "lo": "C4/4@0.43 r/4",
+          "bar": "Dbmaj7"
+        },
+        {
+          "main": "Gb5/8@0.57 F5/8@0.56 Db5/4@0.66",
+          "koto": "Bb2+F3+Ab3/4@0.47;arp=up r/8 Db4/8@0.39",
+          "hi": "r/4 r/8 C4/8@0.36",
+          "bar": "Bbm7"
+        },
+        {
+          "main": "C5/8@0.61 Db5/8@0.6 F5/4@0.72",
+          "koto": "Gb3/8.@0.48 Bb3/16@0.38 r/8 F4/8@0.38",
+          "lo": "C4/4@0.44 r/4",
+          "bar": "Gbmaj7"
+        },
+        {
+          "main": "Ab4/2@0.63",
+          "koto": "r/8 F3/16@0.44 Ab3/16@0.47 Db4/16@0.51 F4/8.@0.53",
+          "hi": "r/8. C4/16@0.38 r/4",
+          "lo": "r/4 C4/4@0.39",
+          "bar": "Db/F"
+        },
+        {
+          "main": "C5/4.@0.67 Db5/8@0.56",
+          "koto": "F3/8@0.5 C4/16@0.37 Eb4/16@0.43 r/16 Ab3/16@0.34 C4/8@0.42",
+          "bass": "F2/2@0.5;pizz",
+          "hi": "r/4 r/8 C4/8@0.39",
+          "lo": "C4/4@0.46 r/4",
+          "bar": "Fm7"
+        },
+        {
+          "main": "F5/8@0.64 Gb5/8@0.65 Ab5/4@0.88",
+          "koto": "Gb3+Bb3+Db4/4@0.53;arp=up r/8 F4/8@0.48",
+          "bass": "Gb2/2@0.55;pizz",
+          "lo": "C4/4@0.45 r/4",
+          "bar": "Gbmaj7"
+        },
+        {
+          "main": "Gb5/4.@0.69 F5/8@0.56",
+          "koto": "Eb3/8@0.49 Bb3/16@0.38 Db4/16@0.45 r/16 Gb3/16@0.36 Bb3/8@0.43",
+          "bass": "Eb2/2@0.5;pizz",
+          "hi": "r/4 r/8 C4/8@0.4",
+          "lo": "C4/4@0.44 r/4",
+          "bar": "Ebm7"
+        },
+        {
+          "main": "C5/2@0.63",
+          "koto": "Ab2/8@0.52 Eb4/8@0.45 C4/8@0.4 Gb3/8@0.39",
+          "bass": "Ab2/4.@0.49;pizz C3/8@0.35;pizz",
+          "hi": "r/8. C4/16@0.37 C4/16@0.31 C4/16@0.39 r/8",
+          "lo": "C4/4@0.47 r/8 C4/8@0.34",
+          "bar": "Ab7"
+        },
+        {
+          "main": "Gb5/16@0.37;acciaccatura Ab5/4.@0.86 F5/8@0.6",
+          "koto": "Db3/8@0.56 C4/16@0.45 F4/16@0.51 r/16 Ab3/16@0.41 C4/8@0.48",
+          "bass": "Db3/4.@0.59;pizz Db3/8@0.43;pizz",
+          "hi": "r/8. C4/16@0.39 r/8 C4/8@0.46",
+          "lo": "C4/4@0.51 r/4",
+          "bar": "Db"
+        },
+        {
+          "main": "Gb5/8@0.61 F5/8@0.6 Db5/4@0.7",
+          "koto": "C3+F3+Ab3/4@0.51;arp=up r/8 F4/8@0.43",
+          "cello": "Ab4/4@0.4;(1 F4/4@0.42",
+          "bass": "C3/2@0.54;pizz",
+          "hi": "r/4 r/8 C4/8@0.41",
+          "lo": "C4/4@0.44 r/4",
+          "bar": "Db/C"
+        },
+        {
+          "main": "C5/8@0.65 Db5/8@0.66 F5/8@0.72 Gb5/8@0.75",
+          "koto": "Bb2/8@0.53 Ab3/16@0.41 Db4/16@0.47 r/16 F3/16@0.39 Ab3/8@0.45",
+          "cello": "Db4/2@0.44",
+          "bass": "Bb2/4.@0.57;pizz Bb2/8@0.43;pizz",
+          "hi": "r/8. C4/16@0.39 r/8 C4/8@0.46",
+          "lo": "C4/4@0.5 r/4",
+          "bar": "Bbm7"
+        },
+        {
+          "main": "Ab5/2@0.94",
+          "koto": "r/8 Ab2/16@0.53 Ab3/16@0.54 Db4/16@0.55 F4/8.@0.6",
+          "cello": "F4/4@0.48 Ab4/4@0.54",
+          "bass": "Ab2/2@0.57;pizz",
+          "hi": "r/8. C4/16@0.41 r/4",
+          "lo": "r/4 C4/4@0.43",
+          "bar": "Db/Ab"
+        },
+        {
+          "main": "Ab5/8@0.8 Gb5/8@0.67 F5/4@0.78",
+          "koto": "Gb3/16@0.54 Bb3/16@0.42 Db4/16@0.46 F4/16@0.49 Db4/16@0.42 Bb3/16@0.38 Db4/16@0.43 F4/16@0.51",
+          "cello": "Bb4/2@0.54",
+          "bass": "Gb2/4.@0.59;pizz Gb2/8@0.43;pizz",
+          "hi": "r/8. C4/16@0.41 r/8 C4/8@0.46",
+          "lo": "C4/4@0.49 r/4",
+          "bar": "Gbmaj7"
+        },
+        {
+          "main": "F5/8@0.66 Db5/8@0.58 C5/4@0.73",
+          "koto": "F3/8.@0.48 Ab3/16@0.38 r/8 Eb4/8@0.41",
+          "cello": "Ab4/2@0.48",
+          "bass": "F2/2@0.53;pizz",
+          "hi": "r/4 r/8 C4/8@0.4",
+          "lo": "C4/4@0.47 r/4",
+          "bar": "Fm7"
+        },
+        {
+          "main": "Ab4/4.@0.63 C5/8@0.65",
+          "koto": "Eb3+Bb3+Db4/4@0.49;arp=up Gb3/8@0.38 C4/8@0.44",
+          "cello": "Gb4/2@0.44",
+          "bass": "Eb2/4@0.5;pizz Ab2/4@0.43;pizz",
+          "lo": "C4/4@0.43 r/4",
+          "bar": "Ebm7 Ab7@2"
+        },
+        {
+          "main": "Db5/2@0.66",
+          "mando": "r/8 Ab5/16@0.4 C6/16@0.45 Db6/4@0.5",
+          "koto": "Db3/8.@0.47 Ab3/16@0.36 r/8 F4/8@0.37",
+          "cello": "F4/2@0.38;1)",
+          "bass": "Db2/2@0.5;pizz",
+          "hi": "r/4 r/8 C4/8@0.35",
+          "lo": "C4/4@0.41 r/4",
+          "bar": "Db"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the cello in the shade, then the way up",
+      "mix": {"cello": {"gainDb": 2.5}},
+      "bars": [
+        {
+          "koto": "F4/8@0.44 Db4/16@0.33 Bb3/8.@0.35 r/8",
+          "cello": "Bb4/4.@0.56;(1 Ab4/8@0.48",
+          "bass": "Gb2/2@0.47;pizz",
+          "bar": "Gbmaj7"
+        },
+        {
+          "koto": "r/8 F4/8@0.36 r/8 Ab3/8@0.28",
+          "cello": "Gb4/8@0.5 Ab4/8@0.54 F4/4@0.52",
+          "bass": "F2/2@0.42;pizz",
+          "bar": "Db/F"
+        },
+        {
+          "koto": "Db4/8@0.43 Bb3/16@0.34 Gb3/8.@0.38 r/8",
+          "cello": "Eb4/8@0.48 F4/8@0.54 Ab4/4@0.62",
+          "bass": "Eb2/2@0.47;pizz",
+          "bar": "Ebm7"
+        },
+        {
+          "mando": "r/8 Ab5/16@0.31 C6/16@0.37 Db6/4@0.42",
+          "koto": "r/8 Db4/8@0.4 r/8 F3/8@0.29",
+          "cello": "F4/2@0.48;1)",
+          "bass": "Bb1/2@0.45;pizz",
+          "lo": "C4/4@0.35 r/4",
+          "bar": "Bbm7"
+        },
+        {
+          "koto": "F4/8@0.44 Db4/16@0.36 Bb3/8.@0.42 r/8",
+          "cello": "Bb4/4.@0.6;(1 C5/8@0.56",
+          "bass": "Gb2/2@0.51;pizz",
+          "bar": "Gbmaj7"
+        },
+        {
+          "koto": "r/8 F4/8@0.4 r/8 Ab3/8@0.33",
+          "cello": "Db5/8@0.66 C5/8@0.58 Ab4/4@0.6",
+          "bass": "F2/2@0.47;pizz",
+          "bar": "Db/F"
+        },
+        {
+          "koto": "Db4/8@0.48 Bb3/16@0.37 Gb3/8.@0.38 r/8",
+          "cello": "Gb4/8@0.54 Ab4/8@0.58 Bb4/4@0.66",
+          "bass": "Eb2/2@0.52;pizz",
+          "bar": "Ebm7"
+        },
+        {
+          "koto": "r/8 F3+Eb4/8@0.41 r/8 A3/8@0.44",
+          "cello": "Bb4/4@0.6 A4/4@0.56",
+          "bass": "F2/4@0.5;pizz F2/4@0.41;pizz",
+          "hi": "r/4 r/8 C4/8@0.34",
+          "bar": "F7sus4 F7@2"
+        },
+        {
+          "main": "Db5/8@0.58 Eb5/8@0.62 F5/4@0.74",
+          "koto": "Bb2/16@0.46 F3/16@0.36 Ab3/16@0.37 Db4/16@0.42 Ab3/16@0.36 F3/16@0.33 Ab3/16@0.37 Db4/16@0.4",
+          "cello": "Bb4/2@0.46;1)",
+          "bass": "Bb1/4.@0.52;pizz Bb1/8@0.36;pizz",
+          "hi": "r/8. C4/16@0.33 r/8 C4/8@0.4",
+          "lo": "C4/4@0.44 r/4",
+          "bar": "Bbm7"
+        },
+        {
+          "mando": "Db6/8@0.56 C6/8@0.54 Ab5/4@0.64",
+          "koto": "Ab2/8@0.44 Db4/16@0.35 F4/16@0.39 r/16 Ab3/16@0.31 Db4/8@0.39",
+          "bass": "Ab2/2@0.5;pizz",
+          "hi": "r/4 r/8 C4/8@0.36",
+          "lo": "C4/4@0.43 r/4",
+          "bar": "Bbm7/Ab"
+        },
+        {
+          "main": "Eb5/8@0.64 F5/8@0.68 Gb5/4@0.75",
+          "koto": "Gb3/16@0.48 Bb3/16@0.38 Db4/16@0.41 F4/16@0.45 Db4/16@0.38 Bb3/16@0.36 Db4/16@0.4 F4/16@0.47",
+          "cello": "Bb3/2@0.46;(1",
+          "bass": "Gb2/4.@0.57;pizz Gb2/8@0.44;pizz",
+          "hi": "r/8. C4/16@0.37 r/8 C4/8@0.44",
+          "lo": "C4/4@0.48 r/4",
+          "bar": "Gbmaj7"
+        },
+        {
+          "mando": "C6/8@0.62 Db6/8@0.64 Ab5/4@0.7",
+          "koto": "F3/8@0.51 Db4/16@0.41 F4/16@0.45 r/16 Ab3/16@0.38 Db4/8@0.45",
+          "cello": "Db4/2@0.5",
+          "bass": "F2/2@0.55;pizz",
+          "hi": "r/4 r/8 C4/8@0.4",
+          "lo": "C4/4@0.45 r/4",
+          "bar": "Db/F"
+        },
+        {
+          "main": "F5/8@0.74 Gb5/8@0.77 r/4",
+          "mando": "r/4 Ab5/8@0.7 Bb5/8@0.74",
+          "koto": "Eb3/16@0.57 Gb3/16@0.46 Bb3/16@0.45 Db4/16@0.52 Bb3/16@0.43 Gb3/16@0.41 Bb3/16@0.48 Db4/16@0.51",
+          "cello": "Gb4/2@0.58",
+          "bass": "Eb2/4.@0.63;pizz Eb2/8@0.47;pizz",
+          "hi": "r/8. C4/16@0.4 r/8 C4/8@0.49",
+          "lo": "C4/4@0.52 r/4",
+          "bar": "Ebm7"
+        },
+        {
+          "main": "Ab5/4.@0.94 Gb5/8@0.79",
+          "mando": "C6/4.@0.78 Bb5/8@0.74",
+          "koto": "Ab2/16@0.59 Gb3/16@0.48 C4/16@0.51 Eb4/16@0.55 C4/16@0.48 Gb3/16@0.44 C4/16@0.48 Eb4/16@0.57",
+          "cello": "Ab4/4@0.64 C5/4@0.66",
+          "bass": "Ab2/4.@0.66;pizz C3/8@0.51;pizz",
+          "hi": "r/8. C4/16@0.48 C4/16@0.41 C4/16@0.49 r/8",
+          "lo": "C4/4@0.57 r/8 C4/8@0.44",
+          "bar": "Ab7"
+        },
+        {
+          "main": "F5/2@0.96",
+          "mando": "Db6/2@0.84",
+          "koto": "Gb3+Bb3+Db4+F4/4@0.67;arp=up r/8 Db4/8@0.41",
+          "cello": "Bb4/2@0.62",
+          "bass": "Gb2/2@0.66;pizz",
+          "lo": "C4/4@0.53 r/4",
+          "bar": "ramp=74:2 Gbmaj7"
+        },
+        {
+          "koto": "r/8 Ab3/8@0.39 r/4",
+          "cello": "Db5/4@0.5 C5/4@0.42;1)",
+          "bass": "Ab2/2@0.47;pizz",
+          "bar": "Ab7sus4 Ab7@2"
+        }
+      ]
+    },
+    {
+      "id": "pause",
+      "name": "Pause: wood and koto again",
+      "bars": [
+        {
+          "koto": "Db3/8.@0.42 Ab3/16@0.3 r/8 F4/8@0.34",
+          "hi": "r/8. C4/16@0.36 r/8 C4/8@0.44",
+          "lo": "C4/4@0.46 r/4",
+          "bar": "tempo=80 Dbmaj7"
+        },
+        {
+          "koto": "F4/4@0.42 r/4",
+          "hi": "r/4 r/8 C4/8@0.34",
+          "lo": "C4/4@0.39 r/4",
+          "bar": "Dbmaj7"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': home, both tunes together",
+      "bars": [
+        {
+          "main": "Ab5/4.@0.68 F5/8@0.46",
+          "koto": "Db3+Ab3+C4/2@0.38;arp=up",
+          "bar": "Dbmaj7"
+        },
+        {
+          "main": "Gb5/8@0.49 F5/8@0.5 Db5/4@0.58",
+          "koto": "Gb3+Bb3+Db4/2@0.38;arp=up",
+          "bar": "Gbmaj7"
+        },
+        {
+          "main": "C5/8@0.55 Db5/8@0.56 F5/4@0.66",
+          "koto": "Bb2+F3+Ab3/2@0.39;arp=up",
+          "bar": "Bbm7"
+        },
+        {
+          "main": "Ab4/2@0.61",
+          "koto": "r/8 F4/8@0.42 r/8 Ab3/8@0.31",
+          "cello": "Gb4/8@0.5;(1 F4/8@0.48 Db4/4@0.5;1)",
+          "bass": "Ab2/2@0.44;pizz",
+          "hi": "r/4 r/8 C4/8@0.38",
+          "lo": "C4/4@0.41 r/4",
+          "bar": "Db/Ab"
+        },
+        {
+          "main": "C5/4@0.69 C5/8@0.55 Db5/8@0.6",
+          "koto": "F3/8@0.5 C4/16@0.38 Eb4/16@0.46 r/16 Ab3/16@0.36 C4/8@0.44",
+          "bass": "F2/2@0.53;pizz",
+          "hi": "r/8. C4/16@0.35 r/8 C4/8@0.42",
+          "lo": "C4/4@0.47 r/4",
+          "bar": "Fm7"
+        },
+        {
+          "main": "F5/8@0.68 Gb5/8@0.69 Ab5/4@0.9",
+          "koto": "Gb3+Bb3+Db4/4@0.55;arp=up r/8 F4/8@0.47",
+          "bass": "Gb2/4.@0.59;pizz Gb2/8@0.46;pizz",
+          "hi": "r/4 r/8 C4/8@0.42",
+          "lo": "C4/4@0.47 r/4",
+          "bar": "Gbmaj7"
+        },
+        {
+          "main": "Gb5/4.@0.75 F5/8@0.6",
+          "koto": "Eb3/8@0.55 Bb3/16@0.43 Db4/16@0.47 r/16 Gb3/16@0.4 Bb3/8@0.47",
+          "bass": "Eb2/4.@0.56;pizz Eb2/8@0.42;pizz",
+          "hi": "r/8. C4/16@0.41 r/8 C4/8@0.47",
+          "lo": "C4/4@0.52 r/4",
+          "bar": "Ebm7"
+        },
+        {
+          "main": "C5/2@0.67",
+          "koto": "Ab2/8@0.51 Eb4/8@0.5 C4/8@0.42 Gb3/8@0.38",
+          "cello": "Eb4/8@0.52;(1 F4/8@0.56 Ab4/4@0.62;1)",
+          "bass": "Ab2/4.@0.56;pizz C3/8@0.44;pizz",
+          "hi": "r/8. C4/16@0.42 C4/16@0.38 C4/16@0.47 r/8",
+          "lo": "C4/4@0.5 r/8 C4/8@0.42",
+          "bar": "Ab7"
+        },
+        {
+          "main": "Gb5/16@0.41;acciaccatura Ab5/4.@0.94 F5/8@0.66",
+          "koto": "Db3/16@0.57 Ab3/16@0.44 C4/16@0.46 F4/16@0.53 C4/16@0.45 Ab3/16@0.45 C4/16@0.46 F4/16@0.56",
+          "bass": "Db3/4.@0.63;pizz Db3/8@0.49;pizz",
+          "hi": "r/8. C4/16@0.48 r/8 C4/8@0.51",
+          "lo": "C4/4@0.56 r/4",
+          "bar": "Db"
+        },
+        {
+          "main": "Gb5/16@0.59 Ab5/16@0.74 Gb5/16@0.59 F5/16@0.6 Db5/4@0.76",
+          "koto": "C3/8@0.57 Ab3/16@0.46 F4/16@0.51 r/16 F3/16@0.44 Ab3/8@0.47",
+          "cello": "Ab4/4@0.46;(1 F4/4@0.48",
+          "bass": "C3/4.@0.61;pizz C3/8@0.45;pizz",
+          "hi": "r/4 r/8 C4/8@0.46",
+          "lo": "C4/4@0.54 r/4",
+          "bar": "Db/C"
+        },
+        {
+          "main": "C5/8@0.71 Db5/8@0.72 F5/8@0.8 Gb5/8@0.83",
+          "koto": "Bb2/16@0.61 F3/16@0.47 Ab3/16@0.51 Db4/16@0.56 Ab3/16@0.48 F3/16@0.47 Ab3/16@0.51 Db4/16@0.55",
+          "cello": "Db4/2@0.52",
+          "bass": "Bb2/4.@0.65;pizz Bb2/8@0.52;pizz",
+          "hi": "r/8. C4/16@0.44 r/8 C4/8@0.52",
+          "lo": "C4/4@0.57 r/4",
+          "bar": "Bbm7"
+        },
+        {
+          "main": "Ab5/2@1",
+          "mando": "r/8 Ab5/16@0.62 C6/16@0.66 Db6/4@0.72",
+          "koto": "r/8 Ab2/16@0.55 Ab3/16@0.59 Db4/16@0.59 F4/8.@0.64",
+          "cello": "Bb4/4.@0.66 Ab4/8@0.58",
+          "bass": "Ab2/2@0.66;pizz",
+          "hi": "r/8. C4/16@0.48 r/4",
+          "lo": "r/4 C4/4@0.5",
+          "bar": "Db/Ab"
+        },
+        {
+          "main": "Ab5/8@0.86 Gb5/8@0.75 F5/4@0.86",
+          "mando": "C6/8@0.56 Bb5/8@0.52 Ab5/4@0.58",
+          "koto": "Gb3/16@0.59 Bb3/16@0.47 Db4/16@0.46 F4/16@0.54 Db4/16@0.46 Bb3/16@0.44 Db4/16@0.47 F4/16@0.55",
+          "cello": "Bb4/2@0.58",
+          "bass": "Gb2/4.@0.62;pizz Gb2/8@0.51;pizz",
+          "hi": "r/8. C4/16@0.44 r/8 C4/8@0.49",
+          "lo": "C4/4@0.53 r/4",
+          "bar": "Gbmaj7"
+        },
+        {
+          "main": "F5/8@0.72 Db5/8@0.64 C5/4@0.77",
+          "mando": "Ab5/8@0.5 F5/8@0.46 Eb5/4@0.52",
+          "koto": "F3/8@0.54 C4/16@0.41 Eb4/16@0.47 r/16 Ab3/16@0.4 C4/8@0.46",
+          "cello": "Ab4/2@0.52",
+          "bass": "F2/4.@0.58;pizz F2/8@0.44;pizz",
+          "hi": "r/4 r/8 C4/8@0.44",
+          "lo": "C4/4@0.51 r/4",
+          "bar": "Fm7"
+        },
+        {
+          "main": "Ab4/4.@0.67 C5/8@0.71",
+          "mando": "r/4 r/8 Eb5/8@0.46",
+          "koto": "Eb3+Bb3+Db4/4@0.49;arp=up Gb3/8@0.4 C4/8@0.46",
+          "cello": "Gb4/2@0.48",
+          "bass": "Eb2/4@0.55;pizz Ab2/4@0.5;pizz",
+          "lo": "C4/4@0.46 r/4",
+          "bar": "Ebm7 Ab7@2"
+        },
+        {
+          "main": "Db5/2@0.7",
+          "mando": "F5/2@0.5",
+          "koto": "r/8 Gb3/16@0.42 Bb3/16@0.45 Db4/16@0.45 F4/8.@0.51",
+          "cello": "F4/2@0.42;1)",
+          "bass": "Gb2/2@0.56;pizz",
+          "hi": "r/8. C4/16@0.34 r/4",
+          "lo": "r/4 C4/4@0.39",
+          "bar": "Gbmaj7"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: the tune goes out",
+      "mix": {"cello": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "koto": "F4/8@0.39 Db4/16@0.32 Ab3/8.@0.35 r/8",
+          "cello": "Ab4/4.@0.54;(1 F4/8@0.46",
+          "bass": "F2/2@0.45;pizz",
+          "bar": "Db/F"
+        },
+        {
+          "koto": "r/8 Db4/8@0.37 r/8 Gb3/8@0.29",
+          "cello": "Gb4/8@0.5 F4/8@0.48 Db4/4@0.5;1)",
+          "bass": "Eb2/2@0.45;pizz",
+          "bar": "Ebm7"
+        },
+        {
+          "main": "Gb5/16@0.27;acciaccatura Ab5/4.@0.62 F5/8@0.44",
+          "koto": "Gb3+Bb3+Db4/2@0.36;arp=up",
+          "hi": "r/4 r/8 C4/8@0.34",
+          "bar": "Gbmaj7"
+        },
+        {
+          "main": "Gb5/8@0.45 F5/8@0.46 Db5/4@0.54",
+          "koto": "r/8 F4/8@0.35 r/8 Ab3/8@0.3",
+          "lo": "C4/4@0.36 r/4",
+          "bar": "ramp=60:4 Db/F"
+        },
+        {
+          "main": "Ab4/4.@0.53 C5/8@0.55",
+          "koto": "Eb3+Bb3+Db4/4@0.4;arp=up Gb3/8@0.32 C4/8@0.35",
+          "cello": "Gb4/2@0.36;(1",
+          "bass": "Eb2/4@0.44;pizz Ab2/4@0.38;pizz",
+          "bar": "Ebm7 Ab7@2"
+        },
+        {
+          "main": "Db5/2@0.56",
+          "koto": "Db3/8@0.45 Ab3/8@0.35 Db4/8@0.35 F4/8@0.41",
+          "cello": "F4/2@0.34;1)",
+          "bass": "Db2/2@0.48;pizz",
+          "hi": "r/4 r/8 C4/8@0.29",
+          "lo": "C4/4@0.38 r/4",
+          "bar": "Db"
+        },
+        {
+          "mando": "r/8 Ab5/16@0.3 C6/16@0.32 Db6/4@0.36",
+          "koto": "r/4 Ab3/4@0.32",
+          "hi": "r/8. C4/16@0.28 r/4",
+          "lo": "r/4 C4/4@0.29",
+          "bar": "Dbmaj7"
+        },
+        {
+          "main": "Db4+Ab4+F5/2@0.34;arp=up;chordVel=0.44,0.56",
+          "koto": "Db3+Ab3/2@0.42;arp=up",
+          "bass": "Db2/2@0.44;pizz",
+          "lo": "r/4 C4/4@0.36",
+          "bar": "Db"
+        }
+      ]
+    }
+  ]
+}

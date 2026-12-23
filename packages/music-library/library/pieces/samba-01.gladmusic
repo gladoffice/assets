@@ -1,0 +1,440 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Folded Sunlight Refrain",
+    "authors": [{"name": "Claude Fable 5.2 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 92, "key": "Eb major", "timeSig": [2, 4]},
+  "seed": 921701,
+  "form": ["fold", "reflection", "open", "stripes-of-sun", "fold-again", "shade"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: epiano", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.25, "release": 0.3, "tine": 0.05}}, "mix": {"gainDb": 0.205, "pan": -0.05, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "answer", "name": "vibraphone", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.34, "decay": 1.1, "release": 0.2}}, "mix": {"gainDb": -4.795, "pan": 0.18, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "cavaq", "name": "nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.36, "release": 0.08}}, "mix": {"gainDb": -5.795, "pan": -0.22, "reverbSend": 0.12, "mute": false, "solo": false}},
+    {"id": "off", "name": "clean guitar", "kind": "notes", "instrument": {"preset": "cleanGuitar", "params": {"brightness": 0.32, "decay": 1.5, "release": 0.07}}, "mix": {"gainDb": -8.795, "pan": 0.22, "reverbSend": 0.1, "mute": false, "solo": false}},
+    {"id": "low", "name": "double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.3, "release": 0.14}}, "mix": {"gainDb": -2.795, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}},
+    {"id": "surdo", "name": "kick", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0", "instrument": {"preset": "kick", "params": {"pitch": 50, "decay": 14}}, "mix": {"gainDb": -4.795, "pan": -0.02, "reverbSend": 0.08, "mute": false, "solo": false}},
+    {"id": "frame", "name": "tambourine", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0", "instrument": {"preset": "tambourine", "params": {"decay": 0.6, "brightness": 0.4}}, "mix": {"gainDb": -10.795, "pan": -0.16, "reverbSend": 0.08, "mute": false, "solo": false}},
+    {"id": "ganza", "name": "shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0", "instrument": {"preset": "shaker", "params": {"brightness": 0.4}}, "mix": {"gainDb": -12.795, "pan": 0.24, "reverbSend": 0.08, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.4, "preDelayMs": 12, "damping": 0.55, "wet": 0.17},
+    "driveDb": 0.7,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "fold",
+      "name": "Fold",
+      "bars": [
+        {
+          "lead": "G4/8.@0.549 Bb4/16@0.466 r/16 F5/8@0.451 D5/16@0.456",
+          "cavaq": "r/16 G3+D4+F4/16@0.371 r/16 G3+D4+F4/16@0.333 r/8 Bb3+D4+G4/8@0.381",
+          "low": "Eb2/8@0.437 r/8 Bb1/8.@0.522 Eb2/16@0.378",
+          "surdo": "drums steps=0.243,0,0,0,0.472,0,0,0",
+          "frame": "silent",
+          "ganza": "drums steps=0.149,0,0.08,0.186,0.136,0,0.098,0.176",
+          "bar": "Ebmaj9"
+        },
+        {
+          "lead": "Eb5/8@0.509 D5/16@0.482 Bb4/8.@0.511 G4/8@0.463",
+          "answer": "r/4 r/16 Eb4/16@0.375 D4/8@0.325",
+          "cavaq": "G3+Bb3+Eb4/16@0.38 r/8 G3+Bb3+Eb4/16@0.327 r/16 Bb3+D4+Eb4/8@0.368 r/16",
+          "low": "C2/8@0.46 r/16 C2/16@0.344 G2/4@0.506",
+          "surdo": "drums steps=0.202,0,0,0.153,0.456,0,0,0",
+          "frame": "silent",
+          "ganza": "drums steps=0.146,0,0.08,0.212,0.167,0,0,0.215",
+          "bar": "Cm9"
+        },
+        {
+          "lead": "Ab4/8.@0.64 C5/16@0.53 r/16 G5/8@0.551 Eb5/16@0.549",
+          "cavaq": "r/8 Ab3+C4+G4/16@0.442 r/16 Ab3+Eb4+G4/16@0.38 r/16 Ab3+Eb4+G4/8@0.452",
+          "off": "r/8 C4+Eb4/16@0.392 r/8. C4+Eb4/16@0.341 r/16",
+          "low": "F2/8@0.524 r/8 C2/8.@0.581 F2/16@0.455",
+          "surdo": "drums steps=0.261,0,0,0,0.535,0,0,0",
+          "frame": "drums steps=0,0.284,0,0.317,0,0,0.268,0",
+          "ganza": "drums steps=0.181,0,0.107,0.23,0.169,0,0.08,0.233",
+          "bar": "Fm9"
+        },
+        {
+          "lead": "F5/8@0.619 D5/16@0.536 C5/8.@0.555 Ab4/8@0.524",
+          "answer": "r/4. D4/16@0.433 F4/16@0.408",
+          "cavaq": "r/16 Ab3+D4+F4/16@0.412 r/16 Ab3+D4+F4/16@0.355 r/8 Ab3+D4+G4/8@0.466",
+          "off": "r/8 D4+G4/16@0.384 r/4 D4+G4/16@0.349",
+          "low": "Bb1/8@0.53 r/16 Bb1/16@0.4 F2/4@0.592",
+          "surdo": "drums steps=0.251,0,0,0.167,0.534,0,0,0",
+          "frame": "drums steps=0,0,0.311,0,0,0.27,0,0.19",
+          "ganza": "drums steps=0.175,0,0.082,0.238,0.169,0,0,0.231",
+          "bar": "Bb13"
+        },
+        {
+          "lead": "Bb4/16@0.583 D5/8@0.523 F5/16@0.556 r/16 D5/16@0.525 Bb4/8@0.558",
+          "cavaq": "F3+Bb3+D4/16@0.439 r/8 F3+Bb3+D4/16@0.389 r/16 Bb3+D4+F4/8@0.417 r/16",
+          "off": "r/8 Bb3+D4/16@0.381 r/8. Bb3+D4/16@0.328 r/16",
+          "low": "G2/8@0.514 r/8 D2/8.@0.587 G2/16@0.424",
+          "surdo": "drums steps=0.277,0,0,0,0.505,0,0,0",
+          "frame": "drums steps=0,0.271,0,0.331,0,0,0.252,0",
+          "ganza": "drums steps=0.194,0,0.106,0.233,0.185,0,0.105,0.205",
+          "bar": "Gm7"
+        },
+        {
+          "lead": "Db5/8.@0.628 Bb4/16@0.555 G4/8@0.527 E4/8@0.553",
+          "answer": "r/4 Bb3/8@0.435 Db4/8@0.378",
+          "cavaq": "r/8 G3+Bb3+E4/16@0.419 r/16 E3+Bb3+Db4/16@0.365 r/16 E3+Bb3+Db4/8@0.425",
+          "off": "r/8 Bb3+Db4/16@0.392 r/8. Bb3+Db4/16@0.34 r/16",
+          "low": "C2/8@0.54 r/16 C2/16@0.426 G2/4@0.589",
+          "surdo": "drums steps=0.229,0,0,0.179,0.541,0,0,0",
+          "frame": "drums steps=0,0,0.305,0,0,0.282,0,0.192",
+          "ganza": "drums steps=0.188,0,0.098,0.22,0.197,0,0,0.229",
+          "bar": "C7b9"
+        }
+      ]
+    },
+    {
+      "id": "reflection",
+      "name": "Reflection",
+      "bars": [
+        {
+          "lead": "F4/8@0.677 Ab4/16@0.619 C5/8.@0.611 Eb5/8@0.582",
+          "cavaq": "r/16 Ab3+C4+Eb4/16@0.468 r/16 Ab3+C4+Eb4/16@0.432 r/8 Ab3+Eb4+F4/8@0.514",
+          "off": "r/8 Ab3+Eb4/16@0.436 r/8. Ab3+Eb4/16@0.409 r/16",
+          "low": "F2/8@0.589 r/8 C2/8.@0.657 F2/16@0.489",
+          "surdo": "drums steps=0.295,0,0,0,0.576,0,0,0",
+          "frame": "drums steps=0,0.291,0,0.358,0,0,0.301,0",
+          "ganza": "drums steps=0.183,0,0.109,0.241,0.179,0,0.092,0.239",
+          "bar": "Fm7"
+        },
+        {
+          "lead": "D5/16@0.676 B4/8@0.593 Ab4/16@0.609 r/16 F4/8@0.591 D4/16@0.592",
+          "answer": "r/4 r/16 D4/16@0.468 B3/8@0.44",
+          "cavaq": "Ab3+D4+F4/16@0.48 r/8 Ab3+D4+F4/16@0.421 r/16 Ab3+B3+D4/8@0.486 r/16",
+          "off": "r/8 B3+D4/16@0.401 r/4 B3+D4/16@0.364",
+          "low": "Bb1/8@0.592 r/16 Bb1/16@0.488 F2/4@0.659",
+          "surdo": "drums steps=0.257,0,0,0.199,0.562,0,0,0",
+          "frame": "drums steps=0,0,0.323,0,0,0.308,0,0.219",
+          "ganza": "drums steps=0.208,0,0.128,0.257,0.204,0,0,0.272",
+          "bar": "Bb7b9"
+        },
+        {
+          "lead": "Eb4/8@0.668 G4/16@0.602 Bb4/8.@0.626 D5/8@0.597",
+          "cavaq": "r/8 G3+Bb3+D4/16@0.489 r/16 Bb3+D4+G4/16@0.422 r/16 Bb3+D4+G4/8@0.486",
+          "off": "r/8 G3+D4/16@0.421 r/8. G3+D4/16@0.38 r/16",
+          "low": "Eb2/8@0.571 r/8 Bb1/8.@0.625 Eb2/16@0.498",
+          "surdo": "drums steps=0.316,0,0,0,0.589,0,0,0",
+          "frame": "drums steps=0,0.286,0,0.359,0,0,0.305,0",
+          "ganza": "drums steps=0.181,0,0.11,0.24,0.209,0,0.083,0.237",
+          "bar": "Ebmaj7"
+        },
+        {
+          "lead": "C5/16@0.666 Bb4/8@0.605 G4/16@0.614 r/8 Eb5/8@0.592",
+          "answer": "r/4 Eb4/16@0.454 G4/16@0.449 Bb3/8@0.441",
+          "cavaq": "r/16 G3+Bb3+Eb4/16@0.472 r/16 G3+Bb3+Eb4/16@0.433 r/8 Bb3+Eb4+G4/8@0.496",
+          "off": "r/8 Bb3+Eb4/16@0.428 r/8. Bb3+Eb4/16@0.375 r/16",
+          "low": "G2/8@0.59 r/16 G2/16@0.483 Eb2/4@0.645",
+          "surdo": "drums steps=0.244,0,0,0.175,0.59,0,0,0",
+          "frame": "drums steps=0,0,0.321,0,0,0.282,0,0.213",
+          "ganza": "drums steps=0.211,0,0.096,0.236,0.217,0,0,0.251",
+          "bar": "Eb/G"
+        },
+        {
+          "lead": "G5/8.@0.702 Eb5/16@0.589 C5/8@0.583 Ab4/16@0.617 C5/16@0.593",
+          "cavaq": "G3+C4+Eb4/16@0.507 r/8 G3+C4+Eb4/16@0.442 r/16 Ab3+C4+G4/8@0.487 r/16",
+          "off": "r/8 C4+Eb4/16@0.438 r/8. C4+Eb4/16@0.387 r/16",
+          "low": "Ab1/8@0.604 r/8 Eb2/8.@0.638 Ab1/16@0.489",
+          "surdo": "drums steps=0.306,0,0,0,0.584,0,0,0",
+          "frame": "drums steps=0,0.318,0,0.357,0,0,0.308,0",
+          "ganza": "drums steps=0.196,0,0.083,0.24,0.192,0,0.092,0.261",
+          "bar": "Abmaj7"
+        },
+        {
+          "lead": "B4/8@0.647 Ab4/16@0.61 F4/8.@0.619 Eb4/8@0.619",
+          "answer": "r/4 r/16 B3/16@0.49 Ab3/8@0.459",
+          "cavaq": "r/8 F3+B3+Eb4/16@0.464 r/16 Ab3+B3+F4/16@0.441 r/16 Ab3+B3+F4/8@0.493",
+          "off": "r/8 B3+Eb4/16@0.411 r/4 B3+Eb4/16@0.366",
+          "low": "Ab1/8@0.585 r/16 Ab1/16@0.487 Eb2/4@0.655",
+          "surdo": "drums steps=0.266,0,0,0.192,0.582,0,0,0",
+          "frame": "drums steps=0,0,0.335,0,0,0.298,0,0.2",
+          "ganza": "drums steps=0.203,0,0.11,0.238,0.206,0,0,0.284",
+          "bar": "Abm6"
+        },
+        {
+          "lead": "D4/16@0.657 G4/8@0.583 Bb4/16@0.608 E4/16@0.594 G4/8@0.62 Bb4/16@0.591",
+          "cavaq": "r/16 F3+Bb3+D4/16@0.473 r/16 F3+Bb3+D4/16@0.423 r/8 Bb3+C4+E4/8@0.5",
+          "off": "r/8 Bb3+D4/16@0.436 r/8. Bb3+E4/16@0.371 r/16",
+          "low": "G2/8.@0.621 r/16 C2/4@0.613",
+          "surdo": "drums steps=0.301,0,0,0,0.57,0,0,0",
+          "frame": "drums steps=0,0.316,0,0.343,0,0,0.306,0",
+          "ganza": "drums steps=0.2,0,0.09,0.279,0.187,0,0.1,0.261",
+          "bar": "Gm7 C7@2"
+        },
+        {
+          "lead": "A4/8@0.64 C5/16@0.591 Eb5/16@0.583 D5/8.@0.623 F4/16@0.597",
+          "answer": "r/8 Eb4/8@0.482 r/8 D4/8@0.427",
+          "cavaq": "A3+Eb4+F4/16@0.513 r/8 A3+Eb4+F4/16@0.438 r/16 Ab3+D4+F4/8@0.453 r/16",
+          "off": "r/8 A3+Eb4/16@0.429 r/8. Ab3+D4/16@0.385 r/16",
+          "low": "F2/8.@0.631 r/16 Bb1/4@0.62",
+          "surdo": "drums steps=0.26,0,0,0.164,0.567,0,0,0",
+          "frame": "drums steps=0,0,0.36,0,0,0.303,0,0.214",
+          "ganza": "drums steps=0.195,0,0.125,0.256,0.193,0,0,0.266",
+          "bar": "F7 Bb7@2"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "bars": [
+        {
+          "lead": "Bb5/4@0.446 G5/8@0.352 F5/8@0.346",
+          "answer": "C4+Eb4/2@0.295",
+          "cavaq": "r/8 G3+Bb3+Eb4/16@0.286 r/16 C4+Eb4+G4/16@0.237 r/16 C4+Eb4+G4/8@0.29",
+          "low": "Ab1/4.@0.31 r/8",
+          "surdo": "drums steps=0,0,0,0,0.274,0,0,0",
+          "frame": "silent",
+          "ganza": "drums steps=0.096,0,0.08,0.141,0.122,0,0.08,0.158",
+          "bar": "Abmaj9"
+        },
+        {
+          "lead": "Eb5/8.@0.448 D5/16@0.345 B4/8@0.354 G4/8@0.36",
+          "answer": "B3+Eb4/4.@0.304 F4/8@0.265",
+          "cavaq": "r/16 G3+B3+F4/16@0.278 r/16 G3+B3+F4/16@0.237 r/8 F3+B3+Eb4/8@0.306",
+          "low": "G2/4.@0.303 r/8",
+          "surdo": "drums steps=0,0,0,0,0.301,0,0,0",
+          "frame": "silent",
+          "ganza": "drums steps=0.102,0,0.08,0.131,0.109,0,0,0.159",
+          "bar": "G7b13"
+        },
+        {
+          "lead": "Eb4/16@0.408 G4/8@0.352 Bb4/16@0.354 r/16 G5/8.@0.362",
+          "answer": "Bb3+Eb4/2@0.315",
+          "cavaq": "G3+Bb3+Eb4/16@0.294 r/8 G3+Bb3+Eb4/16@0.231 r/16 Bb3+C4+Eb4/8@0.277 r/16",
+          "low": "C2/4.@0.314 r/8",
+          "surdo": "drums steps=0,0,0,0,0.28,0,0,0",
+          "frame": "silent",
+          "ganza": "drums steps=0.135,0,0.08,0.149,0.102,0,0.08,0.133",
+          "bar": "Cm7"
+        },
+        {
+          "lead": "A5/8@0.393 G5/16@0.362 Eb5/8.@0.37 C5/8@0.35",
+          "answer": "A3+Eb4/4.@0.298 G4/8@0.266",
+          "cavaq": "r/8 A3+C4+G4/16@0.276 r/16 A3+Eb4+G4/16@0.231 r/16 A3+Eb4+G4/8@0.311",
+          "low": "F2/4.@0.305 r/8",
+          "surdo": "drums steps=0,0,0,0,0.284,0,0,0",
+          "frame": "silent",
+          "ganza": "drums steps=0.128,0,0.08,0.14,0.107,0,0,0.169",
+          "bar": "F9"
+        },
+        {
+          "lead": "Ab5/8.@0.445 F5/16@0.36 Eb5/8@0.361 C5/16@0.341 Ab4/16@0.334",
+          "answer": "Ab3+C4/2@0.311",
+          "cavaq": "r/16 Ab3+C4+Eb4/16@0.278 r/16 Ab3+C4+Eb4/16@0.225 r/8 F3+Ab3+Eb4/8@0.309",
+          "low": "Bb1/4.@0.319 r/8",
+          "surdo": "drums steps=0,0,0,0,0.295,0,0,0",
+          "frame": "silent",
+          "ganza": "drums steps=0.098,0,0.08,0.142,0.118,0,0.08,0.132",
+          "bar": "Fm7/Bb"
+        },
+        {
+          "lead": "Bb4/8@0.414 C5/16@0.349 Eb5/8.@0.376 F5/8@0.362",
+          "answer": "r/8 Ab3/8@0.282 C4/8@0.236 Eb4/8@0.238",
+          "cavaq": "Ab3+C4+Eb4/16@0.313 r/8 Ab3+C4+Eb4/16@0.24 r/16 Ab3+Eb4+F4/8@0.255 r/16",
+          "low": "Bb1/8@0.336 r/16 Bb1/16@0.223 F2/4@0.367",
+          "surdo": "drums steps=0.144,0,0,0.104,0.316,0,0,0",
+          "frame": "silent",
+          "ganza": "drums steps=0.129,0,0.08,0.128,0.131,0,0,0.153",
+          "bar": "Bb9sus4"
+        }
+      ]
+    },
+    {
+      "id": "stripes-of-sun",
+      "name": "Stripes of sun",
+      "bars": [
+        {
+          "lead": "G5/8@0.778 F5/16@0.714 C5/8@0.738 Bb4/16@0.744 G4/8@0.737",
+          "cavaq": "r/8 G3+C4+F4/16@0.584 r/16 Bb3+C4+F4/16@0.541 r/16 Bb3+C4+F4/8@0.576",
+          "off": "r/8 Bb3+F4/16@0.532 r/8. Bb3+F4/16@0.477 r/16",
+          "low": "Eb2/8@0.733 r/8 Bb1/8.@0.792 Eb2/16@0.653",
+          "surdo": "drums steps=0.381,0,0,0,0.692,0,0,0",
+          "frame": "drums steps=0,0.381,0,0.43,0,0,0.366,0",
+          "ganza": "drums steps=0.264,0,0.135,0.312,0.227,0,0.125,0.307",
+          "bar": "Eb6/9"
+        },
+        {
+          "lead": "Bb4/16@0.781 Db5/8@0.717 E5/16@0.73 r/16 G5/8@0.722 E5/16@0.751",
+          "answer": "r/4 r/16 Db4/16@0.557 Bb3/8@0.533",
+          "cavaq": "r/16 Bb3+Db4+E4/16@0.576 r/16 Bb3+Db4+E4/16@0.53 r/8 G3+Bb3+Db4/8@0.615",
+          "off": "r/8 G3+Db4/16@0.529 r/8. G3+Db4/16@0.501 r/16",
+          "low": "E2/8@0.709 r/16 E2/16@0.612 Bb1/4@0.782",
+          "surdo": "drums steps=0.302,0,0,0.227,0.705,0,0,0",
+          "frame": "drums steps=0,0,0.419,0,0,0.359,0,0.258",
+          "ganza": "drums steps=0.244,0,0.129,0.317,0.247,0,0,0.348",
+          "bar": "Edim7"
+        },
+        {
+          "lead": "F5/8@0.781 Ab5/16@0.738 G5/16@0.737 B4/8.@0.77 Ab4/16@0.733",
+          "cavaq": "Ab3+C4+G4/16@0.618 r/8 Ab3+C4+G4/16@0.522 r/16 F3+B3+Eb4/8@0.565 r/16",
+          "off": "r/8 C4+Eb4/16@0.528 r/8. B3+Eb4/16@0.474 r/16",
+          "low": "F2/8.@0.743 r/16 Ab1/4@0.756",
+          "surdo": "drums steps=0.372,0,0,0,0.69,0,0,0",
+          "frame": "drums steps=0,0.384,0,0.424,0,0,0.383,0",
+          "ganza": "drums steps=0.227,0,0.118,0.324,0.22,0,0.131,0.306",
+          "bar": "Fm9 Abm6@2"
+        },
+        {
+          "lead": "F4/16@0.798 Ab4/8@0.73 B4/16@0.716 r/16 Db5/8@0.741 F5/16@0.724",
+          "answer": "r/8 B3/8@0.551 r/8 Ab3/8@0.525",
+          "cavaq": "r/8 F3+B3+Db4/16@0.586 r/16 Ab3+B3+F4/16@0.539 r/16 Ab3+B3+F4/8@0.584",
+          "off": "r/8 B3+F4/16@0.527 r/4 B3+F4/16@0.485",
+          "low": "Db2/8@0.73 r/16 Db2/16@0.633 Ab1/4@0.757",
+          "surdo": "drums steps=0.336,0,0,0.211,0.69,0,0,0",
+          "frame": "drums steps=0,0,0.412,0,0,0.348,0,0.254",
+          "ganza": "drums steps=0.231,0,0.131,0.293,0.244,0,0,0.334",
+          "bar": "Db7"
+        },
+        {
+          "lead": "Eb5/8.@0.841 Bb4/16@0.74 G4/8@0.712 Bb4/16@0.736 Eb5/16@0.738",
+          "answer": "r/4 Eb4/8@0.576 G3/8@0.534",
+          "cavaq": "r/16 G3+Bb3+Eb4/16@0.568 r/16 G3+Bb3+Eb4/16@0.536 r/8 Bb3+Eb4+G4/8@0.595",
+          "off": "r/8 G3+Eb4/16@0.529 r/8. G3+Eb4/16@0.463 r/16",
+          "low": "Bb1/8@0.713 r/8 Eb2/8.@0.791 Bb1/16@0.649",
+          "surdo": "drums steps=0.377,0,0,0,0.726,0,0,0",
+          "frame": "drums steps=0,0.38,0,0.432,0,0,0.348,0",
+          "ganza": "drums steps=0.263,0,0.11,0.329,0.244,0,0.103,0.307",
+          "bar": "Eb/Bb"
+        },
+        {
+          "lead": "D5/8@0.78 B4/16@0.732 G4/8.@0.777 F4/8@0.725",
+          "answer": "r/4 r/16 D4/16@0.584 B3/8@0.531",
+          "cavaq": "G3+B3+F4/16@0.599 r/8 G3+B3+F4/16@0.515 r/16 F3+B3+D4/8@0.574 r/16",
+          "off": "r/8 B3+F4/16@0.494 r/8. B3+F4/16@0.465 r/16",
+          "low": "G2/8@0.724 r/16 G2/16@0.607 D2/4@0.765",
+          "surdo": "drums steps=0.302,0,0,0.233,0.697,0,0,0",
+          "frame": "drums steps=0,0,0.421,0,0,0.351,0,0.263",
+          "ganza": "drums steps=0.224,0,0.143,0.289,0.249,0,0,0.311",
+          "bar": "G7"
+        },
+        {
+          "lead": "Eb4/16@0.781 G4/8@0.751 C5/16@0.738 D5/16@0.74 A4/8@0.751 C5/16@0.725",
+          "cavaq": "r/8 G3+Bb3+Eb4/16@0.578 r/16 A3+D4+G4/16@0.527 r/16 A3+D4+G4/8@0.61",
+          "off": "r/8 G3+C4/16@0.522 r/8. A3+D4/16@0.485 r/16",
+          "low": "C2/8.@0.741 r/16 F2/4@0.775",
+          "surdo": "drums steps=0.382,0,0,0,0.704,0,0,0",
+          "frame": "drums steps=0,0.349,0,0.445,0,0,0.364,0",
+          "ganza": "drums steps=0.238,0,0.131,0.325,0.243,0,0.104,0.295",
+          "bar": "Cm7 F13@2"
+        },
+        {
+          "lead": "Eb5/8@0.783 F5/16@0.727 Ab5/16@0.741 D5/8.@0.752 Bb4/16@0.725",
+          "answer": "r/8 Eb4/8@0.561 r/16 D4/16@0.551 Ab3/8@0.529",
+          "cavaq": "r/16 F3+Ab3+Eb4/16@0.561 r/16 F3+Ab3+Eb4/16@0.51 r/8 Ab3+D4+F4/8@0.617",
+          "off": "r/8 Ab3+Eb4/16@0.531 r/4 Ab3+D4/16@0.462",
+          "low": "Bb1/8.@0.76 r/16 Bb1/4@0.756",
+          "surdo": "drums steps=0.305,0,0,0.235,0.7,0,0,0",
+          "frame": "drums steps=0,0,0.401,0,0,0.361,0,0.241",
+          "ganza": "drums steps=0.244,0,0.115,0.316,0.254,0,0,0.311",
+          "bar": "Bb7sus4 Bb7@2"
+        }
+      ]
+    },
+    {
+      "id": "fold-again",
+      "name": "Fold again",
+      "bars": [
+        {
+          "lead": "G4/8.@0.653 Bb4/16@0.559 r/16 F5/8@0.558 Eb5/16@0.559",
+          "cavaq": "G3+D4+F4/16@0.469 r/8 G3+D4+F4/16@0.424 r/16 Bb3+D4+G4/8@0.44 r/16",
+          "off": "r/8 Bb3+D4/16@0.382 r/8. Bb3+D4/16@0.383 r/16",
+          "low": "Eb2/8@0.548 r/8 Bb1/8.@0.611 Eb2/16@0.472",
+          "surdo": "drums steps=0.303,0,0,0,0.534,0,0,0",
+          "frame": "drums steps=0,0.269,0,0.35,0,0,0.275,0",
+          "ganza": "drums steps=0.196,0,0.109,0.24,0.163,0,0.104,0.253",
+          "bar": "Ebmaj9"
+        },
+        {
+          "lead": "D5/8@0.62 Bb4/16@0.543 G4/8.@0.603 Eb4/8@0.545",
+          "answer": "r/4 r/16 Eb4/16@0.445 Bb3/8@0.396",
+          "cavaq": "r/8 G3+Bb3+Eb4/16@0.456 r/16 Bb3+D4+Eb4/16@0.406 r/16 Bb3+D4+Eb4/8@0.443",
+          "off": "r/8 Bb3+Eb4/16@0.406 r/8. Bb3+Eb4/16@0.37 r/16",
+          "low": "C2/8@0.548 r/16 C2/16@0.444 G2/4@0.604",
+          "surdo": "drums steps=0.233,0,0,0.153,0.55,0,0,0",
+          "frame": "drums steps=0,0,0.297,0,0,0.264,0,0.186",
+          "ganza": "drums steps=0.185,0,0.097,0.24,0.191,0,0,0.254",
+          "bar": "Cm9"
+        },
+        {
+          "lead": "F4/8.@0.63 Ab4/16@0.543 r/16 Eb5/8@0.543 C5/16@0.55",
+          "cavaq": "r/16 Ab3+C4+F4/16@0.42 r/16 Ab3+C4+F4/16@0.395 r/8 F3+C4+Eb4/8@0.475",
+          "off": "r/8 C4+F4/16@0.378 r/8. C4+F4/16@0.37 r/16",
+          "low": "Ab1/8@0.553 r/8 Eb2/8.@0.565 Ab1/16@0.441",
+          "surdo": "drums steps=0.268,0,0,0,0.515,0,0,0",
+          "frame": "drums steps=0,0.289,0,0.319,0,0,0.291,0",
+          "ganza": "drums steps=0.191,0,0.111,0.248,0.172,0,0.098,0.243",
+          "bar": "Ab6"
+        },
+        {
+          "lead": "Bb4/8@0.586 C5/16@0.545 Ab4/8.@0.568 F4/8@0.539",
+          "answer": "r/4. C4/16@0.424 Eb4/16@0.375",
+          "cavaq": "Eb3+Ab3+C4/16@0.455 r/8 Eb3+Ab3+C4/16@0.37 r/16 Ab3+C4+Eb4/8@0.431 r/16",
+          "off": "r/8 Ab3+Eb4/16@0.389 r/4 Ab3+Eb4/16@0.322",
+          "low": "Bb1/8@0.507 r/16 Bb1/16@0.401 F2/4@0.588",
+          "surdo": "drums steps=0.243,0,0,0.151,0.509,0,0,0",
+          "frame": "drums steps=0,0,0.317,0,0,0.278,0,0.186",
+          "ganza": "drums steps=0.186,0,0.086,0.236,0.191,0,0,0.251",
+          "bar": "Ab/Bb"
+        },
+        {
+          "lead": "G4/16@0.571 Bb4/8@0.508 D5/16@0.505 Db5/8@0.512 Bb4/16@0.516 E4/16@0.521",
+          "cavaq": "r/8 F3+Bb3+D4/16@0.391 r/16 G3+Bb3+E4/16@0.359 r/16 G3+Bb3+E4/8@0.44",
+          "off": "r/8 Bb3+D4/16@0.365 r/8. Bb3+Db4/16@0.341 r/16",
+          "low": "G2/8.@0.542 r/16 C2/4@0.524",
+          "surdo": "drums steps=0.273,0,0,0,0.502,0,0,0",
+          "frame": "silent",
+          "ganza": "drums steps=0.18,0,0.092,0.219,0.15,0,0.09,0.22",
+          "bar": "Gm7 C7b9@2"
+        },
+        {
+          "lead": "F4/8@0.581 Ab4/16@0.507 C5/16@0.492 B4/8@0.53 Ab4/16@0.522 D4/16@0.522",
+          "answer": "r/8 Eb4/8@0.393 r/8 D4/8@0.362",
+          "cavaq": "r/16 Ab3+Eb4+F4/16@0.406 r/16 Ab3+Eb4+F4/16@0.367 r/8 Ab3+B3+D4/8@0.426",
+          "off": "r/8 Ab3+Eb4/16@0.357 r/8. B3+D4/16@0.335 r/16",
+          "low": "F2/8.@0.536 r/16 Bb1/4@0.518",
+          "surdo": "drums steps=0.211,0,0,0.135,0.479,0,0,0",
+          "frame": "silent",
+          "ganza": "drums steps=0.184,0,0.093,0.206,0.15,0,0,0.214",
+          "bar": "Fm7 Bb7b9@2"
+        }
+      ]
+    },
+    {
+      "id": "shade",
+      "name": "Shade",
+      "bars": [
+        {
+          "lead": "Bb3/8@0.571 Eb4/16@0.504 G4/16@0.495 B4/8@0.511 Ab4/8@0.504",
+          "answer": "r/4 B3/8@0.4 Eb4/8@0.374",
+          "cavaq": "Bb3+Eb4+G4/16@0.401 r/8 Bb3+Eb4+G4/16@0.357 r/16 F3+B3+Eb4/8@0.38 r/16",
+          "low": "G2/8.@0.507 r/16 Ab1/4@0.49",
+          "surdo": "drums steps=0.253,0,0,0,0.46,0,0,0",
+          "frame": "silent",
+          "ganza": "drums steps=0.15,0,0.102,0.209,0.154,0,0.08,0.222",
+          "bar": "Eb/G Abm6@2"
+        },
+        {
+          "lead": "G4/16@0.538 C5/16@0.485 F5/8@0.499 Bb4/4@0.522",
+          "answer": "Bb3+F4/2@0.408",
+          "cavaq": "G3+C4+F4/2@0.363;arp=up",
+          "off": "Bb3+F4/2@0.309",
+          "low": "Eb2/2@0.489",
+          "surdo": "drums steps=0.302,0,0,0,0,0,0,0",
+          "frame": "silent",
+          "ganza": "silent",
+          "bar": "Eb6/9"
+        }
+      ]
+    }
+  ]
+}

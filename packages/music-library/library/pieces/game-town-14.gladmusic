@@ -1,0 +1,503 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "The Noon Winder",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 132, "key": "E major", "timeSig": [6, 8]},
+  "seed": 1321214,
+  "form": ["door", "a", "a2", "b", "wind", "a3", "down"],
+  "tracks": [
+    {"id": "violin", "name": "Main melody (violin)", "kind": "notes", "instrument": {"preset": "violin", "params": {"brightness": 0.5, "release": 0.14, "vibrato": 13}}, "mix": {"gainDb": 8.741, "pan": -0.12, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "harmonica", "name": "Harmonica on the landing", "kind": "notes", "instrument": {"preset": "harmonica", "params": {"brightness": 0.4, "release": 0.14, "tone": 0.4, "vibrato": 0.4}}, "mix": {"gainDb": 6.741, "pan": 0.34, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "guitar", "name": "Steel guitar", "kind": "notes", "instrument": {"preset": "steelGuitar", "params": {"brightness": 0.45, "decay": 1}}, "mix": {"gainDb": -1.259, "pan": 0.16, "reverbSend": 0.12, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Bouncing double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -2.259, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}},
+    {"id": "bell", "name": "Low tower bell", "kind": "notes", "instrument": {"preset": "bell", "params": {"decay": 0.9, "release": 2.2}}, "mix": {"gainDb": 3.741, "pan": -0.3, "reverbSend": 0.38, "mute": false, "solo": false}},
+    {"id": "cajon", "name": "Boots on the stairs (cajon)", "kind": "notes", "instrument": {"preset": "cajon", "params": {"pitch": 104, "decay": 0.6, "brightness": 0.55, "buzz": 0.25}}, "mix": {"gainDb": 2.741, "pan": -0.06, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "clock", "name": "The clock (woodblock)", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"size": 8.5, "brightness": 0.4}}, "mix": {"gainDb": 2.741, "pan": -0.45, "reverbSend": 0.22, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.5, "preDelayMs": 14, "damping": 0.55, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "door",
+      "name": "The tower door",
+      "mix": {
+        "violin": {"gainDb": -0.5},
+        "harmonica": {"gainDb": -0.5},
+        "guitar": {"gainDb": -0.5},
+        "bass": {"gainDb": -0.5},
+        "bell": {"gainDb": -0.5},
+        "cajon": {"gainDb": -0.5},
+        "clock": {"gainDb": -0.5}
+      },
+      "bars": [
+        {
+          "guitar": "E3/4@0.729 G#3+B3/8@0.19;chordVel=0.274 B2/4@0.591 G#3+B3+E4/8@0.182;chordVel=0.23,0.631",
+          "bass": "E2/8@0.54;pizz r/8 B2/8@0.38;pizz E3/8@0.46;pizz r/4",
+          "bell": "E3/2.@0.62",
+          "clock": "C4/8@0.45 r/4 C4/8@0.288 r/4",
+          "bar": "E"
+        },
+        {
+          "harmonica": "r/4. F#5/8@0.516;(1 D#5/4@0.457;1)",
+          "guitar": "E3/4@0.734 G#3+B3+E4/8@0.191;chordVel=0.242,0.664 B2/8@0.486 F#3/8@0.296 A3/8@0.211",
+          "bass": "E2/8@0.52;pizz r/8 E2/8@0.38;pizz B2/8@0.46;pizz A2/8@0.38;pizz F#2/8@0.42;pizz",
+          "clock": "C4/8@0.35 r/4 C4/8@0.224 r/4",
+          "bar": "E B7@4"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "First climb: seven stairs and back",
+      "mix": {
+        "violin": {"gainDb": -1.5},
+        "harmonica": {"gainDb": -1.5},
+        "guitar": {"gainDb": -1.5},
+        "bass": {"gainDb": -1.5},
+        "bell": {"gainDb": -1.5},
+        "cajon": {"gainDb": -1.5},
+        "clock": {"gainDb": -1.5}
+      },
+      "bars": [
+        {
+          "violin": "G#4/8@0.404;(1 B4/4@0.18;1) B4/8@0.439;(1 E5/4@0.303;1)",
+          "guitar": "E3/4@0.848 G#3+B3+E4/8@0.222;chordVel=0.28,0.769 B2/4@0.687 G#3+B3/8@0.212;chordVel=0.304",
+          "bass": "E2/8@0.6;pizz r/8 E3/8@0.4;pizz B2/8@0.48;pizz r/4",
+          "bar": "E"
+        },
+        {
+          "violin": "A4/8@0.289;(1 C#5/4@0.18;1) C#5/8@0.526;(1 F#5/4@0.24;1)",
+          "guitar": "F#3/4@0.591 A3+C#4+E4/8@0.215;chordVel=0.54,0.769 C#3/4@0.694 A3+E4/8@0.205;chordVel=0.734",
+          "bass": "F#2/8@0.6;pizz r/8 C#3/8@0.4;pizz A2/8@0.48;pizz r/4",
+          "bar": "F#m7"
+        },
+        {
+          "violin": "B4/8@0.434;(1 E5/4@0.336;1) E5/8@0.43;(1 G#5/4@0.273;1)",
+          "guitar": "G#3/4@0.392 B3+E4/8@0.28;chordVel=0.769 E3/4@0.75 G#3+B3+E4/8@0.212;chordVel=0.268,0.734",
+          "bass": "G#2/8@0.6;pizz r/8 E3/8@0.42;pizz B2/8@0.5;pizz r/4",
+          "bar": "E/G#"
+        },
+        {
+          "violin": "A5/4.@0.812 r/4.",
+          "harmonica": "r/4. E5/8@0.647;(1 C#5/4@0.524;1)",
+          "guitar": "A2/8@0.316 E3/8@0.492 A3/8@0.222 C#4+E4/4.@0.707;chordVel=0.827",
+          "bass": "A2/4@0.62;pizz r/8 r/4 E2/8@0.4;pizz",
+          "bell": "E3/2.@0.56",
+          "bar": "A"
+        },
+        {
+          "violin": "B5/4@0.934 A5/8@0.18;(1 F#5/4.@0.224;1)",
+          "guitar": "B2/4@0.777 A3+D#4+F#4/8@0.215;chordVel=0.509,0.725 F#3/4@0.522 A3+D#4/8@0.205;chordVel=0.552",
+          "bass": "B2/8@0.6;pizz r/8 B2/8@0.42;pizz D#3/8@0.5;pizz r/4",
+          "bar": "B7"
+        },
+        {
+          "violin": "G#5/4@0.725 F#5/8@0.18;(1 D#5/4.@0.279;1)",
+          "guitar": "C3/4@0.824 G#3+D#4+F#4/8@0.222;chordVel=0.509,0.725 D#3/4@0.701 G#3+D#4/8@0.212;chordVel=0.552",
+          "bass": "C3/8@0.6;pizz r/8 C3/8@0.42;pizz G#2/8@0.5;pizz r/4",
+          "bar": "G#7/B#"
+        },
+        {
+          "violin": "E5/8@0.403;(1 F#5/8@0.18 G#5/8@0.226 C#6/4@1 B5/8@0.216;1)",
+          "guitar": "C#3/4@0.816 G#3+C#4+E4/8@0.231;chordVel=0.562,0.8 G#3/4@0.36 B3+E4/8@0.278;chordVel=0.763",
+          "bass": "C#3/8@0.62;pizz r/8 E3/8@0.42;pizz G#2/8@0.5;pizz r/4",
+          "bar": "C#m7"
+        },
+        {
+          "violin": "A5/8@0.449;(1 G#5/8@0.18 F#5/8@0.186;1) D#5/4.@0.53",
+          "harmonica": "r/4. A5/8@0.457;(1 F#5/4@0.441;1)",
+          "guitar": "F#3/4@0.545 A3+E4/8@0.196;chordVel=0.699 B2/8@0.559 A3/8@0.2 D#4/8@0.552",
+          "bass": "F#2/4@0.58;pizz r/8 B2/8@0.5;pizz A2/8@0.42;pizz F#2/8@0.46;pizz",
+          "bar": "F#m7 B7@4"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "Second climb: the ninth stair is not there",
+      "bars": [
+        {
+          "violin": "G#4/8@0.327;(1 B4/4@0.208;1) B4/8@0.447 C#5/16@0.18;(1 D#5/16@0.26 E5/8@0.332;1)",
+          "guitar": "E3/8@0.739 G#3/8@0.206 B3/8@0.304 E4/8@0.873 B3/8@0.261 G#3/8@0.24",
+          "bass": "E2/8@0.62;pizz r/8 B2/8@0.42;pizz E3/8@0.52;pizz r/8 B2/8@0.4;pizz",
+          "bell": "E3/2.@0.54",
+          "cajon": "C4/8@0.448 r/8 A3/8@0.208 A3/8@0.368 r/8 A3/8@0.24",
+          "bar": "E"
+        },
+        {
+          "violin": "A4/8@0.296;(1 C#5/4@0.18;1) C#5/8@0.47;(1 D#5/16@0.18 E5/16@0.255 F#5/8@0.235;1)",
+          "guitar": "F#3/8@0.499 A3/8@0.2 C#4/8@0.586 E4/8@0.873 C#4/8@0.502 A3/8@0.233",
+          "bass": "F#2/8@0.62;pizz r/8 A2/8@0.42;pizz C#3/8@0.52;pizz r/8 A2/8@0.4;pizz",
+          "cajon": "C4/8@0.476 r/8 A3/8@0.221 A3/8@0.391 r/8 A3/8@0.255",
+          "bar": "F#m7"
+        },
+        {
+          "violin": "B4/8@0.455;(1 E5/4@0.365;1) E5/8@0.37;(1 G#5/4@0.298;1)",
+          "guitar": "G#3/8@0.309 B3/8@0.261 E4/8@0.734 E3/8@0.684 B3/8@0.261 E4/8@0.734",
+          "bass": "G#2/8@0.62;pizz r/8 E3/8@0.44;pizz B2/8@0.52;pizz r/8 E3/8@0.4;pizz",
+          "cajon": "C4/8@0.504 r/8 A3/8@0.234 A3/8@0.414 r/8 A3/8@0.27",
+          "bar": "E/G#"
+        },
+        {
+          "violin": "A5/4.@0.858 r/4.",
+          "harmonica": "r/4. C#6/8@0.556;(1 A5/4@0.54;1)",
+          "guitar": "A2/8@0.324 E3/8@0.468 A3/8@0.222 C#4/8@0.663 E4/8@0.597 C#4/8@0.557",
+          "bass": "A2/4@0.62;pizz E2/8@0.44;pizz A2/8@0.5;pizz r/4",
+          "bell": "E3/2.@0.6",
+          "cajon": "C4/8@0.5 r/4 r/4.",
+          "bar": "A"
+        },
+        {
+          "violin": "D#5/8@0.632;(1 F#5/4@0.226;1) F#5/8@0.366;(1 B5/4@1;1)",
+          "harmonica": "D#4+A4/2.@0.234;chordVel=0.211",
+          "guitar": "B2/8@0.657 A3+D#4/8@0.176;chordVel=0.473 A3+D#4/8@0.215;chordVel=0.579 F#3/8@0.462 A3+D#4/8@0.176;chordVel=0.473 A3+D#4/8@0.225;chordVel=0.605",
+          "bass": "B2/8@0.64;pizz r/8 B2/8@0.44;pizz F#2/8@0.54;pizz r/8 A2/8@0.42;pizz",
+          "cajon": "C4/8@0.532 r/8 C4/8@0.323 A3/8@0.456 r/8 A3/8@0.285",
+          "bar": "B7"
+        },
+        {
+          "violin": "D#5/8@0.494;(1 G#5/4@0.272;1) G#5/8@0.426;(1 C6/4@1;1)",
+          "harmonica": "D#4+F#4/2.@0.247;chordVel=0.222",
+          "guitar": "C3/8@0.718 G#3+D#4+F#4/8@0.188;chordVel=0.433,0.616 G#3+D#4+F#4/8@0.231;chordVel=0.53,0.754 G#3/8@0.298 G#3+D#4+F#4/8@0.188;chordVel=0.433,0.616 G#3+D#4+F#4/8@0.241;chordVel=0.553,0.787",
+          "bass": "C3/8@0.66;pizz r/8 C3/8@0.46;pizz D#3/8@0.55;pizz r/8 C3/8@0.44;pizz",
+          "cajon": "C4/8@0.56 r/8 C4/8@0.34 A3/8@0.48 r/8 A3/8@0.3",
+          "bar": "G#7/B#"
+        },
+        {
+          "violin": "G#5/4@0.783 E5/8@0.18;(1 C#6/4.@1;1)",
+          "harmonica": "E4+G#4/4.@0.274;chordVel=0.247 G#4+C#5/4.@0.334;chordVel=0.301",
+          "guitar": "C#3/8@0.716 G#3+C#4+E4/8@0.196;chordVel=0.477,0.68 G#3+C#4+E4/8@0.239;chordVel=0.583,0.83 G#3/8@0.309 G#3+C#4+E4/8@0.196;chordVel=0.477,0.68 G#3+C#4+E4/8@0.25;chordVel=0.61,0.868",
+          "bass": "C#3/8@0.68;pizz r/8 C#3/8@0.46;pizz G#2/8@0.56;pizz r/8 C#3/8@0.46;pizz",
+          "cajon": "C4/8@0.588 r/8 C4/8@0.357 A3/8@0.504 r/8 A3/8@0.315",
+          "bar": "C#m"
+        },
+        {
+          "violin": "A5/8@0.488;(1 B5/8@0.277 C#6/8@1 D#6/4.@1;1)",
+          "harmonica": "A4+B4/4.@0.354;chordVel=0.319 B4+F#5/4.@0.433;chordVel=0.39",
+          "guitar": "D#3/8@0.784 A3+B3+F#4/8@0.204;chordVel=0.266,0.689 A3+B3+F#4/8@0.249;chordVel=0.325,0.84 B3/8@0.42 A3+B3+F#4/8@0.204;chordVel=0.266,0.689 A3+B3+F#4/8@0.261;chordVel=0.34,0.88",
+          "bass": "D#3/8@0.7;pizz r/8 B2/8@0.5;pizz D#3/8@0.58;pizz D#3/8@0.52;pizz D#3/8@0.6;pizz",
+          "cajon": "C4/8@0.525 A3/8@0.336 A3/8@0.399 A3/8@0.483 A3/16@0.42 A3/16@0.462 A3/8@0.567",
+          "bar": "B7/D#"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "The calls go down to the clock room",
+      "mix": {
+        "violin": {"gainDb": -1.2},
+        "harmonica": {"gainDb": -1.2},
+        "guitar": {"gainDb": -1.2},
+        "bass": {"gainDb": -1.2},
+        "bell": {"gainDb": -1.2},
+        "cajon": {"gainDb": -1.2},
+        "clock": {"gainDb": -1.2}
+      },
+      "bars": [
+        {
+          "violin": "E6/2.@1",
+          "harmonica": "r/4. G5/8@0.631;(1 E5/4@0.582;1)",
+          "guitar": "C3/8@0.671 G3/8@0.261 C4/8@0.459 G3+E4/4.@0.378;chordVel=0.869",
+          "bass": "C3/4.@0.66;pizz r/4.",
+          "bell": "E3/2.@0.74",
+          "bar": "C"
+        },
+        {
+          "harmonica": "D5/2@0.597 r/4",
+          "guitar": "B2/8@0.535 G3/8@0.219 B3/8@0.255 G3+D4/4.@0.317;chordVel=0.729",
+          "bass": "B2/4.@0.54;pizz G2/4@0.42;pizz r/8",
+          "bar": "G/B"
+        },
+        {
+          "harmonica": "C5/8@0.538;(1 D5/8@0.593 E5/8@0.703 G5/4@0.792 E5/8@0.632;1)",
+          "guitar": "A2/8@0.284 G3/8@0.223 C4/8@0.393 G3+E4/4.@0.324;chordVel=0.745",
+          "bass": "A2/4.@0.56;pizz E2/4@0.42;pizz r/8",
+          "bar": "Am7"
+        },
+        {
+          "harmonica": "F#5/4.@0.736;(1 D5/4@0.573;1) r/8",
+          "guitar": "D3/8@0.643 A3/8@0.188 D4/8@0.551 A3+F#4/4.@0.281;chordVel=0.777",
+          "bass": "D3/4.@0.56;pizz A2/4@0.44;pizz r/8",
+          "bar": "D"
+        },
+        {
+          "violin": "B3/4.@0.434;(1 D4/4.@0.202;1)",
+          "harmonica": "B5/8@0.786;(1 G5/4@0.809;1) A5/8@0.698;(1 F#5/4@0.689;1)",
+          "guitar": "G3/8@0.35 B3/8@0.245 D4/8@0.579 F#3/8@0.435 A3/8@0.188 D4/8@0.579",
+          "bass": "G2/4.@0.6;pizz F#2/4.@0.54;pizz",
+          "bar": "G D/F#@4"
+        },
+        {
+          "violin": "E4/4.@0.334;(1 F#4/4.@0.25;1)",
+          "harmonica": "G5/8@0.724;(1 E5/4@0.68;1) F#5/8@0.65;(1 D5/4@0.588;1)",
+          "guitar": "E3/8@0.68 G3/8@0.228 B3/8@0.279 D3/8@0.629 F#3/8@0.306 B3/8@0.279",
+          "bass": "E2/4.@0.58;pizz D2/4.@0.54;pizz",
+          "bar": "Em Bm/D@4"
+        },
+        {
+          "violin": "G4/2.@0.333",
+          "harmonica": "E5/4@0.652;(1 D5/8@0.51 B4/4.@0.483;1)",
+          "guitar": "C#3/8@0.528 G3/8@0.214 B3/8@0.249 G3+E4/4.@0.31;chordVel=0.712",
+          "bass": "C#2/2@0.56;pizz r/4",
+          "bell": "E3/2.@0.48",
+          "bar": "C#m7b5"
+        },
+        {
+          "violin": "r/8 F#4/8@0.341;(1 A#4/8@0.18;1) C#5/8@0.512;(1 E5/4@0.344;1)",
+          "harmonica": "F#4/2@0.351 r/4",
+          "guitar": "A#2/8@0.395 F#3/8@0.314 C#4/8@0.558 F#3+C#4+E4/4.@0.42;chordVel=0.646,0.756",
+          "bass": "A#1/4@0.56;pizz r/8 F#1/8@0.48;pizz r/8 A#1/8@0.46;pizz",
+          "bar": "F#7/A#"
+        }
+      ]
+    },
+    {
+      "id": "wind",
+      "name": "Winding: one click further each turn",
+      "mix": {
+        "violin": {"gainDb": -0.8},
+        "harmonica": {"gainDb": -0.8},
+        "guitar": {"gainDb": -0.8},
+        "bass": {"gainDb": -0.8},
+        "bell": {"gainDb": -0.8},
+        "cajon": {"gainDb": -0.8},
+        "clock": {"gainDb": -0.8}
+      },
+      "bars": [
+        {
+          "violin": "B4/16@0.18 C#5/16@0.263;(1 D#5/4@0.317;1) r/4.",
+          "harmonica": "r/4. F#5/8@0.497;(1 D#5/4@0.438;1)",
+          "guitar": "B2/8@0.473 B3+D#4/8@0.165;chordVel=0.341 B3+D#4/8@0.202;chordVel=0.417 F#3/8@0.333 B3+D#4/8@0.165;chordVel=0.341 B3+D#4/8@0.211;chordVel=0.435",
+          "bass": "B1/8@0.56;pizz r/8 B2/8@0.38;pizz B1/8@0.46;pizz r/4",
+          "clock": "C4/16@0.2 C4/16@0.215 r/8 r/2",
+          "bar": "B"
+        },
+        {
+          "violin": "B4/16@0.523 C#5/16@0.18;(1 D#5/16@0.254 E5/8.@0.336;1) r/4.",
+          "harmonica": "r/4. G#5/8@0.511;(1 E5/4@0.495;1)",
+          "guitar": "B2/8@0.512 B3+E4/8@0.179;chordVel=0.491 B3+E4/8@0.219;chordVel=0.599 G#3/8@0.223 B3+E4/8@0.179;chordVel=0.491 B3+E4/8@0.229;chordVel=0.627",
+          "bass": "B1/8@0.57;pizz r/8 B2/8@0.4;pizz B1/8@0.48;pizz r/4",
+          "clock": "C4/16@0.22 C4/16@0.235 C4/16@0.25 r/16 r/2",
+          "bar": "E/B"
+        },
+        {
+          "violin": "B4/16@0.543 C#5/16@0.18;(1 D#5/16@0.268 E5/16@0.241 F#5/4@0.246;1) r/4",
+          "harmonica": "r/2 A5/8@0.532;(1 F#5/8@0.473;1)",
+          "guitar": "B2/8@0.552 A3+C#4/8@0.148;chordVel=0.421 A3+C#4/8@0.181;chordVel=0.516 F#3/8@0.388 A3+C#4/8@0.148;chordVel=0.421 A3+C#4/8@0.189;chordVel=0.538",
+          "bass": "B1/8@0.58;pizz r/8 B2/8@0.42;pizz B1/8@0.5;pizz r/8 B2/8@0.36;pizz",
+          "clock": "C4/16@0.24 C4/16@0.255 C4/16@0.27 C4/16@0.285 r/2",
+          "bar": "F#m/B"
+        },
+        {
+          "violin": "B4/16@0.562 C#5/16@0.18;(1 D#5/16@0.276 E5/16@0.258 F#5/16@0.18 G#5/16~@0.268 G#5/4@0.257;1) r/8",
+          "harmonica": "G#4+B4/2.@0.273;chordVel=0.246",
+          "guitar": "B2/8@0.604 B3+E4/8@0.211;chordVel=0.578 B3+E4/8@0.258;chordVel=0.707 G#3/8@0.263 B3+E4/8@0.211;chordVel=0.578 B3+E4/8@0.27;chordVel=0.739",
+          "bass": "B1/8@0.6;pizz r/8 B2/8@0.44;pizz B1/8@0.52;pizz r/8 B2/8@0.4;pizz",
+          "cajon": "C4/8@0.392 r/8 A3/8@0.182 A3/8@0.322 r/8 A3/8@0.21",
+          "clock": "C4/16@0.26 C4/16@0.275 C4/16@0.29 C4/16@0.305 C4/16@0.32 r/16 r/4.",
+          "bar": "E/B"
+        },
+        {
+          "violin": "B4/16@0.582 C#5/16@0.18;(1 D#5/16@0.29 E5/16@0.272 F#5/16@0.183 G#5/16@0.217 A5/4.@0.403;1)",
+          "harmonica": "C#5+E5/2.@0.357;chordVel=0.321",
+          "guitar": "B2/8@0.657 A3+C#4+E4/8@0.176;chordVel=0.442,0.629 A3+C#4+E4/8@0.215;chordVel=0.54,0.769 A3/8@0.278 A3+C#4+E4/8@0.176;chordVel=0.442,0.629 A3+C#4+E4/8@0.225;chordVel=0.565,0.804",
+          "bass": "B1/8@0.62;pizz r/8 B2/8@0.46;pizz B1/8@0.54;pizz B2/8@0.4;pizz B2/8@0.44;pizz",
+          "cajon": "C4/8@0.476 r/8 C4/8@0.289 A3/8@0.408 r/8 A3/8@0.255",
+          "clock": "C4/16@0.28 C4/16@0.295 C4/16@0.31 C4/16@0.325 C4/16@0.34 C4/16@0.355 r/4.",
+          "bar": "A/B"
+        },
+        {
+          "violin": "B4/16@0.461 C#5/16@0.548;(1 D#5/16@0.221 E5/16@0.336 F#5/16@0.204 G#5/16@0.228 A5/16@0.379 B5/16~@1 B5/4@1;1)",
+          "harmonica": "D#5+F#5/2.@0.399;chordVel=0.359",
+          "guitar": "B2/8@0.736 A3+D#4+F#4/8@0.197;chordVel=0.466,0.664 A3+D#4+F#4/8@0.241;chordVel=0.571,0.812 F#3/8@0.518 A3+D#4+F#4/8@0.197;chordVel=0.466,0.664 A3+D#4+F#4/8@0.252;chordVel=0.596,0.848",
+          "bass": "B1/8@0.66;pizz r/8 B2/8@0.5;pizz B1/8@0.58;pizz B2/8@0.46;pizz B1/8@0.52;pizz",
+          "cajon": "C4/8@0.5 A3/8@0.32 A3/8@0.38 A3/8@0.46 A3/16@0.4 A3/16@0.44 A3/8@0.54",
+          "clock": "C4/16@0.3 C4/16@0.315 C4/16@0.33 C4/16@0.345 C4/16@0.36 C4/16@0.375 C4/16@0.39 r/16 r/4",
+          "bar": "B7"
+        },
+        {
+          "guitar": "B2+F#3+A3+E4/2.@0.552;arp=up;chordVel=0.42,0.273,0.756",
+          "bass": "B1/4.@0.54;pizz r/4.",
+          "bell": "E3/2.@0.64",
+          "clock": "C4/8@0.475 r/4 C4/8@0.304 r/4",
+          "bar": "B7sus4"
+        },
+        {
+          "harmonica": "r/4. A5/8@0.424;(1 F#5/4@0.417;1)",
+          "guitar": "B2/8@0.486 F#3/8@0.266 A3/8@0.178 B3+D#4/4.@0.318;chordVel=0.662",
+          "bass": "r/4. B1/8@0.46;pizz C#2/8@0.48;pizz D#2/8@0.52;pizz",
+          "clock": "C4/8@0.425 r/4 C4/8@0.272 r/4",
+          "bar": "B7"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "Third climb: noon",
+      "mix": {
+        "violin": {"gainDb": 1},
+        "harmonica": {"gainDb": 1},
+        "guitar": {"gainDb": 1},
+        "bass": {"gainDb": 1},
+        "bell": {"gainDb": 1},
+        "cajon": {"gainDb": 1},
+        "clock": {"gainDb": 1}
+      },
+      "bars": [
+        {
+          "violin": "G#4/8@0.419;(1 B4/4@0.18;1) B4/8@0.419;(1 E5/4@0.312;1)",
+          "harmonica": "r/4. B5/8@0.407;(1 G#5/4@0.411;1)",
+          "guitar": "E3/4@0.848 G#3+B3+E4/8@0.222;chordVel=0.28,0.769 B2/4@0.687 G#3+B3+E4/8@0.212;chordVel=0.268,0.734",
+          "bass": "E2/8@0.62;pizz r/8 E3/8@0.42;pizz B2/8@0.5;pizz r/8 E2/8@0.4;pizz",
+          "cajon": "C4/8@0.42 r/8 A3/8@0.195 A3/8@0.345 r/8 A3/8@0.225",
+          "clock": "C4/8@0.425 r/4 C4/8@0.272 r/4",
+          "bar": "E"
+        },
+        {
+          "violin": "A4/8@0.317;(1 C#5/4@0.18;1) C#5/8@0.546;(1 F#5/4@0.258;1)",
+          "harmonica": "r/4. C#6/8@0.413;(1 A5/4@0.43;1)",
+          "guitar": "F#3/4@0.609 A3+C#4+E4/8@0.222;chordVel=0.556,0.791 C#3/4@0.715 A3+C#4+E4/8@0.212;chordVel=0.531,0.756",
+          "bass": "F#2/8@0.63;pizz r/8 C#3/8@0.43;pizz A2/8@0.52;pizz r/8 F#2/8@0.42;pizz",
+          "cajon": "C4/8@0.459 r/8 A3/8@0.213 A3/8@0.377 r/8 A3/8@0.246",
+          "clock": "C4/8@0.44 r/4 C4/8@0.282 r/4",
+          "bar": "F#m7"
+        },
+        {
+          "violin": "B4/8@0.447;(1 E5/4@0.366;1) E5/8@0.379;(1 F#5/16@0.18 G#5/16@0.189 B5/8@1;1)",
+          "guitar": "G#3/4@0.415 B3+E4/8@0.297;chordVel=0.814 E3/4@0.796 G#3+B3+E4/8@0.224;chordVel=0.284,0.777",
+          "bass": "G#2/8@0.64;pizz r/8 E3/8@0.44;pizz B2/8@0.53;pizz r/8 G#2/8@0.44;pizz",
+          "cajon": "C4/8@0.493 r/8 A3/8@0.229 A3/8@0.405 r/8 A3/8@0.264",
+          "clock": "C4/8@0.45 r/4 C4/8@0.288 r/4",
+          "bar": "E/G#"
+        },
+        {
+          "violin": "A5/4.@0.822 r/4.",
+          "harmonica": "r/4. C#5+E5/8@0.464;(1;chordVel=0.418 A4+C#5/4@0.352;1);chordVel=0.317",
+          "guitar": "A2/8@0.331 E3/8@0.517 A3/8@0.233 A3+C#4+E4/4.@0.314;chordVel=0.742,0.869",
+          "bass": "A2/4@0.64;pizz E2/8@0.46;pizz A2/8@0.54;pizz r/8 A2/8@0.44;pizz",
+          "bell": "E3/2.@0.64",
+          "cajon": "C4/8@0.5 r/4 A3/8@0.4 r/8 A3/8@0.3",
+          "clock": "C4/8@0.46 r/4 C4/8@0.294 r/4",
+          "bar": "A"
+        },
+        {
+          "violin": "D#5/8@0.664;(1 F#5/4@0.246;1) F#5/8@0.461;(1 B5/4@1;1)",
+          "harmonica": "B4/8@0.419;(1 D#5/4@0.512;1) D#5/8@0.44;(1 F#5/4@0.553;1)",
+          "guitar": "B2/8@0.709 A3+D#4+F#4/8@0.19;chordVel=0.45,0.641 A3+D#4+F#4/8@0.232;chordVel=0.55,0.782 F#3/8@0.499 A3+D#4+F#4/8@0.19;chordVel=0.45,0.641 A3+D#4+F#4/8@0.243;chordVel=0.575,0.819",
+          "bass": "B2/8@0.67;pizz r/8 B2/8@0.46;pizz F#2/8@0.57;pizz r/8 A2/8@0.45;pizz",
+          "cajon": "C4/8@0.56 r/8 C4/8@0.34 A3/8@0.48 r/8 A3/8@0.3",
+          "clock": "C4/8@0.47 r/4 C4/8@0.301 r/4",
+          "bar": "B7"
+        },
+        {
+          "violin": "D#5/8@0.552;(1 G#5/4@0.285;1) G#5/8@0.498;(1 C6/4@1;1)",
+          "harmonica": "C5/8@0.464;(1 D#5/4@0.557;1) D#5/8@0.485;(1 F#5/4@0.601;1)",
+          "guitar": "C3/8@0.779 G#3+D#4+F#4/8@0.205;chordVel=0.471,0.67 G#3+D#4+F#4/8@0.25;chordVel=0.575,0.819 G#3/8@0.323 G#3+D#4+F#4/8@0.205;chordVel=0.471,0.67 G#3+D#4+F#4/8@0.262;chordVel=0.602,0.857",
+          "bass": "C3/8@0.7;pizz r/8 C3/8@0.48;pizz G#2/8@0.59;pizz r/8 C3/8@0.47;pizz",
+          "cajon": "C4/8@0.594 r/8 C4/8@0.36 A3/8@0.509 r/8 A3/8@0.318",
+          "clock": "C4/8@0.485 r/4 C4/8@0.31 r/4",
+          "bar": "G#7/B#"
+        },
+        {
+          "violin": "G#5/4@0.855 E5/8@0.18;(1 C#6/4.@1;1)",
+          "harmonica": "E5/4@0.573;(1 C#5/8@0.455;1) G#5/4.@0.627",
+          "guitar": "C#3/8@0.782 G#3+C#4+E4/8@0.214;chordVel=0.522,0.742 G#3+C#4+E4/8@0.261;chordVel=0.637,0.907 G#3/8@0.338 G#3+C#4+E4/8@0.214;chordVel=0.522,0.742 G#3+C#4+E4/8@0.274;chordVel=0.666,0.949",
+          "bass": "C#3/8@0.72;pizz r/8 C#3/8@0.5;pizz G#2/8@0.6;pizz r/8 C#3/8@0.5;pizz",
+          "cajon": "C4/8@0.627 r/8 C4/8@0.381 A3/8@0.538 r/8 A3/8@0.336",
+          "clock": "C4/8@0.5 r/4 C4/8@0.32 r/4",
+          "bar": "C#m"
+        },
+        {
+          "violin": "A5/8@0.538;(1 B5/8@0.275 C#6/8@1 D#6/4.@1;1)",
+          "harmonica": "F#5/8@0.486;(1 G#5/8@0.515 A5/8@0.55 B5/4.@0.655;1)",
+          "guitar": "D#3/8@0.865 A3+B3+F#4/8@0.226;chordVel=0.294,0.759 A3+B3+F#4/8@0.275;chordVel=0.359,0.927 B3/8@0.463 A3+B3+F#4/8@0.226;chordVel=0.294,0.759 A3+B3+F#4/8@0.288;chordVel=0.375,0.97",
+          "bass": "D#3/8@0.74;pizz r/8 D#3/8@0.52;pizz B2/8@0.6;pizz C#3/8@0.64;pizz D#3/8@0.7;pizz",
+          "cajon": "C4/8@0.59 A3/8@0.378 A3/8@0.448 A3/8@0.543 A3/16@0.472 A3/16@0.519 A3/8@0.637",
+          "clock": "C4/8@0.5 r/4 C4/8@0.36 C4/8@0.34 C4/8@0.42",
+          "bar": "B7/D#"
+        },
+        {
+          "violin": "E6/2.@1",
+          "harmonica": "r/4 r/8 B5/8@0.755;(1 G#5/4@0.708;1)",
+          "guitar": "E3/8@0.957 G#3+B3+E4/8@0.212;chordVel=0.268,0.734 G#3+B3+E4/8@0.262;chordVel=0.331,0.908 G#3+B3+E4/4@0.398;chordVel=0.518,1 G#3+B3+E4/8@0.252;chordVel=0.319,0.873",
+          "bass": "E3/8@0.78;pizz r/8 B2/8@0.52;pizz E2/8@0.7;pizz r/8 B2/8@0.5;pizz",
+          "bell": "E3/2.@0.88",
+          "cajon": "C4/8@0.72 r/8 A3/8@0.34 A3/8@0.56 r/8 A3/8@0.36",
+          "clock": "C4/8@0.55 r/4 C4/8@0.352 r/4",
+          "bar": "E"
+        },
+        {
+          "violin": "E6/4.@0.577 r/4.",
+          "harmonica": "r/4. D6/8@0.634;(1 B5/4@0.627;1)",
+          "guitar": "D3/8@0.812 G#3+B3+E4/8@0.199;chordVel=0.252,0.692 G#3+B3+E4/8@0.244;chordVel=0.308,0.845 B3/8@0.398 G#3+B3+E4/8@0.199;chordVel=0.252,0.692 G#3+B3+E4/8@0.255;chordVel=0.322,0.884",
+          "bass": "D3/8@0.7;pizz r/8 B2/8@0.48;pizz G#2/8@0.58;pizz r/8 B2/8@0.46;pizz",
+          "bell": "E3/2.@0.76",
+          "cajon": "C4/8@0.588 r/8 A3/8@0.273 A3/8@0.483 r/8 A3/8@0.315",
+          "clock": "C4/8@0.525 r/4 C4/8@0.336 r/4",
+          "bar": "E7/D"
+        }
+      ]
+    },
+    {
+      "id": "down",
+      "name": "Down again",
+      "mix": {
+        "violin": {"gainDb": -0.5},
+        "harmonica": {"gainDb": -0.5},
+        "guitar": {"gainDb": -0.5},
+        "bass": {"gainDb": -0.5},
+        "bell": {"gainDb": -0.5},
+        "cajon": {"gainDb": -0.5},
+        "clock": {"gainDb": -0.5}
+      },
+      "bars": [
+        {
+          "violin": "C#6/4@1 B5/8@0.399;(1 A5/4.@0.303;1)",
+          "harmonica": "E5/4.@0.439;(1 C#5/4.@0.397;1)",
+          "guitar": "C#3/4@0.799 A3+C#4+E4/8@0.22;chordVel=0.551,0.784 A3/4@0.346 C#4+E4/8@0.525;chordVel=0.748",
+          "bass": "C#3/8@0.66;pizz r/8 A2/8@0.44;pizz E2/8@0.54;pizz r/4",
+          "bell": "E3/2.@0.68",
+          "cajon": "C4/8@0.504 r/8 A3/8@0.234 A3/8@0.414 r/8 A3/8@0.27",
+          "clock": "C4/8@0.5 r/4 C4/8@0.32 r/4",
+          "bar": "A/C#"
+        },
+        {
+          "violin": "B5/4@0.928 A5/8@0.18;(1 G#5/4.@0.234;1)",
+          "harmonica": "r/4. G#5/8@0.473;(1 E5/4@0.465;1)",
+          "guitar": "B2/4@0.745 G#3+B3+E4/8@0.213;chordVel=0.269,0.737 G#3/4@0.333 B3+E4/8@0.257;chordVel=0.704",
+          "bass": "B2/8@0.62;pizz r/8 G#2/8@0.42;pizz E2/8@0.52;pizz r/4",
+          "bell": "E3/2.@0.6",
+          "cajon": "C4/8@0.437 r/8 A3/8@0.203 A3/8@0.359 r/8 A3/8@0.234",
+          "clock": "C4/8@0.475 r/4 C4/8@0.304 r/4",
+          "bar": "E/B"
+        },
+        {
+          "violin": "A5/8@0.423;(1 G#5/8@0.183 F#5/8@0.193;1) B5/4@0.895 A5/8@0.18",
+          "harmonica": "E4+A4/4.@0.239;chordVel=0.215 D#4+A4/4.@0.232;chordVel=0.209",
+          "guitar": "F#3/4@0.545 A3+C#4+E4/8@0.196;chordVel=0.491,0.699 B2/4@0.687 A3+D#4+F#4/8@0.196;chordVel=0.463,0.659",
+          "bass": "F#2/8@0.58;pizz r/8 C#3/8@0.42;pizz B2/8@0.54;pizz r/8 B2/8@0.4;pizz",
+          "cajon": "C4/8@0.37 r/8 A3/8@0.172 A3/8@0.304 r/8 A3/8@0.198",
+          "clock": "C4/8@0.46 r/4 C4/8@0.294 r/4",
+          "bar": "F#m7 B7@4"
+        },
+        {
+          "violin": "G#5/4@0.738 F#5/8@0.18;(1 E5/4.@0.296;1)",
+          "harmonica": "r/4. B5/8@0.438;(1 G#5/4@0.426;1)",
+          "guitar": "E3/4@0.747 G#3+B3+E4/8@0.195;chordVel=0.247,0.676 B2/4@0.605 G#3+B3/8@0.186;chordVel=0.268",
+          "bass": "E2/8@0.56;pizz r/8 B2/8@0.4;pizz G#2/8@0.44;pizz r/8 B1/8@0.42;pizz",
+          "clock": "C4/8@0.45 r/4 C4/8@0.288 r/4",
+          "bar": "E"
+        }
+      ]
+    }
+  ]
+}

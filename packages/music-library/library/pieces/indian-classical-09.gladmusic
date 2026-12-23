@@ -1,0 +1,297 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Paper Kite Replies",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 100, "key": "Ab minor", "timeSig": [4, 4]},
+  "seed": 1000909,
+  "form": ["knock", "a1", "b", "a2", "tihai"],
+  "tracks": [
+    {"id": "jal", "name": "Main melody, jal tarang bells (vibraphone)", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.46, "decay": 1, "release": 0.4, "noise": 0.03, "tremolo": 0}}, "mix": {"gainDb": 4.201, "pan": -0.14, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "sit", "name": "Sitar, the replies", "kind": "notes", "instrument": {"preset": "sitar", "params": {"brightness": 0.58, "decay": 5.5, "release": 0.3, "pluckPosition": 0.16, "buzz": 0.52, "sympathetic": 0.4}}, "mix": {"gainDb": -4.399, "pan": 0.24, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "str", "name": "String section, plucked and bowed", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.36, "release": 0.6, "vibrato": 8, "spread": 8}}, "mix": {"gainDb": -3.899, "pan": -0.3, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "tan", "name": "Tanpura, one strum a bar (sitar strings)", "kind": "notes", "instrument": {"preset": "sitar", "params": {"brightness": 0.36, "decay": 7, "release": 0.6, "pluckPosition": 0.34, "buzz": 0.56, "sympathetic": 0.5}}, "mix": {"gainDb": -12.599, "pan": 0.34, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "bas", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -1.099, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}},
+    {"id": "tab", "name": "Tabla, light hands", "kind": "notes", "instrument": {"preset": "tabla", "params": {"pitch": 311, "decay": 2, "brightness": 0.46, "noise": 0.3, "bend": 220}}, "mix": {"gainDb": 4.401, "pan": 0.08, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "man", "name": "Manjira (small triangle)", "kind": "notes", "instrument": {"preset": "triangle", "params": {"size": 6, "decay": 0.4, "brightness": 0.3}}, "mix": {"gainDb": -1.599, "pan": -0.4, "reverbSend": 0.3, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.7, "preDelayMs": 18, "damping": 0.55, "wet": 0.24},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "knock",
+      "name": "Two tugs on the string, passed round",
+      "bars": [
+        {
+          "jal": "Eb5/8@0.5;staccato Eb5/8@0.58 r/4 r/2",
+          "tan": "Eb3+Ab3+Eb4/1@0.5;arp=up",
+          "tab": "r/2 C4/16@0.67 r/16 C4/16@0.75 r/16 r/4",
+          "bar": "Abm"
+        },
+        {
+          "sit": "Eb4/8@0.41;staccato Eb4/8@0.48 r/4 r/2",
+          "tan": "Eb3+Ab3+Eb4/1@0.46;arp=up",
+          "tab": "r/2 C4/16@0.69 r/16 C4/16@0.77 r/16 r/16 F4/16@0.33 C4/16@0.41 C4/16@0.49",
+          "bar": "Abm"
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "name": "Theme: the bells call, the sitar replies",
+      "bars": [
+        {
+          "jal": "Eb5/8@0.6;staccato Eb5/8@0.68 r/16 Cb5/16@0.46 Db5/16@0.53 Eb5/16@0.61 F5/8@0.8 Eb5/16@0.6 Cb5/16@0.5 Db5/4@0.58",
+          "bas": "Ab2/4.@0.54;pizz r/8 Db2/4.@0.5 Eb2/8@0.4",
+          "tab": "Gb4/16@0.48 r/16 C4/16@0.3 r/16 r/8 D4/16@0.32 r/16 Gb4/16@0.45 r/16 F4/16@0.17 F4/16@0.15 C4/16@0.35 r/16 D4/16@0.3 r/16",
+          "bar": "Abm Db7@3"
+        },
+        {
+          "sit": "Db4/8@0.34;staccato Db4/8@0.39 r/16 F4/16@0.55 Eb4/16@0.44 Db4/16@0.32 Cb4/8@0.57 Bb3/16@0.43 Db4/16@0.31 Ab3/4@0.51",
+          "bas": "Gb2/4.@0.55 r/8 Ab2/4@0.53 r/8 Ab2/8@0.41",
+          "tab": "Gb4/16@0.49 r/16 Fb4/16@0.27 r/16 C4/16@0.33 r/16 D4/16@0.29 r/16 C4/16@0.35 r/16 Fb4/16@0.31 r/16 Gb4/16@0.45 F4/16@0.15 C4/16@0.28 r/16",
+          "bar": "Gb Abm@3"
+        },
+        {
+          "jal": "Eb5/8@0.64;staccato Eb5/8@0.72 r/16 Eb5/16@0.5 F5/16@0.58 Gb5/16@0.67 Ab5/8@0.87 Gb5/16@0.66 Eb5/16@0.56 F5/4@0.64",
+          "str": "r/2 r/4 F3+Ab3+Db4/8@0.4;pizz;chordVel=0.4,0.23 F3+Ab3+Db4/8@0.49;chordVel=0.49,0.28",
+          "bas": "Cb2/4.@0.56 r/8 Db2/4.@0.56 Db2/8@0.38",
+          "tab": "Gb4/16@0.51 r/16 C4/16@0.32 r/16 r/8 D4/16@0.33 r/16 Gb4/16@0.51 r/16 F4/16@0.16 F4/16@0.18 C4/16@0.42 r/16 C4/16@0.3 r/16",
+          "bar": "Cb Db@3"
+        },
+        {
+          "sit": "F4/8@0.67;staccato F4/8@0.75 r/16 Ab4/16@0.62 Gb4/16@0.67 F4/16@0.65 Eb4/8@0.64 Db4/16@0.3 F4/16@0.63 Eb4/4@0.51",
+          "str": "r/2 r/4 Eb3+Gb3+Db4/8@0.42;chordVel=0.42,0.24 Eb3+Gb3+Db4/8@0.5;chordVel=0.5,0.29",
+          "bas": "Bb1/4.@0.56 F2/8@0.44 Eb2/4@0.55 r/8 Bb1/8@0.43",
+          "tab": "Gb4/16@0.52 r/16 Fb4/16@0.28 r/16 C4/16@0.35 F4/16@0.16 D4/16@0.33 r/16 C4/16@0.39 r/16 Fb4/16@0.35 r/16 Gb4/16@0.47 r/16 C4/16@0.3 C4/16@0.22",
+          "bar": "Bbm7 Ebm7@3"
+        },
+        {
+          "jal": "Ab5/8@0.7;staccato Ab5/8@0.78 r/8 Gb5/16@0.6 F5/16@0.55 Eb5/4@0.62 r/4",
+          "sit": "r/2 r/4 Eb4/16@0.35 F4/16@0.52 Gb4/16@0.63 Ab4/16@0.68",
+          "str": "r/2 Eb3+Ab3+Cb4/8@0.45 Eb3+Ab3+Cb4/8@0.54 r/4",
+          "bas": "Ab1/4.@0.6 Eb2/8@0.42 Ab2/4@0.51 Gb2/4@0.46",
+          "tab": "Gb4/16@0.54 r/16 Gb4/16@0.49 r/16 F4/16@0.17 r/16 C4/16@0.33 r/16 Fb4/16@0.39 r/16 D4/16@0.35 r/16 C4/16@0.4 F4/16@0.2 C4/16@0.34 F4/16@0.17",
+          "man": "C4/16@0.31 r/16 r/8 r/4 C4/16@0.25 r/16 r/8 r/4",
+          "bar": "Abm7"
+        },
+        {
+          "jal": "Bb5/8@0.77;staccato Bb5/8@0.86 r/8 Ab5/16@0.66 Gb5/16@0.6 F5/4@0.67 r/4",
+          "sit": "r/2 r/4 F4/16@0.52 Gb4/16@0.63 Ab4/16@0.68 Bb4/16@0.63",
+          "str": "r/2 F3+Ab3+Db4/8@0.5;chordVel=0.5,0.29 F3+Ab3+Db4/8@0.58;chordVel=0.58,0.34 r/4",
+          "bas": "Bb1/4.@0.63 F2/8@0.45 Bb2/4@0.56 Ab2/4@0.48",
+          "tab": "Gb4/16@0.58 r/16 Gb4/16@0.55 r/16 F4/16@0.2 r/16 C4/16@0.34 r/16 Fb4/16@0.41 r/16 D4/16@0.38 r/16 C4/16@0.46 C4/16@0.27 C4/16@0.34 C4/16@0.41",
+          "man": "C4/16@0.33 r/16 r/8 r/4 C4/16@0.28 r/16 r/8 r/4",
+          "bar": "Bbm7"
+        },
+        {
+          "jal": "Cb6/4.@0.96 Bb5/16@0.7 Ab5/16@0.62 F5/8.@0.66 Gb5/16@0.56 Ab5/4@0.72",
+          "sit": "Cb5/4@0.55 r/4 r/2",
+          "str": "Eb3+Gb3+Cb4/2@0.61;arco F3+Ab3+Db4/2@0.55",
+          "bas": "Cb2/4.@0.7 Gb2/8@0.5 Db2/4.@0.65 Ab2/8@0.51",
+          "tab": "Gb4/16@0.64 r/16 r/16 F4/16@0.2 C4/16@0.34 r/16 D4/16@0.4 r/16 Gb4/16@0.56 r/16 C4/16@0.31 r/16 Fb4/16@0.41 r/16 C4/16@0.3 r/16",
+          "man": "C4/16@0.44 r/16 r/8 r/4 C4/16@0.33 r/16 r/8 r/4",
+          "bar": "Cb Db@3"
+        },
+        {
+          "jal": "Eb5/8@0.64;staccato Eb5/8@0.7 r/16 Cb5/16@0.48 Db5/16@0.55 Bb4/16@0.46 Ab4/2@0.6",
+          "sit": "r/2 r/4 Eb4/8@0.36 F4/8@0.56",
+          "str": "Eb3+Gb3+Db4/2@0.48 Eb3+Ab3+Cb4/4.@0.41 r/8",
+          "bas": "Eb2/4.@0.61 Bb1/8@0.43 Ab1/4.@0.56 r/8",
+          "tab": "Gb4/16@0.52 r/16 C4/16@0.33 r/16 r/8 D4/16@0.3 r/16 Fb4/16@0.38 r/16 r/8 D4/16@0.26 r/16 r/8",
+          "man": "C4/16@0.3 r/16 r/8 r/4 r/2",
+          "bar": "Ebm7 Abm@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Middle in major: the sitar sings, the bells climb between",
+      "mix": {
+        "jal": {"gainDb": -2},
+        "sit": {"gainDb": -2.5},
+        "str": {"gainDb": -3},
+        "bas": {"gainDb": -2},
+        "tab": {"gainDb": -2},
+        "man": {"gainDb": -2}
+      },
+      "bars": [
+        {
+          "jal": "r/8 Eb5/16@0.34 Ab5/16@0.4 C6/8@0.5 r/8 r/8 Ab5/16@0.36 C6/16@0.42 Bb5/8@0.46 r/8",
+          "sit": "Ab4/4.@0.73 Bb4/8@0.49 C5/4@0.45 Eb5/4@0.68",
+          "str": "Eb3+Ab3+C4/1@0.41",
+          "tan": "Eb3+Ab3+Eb4/1@0.5;arp=up",
+          "bas": "Ab1/2.@0.54 Eb2/4@0.41",
+          "tab": "Fb4/16@0.34 r/16 r/8 r/8 D4/16@0.27 r/16 r/4 C4/16@0.22 r/16 r/8",
+          "man": "C4/16@0.29 r/16 r/8 r/4 r/2",
+          "bar": "Ab"
+        },
+        {
+          "jal": "r/16 Eb6/16@0.54 C6/16@0.44 Ab5/16@0.4 C6/8@0.5 Ab5/16@0.4 F5/16@0.36 Ab5/8@0.45 F5/16@0.36 Eb5/16@0.32 r/4",
+          "sit": "Db5/16@0.28;acciaccatura C5/2.@0.44 Bb4/16@0.42 C5/16@0.32 Ab4/8@0.49",
+          "str": "Eb3+Ab3+C4/1@0.43",
+          "tan": "Eb3+Ab3+Eb4/1@0.44;arp=up",
+          "bas": "F2/2.@0.52 C2/4@0.42",
+          "tab": "Fb4/16@0.34 r/16 r/8 r/8 D4/16@0.27 r/16 r/8 C4/16@0.19 r/16 Fb4/16@0.28 r/16 r/8",
+          "bar": "Fm7"
+        },
+        {
+          "jal": "r/8 F5/16@0.36 Ab5/16@0.42 Db6/8@0.52 r/8 r/8 Ab5/16@0.38 Bb5/16@0.42 F5/8@0.44 r/8",
+          "sit": "F4/4.@0.69 Ab4/8@0.59 Bb4/4@0.61 Db5/4@0.44",
+          "str": "F3+Ab3+Db4/1@0.43",
+          "tan": "Eb3+Ab3+Eb4/1@0.48;arp=up",
+          "bas": "Db2/2.@0.53 Ab2/4@0.43",
+          "tab": "Fb4/16@0.38 r/16 r/8 r/8 D4/16@0.31 r/16 r/4 C4/16@0.24 r/16 r/8",
+          "man": "C4/16@0.29 r/16 r/8 r/4 r/2",
+          "bar": "Db"
+        },
+        {
+          "jal": "r/16 Db6/16@0.54 Bb5/16@0.45 Ab5/16@0.41 Bb5/8@0.5 Ab5/16@0.41 F5/16@0.37 G5/8@0.46 F5/16@0.36 Eb5/16@0.32 r/4",
+          "sit": "C5/16@0.3;acciaccatura Bb4/2.@0.59 Eb4/8@0.4 F4/8@0.59",
+          "str": "F3+Ab3+Db4/2@0.43 Eb3+G3+Db4/4.@0.41 r/8",
+          "bas": "Bb1/2@0.52 Eb2/4.@0.51 r/8",
+          "tab": "Fb4/16@0.35 r/16 r/8 r/8 D4/16@0.28 r/16 Fb4/16@0.3 r/16 r/8 C4/16@0.26 r/16 C4/16@0.18 C4/16@0.2",
+          "bar": "Bbm7 Eb7@3"
+        },
+        {
+          "jal": "r/16 Eb5/16@0.36 Ab5/16@0.42 C6/16@0.5 r/16 Gb5/16@0.4 Ab5/16@0.45 C6/16@0.53 r/16 Eb5/16@0.42 Ab5/16@0.48 C6/16@0.56 r/16 Ab5/16@0.5 C6/16@0.57 Eb6/16@0.66",
+          "sit": "Ab4/4.@0.79 Bb4/8@0.54 C5/4@0.5 Eb5/4@0.75",
+          "str": "Eb3+Ab3+C4/1@0.5",
+          "tan": "Eb3+Ab3+Eb4/1@0.52;arp=up",
+          "bas": "Gb2/2.@0.56 Eb2/4@0.44",
+          "tab": "Fb4/16@0.41 r/16 r/8 C4/16@0.23 r/16 D4/16@0.34 r/16 Fb4/16@0.31 r/16 r/16 F4/16@0.18 C4/16@0.31 r/16 C4/16@0.26 r/16",
+          "man": "C4/16@0.31 r/16 r/8 r/4 r/2",
+          "bar": "Ab/Gb"
+        },
+        {
+          "jal": "F6/8@0.72 Db6/16@0.56 Ab5/16@0.5 F5/8@0.48 Ab5/16@0.44 Db6/16@0.52 Eb6/8@0.58 Db6/16@0.48 Ab5/16@0.42 r/4",
+          "sit": "Eb5/16@0.5;acciaccatura Db5/2.@0.44 C5/16@0.35 Db5/16@0.3 Bb4/8@0.45",
+          "str": "F3+Ab3+Db4/1@0.57",
+          "tan": "Eb3+Ab3+Eb4/1@0.48;arp=up",
+          "bas": "F2/2.@0.6 Ab2/4@0.46",
+          "tab": "Gb4/16@0.47 r/16 r/8 C4/16@0.29 r/16 D4/16@0.36 r/16 Fb4/16@0.34 r/16 C4/16@0.27 r/16 C4/16@0.31 r/16 F4/16@0.17 r/16",
+          "bar": "Db/F"
+        },
+        {
+          "jal": "r/8 Ab5/16@0.36 Cb6/16@0.42 Eb6/8@0.52 r/8 r/8 Cb6/16@0.4 Ab5/16@0.36 Gb5/8@0.42 r/8",
+          "sit": "Ab4/4.@0.71 Bb4/8@0.47 Cb5/4@0.5 Db5/4@0.4",
+          "str": "Fb3+Ab3+Cb4/1@0.48",
+          "bas": "Fb2/2.@0.54 Cb2/4@0.41",
+          "tab": "Fb4/16@0.35 r/16 r/8 r/8 D4/16@0.29 r/16 r/4 C4/16@0.21 r/16 r/8",
+          "man": "C4/16@0.28 r/16 r/8 r/4 r/2",
+          "bar": "Fbmaj7"
+        },
+        {
+          "jal": "Ab5/2@0.4 r/2",
+          "sit": "Eb5/2@0.58 r/2",
+          "str": "Eb3+Ab3+Db4/2@0.43 r/2",
+          "bas": "Eb2/2@0.47 r/2",
+          "tab": "Fb4/16@0.29 r/16 r/8 r/4 C4/16@0.72 r/16 C4/16@0.83 r/16 r/4",
+          "bar": "Eb7sus4"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "Return: both at once, braided",
+      "bars": [
+        {
+          "jal": "Eb5/8@0.68;staccato Eb5/8@0.76 r/16 Cb5/16@0.52 Db5/16@0.6 Eb5/16@0.68 F5/8@0.88 Eb5/16@0.67 Cb5/16@0.56 Db5/4@0.65",
+          "sit": "r/4 Ab4/8@0.64 r/8 r/16 Ab4/16@0.56 r/8 r/16 Ab4/16@0.6 F4/16@0.61 Eb4/16@0.49",
+          "str": "Eb3+Ab3+Cb4/8@0.53;pizz r/4 Eb3+Ab3/8@0.39 F3+Ab3+Cb4/8@0.5 r/4 F3+Ab3/8@0.4",
+          "bas": "Ab1/4.@0.67 Eb2/8@0.49 Db2/4@0.64 r/8 Eb2/8@0.47",
+          "tab": "Gb4/16@0.65 r/16 C4/16@0.37 F4/16@0.17 r/8 D4/16@0.4 r/16 Gb4/16@0.58 r/16 C4/16@0.28 F4/16@0.21 C4/16@0.46 r/16 D4/16@0.4 r/16",
+          "man": "C4/16@0.4 r/16 r/8 r/4 C4/16@0.3 r/16 r/8 r/8 C4/16@0.19 r/16",
+          "bar": "Abm Db7@3"
+        },
+        {
+          "jal": "r/4 Db6/8@0.58 r/8 r/16 Ab5/16@0.48 r/8 r/16 Ab5/16@0.5 Gb5/16@0.54 F5/16@0.6",
+          "sit": "Db4/8@0.39;staccato Db4/8@0.43 r/16 F4/16@0.63 Eb4/16@0.5 Db4/16@0.36 Cb4/8@0.64 Bb3/16@0.49 Db4/16@0.35 Ab3/4@0.56",
+          "str": "Db3+Gb3+Bb3/8@0.49 r/4 Db3+Gb3/8@0.39 Eb3+Ab3+Cb4/8@0.49 r/8 Eb3+Ab3/8@0.38 Eb3+Ab3+Cb4/8@0.43",
+          "bas": "Gb2/4.@0.65 Db2/8@0.44 Ab1/4@0.63 Eb2/8@0.47 Bb1/8@0.47",
+          "tab": "Gb4/16@0.63 r/16 Fb4/16@0.37 r/16 C4/16@0.44 F4/16@0.17 D4/16@0.4 r/16 C4/16@0.48 r/16 Fb4/16@0.4 F4/16@0.18 Gb4/16@0.55 r/16 C4/16@0.35 F4/16@0.2",
+          "man": "C4/16@0.36 r/16 r/8 r/4 C4/16@0.28 r/16 r/8 r/4",
+          "bar": "Gb Abm@3"
+        },
+        {
+          "jal": "Eb5/8@0.7;staccato Eb5/8@0.78 r/16 Eb5/16@0.55 F5/16@0.63 Gb5/16@0.72 Ab5/8@0.92 Gb5/16@0.71 Eb5/16@0.6 F5/4@0.69",
+          "sit": "r/4 Gb4/8@0.7 r/8 r/16 Ab4/16@0.58 r/8 r/16 Bb4/16@0.52 Ab4/16@0.66 Gb4/16@0.74",
+          "str": "Eb3+Gb3+Cb4/8@0.54 r/4 Eb3+Gb3/8@0.41 F3+Ab3+Db4/8@0.51;chordVel=0.51,0.3 r/8 F3+Ab3+Db4/8@0.47;chordVel=0.47,0.27 F3+Ab3+Db4/8@0.54;chordVel=0.54,0.31",
+          "bas": "Cb2/4.@0.69 Gb2/8@0.47 Db2/4@0.64 r/8 Ab1/8@0.47",
+          "tab": "Gb4/16@0.66 r/16 C4/16@0.37 F4/16@0.2 r/8 D4/16@0.46 r/16 Gb4/16@0.63 r/16 C4/16@0.31 F4/16@0.21 C4/16@0.49 F4/16@0.21 D4/16@0.44 r/16",
+          "man": "C4/16@0.41 r/16 r/8 r/4 C4/16@0.33 r/16 r/8 r/8 C4/16@0.22 r/16",
+          "bar": "Cb Db@3"
+        },
+        {
+          "jal": "r/4 Db6/8@0.62 r/8 r/16 Bb5/16@0.5 r/8 r/16 Eb5/16@0.55 F5/16@0.62 Gb5/16@0.69",
+          "sit": "F4/8@0.75;staccato F4/8@0.84 r/16 Ab4/16@0.69 Gb4/16@0.75 F4/16@0.72 Eb4/8@0.7 Db4/16@0.34 F4/16@0.7 Eb4/4@0.56",
+          "str": "F3+Ab3+Db4/8@0.53;chordVel=0.53,0.31 r/4 F3+Ab3/8@0.4 Eb3+Gb3+Db4/8@0.52;chordVel=0.52,0.3 r/8 Eb3+Gb3+Db4/8@0.47;chordVel=0.47,0.27 Eb3+Gb3+Db4/8@0.54;chordVel=0.54,0.31",
+          "bas": "Bb1/4.@0.67 F2/8@0.49 Eb2/4@0.64 Bb1/8@0.47 Gb2/8@0.48",
+          "tab": "Gb4/16@0.65 r/16 Fb4/16@0.39 r/16 C4/16@0.46 F4/16@0.21 D4/16@0.39 F4/16@0.18 C4/16@0.46 r/16 Fb4/16@0.42 r/16 Gb4/16@0.58 F4/16@0.21 C4/16@0.4 C4/16@0.31",
+          "man": "C4/16@0.39 r/16 r/8 r/4 C4/16@0.28 r/16 r/8 C4/16@0.25 r/16 r/8",
+          "bar": "Bbm7 Ebm7@3"
+        },
+        {
+          "jal": "Ab5/8@0.77;staccato Ab5/8@0.85 r/8 Gb5/16@0.65 F5/16@0.6 Eb5/4@0.68 r/4",
+          "sit": "Ab4/8@0.79;staccato Ab4/8@0.86 r/8 Ab4/16@0.62 Bb4/16@0.54 Cb5/4@0.52 Eb4/16@0.45 F4/16@0.64 Gb4/16@0.75 Ab4/16@0.78",
+          "str": "Eb3+Ab3+Cb4/8@0.55 Eb3+Ab3+Cb4/8@0.61 r/4 Eb3+Ab3+Cb4/8@0.49 Eb3+Ab3+Cb4/8@0.59 r/4",
+          "bas": "Ab1/8@0.71 Ab1/8@0.74 r/8 Eb2/8@0.51 Ab2/4@0.6 Gb2/4@0.56",
+          "tab": "Gb4/16@0.72 r/16 Gb4/16@0.65 r/16 F4/16@0.24 F4/16@0.21 C4/16@0.42 r/16 Fb4/16@0.49 r/16 D4/16@0.46 F4/16@0.22 C4/16@0.48 F4/16@0.23 C4/16@0.42 F4/16@0.24",
+          "man": "C4/16@0.45 r/16 C4/16@0.38 r/16 r/4 C4/16@0.33 r/16 r/8 C4/16@0.26 r/16 r/8",
+          "bar": "Abm7"
+        },
+        {
+          "jal": "Bb5/8@0.83;staccato Bb5/8@0.91 r/8 Ab5/16@0.7 Gb5/16@0.64 F5/4@0.7 F5/16@0.62 Gb5/16@0.68 Ab5/16@0.75 Bb5/16@0.83",
+          "sit": "Bb4/8@0.7;staccato Bb4/8@0.75 r/8 Bb4/16@0.54 Cb5/16@0.49 Db5/4@0.41 Ab4/16@0.69 Bb4/16@0.6 Cb5/16@0.56 Db5/16@0.45",
+          "str": "F3+Ab3+Db4/8@0.57;chordVel=0.57,0.33 F3+Ab3+Db4/8@0.67;chordVel=0.67,0.39 r/4 F3+Ab3+Db4/8@0.54;chordVel=0.54,0.31 F3+Ab3+Db4/8@0.62;chordVel=0.62,0.36 r/8 F3+Bb3+Db4/8@0.65;chordVel=0.65,0.38",
+          "bas": "Bb1/8@0.75 Bb1/8@0.78 r/8 F2/8@0.53 Bb2/4@0.64 Ab2/8@0.54 F2/8@0.58",
+          "tab": "Gb4/16@0.76 r/16 Gb4/16@0.71 r/16 F4/16@0.27 F4/16@0.25 C4/16@0.44 r/16 Fb4/16@0.53 r/16 D4/16@0.49 F4/16@0.25 C4/16@0.55 C4/16@0.46 C4/16@0.52 C4/16@0.57",
+          "man": "C4/16@0.48 r/16 C4/16@0.38 r/16 r/4 C4/16@0.33 r/16 r/8 C4/16@0.28 r/16 r/8",
+          "bar": "Bbm7"
+        }
+      ]
+    },
+    {
+      "id": "tihai",
+      "name": "The motif three times, landing on the last downbeat",
+      "bars": [
+        {
+          "jal": "Eb6/8@0.8;staccato Eb6/8@0.86 r/16 Cb6/16@0.62 Db6/16@0.68 Bb5/16@0.6 Ab5/4@0.78 Eb6/8@0.84;staccato Eb6/8@0.9",
+          "sit": "r/2 r/4 Eb5/8@0.62;staccato Eb5/8@0.67",
+          "str": "Eb3+Gb3+Cb4/4@0.6 r/4 Fb3+Ab3+Cb4/4@0.7 r/4",
+          "bas": "Cb2/4@0.72 r/4 Fb2/4@0.75 r/4",
+          "tab": "Gb4/16@0.71 r/16 Gb4/16@0.78 r/16 r/16 C4/16@0.48 C4/16@0.52 C4/16@0.44 Gb4/16@0.78 r/16 r/8 Gb4/16@0.76 r/16 Gb4/16@0.81 r/16",
+          "man": "C4/16@0.45 r/16 r/8 r/4 C4/16@0.44 r/16 r/8 r/4",
+          "bar": "Cb Fbmaj7@3"
+        },
+        {
+          "jal": "r/16 Cb6/16@0.67 Db6/16@0.73 Bb5/16@0.65 Ab5/4@0.84 Eb6/8@0.9;staccato Eb6/8@0.96 r/16 Cb6/16@0.74 Db6/16@0.82 Bb5/16@0.74",
+          "sit": "r/16 Cb5/16@0.45 Db5/16@0.36 Bb4/16@0.52 Ab4/4@0.84 Eb5/8@0.71;staccato Eb5/8@0.77 r/16 Cb5/16@0.53 Db5/16@0.43 Bb4/16@0.63",
+          "str": "Gb3+Bb3/8@0.51 r/8 F3+Ab3+Db4/4@0.75;chordVel=0.75,0.43 Eb3+Gb3+Db4/8@0.7;chordVel=0.7,0.41 Eb3+Gb3+Db4/8@0.79;chordVel=0.79,0.46 r/4",
+          "bas": "Gb2/8@0.58 r/8 F2/4@0.78 Eb2/8@0.74 Eb2/8@0.79 r/4",
+          "tab": "r/16 C4/16@0.49 C4/16@0.55 C4/16@0.49 Gb4/16@0.84 r/16 r/8 Gb4/16@0.79 r/16 Gb4/16@0.86 r/16 r/16 C4/16@0.6 C4/16@0.65 C4/16@0.6",
+          "man": "r/4 C4/16@0.51 r/16 r/8 C4/16@0.45 r/16 r/8 r/4",
+          "bar": "Gb Db/F@2 Ebm7@3"
+        },
+        {
+          "jal": "Ab5/2@0.98 Eb5/8@0.42;staccato Eb5/8@0.48 r/4",
+          "sit": "Ab3+Ab4/2@0.92 r/4 Ab3/4@0.4",
+          "str": "Eb3+Ab3+Cb4/4@0.91 r/2 Eb3+Ab3/4@0.47",
+          "tan": "Eb3+Ab3+Eb4/1@0.6;arp=up",
+          "bas": "Ab1/2@0.86 r/4 Ab1/4@0.48",
+          "tab": "Gb4/16@0.9 r/16 r/8 r/4 r/4 Fb4/16@0.42 r/16 r/8",
+          "man": "C4/16@0.57 r/16 r/8 r/4 r/2",
+          "bar": "Abm"
+        }
+      ]
+    }
+  ]
+}

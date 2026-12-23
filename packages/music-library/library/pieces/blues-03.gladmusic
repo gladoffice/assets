@@ -1,0 +1,179 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Postcard in Sepia",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 87, "key": "G major", "timeSig": [4, 4]},
+  "seed": 30387,
+  "form": ["call", "lift", "sepia", "home"],
+  "tracks": [
+    {"id": "clarinet", "name": "Main melody (clarinet)", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.45, "release": 0.16, "vibrato": 0.5}}, "mix": {"gainDb": 5.25, "pan": -0.08, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "piano", "name": "Piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.42, "release": 0.2}}, "mix": {"gainDb": 2.25, "pan": 0.24, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "guitar", "name": "Clean guitar", "kind": "notes", "instrument": {"preset": "cleanGuitar", "params": {"brightness": 0.4, "release": 0.12, "cutoff": 3000}}, "mix": {"gainDb": -6.75, "pan": -0.36, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "trombone", "name": "Trombone", "kind": "notes", "instrument": {"preset": "trombone", "params": {}}, "mix": {"gainDb": 2.75, "pan": 0.3, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bass", "name": "Double bass (plucked)", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"vibrato": 0}}, "mix": {"gainDb": -1.75, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "brushes", "name": "Snare with brushes", "kind": "notes", "instrument": {"preset": "snare", "params": {"tone": 172, "noise": 0.5, "body": 0.08, "noiseDecay": 10, "toneDecay": 32}}, "mix": {"gainDb": 1.75, "pan": 0.08, "reverbSend": 0.14, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.7, "preDelayMs": 18, "damping": 0.55, "wet": 0.22},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "call",
+      "name": "The postcard: clarinet and piano",
+      "bars": [
+        {
+          "clarinet": "r/4 D4/8@0.49;3:2/8;(1 G4/8@0.53 B4/8@0.59 E5/2@0.7",
+          "piano": "G3+B3+E4/2.@0.4;arp=up r/4",
+          "bass": "G2/2.@0.6;pizz r/4;3:2/8 D2/8@0.44",
+          "bar": "G6"
+        },
+        {
+          "clarinet": "D5/4@0.59;3:2/8 B4/8@0.49 D5/4@0.52;1) r/2",
+          "piano": "r/2 D5+F5/4@0.48;3:2/8 C#5+E5/8@0.4 B4+D5/4@0.383 v2: F3+B3+E4/2@0.33 r/2",
+          "bass": "G2/2@0.58 B2/4@0.5 r/4",
+          "bar": "G9"
+        },
+        {
+          "clarinet": "r/4 D4/8@0.52;3:2/8;(1 G4/8@0.57 B4/8@0.64 E5/2@0.77",
+          "piano": "E3+B3+D4/2@0.38 r/4 r/4;3:2/8 E3+B3+D4/8@0.3",
+          "bass": "C3/2@0.62 r/4 G2/4@0.48",
+          "brushes": "r/4 C4/4@0.34 r/4 C4/4@0.36",
+          "bar": "Cmaj9"
+        },
+        {
+          "clarinet": "D#5/4@0.7;3:2/8 C5/8@0.57 D#5/4@0.6;1) r/2",
+          "piano": "r/2 C5+D#5/4@0.442;3:2/8 B4+D5/8@0.348 A4+C5/4@0.473 v2: D#3+A3+C4/2@0.36 D#3+A3/4@0.3 r/4",
+          "bass": "C3/2@0.6 F2/4@0.54 A2/4@0.5;3:2/8 C3/8@0.44",
+          "brushes": "r/4 C4/4@0.36 r/4;3:2/8 C4/8@0.28 C4/4@0.4",
+          "bar": "Cm6 F9@3"
+        }
+      ]
+    },
+    {
+      "id": "lift",
+      "name": "The shuffle: guitar and walking bass",
+      "bars": [
+        {
+          "clarinet": "r/4 D4/8@0.62;3:2/8;(1 G4/8@0.68 B4/8@0.76 G5/2@0.94",
+          "piano": "G3+B3+E4/4@0.46;arp=up r/2.",
+          "guitar": "r/4 D3+G3+B3/4@0.44;3:2/8 D3+G3+B3/8@0.28 r/4 D3+G3+B3/4@0.46;3:2/8 D3+G3+B3/8@0.3",
+          "bass": "D3/4@0.66 B2/4@0.55 G2/4@0.6 F2/4@0.54;3:2/8 F2/8@0.43",
+          "brushes": "C4/4@0.3;3:2/8 C4/8@0.25 C4/4@0.42 r/4;3:2/8 C4/8@0.28 C4/4@0.44",
+          "bar": "G/D"
+        },
+        {
+          "clarinet": "F5/4@0.88;3:2/8 E5/8@0.78 D5/4@0.74;3:2/8 B4/8@0.66 G#4/2@0.62",
+          "piano": "r/2 r/4;3:2/8 F4+B4/8@0.403 G#4+D5/4@0.365",
+          "guitar": "r/4 D3+G#3+B3/4@0.44;3:2/8 D3+G#3+B3/8@0.28 r/4 D3+G#3+B3/4@0.44;3:2/8 D3+G#3+B3/8@0.28",
+          "bass": "E2/4@0.66 G#2/4@0.55 B2/4@0.6 D3/4@0.56;3:2/8 B2/8@0.46",
+          "brushes": "C4/4@0.3;3:2/8 C4/8@0.25 C4/4@0.42 r/4;3:2/8 C4/8@0.28 C4/4@0.42;3:2/8 C4/8@0.3",
+          "bar": "E7b9"
+        },
+        {
+          "clarinet": "A4/2@0.58;1) r/2",
+          "piano": "r/4 r/4;3:2/8 E4/8@0.4 A4/8@0.583;3:2/8 C5/8@0.619 E5/8@0.62 G5/4~@0.87",
+          "guitar": "r/4 C3+G3+B3/4@0.42;3:2/8 C3+G3+B3/8@0.28 r/4 C3+G3+B3/4@0.4;3:2/8 C3+G3+B3/8@0.26",
+          "bass": "A2/4@0.64 C3/4@0.54 E3/4@0.58 C3/4@0.54;3:2/8 A2/8@0.44",
+          "brushes": "C4/4@0.3;3:2/8 C4/8@0.25 C4/4@0.4 r/4;3:2/8 C4/8@0.25 C4/4@0.4",
+          "bar": "Am9"
+        },
+        {
+          "clarinet": "r/4;3:2/8 A4/8@0.56;(1 C5/4@0.66;3:2/8 D#5/8@0.8 D5/2@0.72;1)",
+          "piano": "G5/8;3:2/8 F#5/4@0.396 r/2.",
+          "guitar": "r/4 C3+F#3+E4/4@0.4;3:2/8 C3+F#3+E4/8@0.26 r/4 C3+F#3+D#4/4@0.38",
+          "bass": "D3/4@0.64 C3/4@0.54 A2/4@0.56 F#2/4@0.5;3:2/8 D2/8@0.46",
+          "brushes": "C4/4@0.28;3:2/8 C4/8@0.25 C4/4@0.38 r/4 C4/4@0.34;3:2/8 C4/8@0.28",
+          "bar": "D9 D7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "sepia",
+      "name": "Sepia: E flat, the motif upside down",
+      "bars": [
+        {
+          "clarinet": "r/4 Bb4/8@0.6;3:2/8;(1 G4/8@0.56 Eb4/8@0.52 D4/2@0.6",
+          "piano": "G3+Bb3/1@0.34;arp=up",
+          "guitar": "Bb4/8@0.34;3:2/8 D5/8@0.38 G5/8@0.418 r/4 r/2",
+          "trombone": "G3/1@0.5",
+          "bass": "Eb2/2.@0.58 r/4;3:2/8 Eb2/8@0.42",
+          "bar": "key={G minor} Ebmaj7"
+        },
+        {
+          "clarinet": "D4/4@0.54;3:2/8 F4/8@0.64 D4/4@0.52;1) r/2",
+          "piano": "r/2 E4+Bb4/4@0.425;3:2/8 G4+Db5/8@0.458 Bb4+E5/4@0.54",
+          "guitar": "D5/8@0.34;3:2/8 F5/8@0.304 Bb5/8@0.44 r/4 r/2",
+          "trombone": "F3/2@0.52 E3/2@0.48",
+          "bass": "D2/2@0.56 Db2/2@0.54",
+          "bar": "Bb/D Dbdim7@3"
+        },
+        {
+          "clarinet": "r/4 Eb4/8@0.6;3:2/8;(1 G4/8@0.67 Bb4/8@0.75 D5/2@0.84",
+          "piano": "Eb3+Bb3+G4+Eb5/4@0.423 r/2.",
+          "guitar": "r/4 Eb3+G3+Bb3/4@0.38 r/4 Eb3+G3+Bb3/4@0.42;3:2/8 Eb3+G3+Bb3/8@0.3",
+          "trombone": "Eb3/2@0.52 G3/2@0.62",
+          "bass": "C2/2@0.58 G2/4@0.54 Bb2/4@0.58",
+          "brushes": "r/4 C4/4@0.28 r/4 C4/4@0.36",
+          "bar": "Cm9"
+        },
+        {
+          "clarinet": "Eb5/4@0.86;3:2/8 C5/8@0.74 Eb5/4@0.86;3:2/8 F#5/8@0.94 A5/4~@1 A5/4;3:2/8;1) r/8",
+          "piano": "G3+C4+Eb4/4@0.48 r/4 F#3+C4+Eb4/4@0.62 r/4",
+          "guitar": "G3+C4+Eb4/4@0.42;3:2/8 G3+C4+Eb4/8@0.3 G3+C4+Eb4/4@0.46 F#3+C4+Eb4/4@0.54 r/4",
+          "trombone": "A3/2@0.7 C4/4@0.78 r/4",
+          "bass": "A2/4@0.64 C3/4@0.58 D3/4@0.76 r/4",
+          "brushes": "C4/4@0.26 C4/8@0.28;3:2/8 C4/8@0.35 C4/8@0.42 C4/4@0.5 r/4",
+          "bar": "Am7b5 D7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home: E, E flat, and B at last",
+      "bars": [
+        {
+          "clarinet": "r/8;3:2/8 D4/8@0.58;(1 E4/8@0.6 G4/8@0.64;3:2/8 A#4/8@0.68 B4/8@0.76 E5/2~@0.88",
+          "piano": "G3+B3+E4/2@0.44;arp=up r/4 r/4;3:2/8 G3+B3+E4/8@0.34",
+          "guitar": "r/4 D3+G3+B3/4@0.4;3:2/8 D3+G3+B3/8@0.27 r/4 D3+G3+B3/4@0.42;3:2/8 D3+G3+B3/8@0.28",
+          "trombone": "r/2 G3/2@0.56",
+          "bass": "G2/4@0.64 B2/4@0.54 D3/4@0.6 B2/4@0.54;3:2/8 G2/8@0.44",
+          "brushes": "C4/4@0.3;3:2/8 C4/8@0.25 C4/4@0.4 r/4;3:2/8 C4/8@0.28 C4/4@0.42",
+          "bar": "key={G major} G6"
+        },
+        {
+          "clarinet": "E5/4;3:2/8 G5/8@0.92 E5/4@0.8 D#5/4@0.86;3:2/8 G5/8@0.84 D#5/4@0.72",
+          "piano": "r/4 r/4;3:2/8 G3+C4+E4/8@0.38 r/4 r/4;3:2/8 G3+C4+D#4/8@0.36",
+          "guitar": "r/4 E3+G3+C4/4@0.4;3:2/8 E3+G3+C4/8@0.27 r/4 D#3+G3+C4/4@0.38;3:2/8 D#3+G3+C4/8@0.26",
+          "trombone": "G3/2@0.6 A3/2@0.6",
+          "bass": "C3/4@0.64 G2/4@0.54 A2/4@0.6 C3/4@0.54",
+          "brushes": "C4/4@0.3;3:2/8 C4/8@0.25 C4/4@0.4 r/4;3:2/8 C4/8@0.25 C4/4@0.36;3:2/8 C4/8@0.25",
+          "bar": "C6 Am7b5@3"
+        },
+        {
+          "clarinet": "D5/4@0.66;3:2/8 B4/8@0.55 A4/4@0.49 A#4/2@0.57",
+          "piano": "G3+D4/2@0.34 F#3+C4+E4/2@0.34;arp=up",
+          "trombone": "B3/2@0.56 C4/2@0.52",
+          "bass": "D3/2@0.58 D2/2@0.54",
+          "brushes": "r/4 C4/4@0.28 r/2",
+          "bar": "ramp=70:1 G/D D7#5@3"
+        },
+        {
+          "clarinet": "B4/2.@0.51;1) r/4",
+          "piano": "r/4 D5/8@0.383;3:2/8 G5/8@0.678 B5/8@0.459 E6/2@0.57 v2: G3+E4+A4/1@0.389;arp=up",
+          "trombone": "D4/2.@0.44 r/4",
+          "bass": "G2/1@0.56",
+          "brushes": "C4/4@0.22 r/2.",
+          "bar": "G6/9"
+        }
+      ]
+    }
+  ]
+}

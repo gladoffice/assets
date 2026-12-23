@@ -1,0 +1,292 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Notes in Pencil",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 108, "key": "B minor", "timeSig": [4, 4]},
+  "seed": 220213,
+  "form": ["a", "a2", "b", "ret"],
+  "tracks": [
+    {"id": "mar", "name": "Main melody, marimba", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.46, "decay": 1.25, "release": 0.45, "noise": 0.03}}, "mix": {"gainDb": 7.407, "pan": 0.1, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.42, "decay": 1.3, "release": 0.9}}, "mix": {"gainDb": 2.407, "pan": -0.24, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "clar", "name": "Clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.4, "release": 0.25, "vibrato": 0.2}}, "mix": {"gainDb": 4.407, "pan": 0.22, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.36, "release": 0.5, "vibrato": 9}}, "mix": {"gainDb": 1.907, "pan": -0.12, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.42, "release": 0.3}}, "mix": {"gainDb": 2.907, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}},
+    {"id": "shaker", "name": "Soft shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0.26,0,0.1,0,0.18,0,0.12,0,0.24,0,0.1,0,0.18,0,0.12,0", "instrument": {"preset": "shaker", "params": {"decay": 0.7, "brightness": 0.34}}, "mix": {"gainDb": 4.407, "pan": 0.3, "reverbSend": 0.1, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.9, "preDelayMs": 18, "damping": 0.55, "wet": 0.2},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: the mark, and the harp below",
+      "bars": [
+        {
+          "mar": "r/8 B4/8@0.54 r/8 F#5/4.@0.68 r/4",
+          "harp": "B2/4@0.4 r/4 r/2",
+          "bass": "B1/4@0.58;pizz r/4 F#2/4@0.42 r/4",
+          "shaker": "silent",
+          "bar": "Bm"
+        },
+        {
+          "mar": "E5/4@0.46 D5/4@0.38 r/2",
+          "harp": "r/2 G3/8@0.42 B3/8@0.44 D4/8@0.5 F#4/8@0.56",
+          "bass": "G2/2@0.52 r/2",
+          "shaker": "silent",
+          "bar": "Gmaj7"
+        },
+        {
+          "harp": "E4/4@0.6 D4/4@0.46 r/8 G3/4.@0.38",
+          "bass": "E2/2@0.52 r/2",
+          "shaker": "silent",
+          "bar": "Em7"
+        },
+        {
+          "harp": "A3+C#4/2@0.32;chordVel=0.34 r/2",
+          "bass": "r/2 F#2/4@0.38 A2/4@0.46",
+          "shaker": "silent",
+          "bar": "F#m7"
+        },
+        {
+          "mar": "r/8 B4/8@0.54 r/8 F#5/8@0.62 r/8 A5/4.@0.74",
+          "harp": "B2+F#3+D4/4@0.4;arp=up;chordVel=0.34,0.38 r/4 r/2",
+          "bass": "B1/4@0.58 r/4 F#2/4@0.42 r/4",
+          "shaker": "silent",
+          "bar": "Bm7"
+        },
+        {
+          "mar": "G5/4@0.5 F#5/4@0.4 r/2",
+          "harp": "r/2 E3/8@0.42 B3/8@0.46 D4/8@0.5 E4/8@0.56",
+          "bass": "E2/2@0.54 r/2",
+          "shaker": "silent",
+          "bar": "Em9"
+        },
+        {
+          "harp": "G4/4@0.62 F#4/4@0.48 r/8 D4/4.@0.38",
+          "bass": "D2/2@0.52 r/4 E2/4@0.42",
+          "shaker": "silent",
+          "bar": "D"
+        },
+        {
+          "mar": "r/8 B4/8@0.42 r/8 C#5/4.@0.5 r/4",
+          "harp": "F#3+B3/2@0.36;chordVel=0.36 F#3+A#3/4@0.32;chordVel=0.34 r/4",
+          "bass": "F#2/2@0.54 r/8 F#2/8@0.36 A#1/4@0.46",
+          "shaker": "silent",
+          "bar": "F#7sus4 F#7@3"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': no longer waiting, cello and pulse",
+      "bars": [
+        {
+          "mar": "r/8 B4/8@0.56 r/8 F#5/4.@0.7 r/4",
+          "harp": "B2/4@0.44 F#3+C#4/4@0.34;chordVel=0.36 r/4 D4/4@0.36",
+          "cello": "F#3/1@0.36;(1",
+          "bass": "B1/4.@0.62;pizz B1/8@0.4 r/4 F#2/4@0.48",
+          "shaker": "drums steps=0.26,0,0.1,0,0.18,0,0.12,0,0.24,0,0.1,0,0.18,0,0.12,0",
+          "bar": "Bmadd9"
+        },
+        {
+          "mar": "E5/4@0.5 D5/4@0.42 r/4 D5/8@0.46 E5/8@0.54",
+          "harp": "r/4 G3/8@0.4 B3/8@0.44 D4/8@0.5 F#4/8@0.52 r/4",
+          "cello": "G3/1@0.4",
+          "bass": "G2/4.@0.6 G2/8@0.4 r/4 D2/4@0.46",
+          "shaker": "drums steps=0.26,0,0.1,0,0.18,0,0.12,0,0.24,0,0.1,0,0.18,0,0.12,0",
+          "bar": "Gmaj7"
+        },
+        {
+          "mar": "F#5/4.@0.64 E5/8@0.52 F#5/4@0.58 A5/4@0.68",
+          "harp": "r/8 A3/8@0.34 D4/4@0.4 r/8 A3/8@0.34 D4/4@0.4",
+          "cello": "A3/1@0.44;1)",
+          "bass": "F#2/4.@0.6 F#2/8@0.4 r/4 A2/8@0.46 F#2/8@0.42",
+          "shaker": "drums steps=0.28,0,0.12,0.06,0.22,0,0.14,0,0.26,0,0.12,0.06,0.22,0,0.16,0.08",
+          "bar": "D/F#"
+        },
+        {
+          "mar": "E5/2@0.56 r/2",
+          "harp": "r/4 A3/8@0.42 C#4/8@0.46 E4/8@0.52 F#4/8@0.54 A4/4@0.58",
+          "cello": "A3/2@0.42;(1 C#4/2@0.48",
+          "bass": "A2/4.@0.6 A2/8@0.42 r/4 G2/4@0.5",
+          "shaker": "drums steps=0.28,0,0.12,0.06,0.22,0,0.14,0,0.26,0,0.12,0.06,0.22,0,0.16,0.08",
+          "bar": "A6"
+        },
+        {
+          "mar": "r/8 E5/8@0.64 r/8 B5/4.@0.84 r/4",
+          "harp": "E3/4@0.44 B3+D4/4@0.38;chordVel=0.4 r/4 G4/4@0.42",
+          "cello": "B3/1@0.52;1)",
+          "bass": "E2/4.@0.64 E2/8@0.44 r/4 B1/4@0.52",
+          "shaker": "drums steps=0.28,0,0.12,0.06,0.22,0,0.14,0,0.26,0,0.12,0.06,0.22,0,0.16,0.08",
+          "bar": "Em9"
+        },
+        {
+          "mar": "A5/4@0.64 G5/4@0.5 r/2",
+          "harp": "r/2 C4/8@0.46 E4/8@0.5 G4/8@0.54 B4/8@0.6",
+          "cello": "E4/1@0.5;(1",
+          "bass": "C2/4.@0.62 C2/8@0.42 r/4 G2/4@0.48",
+          "shaker": "drums steps=0.28,0,0.12,0.06,0.22,0,0.14,0,0.26,0,0.16,0.1,0.24,0.1,0.2,0.14",
+          "bar": "Cmaj7"
+        },
+        {
+          "harp": "A4/4@0.62 G4/4@0.5 r/8 E4/4.@0.4",
+          "cello": "E4/2.@0.44 C#4/4@0.38;1)",
+          "bass": "C#2/4.@0.58 C#2/8@0.4 r/4 A1/4@0.46",
+          "shaker": "drums steps=0.24,0,0.1,0,0.16,0,0,0,0,0,0,0,0,0,0,0",
+          "bar": "A7/C#"
+        },
+        {
+          "harp": "D3+A3+E4/2.@0.44;arp=up;chordVel=0.4,0.42 r/4",
+          "clar": "r/2 F#4/4@0.4;(1 A4/4@0.46",
+          "cello": "D4/2@0.36 r/2",
+          "bass": "D2/2@0.54 r/2",
+          "shaker": "silent",
+          "bar": "Dadd9"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Middle: the mark written out slowly, clarinet",
+      "mix": {"mar": {"gainDb": -3}, "harp": {"gainDb": -3}},
+      "bars": [
+        {
+          "harp": "D3/8@0.4 G3/8@0.36 B3/8@0.4 D4/8@0.42 F#4/4@0.46 D4/8@0.36 B3/8@0.32",
+          "clar": "B4/4@0.52 F#5/2.@0.66",
+          "cello": "G2/1@0.44;(1",
+          "shaker": "silent",
+          "bar": "Gmaj7"
+        },
+        {
+          "harp": "D3/8@0.4 A3/8@0.36 D4/8@0.4 F#4/8@0.44 A4/4@0.46 F#4/8@0.36 D4/8@0.32",
+          "clar": "E5/2@0.58 D5/2@0.52;1)",
+          "cello": "F#2/1@0.44",
+          "shaker": "silent",
+          "bar": "D/F#"
+        },
+        {
+          "harp": "r/8 B3/8@0.38 D4/8@0.4 F#4/8@0.44 G4/4@0.48 F#4/8@0.38 D4/8@0.34",
+          "clar": "G4/4@0.5;(1 D5/2.@0.62",
+          "cello": "E2/1@0.46",
+          "shaker": "silent",
+          "bar": "Em9"
+        },
+        {
+          "mar": "r/2 r/8 D5/8@0.44 r/8 F#5/8@0.52",
+          "harp": "D3/8@0.4 F#3/8@0.36 B3/8@0.38 D4/8@0.4 F#4/2@0.42",
+          "clar": "C#5/2@0.54 B4/4@0.46;1) r/4",
+          "cello": "D2/2.@0.42;1) r/4",
+          "shaker": "silent",
+          "bar": "Bmadd9/D"
+        },
+        {
+          "mar": "r/8 B3+D4/8@0.4;chordVel=0.38 r/8 B3+D4/8@0.42;chordVel=0.4 r/8 D4+F#4/8@0.46;chordVel=0.42 r/8 D4+F#4/8@0.5;chordVel=0.46",
+          "harp": "G2/4@0.46 D3/8@0.38 G3/8@0.4 r/4 B3/4@0.44",
+          "clar": "A4/4@0.56;(1 B4/4@0.6 D5/4@0.66 F#5/4@0.72",
+          "cello": "B3/2@0.44;(1 D4/2@0.5",
+          "bass": "G2/4.@0.58;pizz G2/8@0.42 r/4 G2/4@0.5",
+          "shaker": "drums steps=0.26,0,0.1,0,0.18,0,0.12,0,0.24,0,0.1,0,0.18,0,0.12,0",
+          "bar": "Gmaj7"
+        },
+        {
+          "mar": "r/8 C#4+E4/8@0.52;chordVel=0.48 r/8 C#4+E4/8@0.48;chordVel=0.44 r/8 E4+G4/4.@0.46;chordVel=0.42",
+          "harp": "A2/8@0.48 E3/8@0.42 A3/4@0.46 r/8 C#4/8@0.42 G4/4@0.48",
+          "clar": "A5/2.@0.8 G5/4@0.64",
+          "cello": "E4/2.@0.54 C#4/4@0.46;1)",
+          "bass": "A2/4.@0.62 A2/8@0.44 r/4 E2/4@0.5",
+          "shaker": "drums steps=0.28,0,0.12,0.06,0.22,0,0.14,0,0.26,0,0.16,0.1,0.24,0.1,0.2,0.14",
+          "bar": "A7"
+        },
+        {
+          "harp": "F#2/8@0.44 C#3/8@0.38 F#3/8@0.38 B3/8@0.4 E4/2@0.42",
+          "clar": "F#5/2@0.6 E5/2@0.5",
+          "cello": "B3/1@0.44;(1",
+          "bass": "F#2/2@0.56 r/2",
+          "shaker": "drums steps=0.24,0,0.1,0,0.16,0,0,0,0,0,0,0,0,0,0,0",
+          "bar": "F#7sus4"
+        },
+        {
+          "harp": "r/4 A#3/8@0.34 C#4/8@0.34 E4/4@0.36 r/4",
+          "clar": "C#5/2.@0.42;1) r/4",
+          "cello": "A#3/2.@0.36;1) r/4",
+          "bass": "r/2 r/4 F#2/4@0.44",
+          "shaker": "silent",
+          "bar": "F#7"
+        }
+      ]
+    },
+    {
+      "id": "ret",
+      "name": "Return: harp on the beat, the tune walks home",
+      "mix": {"mar": {"gainDb": 1}, "clar": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "mar": "r/8 B4/8@0.58 r/8 F#5/4.@0.72 r/4",
+          "harp": "B3/4@0.5 F#4/4@0.52 r/2",
+          "clar": "D4/1@0.34;(1",
+          "cello": "F#3/1@0.38;(1",
+          "bass": "B1/4.@0.62;pizz B1/8@0.4 r/4 F#2/4@0.48",
+          "shaker": "drums steps=0.26,0,0.1,0,0.18,0,0.12,0,0.24,0,0.1,0,0.18,0,0.12,0",
+          "bar": "Bm"
+        },
+        {
+          "mar": "E5/4@0.52 D5/4@0.44 r/2",
+          "harp": "r/2 G3/8@0.44 B3/8@0.46 D4/8@0.52 F#4/8@0.58",
+          "clar": "G4/4@0.42 F#4/4@0.36;1) r/2",
+          "cello": "G3/1@0.4",
+          "bass": "G2/4.@0.6 G2/8@0.4 r/4 D2/4@0.48",
+          "shaker": "drums steps=0.28,0,0.12,0.06,0.22,0,0.14,0,0.26,0,0.12,0.06,0.22,0,0.16,0.08",
+          "bar": "Gmaj7"
+        },
+        {
+          "mar": "r/8 B4/8@0.62 r/8 G5/8@0.7 r/8 B5/4.@0.84",
+          "harp": "B3/4@0.52 G4/4@0.56 B4/4@0.6 r/4",
+          "clar": "E4/1@0.42;(1",
+          "cello": "B3/1@0.48;1)",
+          "bass": "E2/4.@0.64 E2/8@0.44 r/4 B1/4@0.52",
+          "shaker": "drums steps=0.28,0,0.12,0.06,0.22,0,0.14,0,0.26,0,0.16,0.1,0.24,0.1,0.2,0.14",
+          "bar": "Em"
+        },
+        {
+          "mar": "A5/4@0.7 G5/4@0.64 F#5/4@0.58 E5/4@0.54",
+          "harp": "C3/8@0.46 G3/8@0.42 C4/8@0.44 E4/8@0.46 r/4 G3/4@0.4",
+          "clar": "E4/2@0.42 G4/2@0.4;1)",
+          "cello": "C4/1@0.46;(1",
+          "bass": "C2/4.@0.6 C2/8@0.4 r/4 C2/4@0.46",
+          "shaker": "drums steps=0.26,0,0.1,0,0.18,0,0.12,0,0.24,0,0.1,0,0.18,0,0.12,0",
+          "bar": "C"
+        },
+        {
+          "mar": "D5/2@0.54 C#5/2@0.44",
+          "harp": "r/4 F#3/8@0.36 B3/8@0.38 r/4 A#3+E4/4@0.36;chordVel=0.36",
+          "clar": "F#4/1@0.34",
+          "cello": "B3/2@0.4 A#3/2@0.36",
+          "bass": "F#2/2@0.54 r/8 F#2/8@0.36 A#1/4@0.44",
+          "shaker": "drums steps=0.24,0,0.1,0,0.16,0,0,0,0,0,0,0,0,0,0,0",
+          "bar": "Bm/F# F#7@3"
+        },
+        {
+          "mar": "B4/2@0.5 r/2",
+          "harp": "r/4 B2/8@0.4 F#3/8@0.42 B3/8@0.46 C#4/8@0.48 D4/4@0.52",
+          "cello": "B3/2.@0.34;1) r/4",
+          "bass": "B1/2@0.54 r/2",
+          "shaker": "silent",
+          "bar": "Bmadd9"
+        },
+        {
+          "harp": "C#4/4@0.5 B3/4@0.4 A#3/2@0.34",
+          "bass": "r/2 F#2/4@0.44 A#1/4@0.46",
+          "shaker": "silent",
+          "bar": "F#7sus4 F#7@3"
+        }
+      ]
+    }
+  ]
+}

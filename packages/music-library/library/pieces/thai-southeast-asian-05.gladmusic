@@ -1,0 +1,420 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Pebble Skips Variation",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 114, "key": "Ab major", "timeSig": [2, 4]},
+  "seed": 220505,
+  "form": ["intro", "a", "a2", "b", "a3", "coda"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody, light reed pipe", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.6, "release": 0.12, "vibrato": 0.6}}, "mix": {"gainDb": 6.687, "pan": -0.06, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "reeds", "name": "Answering free reeds", "kind": "notes", "instrument": {"preset": "harmonica", "params": {"brightness": 0.42, "release": 0.1, "vibrato": 0.3}}, "mix": {"gainDb": 3.687, "pan": 0.28, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "low", "name": "Wooden bars, low (ranat thum part)", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.5, "decay": 1.3, "release": 0.3}}, "mix": {"gainDb": 2.187, "pan": -0.3, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "high", "name": "Wooden bars, high (ranat ek part)", "kind": "notes", "instrument": {"preset": "xylophone", "params": {"brightness": 0.4, "decay": 1.3, "release": 0.25, "noise": 0.02}}, "mix": {"gainDb": -1.313, "pan": 0.34, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Plucked bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.45, "release": 0.25}}, "mix": {"gainDb": -3.313, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}},
+    {"id": "taps", "name": "Tiny metal taps", "kind": "notes", "instrument": {"preset": "triangle", "params": {"size": 6, "decay": 0.45, "brightness": 0.45}}, "mix": {"gainDb": -8.313, "pan": 0.46, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "drum", "name": "Small hand drum", "kind": "notes", "instrument": {"preset": "congas", "params": {"pitch": 210, "decay": 0.8, "brightness": 0.45}}, "mix": {"gainDb": -6.813, "pan": -0.42, "reverbSend": 0.12, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.4, "preDelayMs": 14, "damping": 0.5, "wet": 0.2},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: two throws",
+      "bars": [
+        {
+          "high": "Eb6/4@0.72 Eb6/8.@0.6 Eb6/16~@0.5",
+          "bar": "Ab"
+        },
+        {
+          "low": "r/8 Ab2+Ab3/4.@0.62",
+          "high": "Eb6/16@0.5 Eb6/16@0.42 r/4.",
+          "bass": "r/8 Ab1/4.@0.62;pizz",
+          "taps": "r/8 C5/8@0.34 r/4",
+          "bar": "Ab"
+        },
+        {
+          "low": "r/8 Eb4/16@0.3 Ab4/16@0.32 r/8 C4/8@0.34",
+          "high": "Eb6/8.@0.74 Eb6/8.@0.64 C6/8@0.54",
+          "taps": "r/8 C5/8@0.2 r/8 C5/8@0.26",
+          "bar": "Ab"
+        },
+        {
+          "low": "r/8 Ab2+Ab3/4@0.6 Eb4/16@0.34 Ab4/16@0.4",
+          "high": "C6/16@0.48 Ab5/16@0.42 Eb5/8@0.42 r/4",
+          "bass": "r/8 Ab1/4@0.6;pizz Eb2/8@0.44",
+          "taps": "r/8 C5/8@0.34 r/8 C5/8@0.24",
+          "bar": "Ab"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the tune over low bells",
+      "bars": [
+        {
+          "mel": "Eb5/4@0.5;staccato Ab5/8.@0.56;staccato Ab5/16~@0.52",
+          "low": "Ab3/8@0.44 Eb4/16@0.24 Ab4/16@0.29 r/8 C5/8@0.3",
+          "bass": "Ab1/4@0.52;pizz r/4",
+          "taps": "r/8 C5/8@0.17 r/8 C5/8@0.25",
+          "bar": "Ab"
+        },
+        {
+          "mel": "Ab5/16@0.52 Bb5/16@0.57;(1 C6/4.@0.67;1)",
+          "low": "F3/8.@0.42 C4/16@0.25 Ab4/8@0.32 Eb4/8@0.25",
+          "bass": "F2/4@0.49;pizz r/8 C2/8@0.35",
+          "taps": "r/8 C5/8@0.17 r/8. C5/16@0.22",
+          "bar": "Fm7"
+        },
+        {
+          "mel": "Bb5/8.@0.62;(1 Ab5/16@0.52 F5/4@0.55;1)",
+          "low": "Db4/8@0.4 F4/16@0.22 Ab4/16@0.27 r/8 Bb4/8@0.29",
+          "bass": "Db2/4@0.49;pizz r/4",
+          "taps": "r/8 C5/8@0.17 r/8 C5/8@0.24",
+          "bar": "Db6"
+        },
+        {
+          "mel": "Eb5/4.@0.47 r/8",
+          "low": "Eb4/8@0.39 Ab4/16@0.22 Bb4/16@0.25 r/4",
+          "high": "r/8 Eb6/8.@0.42 Eb6/8@0.35 Eb6/16@0.29",
+          "bass": "Eb2/4.@0.47;pizz r/8",
+          "taps": "r/8 C5/8@0.15 r/4",
+          "bar": "Eb7sus4"
+        },
+        {
+          "mel": "Eb5/4@0.54;staccato Ab5/8.@0.6;staccato Ab5/16~@0.55",
+          "low": "C4/8@0.44 Eb4/16@0.24 Ab4/16@0.29 r/8 C5/8@0.32",
+          "bass": "C2/4@0.52;pizz r/4",
+          "taps": "r/8 C5/8@0.17 r/8 C5/8@0.25",
+          "bar": "Ab/C"
+        },
+        {
+          "mel": "Ab5/16@0.55 Bb5/16@0.62;(1 C6/4.@0.72;1)",
+          "low": "Db4/8.@0.44 Ab4/16@0.27 C5/8@0.35 F4/8@0.27",
+          "bass": "Db2/4@0.5;pizz r/8 Ab1/8@0.37",
+          "taps": "r/8 C5/8@0.18 r/8. C5/16@0.24",
+          "bar": "Dbmaj7"
+        },
+        {
+          "mel": "Eb6/8.@0.79;(1 C6/16@0.64 Bb5/4@0.62;1)",
+          "low": "Eb4/8@0.45 G4/16@0.27 Bb4/16@0.3 r/8 Db5/8@0.34",
+          "bass": "Eb2/4@0.54;pizz Bb1/4@0.42",
+          "taps": "C5/8.@0.29 C5/16@0.17 r/8 C5/8@0.24",
+          "bar": "Eb7"
+        },
+        {
+          "mel": "Ab5/4.@0.54 r/8",
+          "low": "Ab3/8@0.42 Eb4/16@0.27 Ab4/16@0.34 C5/16@0.42 Bb4/16@0.35 Ab4/16@0.3 Eb4/16@0.25",
+          "bass": "Ab1/4@0.49;pizz Eb2/8@0.35 Ab2/8@0.4",
+          "taps": "r/8 C5/8@0.17 r/4",
+          "drum": "r/4 G4/16@0.25 G4/16@0.32 C4/8@0.42",
+          "bar": "Ab"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': free reeds and drum join",
+      "bars": [
+        {
+          "mel": "Eb5/8@0.61;(1 F5/8@0.63;1) Ab5/8.@0.72;staccato Ab5/16~@0.64",
+          "reeds": "r/8 Ab4+C5/8@0.4;staccato r/8 Ab4+C5/8@0.46;staccato",
+          "low": "Ab3+Eb4/8@0.5 C5/16@0.33 Ab4/16@0.28 Eb4/8@0.31 C5/8@0.37",
+          "bass": "Ab1/8.@0.61;pizz Ab1/16@0.37 Eb2/4@0.48",
+          "taps": "C5/8.@0.33 C5/16@0.18 C5/8@0.26 r/8",
+          "drum": "C4/8.@0.52 G4/16@0.28 r/8 G4/8@0.39",
+          "bar": "Ab"
+        },
+        {
+          "mel": "Ab5/16@0.64 Bb5/16@0.7;(1 C6/8.@0.81 Bb5/16@0.66 C6/8@0.74;1)",
+          "reeds": "r/8 Ab4+C5/8@0.42;staccato r/8 Ab4+Eb5/8@0.46;staccato",
+          "low": "F3+C4/8.@0.5 Ab4/16@0.31 Eb4/8@0.33 Ab4/8@0.37",
+          "bass": "F2/4@0.57;pizz C2/8@0.4 F2/8@0.44",
+          "taps": "r/8 C5/8@0.22 C5/8@0.28 r/16 C5/16@0.18",
+          "drum": "C4/8@0.48 r/16 G4/16@0.28 C4/8@0.39 G4/8@0.37",
+          "bar": "Fm7"
+        },
+        {
+          "mel": "Bb5/16@0.74;(1 C6/16@0.77 Bb5/16@0.7 Ab5/16@0.64 F5/4@0.64;1)",
+          "reeds": "r/8 Ab4+Db5/8@0.4;staccato r/8 Ab4+Db5/8@0.42;staccato",
+          "low": "Bb3+F4/8@0.48 Ab4/16@0.29 Db5/16@0.35 r/8 Ab4/8@0.33",
+          "high": "Bb5/16@0.37 C6/16@0.39 Bb5/16@0.33 Ab5/16@0.31 F5/8@0.35 r/8",
+          "bass": "Bb1/8.@0.57;pizz Bb1/16@0.37 F2/4@0.48",
+          "taps": "C5/8.@0.31 C5/16@0.18 C5/8@0.26 r/8",
+          "drum": "C4/8.@0.5 G4/16@0.28 r/8 G4/8@0.39",
+          "bar": "Bbm7"
+        },
+        {
+          "mel": "Eb5/4.@0.55 r/8",
+          "reeds": "r/8 Ab4/16@0.48;(1 Bb4/16@0.52 Db5/8.@0.61 Bb4/16@0.5;1)",
+          "low": "Eb4/8@0.46 Ab4/8@0.29 r/8 Bb4/8@0.31",
+          "bass": "Eb2/4@0.55;pizz r/8 Bb1/8@0.4",
+          "taps": "r/8 C5/8@0.22 r/4",
+          "drum": "C4/8@0.46 r/8 G4/16@0.26 G4/16@0.31 C4/8@0.42",
+          "bar": "Eb7sus4"
+        },
+        {
+          "mel": "Eb5/8@0.64;(1 F5/8@0.66;1) Ab5/8.@0.75;staccato Ab5/16~@0.68",
+          "reeds": "r/8 Ab4+C5/8@0.44;staccato r/8 Ab4+C5/8@0.48;staccato",
+          "low": "C4+Ab4/8@0.52 Ab4/16@0.31 Eb4/16@0.28 r/8 C5/8@0.39",
+          "bass": "C2/8.@0.61;pizz C2/16@0.37 Eb2/4@0.5",
+          "taps": "C5/8.@0.33 C5/16@0.2 C5/8@0.28 r/8",
+          "drum": "C4/8.@0.53 G4/16@0.29 r/8 G4/8@0.4",
+          "bar": "Ab/C"
+        },
+        {
+          "mel": "Ab5/16@0.68 Bb5/16@0.74;(1 C6/4.@0.85;1)",
+          "reeds": "r/8 Ab4+C5/8@0.44;staccato r/8 F4+Ab4/8@0.46;staccato",
+          "low": "Db4+Ab4/8.@0.52 F4/16@0.31 C5/8@0.4 Ab4/8@0.33",
+          "high": "r/4 r/8 Ab5/16@0.33 C6/16@0.39",
+          "bass": "Db2/4@0.59;pizz Ab2/8@0.44 Db2/8@0.46",
+          "taps": "r/8 C5/8@0.22 C5/8@0.29 r/16 C5/16@0.2",
+          "drum": "C4/8@0.5 r/16 G4/16@0.29 C4/8@0.4 G4/8@0.39",
+          "bar": "Dbmaj7"
+        },
+        {
+          "mel": "Eb6/16@0.85;(1 F6/16@0.9 Eb6/16@0.81 C6/16@0.74 Bb5/4@0.72;1)",
+          "reeds": "r/8 Ab4+Db5/8@0.46;staccato r/8 G4+Db5/8@0.48;staccato",
+          "low": "Bb3+F4/8@0.52 Ab4/16@0.33 Db5/16@0.39 Eb4/8@0.4 G4+Db5/8@0.4",
+          "high": "Eb6/16@0.4 F6/16@0.44 Eb6/16@0.37 C6/16@0.35 Bb5/8@0.37 r/8",
+          "bass": "Bb1/4@0.59;pizz Eb2/4@0.57",
+          "taps": "C5/8.@0.35 C5/16@0.2 C5/8@0.28 r/8",
+          "drum": "C4/8.@0.53 G4/16@0.29 C4/8@0.44 G4/16@0.28 G4/16@0.33",
+          "bar": "Bbm7 Eb7@2"
+        },
+        {
+          "mel": "Ab5/4.@0.59;(1 Gb5/8@0.5",
+          "reeds": "r/8 Ab4+C5/8@0.4;staccato Gb4+C5/4@0.42",
+          "low": "Ab3/8@0.46 Eb4/8@0.33 Gb4/8@0.39 C5/8@0.31",
+          "bass": "Ab2/4@0.53;pizz Gb2/4@0.48",
+          "taps": "r/8 C5/8@0.2 r/4",
+          "drum": "C4/8@0.42 r/8 r/4",
+          "bar": "Ab Ab7@2"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: on Db, long breaths, a hush",
+      "bars": [
+        {
+          "mel": "F5/4.@0.44 Eb5/8@0.38",
+          "reeds": "Db4+Ab4/2@0.26",
+          "low": "Db4/8@0.32 F4/8@0.21 Ab4/8@0.26 F4/8@0.2",
+          "bass": "F2/2@0.41;pizz",
+          "taps": "C5/2@0.23",
+          "bar": "Db/F"
+        },
+        {
+          "mel": "Db5/4@0.41 Ab4/4@0.36;1)",
+          "reeds": "Db4+F4/2@0.26",
+          "low": "Bb3/8@0.32 F4/8@0.21 Db4/8@0.23 F4/8@0.2",
+          "bass": "Bb1/2@0.4;pizz",
+          "bar": "Bbm7"
+        },
+        {
+          "mel": "Bb4/4.@0.43;(1 Db5/8@0.46",
+          "reeds": "Db4+Gb4/2@0.29",
+          "low": "Gb3/8@0.35 Db4/8@0.23 F4/8@0.29 Db4/8@0.21",
+          "bass": "Gb2/2@0.44;pizz",
+          "taps": "C5/2@0.21",
+          "bar": "Gbmaj7"
+        },
+        {
+          "mel": "Eb5/4.@0.5;1) r/8",
+          "reeds": "Db4+Ab4/4@0.3;(1 C4+Ab4/4@0.27;1)",
+          "low": "Ab3/8@0.33 Db4/8@0.23 C4/8@0.27 Eb4/8@0.23",
+          "high": "r/8 Ab5/8.@0.26 Ab5/8@0.21 Ab5/16@0.17",
+          "bass": "Ab1/2@0.41;pizz",
+          "bar": "Absus4 Ab@2"
+        },
+        {
+          "mel": "F5/4.@0.5;(1 Ab5/8@0.53",
+          "reeds": "F4+Db5/2@0.32",
+          "low": "Bb3/8@0.36 F4/8@0.24 Ab4/8@0.29 Db5/8@0.32",
+          "bass": "Bb1/4.@0.44;pizz F2/8@0.32",
+          "taps": "C5/2@0.24",
+          "bar": "Bbm7"
+        },
+        {
+          "mel": "Bb5/4.@0.64 Ab5/8@0.55;1)",
+          "reeds": "Gb4+Db5/2@0.36",
+          "low": "Gb3/8@0.4 Db4/8@0.27 F4/8@0.32 Bb4/8@0.36",
+          "bass": "Gb2/4.@0.49;pizz Db2/8@0.35",
+          "taps": "r/4 C5/4@0.18",
+          "bar": "Gbmaj7"
+        },
+        {
+          "mel": "Ab5/8.@0.55;(1 F5/16@0.46 Eb5/8@0.44 F5/8@0.47",
+          "reeds": "Ab4+Db5/2@0.33",
+          "low": "Eb4/8@0.35 Ab4/8@0.24 Db5/8@0.3 Ab4/8@0.23",
+          "bass": "Eb2/2@0.44;pizz",
+          "taps": "C5/2@0.23",
+          "bar": "Eb7sus4"
+        },
+        {
+          "mel": "G5/2~@0.49",
+          "reeds": "Bb4+Db5/2@0.29",
+          "low": "Eb4/8@0.3 G4/8@0.23 Bb4/4@0.23",
+          "bass": "Eb2/2@0.38;pizz",
+          "bar": "tempo=108 Eb7"
+        },
+        {
+          "mel": "G5/4@0.49;1) r/4",
+          "taps": "r/4 C5/4@0.23",
+          "bar": "tempo=100 Eb7"
+        },
+        {
+          "low": "Eb4/8.@0.24 G4/8@0.32 Bb4/16@0.36 C5/16@0.41 Db5/16@0.47",
+          "high": "r/4 r/16 Bb5/16@0.3 C6/16@0.38 Db6/16@0.46",
+          "bass": "r/4 Eb2/8@0.38;pizz G2/8@0.46",
+          "drum": "r/4 G4/16@0.23 G4/16@0.3 C4/16@0.38 G4/16@0.46",
+          "bar": "tempo=114 Eb7"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A'': reeds in parallel, high bells run",
+      "bars": [
+        {
+          "mel": "Eb5/4@0.76;staccato Ab5/8.@0.84;staccato Ab5/16~@0.76",
+          "reeds": "C5/4@0.56;staccato Eb5/8.@0.6;staccato Eb5/16~@0.56",
+          "low": "Ab3+Eb4/8@0.62 C5/16@0.4 Ab4/16@0.34 Eb4/16@0.32 Ab4/16@0.38 C5/8@0.46",
+          "high": "Eb6/16@0.58 C6/16@0.38 Bb5/16@0.36 C6/16@0.4 Ab5/16@0.5 Bb5/16@0.38 C6/16@0.42 Ab5/16@0.36",
+          "bass": "Ab1/8.@0.72;pizz Ab1/16@0.44 Eb2/8@0.54 Ab2/8@0.56",
+          "taps": "C5/8@0.44 r/16 C5/16@0.24 C5/8@0.34 C5/8@0.26",
+          "drum": "C4/8.@0.66 G4/16@0.36 G4/8@0.46 G4/8@0.42",
+          "bar": "Ab"
+        },
+        {
+          "mel": "Ab5/16@0.76 Bb5/16@0.84;(1 C6/4.@0.94;1)",
+          "reeds": "Eb5/16@0.56 F5/16@0.6;(1 Ab5/4.@0.64;1)",
+          "low": "F3+C4/8@0.6 Ab4/16@0.38 C5/16@0.42 Eb4/8@0.4 Ab4/8@0.42",
+          "high": "Ab5/16@0.44 Bb5/16@0.48 C6/16@0.56 Eb6/16@0.46 C6/16@0.42 C6/16@0.38 Bb5/16@0.34 C6/16@0.38",
+          "bass": "F2/4@0.68;pizz C2/8@0.48 F2/8@0.54",
+          "taps": "r/8 C5/8@0.28 C5/8@0.36 r/16 C5/16@0.24",
+          "drum": "C4/8@0.6 r/16 G4/16@0.36 C4/8@0.5 G4/8@0.46",
+          "bar": "Fm7"
+        },
+        {
+          "mel": "Bb5/8.@0.86;(1 Ab5/16@0.74 F5/4@0.76;1)",
+          "reeds": "F5/8.@0.6;(1 Eb5/16@0.52 Db5/4@0.54;1)",
+          "low": "Db4+Ab4/8.@0.6 F4/16@0.36 Bb4/8@0.44 Ab4/8@0.38",
+          "high": "Bb5/16@0.52 C6/16@0.42 Bb5/16@0.4 Ab5/16@0.4 F5/16@0.46 Ab5/16@0.36 F5/16@0.34 Eb5/16@0.32",
+          "bass": "Db2/8.@0.68;pizz Db2/16@0.42 Ab2/4@0.56",
+          "taps": "C5/8@0.4 r/16 C5/16@0.24 C5/8@0.32 C5/8@0.26",
+          "drum": "C4/8.@0.62 G4/16@0.36 G4/8@0.44 G4/8@0.42",
+          "bar": "Db6"
+        },
+        {
+          "mel": "Eb5/4.@0.66 r/8",
+          "reeds": "Bb4/4.@0.48 r/8",
+          "low": "Eb4/16@0.52 Ab4/16@0.36 Bb4/16@0.4 Db5/16@0.44 Bb4/8@0.4 Ab4/8@0.34",
+          "high": "r/8 Eb6/8.@0.6 Eb6/8@0.5 Eb6/16@0.4",
+          "bass": "Eb2/4@0.66;pizz Bb1/8@0.48 Db2/8@0.52",
+          "taps": "C5/8@0.36 r/8 r/4",
+          "drum": "C4/8@0.58 r/8 G4/16@0.32 G4/16@0.38 C4/8@0.52",
+          "bar": "Eb7sus4"
+        },
+        {
+          "mel": "Eb5/8@0.78;(1 F5/8@0.8;1) Ab5/8.@0.88;staccato Ab5/16~@0.8",
+          "reeds": "C5/8@0.56;(1 Db5/8@0.58;1) Eb5/8.@0.62;staccato Eb5/16~@0.58",
+          "low": "C4+Ab4/8@0.62 Eb4/16@0.36 Ab4/16@0.4 r/8 C5/8@0.46",
+          "high": "r/4 Ab5/16@0.46 Bb5/16@0.42 C6/16@0.46 Ab5/16@0.38",
+          "bass": "C2/8.@0.72;pizz C2/16@0.44 Eb2/4@0.58",
+          "taps": "C5/8@0.44 r/16 C5/16@0.24 C5/8@0.34 C5/8@0.26",
+          "drum": "C4/8.@0.66 G4/16@0.36 G4/8@0.46 G4/8@0.42",
+          "bar": "Ab/C"
+        },
+        {
+          "mel": "Ab5/16@0.8 Bb5/16@0.86;(1 C6/8.@0.94 Bb5/16@0.78 C6/8@0.88;1)",
+          "reeds": "Eb5/16@0.58 F5/16@0.6;(1 Ab5/8.@0.66 F5/16@0.54 Ab5/8@0.62;1)",
+          "low": "Db4/8.@0.62 Ab4/16@0.4 C5/8@0.48 F4+Ab4/8@0.46",
+          "high": "Ab5/16@0.46 Bb5/16@0.5 C6/16@0.58 Eb6/16@0.48 C6/16@0.46 Bb5/16@0.42 C6/16@0.48 Eb6/16@0.54",
+          "bass": "Db2/4@0.7;pizz F2/8@0.54 Ab2/8@0.58",
+          "taps": "r/8 C5/8@0.3 C5/8@0.38 r/16 C5/16@0.26",
+          "drum": "C4/8@0.62 r/16 G4/16@0.38 C4/8@0.54 G4/16@0.4 G4/16@0.46",
+          "bar": "Dbmaj7"
+        },
+        {
+          "mel": "F6/8.@1;(1 Eb6/16@0.86 C6/8@0.88 Bb5/8@0.82;1)",
+          "reeds": "Db6/8.@0.7;(1 Bb5/16@0.6 Ab5/8@0.62 G5/8@0.58;1)",
+          "low": "Bb3+F4/8@0.66 Ab4/16@0.42 Db5/16@0.48 Eb4+Bb4/8@0.54 G4+Db5/8@0.5",
+          "high": "F6/16@0.64 Eb6/16@0.5 F6/16@0.5 Eb6/16@0.48 C6/16@0.52 Eb6/16@0.44 Bb5/16@0.46 C6/16@0.42",
+          "bass": "Bb1/4@0.74;pizz Eb2/4@0.7",
+          "taps": "C5/8@0.5 r/16 C5/16@0.26 C5/8@0.38 C5/8@0.28",
+          "drum": "C4/8.@0.7 G4/16@0.38 C4/8@0.58 G4/8@0.46",
+          "bar": "Bbm7 Eb7@2"
+        },
+        {
+          "mel": "Ab5/4.@0.72 r/8",
+          "reeds": "F5/4.@0.5 r/8",
+          "low": "F3+C4/8@0.56 Eb4/8@0.38 Ab4/8@0.4 r/8",
+          "high": "r/8 C6/8.@0.54 Ab5/8@0.44 Eb5/16@0.36",
+          "bass": "F2/4.@0.66;pizz r/8",
+          "taps": "C5/8@0.38 r/8 r/4",
+          "drum": "C4/8@0.56 r/8 G4/8@0.36 r/8",
+          "bar": "Fm7"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: last throw, and the plop",
+      "bars": [
+        {
+          "reeds": "Bb4/8.@0.57;(1 Ab4/16@0.48 F4/4@0.5;1)",
+          "low": "Db4/8@0.38 Ab4/8@0.28 C5/8@0.31 Ab4/8@0.24",
+          "bass": "Db2/2@0.48;pizz",
+          "taps": "C5/2@0.24",
+          "bar": "Dbmaj7"
+        },
+        {
+          "reeds": "Eb4/4.@0.43 r/8",
+          "low": "Eb4/8@0.36 Ab4/8@0.26 Bb4/4@0.28",
+          "high": "r/8 Eb6/8.@0.31 Eb6/8@0.26 Eb6/16@0.21",
+          "bass": "Eb2/2@0.46;pizz",
+          "bar": "Eb7sus4"
+        },
+        {
+          "mel": "Eb6/8.@0.65;(1 C6/16@0.53 Bb5/4@0.53;1)",
+          "reeds": "G4+Db5/2@0.29;(1",
+          "low": "Eb4/8@0.34 G4/8@0.26 Db5/4@0.28",
+          "bass": "Eb2/4.@0.46;pizz Bb1/8@0.34",
+          "taps": "C5/2@0.21",
+          "bar": "tempo=108 Eb7"
+        },
+        {
+          "mel": "Ab5/2~@0.48",
+          "reeds": "Ab4+C5/2~@0.26;1)",
+          "low": "Ab3+Eb4/4@0.34 r/4",
+          "high": "Eb6/4@0.43 Eb6/8.@0.35 Eb6/16~@0.29",
+          "bass": "Ab1/2@0.45;pizz",
+          "bar": "tempo=102 Ab"
+        },
+        {
+          "mel": "Ab5/8@0.48 r/4.",
+          "reeds": "Ab4+C5/8@0.26 r/4.",
+          "high": "Eb6/16@0.29 Eb6/16@0.23 r/4.",
+          "bar": "tempo=96 Ab"
+        },
+        {
+          "low": "Ab2+Ab3/4@0.52 r/4",
+          "bass": "Ab1/4@0.55;pizz r/4",
+          "taps": "C5/4@0.29 r/4",
+          "drum": "C4/4@0.31 r/4",
+          "bar": "Ab"
+        }
+      ]
+    }
+  ]
+}

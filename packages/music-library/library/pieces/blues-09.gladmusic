@@ -1,0 +1,314 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Rain on Linen Variation",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 100, "key": "Db major", "timeSig": [4, 4]},
+  "seed": 90912,
+  "form": ["a", "b", "s", "c", "d"],
+  "tracks": [
+    {"id": "melody", "name": "Main melody (soft bells: vibraphone)", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.42, "decay": 1.5, "release": 0.6, "noise": 0.02, "tremolo": 0.22, "tremoloRate": 4.6}}, "mix": {"gainDb": 3.813, "pan": -0.06, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "bell", "name": "Bell (rain drops)", "kind": "notes", "instrument": {"preset": "bell", "params": {"index": 3, "decay": 1.5, "release": 0.9}}, "mix": {"gainDb": -0.187, "pan": 0.24, "reverbSend": 0.42, "mute": false, "solo": false}},
+    {"id": "organ", "name": "Warm organ", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 2, "d8": 8, "d4": 3, "d223": 1, "attack": 0.04, "release": 0.25}}, "mix": {"gainDb": -1.687, "pan": 0.1, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "guitar", "name": "Clean guitar", "kind": "notes", "instrument": {"preset": "cleanGuitar", "params": {"brightness": 0.45, "release": 0.25, "cutoff": 3000}}, "mix": {"gainDb": -0.187, "pan": -0.3, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass (plucked)", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.45, "vibrato": 0}}, "mix": {"gainDb": -0.187, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "brushes", "name": "Snare with brushes", "kind": "notes", "instrument": {"preset": "snare", "params": {"tone": 170, "noise": 0.5, "body": 0.12, "noiseDecay": 16, "toneDecay": 30}}, "mix": {"gainDb": 1.813, "pan": 0.14, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "ride", "name": "Ride cymbal", "kind": "notes", "instrument": {"preset": "ride", "params": {"decay": 0.7, "brightness": 0.35, "level": 0.6}}, "mix": {"gainDb": 0.813, "pan": -0.22, "reverbSend": 0.12, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2, "preDelayMs": 22, "damping": 0.55, "wet": 0.24},
+    "driveDb": 1.5,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "First chorus: the motif over a sinking bass",
+      "mix": {"guitar": {"gainDb": -1}},
+      "bars": [
+        {
+          "melody": "F5/2@0.626 Eb5/4@0.47;3:2/8 Db5/8@0.379 Bb4/4@0.444",
+          "bell": "F5/2@0.5 r/2",
+          "organ": "Db3+Ab3+Bb3+F4/1@0.5",
+          "bar": "Db6"
+        },
+        {
+          "melody": "E5/2@0.704 Eb5/4@0.522;3:2/8 Db5/8@0.418 Ab4/4@0.47",
+          "bell": "E5/2@0.54 r/2",
+          "organ": "Db3+Ab3+Bb3+E4/1@0.52",
+          "bar": "Dbm6"
+        },
+        {
+          "melody": "Db5/2.@0.47 r/4",
+          "bell": "r/2. Ab5/4@0.34",
+          "organ": "Db3+Ab3+Bb3+F4/1@0.48",
+          "bar": "Db6"
+        },
+        {
+          "melody": "r/2. Ab4/8@0.366;3:2/8 Bb4/8@0.444 Db5/8@0.535",
+          "bell": "r/4;3:2/8 F5/8@0.3 r/2.",
+          "organ": "B2+Ab3+F4/2~B2+Ab3@0.46 B2+Ab3+Eb4/2@0.46",
+          "bar": "Db7/Cb"
+        },
+        {
+          "melody": "F5/2@0.678 Eb5/4@0.522;3:2/8 Db5/8@0.418 Bb4/4@0.47",
+          "bell": "F5/2@0.5 r/2",
+          "organ": "Gb3+Bb3+Db4+F4/1@0.5",
+          "bass": "Bb2/2@0.62;pizz Gb2/4@0.46 Bb2/4@0.48",
+          "brushes": "r/4 C4/4@0.34 r/4 C4/4@0.38",
+          "bar": "Gbmaj7/Bb"
+        },
+        {
+          "melody": "E5/2@0.756 Eb5/8@0.574;3:2/8 Db5/8@0.483 B4/8@0.405 A4/4@0.47",
+          "bell": "E5/2@0.54 r/2",
+          "organ": "Gb3+A3+Db4+E4/1@0.52",
+          "bass": "A2/2@0.64 Gb2/4@0.46 A2/4@0.5;3:2/8 Gb2/8@0.36",
+          "brushes": "r/4 C4/4@0.36 r/4;3:2/8 C4/8@0.2 C4/4@0.4",
+          "bar": "Gbm7/Bbb"
+        },
+        {
+          "melody": "Ab4/2.@0.431 r/4",
+          "organ": "F3+Ab3+Db4+Eb4/2.@0.46 r/4",
+          "guitar": "r/4 Ab3/4@0.44;3:2/8 Db4/8@0.648 F4/4@0.56 Eb4/4@0.46;3:2/8 Db4/8@0.54",
+          "bass": "Ab2/2@0.58 Db3/4@0.46 Ab2/4@0.46",
+          "brushes": "r/4 C4/4@0.32 r/4 C4/4@0.36",
+          "bar": "Db/Ab"
+        },
+        {
+          "melody": "r/2 G4/4@0.418;3:2/8 Bb4/8@0.496 Db5/4@0.6",
+          "organ": "F3+Bb3+Db4+Eb4/1@0.48",
+          "guitar": "Bb3/2@0.42 r/2",
+          "bass": "G2/2@0.6 Eb2/4@0.48 F2/4@0.52",
+          "brushes": "r/4 C4/4@0.36 r/4;3:2/8 C4/8@0.22 C4/4@0.4;3:2/8 C4/8@0.24",
+          "bar": "Eb9/G"
+        },
+        {
+          "melody": "Eb5/4@0.678 F5/4@0.73;3:2/8 Gb5/8@0.782 Ab5/2@0.886",
+          "organ": "Gb3+Bb3+Db4+F4/1@0.54",
+          "guitar": "r/4 Bb3+F4/4@0.34;staccato r/4 Bb3+Db4/4@0.32;staccato",
+          "bass": "Gb2/2@0.66 Bb2/4@0.5 Gb2/4@0.54",
+          "brushes": "C4/4@0.24;3:2/8 C4/8@0.18 C4/4@0.4 C4/4@0.22;3:2/8 C4/8@0.18 C4/4@0.42",
+          "bar": "Ebm9/Gb"
+        },
+        {
+          "melody": "Gb5/2@0.756 F5/4@0.6;3:2/8 Eb5/8@0.496 C5/4@0.444",
+          "organ": "Gb3+Bb3+C4+Eb4/2.@0.52 r/4",
+          "guitar": "r/4 Gb3+C4/4@0.32;staccato r/2",
+          "bass": "Ab2/2@0.64 Eb2/4@0.48 C2/4@0.52",
+          "brushes": "C4/4@0.22;3:2/8 C4/8@0.18 C4/4@0.4 C4/4@0.2;3:2/8 C4/8@0.16 C4/4@0.36",
+          "bar": "Ab9"
+        },
+        {
+          "melody": "Db5/2.@0.47 r/4",
+          "bell": "r/2. r/4;3:2/8 Ab5/8@0.34",
+          "organ": "F3+Ab3+Bb3+Db4/2@0.46 r/2",
+          "guitar": "r/4 Db4/4@0.675;3:2/8 E4/8@0.54 F4/4@0.6 Ab4/4@0.56;3:2/8 F4/8@0.5",
+          "bass": "Db2/2.@0.62 r/4;3:2/8 Ab1/8@0.42",
+          "brushes": "r/4 C4/4@0.34 r/4;3:2/8 C4/8@0.2 C4/4@0.36",
+          "bar": "Db6"
+        },
+        {
+          "bell": "r/4 F5/4@0.3 r/2",
+          "organ": "r/2 A3+Eb4+Ab4/2@0.46",
+          "guitar": "Db4/4.@0.675 r/8 r/2",
+          "bass": "Db2/2@0.58 B1/2@0.54",
+          "brushes": "r/4 C4/4@0.3 r/2",
+          "bar": "Db6 Cb13@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Middle: E major, the guitar sings",
+      "mix": {"guitar": {"gainDb": 1}},
+      "bars": [
+        {
+          "organ": "E3+G#3+B3+F#4/1@0.42",
+          "guitar": "r/4 B3/4@0.54 E4/4@0.6;3:2/8 F#4/8@0.65 G4/16@0.45;acciaccatura G#4/4~@0.74",
+          "bass": "E2/1@0.52",
+          "bar": "key={E major} Eadd9"
+        },
+        {
+          "bell": "r/4 G#5/4@0.32 r/2",
+          "organ": "E3+G#3+C#4+E4/1@0.42",
+          "guitar": "G#4/2 r/4 F#4/4@0.58;3:2/8 E4/8@0.54",
+          "bass": "E2/2.@0.46 G#2/4@0.46",
+          "bar": "E6"
+        },
+        {
+          "organ": "E3+G#3+B3+C#4/1@0.44",
+          "guitar": "C#4/2@0.756 E4/4@0.62;3:2/8 G#4/8@0.69 B4/4~@0.8",
+          "bass": "A2/1@0.52",
+          "bar": "Amaj9"
+        },
+        {
+          "melody": "r/2. r/8;3:2/8 C#5/8@0.418 E5/8@0.535",
+          "bell": "r/4 B5/4@0.3 r/2",
+          "organ": "F#3+A3+C#4+E4/1@0.44",
+          "guitar": "B4/4 A4/4@0.64 G#4/4@0.58;3:2/8 E4/8@0.52 C#4/4@0.648",
+          "bass": "A2/2.@0.48 G#2/4@0.46",
+          "bar": "A6"
+        }
+      ]
+    },
+    {
+      "id": "s",
+      "name": "Middle: the long notes sink towards home",
+      "mix": {"guitar": {"gainDb": -5.5}},
+      "bars": [
+        {
+          "melody": "A5/2@0.808 Ab5/4@0.626;3:2/8 Gb5/8@0.522 E5/4@0.496",
+          "organ": "A3+Db4+E4/1@0.48",
+          "guitar": "Gb3/8@0.42;3:2/8 A3/8@0.32 Db4/8@0.472 E4/4@0.4 Gb3/8@0.38;3:2/8 A3/8@0.3 Db4/8@0.446 E4/4@0.36",
+          "bass": "Gb2/2@0.56 Db3/4@0.44 Gb2/4@0.46",
+          "bar": "F#m9"
+        },
+        {
+          "melody": "Ab5/2@0.73 Gb5/8@0.561;3:2/8 E5/8@0.496 Db5/8~@0.431 Db5/4",
+          "organ": "A3+Db4+Eb4/1@0.48",
+          "guitar": "B2/8@0.42;3:2/8 A3/8@0.32 Db4/8@0.472 Eb4/4@0.4 Gb3/8@0.38;3:2/8 A3/8@0.3 Db4/8@0.446 Eb4/4@0.36",
+          "bass": "B1/2@0.58 Gb2/4@0.44 B2/4@0.48",
+          "bar": "B13"
+        },
+        {
+          "melody": "Gb5/2@0.678 F5/4@0.548;3:2/8 Eb5/8@0.47 Bb4/4@0.418",
+          "organ": "Gb3+Bb3+Db4+Eb4/1@0.48",
+          "guitar": "Eb3/8@0.42;3:2/8 Bb3/8@0.33 Db4/8@0.486 Eb4/4@0.4 Gb3/8@0.4;3:2/8 Bb3/8@0.34 Db4/8@0.513 Eb4/4@0.42",
+          "bass": "Eb2/2@0.6 Bb2/4@0.48 Eb2/4@0.5",
+          "brushes": "r/4 C4/4@0.32 r/4;3:2/8 C4/8@0.2 C4/4@0.38",
+          "bar": "key={Db major} Ebm9"
+        },
+        {
+          "melody": "r/2. Ab4/8@0.496;3:2/8 C5/8@0.6 Eb5/8@0.704",
+          "bell": "r/4 F5/4@0.32 r/2",
+          "organ": "Gb3+Bb3+Db4+Eb4/2@0.52 Gb3+Bb3+C4+Eb4/4@0.58 r/4",
+          "guitar": "Gb3+Db4/2@0.44 Gb3+C4/4@0.48 r/4",
+          "bass": "Ab2/2@0.64 Ab1/4@0.56 r/4",
+          "brushes": "C4/4@0.24;3:2/8 C4/8@0.2 C4/4@0.4 C4/8@0.28;3:2/8 C4/8@0.36 C4/8@0.46 r/4",
+          "bar": "Ab9sus4 Ab9@3"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "Second chorus: home, walking bass and ride",
+      "mix": {"melody": {"gainDb": 1}, "organ": {"gainDb": 1}, "guitar": {"gainDb": -4}},
+      "bars": [
+        {
+          "melody": "E5/16@0.47;acciaccatura F5/2@0.808 Eb5/8@0.626;3:2/8 Db5/8@0.535 Bb4/8~@0.509 Bb4/4",
+          "bell": "F5/2@0.56 r/2",
+          "organ": "F3+Ab3+Bb3+Db4/2.@0.52 r/4;3:2/8 E3+Ab3+Bb3+Db4/8~@0.5",
+          "guitar": "r/4 F3+Db4/4@0.36;staccato r/4 F3+Db4/4@0.34;staccato",
+          "bass": "Db2/4@0.68 F2/4@0.54 Ab2/4@0.6 G2/4@0.54",
+          "brushes": "C4/4@0.26;3:2/8 C4/8@0.2 C4/4@0.44 C4/4@0.24;3:2/8 C4/8@0.2 C4/4@0.46",
+          "ride": "C4/4@0.5 C4/4@0.42;3:2/8 C4/8@0.3 C4/4@0.46 C4/4@0.42;3:2/8 C4/8@0.3",
+          "bar": "Db6"
+        },
+        {
+          "melody": "r/4 E5/4@0.86 Eb5/4@0.652;3:2/8 Db5/8@0.548 Ab4/4@0.522",
+          "bell": "r/4 E5/4@0.56 r/2",
+          "organ": "E3+Ab3+Bb3+Db4/2 r/2",
+          "guitar": "r/4 E3+Db4/4@0.36;staccato r/2",
+          "bass": "Gb2/4@0.66 Ab2/4@0.54 Bb2/4@0.6 C3/4@0.52",
+          "brushes": "C4/4@0.26;3:2/8 C4/8@0.2 C4/4@0.42 r/4;3:2/8 C4/8@0.22 C4/4@0.46",
+          "ride": "C4/4@0.5 C4/4@0.4;3:2/8 C4/8@0.28 C4/4@0.46 C4/4@0.42;3:2/8 C4/8@0.3",
+          "bar": "Gb9"
+        },
+        {
+          "melody": "Db5/2.@0.6 Db5/4@0.548;3:2/8 Eb5/8@0.639",
+          "organ": "r/4 F3+Ab3+Bb3+Db4/4@0.48 r/4 F3+Ab3+Bb3+Db4/4@0.5",
+          "guitar": "r/4 F4/4@0.52;3:2/8 E4/8@0.47 Db4/4@0.675;3:2/8 Bb3/8@0.42 r/4",
+          "bass": "Db3/4@0.66 Ab2/4@0.54 F2/4@0.58 Ab2/4@0.54",
+          "brushes": "C4/4@0.26;3:2/8 C4/8@0.2 C4/4@0.44 C4/4@0.24;3:2/8 C4/8@0.2 C4/4@0.48",
+          "ride": "C4/4@0.52 C4/4@0.42;3:2/8 C4/8@0.3 C4/4@0.48 C4/4@0.44;3:2/8 C4/8@0.32",
+          "bar": "Db6"
+        },
+        {
+          "melody": "F5/2@0.782 F5/4@0.73;3:2/8 Gb5/8@0.808 Ab5/4@0.912",
+          "organ": "Gb3+Ab3+B3+Eb4/2@0.54 F3+Bb3+B3+Eb4/2@0.6",
+          "guitar": "Ab3/4@0.4 r/2.",
+          "bass": "Ab2/4@0.68 Eb2/4@0.56 Db2/4@0.64 F2/4@0.6",
+          "brushes": "C4/4@0.28;3:2/8 C4/8@0.22 C4/4@0.48 C4/4@0.28;3:2/8 C4/8@0.24 C4/8@0.4;3:2/8 C4/8@0.44 C4/8@0.5",
+          "ride": "C4/4@0.54 C4/4@0.46;3:2/8 C4/8@0.34 C4/4@0.52 C4/4@0.5;3:2/8 C4/8@0.38",
+          "bar": "Abm7 Db13@3"
+        },
+        {
+          "melody": "Bb5/2@0.98 Ab5/4@0.86;3:2/8 Gb5/8@0.756 Eb5/4@0.73",
+          "bell": "Bb5/2@0.62 r/2",
+          "organ": "Gb3+Bb3+Db4+F4/1@0.66",
+          "guitar": "Gb3/8@0.5;3:2/8 Db4/8@0.567 F4/8@0.46 Bb4/4@0.52 Gb3/8@0.46;3:2/8 Db4/8@0.54 F4/8@0.44 Bb4/4@0.48",
+          "bass": "Gb2/4@0.72 Bb2/4@0.58 Db3/4@0.64 Bb2/4@0.58",
+          "brushes": "C4/4@0.28;3:2/8 C4/8@0.24 C4/4@0.5 C4/4@0.28;3:2/8 C4/8@0.24 C4/4@0.52",
+          "ride": "C4/4@0.6 C4/4@0.48;3:2/8 C4/8@0.36 C4/4@0.54 C4/4@0.48;3:2/8 C4/8@0.36",
+          "bar": "Gbmaj7"
+        },
+        {
+          "melody": "A5/2@0.98 Ab5/8@0.808;3:2/8 Gb5/8@0.704 Eb5/8~@0.626 Eb5/4",
+          "bell": "A5/2@0.6 r/2",
+          "organ": "Gb3+A3+Db4+Eb4/1@0.64",
+          "guitar": "Gb3/8@0.48;3:2/8 Db4/8@0.54 Eb4/8@0.44 A4/4@0.5 Gb3/8@0.44;3:2/8 Db4/8@0.513 Eb4/8@0.4 A4/4@0.44",
+          "bass": "Gb2/4@0.7 A2/4@0.56 Db3/4@0.62 A2/4@0.56",
+          "brushes": "C4/4@0.28;3:2/8 C4/8@0.22 C4/4@0.48 r/4;3:2/8 C4/8@0.22 C4/4@0.46",
+          "ride": "C4/4@0.56 C4/4@0.44;3:2/8 C4/8@0.32 C4/4@0.5 C4/4@0.42;3:2/8 C4/8@0.3",
+          "bar": "Gbm6"
+        },
+        {
+          "melody": "Ab5/2.@0.834 F5/4@0.626;3:2/8 Eb5/8@0.522",
+          "organ": "F3+Ab3+Db4+Eb4/1@0.54",
+          "guitar": "Ab3/8@0.44;3:2/8 Db4/8@0.513 F4/8@0.42 Ab4/4@0.46 r/2",
+          "bass": "Ab2/2@0.62 Db3/4@0.5 Ab2/4@0.5",
+          "brushes": "r/4 C4/4@0.4 r/4 C4/4@0.36",
+          "ride": "C4/4@0.48 r/4 C4/4@0.4 r/4",
+          "bar": "Db/Ab"
+        },
+        {
+          "melody": "D5/2@0.522 r/2",
+          "organ": "F3+Ab3+B3+D4/1@0.48",
+          "guitar": "r/2 D4/4@0.44;3:2/8 F4/8@0.48 Ab4/4@0.52",
+          "bass": "Bb2/2@0.56 D2/2@0.5",
+          "brushes": "r/4 C4/4@0.3 r/2",
+          "bar": "Bb7b9"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "name": "Tag: rain on linen once more",
+      "mix": {"melody": {"gainDb": -0.5}, "organ": {"gainDb": -2}, "guitar": {"gainDb": -3}},
+      "bars": [
+        {
+          "melody": "Eb5/4@0.47 F5/4@0.522;3:2/8 Gb5/8@0.561 Ab5/2@0.652",
+          "bell": "r/2 Ab5/2@0.36",
+          "organ": "Gb3+Bb3+Db4+F4/1@0.44",
+          "bass": "Eb2/1@0.5",
+          "bar": "Ebm9"
+        },
+        {
+          "melody": "Gb5/2@0.548 F5/4@0.431;3:2/8 Eb5/8@0.36 C5/4@0.36",
+          "organ": "Gb3+Bb3+Db4+Eb4/2~Gb3+Bb3+Eb4@0.42 Gb3+Bb3+C4+Eb4/2@0.42",
+          "bass": "Ab2/2.@0.46 r/4",
+          "bar": "ramp=88:2 Ab9sus4 Ab9@3"
+        },
+        {
+          "melody": "F5/2@0.496 Eb5/4@0.366;3:2/8 Db5/8@0.36 Bb4/4@0.36",
+          "bell": "F5/2@0.44 r/2",
+          "organ": "Db3+Ab3+Bb3+F4/2~Db3+Ab3+Bb3@0.42 Db3+Ab3+Bb3+E4/2@0.42",
+          "bar": "Db6 Dbm6@3"
+        },
+        {
+          "melody": "Db5/1@0.392",
+          "bell": "r/2 Ab5/2@0.28",
+          "organ": "Db3+Ab3+Bb3+F4/1@0.42",
+          "guitar": "Db3+Ab3+F4/1@0.34;arp=up",
+          "bass": "Db2/1@0.5",
+          "bar": "Db6"
+        }
+      ]
+    }
+  ]
+}

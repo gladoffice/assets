@@ -1,0 +1,309 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Paperwing Pond",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 62, "key": "A major", "timeSig": [3, 4]},
+  "seed": 61206,
+  "form": ["dawn", "wings", "chase", "cloud", "mirror", "still"],
+  "tracks": [
+    {"id": "harp", "name": "Main melody: paper harp, right hand", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.42, "decay": 1.7, "release": 0.8}}, "mix": {"gainDb": 6.772, "pan": 0.08, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "left", "name": "Paper harp, left hand", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.42, "decay": 1.7, "release": 0.8}}, "mix": {"gainDb": 6.772, "pan": -0.12, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bells", "name": "Tiny bells", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.18, "decay": 1.1, "release": 0.9, "noise": 0.01}}, "mix": {"gainDb": -1.228, "pan": 0.4, "reverbSend": 0.5, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "clar", "name": "Clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.4, "release": 0.3}}, "mix": {"gainDb": 2.772, "pan": -0.22, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "pluck", "name": "Cello, plucked", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.4, "release": 0.6}}, "mix": {"gainDb": -0.228, "pan": 0.02, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "pad", "name": "Warm pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 6, "harmonics": 4, "rolloff": 1.8, "attack": 0.9, "release": 1.6}}, "mix": {"gainDb": -19.728, "pan": -0.05, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.2, "preDelayMs": 24, "damping": 0.45, "wet": 0.36},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "dawn",
+      "name": "Still water: the bells ask",
+      "bars": [
+        {
+          "left": "A2/4@0.203;pedal=down E3/4@0.166 B3/4@0.172",
+          "bells": "r/2 C#6/16@0.413 A5/16@0.328 C#6/8@0.463",
+          "pad": "A2+E3+C#4/2.~@0.36;chordVel=0.342,0.306",
+          "bar": "A"
+        },
+        {
+          "left": "C#4/4@0.127;pedal=change A3/4@0.119 r/4",
+          "bells": "E6/4@0.583 B5/2@0.463",
+          "pad": "A2+E3+B3+C#4/2.@0.42;chordVel=0.399,0.399,0.357",
+          "bar": "Aadd9"
+        }
+      ]
+    },
+    {
+      "id": "wings",
+      "name": "A: the harp beats its wings and glides",
+      "bars": [
+        {
+          "harp": "F#5/16@0.237;pedal=down D5/16@0.198 F#5/8@0.281 A5/4@0.315 E5/4@0.194",
+          "left": "D3/4@0.226;pedal=change A3/4@0.119 F#3/8@0.133 r/8",
+          "bar": "Dadd9"
+        },
+        {
+          "harp": "G#5/16@0.245;pedal=change E5/16@0.146 G#5/8@0.291 B5/4@0.4 F#5/4@0.281",
+          "left": "D3/4@0.226;pedal=change B3/4@0.152 E4/8@0.124 r/8",
+          "bar": "E/D"
+        },
+        {
+          "harp": "G#5/16@0.259;pedal=change E5/16@0.154 G#5/8@0.308 C#6/4@0.332 B5/8@0.323 G#5/8@0.291",
+          "left": "C#3/4@0.2;pedal=change G#3/8@0.117 B3/8@0.137 E4/4@0.139",
+          "pad": "C#3+G#3+B3+E4/2.~C#3+E4@0.32;chordVel=0.304,0.304,0.272",
+          "bar": "C#m7"
+        },
+        {
+          "harp": "A5/4.@0.297;pedal=change E5/8@0.184 C#5/8@0.15 r/8",
+          "left": "F#2/4@0.266;pedal=change C#3/8@0.16 A3/8@0.133 r/4",
+          "bells": "r/2 r/8 E6/16@0.44 C#6/16@0.35",
+          "pad": "F#2+C#3+A3+E4/2.~A3@0.38;chordVel=0.361,0.361,0.323",
+          "bar": "F#m7"
+        },
+        {
+          "harp": "D5/16@0.235;pedal=change F#5/16@0.266 D5/8@0.247 B4/4@0.275 E5/4@0.245",
+          "left": "B2/4@0.242;pedal=change F#3/4@0.119 A3/4@0.119",
+          "pad": "B2+F#3+A3+D4/2.~D4@0.34;chordVel=0.323,0.323,0.289",
+          "bar": "Bm7"
+        },
+        {
+          "harp": "E5/16@0.174;pedal=change G#5/16@0.291 E5/8@0.194 B4/4@0.291 D5/4@0.331",
+          "left": "G#2/4@0.215;pedal=change E3/4@0.166 B3/8@0.137 r/8",
+          "pad": "G#2+E3+B3+D4/2.~E3@0.34;chordVel=0.323,0.323,0.289",
+          "bar": "E7/G#"
+        },
+        {
+          "harp": "C#5/8@0.2;pedal=change E5/8@0.218 G#5/8@0.327 B5/8@0.4 A5/8@0.281;pedal=change E5/8@0.194",
+          "left": "A2/8@0.203;pedal=change E3/8@0.166 B3/8@0.152 C#4/8@0.127 E4/4@0.139",
+          "pad": "A2+E3+G#3+C#4/2.~E3@0.42;chordVel=0.399,0.399,0.357",
+          "bar": "Amaj9"
+        },
+        {
+          "harp": "F#5/2@0.297;pedal=change r/4",
+          "left": "E3+A3+D4/2@0.166;pedal=change;arp=up;chordVel=0.082,0.093 r/4",
+          "bells": "r/4 D6/16@0.392 B5/16@0.311 D6/8@0.44 E6/4@0.466",
+          "pad": "E3+A3+B3+D4/2.~A3@0.36;chordVel=0.342,0.342,0.306",
+          "bar": "E7sus4"
+        }
+      ]
+    },
+    {
+      "id": "chase",
+      "name": "A': the bells chase the harp, the bass hops",
+      "bars": [
+        {
+          "harp": "F#5/16@0.266;pedal=change D5/16@0.222 F#5/8@0.314 A5/4@0.375 E5/4@0.218",
+          "left": "D3/8@0.253;pedal=change A3/8@0.119 E4/8@0.154 A3/8@0.119 F#3/4@0.133",
+          "bells": "r/4 r/8 F#6/16@0.446 D6/16@0.354 F#6/8@0.5 A6/8@0.53",
+          "pluck": "D2/4@0.42;pizz r/8 A2/8@0.236 D3/4@0.297",
+          "pad": "D3+A3+E4+F#4/2.~D3+E4@0.38;chordVel=0.361,0.361,0.323",
+          "bar": "Dadd9"
+        },
+        {
+          "harp": "G#5/16@0.275;pedal=change E5/16@0.164 G#5/8@0.327 B5/4@0.4 F#5/8@0.332 E5/8@0.205",
+          "left": "D3/8@0.253;pedal=change B3/8@0.137 E4/8@0.154 B3/8@0.137 G#3/4@0.131",
+          "bells": "r/4 r/8 G#6/16@0.446 E6/16@0.354 G#6/8@0.5 B6/8@0.53",
+          "pluck": "D2/4@0.42 r/2",
+          "pad": "D3+B3+E4+G#4/2.~B3+E4+G#4@0.42;chordVel=0.399,0.399,0.357",
+          "bar": "E/D"
+        },
+        {
+          "harp": "G#5/16@0.291;pedal=change E5/16@0.174 G#5/8@0.346 C#6/4@0.5 B5/16@0.342 C#6/16@0.314 B5/8@0.342",
+          "left": "C#3/8@0.225;pedal=change G#3/8@0.131 E4/8@0.154 B3/8@0.137 G#3/8@0.131 B3/8@0.152",
+          "pluck": "C#2/4@0.42 r/8 G#2/8@0.236 C#3/4@0.297",
+          "pad": "C#3+B3+E4+G#4/2.~C#3+E4@0.44;chordVel=0.418,0.418,0.374",
+          "bar": "C#m7"
+        },
+        {
+          "harp": "A5/16@0.281;pedal=change F#5/16@0.266 A5/8@0.315 C#6/4@0.5 G#5/4@0.6;pedal=change",
+          "left": "F#2/8@0.297;pedal=change C#3/8@0.18 E3/8@0.208 A3/8@0.147 C#4/8@0.141 E4/8@0.194",
+          "bells": "r/4 r/8 E6/16@0.5 C#6/16@0.397 E6/8@0.561 r/8",
+          "pluck": "F#2/4@0.471 r/4 C#3/4@0.374",
+          "pad": "F#2+C#3+A3+E4/2.~A3+E4@0.5;chordVel=0.475,0.475,0.425",
+          "bar": "F#m9"
+        },
+        {
+          "harp": "B5/8@0.4;pedal=change A5/8@0.375 F#5/8@0.378 E5/8@0.245 D5/4@0.35",
+          "left": "D3+A3+F#4/4.@0.253;pedal=change;arp=up;chordVel=0.119,0.146 E4/8@0.139 A3/4@0.133",
+          "pluck": "D3/4@0.471 r/8 A2/8@0.265 F#2/4@0.334",
+          "pad": "D3+A3+E4+F#4/2.~A3+F#4@0.5;chordVel=0.475,0.475,0.425",
+          "bar": "Dadd9"
+        },
+        {
+          "harp": "D5/16@0.278;pedal=change F#5/16@0.332 D5/8@0.312 B4/4@0.327 D5/4@0.373",
+          "left": "B2/4@0.272;pedal=change F#3/8@0.133 A3/8@0.133 D4/4@0.147",
+          "pluck": "B2/4@0.42 r/2",
+          "pad": "B2+A3+D4+F#4/2.~A3@0.42;chordVel=0.399,0.399,0.357",
+          "bar": "Bm7"
+        },
+        {
+          "harp": "C#5/16@0.2;pedal=change A4/16@0.2 C#5/8@0.239 E5/4@0.308 B4/4@0.327;pedal=change",
+          "left": "E3/8@0.208;pedal=change A3/8@0.119 C#4/4@0.113 E3+G#3/4@0.186;pedal=change;chordVel=0.103",
+          "pluck": "E2/4@0.42 E3/4@0.265 E2/4@0.334",
+          "pad": "E3+A3+C#4+E4/2~E3@0.42;chordVel=0.399,0.399,0.357 E3+G#3+B3+D4/4~E3@0.42;chordVel=0.399,0.399,0.357",
+          "bar": "A/E E7@3"
+        },
+        {
+          "harp": "A4/2@0.297;pedal=change r/4",
+          "left": "A2/8@0.229;pedal=change E3/8@0.166 A3/8@0.133 B3/8@0.172 C#4/4@0.127",
+          "bells": "r/4 C#6/16@0.446 A5/16@0.354 C#6/8@0.5 E6/4@0.561",
+          "pluck": "A2/4@0.42 r/8 E2/8@0.236 r/4",
+          "pad": "A2+E3+C#4+E4/2.~E4@0.36;chordVel=0.342,0.342,0.306",
+          "bar": "Aadd9"
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "B: a cloud over the pond, the clarinet sings the same tune slowly",
+      "bars": [
+        {
+          "harp": "r/8;pedal=change C4/16@0.113 E4/16@0.124 G4/8@0.123 E4/16@0.11 C4/16@0.099 E4/8@0.124 C4/8@0.099",
+          "left": "F2/4@0.346;pedal=change C3/2@0.205",
+          "clar": "C5/8@0.535;(1 A4/8@0.477 C5/4@0.6 E5/4~@0.8",
+          "pad": "F2+C3+A3+E4/2.~E4@0.36;chordVel=0.342,0.342,0.306",
+          "bar": "Fmaj9"
+        },
+        {
+          "harp": "r/4;pedal=change D4/16@0.119 E4/16@0.124 G4/8@0.123 E4/16@0.11 D4/16@0.119 B3/8@0.123",
+          "left": "G2/4@0.308;pedal=change D3/2@0.213",
+          "bells": "r/2 r/8 G6/16@0.357 E6/16@0.318",
+          "clar": "E5/4@0.8 B4/4.@0.535;1) r/8",
+          "pad": "G2+D3+B3+E4/2.~B3@0.34;chordVel=0.323,0.323,0.289",
+          "bar": "G6"
+        },
+        {
+          "harp": "r/8;pedal=change B3/16@0.123 D4/16@0.133 G4/8@0.123 D4/16@0.119 E4/16@0.124 G4/8@0.123 B4/8@0.14",
+          "left": "E2/4@0.35;pedal=change B2/2@0.23",
+          "bells": "D6/4@0.4 r/2",
+          "clar": "D5/8@0.6;(1 B4/8@0.535 D5/4@0.673 G5/4~@0.898",
+          "pad": "E3+G3+B3+D4/2.~E3+G3@0.34;chordVel=0.323,0.323,0.289",
+          "bar": "Em7"
+        },
+        {
+          "harp": "r/4;pedal=change E4/16@0.124 G4/16@0.123 B4/8@0.156 G4/16@0.109 E4/16@0.11 C4/8@0.113",
+          "left": "A2/4@0.242;pedal=change E3/2@0.196",
+          "bells": "r/2 r/8 C7/8@0.357",
+          "clar": "G5/4@0.898 E5/4.@0.6;1) r/8",
+          "pad": "A2+E3+G3+C4/2.~C4@0.35;chordVel=0.332,0.332,0.297",
+          "bar": "Am9"
+        },
+        {
+          "harp": "r/8;pedal=change F4/16@0.133 A4/16@0.121 C5/8@0.178 A4/16@0.121 F4/16@0.133 A4/8@0.121 D4/8@0.119",
+          "left": "D2/4@0.388;pedal=change A2/4@0.216 D3/4@0.239",
+          "bells": "A6/4@0.4 r/2",
+          "clar": "F5/4.@0.848;(1 E5/8@0.713 C5/4@0.6",
+          "pad": "D3+F3+A3+C4/2.~A3@0.4;chordVel=0.38,0.38,0.34",
+          "bar": "Dm7"
+        },
+        {
+          "harp": "B3/16@0.137;pedal=change E4/16@0.139 A4/16@0.136 B4/16@0.176 D5/8@0.188 r/8 G#4/16@0.144;pedal=change B4/16@0.176 D5/16@0.188 E5/16@0.146",
+          "left": "E2/4@0.395;pedal=change B2/4@0.256 r/4",
+          "clar": "B4/4.@0.673 A4/8@0.6 G#4/8@0.535;1) r/8",
+          "pad": "E3+A3+B3+D4/2~E3+B3+D4@0.4;chordVel=0.38,0.38,0.34 E3+G#3+B3+D4/4@0.4;chordVel=0.38,0.38,0.34",
+          "bar": "tempo=59 E7sus4 E7@3"
+        }
+      ]
+    },
+    {
+      "id": "mirror",
+      "name": "A'': the harp in octaves, the bells its reflection upside down",
+      "bars": [
+        {
+          "harp": "F#4+F#5/16@0.272;pedal=change;chordVel=0.332 D4+D5/16@0.196;chordVel=0.278 F#4+F#5/8@0.304;chordVel=0.378 A4+A5/4@0.315;chordVel=0.55 E4+E5/4@0.259;chordVel=0.275",
+          "left": "D2/8@0.388;pedal=change A2/8@0.216 F#3/8@0.196 A3/8@0.156 F#3/4@0.176",
+          "bells": "F#6/16@0.56 A6/16@0.628 F#6/8@0.56 D6/4@0.499 A6/4@0.628",
+          "clar": "D4/2.@0.48;(1",
+          "pluck": "D2/4@0.48;pizz A2/4@0.303 r/8 D3/8@0.303",
+          "pad": "D3+A3+E4+F#4/2.~D3+E4@0.5;chordVel=0.475,0.475,0.425",
+          "bar": "tempo=62 Dadd9"
+        },
+        {
+          "harp": "G#4+G#5/16@0.229;pedal=change;chordVel=0.346 E4+E5/16@0.194;chordVel=0.205 G#4+G#5/8@0.256;chordVel=0.4 B4+B5/4@0.387;chordVel=0.4 F#4+F#5/4@0.323;chordVel=0.408",
+          "left": "D2/8@0.388;pedal=change B2/8@0.256 G#3/8@0.194 B3/8@0.182 G#3/4@0.174",
+          "bells": "G#6/16@0.56 B6/16@0.628 G#6/8@0.56 E6/4@0.499 B6/4@0.628",
+          "clar": "E4/2@0.508 D4/4@0.48",
+          "pluck": "D3/4@0.48 r/8 B2/8@0.303 G#2/4@0.381",
+          "pad": "D3+B3+E4+G#4/2.~B3+E4+G#4@0.54;chordVel=0.513,0.513,0.459",
+          "bar": "E/D"
+        },
+        {
+          "harp": "G#4+G#5/16@0.242;pedal=change;chordVel=0.372 E4+E5/16@0.205;chordVel=0.218 G#4+G#5/8@0.288;chordVel=0.642 C#5+C#6/4@0.3;chordVel=0.5 B4+B5/4@0.346;chordVel=0.4",
+          "left": "C#3/8@0.266;pedal=change G#3/8@0.174 B3/8@0.203 E4/8@0.205 B3/8@0.182 G#3/8@0.174",
+          "bells": "E6/16@0.56 G#6/16@0.628 E6/8@0.56 C#6/4@0.499 r/4",
+          "clar": "E4/4@0.48 G#4/4.@0.539;1) r/8",
+          "pluck": "C#2/4@0.48 G#2/4@0.303 C#3/4@0.381",
+          "pad": "C#3+B3+E4+G#4/2.~C#3+E4@0.56;chordVel=0.532,0.532,0.476",
+          "bar": "C#m7"
+        },
+        {
+          "harp": "A4+A5/16@0.25;pedal=change;chordVel=0.375 F#4+F#5/16@0.272;chordVel=0.332 A4+A5/8@0.297;chordVel=0.55 C#5+C#6/4@0.3;chordVel=0.5 E5+E6/4@0.327;chordVel=0.35",
+          "left": "F#2/8@0.356;pedal=change C#3/8@0.213 E3/8@0.245 A3/8@0.176 C#4/8@0.168 E4/8@0.205",
+          "bells": "r/2 r/8 A6/8@0.628",
+          "clar": "A4/2@0.539;(1 C#5/4@0.604",
+          "pluck": "F#2/4@0.539 r/8 C#3/8@0.34 F#3/4@0.428",
+          "pad": "F#2+C#3+A3+E4/2.~A3@0.6;chordVel=0.57,0.57,0.51",
+          "bar": "F#m7"
+        },
+        {
+          "harp": "D5+D6/8@0.418;pedal=change;chordVel=0.4 C#6/8@0.5;pedal=change B5/8@0.4 A5/8@0.55;pedal=change F#5/8@0.486 D5/8@0.395",
+          "left": "B2/8@0.323;pedal=change F#3/8@0.176 A3/4@0.156 D4/4@0.176",
+          "bells": "F#6/4@0.56 r/2",
+          "clar": "D5/4.@0.604 B4/8@0.48 A4/8@0.428;1) r/8",
+          "pluck": "B2/4@0.48 F#2/4@0.303 r/4",
+          "pad": "B2+A3+D4+F#4/2.~A3@0.5;chordVel=0.475,0.475,0.425",
+          "bar": "Bm7"
+        },
+        {
+          "harp": "C#5/16@0.239;pedal=change A4/16@0.237 C#5/8@0.284 E5/4@0.368 B4/4@0.367;pedal=change",
+          "left": "E3/8@0.245;pedal=change A3/8@0.14 C#4/4@0.134 E3+G#3/4@0.196;pedal=change;chordVel=0.11",
+          "clar": "E4/2@0.48;(1 D4/4@0.428",
+          "pluck": "E2/4@0.48 E3/4@0.303 E2/8@0.34 r/8",
+          "pad": "E3+A3+C#4+E4/2~E3@0.42;chordVel=0.399,0.399,0.357 E3+G#3+B3+D4/4~E3@0.42;chordVel=0.399,0.399,0.357",
+          "bar": "tempo=58 A/E E7@3"
+        }
+      ]
+    },
+    {
+      "id": "still",
+      "name": "Coda: the cloud passes once more, then home",
+      "bars": [
+        {
+          "harp": "A4/2@0.25;pedal=change r/4",
+          "left": "A2/8@0.203;pedal=change E3/8@0.166 B3/8@0.152 C#4/8@0.113 r/4",
+          "bells": "r/4 C#6/16@0.392 A5/16@0.311 C#6/8@0.44 E6/4@0.494",
+          "clar": "C#4/2@0.285;1) r/4",
+          "pluck": "A2/4@0.36;pizz r/2",
+          "pad": "A2+E3+A3+C#4/2.~A2@0.38;chordVel=0.361,0.361,0.323",
+          "bar": "tempo=60 Aadd9"
+        },
+        {
+          "harp": "r/4;pedal=change F5/16@0.162 D5/16@0.158 F5/8@0.192 A5/4@0.224",
+          "left": "A2/4@0.203;pedal=change F3+B3/2@0.174;arp=up;chordVel=0.095",
+          "bells": "B5/4@0.392 r/2",
+          "clar": "D4/4@0.285;(1 F4/2@0.359",
+          "pad": "A2+F3+B3+D4/2.~A2+B3@0.4;chordVel=0.38,0.38,0.34",
+          "bar": "tempo=54 Dm6/A"
+        },
+        {
+          "harp": "E5/4@0.205;pedal=change C#5/8@0.18 A4/4.@0.25",
+          "left": "A2+E3+B3/2.@0.182;pedal=change;arp=up;chordVel=0.133,0.109",
+          "bells": "r/2 E6/8@0.392 A6/8@0.44",
+          "clar": "E4/2.@0.285;1)",
+          "pad": "A2+E3+B3+C#4/2.@0.34;chordVel=0.323,0.323,0.289",
+          "bar": "tempo=47 Aadd9"
+        }
+      ]
+    }
+  ]
+}

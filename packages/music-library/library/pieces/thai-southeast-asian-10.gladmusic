@@ -1,0 +1,297 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Rain on Linen Echoes",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 87, "key": "Db major", "timeSig": [4, 4]},
+  "seed": 41,
+  "form": ["intro", "verse1", "chorus1", "verse2", "chorus2", "coda"],
+  "tracks": [
+    {"id": "organ", "name": "Main melody (soft organ)", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 0, "d8": 8, "d4": 3, "d223": 1, "d2": 1, "attack": 0.035, "release": 0.16}}, "mix": {"gainDb": 11.906, "pan": 0, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "bells", "name": "Rounded bells", "kind": "notes", "instrument": {"preset": "bell", "params": {"ratio": 3.5, "index": 1, "indexDecay": 5, "decay": 1.5, "release": 0.9}}, "mix": {"gainDb": 6.706, "pan": 0.18, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "ranat", "name": "Marimba (ranat)", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.42}}, "mix": {"gainDb": 1.506, "pan": -0.28, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "lute", "name": "Nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.36, "decay": 1.5, "release": 0.35}}, "mix": {"gainDb": -3.094, "pan": 0.3, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Fingered bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.22, "cutoff": 1300}}, "mix": {"gainDb": 2.406, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "ching", "name": "Triangle (ching)", "kind": "auto", "role": "drums", "pattern": "drums steps=0.4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "triangle", "params": {"size": 6, "decay": 0.5, "brightness": 0.4}}, "mix": {"gainDb": -5.094, "pan": 0.36, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "drum", "name": "Hand drum (congas)", "kind": "auto", "role": "drums", "pattern": "drums steps=0.4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "congas", "params": {"pitch": 130, "decay": 0.8, "brightness": 0.35, "noise": 0.12}}, "mix": {"gainDb": 1.906, "pan": -0.12, "reverbSend": 0.2, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.3, "preDelayMs": 24, "damping": 0.55, "wet": 0.24},
+    "driveDb": 0,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "mix": {"organ": {"gainDb": 4}},
+      "bars": [
+        {
+          "bells": "F5/4.@0.6 Eb5/8@0.46 Ab4/2@0.54",
+          "lute": "Gb2+Db3+F3+Bb3/2@0.55;arp=up r/4 Db4/4@0.46",
+          "ching": "silent",
+          "drum": "silent",
+          "bar": "Gbmaj7"
+        },
+        {
+          "organ": "r/2. Bb4/8@0.42;(1 Db5/8@0.5",
+          "bells": "r/4 Eb6/8@0.38 Ab5/4.@0.34 r/4",
+          "lute": "Ab2+Eb3+Ab3+Db4/2@0.53;arp=up r/2",
+          "ching": "silent",
+          "drum": "silent",
+          "bar": "Absus4"
+        }
+      ]
+    },
+    {
+      "id": "verse1",
+      "name": "Verse 1 (shaded)",
+      "mix": {"organ": {"gainDb": 4.6}},
+      "bars": [
+        {
+          "organ": "F5/4.@0.68 Eb5/8@0.56 Ab4/2@0.62;1)",
+          "bells": "r/2 r/8 Eb6/8@0.4 Ab5/4@0.36",
+          "lute": "Bb2/8@0.59 F3/8@0.45 Ab3/8@0.5 Db4/4@0.45 Ab3/8@0.45 F3/4@0.5",
+          "ching": "silent",
+          "drum": "silent",
+          "bar": "Bbm7"
+        },
+        {
+          "organ": "r/8 Bb4/8@0.5;(1 Db5/8@0.56 Eb5/8@0.62 Db5/4.@0.54;1) r/8",
+          "lute": "Gb2/8@0.57 Db3/8@0.43 F3/8@0.48 Bb3/4.@0.43 F3/8@0.48 Db3/8@0.43",
+          "ching": "silent",
+          "drum": "silent",
+          "bar": "Gbmaj7"
+        },
+        {
+          "organ": "F5/4.@0.72;(1 Eb5/8@0.6 Bb4/2@0.66;1)",
+          "bells": "r/2 r/8 Eb6/8@0.43 Bb5/4@0.38",
+          "ranat": "r/4 r/8 Ab3+Ab4/8@0.37 r/4 r/8 Ab3+Ab4/8@0.37",
+          "lute": "Bb2/8@0.61 F3/8@0.47 Ab3/8@0.52 Db4/8@0.47 C3/8@0.57 Eb3/8@0.47 Ab3/8@0.52 C4/8@0.47",
+          "bass": "Bb1/4.@0.67 Bb1/8@0.53 F2/4.@0.63 r/8",
+          "ching": "drums steps=0,0,0,0,0.36,0,0,0,0,0,0,0,0.52,0,0,0",
+          "drum": "silent",
+          "bar": "Bbm7 Fm7@3"
+        },
+        {
+          "organ": "r/8 Ab4/8@0.5;(1 Bb4/8@0.56 Db5/4@0.65 Eb5/4.@0.6;1)",
+          "bells": "r/2. Bb5/8@0.34 Db6/8@0.38",
+          "ranat": "r/4 r/8 Bb3+Bb4/8@0.39 r/4 Ab3/16@0.44 Bb3/16@0.34 Db4/16@0.39 Eb4/16@0.34",
+          "lute": "Eb3/8@0.61 Bb3/8@0.47 Db4/8@0.52 Gb4/4@0.47 Db4/8@0.47 Bb3/4@0.52",
+          "bass": "Eb2/4.@0.67 r/8 Bb1/8@0.63 Db2/8@0.53 Eb2/4@0.58",
+          "ching": "drums steps=0,0,0,0,0.36,0,0,0,0,0,0,0,0.52,0,0,0",
+          "drum": "silent",
+          "bar": "Ebm7"
+        },
+        {
+          "organ": "Db5/8@0.6;(1 Eb5/8@0.67 F5/4@0.78 Eb5/8@0.7 Db5/8@0.64 Bb4/4@0.6",
+          "ranat": "r/4 r/8 Ab3+Ab4/8@0.41 r/4 r/8 Bb3+Bb4/8@0.41",
+          "lute": "Db3/8@0.63 Ab3/8@0.49 Db4/8@0.54 F4/8@0.49 Db3/8@0.59 Gb3/8@0.49 Bb3/8@0.54 Db4/8@0.49",
+          "bass": "F2/4.@0.71 r/8 Gb2/4.@0.67 r/8",
+          "ching": "drums steps=0,0,0,0,0.36,0,0,0,0,0,0,0,0.52,0,0,0",
+          "drum": "silent",
+          "bar": "Db/F Gb@3"
+        },
+        {
+          "organ": "Ab4/2@0.58;1) r/4 Ab4/8@0.58;(1 Bb4/8@0.66",
+          "bells": "r/8 Eb6/8@0.46 Db6/8@0.42 Bb5/8@0.4 Ab5/4@0.43 r/4",
+          "ranat": "r/2 Ab3/32@0.19 Ab4/32@0.18 Ab3/32@0.21 Ab4/32@0.23 Ab3/32@0.28 Ab4/32@0.27 Ab3/32@0.3 Ab4/32@0.32 Ab3/32@0.37 Ab4/32@0.36 Ab3/32@0.39 Ab4/32@0.41 Ab3/32@0.46 Ab4/32@0.45 Ab3/32@0.48 Ab4/32@0.5",
+          "lute": "Eb3/8@0.59 Ab3/8@0.45 Db4/8@0.5 Eb4/8@0.45 C4/4@0.55 Gb3/8@0.5 Eb3/8@0.45",
+          "bass": "Ab2/4.@0.71 r/8 r/8 Eb2/8@0.57 Ab1/4@0.62",
+          "ching": "drums steps=0,0,0,0,0.36,0,0,0,0,0,0,0,0.6,0,0.4,0",
+          "drum": "drums steps=0,0,0,0,0,0,0,0,0.2,0,0.3,0,0.42,0.26,0.52,0",
+          "bar": "Absus4 Ab7@3"
+        }
+      ]
+    },
+    {
+      "id": "chorus1",
+      "name": "Chorus 1 (open)",
+      "mix": {"organ": {"gainDb": 5}},
+      "bars": [
+        {
+          "organ": "Db5/4.@0.76 Eb5/8@0.74 Ab5/2@0.9;1)",
+          "bells": "Ab5+Db6/2@0.56 r/8 Db6/8@0.42 Eb6/4@0.48",
+          "ranat": "Db4/8@0.59 Ab3/16@0.45 Db4/16@0.4 Eb4/8@0.5 F4/8@0.45 Ab4/8@0.55 F4/16@0.45 Eb4/16@0.4 F4/8@0.5 Ab4/8@0.45",
+          "lute": "Db3+Ab3+Db4+F4/4.@0.65;arp=up Ab3/8@0.51 Eb4+Db4/4@0.61 Ab3/4@0.56",
+          "bass": "Db2/4.@0.79 Ab1/8@0.65 Db2/4@0.75 Ab2/4@0.7",
+          "ching": "drums steps=0,0,0,0,0.46,0,0,0,0,0,0,0,0.66,0,0,0",
+          "drum": "drums steps=0.6,0,0,0,0,0,0.34,0,0.42,0,0,0,0,0,0.34,0",
+          "bar": "Dbadd9"
+        },
+        {
+          "organ": "r/8 Ab5/8@0.7;(1 Bb5/8@0.82 Ab5/8@0.75 F5/4@0.76 Eb5/4@0.68",
+          "bells": "r/2. Ab5/8@0.38 Bb5/8@0.42",
+          "ranat": "F4/8@0.57 Ab4/16@0.43 Bb4/16@0.38 Ab4/8@0.48 F4/8@0.43 Db4/8@0.53 F4/16@0.43 Eb4/16@0.38 Db4/8@0.48 Bb3/8@0.43",
+          "lute": "C3+Ab3+Eb4/4.@0.63;arp=up C3/8@0.49 Bb2+F3+Ab3+Db4/4.@0.59;arp=up F3/8@0.49",
+          "bass": "F2/4.@0.77 C2/8@0.63 Bb1/4.@0.73 F2/8@0.63",
+          "ching": "drums steps=0,0,0,0,0.46,0,0,0,0.3,0,0,0,0.62,0,0,0",
+          "drum": "drums steps=0.56,0,0,0,0,0,0.34,0,0.44,0,0,0.24,0,0,0.36,0",
+          "bar": "Fm7 Bbm7@3"
+        },
+        {
+          "organ": "Db5/4.@0.74 Eb5/8@0.74 Bb5/2@0.93;1)",
+          "bells": "Bb5+F6/2@0.54 r/8 Eb6/8@0.44 Db6/4@0.42",
+          "ranat": "Bb3/8@0.59 Db4/16@0.45 Eb4/16@0.4 F4/8@0.5 Db4/8@0.45 Bb4/8@0.55 Ab4/16@0.45 F4/16@0.4 Eb4/8@0.5 Db4/8@0.45",
+          "lute": "Db3+F3+Bb3/4.@0.65;arp=up Db3/8@0.51 Bb3+Db4/4@0.61 F3/4@0.56",
+          "bass": "Gb2/4.@0.79 Db2/8@0.65 Gb2/4@0.75 F2/4@0.7",
+          "ching": "drums steps=0,0,0,0,0.46,0,0,0,0,0,0,0,0.66,0,0,0",
+          "drum": "drums steps=0.6,0,0,0,0,0,0.34,0,0.42,0,0,0,0,0,0.34,0",
+          "bar": "Gbmaj7"
+        },
+        {
+          "organ": "r/8 Ab5/8@0.74;(1 F5/8@0.69 Db5/8@0.63 Eb5/2@0.64;1)",
+          "bells": "r/2 r/8 Eb6/8@0.48 Db6/8@0.46 Ab5/8@0.5",
+          "ranat": "Eb4/8@0.55 F4/16@0.41 Ab4/16@0.36 Bb4/8@0.46 Ab4/8@0.41 Eb4/4@0.51 r/4",
+          "lute": "Eb3+Bb3+Db4+Gb4/4@0.61;arp=up Bb3/4@0.52 Ab2+Eb3+Ab3+Db4/2@0.57;arp=up",
+          "bass": "Eb2/4.@0.73 Bb1/8@0.59 Ab1/2@0.69",
+          "ching": "drums steps=0,0,0,0,0.44,0,0,0,0,0,0,0,0.5,0,0,0",
+          "drum": "drums steps=0.52,0,0,0,0,0,0.32,0,0.36,0,0,0,0,0,0,0",
+          "bar": "Ebm7 Absus4@3"
+        }
+      ]
+    },
+    {
+      "id": "verse2",
+      "name": "Verse 2 (bells)",
+      "mix": {"organ": {"gainDb": 4}},
+      "bars": [
+        {
+          "organ": "Bb3+Eb4/1@0.27",
+          "bells": "Bb5/8.@0.78 Ab5/16@0.58 Db5/4@0.7 Eb5/8@0.58 Gb5/8@0.64 Ab5/4@0.68",
+          "ranat": "Eb3/8@0.47 Bb3/8@0.33 r/4 Eb3/8@0.43 Bb3/8@0.33 r/4",
+          "bass": "Eb2/2.@0.61 r/4",
+          "ching": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.36,0,0,0",
+          "drum": "silent",
+          "bar": "Ebm7"
+        },
+        {
+          "organ": "B3+Gb4/1@0.29",
+          "bells": "Bb5/8.@0.8 Ab5/16@0.6 Gb5/4@0.72 Eb5/2@0.68",
+          "ranat": "B2/8@0.47 Gb3/8@0.33 r/4 Gb3/32@0.21 Eb4/32@0.19 Gb3/32@0.2 Eb4/32@0.22 Gb3/32@0.26 Eb4/32@0.24 Gb3/32@0.25 Eb4/32@0.26 Gb3/32@0.31 Eb4/32@0.29 Gb3/32@0.3 Eb4/32@0.31 Gb3/32@0.35 Eb4/32@0.34 Gb3/32@0.35 Eb4/32@0.36",
+          "bass": "B1/1@0.63",
+          "ching": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.36,0,0,0",
+          "drum": "silent",
+          "bar": "Cbmaj7"
+        },
+        {
+          "organ": "Bb3+Db4/2@0.3 Bb3+Eb4/2@0.33",
+          "bells": "Db5/8@0.6 Eb5/8@0.65 Gb5/8@0.72 Ab5/8@0.78 Bb5/4.@0.9 Db6/8@0.76",
+          "ranat": "Bb3/8@0.51 Gb4/8@0.37 r/4 Eb3/8@0.47 Bb3/8@0.37 Eb4/8@0.42 Gb4/8@0.37",
+          "lute": "Bb2/8@0.55 Gb3/8@0.41 Bb3/8@0.46 Db4/8@0.41 Eb3/8@0.51 Bb3/8@0.41 Db4/8@0.46 Gb4/8@0.41",
+          "bass": "Bb1/2@0.65 Eb2/2@0.61",
+          "ching": "drums steps=0,0,0,0,0.3,0,0,0,0,0,0,0,0.42,0,0,0",
+          "drum": "silent",
+          "bar": "Gb/Bb Ebm7@3"
+        },
+        {
+          "organ": "Ab3+Db4/2@0.32 F5/4@0.68;(1 Eb5/4@0.64",
+          "bells": "Ab5/2.@0.82 r/4",
+          "ranat": "Ab3/32@0.23 Db4/32@0.21 Ab3/32@0.22 Db4/32@0.23 Ab3/32@0.27 Db4/32@0.25 Ab3/32@0.26 Db4/32@0.27 Ab3/32@0.3 Db4/32@0.28 Ab3/32@0.29 Db4/32@0.3 Ab3/32@0.34 Db4/32@0.32 Ab3/32@0.33 Db4/32@0.34 Ab3/32@0.35 C4/32@0.33 Ab3/32@0.35 C4/32@0.36 Ab3/32@0.41 C4/32@0.39 Ab3/32@0.41 C4/32@0.42 Ab3/32@0.47 C4/32@0.45 Ab3/32@0.47 C4/32@0.48 Ab3/32@0.53 C4/32@0.51 Ab3/32@0.53 C4/32@0.54",
+          "lute": "Ab2+Eb3+Ab3+Db4/2@0.59;arp=up Gb3+C4/4@0.55 Eb3+C4/4@0.5",
+          "bass": "Ab2/2@0.71 Gb2/4@0.67 Eb2/4@0.62",
+          "ching": "drums steps=0,0,0,0,0.32,0,0,0,0,0,0,0,0.56,0,0,0",
+          "drum": "drums steps=0,0,0,0,0,0,0,0,0.24,0,0.34,0.26,0.46,0,0.58,0",
+          "bar": "Absus4 Ab7@3"
+        }
+      ]
+    },
+    {
+      "id": "chorus2",
+      "name": "Chorus 2 (open)",
+      "mix": {"organ": {"gainDb": 5}},
+      "bars": [
+        {
+          "organ": "Db5/4.@0.82 Eb5/8@0.8 Ab5/2@0.95;1) v2: Ab4/4.@0.4 Bb4/8@0.4 Db5/2@0.46",
+          "bells": "Ab5+Db6/4@0.62 r/4 r/8 Eb6/8@0.52 Db6/8@0.48 Ab5/8@0.46",
+          "ranat": "Db4/16@0.63 Ab3/16@0.44 Db4/16@0.49 Eb4/16@0.44 F4/16@0.54 Eb4/16@0.44 F4/16@0.49 Ab4/16@0.44 Ab4/8@0.59 F4/16@0.49 Ab4/16@0.44 Bb4/16@0.54 Ab4/16@0.44 F4/16@0.49 Eb4/16@0.44",
+          "lute": "Db3+Ab3+Db4+F4/4.@0.69;arp=up Ab3/8@0.55 Db4+F4/8@0.65 Ab3/8@0.55 Eb4/8@0.6 Ab3/8@0.55",
+          "bass": "Db2/4.@0.83 Ab1/8@0.69 Db2/4@0.79 Eb2/4@0.74",
+          "ching": "drums steps=0,0,0,0,0.52,0,0,0,0,0,0,0,0.72,0,0,0",
+          "drum": "drums steps=0.68,0,0,0.24,0,0,0.4,0,0.5,0,0.28,0,0,0,0.4,0",
+          "bar": "Dbadd9"
+        },
+        {
+          "organ": "r/8 Ab5/8@0.76;(1 Bb5/8@0.87 Ab5/8@0.8 F5/4.@0.8 Eb5/8@0.7 v2: r/8 Eb5/8@0.38 F5/8@0.44 Eb5/8@0.4 Bb4/2@0.42",
+          "bells": "r/2 r/8 Ab5/8@0.42 Bb5/8@0.46 Db6/8@0.5",
+          "ranat": "F4/16@0.61 Ab4/16@0.42 Eb4/16@0.47 F4/16@0.42 Ab4/8@0.52 Eb4/8@0.47 Db4/16@0.57 F4/16@0.42 Eb4/16@0.47 Db4/16@0.42 Bb3/8@0.52 Db4/8@0.47",
+          "lute": "C3+Ab3+Eb4/4.@0.67;arp=up C3/8@0.53 Bb2+F3+Ab3+Db4/4.@0.63;arp=up F3/16@0.53 Ab3/16@0.48",
+          "bass": "F2/4.@0.81 C2/8@0.67 Bb1/4.@0.77 Db2/8@0.67",
+          "ching": "drums steps=0,0,0,0,0.52,0,0,0,0.34,0,0,0,0.68,0,0.4,0",
+          "drum": "drums steps=0.64,0,0,0,0,0,0.4,0,0.5,0,0,0.28,0,0,0.42,0",
+          "bar": "Fm7 Bbm7@3"
+        },
+        {
+          "organ": "Db5/4.@0.8 Eb5/8@0.8 Bb5/2@0.96;1) v2: Ab4/4.@0.4 Bb4/8@0.4 F5/2@0.46",
+          "bells": "Bb5+F6/4@0.62 r/4 r/8 F6/8@0.52 Eb6/8@0.48 Db6/8@0.46",
+          "ranat": "Bb3/16@0.64 Db4/16@0.45 Eb4/16@0.5 F4/16@0.45 Db4/16@0.55 Eb4/16@0.45 F4/16@0.5 Ab4/16@0.45 Bb4/8@0.6 Ab4/16@0.5 F4/16@0.45 Eb4/16@0.55 F4/16@0.45 Db4/16@0.5 Eb4/16@0.45",
+          "lute": "Db3+F3+Bb3/4.@0.69;arp=up F3/8@0.55 Bb3+Db4/8@0.65 F3/8@0.55 Ab3/8@0.6 Db4/8@0.55",
+          "bass": "Gb2/4.@0.83 Db2/8@0.69 Gb2/4@0.79 F2/4@0.74",
+          "ching": "drums steps=0,0,0,0,0.52,0,0,0,0,0,0,0,0.72,0,0,0",
+          "drum": "drums steps=0.68,0,0,0.24,0,0,0.42,0,0.5,0,0.3,0,0,0,0.44,0",
+          "bar": "Gbmaj7"
+        },
+        {
+          "organ": "r/8 Ab5/8@0.82;(1 Bb5/8@0.9 Db6/4.@1 Bb5/4@0.86 v2: r/4. Ab5/4.@0.44 F5/4@0.4",
+          "bells": "r/2 r/8 Eb6/8@0.5 Db6/8@0.48 Bb5/8@0.46",
+          "ranat": "Eb4/16@0.46 F4/16@0.48 Ab4/16@0.52 F4/16@0.5 Ab4/16@0.56 Bb4/16@0.6 Db4+Db5/4@0.68 r/8 r/4",
+          "lute": "Eb3/8@0.71 Bb3/8@0.57 Db4/8@0.62 Eb3+Bb3+Db4+Gb4/4.@0.57;arp=up Db4/8@0.62 Bb3/8@0.57",
+          "bass": "Eb2/4.@0.85 Bb1/8@0.71 Eb2/8@0.81 Db2/8@0.71 Eb2/4@0.76",
+          "ching": "drums steps=0,0,0,0,0.5,0,0.7,0,0,0,0,0,0,0,0,0",
+          "drum": "drums steps=0.6,0,0.36,0,0.46,0,0.76,0,0,0,0,0,0.36,0,0.42,0",
+          "bar": "Ebm7"
+        },
+        {
+          "organ": "Ab5/4.@0.88 F5/8@0.79 Eb5/8@0.74 Db5/8@0.69 Bb4/4@0.64;1)",
+          "bells": "Ab5+F6/2@0.5 r/2",
+          "ranat": "Ab3+Ab4/4.@0.55 F4/8@0.41 r/8 Db4/8@0.41 Bb3/4@0.46",
+          "lute": "Db3+Ab3+F4/4.@0.61;arp=up Ab3/8@0.47 Db3+Gb3+Bb3/2@0.57;arp=up",
+          "bass": "F2/4.@0.75 Db2/8@0.61 Gb2/4.@0.71 Gb2/8@0.61",
+          "ching": "drums steps=0,0,0,0,0.44,0,0,0,0,0,0,0,0.54,0,0,0",
+          "drum": "drums steps=0.5,0,0,0,0,0,0.32,0,0.36,0,0,0,0,0,0,0",
+          "bar": "Db/F Gb@3"
+        },
+        {
+          "organ": "Eb5/4.@0.66;(1 Db5/8@0.55 Ab4/2@0.57;1)",
+          "bells": "r/2 r/8 Db6/8@0.42 Ab5/4@0.38",
+          "lute": "Gb2+Eb3+A3+Db4/2@0.57;arp=up Ab2+Eb3+Ab3+Db4/2@0.53;arp=up",
+          "bass": "Gb2/2@0.65 Ab1/2@0.61",
+          "ching": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.4,0,0,0",
+          "drum": "drums steps=0.34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "bar": "ramp=78:2 Gbm6 Absus4@3"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda",
+      "mix": {"organ": {"gainDb": 5}},
+      "bars": [
+        {
+          "organ": "F5/4.@0.62;(1 Eb5/8@0.5 Ab4/2@0.5",
+          "bells": "r/2 r/8 Eb6/8@0.4 Ab5/4@0.36",
+          "lute": "Db3/8@0.51 Ab3/8@0.37 Db4/8@0.42 F4/8@0.37 Eb4/4@0.47 Ab3/4@0.42",
+          "bass": "Db2/2.@0.59 r/4",
+          "ching": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.32,0,0,0",
+          "drum": "silent",
+          "bar": "Dbadd9"
+        },
+        {
+          "organ": "Db5/1@0.42;1) v2: r/2 Ab4/2@0.22",
+          "bells": "r/4 Ab5/8@0.36 Eb6/8@0.34 F6/2@0.32",
+          "ranat": "Db3+Db4/2@0.39 r/2",
+          "lute": "Db3+Ab3+Eb4+F4/1@0.45;arp=up",
+          "bass": "Db2/1@0.49",
+          "ching": "drums steps=0,0,0,0,0.26,0,0,0,0,0,0,0,0,0,0,0",
+          "drum": "silent",
+          "bar": "tempo=74 Dbadd9"
+        }
+      ]
+    }
+  ]
+}

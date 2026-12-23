@@ -1,0 +1,237 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Buttons in Sunlight Afterglow",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 84, "key": "A major", "timeSig": [4, 4]},
+  "seed": 841911,
+  "form": ["intro", "a", "b", "c", "d", "e"],
+  "tracks": [
+    {"id": "me", "name": "Main melody: nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.38, "decay": 1.5, "release": 0.25}}, "mix": {"gainDb": 9.677, "pan": -0.04, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "gt", "name": "Nylon guitar accompaniment", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.22, "decay": 1.2, "release": 0.2, "pluckPosition": 0.2}}, "mix": {"gainDb": 3.677, "pan": -0.36, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "uk", "name": "Ukulele", "kind": "notes", "instrument": {"preset": "ukulele", "params": {"brightness": 0.4, "decay": 1.2, "release": 0.12}}, "mix": {"gainDb": 4.177, "pan": 0.36, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "ac", "name": "Accordion", "kind": "notes", "instrument": {"preset": "accordion", "params": {"attack": 0.09, "release": 0.35, "detune": 6, "brightness": 0.35, "swell": 0.6}}, "mix": {"gainDb": 0.677, "pan": 0.16, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "ba", "name": "Plucked double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.3, "release": 0.25}}, "mix": {"gainDb": 1.177, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}},
+    {"id": "sh", "name": "Shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0.3,0,0.2,0", "instrument": {"preset": "shaker", "params": {"decay": 0.7, "brightness": 0.4}}, "mix": {"gainDb": 6.677, "pan": 0.24, "reverbSend": 0.12, "mute": false, "solo": false}},
+    {"id": "wb", "name": "Woodblock", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0 pitch=60", "instrument": {"preset": "woodblock", "params": {"size": 7, "decay": 0.8, "brightness": 0.35}}, "mix": {"gainDb": 8.677, "pan": -0.22, "reverbSend": 0.24, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.5, "preDelayMs": 14, "damping": 0.55, "wet": 0.22},
+    "driveDb": 0.4,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Two clicks",
+      "bars": [
+        {
+          "me": "A4/8.@1 E4/16@0.346 B4/8@1;staccato r/8 r/2",
+          "sh": "silent",
+          "wb": "drums steps=0,0,0,0,0,0,0,0,0.96,0,0,0.64,0.8,0,0,0 pitch=60",
+          "bar": "A"
+        },
+        {
+          "gt": "E3+A3+D4/8@0.634;arp=up;chordVel=0.282,0.479 r/8 r/8 E3/16@0.289 A3/16@0.156 D4/8@0.312 B3/8@0.233 G#3/16@0.181 B3/16@0.233 D4/8@0.285",
+          "uk": "E4+A4+B4/8@0.576;staccato;arp=up;chordVel=0.799,0.808 r/8 r/4 r/4 E4/16@0.296 G#4/16@0.391 B4/8@0.596;staccato",
+          "ba": "E2/8.@0.72;pizz B1/16@0.4 E2/8@0.5 r/8 E2/4@0.52 r/8 G#1/8@0.46",
+          "sh": "drums steps=0.7,0,0.3,0.12,0.45,0.12,0.3,0.14,0.5,0.12,0.32,0.14,0.5,0.16,0.36,0.2",
+          "wb": "silent",
+          "bar": "E7sus4 E7@3"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "Skipping in",
+      "bars": [
+        {
+          "me": "A4/8.@1 E4/16@0.346 B4/8@1;staccato r/8 C#5/4.@0.568 A4/8@1",
+          "gt": "E3+A3+C#4/8@0.499;arp=up;chordVel=0.234,0.414 r/16 E3/16@0.256 A3/16@0.129 C#4/16@0.27 r/8 r/8 E3/16@0.273 A3/16@0.148 C#4/8@0.296;staccato A3/8@0.129",
+          "ba": "A1/4@0.62 r/8 E2/8@0.42 A1/8.@0.54 C#2/16@0.38 E2/8@0.46 r/8",
+          "sh": "drums steps=0.68,0,0.3,0.12,0.55,0.12,0.32,0,0.42,0.12,0.3,0.14,0.55,0.14,0.32,0.16",
+          "wb": "drums steps=0,0,0,0,0,0,0.64,0,0,0,0,0,0,0,0,0 pitch=60",
+          "bar": "A"
+        },
+        {
+          "me": "B4/8.@1 C#5/16@0.434 B4/8@1 A4/8@1 F#4/4@0.468 r/4",
+          "gt": "F#3+A3/8@0.347;chordVel=0.178 r/16 F#3/16@0.233 A3/16@0.129 E4/16@0.318 r/8 r/8 C#4+E4/8@0.27;staccato;chordVel=0.338 r/4",
+          "uk": "r/2 r/8 C#5/16@0.298 E5/16@0.518 r/4",
+          "ba": "F#2/4@0.56 r/8 C#2/8@0.4 F#2/8.@0.48 E2/16@0.36 C#2/8@0.36;staccato r/8",
+          "sh": "drums steps=0.45,0,0.3,0.12,0.5,0.12,0.3,0.14,0.4,0.1,0.24,0.08,0,0,0,0",
+          "wb": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.54,0,0.42,0 pitch=60",
+          "bar": "F#m7"
+        },
+        {
+          "me": "B4/8.@1 F#4/16@0.448 C#5/8@0.511;staccato r/8 D5/4.@0.543 B4/8@0.68",
+          "gt": "F#3+A3+D4/8@0.525;arp=up;chordVel=0.267,0.452 r/16 F#3/16@0.25 A3/16@0.139 D4/16@0.272 r/8 r/8 F#3/16@0.266 A3/16@0.156 D4/8@0.297;staccato A3/8@0.139",
+          "uk": "D4+F#4/8@0.469;staccato;chordVel=0.383 r/8 r/8 D4+F#4/8@0.19;staccato;chordVel=0.16 r/8 D4+F#4+A4/8@0.181;staccato;chordVel=0.151,0.343 r/4",
+          "ba": "D2/4@0.74 r/8 A1/8@0.44 D2/8.@0.56 F#2/16@0.42 A2/8@0.5 r/8",
+          "sh": "drums steps=0.7,0,0.3,0.12,0.55,0.12,0.32,0,0.42,0.12,0.3,0.14,0.55,0.14,0.32,0.16",
+          "wb": "drums steps=0,0,0,0,0,0,0.67,0,0,0,0,0,0,0,0,0 pitch=60",
+          "bar": "D"
+        },
+        {
+          "me": "C#5/8.@0.523 D5/16@0.425 E5/8@1 D5/8@0.448 B4/4@1 r/4",
+          "gt": "E3+G#3/8@0.396;chordVel=0.231 r/16 E3/16@0.256 G#3/16@0.172 D4/16@0.272 B3/8@0.204 r/8 G#3/16@0.172 B3/16@0.219 D4/8@0.297 B3/8@0.219",
+          "uk": "r/8 D4+G#4/8@0.181;staccato;chordVel=0.282 r/4 r/8 D4+G#4/8@0.19;staccato;chordVel=0.298 E4/16@0.347 G#4/16@0.45 B4/16@0.621 D5/16@0.573",
+          "ba": "E2/4@0.6 r/8 B1/8@0.42 E2/8@0.54 D2/8@0.5 B1/8@0.48 G#1/8@0.52",
+          "sh": "drums steps=0.5,0,0.3,0.12,0.55,0.12,0.32,0.14,0.42,0.12,0.3,0.14,0.5,0.16,0.4,0.2",
+          "wb": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0.42,0.64,0,0,0 pitch=60",
+          "bar": "E7"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Stop and hop",
+      "bars": [
+        {
+          "me": "E5/8@1 r/16 E5/16@0.825 E5/8@1 C#5/8@0.458 D5/16@0.448 C#5/16@0.446 B4/8@0.472 r/4",
+          "gt": "E3+A3+C#4/8@0.61;arp=up;chordVel=0.275,0.486 r/8 r/8 E3+A3+C#4/8@0.362;staccato;chordVel=0.171,0.296 r/2",
+          "uk": "C#4+E4+A4/8@0.492;staccato;arp=up;chordVel=0.528,0.73 r/8 r/8 C#4+E4+A4/8@0.278;staccato;chordVel=0.296,0.408 r/2",
+          "ba": "A1/8.@0.78 r/16 r/8 E2/8@0.5;staccato r/2",
+          "sh": "drums steps=0.75,0,0,0.16,0.35,0,0.42,0,0.22,0.1,0.28,0.08,0,0,0,0",
+          "wb": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.8,0,0.61,0 pitch=60",
+          "bar": "A"
+        },
+        {
+          "me": "B4/8@1 r/16 B4/16@0.68 B4/8@1 G#4/8@0.433 A4/16@1 G#4/16@0.418 E4/8@0.346 r/4",
+          "gt": "E3+G#3+C#4/8@0.61;arp=up;chordVel=0.344,0.486 r/8 r/8 E3+G#3+B3/8@0.345;staccato;chordVel=0.197,0.246 r/2",
+          "uk": "E4+G#4+B4/8@0.528;staccato;arp=up;chordVel=0.597,0.739 r/8 r/8 E4+G#4/8@0.296;staccato;chordVel=0.338 r/2",
+          "ba": "C#2/8.@0.76 r/16 r/8 G#2/8@0.48;staccato r/2",
+          "sh": "drums steps=0.75,0,0,0.16,0.35,0,0.42,0,0.22,0.1,0.28,0.08,0,0,0,0",
+          "wb": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.8,0.48,0.64,0 pitch=60",
+          "bar": "C#m7"
+        },
+        {
+          "me": "F#4/8@1 A4/16@1 B4/16@1 D5/8@0.478 E5/8@1 F#5/4@1 r/4",
+          "gt": "F#3+A3+D4/8@0.554;arp=up;chordVel=0.282,0.479 r/8 F#3+A3/8@0.296;staccato;chordVel=0.156 A3+D4/8@0.178;staccato;chordVel=0.297 F#3+A3+D4/8@0.411;staccato;chordVel=0.206,0.356 r/8 r/4",
+          "uk": "D4+F#4/8@0.495;staccato;chordVel=0.406 r/8 D5/8@0.37 E5/8@0.614 F#5/4@0.46 r/4",
+          "ba": "D2/8.@0.78 r/16 D2/8@0.46 E2/8@0.52 F#2/8@0.6 r/8 r/4",
+          "sh": "drums steps=0.75,0,0,0.16,0.4,0,0.45,0,0.5,0,0,0,0,0,0,0",
+          "wb": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.8,0,0,0 pitch=60",
+          "bar": "D"
+        },
+        {
+          "me": "D5/8.@0.576 A4/16@1 E5/8@1;staccato r/8 D5/8.@0.468 B4/16@0.567 G#4/4@0.413",
+          "gt": "F#3+B3+D4/8@0.554;arp=up;chordVel=0.434,0.479 r/16 F#3/16@0.266 A3/8@0.171 D4/8@0.297 G#3/8@0.197 B3/8@0.233 D4/8@0.258 B3/8@0.193",
+          "uk": "D4+F#4+B4/8@0.388;staccato;arp=up;chordVel=0.316,0.763 r/8 r/2.",
+          "ac": "r/2 G#3+D4/2@0.4",
+          "ba": "B1/4@0.78 r/8 F#2/8@0.46 E2/4.@0.54 E2/8@0.4",
+          "sh": "drums steps=0.75,0,0.3,0.12,0.5,0.12,0.3,0.14,0.38,0.1,0.24,0.1,0.3,0,0.16,0",
+          "wb": "drums steps=0,0,0,0,0,0,0.64,0,0,0,0,0,0,0,0,0 pitch=60",
+          "bar": "Bm7 E7@3"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "Long light",
+      "bars": [
+        {
+          "me": "F#4/4.@0.458 C#4/8@0.381 G#4/8@0.408 A4/4.@1",
+          "gt": "D3/8@0.487 A3/8@0.109 C#4/8@0.233 A3/8@0.098 F#3/8@0.259 A3/8@0.098 C#4/8@0.216 A3/8@0.098",
+          "ac": "A3+C#4/1@0.42",
+          "ba": "D2/2.@0.54 A1/4@0.42",
+          "sh": "drums steps=0.24,0,0,0,0.3,0,0,0,0.22,0,0,0,0.3,0,0.14,0",
+          "wb": "silent",
+          "bar": "Dmaj7"
+        },
+        {
+          "me": "r/8 E4/8@0.312 A4/8@1 B4/8@0.567 A#4/4@1 C#5/4@0.479",
+          "gt": "E3/8@0.297 A3/8@0.098 C#4/8@0.216 A3/8@0.098 F#3/8@0.274 A#3/8@0.156 E4/8@0.308 C#4/8@0.208",
+          "ac": "A3+C#4/2@0.42 A#3+E4/2@0.48",
+          "ba": "C#2/2@0.52 F#2/4.@0.54 C#2/8@0.4",
+          "sh": "drums steps=0.24,0,0,0,0.3,0,0,0,0.22,0,0,0,0.3,0,0.16,0.1",
+          "wb": "silent",
+          "bar": "A/C# F#7@3"
+        },
+        {
+          "me": "D5/4.@0.483 C#5/8@0.458 A4/4@1 F4/4@0.585",
+          "gt": "F#3/8@0.274 A3/8@0.109 D4/8@0.237 A3/8@0.109 F3/8@0.3 B3/8@0.183 D4/8@0.221 B3/8@0.16",
+          "ac": "B3+D4/2@0.46 B3+F4/2@0.4",
+          "ba": "B1/2@0.56 F2/2@0.52",
+          "sh": "drums steps=0.26,0,0,0,0.32,0,0,0,0.24,0,0,0,0.3,0,0.14,0",
+          "wb": "silent",
+          "bar": "Bm7 Dm6/F@3"
+        },
+        {
+          "me": "E4/4.@0.353 A4/8@1 G#4/4@0.396 r/4",
+          "gt": "E3/8@0.281 A3/8@0.098 D4/8@0.205 B3/8@0.16 E3/8@0.256 G#3/8@0.13 r/4",
+          "ac": "A3+E4/2@0.44 G#3+D4/4@0.36 r/4",
+          "ba": "E2/4.@0.52 B1/8@0.4 E2/4@0.46 r/4",
+          "sh": "drums steps=0.22,0,0,0,0.26,0,0,0,0.2,0,0,0,0,0,0,0",
+          "wb": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.8,0,0,0.64 pitch=60",
+          "bar": "E7sus4 E7@3"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "name": "Home again",
+      "bars": [
+        {
+          "me": "A4/8.@1 E4/16@0.376 B4/8@1;staccato r/8 C#5/4@0.775 E5/8@1 C#5/8@0.468",
+          "gt": "E3+A3+C#4/8@0.567;arp=up;chordVel=0.259,0.458 r/16 E3/16@0.273 A3/16@0.148 C#4/16@0.296 r/8 E3+A3/8@0.362;chordVel=0.171 r/16 A3/16@0.139 C#4/8@0.328;staccato A3/16@0.139 E3/16@0.256",
+          "uk": "C#5/8.@0.351 A4/16@0.343 D5/8@0.387;staccato r/8 E4+A4/8@0.252;staccato;chordVel=0.343 r/8 r/4",
+          "ba": "A1/4@0.72 r/8 E2/8@0.46 A1/8.@0.6 C#2/16@0.44 E2/8@0.52 r/8",
+          "sh": "drums steps=0.6,0.14,0.34,0.14,0.6,0.14,0.36,0.16,0.5,0.14,0.34,0.16,0.6,0.16,0.36,0.18",
+          "wb": "drums steps=0,0,0,0,0,0,0.74,0,0,0,0,0,0,0,0.48,0 pitch=60",
+          "bar": "A"
+        },
+        {
+          "me": "F#5/8.@1 E5/16@0.929 C#5/8@0.546 B4/8@1 A4/4@1 r/4",
+          "gt": "F#3+A3+C#4/8@0.428;arp=up;chordVel=0.215,0.386 r/16 F#3/16@0.25 A3/16@0.148 E4/16@0.374 r/8 F#3+A3/8@0.313;chordVel=0.164 r/8 C#4+E4/8@0.296;staccato;chordVel=0.374 A3/8@0.139",
+          "uk": "A4/8.@0.569 G#4/16@0.338 E4/8@0.347 D4/8@0.213 C#4/4@0.292 r/16 C#5/16@0.334 E5/16@0.59 C#5/16@0.317",
+          "ac": "r/2 A3+C#4/2@0.34",
+          "ba": "F#2/4@0.64 r/8 C#2/8@0.44 F#2/8.@0.54 E2/16@0.42 C#2/8@0.48 r/8",
+          "sh": "drums steps=0.55,0.14,0.34,0.14,0.6,0.14,0.36,0.16,0.5,0.14,0.34,0.16,0.55,0.14,0.3,0.14",
+          "wb": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.64,0,0,0 pitch=60",
+          "bar": "F#m7"
+        },
+        {
+          "me": "B4/8.@1 F#4/16@0.458 C#5/8@0.546;staccato r/8 D5/8.@0.525 B4/16@1 G#4/8@0.461 B4/8@0.68",
+          "gt": "F#3+A3+D4/8@0.494;arp=up;chordVel=0.251,0.424 r/16 F#3/16@0.25 A3/16@0.148 D4/16@0.285 r/8 E3+G#3/8@0.396;chordVel=0.231 B3/8@0.233 D4/8@0.272 B3/8@0.193",
+          "uk": "D4+F#4/8@0.325;staccato;chordVel=0.267 r/8 r/8 D4+F#4/8@0.19;staccato;chordVel=0.16 D4+G#4/8@0.239;staccato;chordVel=0.374 r/8 r/4",
+          "ac": "A3+D4/2@0.4 G#3+D4/2@0.42",
+          "ba": "D2/4@0.66 r/8 A1/8@0.46 E2/4@0.62 r/8 G#1/8@0.5",
+          "sh": "drums steps=0.55,0.14,0.34,0.14,0.55,0.14,0.32,0.14,0.42,0.1,0.26,0.1,0.32,0,0.16,0",
+          "wb": "drums steps=0,0,0,0,0,0,0.7,0,0,0,0,0,0,0,0,0 pitch=60",
+          "bar": "D E7@3"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "name": "Buttoned up",
+      "bars": [
+        {
+          "me": "A4/2@1 r/2",
+          "gt": "E3+A3+C#4/4@0.45;chordVel=0.206,0.372 E3/8@0.256 C#4/8@0.241 F3/8@0.292 A3/8@0.109 D4/4@0.229",
+          "uk": "r/2 A4/8.@0.637 E4/16@0.313 B4/8@0.621;staccato r/8",
+          "ac": "A3+C#4/2@0.42 A3+F4/2@0.42",
+          "ba": "A1/2@0.6 A1/2@0.42",
+          "sh": "drums steps=0.4,0,0,0,0.24,0,0,0,0,0,0,0,0,0,0,0",
+          "wb": "silent",
+          "bar": "A Dm6/A@3"
+        },
+        {
+          "me": "C#5/1@0.523",
+          "gt": "A2+E3+A3+C#4/1@0.205;arp=up;chordVel=0.396,0.185,0.328",
+          "uk": "r/2. A5/4@0.263",
+          "ac": "A3+E4/2.@0.36 r/4",
+          "ba": "A1/1@0.54",
+          "sh": "silent",
+          "wb": "drums steps=0,0,0,0,0,0,0,0,0.67,0,0,0.48,0.7,0,0,0 pitch=60",
+          "bar": "A"
+        }
+      ]
+    }
+  ]
+}

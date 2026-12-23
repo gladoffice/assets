@@ -1,0 +1,217 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Sunlit Paper",
+    "authors": [{"name": "Claude Fable 5.2 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 68, "key": "B major", "timeSig": [4, 4]},
+  "seed": 681217,
+  "form": ["paper", "shade", "unfold", "sun"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: sunlit electric piano", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 0.8, "indexDecay": 4.4, "decay": 1, "release": 0.24, "tine": 0.05}}, "mix": {"gainDb": 1.105, "pan": -0.04, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "gtr", "name": "Picked replies", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.2, "decay": 1.5, "release": 0.16, "pluckPosition": 0.24}}, "mix": {"gainDb": 2.105, "pan": 0.24, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "pno", "name": "Piano chords", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.16, "decay": 1.2, "release": 0.22}}, "mix": {"gainDb": 0.105, "pan": -0.2, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "str", "name": "Warm strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.08, "release": 0.3, "vibrato": 4.6, "players": 4, "spread": 7, "timing": 0.014}}, "mix": {"gainDb": -2.895, "pan": 0.16, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.16, "decay": 2.6, "release": 0.1, "cutoff": 1100, "damping": 0.34}}, "mix": {"gainDb": 3.105, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}},
+    {"id": "kick", "name": "Kick", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0", "instrument": {"preset": "kick", "params": {"pitch": 50, "sweep": 80, "sweepDecay": 30, "decay": 11}}, "mix": {"gainDb": 0.105, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}},
+    {"id": "snare", "name": "Snare", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0", "instrument": {"preset": "snare", "params": {"tone": 176, "noise": 0.3, "body": 0.56, "noiseDecay": 36, "toneDecay": 26}}, "mix": {"gainDb": -0.895, "pan": 0.08, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "hat", "name": "Hat", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0", "instrument": {"preset": "hat", "params": {"decay": 110, "level": 0.3}}, "mix": {"gainDb": -6.895, "pan": 0.28, "reverbSend": 0.08, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.7, "preDelayMs": 18, "damping": 0.62, "wet": 0.28},
+    "driveDb": 0.4,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "paper",
+      "name": "Paper",
+      "bars": [
+        {
+          "lead": "D#5/4.@0.627 C#5/8@0.593 B4/8@0.593 G#4/8@0.606 F#4/4@0.638",
+          "gtr": "r/4 F#3/8@0.518 C#4/8@0.518 r/4 B3/8@0.496 D#4/8@0.519",
+          "pno": "F#3+C#4+D#4/4.@0.436 r/8 F#3+B3+D#4/4@0.381 r/4",
+          "bass": "B1/4.@0.523 r/8 D#2/4.@0.478 r/8",
+          "kick": "drums steps=0.367,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "silent",
+          "bar": "Badd9 B/D#@3"
+        },
+        {
+          "lead": "G#4/8@0.594 B4/8@0.61 D#5/4@0.627 C#5/8.@0.602 B4/16@0.616 C#5/4@0.629",
+          "gtr": "r/4 r/8 G#3/8@0.508 B3/8@0.509 r/8 E4/8@0.515 C#4/8@0.503",
+          "pno": "G#3+B3+D#4/4.@0.406 r/8 E3+B3+C#4/4@0.393 r/4",
+          "bass": "E2/4.@0.539 r/8 F#2/4.@0.48 r/8",
+          "kick": "drums steps=0.35,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "drums steps=0,0,0.135,0,0,0,0,0,0,0,0.164,0,0,0,0,0",
+          "bar": "Emaj7 F#7sus4@3"
+        },
+        {
+          "lead": "B4/8@0.601 D#5/8@0.584 F#5/4.@0.635 D#5/8@0.583 C#5/8@0.608 A#4/8@0.619",
+          "gtr": "r/4 r/8 B3/8@0.518 D#4/8@0.519 F#4/8@0.512 r/4",
+          "pno": "F#3+B3+D#4/4.@0.426 r/8 F#3+A#3+C#4/4@0.379 r/4",
+          "str": "B3+D#4/2@0.31 F#3+C#4/2@0.333",
+          "bass": "G#1/4.@0.529 r/8 D#2/4.@0.481 r/8",
+          "kick": "drums steps=0.416,0,0,0,0,0,0,0,0,0,0.283,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.254,0,0,0",
+          "hat": "drums steps=0,0,0.135,0,0,0,0,0,0,0,0.153,0,0,0,0,0",
+          "bar": "G#m7 D#m7@3"
+        },
+        {
+          "lead": "G#4/4@0.622 F#4/8@0.583 F4/16@0.611 F#4/16@0.614 E4/4@0.64 F#4/8@0.594 r/8",
+          "gtr": "r/2 r/8 G#3/8@0.505 B3/8@0.503 C#4/8@0.507",
+          "pno": "F#3+G#3+D#4/4.@0.426 r/8 E3+G#3+B3/4@0.364 r/4",
+          "str": "G#3+B3/2@0.308 G#3+B3/2@0.313",
+          "bass": "E2/4.@0.524 r/8 F#2/4.@0.499 r/8",
+          "kick": "drums steps=0.413,0,0,0,0,0,0,0,0,0,0.278,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.258,0,0,0",
+          "hat": "drums steps=0,0,0.146,0,0,0,0,0,0,0,0.154,0,0,0,0,0",
+          "bar": "Emaj9 E/F#@3"
+        }
+      ]
+    },
+    {
+      "id": "shade",
+      "name": "Fold in shade",
+      "bars": [
+        {
+          "lead": "C#4/8@0.416 E4/8@0.415 G#4/4@0.447 A#4/8@0.391 G4/8@0.389 A#4/8@0.417 C#5/8@0.404",
+          "gtr": "r/4 E3/8@0.361 G#3/8@0.379 B3/4@0.393 r/4",
+          "pno": "E3+G#3+B3/2@0.288 r/8 G3+A#3+C#4/4.@0.252",
+          "str": "E3+B3/2@0.254 G3+C#4/2@0.279",
+          "bass": "C#2/2@0.359 D#2/4.@0.304 r/8",
+          "kick": "drums steps=0.269,0,0,0,0,0,0,0.164,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "silent",
+          "bar": "C#m7 D#7@3"
+        },
+        {
+          "lead": "B4/4.@0.45 A#4/8@0.393 G#4/8@0.397 F#4/8@0.396 C5/8@0.42 D#5/8@0.386",
+          "gtr": "r/8 D#3/8@0.352 A#3/8@0.355 B3/8@0.365 r/2",
+          "pno": "F#3+A#3+B3/2@0.26 r/8 F#3+C4+D#4/4.@0.249",
+          "str": "A#3+D#4/2@0.273 F#3+C4/2@0.253",
+          "bass": "G#1/2@0.343 G#2/4.@0.293 r/8",
+          "kick": "drums steps=0.254,0,0,0,0,0,0,0.152,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "silent",
+          "bar": "G#m9 G#7@3"
+        },
+        {
+          "lead": "C#5/4@0.431 D#5/8@0.401 E5/8@0.415 C#5/8@0.384 B4/8@0.389 G4/4@0.436",
+          "gtr": "r/8 G#3/8@0.349 E4/4@0.375 r/4 B3/8@0.358 E3/8@0.341",
+          "pno": "E3+B3+D#4/2@0.254 r/8 E3+G3+C#4/4.@0.249",
+          "str": "E3+D#4/2@0.258 G3+C#4/2@0.253",
+          "bass": "C#2/2@0.36 E2/4.@0.299 r/8",
+          "kick": "drums steps=0.258,0,0,0,0,0,0,0.151,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "silent",
+          "bar": "C#m9 Em6@3"
+        },
+        {
+          "lead": "D5/4.@0.449 B4/8@0.419 A#4/8@0.402 G#4/8@0.411 E4/8@0.394 F#4/8@0.384",
+          "gtr": "G3/8@0.371 B3/8@0.356 D4/8@0.347 F#4/8@0.369 r/4 r/8 A#3/8@0.367",
+          "pno": "F#3+B3+D4/2@0.251 r/8 E3+G#3+A#3/4.@0.236",
+          "str": "B3+D4/2@0.272 E3+A#3/2@0.334",
+          "bass": "G2/2@0.368 F#2/4.@0.317 r/8",
+          "kick": "drums steps=0.258,0,0,0,0,0,0,0.156,0,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.226,0,0,0.168",
+          "hat": "silent",
+          "bar": "Gmaj7 F#9@3"
+        }
+      ]
+    },
+    {
+      "id": "unfold",
+      "name": "Unfold",
+      "bars": [
+        {
+          "lead": "D#5/4.@0.75 F#5/8@0.734 G#5/8@0.74 F#5/8@0.725 C#5/4@0.756",
+          "gtr": "r/8 F#3/8@0.588 A#3/8@0.577 D#4/8@0.57 r/4 F#3/8@0.586 A#3/8@0.59",
+          "pno": "F#3+A#3+D#4/4@0.505 r/8 F#3+A#3+D#4/8@0.396 F#3+A#3+C#4/4@0.5 r/8 F#3+A#3+C#4/8@0.382",
+          "str": "F#3+A#3+F#4/2@0.503 F#3+C#4+F#4/2@0.523",
+          "bass": "B1/4.@0.579 B2/8@0.433 A#1/4@0.509 r/8 A#1/8@0.436",
+          "kick": "drums steps=0.486,0,0,0,0,0,0,0,0,0,0.365,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.316,0,0,0,0,0,0,0,0.336,0,0,0",
+          "hat": "drums steps=0,0,0.139,0,0,0,0.206,0,0,0,0.145,0,0,0,0.191,0",
+          "bar": "Bmaj7 F#/A#@3"
+        },
+        {
+          "lead": "B4/8@0.74 D#5/8@0.738 F#5/4@0.782 D#5/8.@0.746 C#5/16@0.716 A#4/8@0.734 A4/16@0.734 G#4/16@0.737",
+          "gtr": "r/4 B3/8@0.588 F#4/8@0.578 D#4/8@0.56 r/8 r/4",
+          "pno": "F#3+B3+D#4/4@0.534 r/8 F#3+B3+D#4/8@0.41 A#3+C#4+D#4/4@0.491 r/8 A#3+C#4+D#4/8@0.382",
+          "str": "B3+D#4+F#4/2@0.507 A#3+C#4+F#4/2@0.525",
+          "bass": "G#1/4.@0.578 G#2/8@0.413 F#2/4@0.519 r/8 F#2/8@0.431",
+          "kick": "drums steps=0.475,0,0,0,0,0,0,0.255,0,0,0.356,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.314,0,0,0,0,0,0,0,0.346,0,0,0",
+          "hat": "drums steps=0,0,0.14,0,0,0,0.203,0,0,0,0.132,0,0,0,0.206,0",
+          "bar": "G#m7 F#6@3"
+        },
+        {
+          "lead": "E4/8@0.755 B4/8@0.734 E5/8@0.739 G#5/8@0.749 F#5/4@0.776 D#5/8@0.725 B4/8@0.738",
+          "gtr": "r/2 B3/8@0.569 D#4/8@0.574 F#4/8@0.566 r/8",
+          "pno": "G#3+B3+D#4/4@0.532 r/8 G#3+B3+D#4/8@0.418 F#3+B3+D#4/4@0.52 r/8 F#3+B3+D#4/8@0.403",
+          "str": "G#3+D#4+G#4/2@0.543 F#3+B3+F#4/2@0.558",
+          "bass": "E2/4.@0.549 E3/8@0.429 D#2/4@0.51 r/8 D#2/8@0.436",
+          "kick": "drums steps=0.48,0,0,0,0,0,0,0,0,0,0.36,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.323,0,0,0,0,0,0,0,0.347,0,0,0",
+          "hat": "drums steps=0,0,0.132,0,0,0,0.209,0,0,0,0.135,0,0,0,0.2,0",
+          "bar": "Emaj7 B/D#@3"
+        },
+        {
+          "lead": "C#5/8@0.765 E5/8@0.744 D#5/8@0.739 G#4/8@0.739 B4/4@0.775 C#5/8@0.769 E5/8@0.755",
+          "gtr": "r/4 r/8 G#3/8@0.588 r/8 F#3/8@0.587 B3/8@0.578 E4/8@0.565",
+          "pno": "E3+B3+D#4/4@0.506 r/8 E3+B3+D#4/8@0.387 E3+B3+C#4/4@0.511 r/8 E3+B3+C#4/8@0.392",
+          "str": "E3+D#4+G#4/2@0.588 E3+B3+E4/2@0.589",
+          "bass": "C#2/4.@0.563 C#3/8@0.401 F#2/4@0.52 r/8 F#2/8@0.437",
+          "kick": "drums steps=0.49,0,0,0,0,0,0,0.252,0,0,0.364,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.329,0,0,0,0,0,0,0,0.332,0,0,0",
+          "hat": "drums steps=0,0,0.145,0,0,0,0.198,0,0,0,0.135,0,0,0,0.201,0",
+          "bar": "C#m9 F#7sus4@3"
+        },
+        {
+          "lead": "D#5/4.@0.814 B4/8@0.761 G#4/8@0.775 B4/8@0.771 E5/8@0.757 F#5/8@0.762",
+          "gtr": "r/8 A#3/8@0.569 B3/8@0.584 F#4/8@0.591 r/4 r/8 E3/8@0.594",
+          "pno": "F#3+A#3+B3/4@0.538 r/8 F#3+A#3+B3/8@0.393 E3+G#3+B3/4@0.484 r/8 E3+G#3+B3/8@0.412",
+          "str": "A#3+D#4+F#4/2@0.613 G#3+B3+E4/2@0.632",
+          "bass": "G#1/4.@0.573 G#2/8@0.414 F#2/4@0.53 r/8 F#2/8@0.427",
+          "kick": "drums steps=0.481,0,0,0,0,0,0,0,0,0,0.356,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.347,0,0,0,0,0,0,0,0.341,0,0,0.191",
+          "hat": "drums steps=0,0,0.136,0,0,0,0.194,0,0,0,0.134,0,0,0,0.207,0",
+          "bar": "G#m9 E/F#@3"
+        }
+      ]
+    },
+    {
+      "id": "sun",
+      "name": "Sunlight",
+      "bars": [
+        {
+          "lead": "G#5/4@0.619 F#5/8@0.604 D#5/8@0.607 C#5/8@0.593 A#4/8@0.59 F#4/8@0.619 E4/8@0.583",
+          "gtr": "r/8 E3/8@0.472 F#3/8@0.45 B3/8@0.467 r/2",
+          "pno": "E3+F#3+B3/4.@0.392 r/8 E3+A#3+C#4/4.@0.395 r/8",
+          "str": "F#3+B3+E4/2@0.366 E3+A#3/2@0.353",
+          "bass": "E2/4.@0.516 r/8 F#2/4@0.461 F#3/8@0.416 r/8",
+          "kick": "drums steps=0.394,0,0,0,0,0,0,0,0,0,0.258,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.243,0,0,0",
+          "hat": "drums steps=0,0,0,0,0,0,0.134,0,0,0,0,0,0,0,0,0",
+          "bar": "Eadd9 F#7@3"
+        },
+        {
+          "lead": "B3/8@0.588 D#4/8@0.605 F#4/8@0.589 C#5/8@0.598 B4/2@0.645",
+          "gtr": "r/2 r/8 F#3/8@0.458 C#4/4@0.476",
+          "pno": "B2+F#3+C#4+D#4/2.@0.458;arp=up r/4",
+          "str": "F#3+B3+D#4/2.@0.353 r/4",
+          "bass": "B1/2.@0.518 r/4",
+          "kick": "drums steps=0.303,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "silent",
+          "bar": "ramp=54:1 Badd9"
+        }
+      ]
+    }
+  ]
+}

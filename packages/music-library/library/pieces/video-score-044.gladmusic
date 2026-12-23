@@ -1,0 +1,130 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Softly Bound",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 99, "key": "D major", "timeSig": [4, 4]},
+  "seed": 44099,
+  "form": ["a"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody (piano)", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.36, "decay": 2.2, "release": 0.45}}, "mix": {"gainDb": 8.463, "pan": 0.08, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "plh", "name": "Piano, left hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.3, "decay": 1.8, "release": 0.4}}, "mix": {"gainDb": 7.463, "pan": -0.04, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "thumb", "name": "Nylon guitar, bass", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.42, "decay": 2, "release": 0.6}}, "mix": {"gainDb": 5.463, "pan": -0.24, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "fingers", "name": "Nylon guitar, chords", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.44, "decay": 1.8, "release": 0.5}}, "mix": {"gainDb": 3.463, "pan": -0.3, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "vla", "name": "Low viola", "kind": "notes", "instrument": {"preset": "viola", "params": {"brightness": 0.4}}, "mix": {"gainDb": 8.963, "pan": 0.28, "reverbSend": 0.3, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 0.87, "preDelayMs": 22, "damping": 0.62, "wet": 0.21},
+    "driveDb": 0,
+    "gainDb": -2,
+    "limiter": true,
+    "compression": 0.18
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "The missing eighth, and the waltz",
+      "bars": [
+        {
+          "mel": "B4/4@0.55 A4/8@0.46 D5/4@0.37",
+          "plh": "G2+D3/2~@0.28;chordVel=0.24 G2+D3/8@0.28;chordVel=0.24 v2: r/4. B3/4@0.2",
+          "bar": "timeSig=5/8 Gmaj9"
+        },
+        {
+          "mel": "B4/4@0.6 A4/8@0.5 E5/4~@0.61",
+          "plh": "A2+E3/2~@0.3;chordVel=0.24 A2+E3/8~@0.3;chordVel=0.24 v2: r/4. G3/4~@0.22",
+          "vla": "E3/2~@0.34;(1 E3/8~@0.34",
+          "bar": "A9"
+        },
+        {
+          "mel": "E5/8.@0.61 r/16 B4/4.@0.85 A4/8@0.63 F#5/4@0.68",
+          "plh": "A2+E3/8.@0.3;chordVel=0.24 r/16 D2+D3/2~@0.44;chordVel=0.34 D2+D3/8@0.44;chordVel=0.34 r/8 v2: G3/8.@0.22 r/2. r/16",
+          "thumb": "r/4 D3/2~@0.62 D3/8@0.62 r/8",
+          "fingers": "r/2 A3+D4+F#4/8.@0.3;chordVel=0.38,0.36 r/16 D4+F#4/8.@0.28;chordVel=0.3 r/16",
+          "vla": "E3/4@0.34 F#3/2@0.38;1) r/4",
+          "bar": "timeSig=8/8 A9 D@3"
+        },
+        {
+          "mel": "E5/2@0.79 C#5/4@0.46",
+          "thumb": "C#3/2@0.52 F#2/8.@0.26 r/16",
+          "fingers": "r/4 G3+B3+E4/8.@0.3;chordVel=0.3,0.38 r/16 A#3+E4/8@0.18;chordVel=0.24 r/8",
+          "vla": "B3/2@0.36;(1 A#3/4@0.28",
+          "bar": "timeSig=6/8 C#m7b5 F#7@5"
+        },
+        {
+          "mel": "D5/4.@0.69 C#5/8@0.46 A5/4@0.69",
+          "plh": "B1+B2/2@0.52;chordVel=0.44 r/4",
+          "thumb": "B2/2@0.62 r/4",
+          "fingers": "F#3+A3+D4+F#4/4@0.36;arp=up;chordVel=0.3,0.42,0.4 A3+D4+F#4/8.@0.24;chordVel=0.32,0.3 r/4 r/16",
+          "vla": "B3/2@0.32 A3/4@0.2;1)",
+          "bar": "Bm7"
+        },
+        {
+          "mel": "D5+B5/4.@0.43;chordVel=0.81 A5/8@0.65 D5/4@0.55",
+          "plh": "G1+G2+D3/2~@0.6;chordVel=0.55,0.42 G1+G2+D3/8.@0.6;chordVel=0.55,0.42 r/16",
+          "thumb": "G2/2~@0.54 G2/8.@0.54 r/16",
+          "fingers": "D3+G3+B3+F#4/4.@0.5;arp=up;chordVel=0.4,0.38,0.48 G3/8@0.32 B3/8@0.34 D4/8@0.42",
+          "vla": "B3/4.@0.54;(1 C#4/8@0.5 D4/4~@0.46",
+          "bar": "Gmaj9"
+        },
+        {
+          "mel": "E5/8@0.67 F#5/8@0.59 B4+G5/4@0.6;chordVel=0.85 C#5/4@0.39",
+          "thumb": "E2/2@0.42 A2/8.@0.24 r/16",
+          "fingers": "r/4 G3+B3+D4/8.@0.28;chordVel=0.28,0.38 r/16 G3+C#4/8@0.18;chordVel=0.22 r/8",
+          "vla": "D4/8@0.46;1) r/2 A3/8@0.2;(1",
+          "bar": "Em9 A7@5"
+        },
+        {
+          "mel": "D5/2.@0.46",
+          "plh": "A#1+A#2/2.@0.44;chordVel=0.36",
+          "thumb": "A#2/2.@0.44",
+          "fingers": "r/8 A3/8@0.2 D4/8@0.33 F4/8@0.38 D4/8@0.3 A3/8@0.17",
+          "vla": "G3/4.@0.8 F3/8@0.68 D4/4@0.84",
+          "bar": "Bbmaj7"
+        },
+        {
+          "mel": "r/4 A#4/8@0.79 A4/8@0.6 D5/4~@0.41",
+          "plh": "G2+D3/4@0.36;chordVel=0.26 r/2",
+          "thumb": "G2/4.@0.3 r/4.",
+          "fingers": "r/8 G3/8@0.24 D4/4@0.34 r/4",
+          "vla": "C4/2@0.76 A#3/4@0.5",
+          "bar": "Gm9"
+        },
+        {
+          "mel": "D5/8@0.41 r/8 A#4/8@0.76 A4/8@0.52 E5/8.@0.48 r/16",
+          "thumb": "A2/4.@0.24 r/4.",
+          "fingers": "r/4 D4+G4/8.@0.26;chordVel=0.24 r/16 C#4+G4/8@0.2;chordVel=0.18 r/8",
+          "vla": "A3/2@0.24 G3/4@0.26",
+          "bar": "A7b9"
+        },
+        {
+          "mel": "B4+B5/4.@0.85;chordVel=0.65 A4+A5/8@0.65;chordVel=0.59 F#5+F#6/4@0.78;chordVel=0.43",
+          "plh": "D2+D3/8@0.6;chordVel=0.5 A2/8@0.38 D3/8@0.4 F#3/8@0.42 F#2+F#3/8@0.44;chordVel=0.36 C4/8@0.42",
+          "thumb": "D3/2@0.72 F#2/4@0.38",
+          "fingers": "A3+D4+F#4/4@0.38;arp=up;chordVel=0.52,0.5 A3+D4+F#4/8.@0.27;chordVel=0.38,0.37 r/16 A3+C4+F#4/8.@0.24;chordVel=0.3,0.32 r/16",
+          "vla": "F#3/2@0.5 A3/4@0.27;1)",
+          "bar": "D D7/F#@5"
+        },
+        {
+          "mel": "E5+E6/2@0.84;chordVel=0.52 C#5+C#6/4@0.57;chordVel=0.47",
+          "plh": "G2/8@0.5 D3/8@0.38 G3/8@0.4 A#3/8@0.42 A2/8@0.42 G3/8@0.32",
+          "thumb": "G2/2@0.4 A2/4@0.27",
+          "fingers": "r/4 A#3+D4+E4/8.@0.3;chordVel=0.38,0.36 r/16 G3+C#4+E4/8.@0.22;chordVel=0.3,0.28 r/16",
+          "vla": "A#3/2@0.35;(1 A3/4@0.23",
+          "bar": "Gm6 A7@5"
+        },
+        {
+          "mel": "D5/2.@0.62",
+          "plh": "D2+A2+F#3/2.@0.46;arp=up;chordVel=0.34,0.3",
+          "thumb": "D3/2.@0.5",
+          "fingers": "A3+D4+F#4/2.@0.3;arp=up;chordVel=0.4,0.4",
+          "vla": "B3/4@0.48 A3/8@0.28 D4/4.@0.42;1)",
+          "bar": "D"
+        }
+      ]
+    }
+  ]
+}

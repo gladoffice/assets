@@ -1,0 +1,398 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Porcelain Dusk",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 109, "key": "Bb minor", "timeSig": [3, 4]},
+  "seed": 120202,
+  "form": ["minuet", "again", "trio", "wedge", "home", "coda"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody (harpsichord, right hand)", "kind": "notes", "instrument": {"preset": "harpsichord", "params": {"brightness": 0.4, "decay": 1.6, "release": 0.12, "coupler": 0.05}}, "mix": {"gainDb": 2.368, "pan": 0.06, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "left", "name": "Harpsichord, left hand", "kind": "notes", "instrument": {"preset": "harpsichord", "params": {"brightness": 0.4, "decay": 1.6, "release": 0.12, "coupler": 0}}, "mix": {"gainDb": 0.368, "pan": -0.06, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "fl", "name": "Traverso (flute)", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.04, "release": 0.18, "brightness": 0.32, "embouchure": 1, "breath": 0.08, "vibratoDepth": 6}}, "mix": {"gainDb": -1.632, "pan": 0.26, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vn", "name": "Muted violins and violas", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.34, "release": 0.35, "vibrato": 6, "players": 5}}, "mix": {"gainDb": -2.632, "pan": -0.34, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "lute", "name": "Theorbo (gut-string lute)", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.45, "decay": 1.3, "release": 0.35}}, "mix": {"gainDb": -4.632, "pan": 0.4, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "vc", "name": "Cello continuo", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.4, "release": 0.25, "vibrato": 5}}, "mix": {"gainDb": -0.132, "pan": -0.12, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.1, "preDelayMs": 20, "damping": 0.52, "wet": 0.25},
+    "driveDb": 4,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "minuet",
+      "name": "Minuet: the falling phrase and its reply",
+      "bars": [
+        {
+          "mel": "Db5/2@0.624 C5/8@0.558 Bb4/8@0.453",
+          "left": "r/4 F3/8@0.397 Bb3/8@0.263 F3/4@0.393 v2: Bb2/2@0.528 Db3/4@0.238",
+          "bar": "Bbm Bbm/Db@3"
+        },
+        {
+          "mel": "A4/4.@0.837 Bb4/8@0.405 F4/4@0.322",
+          "left": "r/4 F3/8@0.37 Eb4/8@0.297 C4/4@0.231 v2: C3/2@0.413 A2/4@0.263",
+          "bar": "F7/C F7/A@3"
+        },
+        {
+          "left": "r/4 F3/8@0.338 Bb3/8@0.228 Db4/4@0.276",
+          "fl": "Bb4/2@0.437;(1 C5/8@0.464 Db5/8@0.438",
+          "vc": "Ab2/2.@0.395",
+          "bar": "Bbm/Ab"
+        },
+        {
+          "left": "r/4 Eb3/8@0.287 Bb3/8@0.267 Eb4/4@0.374",
+          "fl": "Eb5/4.@0.624 Db5/8@0.45 Gb5/4@0.49;1)",
+          "vc": "Gb2/2.@0.437",
+          "bar": "Ebm/Gb"
+        },
+        {
+          "mel": "F5/4@0.702 Eb5/8@0.536 Db5/8@0.485 Bb4/4@0.413",
+          "left": "r/4 Ab3/8@0.32 Db4/8@0.303 F3/4@0.401 v2: Db3/2.@0.369",
+          "bar": "Db"
+        },
+        {
+          "left": "r/4 Gb3/8@0.314 Bb3/8@0.267 Eb4/4@0.367",
+          "fl": "Gb5/8@0.541;(1 Ab5/8@0.459 Bb5/2@0.588;1)",
+          "vc": "Eb2/2.@0.437",
+          "bar": "Ebm"
+        },
+        {
+          "mel": "C5/4@0.786 Bb4/8@0.503 G4/8@0.511 E4/4@0.413",
+          "left": "r/4 C3/8@0.401 G3/8@0.288 Bb3/4@0.273 v2: E2/2@0.367 C2/4@0.363",
+          "bar": "C7/E"
+        },
+        {
+          "mel": "F4/2@0.424 r/4",
+          "left": "r/4 C3/8@0.33 F3/8@0.293 A3/4@0.27 v2: F2/2.@0.341",
+          "vc": "r/4 F3/8@0.379;(1 Eb3/8@0.36 Db3/8@0.405 C3/8@0.384;1)",
+          "bar": "F F7@3"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "name": "Again, ornamented, and on into D flat major",
+      "bars": [
+        {
+          "mel": "F4+Db5/4.@0.339;arp=up;chordVel=0.672 Eb5/16@0.467 Db5/16@0.432 C5/8@0.602 Bb4/8@0.489",
+          "left": "r/8 F3/8@0.369 Bb3/8@0.291 F3/8@0.369 Bb3/8@0.291 F3/8@0.369 v2: Bb2/2@0.528 Db3/4@0.311",
+          "vc": "Bb2/2@0.395;(1 Db3/4@0.372",
+          "bar": "Bbm Bbm/Db@3"
+        },
+        {
+          "mel": "A4/4@0.904 C5/8@0.558 Bb4/8@0.441 F4/4@0.351",
+          "left": "r/8 F3/8@0.358 C4/8@0.32 F3/8@0.336 Eb4/8@0.318 C4/8@0.266 v2: C3/2@0.426 A2/4@0.34",
+          "vc": "C3/2@0.395 A2/4@0.385;1)",
+          "bar": "F7/C F7/A@3"
+        },
+        {
+          "left": "r/8 F3/8@0.307 Bb3/8@0.245 Db4/8@0.251 Bb3/8@0.251 F3/8@0.322",
+          "fl": "Bb4/4.@0.478;(1 Db5/8@0.459 C5/8@0.516 Db5/8@0.489",
+          "vn": "Db4+F4/2.@0.261;chordVel=0.224",
+          "vc": "Ab2/2.@0.416",
+          "bar": "Bbm/Ab"
+        },
+        {
+          "left": "r/8 Eb3/8@0.253 Bb3/8@0.279 Db4/8@0.294 Bb3/4@0.302",
+          "fl": "Eb5/4.@0.699 Db5/8@0.477 Bb5/4@0.51;1)",
+          "vn": "Bb3+Eb4/2.@0.236;chordVel=0.261",
+          "vc": "G2/2.@0.458",
+          "bar": "Eb7/G"
+        },
+        {
+          "mel": "Ab5/4@0.849 Gb5/8@0.529 Eb5/8@0.484 C5/4@0.458",
+          "left": "r/8 Eb3/8@0.299 Ab3/8@0.32 C4/8@0.321 Ab3/8@0.302 Eb3/8@0.267 v2: Gb2/2.@0.423",
+          "vn": "C4+Eb4/2.@0.297;chordVel=0.299",
+          "vc": "Gb2/2.@0.478",
+          "bar": "Ab7/Gb"
+        },
+        {
+          "mel": "Db5/4@0.46 r/2",
+          "left": "r/8 Db3/8@0.275 Ab3/8@0.296 Db4/8@0.294 Ab3/4@0.308",
+          "fl": "F5/8@0.582;(1 Gb5/8@0.495 Ab5/2@0.635;1)",
+          "vn": "Db4+F4/2.@0.356;chordVel=0.306",
+          "vc": "F2/2.@0.437",
+          "bar": "Db/F"
+        },
+        {
+          "mel": "Gb5/8@0.666 F5/8@0.471 Eb5/4.@0.511;orn=invertedMordent,upper=F5 Db5/8@0.418",
+          "left": "Gb2/4@0.401 Ab2/4@0.36 Ab3/4@0.296",
+          "fl": "Bb5/4@0.52 Gb5/4.@0.464;(1 F5/8@0.39;1)",
+          "vn": "Db4+Gb4/4@0.379;chordVel=0.261 C4+Gb4/2@0.262;chordVel=0.23",
+          "vc": "Gb2/4@0.437 Ab2/2@0.392",
+          "bar": "Ebm7/Gb Ab7@2"
+        },
+        {
+          "mel": "F4+Db5/2@0.232;arp=up;chordVel=0.46 r/4",
+          "left": "Db3/4@0.311 Ab2/4@0.243 Db2/4@0.22",
+          "fl": "F5/2@0.437 r/4",
+          "vn": "Db4+F4/2.@0.308;chordVel=0.265",
+          "lute": "r/2 Ab3/8@0.216 Db4/8@0.365",
+          "vc": "Db3/2@0.374 r/4",
+          "bar": "Db"
+        }
+      ]
+    },
+    {
+      "id": "trio",
+      "name": "Trio: the flute over a drone in D flat major",
+      "bars": [
+        {
+          "fl": "F5/2@0.458;(1 Gb5/8@0.497 Ab5/8@0.471;1)",
+          "lute": "r/8 Ab3/8@0.245 Db4/8@0.485 F4/8@0.427 Db4/8@0.493 Ab3/8@0.254 v2: Db3/2.@0.592",
+          "vc": "Db2/2.~@0.333",
+          "bar": "Db"
+        },
+        {
+          "fl": "Bb5/2@0.674;(1 Ab5/4@0.503;1)",
+          "lute": "r/8 Bb3/8@0.264 Db4/8@0.493 Gb4/8@0.369 Db4/8@0.485 Bb3/8@0.255 v2: Db3/2.@0.621",
+          "vc": "Db2/2.@0.354",
+          "bar": "Gb/Db"
+        },
+        {
+          "fl": "Gb5/4.@0.52;(1 F5/8@0.414 Eb5/4@0.438;1)",
+          "lute": "r/8 C4/8@0.375 Eb4/8@0.418 Gb4/8@0.342 Eb4/8@0.403 C4/8@0.35 v2: Db3/2.@0.592",
+          "vc": "Db2/2.~@0.333",
+          "bar": "Ab7/Db"
+        },
+        {
+          "mel": "r/4 Ab5/8@0.502 F5/8@0.351 Db5/8@0.408 Ab4/8@0.257",
+          "fl": "F5/2@0.437 r/4",
+          "lute": "r/8 Ab3/8@0.223 F4/4@0.424 r/4 v2: Db3/2@0.533 r/4",
+          "vc": "Db2/2@0.312 r/4",
+          "bar": "Db"
+        },
+        {
+          "fl": "Ab5/2@0.52;(1 Bb5/8@0.581 B5/8@0.555;1)",
+          "vn": "Db4+F4/2.@0.237;chordVel=0.204",
+          "lute": "r/8 F3/8@0.42 Ab3/8@0.274 Db4/8@0.46 F4/8@0.484 Db4/8@0.474 v2: B2/2.@0.482",
+          "vc": "B2/2.@0.374",
+          "bar": "Db7/Cb"
+        },
+        {
+          "mel": "r/4 Db6/8@0.535 Bb5/8@0.466 Gb5/8@0.407 Db5/8@0.313",
+          "fl": "Db6/2@0.799;(1 Bb5/4@0.575;1)",
+          "vn": "Db4+Gb4/2.@0.332;chordVel=0.228",
+          "lute": "r/8 Gb3/8@0.382 Db4/4@0.516 r/4 v2: Bb2/2@0.373 r/4",
+          "vc": "Bb2/2.@0.437",
+          "bar": "Gb/Bb"
+        },
+        {
+          "fl": "Ab5/4@0.699;(1 Gb5/8@0.503 F5/8@0.441 Eb5/4@0.457;1)",
+          "vn": "Eb4+Gb4/4@0.206;chordVel=0.212 C4+Gb4/2@0.21;chordVel=0.184",
+          "lute": "Eb3/8@0.569 Bb3/8@0.259 Gb3/8@0.381 C4/8@0.372 Eb4/8@0.411 C4/8@0.353 v2: r/4 Ab2/2@0.292",
+          "vc": "Eb2/4@0.416 Ab2/2@0.372",
+          "bar": "Ebm7 Ab7@2"
+        },
+        {
+          "mel": "r/4 F5/8@0.373 Eb5/8@0.356 Db5/8@0.396 Bb4/8@0.295",
+          "fl": "Db5/2@0.437 r/4",
+          "vn": "Db4+F4/2.@0.237;chordVel=0.204",
+          "lute": "r/8 Ab3/8@0.213 F4/4@0.386 r/4 v2: Db3/2@0.533 r/4",
+          "vc": "Db3/2@0.354 r/4",
+          "bar": "tempo=106 Db"
+        }
+      ]
+    },
+    {
+      "id": "wedge",
+      "name": "The falling phrase to and fro, higher each time",
+      "bars": [
+        {
+          "mel": "Gb5/2@0.577 F5/8@0.45 Eb5/8@0.427",
+          "left": "Eb3/4@0.299 Gb3+Bb3/4@0.204;chordVel=0.218 Gb3+Bb3/4@0.208;chordVel=0.222",
+          "vn": "Bb3+Gb4/2.@0.185;chordVel=0.179",
+          "vc": "Eb3/2.@0.416",
+          "bar": "tempo=109 Ebm"
+        },
+        {
+          "mel": "Bb4/4@0.406 r/2",
+          "left": "D3/4@0.321 F3+Bb3/4@0.276;chordVel=0.236 F3+Bb3/4@0.287;chordVel=0.244",
+          "fl": "Ab5/2@0.624;(1 Gb5/8@0.503 F5/8@0.465",
+          "vn": "Bb3+F4/2.@0.219;chordVel=0.265",
+          "vc": "D3/2.@0.437",
+          "bar": "Bb7/D"
+        },
+        {
+          "mel": "Bb5/2@0.853 Ab5/8@0.542 Gb5/8@0.429",
+          "left": "Db3/4@0.369 Gb3+Bb3/4@0.242;chordVel=0.258 Gb3+Bb3/4@0.246;chordVel=0.262",
+          "fl": "Gb5/4@0.541;1) r/2",
+          "vn": "Eb4+Gb4/2.@0.254;chordVel=0.261",
+          "lute": "r/4 Bb3/8@0.262 Eb4/8@0.387 Gb4/8@0.392 Eb4/8@0.407",
+          "vc": "Db3/2.@0.478",
+          "bar": "Ebm/Db"
+        },
+        {
+          "mel": "Eb5/4@0.51 r/2",
+          "left": "C3/4@0.501 Gb3+Bb3/4@0.262;chordVel=0.28 Gb3+Eb4/4@0.275;chordVel=0.364",
+          "fl": "C6/2@0.799;(1 Bb5/8@0.719 Ab5/8@0.681;1)",
+          "vn": "Gb4+Bb4/2.@0.263;chordVel=0.458",
+          "lute": "r/8 Gb3/8@0.376 Bb3/8@0.303 Eb4/8@0.447 Bb3/8@0.317 Gb3/8@0.411",
+          "vc": "C3/2.@0.52",
+          "bar": "Cm7b5"
+        },
+        {
+          "mel": "Gb5/2@0.799 F5/8@0.604 Eb5/8@0.569",
+          "left": "B2/4@0.582 Gb3+B3+Eb4/4@0.352;chordVel=0.346,0.466 Gb3+B3/4@0.262;chordVel=0.303",
+          "fl": "Eb6/2@0.973;(1 Db6/8@0.647 B5/8@0.567",
+          "vn": "Gb4+B4/2.@0.332;chordVel=0.499",
+          "lute": "r/8 Gb3/8@0.414 B3/8@0.376 Eb4/8@0.457 Gb4/8@0.444 Eb4/8@0.443",
+          "vc": "B2/2.@0.603",
+          "bar": "Cb"
+        },
+        {
+          "mel": "Db5/4@0.66 F6/8@0.7 Db6/8@0.502 Bb5/8@0.598 F5/8@0.43",
+          "left": "Db3/2@0.388 r/4",
+          "fl": "Bb5/2@0.624;1) r/4",
+          "vn": "F4+Bb4/2@0.329;chordVel=0.458 r/4",
+          "lute": "r/8 F3/8@0.437 Bb3/8@0.28 Db4/8@0.427 r/4",
+          "vc": "Db3/2.@0.52",
+          "bar": "Bbm/Db"
+        },
+        {
+          "mel": "Eb5/8@0.49 C5/8@0.472 A4/8@0.57 F4/8@0.35 Eb4/4@0.303",
+          "fl": "A5/2@0.499;(1 F5/4@0.418;1)",
+          "vc": "C3/2.@0.416",
+          "bar": "F7/C"
+        },
+        {
+          "fl": "F5/2@0.416 r/4",
+          "lute": "r/8 C3/8@0.39 A3/8@0.192 C4/8@0.277 Eb4/4@0.295 v2: F2/2.@0.361",
+          "vc": "F2/2@0.333 r/4",
+          "bar": "tempo=100 F7"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Return: keyboard and flute fall together",
+      "bars": [
+        {
+          "mel": "Db6/2@0.648 C6/8@0.496 Bb5/8@0.519",
+          "left": "r/4 F3/8@0.389 Bb3/8@0.259 Db4/4@0.311 v2: Bb2/2.@0.513",
+          "fl": "F5/2@0.395;(1 Eb5/8@0.366 Db5/8@0.334",
+          "bar": "tempo=109 Bbm"
+        },
+        {
+          "mel": "A5/4.@0.805 Bb5/8@0.476 F5/4@0.323",
+          "left": "r/4 C3/8@0.378 F3/8@0.341 Eb4/4@0.256 v2: F2/2.@0.375",
+          "fl": "C5/4.@0.385 Db5/8@0.365 A4/4@0.408;1)",
+          "bar": "F7"
+        },
+        {
+          "fl": "Bb4/2@0.458;(1 C5/8@0.497 Db5/8@0.471",
+          "vn": "Db4+F4/2.@0.237;chordVel=0.204",
+          "lute": "r/8 F3/8@0.378 Bb3/8@0.257 Db4/8@0.416 F4/8@0.439 Db4/8@0.431",
+          "vc": "Bb2/2@0.416;(1 Ab2/4@0.418;1)",
+          "bar": "Bbm Bbm/Ab@3"
+        },
+        {
+          "fl": "Eb5/4.@0.674 Db5/8@0.513 Gb5/4@0.568;1)",
+          "vn": "Bb3+Eb4/2.@0.219;chordVel=0.243",
+          "lute": "r/8 Eb3/8@0.473 Bb3/8@0.28 Eb4/8@0.407 Gb4/8@0.405 Eb4/8@0.414",
+          "vc": "Gb2/2.@0.458",
+          "bar": "Ebm/Gb"
+        },
+        {
+          "mel": "F6/4@0.93 Eb6/8@0.647 Db6/8@0.545 Bb5/4@0.495",
+          "left": "r/4 Ab3/8@0.344 Db4/8@0.329 F3/4@0.441 v2: Db3/2.@0.388",
+          "fl": "Ab5/4@0.749;(1 Gb5/8@0.595 F5/8@0.549 Db5/4@0.601;1)",
+          "vn": "Db4+Ab4/2.@0.403;chordVel=0.305",
+          "vc": "Db3/2.@0.52",
+          "bar": "Db"
+        },
+        {
+          "mel": "r/4 Gb5/8@0.482 Eb5/8@0.492 Db5/8@0.572 Bb4/8@0.445",
+          "fl": "Gb5/8@0.645;(1 Ab5/8@0.54 Bb5/2@0.682;1)",
+          "vn": "Bb3+Gb4/2.@0.286;chordVel=0.277",
+          "lute": "r/8 Bb3/8@0.264 Eb4/8@0.447 Gb4/8@0.369 Eb4/4@0.44 v2: Eb3/2.@0.569",
+          "vc": "Eb3/2.@0.499",
+          "bar": "Ebm"
+        },
+        {
+          "mel": "Db6/8@0.792 Bb5/8@0.635 C6/4.@0.584;orn=invertedMordent,upper=Db6 Bb5/8@0.556",
+          "left": "F2/4@0.432 F3/4@0.425 A3/4@0.353",
+          "fl": "F5/4@0.52 Eb5/4.@0.464;(1 Db5/8@0.39;1)",
+          "vn": "Db4+F4/4@0.379;chordVel=0.326 C4+Eb4/2@0.262;chordVel=0.264",
+          "vc": "F2/2.@0.478",
+          "bar": "Bbm/F F7@2"
+        },
+        {
+          "mel": "Bb5/2@0.619 r/4",
+          "left": "r/4 Db3/8@0.275 Gb3/8@0.251 Bb3/4@0.239 v2: Gb2/2.@0.356",
+          "fl": "Db5/2@0.437 r/4",
+          "vn": "Bb3+Db4/2.@0.219;chordVel=0.363",
+          "vc": "Gb2/2.@0.437",
+          "bar": "Gb"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: the first phrase alone, the last reply",
+      "bars": [
+        {
+          "left": "r/4 Gb3/8@0.283 Bb3/8@0.235 Eb4/4@0.318 v2: Eb3/2.@0.28",
+          "fl": "Gb5/2@0.599;(1 F5/8@0.431 Eb5/8@0.387;1)",
+          "vn": "Bb3+Eb4/2.@0.168;chordVel=0.187",
+          "vc": "Eb2/2.@0.416",
+          "bar": "Ebm"
+        },
+        {
+          "mel": "Eb5/2@0.541 Db5/8@0.396 C5/8@0.415",
+          "left": "r/4 Gb3/8@0.283 Bb3/8@0.235 Gb3/4@0.221 v2: C3/2.@0.376",
+          "vc": "C2/2.@0.395",
+          "bar": "Cm7b5"
+        },
+        {
+          "mel": "Bb4/4@0.416 A4/4.@0.543 r/8",
+          "left": "r/4 C3/8@0.354 Eb3/8@0.242 F3/4@0.354 v2: F2/2.@0.341",
+          "fl": "Db5/4@0.437;(1 C5/4.@0.379;orn=invertedMordent,upper=Db5 Bb4/8@0.303",
+          "vn": "Bb3+Db4/4@0.185;chordVel=0.307 C4+Eb4/2@0.187;chordVel=0.188",
+          "vc": "F2/2.@0.395",
+          "bar": "Bbm/F F7@2"
+        },
+        {
+          "mel": "Db5/2@0.528 C5/8@0.47 Bb4/8@0.381",
+          "left": "r/4 F3/8@0.346 Bb3/8@0.228 F3/4@0.338 v2: Bb2/2@0.466 Db3/4@0.205",
+          "fl": "Bb4/4@0.333;1) r/2",
+          "vc": "Bb2/2@0.333 r/4",
+          "bar": "Bbm Bbm/Db@3"
+        },
+        {
+          "mel": "A4/4.@0.703 Bb4/8@0.333 F4/4@0.262",
+          "left": "r/4 F3/8@0.315 Eb4/8@0.253 C4/4@0.197 v2: C3/2@0.351 A2/4@0.224",
+          "bar": "tempo=106 F7/C F7/A@3"
+        },
+        {
+          "left": "r/4 F3/4@0.283 Db4/4@0.226 v2: Bb2/2.@0.373",
+          "fl": "Bb4/2@0.333;(1 C5/8@0.327 Db5/8@0.303",
+          "vn": "Db4+F4/2.@0.19;chordVel=0.163",
+          "vc": "Bb2/2.@0.291",
+          "bar": "tempo=103 Bbm"
+        },
+        {
+          "mel": "r/4 Db5/8@0.276 Bb4/8@0.261 F4/8@0.273 Db4/8@0.191",
+          "fl": "F5/2.~@0.424",
+          "vn": "Db4+F4/2.~@0.213;chordVel=0.184",
+          "vc": "Bb2/2.~@0.291",
+          "bar": "tempo=96 Bbm"
+        },
+        {
+          "mel": "Bb3/2.@0.254",
+          "left": "Bb1+Bb2/2.@0.225;arp=up;chordVel=0.373",
+          "fl": "F5/2.@0.312;1)",
+          "vn": "Db4+F4/2.@0.19;chordVel=0.163",
+          "vc": "Bb2/2.@0.27",
+          "bar": "tempo=88 Bbm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Fern Unfolding",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 88, "key": "C major", "timeSig": [4, 4]},
+  "seed": 550123,
+  "form": ["intro", "theme", "middle", "back", "coda"],
+  "tracks": [
+    {"id": "shamisen", "name": "Main melody: shamisen", "kind": "notes", "instrument": {"preset": "banjo", "params": {"brightness": 0.42, "decay": 2.5, "release": 0.4, "pluckPosition": 0.14}}, "mix": {"gainDb": 4.766, "pan": -0.06, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "shaku", "name": "Shakuhachi, replies", "kind": "notes", "instrument": {"preset": "shakuhachi", "params": {"attack": 0.09, "release": 0.35, "brightness": 0.2, "breath": 1, "vibratoDepth": 16, "vibratoDelay": 0.4}}, "mix": {"gainDb": 2.266, "pan": 0.24, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "koto", "name": "Koto", "kind": "notes", "instrument": {"preset": "koto", "params": {"brightness": 0.5, "decay": 5, "release": 0.6, "pluckPosition": 0.28}}, "mix": {"gainDb": 3.266, "pan": 0.4, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "lowkoto", "name": "Low koto", "kind": "notes", "instrument": {"preset": "koto", "params": {"brightness": 0.42, "decay": 5, "release": 0.6, "pluckPosition": 0.28}}, "mix": {"gainDb": 1.766, "pan": -0.32, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.34, "release": 0.5, "vibrato": 9}}, "mix": {"gainDb": 2.266, "pan": -0.2, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bass", "name": "Plucked double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4}}, "mix": {"gainDb": -0.234, "pan": 0, "reverbSend": 0.1, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "wood", "name": "Woodblock, wooden clappers", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"size": 7, "decay": 1, "brightness": 0.45}}, "mix": {"gainDb": 4.766, "pan": 0.14, "reverbSend": 0.4, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.3, "preDelayMs": 22, "damping": 0.5, "wet": 0.22},
+    "driveDb": 0,
+    "gainDb": -0.5,
+    "limiter": true,
+    "compression": 0.12
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "The curl: koto alone",
+      "bars": [
+        {
+          "koto": "r/4 E5/16@0.5 D5/16@0.42 E5/8@0.5 A5/4@0.64 G5/8@0.54 E5/8@0.46",
+          "lowkoto": "C3+G3+D4/1@0.44;arp=up",
+          "wood": "C4/4@0.5 r/2.",
+          "bar": "Cadd9"
+        }
+      ]
+    },
+    {
+      "id": "theme",
+      "name": "The shamisen leaps a fourth, a fifth, a sixth; the shakuhachi replies",
+      "bars": [
+        {
+          "shamisen": "G4/8@0.54 C5/4.@0.71 A4/8@0.83 G4/8@0.5 C5/4~@0.59",
+          "koto": "r/4 r/8 E4/8@0.37 r/8 D4/8@0.38 r/8 E4/8@0.36",
+          "lowkoto": "C3/4@0.47 r/4 G3/4@0.43 r/4",
+          "bar": "Cadd9"
+        },
+        {
+          "shamisen": "C5/4@0.68 r/2.",
+          "shaku": "r/8 G4/8@0.5;(1 A4/4.@0.62 G4/8@0.54 E4/4@0.46;1)",
+          "koto": "r/8 E4/8@0.35 r/8 C4/8@0.36 r/8 C4/8@0.35 D4/8@0.4 E4/8@0.38",
+          "lowkoto": "A2/4@0.47 r/4 E3/4@0.46 r/4",
+          "bass": "A1/2.@0.49;pizz r/4",
+          "bar": "Am7"
+        },
+        {
+          "shamisen": "G4/8@0.56 D5/4.@0.8 C5/8@0.61 A4/8@0.82 D5/4~@0.69",
+          "koto": "r/4 r/8 A4/8@0.39 r/8 E4/8@0.38 r/8 A4/8@0.37",
+          "lowkoto": "F3/4@0.46 r/4 C4/4@0.45 r/4",
+          "bass": "F1/2.@0.48 C2/4@0.44",
+          "bar": "F6"
+        },
+        {
+          "shamisen": "D5/4@0.69 r/2.",
+          "shaku": "r/8 A4/8@0.54;(1 D5/4.@0.68 C5/8@0.6 A4/4@0.52;1)",
+          "koto": "r/8 D4/8@0.37 r/8 F4/8@0.36 r/4 D4/16@0.42 E4/16@0.45 A4/16@0.48 D5/16@0.52",
+          "lowkoto": "G2/4@0.45 r/4 D3/4@0.45 r/4",
+          "bass": "G1/2@0.49 r/8 G1/8@0.4 D2/4@0.45",
+          "bar": "G7sus4"
+        },
+        {
+          "shamisen": "G4/8@0.6 D5/16@0.53;acciaccatura E5/4.@0.85 D5/8@0.69 C5/8@0.57 E5/8@0.75 G5/8@0.82",
+          "lowkoto": "E3/8@0.5 G3/8@0.42 C4/8@0.46 G3/8@0.44 E3/8@0.49 G3/8@0.44 C4/8@0.47 D4/8@0.43",
+          "cello": "G3/2@0.49;(1 C4/2@0.45",
+          "bass": "E2/2@0.49 E2/4@0.44 r/4",
+          "bar": "C/E"
+        },
+        {
+          "shamisen": "A5/4.@0.92 G5/8@0.76 E5/8@0.71 C5/8@0.55 D5/4@0.69",
+          "lowkoto": "F3/8@0.55 C4/8@0.48 E4/8@0.52 A4/8@0.48 r/8 E4/8@0.48 C4/4@0.5",
+          "cello": "A3/2.@0.5 C4/4@0.46",
+          "bass": "F2/2.@0.5 C2/4@0.44",
+          "bar": "Fmaj7"
+        },
+        {
+          "shamisen": "D5/8@0.69 E5/8@0.73 C5/4@0.59 A4/8@0.77 D5/4.@0.63",
+          "koto": "r/2 r/4 G5/16@0.4 A5/16@0.44 D6/8@0.5",
+          "lowkoto": "D3/8@0.47 A3/8@0.4 C4/8@0.43 F4/8@0.39 G2/4@0.46 D3/4@0.42",
+          "cello": "C4/4@0.46 A3/4@0.43 G3/2@0.44;1)",
+          "bass": "D2/2@0.48 G1/2@0.47",
+          "bar": "Dm7 G7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "In the shade: the shakuhachi calls downwards, the shamisen replies",
+      "bars": [
+        {
+          "shaku": "A4/8@0.5;(1 E4/4.@0.55 F4/8@0.45 A4/8@0.5 B4/4~@0.55",
+          "koto": "r/4 r/8 E5/8@0.31 r/2",
+          "lowkoto": "A2/4@0.36 r/8 E3/8@0.31 A3/4@0.34 r/4",
+          "bar": "Am"
+        },
+        {
+          "shamisen": "r/8 B4/8@0.44 E5/4.@0.63 F5/8@0.52 E5/4~@0.5",
+          "shaku": "B4/4@0.62;1) r/2.",
+          "lowkoto": "E3/4@0.43 r/8 A3/8@0.35 B3/4@0.39 r/4",
+          "bass": "E2/2.@0.42 r/4",
+          "bar": "Esus4"
+        },
+        {
+          "shamisen": "E5/4@0.71 r/2.",
+          "shaku": "C5/8@0.52;(1 F4/4.@0.58 A4/8@0.51 C5/8@0.57 E5/4~@0.67",
+          "koto": "r/4 A5/8@0.37 E5/8@0.34 r/2",
+          "lowkoto": "F3/8@0.45 A3/8@0.38 C4/4@0.42 r/8 C4/8@0.36 F3/4@0.41",
+          "cello": "A3/2@0.44;(1 C4/2@0.42",
+          "bass": "F1/2.@0.46 C2/4@0.39",
+          "bar": "Fmaj7"
+        },
+        {
+          "shamisen": "r/4 G4/4@0.44 G4/8@0.5 G4/8@0.55 G4/16@0.6 G4/16@0.62 G4/16@0.67 G4/16@0.72",
+          "shaku": "E5/8@0.61 D5/4.@0.7 C5/8@0.64 D5/4.@0.72;1)",
+          "koto": "r/2 r/4 D3/32@0.4 E3/32@0.42 G3/32@0.45 A3/32@0.48 C4/32@0.51 D4/32@0.54 E4/32@0.57 A4/32@0.62",
+          "lowkoto": "D3/8@0.49 A3/8@0.42 F4/4@0.48 G2/4@0.5 r/4",
+          "cello": "A3/2@0.55 G3/2@0.51",
+          "bass": "D2/2@0.53 G1/4@0.5 G1/4@0.47",
+          "bar": "Dm7 G7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "Unfolding: every leap at once, up to the octave",
+      "bars": [
+        {
+          "shamisen": "G4/8@0.72 C5/4.@0.85 G4/8@0.66 D5/4.@0.91",
+          "shaku": "E4/2@0.44;(1 G4/2@0.48",
+          "koto": "r/4 r/16 A4/16@0.45 E4/16@0.42 D4/16@0.42 r/4 r/16 D5/16@0.43 A4/16@0.44 D4/16@0.42",
+          "lowkoto": "C3/8@0.55 G3/8@0.46 E4/8@0.51 G3/8@0.46 B2/8@0.53 G3/8@0.46 D4/8@0.51 G3/8@0.46",
+          "cello": "E3/2@0.59 D3/2@0.54",
+          "bass": "C2/2@0.58 B1/2@0.57",
+          "wood": "C4/4@0.5 r/2.",
+          "bar": "C G/B@3"
+        },
+        {
+          "shamisen": "G4/8@0.7 E5/4.@0.94 G4/8@0.7 A5/16@0.57;acciaccatura G5/4.@0.94",
+          "shaku": "A4/4.@0.51 B4/8@0.54 C5/2@0.57",
+          "koto": "r/4 r/16 A5/16@0.42 E5/16@0.43 D5/16@0.43 r/4 r/16 E6/16@0.52 D6/16@0.48 A5/16@0.42",
+          "lowkoto": "A2/8@0.57 E3/8@0.46 C4/8@0.52 E3/8@0.45 G2/8@0.52 E3/8@0.48 C4/8@0.48 E4/8@0.47",
+          "cello": "C3/2@0.58 E3/2@0.58",
+          "bass": "A1/2@0.61 G1/2@0.57",
+          "bar": "Am7 C/G@3"
+        },
+        {
+          "shamisen": "A5/8@0.88 C5+C6/4.@0.48;chordVel=0.95 A5/8@0.86 G5/8@0.78 E5/4@0.77",
+          "shaku": "C5/4.@0.59 E5/8@0.62 D5/4@0.56 C5/4@0.51",
+          "koto": "A5/8@0.5 r/4. r/4 E6/16@0.48 D6/16@0.44 C6/16@0.42 A5/16@0.42",
+          "lowkoto": "F3/8@0.58 C4/8@0.52 E4/8@0.53 A4/8@0.51 E3/8@0.57 G3/8@0.52 C4/8@0.54 D4/8@0.51",
+          "cello": "A3/2@0.61 G3/2@0.6",
+          "bass": "F1/2@0.62 E1/2@0.58",
+          "bar": "Fmaj7 C/E@3"
+        },
+        {
+          "shamisen": "D5/8@0.71 E5/8@0.77 C5/4@0.63 A4/8@0.81 D5/4@0.69 B4/8@0.56",
+          "shaku": "A4/2@0.54;1) r/2",
+          "lowkoto": "D3/8@0.5 A3/8@0.4 C4/8@0.47 F4/8@0.42 G2/8@0.45 D3/8@0.4 F3/8@0.46 B3/8@0.44",
+          "cello": "F3/2@0.49 F3/4@0.48 D3/4@0.48",
+          "bass": "D2/2@0.54 G1/2@0.49",
+          "bar": "tempoAt=144:84 Dm7 G7@3"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Home, and the first leap an octave higher",
+      "bars": [
+        {
+          "shamisen": "C5/2@0.59 r/2",
+          "shaku": "r/8 G4/8@0.5;(1 A4/4.@0.6 B4/8@0.56 C5/4~@0.54",
+          "lowkoto": "C3/8@0.45 G3/8@0.37 D4/8@0.44 E4/8@0.38 r/2",
+          "cello": "E3/1@0.43",
+          "bass": "C2/2.@0.48 r/4",
+          "bar": "tempo=81 tempoAt=144:75 C"
+        },
+        {
+          "shamisen": "r/4 G5/8@0.56 C6/8~@0.82 C6/2@0.67",
+          "shaku": "C5/2@0.62;1) r/2",
+          "koto": "r/2 G5/8@0.36 D6/8@0.38 E6/4@0.42",
+          "lowkoto": "C3+G3+E4/1@0.42;arp=up",
+          "cello": "E3/2.@0.39;1) r/4",
+          "bass": "C2/1@0.43",
+          "wood": "r/4 r/8 C4/8@0.4 r/2",
+          "bar": "tempo=69 C"
+        }
+      ]
+    }
+  ]
+}

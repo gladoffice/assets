@@ -1,0 +1,93 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Pixel Gauntlet",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 160, "key": "C minor", "timeSig": [3, 4]},
+  "seed": 80816,
+  "form": ["challenge", "reply", "clash", "unison"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: Square Lead", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"cutoff": 5200, "attack": 0.004, "release": 0.07, "vibratoDepth": 9, "vibratoRate": 5.5}}, "mix": {"gainDb": -0.917, "pan": -0.08, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bell", "name": "Bell Replies", "kind": "notes", "instrument": {"preset": "bell", "params": {"decay": 1.5, "release": 0.65}}, "mix": {"gainDb": 5.383, "pan": 0.16, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "pulse", "name": "Second Pulse", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"cutoff": 2600, "attack": 0.004, "release": 0.06, "vibratoDepth": 0}}, "mix": {"gainDb": -8.917, "pan": 0.28, "reverbSend": 0.12, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "FM Bass", "kind": "notes", "instrument": {"preset": "fmBass", "params": {"index": 3, "damping": 0.1, "decay": 3}}, "mix": {"gainDb": -2.917, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "kick", "name": "Kick", "kind": "notes", "instrument": {"preset": "kick", "params": {"pitch": 49, "decay": 9}}, "mix": {"gainDb": 0.583, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}},
+    {"id": "snare", "name": "Snare", "kind": "notes", "instrument": {"preset": "snare", "params": {"tone": 196, "noise": 0.65, "noiseDecay": 18}}, "mix": {"gainDb": 4.083, "pan": -0.05, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "crash", "name": "Crash", "kind": "notes", "instrument": {"preset": "crash", "params": {"decay": 0.45, "brightness": 0.7}}, "mix": {"gainDb": 9.583, "pan": -0.22, "reverbSend": 0.16, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.4, "preDelayMs": 14, "damping": 0.5, "wet": 0.15},
+    "driveDb": 0,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.6
+  },
+  "sections": [
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "bars": [
+        {
+          "lead": "C5/8.@0.84;f C5/16@0.6 Ab5/4@1;accent G5/8@0.86 Eb5/8@0.7",
+          "pulse": "C4+G4/8@0.85 r/16 C4+G4/16@0.6 C4+Eb4/4@0.9 r/4",
+          "bass": "C2/8@0.95 C2/16@0.6 C2/16@0.7 C2/8@0.95 C2/16@0.6 C2/16@0.7 C2/8@0.85 Bb1/8@0.8",
+          "kick": "C2/8.@0.95 C2/16@0.6 C2/4@0.95 C2/8@0.7 r/8",
+          "snare": "r/4 D2/4@0.9 r/8 D2/16@0.45 D2/16@0.6",
+          "crash": "C3/2.@0.6",
+          "bar": "Cm"
+        }
+      ]
+    },
+    {
+      "id": "reply",
+      "name": "Bell reply",
+      "bars": [
+        {
+          "lead": "r/2 r/8 Eb5/8@0.62;mp",
+          "bell": "Eb5+Eb6/8.@0.92;f;chordVel=0.5 Eb5/16@0.74 G4+G5/4@0.94;accent;chordVel=0.5 Ab4+Ab5/8@0.94;chordVel=0.55 C5+C6/8@1;chordVel=0.6",
+          "pulse": "r/8 Eb4/16@0.66 Ab4/16@0.72 C5/16@0.78 Ab4/16@0.7 Eb4/16@0.62 C4/16@0.56 r/4",
+          "bass": "Ab1/4.@0.75 r/8 r/8 G1/8@0.7",
+          "kick": "C2/4@0.7 r/2",
+          "snare": "r/2 r/8 D2/16@0.35 D2/16@0.45",
+          "bar": "Ab"
+        }
+      ]
+    },
+    {
+      "id": "clash",
+      "name": "Clash",
+      "mix": {"bell": {"gainDb": 2.5}},
+      "bars": [
+        {
+          "lead": "F5/8@0.72;mf;hairpin=cresc G5/8@0.8 Ab5/8@0.9;hairpin=end r/4 D6/8@0.72",
+          "bell": "r/4. B4+B5/8@0.96;f;chordVel=0.5 C5+C6/8@0.92;chordVel=0.45 D5/8@1",
+          "pulse": "C4+Ab4/4.@0.6 D4+G4/16@0.45 D4+G4/16@0.5 F4+B4/16@0.56 F4+B4/16@0.62 G4+D5/16@0.72 G4+D5/16@0.82",
+          "bass": "F1/8@0.8 F2/8@0.65 F1/8@0.8 G1/8@0.88 G2/8@0.72 G1/16@0.85 G1/16@0.9",
+          "kick": "C2/4.@0.8 C2/4@0.85 C2/8@0.8",
+          "snare": "r/4 D2/8@0.4 D2/16@0.42 D2/16@0.48 D2/16@0.56 D2/16@0.64 D2/16@0.74 D2/16@0.86",
+          "bar": "Fm G7@3"
+        }
+      ]
+    },
+    {
+      "id": "unison",
+      "name": "United",
+      "mix": {"bell": {"cutTails": true}},
+      "bars": [
+        {
+          "lead": "Eb6/8.@0.92;ff D6/16@0.74 C6/2@1;accent",
+          "bell": "Eb5/8.@0.95;ff D5/16@0.75 C5+C6/2@1;accent;chordVel=0.6",
+          "pulse": "Ab4+C5+Eb5/8.@0.88 F4+Bb4+D5/16@0.7 E4+G4+C5/2@1",
+          "bass": "Ab1/8.@0.92 Bb1/16@0.75 C2/2@1;accent",
+          "kick": "C2/8.@0.92 C2/16@0.7 C2/2@1",
+          "snare": "D2/8.@0.85 D2/16@0.7 D2/2@1",
+          "crash": "C3/8.@0.5 r/16 C3/2@1",
+          "bar": "Ab C@2"
+        }
+      ]
+    }
+  ]
+}

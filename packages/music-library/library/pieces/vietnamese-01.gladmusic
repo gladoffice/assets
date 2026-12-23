@@ -1,0 +1,163 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Silk on Water",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 60, "key": "A major", "timeSig": [4, 4]},
+  "seed": 10160,
+  "form": ["water", "silk", "cloud", "light"],
+  "tracks": [
+    {"id": "string", "name": "Main melody: bending string (dan bau, dan nhi)", "kind": "notes", "instrument": {"preset": "erhu", "params": {"attack": 0.07, "release": 0.26, "brightness": 0.42, "glide": 0.18, "noise": 0.05, "vibratoDepth": 24, "vibratoRate": 4.5, "vibratoDelay": 0.34}}, "mix": {"gainDb": 4.943, "pan": -0.05, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "square", "name": "Square lead, inside the string", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"width": 0.5, "cutoff": 1500, "attack": 0.13, "release": 0.24, "vibratoDepth": 11, "vibratoRate": 4.4}}, "mix": {"gainDb": -12.857, "pan": 0.05, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "zither", "name": "Zither (dan tranh)", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.55, "decay": 5, "release": 0.5, "body": 0.4, "detune": 2}}, "mix": {"gainDb": -8.357, "pan": 0.28, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "oud", "name": "Moon lute (dan nguyet)", "kind": "notes", "instrument": {"preset": "oud", "params": {"brightness": 0.36, "decay": 3.6, "release": 0.3}}, "mix": {"gainDb": -6.857, "pan": -0.3, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "strings", "name": "Strings, far back", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.28, "release": 0.8, "vibrato": 7}}, "mix": {"gainDb": -16.857, "pan": 0.12, "reverbSend": 0.38, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.36, "release": 0.4, "vibrato": 9}}, "mix": {"gainDb": -7.857, "pan": -0.18, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -6.357, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.75, "preDelayMs": 26, "damping": 0.46, "wet": 0.26},
+    "driveDb": 0,
+    "gainDb": 6,
+    "limiter": true,
+    "compression": 0.15
+  },
+  "sections": [
+    {
+      "id": "water",
+      "name": "Intro: one drop and its rings",
+      "bars": [
+        {
+          "string": "r/2. r/8 A4/16@0.13 B4/16@0.13",
+          "zither": "A3/8@0.46;pedal=down E4/8@0.36 A4/16@0.34;6:4/16 B4/16@0.37 C#5/16@0.4 E5/16@0.44 F#5/16@0.47 A5/16@0.5 B5/4@0.58 A5/16@0.4 F#5/16@0.32 r/8 v2: A2/1@0.46",
+          "bar": "Aadd9"
+        }
+      ]
+    },
+    {
+      "id": "silk",
+      "name": "A: the dip, lifted a third, then a fourth",
+      "bars": [
+        {
+          "string": "C#5/4.@0.43 B4/8@0.14 C#5/8@0.39 E5/4.@0.44",
+          "square": "r/2 r/8 E5/4.@0.46",
+          "zither": "r/4 E4/16@0.3 A4/16@0.33 B4/16@0.37 E5/16@0.4 r/4 B5/16@0.46;6:4/16 A5/16@0.43 F#5/16@0.4 E5/16@0.36 C#5/16@0.33 B4/16@0.3 v2: A2+E3/1@0.36;pedal=change;arp=up",
+          "bass": "A2/2.@0.5;pizz r/4",
+          "bar": "Aadd9"
+        },
+        {
+          "string": "F#5/4@0.58 E5/8@0.38 C#5/8@0.39 B4/4.@0.16 r/16 B4/16@0.13",
+          "square": "r/2 B4/4.@0.42 r/8",
+          "zither": "r/8;pedal=change D4/16@0.32 F#4/16@0.36 A4/8@0.4 r/8 E5/32@0.34 F#5/32@0.38 G#5/32@0.42 B5/32@0.46 C#6/32@0.5 B5/32@0.45 G#5/32@0.39 F#5/32@0.34 E5/8@0.36 B4/8@0.3 v2: A2/2@0.34 E3/2@0.32;pedal=change",
+          "bass": "A2/2@0.46 r/2",
+          "bar": "Dmaj7/A E/A@3"
+        },
+        {
+          "string": "C#5/4.@0.45 B4/16@0.14 C#5/16@0.41 F#5/2@0.62",
+          "square": "r/2 F#5/2@0.5",
+          "zither": "r/16;pedal=change C#4/16@0.34 E4/16@0.38 A4/16@0.42 C#5/8@0.44 r/8 C#5/16@0.38;6:4/16 E5/16@0.42 F#5/16@0.46 A5/16@0.5 B5/16@0.54 C#6/16@0.58 E6/8@0.6 C#6/16@0.44 A5/16@0.36 v2: F#3/1@0.4",
+          "oud": "r/4 C#3/8@0.42 F#3/8@0.38 r/4 A3/4@0.42",
+          "cello": "A3/1@0.4",
+          "bass": "F#2/2.@0.54 C#3/4@0.38",
+          "bar": "F#m7"
+        },
+        {
+          "string": "E5/4@0.44 D5/8@0.36 B4/8@0.14 C#5/4.@0.4 r/8",
+          "square": "r/2 C#5/4.@0.42 r/8",
+          "zither": "r/4;pedal=change F#4/16@0.34 A4/16@0.38 D5/16@0.42 F#5/16@0.46 r/8 E5/16@0.42 A5/16@0.48 C#6/16@0.5;6:4/16 A5/16@0.46 E5/16@0.42 C#5/16@0.38 A4/16@0.34 E4/16@0.3 v2: D3/2@0.38 C#3/2@0.34;pedal=change",
+          "oud": "r/4 A3/8@0.42 D4/8@0.44 r/8 E3/8@0.38 A3/4@0.42",
+          "cello": "F#3/2@0.42 E3/2@0.38",
+          "bass": "D3/2@0.52 C#3/2@0.46",
+          "bar": "Dmaj7 A/C#@3"
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "B: the dip upside down, the hollow voice answers",
+      "bars": [
+        {
+          "string": "B4/4.@0.16 D5/16@0.33 B4/16@0.14 F#4/2@0.16",
+          "zither": "r/4;pedal=change B5/4@0.4 r/4 F#5/8@0.32 C#6/8@0.42 v2: B2+F#3/1@0.33;arp=up",
+          "oud": "B2/8.@0.56 F#3/16@0.4 B3/8@0.46 D4/8@0.5 C#4/4@0.5 F#3/4@0.4",
+          "cello": "D3/4@0.42 F#3/4@0.46 B3/2@0.54",
+          "bar": "Bm9"
+        },
+        {
+          "string": "r/2. F#4/8@0.15 A4/8@0.16",
+          "square": "C#5/4.@0.78 E5/16@0.74 C#5/16@0.64 A4/4.@0.68 r/8",
+          "zither": "r/8;pedal=change E5/8@0.32 r/2 A4/8@0.3;3:2/8 C#5/8@0.34 E5/8@0.38 v2: A2+F#3/1@0.32;arp=up",
+          "oud": "A2/8.@0.54 F#3/16@0.4 A3/8@0.44 E4/8@0.5 C#4/8@0.46 A3/8@0.4 F#3/8@0.4 E3/8@0.36",
+          "cello": "A3/4@0.5 B3/8@0.44 C#4/4.@0.54 A3/4@0.44",
+          "bar": "F#m7/A"
+        },
+        {
+          "string": "B4/4@0.17 D5/8@0.39 F#5/8@0.58 G5/4@0.73 F#5/8@0.56 D5/8@0.37",
+          "square": "r/2 G5/4@0.62 r/4",
+          "zither": "G3/16@0.36;pedal=change D4/16@0.39 A4/16@0.41 B4/16@0.44 D5/8@0.48 B4/8@0.4 G4/16@0.4 B4/16@0.44 D5/16@0.48 E5/16@0.52 A5/16@0.56;6:4/16 F#5/16@0.52 D5/16@0.48 B4/16@0.44 A4/16@0.4 F#4/16@0.36 v2: G2+D3/1@0.38;arp=up",
+          "oud": "G2/8.@0.58 D3/16@0.42 G3/8@0.48 B3/8@0.5 D4/4@0.54 B3/8@0.46 G3/8@0.42",
+          "strings": "B3+D4+F#4/2@0.4 B3+D4+E4/2@0.46",
+          "cello": "D4/2@0.58 B3/2@0.5",
+          "bass": "G2/2.@0.54 D3/4@0.42",
+          "bar": "tempo=62 Gmaj7"
+        },
+        {
+          "string": "E5/4.@0.42 D5/8@0.33 E5/4@0.37 r/8 B4/8@0.15",
+          "zither": "r/4;pedal=change A4/8@0.4 B4/8@0.42 G#5/4@0.58;pedal=change E4/32@0.3 G#4/32@0.33 B4/32@0.36 C#5/32@0.39 E5/32@0.41 F#5/32@0.44 G#5/32@0.47 B5/32@0.5 v2: E3/2@0.44 E2+B2/2@0.46;arp=up",
+          "oud": "E3/4@0.5 B3/4@0.44 r/2",
+          "strings": "A3+B3+E4/2@0.42 G#3+B3+E4/2@0.38",
+          "cello": "B3/2@0.46 G#3/2@0.46",
+          "bass": "E2/1@0.54",
+          "bar": "E7sus4 E@3"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "name": "A': home, lifted a sixth, then settled",
+      "bars": [
+        {
+          "string": "C#5/4.@0.48 B4/16@0.16 C#5/16@0.46 A5/2~@1",
+          "square": "r/2 A5/2~@0.72",
+          "zither": "C#6/8@0.56;pedal=change A5/8@0.46 E5/16@0.44 C#5/16@0.41 A4/16@0.37 E4/16@0.34 C#5/16@0.46;6:4/16 E5/16@0.5 A5/16@0.54 B5/16@0.58 C#6/16@0.62 E6/16@0.66 F#6/16@0.56;6:4/16 E6/16@0.52 C#6/16@0.49 B5/16@0.45 A5/16@0.42 E5/16@0.38 v2: A2+E3/2@0.4;arp=up C#3/2@0.5;pedal=change",
+          "oud": "r/4 E3/8@0.44 A3/8@0.48 r/4 E4/8@0.5 A3/8@0.42",
+          "strings": "A3+C#4+E4/2@0.46 A3+E4+A4/2@0.54",
+          "cello": "A3/4.@0.52 B3/8@0.48 C#4/2@0.64",
+          "bass": "A2/2@0.62 C#3/2@0.56",
+          "bar": "tempo=60 Aadd9 A/C#@3"
+        },
+        {
+          "string": "A5/8@1 G#5/8@0.66 F#5/4@0.61 E5/4.@0.39 r/16 B4/16@0.12",
+          "square": "A5/8@0.72 r/4. E5/4.@0.46 r/8",
+          "zither": "D4/16@0.42;pedal=change F#4/16@0.45 A4/16@0.47 C#5/16@0.5 D5/8@0.5 A4/8@0.4 r/8;pedal=change C#5/16@0.4 E5/16@0.44 F#5/16@0.42;6:4/16 A5/16@0.46 B5/16@0.5 A5/16@0.45 F#5/16@0.39 E5/16@0.34 v2: D3/2@0.5 F#3/2@0.44",
+          "oud": "r/4 A3/8@0.44 D4/8@0.46 r/4 C#4/8@0.42 A3/8@0.38",
+          "strings": "A3+D4+F#4/2@0.48 A3+C#4+F#4/2@0.4",
+          "cello": "D4/2@0.58 C#4/4@0.48 A3/4@0.42",
+          "bass": "D3/2@0.58 F#2/2@0.5",
+          "bar": "Dmaj7 F#m7@3"
+        },
+        {
+          "string": "C#5/4.@0.38 B4/8@0.13 C#5/8@0.34 B4/4.@0.13",
+          "square": "r/2 r/8 B4/4.@0.34",
+          "zither": "r/8;pedal=change F#4/8@0.36 B4/8@0.39 D5/8@0.42 A4/8@0.36;pedal=change B4/8@0.35 D5/8@0.33 F#5/8@0.32 v2: B2/2@0.34 E3/2@0.28",
+          "oud": "r/4 F#3/8@0.38 B3/8@0.38 r/2",
+          "strings": "B3+D4+F#4/2@0.34 A3+B3+E4/2@0.3",
+          "cello": "F#3/2@0.42 E3/2@0.36",
+          "bass": "B2/2@0.4 E2/2@0.36",
+          "bar": "ramp=56:1 Bm7 E7sus4@3"
+        },
+        {
+          "string": "A4/2.@0.13 r/4",
+          "square": "C#5/4.@0.42 B4/8@0.34 C#5/4@0.36 r/4",
+          "zither": "r/4;pedal=change E5/8@0.32 F#5/8@0.34 B5/8@0.38 E6/4.@0.4 v2: A2+E3+B3/1@0.3;arp=up",
+          "strings": "A3+C#4+E4/2.@0.26 r/4",
+          "bass": "A1/2.@0.36 r/4",
+          "bar": "A6/9"
+        }
+      ]
+    }
+  ]
+}

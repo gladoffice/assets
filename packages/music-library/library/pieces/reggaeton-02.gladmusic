@@ -1,0 +1,242 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Paper Lanterns Interlude",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 97, "key": "Bb minor", "timeSig": [4, 4]},
+  "seed": 970222,
+  "form": ["a", "b", "c"],
+  "tracks": [
+    {"id": "bell", "name": "Main melody: rounded bell", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 2.2, "indexDecay": 5, "decay": 0.8, "release": 0.45, "tine": 0.2}}, "mix": {"gainDb": -4.319, "pan": 0.06, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "flute", "name": "Flute answers", "kind": "notes", "instrument": {"preset": "flute", "params": {"release": 0.2, "brightness": 0.45, "breath": 0.1, "vibratoDepth": 8}}, "mix": {"gainDb": -5.319, "pan": -0.24, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vibes", "name": "Luminous chords (vibraphone)", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.45, "decay": 1.2, "release": 0.4, "tremolo": 0.18, "tremoloRate": 3.2}}, "mix": {"gainDb": -2.319, "pan": 0.2, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Round bass", "kind": "notes", "instrument": {"preset": "fmBass", "params": {"index": 1.3, "damping": 0.16, "decay": 3.6, "release": 0.1}}, "mix": {"gainDb": -7.319, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "kick", "name": "Soft kick", "kind": "auto", "role": "drums", "pattern": "drums steps=0.84,0,0,0,0.44,0,0,0,0.7,0,0,0,0.44,0,0,0", "instrument": {"preset": "kick", "params": {"pitch": 46, "sweep": 90, "sweepDecay": 36, "decay": 9}}, "mix": {"gainDb": -5.319, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}},
+    {"id": "snare", "name": "Light dembow snare", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0.4,0,0,0.62,0,0,0,0,0.42,0,0,0.6,0", "instrument": {"preset": "snare", "params": {"tone": 190, "noise": 0.55, "body": 0.32, "noiseDecay": 20, "toneDecay": 24}}, "mix": {"gainDb": -7.819, "pan": -0.08, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "shaker", "name": "Shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0.34,0.14,0.54,0.18,0.3,0.14,0.5,0.2,0.34,0.12,0.54,0.18,0.3,0.16,0.5,0.26", "instrument": {"preset": "shaker", "params": {"decay": 0.7, "brightness": 0.4}}, "mix": {"gainDb": -9.319, "pan": 0.34, "reverbSend": 0.1, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.9, "preDelayMs": 22, "damping": 0.5, "wet": 0.3},
+    "driveDb": 1.5,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.5
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: hook and answer, then the flute joins",
+      "bars": [
+        {
+          "bell": "Bb4/8.@0.6 C5/8.@0.65 F5/8~@0.84;accent F5/4@0.84 Eb5/8@0.6 Db5/8@0.55",
+          "vibes": "F3+Db4+Ab4/4.@0.52 Db4+Ab4/8~@0.36 Db4+Ab4/4@0.36 r/4",
+          "bass": "Bb2/4.@0.76 F2/8@0.52 Bb2/4@0.6 r/4",
+          "kick": "drums steps=0.8,0,0,0,0,0,0,0,0.64,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0.5,0,0,0,0,0,0,0,0.52,0",
+          "shaker": "silent",
+          "bar": "Bbm7"
+        },
+        {
+          "bell": "Eb5/8.@0.66 Db5/8.@0.57 C5/8~@0.6 C5/4@0.6 r/4",
+          "vibes": "Bb3+Db4+F4/4.@0.48 Db4+F4/8~@0.33 Db4+F4/4@0.33 Bb3/8@0.3 F4/8@0.36",
+          "bass": "Ab2/4.@0.74 r/8 F2/4@0.56 r/8 F2/8@0.5",
+          "kick": "drums steps=0.76,0,0,0,0.36,0,0,0,0.62,0,0,0,0.38,0,0,0",
+          "snare": "drums steps=0,0,0,0.34,0,0,0.54,0,0,0,0,0.36,0,0,0.54,0",
+          "shaker": "silent",
+          "bar": "Bbm7/Ab"
+        },
+        {
+          "bell": "Db5/8.@0.66 Eb5/8.@0.72 Ab5/8~@0.9;accent Ab5/4@0.9 Gb5/8@0.66 Eb5/8@0.58",
+          "vibes": "Bb3+Db4+F4+Ab4/4.@0.52 F4+Ab4/8~@0.36 F4+Ab4/4@0.36 r/4",
+          "bass": "Gb2/4.@0.76 Db3/8@0.52 Gb2/4@0.6 r/4",
+          "kick": "drums steps=0.8,0,0,0,0.36,0,0,0,0.64,0,0,0,0.4,0,0,0",
+          "snare": "drums steps=0,0,0,0.36,0,0,0.56,0,0,0,0,0.36,0,0,0.56,0",
+          "shaker": "drums steps=0.16,0,0.35,0,0.14,0,0.34,0,0.16,0,0.35,0,0.14,0,0.34,0",
+          "bar": "Gbmaj9"
+        },
+        {
+          "bell": "F5/8.@0.72 Eb5/8.@0.6 Db5/8~@0.6 Db5/4.@0.6 r/8",
+          "flute": "r/2 F5/8@0.42;(1 Ab5/8@0.5 Bb5/4~@0.58",
+          "vibes": "Ab3+Db4+Eb4+Ab4/4.@0.5 Eb4+Ab4/8~@0.35 Eb4+Ab4/4.@0.35 r/8",
+          "bass": "F2/4.@0.74 Ab2/8@0.54 F2/4@0.58 r/4",
+          "kick": "drums steps=0.76,0,0,0,0.38,0,0,0,0.6,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0.36,0,0,0.56,0,0,0,0,0,0,0,0.46,0.34",
+          "shaker": "drums steps=0.19,0,0.42,0,0.17,0,0.4,0,0.19,0,0.42,0,0,0,0,0",
+          "bar": "Dbadd9/F"
+        },
+        {
+          "bell": "r/8 Eb5/8@0.56 F5/8@0.63 Gb5/8@0.71 Bb5/2@0.92;accent",
+          "flute": "Bb5/4@0.58;1) r/4 r/2",
+          "vibes": "Gb3+Bb3+Db4+F4/8.@0.54 r/8. Bb3+Db4+F4/8~@0.42 Bb3+Db4+F4/4@0.42 r/8 Gb3/8@0.34",
+          "bass": "Eb2/8.@0.8 r/8. Eb2/8@0.6 Bb2/4@0.64 r/8 Eb2/8@0.54",
+          "kick": "drums steps=0.84,0,0,0,0.44,0,0,0,0.7,0,0,0,0.44,0,0,0",
+          "snare": "drums steps=0,0,0,0.4,0,0,0.62,0,0,0,0,0.42,0,0,0.6,0",
+          "shaker": "drums steps=0.32,0.13,0.51,0.17,0.28,0.13,0.47,0.19,0.32,0.11,0.51,0.17,0.28,0.15,0.47,0.25",
+          "bar": "Ebm9"
+        },
+        {
+          "bell": "Ab5/8@0.78 Gb5/8@0.69 F5/8@0.62 Db5/8@0.55 Eb5/4.@0.64 r/8",
+          "flute": "r/2 r/8 Ab5/8@0.46;(1 F5/4@0.42;1)",
+          "vibes": "Ab3+Db4+F4/8.@0.5 r/8. Db4+Ab4/8~@0.4 Db4+Ab4/8@0.4 r/8 Ab3/8@0.32 F4/8@0.37",
+          "bass": "F2/8.@0.78 r/8. F2/8@0.6 Ab2/4@0.62 r/8 F2/8@0.54",
+          "kick": "drums steps=0.8,0,0,0,0.44,0,0,0,0.68,0,0,0,0.46,0,0,0",
+          "snare": "drums steps=0,0,0,0.4,0,0,0.62,0,0,0,0,0.42,0,0,0.6,0.3",
+          "shaker": "drums steps=0.34,0.14,0.54,0.18,0.3,0.14,0.5,0.2,0.34,0,0.54,0.18,0.3,0.16,0.5,0.26",
+          "bar": "Db/F"
+        },
+        {
+          "bell": "Bb4/8.@0.6 Db5/8.@0.66 F5/8~@0.8 F5/4@0.8 Eb5/8@0.58 Db5/8@0.52",
+          "vibes": "Bb3+Db4+F4/8.@0.52 r/8. Db4+F4/8~@0.4 Db4+F4/4@0.4 Bb3/8@0.33 Db4/8@0.36",
+          "bass": "Gb2/8.@0.8 r/8. Gb2/8@0.6 Db3/4@0.64 r/8 Gb2/8@0.54",
+          "kick": "drums steps=0.84,0,0,0,0.44,0,0,0,0.7,0,0,0,0.44,0,0,0",
+          "snare": "drums steps=0,0,0,0.4,0,0,0.62,0,0,0,0,0.42,0,0,0.6,0",
+          "shaker": "drums steps=0.32,0.13,0.51,0.17,0.28,0.13,0.47,0.19,0.32,0.11,0.51,0.17,0.28,0.15,0.47,0.25",
+          "bar": "Gbmaj7"
+        },
+        {
+          "bell": "Eb5/8.@0.63 Db5/8.@0.54 C5/8~@0.56 C5/4@0.56 r/4",
+          "flute": "r/2 Gb5/8@0.44;(1 Eb5/8@0.42 C5/4~@0.46",
+          "vibes": "Bb3+Db4+Gb4/4.@0.5 C4+Eb4+Gb4/8~@0.46 C4+Eb4+Gb4/2@0.46",
+          "bass": "Ab2/4.@0.76 Ab2/8@0.56 Gb2/8@0.56 F2/8@0.58 Eb2/4@0.62",
+          "kick": "drums steps=0.8,0,0,0,0.44,0,0,0,0.62,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0.4,0,0,0.6,0,0,0,0,0.36,0,0,0.4,0",
+          "shaker": "drums steps=0.32,0.13,0.51,0.17,0.28,0.13,0.47,0.19,0.32,0.11,0.51,0.17,0,0,0,0",
+          "bar": "Ab9sus4 Ab7@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: D flat major, the hook at half speed",
+      "bars": [
+        {
+          "bell": "Eb5/4.@0.64 F5/8~@0.72 F5/4@0.72 Bb5/4~@0.88",
+          "flute": "C5/2.@0.46 Db5/4@0.5",
+          "vibes": "Ab3/8@0.44 C4/8@0.36 F4/8@0.4 Ab4/8@0.46 F4/8@0.36 C4/8@0.34 F4/8@0.38 Ab4/8@0.42",
+          "bass": "Db2/2.@0.62 r/4",
+          "kick": "drums steps=0.6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "shaker": "drums steps=0.14,0,0.31,0,0.13,0,0.29,0,0.14,0,0.31,0,0.13,0,0.29,0",
+          "bar": "Dbmaj9"
+        },
+        {
+          "bell": "Bb5/2@0.88 Ab5/4@0.74 G5/4@0.78",
+          "flute": "Eb5/1@0.58;1)",
+          "vibes": "G3/8@0.46 Bb3/8@0.36 Eb4/8@0.4 G4/8@0.48 Eb4/8@0.36 Bb3/8@0.34 Eb4/8@0.4 G4/8@0.46",
+          "bass": "Db2/2.@0.6 r/8 Db2/8@0.42",
+          "kick": "silent",
+          "snare": "silent",
+          "shaker": "drums steps=0.16,0,0.35,0,0.14,0,0.34,0,0.16,0,0.35,0,0.14,0,0.34,0",
+          "bar": "Eb/Db"
+        },
+        {
+          "bell": "Gb5/4.@0.8 F5/8~@0.7 F5/4@0.7 Eb5/4~@0.68",
+          "flute": "Db5/2@0.54;(1 Bb4/2@0.46",
+          "vibes": "Bb3/8@0.46 Db4/8@0.38 Ab4/8@0.44 F4/8@0.4 Ab4/8@0.44 F4/8@0.36 Db4/8@0.34 Bb3/8@0.32",
+          "bass": "Gb2/2.@0.6 r/4",
+          "kick": "drums steps=0.6,0,0,0,0,0,0,0,0.44,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.36,0",
+          "shaker": "drums steps=0.18,0,0.4,0,0.16,0,0.38,0,0.18,0,0.4,0,0.16,0,0.38,0",
+          "bar": "Gbmaj9"
+        },
+        {
+          "bell": "Eb5/4@0.68 C5/4@0.62 A4/4@0.7 r/4",
+          "flute": "C5/4.@0.44;1) r/8 F5/8@0.5;(1 A5/8@0.56 C6/8@0.63 Eb6/8@0.7",
+          "vibes": "Bb3+C4+Eb4/2@0.4 A3+C4+Eb4/4.@0.36 r/8",
+          "bass": "F2/4.@0.64 r/8 F2/8@0.56 F2/8@0.6 G2/8@0.66 A2/8@0.72",
+          "kick": "drums steps=0.66,0,0,0,0.44,0,0,0,0.56,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0.4,0,0,0,0,0.36,0,0.44,0.54,0",
+          "shaker": "drums steps=0.31,0.13,0.49,0.16,0.27,0.13,0.45,0.18,0.31,0.11,0.49,0.16,0.27,0.14,0,0",
+          "bar": "F7sus4 F7@3"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "A': the hook comes home and climbs to C",
+      "bars": [
+        {
+          "bell": "Bb4/8.@0.68 C5/8.@0.73 F5+Db5/8~@0.93;accent;chordVel=0.6 F5+Db5/4@0.93 Eb5/8@0.68 Db5/8@0.61",
+          "flute": "Db6/4.@0.62;1) r/8 r/2",
+          "vibes": "Ab3+Db4+F4/4.@0.56 F3+Db4+Ab4/8~@0.42 F3+Db4+Ab4/8@0.42 r/8 Db4/8@0.36 F4/8@0.4",
+          "bass": "Bb2/8.@0.86 r/8. F2/8@0.6 Bb2/4@0.68 r/8 Bb2/8@0.56",
+          "kick": "drums steps=0.92,0,0,0,0.48,0,0,0,0.74,0,0,0,0.48,0,0,0",
+          "snare": "drums steps=0,0,0,0.44,0,0,0.68,0,0,0,0,0.46,0,0,0.66,0",
+          "shaker": "drums steps=0.37,0.15,0.59,0.2,0.33,0.15,0.55,0.22,0.37,0.13,0.59,0.2,0.33,0.18,0.55,0.29",
+          "bar": "Bbm7"
+        },
+        {
+          "bell": "Eb5/8.@0.72 Db5/8.@0.62 C5/8~@0.65 C5/4@0.65 r/4",
+          "flute": "r/2 F5/8@0.46;(1 Ab5/8@0.54 Bb5/4~@0.62",
+          "vibes": "Bb3+Db4+F4/8.@0.52 r/8. Db4+F4/8~@0.4 Db4+F4/4@0.4 Bb3/8@0.35 F4/8@0.4",
+          "bass": "Ab2/8.@0.82 r/8. Ab2/8@0.6 F2/4@0.64 r/8 F2/8@0.58",
+          "kick": "drums steps=0.86,0,0,0,0.48,0,0,0,0.72,0,0,0,0.5,0,0,0",
+          "snare": "drums steps=0,0,0,0.44,0,0,0.66,0,0,0,0,0.46,0,0,0.66,0.34",
+          "shaker": "drums steps=0.36,0.15,0.57,0.19,0.32,0,0.53,0.21,0.36,0.13,0.57,0.19,0.32,0.17,0.53,0.27",
+          "bar": "Bbm7/Ab"
+        },
+        {
+          "bell": "Db5/8.@0.72 Eb5/8.@0.79 Ab5+Db5/8~@0.96;accent;chordVel=0.6 Ab5+Db5/4@0.96 Gb5/8@0.72 Eb5/8@0.63",
+          "flute": "Bb5/4@0.62;1) r/4 r/2",
+          "vibes": "Bb3+Db4+F4+Ab4/4.@0.56 Db4+F4+Ab4/8~@0.42 Db4+F4+Ab4/8@0.42 r/8 Bb3/8@0.36 F4/8@0.4",
+          "bass": "Gb2/8.@0.86 r/8. Db3/8@0.62 Gb2/4@0.68 r/8 Gb2/8@0.56",
+          "kick": "drums steps=0.9,0,0,0,0.48,0,0,0,0.74,0,0,0,0.48,0,0,0",
+          "snare": "drums steps=0,0,0,0.44,0,0,0.68,0,0,0,0,0.46,0,0,0.66,0",
+          "shaker": "drums steps=0.37,0.15,0.59,0.2,0.33,0.15,0.55,0.22,0.37,0.13,0.59,0.2,0.33,0.18,0.55,0.29",
+          "bar": "Gbmaj9"
+        },
+        {
+          "bell": "F5/8.@0.78 Eb5/8.@0.66 Db5/8~@0.66 Db5/4@0.66 r/4",
+          "flute": "r/4. r/8 F5/8@0.48;(1 Ab5/4.@0.54;1)",
+          "vibes": "Ab3+Db4+Eb4+Ab4/8.@0.52 r/8. Ab3+Db4+F4/8~@0.42 Ab3+Db4+F4/4@0.42 r/4",
+          "bass": "F2/8.@0.82 r/8. Ab2/8@0.6 F2/4@0.64 r/4",
+          "kick": "drums steps=0.86,0,0,0,0.48,0,0,0,0.7,0,0,0,0.5,0,0,0",
+          "snare": "drums steps=0,0,0,0.44,0,0,0.66,0,0,0,0,0.46,0,0.36,0.62,0",
+          "shaker": "drums steps=0.36,0.15,0.57,0.19,0.32,0.15,0.53,0.21,0.36,0.13,0.57,0.19,0.32,0,0.53,0.27",
+          "bar": "Db/F"
+        },
+        {
+          "bell": "Eb5/8@0.63 F5/8@0.7 Gb5/8@0.77 Ab5/8@0.84 Bb5/2@0.95;accent",
+          "flute": "Bb5/2@0.58;(1 Db6/2@0.68",
+          "vibes": "Gb3+Bb3+Db4+F4/4.@0.56 Bb3+Db4+F4/8~@0.46 Bb3+Db4+F4/4@0.46 Gb3/8@0.38 Bb3/8@0.42",
+          "bass": "Eb2/8.@0.86 Eb2/8.@0.66 Bb2/8@0.64 Eb2/4@0.7 r/8 Eb2/8@0.62",
+          "kick": "drums steps=0.92,0,0,0,0.5,0,0,0,0.76,0,0,0,0.52,0,0,0",
+          "snare": "drums steps=0,0,0,0.46,0,0,0.7,0,0,0,0,0.48,0,0,0.7,0",
+          "shaker": "drums steps=0.39,0.16,0.62,0.21,0.34,0.16,0.57,0.23,0.39,0.14,0.62,0.21,0.34,0.18,0.57,0.3",
+          "bar": "Ebm9"
+        },
+        {
+          "bell": "C6/8.@1;accent Bb5/8.@0.86 A5/8~@0.88 A5/8@0.88 F5/8@0.7 Eb5/8@0.63 C5/8@0.57",
+          "flute": "Eb6/8.@0.76 Db6/8.@0.68 C6/8~@0.66;1) C6/4@0.66 r/4",
+          "vibes": "Bb3+C4+Eb4+F4/4.@0.52 A3+C4+Eb4+F4/8~@0.46 A3+C4+Eb4+F4/4@0.46 r/4",
+          "bass": "F2/8.@0.88 F2/8.@0.7 C3/8@0.68 F2/4@0.72 r/8 F2/8@0.58",
+          "kick": "drums steps=0.92,0,0,0,0.52,0,0,0,0.76,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0.52,0,0,0.74,0,0,0,0,0.4,0,0,0.5,0",
+          "shaker": "drums steps=0.39,0.16,0.62,0.21,0.34,0.16,0.57,0.23,0.39,0.14,0.62,0.21,0,0,0,0",
+          "bar": "F7sus4 F7@3"
+        },
+        {
+          "bell": "Bb4/8.@0.6 Db5/8.@0.64 F5/8~@0.78 F5/4@0.78 Eb5/8@0.56 Db5/8@0.5",
+          "vibes": "Bb3+Db4+F4/4.@0.46 Db4+F4/8~@0.34 Db4+F4/4@0.34 r/4",
+          "bass": "Gb2/4.@0.74 Db3/8@0.52 Gb2/4@0.56 r/4",
+          "kick": "drums steps=0.76,0,0,0,0.38,0,0,0,0.6,0,0,0,0.38,0,0,0",
+          "snare": "drums steps=0,0,0,0.36,0,0,0.56,0,0,0,0,0.36,0,0,0.52,0",
+          "shaker": "drums steps=0.17,0,0.37,0,0.15,0,0.36,0,0.17,0,0.37,0,0.15,0,0.36,0",
+          "bar": "Gbmaj7"
+        },
+        {
+          "bell": "Eb5/8.@0.58 Db5/8.@0.49 C5/8~@0.5 C5/4@0.5 r/4",
+          "vibes": "Bb3+Db4+Gb4/4.@0.42 C4+Eb4+Gb4/8~@0.36 C4+Eb4+Gb4/4.@0.36 r/8",
+          "bass": "Ab2/4.@0.7 r/8 Ab2/4.@0.52 r/8",
+          "kick": "drums steps=0.7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0.32,0,0,0.48,0,0,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "Ab9sus4 Ab7@3"
+        }
+      ]
+    }
+  ]
+}

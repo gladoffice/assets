@@ -1,0 +1,419 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Two Empty Cups",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 103, "key": "C major", "timeSig": [2, 4]},
+  "seed": 220303,
+  "form": ["intro", "a", "b", "a2", "a3", "coda"],
+  "tracks": [
+    {"id": "main", "name": "Main melody (bright harp, plucked near the soundboard)", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.6, "decay": 1.3, "release": 0.5, "pluckPosition": 0.16}}, "mix": {"gainDb": 7.809, "pan": 0.16, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "rh", "name": "Felt piano, right hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.2, "release": 0.55}}, "mix": {"gainDb": 9.809, "pan": -0.16, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "lh", "name": "Felt piano, left hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.14, "release": 0.7}}, "mix": {"gainDb": 6.309, "pan": -0.1, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "koto", "name": "Low koto, off the beat", "kind": "notes", "instrument": {"preset": "koto", "params": {"brightness": 0.42, "decay": 3.4, "release": 0.2}}, "mix": {"gainDb": 3.309, "pan": 0.36, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.2, "release": 0.6}}, "mix": {"gainDb": 4.809, "pan": 0.04, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "taiko", "name": "Small drum, soft", "kind": "notes", "instrument": {"preset": "taiko", "params": {"pitch": 82, "decay": 1.4, "brightness": 0.2, "noise": 0.12}}, "mix": {"gainDb": 8.809, "pan": 0, "reverbSend": 0.2, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.6, "preDelayMs": 18, "damping": 0.5, "wet": 0.26},
+    "driveDb": 1,
+    "gainDb": -0.8,
+    "limiter": true,
+    "compression": 0.6
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: two cups",
+      "bars": [
+        {
+          "rh": "E5/4@0.48 B4/4@0.46",
+          "lh": "C3+G3/2@0.36;pedal=down",
+          "bar": "Cmaj7"
+        },
+        {
+          "main": "E5/4@0.28 C5/4@0.36",
+          "lh": "F2/8@0.36;pedal=change C3/8@0.3 A3/8@0.32 D4/8@0.36",
+          "bar": "Fmaj7"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the strings ask, the felt piano answers",
+      "bars": [
+        {
+          "main": "r/8 G4/8@0.56 B4/8@0.5 C5/8@0.6",
+          "lh": "C3/8@0.42;pedal=change G3/8@0.32 D4/8@0.34 E4/8@0.36",
+          "bar": "C"
+        },
+        {
+          "main": "E5/4.@0.68 F5/8@0.44",
+          "lh": "A2/8@0.42;pedal=change E3/8@0.32 G3/8@0.34 C4/8@0.36",
+          "bar": "Am7"
+        },
+        {
+          "main": "G5/4@0.82 E5/8@0.54 C5/8@0.48",
+          "lh": "F2/8@0.44;pedal=change C3/8@0.34 A3/8@0.36 E4/8@0.34",
+          "bar": "Fmaj7"
+        },
+        {
+          "main": "B4/2@0.46",
+          "lh": "E2/8@0.38;pedal=change B2/8@0.3 G3/4@0.32",
+          "bar": "Em7"
+        },
+        {
+          "rh": "r/8 C5/8@0.63 B4/8@0.66 G4/8@0.56",
+          "lh": "A2/8@0.38;pedal=change E3/8@0.28 C4/4@0.3",
+          "bar": "Am7"
+        },
+        {
+          "rh": "F4/4.@0.66 E4/8@0.42",
+          "lh": "D3/8@0.38;pedal=change A3/8@0.28 C4/4@0.3",
+          "bar": "Dm9"
+        },
+        {
+          "rh": "C4/4@0.46 E4/8@0.45 F4/8@0.62",
+          "lh": "F2/8@0.38;pedal=change C3/8@0.3 A3/4@0.32",
+          "bar": "Fmaj7"
+        },
+        {
+          "rh": "G4/2@0.71",
+          "lh": "G2/8@0.4;pedal=change D3/8@0.32 B3/8@0.34 D4/8@0.38",
+          "bar": "G"
+        },
+        {
+          "main": "r/8 G4/8@0.6 B4/8@0.68 C5/8@0.56",
+          "lh": "G3/8@0.36;pedal=change C4/8@0.32 E4/8@0.36 D4/8@0.34",
+          "cello": "C2/2@0.44",
+          "taiko": "C3/2@0.3",
+          "bar": "C"
+        },
+        {
+          "main": "E5/4.@0.74 G5/8@0.82",
+          "lh": "G3/8@0.36;pedal=change B3/8@0.32 D4/8@0.36 B3/8@0.34",
+          "cello": "E2/2@0.48",
+          "bar": "Em7"
+        },
+        {
+          "main": "C6/16@0.5;acciaccatura B5/4@1 G5/8@0.82 F5/8@0.44",
+          "lh": "G3/8@0.38;pedal=change B3/8@0.34 D4/4@0.36",
+          "cello": "F2/2@0.54",
+          "taiko": "C3/2@0.34",
+          "bar": "G/F"
+        },
+        {
+          "main": "E5/2@0.46",
+          "lh": "G3/8@0.34;pedal=change C4/8@0.32 E4/8@0.34 G4/8@0.32",
+          "cello": "E2/2@0.46",
+          "bar": "C/E"
+        },
+        {
+          "rh": "r/8 C5/8@0.67 B4/8@0.68 G4/8@0.58",
+          "lh": "E3/8@0.32;pedal=change A3/8@0.3 C4/4@0.32",
+          "cello": "A2/2@0.46",
+          "taiko": "C3/2@0.26",
+          "bar": "Am7"
+        },
+        {
+          "rh": "F4/4.@0.7 E4/8@0.43",
+          "lh": "F3/8@0.32;pedal=change A3/8@0.3 C4/4@0.32",
+          "cello": "D2/2@0.48",
+          "bar": "Dm9"
+        },
+        {
+          "rh": "F4/4@0.62 C4/8@0.46 B3/8@0.43",
+          "lh": "D3+F3/2@0.32;pedal=change",
+          "cello": "G2/2@0.44",
+          "bar": "G7sus4"
+        },
+        {
+          "rh": "E4/2@0.4",
+          "lh": "C3/8@0.34;pedal=change G3/8@0.28 B3/4@0.28",
+          "koto": "r/4 B3/8@0.34 E4/8@0.4",
+          "cello": "C3/2@0.36",
+          "bar": "Cmaj7"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the turns grow shorter",
+      "bars": [
+        {
+          "main": "A4/4@0.46 C5/8@0.66 D5/8@0.58",
+          "lh": "r/2;pedal=up",
+          "koto": "r/8 C4+E4/8@0.42 r/8 C4+E4/8@0.36",
+          "cello": "A3/2@0.46",
+          "bar": "Am"
+        },
+        {
+          "main": "E5/2@0.72",
+          "koto": "r/8 B3+E4/8@0.4 G3/8@0.36 B3/8@0.38",
+          "cello": "G3/2@0.5",
+          "bar": "Em/G"
+        },
+        {
+          "rh": "D5/4@0.65 C5/8@0.6 A4/8@0.56",
+          "koto": "r/8 A3+C4/8@0.4 r/8 A3+C4/8@0.34",
+          "cello": "F3/2@0.46",
+          "bar": "F6"
+        },
+        {
+          "rh": "G4/2@0.56",
+          "koto": "r/8 G3+C4/8@0.38 C4/8@0.34 E4/8@0.4",
+          "cello": "E3/2@0.44",
+          "bar": "C/E"
+        },
+        {
+          "main": "C5/4@0.56 D5/8@0.6 E5/8@0.68",
+          "lh": "D3+A3/2@0.34;pedal=down",
+          "koto": "r/8 F3+A3/8@0.44 r/8 F3+A3/8@0.38",
+          "cello": "D3/2@0.48",
+          "bar": "Dm7"
+        },
+        {
+          "main": "A5/4.@1 G5/8@0.84",
+          "lh": "C3+A3/2@0.36;pedal=change",
+          "koto": "r/8 A3+E4/8@0.44 E4/8@0.4 C4/8@0.36",
+          "cello": "C3/2@0.52",
+          "bar": "Am/C"
+        },
+        {
+          "rh": "B4/4@0.78 A4/8@0.67 G4/8@0.56",
+          "lh": "B2+G3/2@0.34;pedal=change",
+          "koto": "r/8 G3+D4/8@0.42 r/8 G3+D4/8@0.36",
+          "cello": "B2/2~@0.48",
+          "bar": "G/B"
+        },
+        {
+          "rh": "G#4/2@0.64",
+          "lh": "B2+E3/2@0.34;pedal=change",
+          "koto": "r/8 G#3+D4/8@0.4 r/4",
+          "cello": "B2/2@0.44",
+          "bar": "E7/B"
+        },
+        {
+          "main": "r/8 C5/8@0.56 D5/8@0.6 E5/8@0.68",
+          "rh": "A4/2@0.56",
+          "lh": "A2/4@0.4;pedal=change E3/4@0.34",
+          "koto": "A3/8@0.44 C4/8@0.4 E4/8@0.44 C4/8@0.4",
+          "cello": "A2/2@0.5",
+          "taiko": "C3/2@0.32",
+          "bar": "Am"
+        },
+        {
+          "main": "A5/2@1",
+          "rh": "r/8 F4/8@0.6 G4/8@0.67 A4/8@0.76",
+          "lh": "F2/4@0.44;pedal=change C3/4@0.36",
+          "koto": "A3/8@0.46 C4/8@0.42 F4/8@0.48 C4/8@0.42",
+          "cello": "F2/2@0.56",
+          "taiko": "C3/4@0.34 C3/4@0.24",
+          "bar": "Fmaj7"
+        },
+        {
+          "main": "r/8 D5/8@0.62 E5/8@0.72 G5/8@0.82",
+          "rh": "C5/2@0.8",
+          "lh": "G2/8@0.46;pedal=change G3/8@0.36 E3/8@0.38 G3/8@0.4",
+          "koto": "G3/16@0.48 C4/16@0.4 E4/16@0.44 C4/16@0.4 G3/16@0.44 C4/16@0.42 D4/16@0.44 E4/16@0.5",
+          "cello": "G2/2@0.62",
+          "taiko": "C3/4@0.38 r/8 C3/8@0.28",
+          "bar": "C/G"
+        },
+        {
+          "main": "B4+B5/2@0.62;chordVel=1",
+          "rh": "r/8 E4/8@0.56 G#4/8@0.77 B4/8@0.91",
+          "lh": "G#2/8@0.5;pedal=change E3/8@0.4 D3/8@0.42 E3/8@0.46",
+          "koto": "G#3/16@0.52 B3/16@0.46 E4/16@0.5 B3/16@0.46 G#3/16@0.5 B3/16@0.5 D4/16@0.54 E4/16@0.6",
+          "cello": "G#2/2@0.68",
+          "taiko": "C3/8@0.3 C3/8@0.34 C3/8@0.4 C3/8@0.48",
+          "bar": "E7/G#"
+        },
+        {
+          "main": "C5+C6/4.@0.56;chordVel=1 B5/8@1",
+          "rh": "C5+E5/2@0.91",
+          "lh": "A1+A2/2@0.66;pedal=change",
+          "koto": "A3+C4+E4+A4/2@0.62;arp=up",
+          "cello": "A2/2@0.74",
+          "taiko": "C3/2@0.66",
+          "bar": "Am"
+        },
+        {
+          "main": "A5/4@1 G5/8@0.82 E5/8@0.48",
+          "rh": "r/8 C5/8@0.65 A4/8@0.58 F4/8@0.46",
+          "lh": "F2/4@0.46;pedal=change C3/4@0.36",
+          "cello": "F2/2@0.6",
+          "bar": "Fmaj7"
+        },
+        {
+          "main": "D5/2@0.44",
+          "rh": "E4/2@0.34",
+          "lh": "D3/8@0.38;pedal=change A3/8@0.3 C4/4@0.3",
+          "cello": "D2/2@0.48",
+          "taiko": "C3/2@0.22",
+          "bar": "ramp=92:2 Dm9"
+        },
+        {
+          "rh": "D4/4@0.34 r/4",
+          "lh": "G2+F3/4@0.34;pedal=change r/4;pedal=up",
+          "cello": "G2/4@0.4 r/4",
+          "bar": "G7"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': together, softly",
+      "mix": {"main": {"gainDb": -2.5}, "rh": {"gainDb": -2}, "lh": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "main": "r/8 G4/8@0.36 B4/8@0.46 C5/8@0.48",
+          "rh": "r/8 B3/8@0.36 D4/8@0.42 E4/8@0.37",
+          "lh": "C3+G3/2@0.34;pedal=down",
+          "bar": "tempo=103 C"
+        },
+        {
+          "main": "E5/4.@0.54 F5/8@0.36",
+          "rh": "G4/4.@0.54 A4/8@0.49",
+          "lh": "A2+E3/2@0.34;pedal=change",
+          "bar": "Am7"
+        },
+        {
+          "main": "G5/4@0.82 E5/8@0.46 C5/8@0.42",
+          "rh": "C5/4@0.58 G4/8@0.48 E4/8@0.32",
+          "lh": "F2+C3/2@0.36;pedal=change",
+          "bar": "Fmaj7"
+        },
+        {
+          "main": "B4/2@0.4",
+          "rh": "D4/2@0.4",
+          "lh": "E2+B2/2@0.32;pedal=change",
+          "bar": "Em7"
+        },
+        {
+          "main": "r/8 C6/8@0.48 B5/8@1 G5/8@0.74",
+          "rh": "r/8 C5/8@0.52 B4/8@0.55 G4/8@0.48",
+          "lh": "A2/8@0.36;pedal=change E3/8@0.28 G3/4@0.3",
+          "cello": "E3/2@0.4",
+          "bar": "Am7"
+        },
+        {
+          "main": "F5/4.@0.46 E5/8@0.36",
+          "rh": "F4/4.@0.54 E4/8@0.35",
+          "lh": "D3/8@0.36;pedal=change A3/8@0.28 C4/4@0.3",
+          "cello": "F3/2@0.44",
+          "bar": "Dm9"
+        },
+        {
+          "main": "C5/4@0.42 E5/8@0.46 F5/8@0.44",
+          "rh": "C4/4@0.4 E4/8@0.38 F4/8@0.52",
+          "lh": "F2/8@0.38;pedal=change C3/8@0.3 A3/4@0.32",
+          "cello": "A3/2@0.52",
+          "bar": "Fmaj7"
+        },
+        {
+          "main": "G5/2@0.82",
+          "rh": "G4/2@0.6",
+          "lh": "F2/8@0.4;pedal=change C3/8@0.32 G#3/8@0.36 D4/8@0.38",
+          "cello": "G#3/2@0.54",
+          "bar": "Fm6"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A': the high question, and the way home",
+      "bars": [
+        {
+          "main": "r/8 G4/8@0.62 B4/8@0.66 C5/8@0.56",
+          "lh": "G2/8@0.38;pedal=change E3/8@0.3 C4/4@0.32",
+          "koto": "r/8 C4/8@0.38 E4/8@0.42 C4/8@0.38",
+          "cello": "G3/2@0.52",
+          "taiko": "C3/2@0.3",
+          "bar": "C/G"
+        },
+        {
+          "main": "E5/4.@0.76 G5/8@0.82",
+          "rh": "r/8 G4/8@0.56 B4/8@0.66 C5/8@0.67",
+          "lh": "A2/8@0.4;pedal=change E3/8@0.32 G3/4@0.34",
+          "koto": "A3/8@0.42 C4/8@0.38 E4/8@0.44 C4/8@0.38",
+          "cello": "A3/2@0.56",
+          "bar": "Am7"
+        },
+        {
+          "main": "C6/16@0.5;acciaccatura B5/4@1 G5/8@0.82 F5/8@0.46",
+          "rh": "D5/2@0.67",
+          "lh": "D3/8@0.42;pedal=change G3/8@0.34 F3/4@0.36",
+          "koto": "B3/8@0.44 D4/8@0.4 F4/8@0.46 D4/8@0.4",
+          "cello": "B3/2@0.6",
+          "taiko": "C3/2@0.34",
+          "bar": "G7/D"
+        },
+        {
+          "main": "E5/2@0.48",
+          "rh": "C5/2@0.56",
+          "lh": "C3/8@0.38;pedal=change G3/8@0.3 E3/4@0.32",
+          "koto": "C4/8@0.4 E4/8@0.38 C4/4@0.34",
+          "cello": "C4/2~@0.52",
+          "bar": "C"
+        },
+        {
+          "main": "r/8 C6/8@0.84 B5/8@1 G5/8@0.76",
+          "rh": "r/8 E5/8@0.46 D5/8@0.47 B4/8@0.48",
+          "lh": "A2+E3/2@0.34;pedal=change",
+          "cello": "C4/2@0.46",
+          "bar": "Am7"
+        },
+        {
+          "main": "F5/4.@0.46 E5/8@0.3",
+          "rh": "A4/4.@0.56 G4/8@0.42",
+          "lh": "D3+C4/2@0.32;pedal=change",
+          "cello": "A3/2@0.44",
+          "bar": "Dm9"
+        },
+        {
+          "main": "F5/4@0.38 C5/8@0.42 B4/8@0.38",
+          "rh": "A4/4@0.47 G4/4@0.37",
+          "lh": "G2/8@0.34;pedal=change D3/8@0.28 F3/4@0.28",
+          "cello": "G3/4@0.42 F3/4@0.36",
+          "bar": "ramp=88:5 G7sus4"
+        },
+        {
+          "main": "C5/2@0.44",
+          "rh": "r/8 G3/8@0.4 B3/8@0.41 C4/8@0.44",
+          "lh": "C2+G2/2@0.34;pedal=change",
+          "cello": "E3/2@0.36",
+          "bar": "C"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: the piano asks, the strings answer",
+      "bars": [
+        {
+          "rh": "E4/2@0.43",
+          "lh": "C3+A3/2@0.32;pedal=change",
+          "cello": "F3/2@0.38",
+          "bar": "Fmaj7/C"
+        },
+        {
+          "main": "r/8 C5/8@0.42 B4/8@0.42 G4/8@0.34",
+          "lh": "C2+G3/2@0.3;pedal=change",
+          "cello": "D3/2@0.34",
+          "bar": "G/C"
+        },
+        {
+          "main": "E4/2@0.36",
+          "rh": "r/4 B4+E5/4@0.46",
+          "lh": "C2+G2/2@0.36;pedal=change",
+          "cello": "C3/2@0.34",
+          "bar": "tempo=66 Cmaj7"
+        }
+      ]
+    }
+  ]
+}

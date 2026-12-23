@@ -1,0 +1,317 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "The Brass Hinge",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 92, "key": "E major", "timeSig": [3, 4]},
+  "seed": 121222,
+  "form": ["ajar", "wider", "room", "open", "home"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody: harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.12, "decay": 2.2, "release": 0.7}}, "mix": {"gainDb": 1.754, "pan": -0.1, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "lh", "name": "Harp, left hand", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.18, "decay": 1.6, "release": 0.6}}, "mix": {"gainDb": -2.246, "pan": -0.18, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "vn", "name": "Solo violin, the answer", "kind": "notes", "instrument": {"preset": "violin", "params": {"brightness": 0.5, "release": 0.4, "vibrato": 14, "vibratoDelay": 0.25}}, "mix": {"gainDb": 2.754, "pan": 0.16, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "str", "name": "Second violins and violas", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.4, "release": 0.5, "vibrato": 9, "players": 8, "spread": 8, "timing": 0.025}}, "mix": {"gainDb": -5.246, "pan": 0.3, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vc", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.5, "release": 0.35, "vibrato": 12, "vibratoDelay": 0.25}}, "mix": {"gainDb": -1.746, "pan": 0.24, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "hn", "name": "French horn, the hinge", "kind": "notes", "instrument": {"preset": "frenchHorn", "params": {"attack": 0.07, "release": 0.35, "brightness": 0.42}}, "mix": {"gainDb": -3.746, "pan": -0.3, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "db", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.45, "release": 0.4}}, "mix": {"gainDb": -3.746, "pan": 0.05, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.1, "preDelayMs": 22, "damping": 0.45, "wet": 0.4},
+    "driveDb": 2,
+    "gainDb": -0.5,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "ajar",
+      "name": "The door, ajar",
+      "mix": {"str": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "mel": "E4/8@0.33 B4/8@0.35 G#5/2@0.43",
+          "lh": "r/4 B3/8@0.28 E4/8@0.24 B3/4@0.3 v2: E2/2.@0.44",
+          "vn": "r/2 G#5/4@0.3;(1",
+          "bar": "E"
+        },
+        {
+          "lh": "F#2/8@0.5 C#3/8@0.32 A3/8@0.3 E4/8@0.28 C#4/8@0.25 A3/8@0.25",
+          "vn": "F#5/2@0.31 C#5/8@0.15 A4/8@0.29;1)",
+          "bar": "F#m7"
+        },
+        {
+          "mel": "D#4/8@0.29 B4/8@0.37 A5/2@0.4",
+          "lh": "r/4 F#3/8@0.28 B3/8@0.28 A3/4@0.29 v2: D#2/2.@0.44",
+          "vn": "r/2 A5/4@0.39;(1",
+          "bar": "B7/D#"
+        },
+        {
+          "lh": "E2/8@0.54 B2/8@0.41 G#3/8@0.3 E4/8@0.28 B3/8@0.33 G#3/8@0.25",
+          "vn": "G#5/2@0.38 E5/8@0.37 B4/8@0.2;1)",
+          "bar": "E"
+        },
+        {
+          "mel": "E4/8@0.38 C#5/8@0.26 B5+B4/2@0.38;chordVel=0.26",
+          "lh": "r/4 G#3/8@0.3 B3/8@0.3 E4/4@0.36 v2: C#3/2.@0.44",
+          "str": "E4+B3/2.@0.35;(1;chordVel=0.25",
+          "vc": "C#3/2.@0.38;(1",
+          "db": "C#2/4.@0.43;pizz r/4.",
+          "bar": "C#m7"
+        },
+        {
+          "mel": "A5/4.@0.98 G#5/8@0.38 E5/4@0.33",
+          "lh": "r/4 E3/8@0.39 A3/8@0.28 C#4/4@0.25 v2: A2/2.@0.5",
+          "str": "E4+C#4/2.@0.39;chordVel=0.29",
+          "vc": "A2/2.@0.42",
+          "db": "A1/4.@0.45;pizz r/8 E2/4@0.4;pizz",
+          "bar": "Amaj7"
+        },
+        {
+          "lh": "F#2/8@0.5 C#3/8@0.32 A3/8@0.3 E4/8@0.28 C#4/8@0.25 A3/8@0.25",
+          "vn": "F#5/4.@0.65;(1 E5/8@0.24 C#5/4@0.15",
+          "str": "C#4+A3/2.@0.39;chordVel=0.29",
+          "vc": "F#3/2.@0.38",
+          "db": "F#1/4.@0.46;pizz r/4.",
+          "bar": "F#m7"
+        },
+        {
+          "mel": "r/4 E5/8@0.17 F#5/8@0.3 D#5/8@0.24 B4/8@0.24",
+          "lh": "B2/4@0.51 F#3/4@0.26 A3/4@0.27",
+          "vn": "B4/2@0.26;1) r/4",
+          "str": "E4+A3/2@0.35;chordVel=0.25 D#4+A3/4@0.29;1);chordVel=0.19",
+          "vc": "B2/2@0.46 A2/4@0.41;1)",
+          "bar": "B7sus4 B7@3"
+        }
+      ]
+    },
+    {
+      "id": "wider",
+      "name": "A little wider",
+      "mix": {"str": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "mel": "E4/8@0.38 B4/8@0.39 G#5+E5/2@0.45;chordVel=0.12",
+          "lh": "G#2/8@0.49 E3/8@0.34 B3/8@0.31 E4/8@0.28 B3/8@0.33 E3/8@0.34",
+          "vn": "r/2 G#5/4@0.43;(1",
+          "vc": "r/4 B3/4@0.43;(1 E4/4@0.37",
+          "db": "G#1/4.@0.48;pizz r/4.",
+          "bar": "E/G#"
+        },
+        {
+          "lh": "F#2/8@0.5 C#3/8@0.32 A3/8@0.3 C#4/8@0.22 A3/8@0.32 C#3/8@0.32",
+          "vn": "F#5/4.@0.58 E5/8@0.34 C#5/8@0.15 A4/8@0.34;1)",
+          "str": "E4+A3/2.@0.37;chordVel=0.27",
+          "vc": "C#4/2@0.46 A3/4@0.39;1)",
+          "db": "F#1/4.@0.46;pizz C#2/4.@0.35;pizz",
+          "bar": "F#m7"
+        },
+        {
+          "mel": "D#4/8@0.32 B4/8@0.41 A5+F#5/2@0.39;chordVel=0.24",
+          "lh": "A2/8@0.51 F#3/8@0.27 B3/8@0.33 D#4/8@0.23 B3/8@0.35 F#3/8@0.27",
+          "vn": "r/2 A5/4@0.47;(1",
+          "vc": "r/4 F#3/4@0.4;(1 B3/4@0.45",
+          "db": "A1/4.@0.46;pizz r/4.",
+          "bar": "B7/A"
+        },
+        {
+          "lh": "G#2/8@0.51 E3/8@0.36 B3/8@0.33 E4/8@0.29 D#4/8@0.26 F#3/8@0.27",
+          "vn": "G#5/2@0.58 F#5/8@0.43 D#5/8@0.38;1)",
+          "str": "E4+B3/2@0.42;(1;chordVel=0.32 D#4+C4/4@0.36;chordVel=0.26",
+          "vc": "G#3/2@0.46 C3/4@0.53",
+          "db": "G#1/4@0.48;pizz r/4 C2/4@0.4;pizz",
+          "bar": "E/G# G#7/B#@3"
+        },
+        {
+          "mel": "E4/8@0.41 C#5/8@0.27 G#5/4@1 F#5/4@0.48",
+          "lh": "r/4 G#3/8@0.32 B3/8@0.31 A#3/4@0.34 v2: C#3/2@0.45 A#2/4@0.51",
+          "vn": "E5/2@0.51;(1 C#5/4@0.15",
+          "str": "E4+B3/2@0.42;chordVel=0.32 E4+A#3/4@0.36;chordVel=0.26",
+          "vc": "C#3/2@0.56 A#2/4@0.49;1)",
+          "db": "C#2/4.@0.45;pizz r/8 A#1/4@0.4;pizz",
+          "bar": "C#m7 F#7/A#@3"
+        },
+        {
+          "mel": "r/2 B4/4@0.35",
+          "lh": "B2/4@0.52 F#3/4@0.28 r/4",
+          "vn": "E5/4@0.42 D#5/2@0.29;1)",
+          "str": "E4+F#3/4@0.37;chordVel=0.27 D#4+F#3/2@0.29;1);chordVel=0.19",
+          "hn": "B3/2.~@0.59;(1",
+          "db": "B1/4.@0.43;pizz r/4.",
+          "bar": "Bsus4 B@2"
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "name": "The other room",
+      "mix": {"vc": {"gainDb": 3}},
+      "bars": [
+        {
+          "lh": "G2+D3+B3/2.@0.5;arp=up;chordVel=0.38,0.29",
+          "vc": "D4/2@0.49;(1 E4/8@0.42 G4/8@0.42",
+          "hn": "B3/2@0.49;1) r/4",
+          "db": "G1/2.@0.43;pizz",
+          "bar": "key={G major} G"
+        },
+        {
+          "mel": "G5/8@0.28 E5/8@0.21 B4/2@0.41",
+          "lh": "C3/4@0.4 r/4 G3+E4/4@0.27;chordVel=0.24",
+          "vc": "B3/2.@0.57;1)",
+          "bar": "Cmaj7"
+        },
+        {
+          "lh": "A2+E3+G3/2.@0.44;arp=up;chordVel=0.36,0.3",
+          "vc": "C4/2@0.49;(1 D4/8@0.44 E4/8@0.46",
+          "db": "A1/2.@0.41;pizz",
+          "bar": "Am7"
+        },
+        {
+          "mel": "C6/8@0.29 A5/8@0.29 E5/2@0.24",
+          "lh": "D3/4@0.42 r/4 F#3+C4/4@0.26;chordVel=0.21",
+          "str": "r/4 F#4+C4/2@0.24;chordVel=0.14",
+          "vc": "A3/2.@0.47;1)",
+          "bar": "D9"
+        },
+        {
+          "lh": "B2/8@0.51 G3/8@0.27 D4/8@0.29 G4/8@0.23 D4/8@0.31 G3/8@0.27",
+          "vn": "D5/2@0.71;(1 E5/8@0.45 G5/8@0.43",
+          "str": "r/4 G4+B3/4@0.32;chordVel=0.22 G4+B3/4@0.34;chordVel=0.24",
+          "vc": "D4/2@0.42;(1 E4/8@0.38 G4/8@0.38",
+          "db": "B1/4.@0.43;pizz r/4.",
+          "bar": "G/B"
+        },
+        {
+          "lh": "C3/8@0.47 G3/8@0.29 B3/8@0.31 E4/8@0.28 B3/8@0.33 G3/8@0.29",
+          "vn": "B5/4.@1 A5/8@0.42 G5/4@0.35;1)",
+          "str": "r/4 G4+B3/4@0.36;chordVel=0.26 G4+B3/4@0.38;chordVel=0.28",
+          "vc": "E4/2.@0.44;1)",
+          "db": "C2/4.@0.45;pizz r/8 G1/4@0.43;pizz",
+          "bar": "Cmaj7"
+        },
+        {
+          "lh": "F#2/8@0.53 C3/8@0.38 A3/8@0.32 E4/8@0.29 C4/8@0.33 A3/8@0.27",
+          "vn": "A5/4.@0.76;(1 G5/8@0.34 E5/4@0.47",
+          "str": "r/4 E4+C4/4@0.4;chordVel=0.3 E4+C4/4@0.42;chordVel=0.32",
+          "vc": "C4/2@0.48;(1 A3/4@0.45",
+          "db": "F#1/4.@0.49;pizz C2/4.@0.38;pizz",
+          "bar": "F#m7b5"
+        },
+        {
+          "lh": "B2/8@0.55 F#3/8@0.4 A3/8@0.43 E4/8@0.46 D#4/8@0.4 F#4/8@0.59",
+          "vn": "F#5/2@0.54;1) r/4",
+          "str": "E4+A3/2@0.46;(1;chordVel=0.36 D#4+A3/4@0.4;1);chordVel=0.3",
+          "vc": "B3/2@0.51 A3/4@0.45;1)",
+          "hn": "B3/4@0.59;(1 B4/2~@0.7",
+          "db": "B1/4@0.46;pizz r/4 B1/4@0.41;pizz",
+          "bar": "key={E major} tempoAt=96:87,120:82 B7sus4 B7@3"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Wide open",
+      "mix": {"mel": {"gainDb": 1}, "str": {"gainDb": 2}, "vc": {"gainDb": 1}},
+      "bars": [
+        {
+          "mel": "E4/8@0.46 B4/8@0.49 G#5+E5/2@0.54;chordVel=0.18",
+          "lh": "E2/8@0.65 B2/8@0.48 G#3/8@0.36 B3/8@0.36 E3/8@0.47 B2/8@0.48",
+          "vn": "r/4 B4/4@0.58;(1 G#5/4@0.39",
+          "str": "G#4+B3/2.@0.49;(1;chordVel=0.39",
+          "vc": "E3/2@0.47;(1 G#3/4@0.47",
+          "hn": "B4/2@0.6 G#4/4@0.52",
+          "db": "E2/4.@0.52;pizz B1/4.@0.41;pizz",
+          "bar": "tempo=92 E"
+        },
+        {
+          "lh": "F#2/8@0.61 C#3/8@0.38 A3/8@0.36 E4/8@0.34 C#4/8@0.32 A3/8@0.32",
+          "vn": "F#5/2@0.83 C#5/8@0.24 A4/8@0.48;1)",
+          "str": "E4+C#4/2.@0.49;chordVel=0.39",
+          "vc": "F#4/2@0.43 C#4/8@0.48 A3/8@0.44;1)",
+          "hn": "A4/2.@0.52;1)",
+          "db": "F#1/4.@0.53;pizz C#2/4.@0.41;pizz",
+          "bar": "F#m7"
+        },
+        {
+          "mel": "D#4/8@0.39 B4/8@0.5 A5+F#5/2@0.44;chordVel=0.29",
+          "lh": "D#2/8@0.67 B2/8@0.48 F#3/8@0.37 B3/8@0.36 F#3/8@0.39 B2/8@0.48",
+          "vn": "r/4 B4/4@0.59;(1 A5/4@0.41",
+          "str": "F#4+B3/2.@0.52;chordVel=0.41",
+          "vc": "D#3/2@0.49;(1 F#3/4@0.46",
+          "db": "D#2/4.@0.51;pizz r/8 D#2/4@0.45;pizz",
+          "bar": "B7/D#"
+        },
+        {
+          "mel": "r/2 G#4/16@0.26 B4/16@0.31 D5/16@0.38 E5/16@0.3",
+          "lh": "E2/8@0.65 B2/8@0.48 G#3/8@0.36 B3/8@0.36 D3/4@0.49",
+          "vn": "G#5/2@1;1) A5/8@0.66;(1 B5/8@0.87",
+          "str": "E4+B3/2@0.56;chordVel=0.45 G#4+D4/4@0.49;1);chordVel=0.39",
+          "vc": "E3/2@0.57 D3/4@0.67;1)",
+          "hn": "G#4/2@0.52;(1 B4/4@0.6",
+          "db": "E2/4@0.54;pizz r/4 D2/4@0.46;pizz",
+          "bar": "E E7/D@3"
+        },
+        {
+          "mel": "E4/8@0.53 C#5/8@0.38 C#6+E5/2@0.59;chordVel=0.19",
+          "lh": "C#3/8@0.53 E3/8@0.43 A3/8@0.39 C#4/8@0.31 A3/8@0.41 E3/8@0.43",
+          "vn": "C#6/2.@0.5;1)",
+          "str": "A4+E4/2.@0.6;(1;chordVel=0.48",
+          "vc": "C#3/2@0.6;(1 A3/4@0.48",
+          "hn": "C#5/4.@0.67 B4/8@0.56 A4/4@0.58;1)",
+          "db": "C#2/4.@0.54;pizz C#2/4.@0.44;pizz",
+          "bar": "A/C#"
+        },
+        {
+          "mel": "B5+G#5/4.@0.5;chordVel=0.41 A5+F#5/8@0.31;chordVel=0.2 G#5+E5/4@0.49;chordVel=0.16",
+          "lh": "r/4 G#3/8@0.35 B3/8@0.35 E4/4@0.41 v2: B2/2.@0.57",
+          "vn": "B5/4.@1;(1 A5/8@0.45 G#5/4@0.67;1)",
+          "str": "G#4+E4/2.@0.52;chordVel=0.41",
+          "vc": "B2/2@0.53 E3/4@0.5",
+          "db": "B1/4.@0.49;pizz r/4.",
+          "bar": "E/B"
+        },
+        {
+          "mel": "F#5+C#5/4.@0.47;chordVel=0.22 G#5/8@0.34 D#5+A4/4@0.35;chordVel=0.2",
+          "lh": "r/4 C#4+E4/4@0.23;chordVel=0.3 F#3/4@0.32 v2: A2/2@0.5 B2/4@0.5",
+          "vn": "F#5/4.@0.68;(1 G#5/8@0.38 D#5/4@0.48",
+          "str": "E4+C#4/2@0.44;chordVel=0.34 D#4+A3/4@0.38;1);chordVel=0.28",
+          "vc": "A2/2@0.48 B2/4@0.52;1)",
+          "db": "A1/4@0.48;pizz r/4 B1/4@0.41;pizz",
+          "bar": "tempoAt=96:87 F#m7/A B7@3"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Ajar again",
+      "bars": [
+        {
+          "lh": "E2/8@0.54 B2/8@0.41 G#3/8@0.3 B3/8@0.3 E4/8@0.31 G#4/8@0.21",
+          "vn": "E5/2.@0.39;1)",
+          "str": "B3+G#3/2.@0.37;(1;chordVel=0.27",
+          "vc": "E3/2.@0.4;(1",
+          "hn": "r/4 B3/2@0.48",
+          "db": "E2/2.@0.45;pizz",
+          "bar": "tempo=91 E"
+        },
+        {
+          "lh": "E2/8@0.44 E3/8@0.26 A3/8@0.22 E4/8@0.2 C#4/8@0.17 A3/8@0.17",
+          "vn": "F#5/2@0.22;(1 C#5/8@0.15 A4/8@0.23;1)",
+          "str": "C#4+A3/2.@0.29;chordVel=0.19",
+          "vc": "E3/2.@0.35",
+          "bar": "tempo=87 tempoAt=96:81 A6/E"
+        },
+        {
+          "mel": "E4/8@0.29 B4/8@0.3 G#5/2@0.37",
+          "lh": "E2+B2/2.@0.4;arp=up;chordVel=0.43",
+          "str": "B3+G#3/2.@0.2;1);chordVel=0.1",
+          "vc": "E3/2.@0.32;1)",
+          "hn": "B3/2.@0.33",
+          "bar": "tempo=74 E"
+        }
+      ]
+    }
+  ]
+}

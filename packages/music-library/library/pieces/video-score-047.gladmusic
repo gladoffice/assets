@@ -1,0 +1,170 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "The Street Falls Away",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 112, "key": "E minor", "timeSig": [4, 4]},
+  "seed": 470112,
+  "form": ["cue1"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: electric piano", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 2, "indexDecay": 2.4, "decay": 0.45, "release": 0.3, "tine": 0.1}}, "mix": {"gainDb": 4.86, "pan": 0.06, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "left", "name": "Electric piano, left hand", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.2, "indexDecay": 3, "decay": 0.6, "release": 0.26, "tine": 0.03}}, "mix": {"gainDb": 0.06, "pan": -0.22, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "saw", "name": "Thin saw layer", "kind": "notes", "instrument": {"preset": "sawLead", "params": {"cutoff": 1900, "resonance": 0.7, "decay": 0.5, "attack": 0.07, "release": 0.3, "vibratoDepth": 4, "vibratoRate": 4.6}}, "mix": {"gainDb": -4.94, "pan": 0.4, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "FM bass", "kind": "notes", "instrument": {"preset": "fmBass", "params": {"ratio": 1, "index": 2, "damping": 0.24, "decay": 4.5, "attack": 0.008, "release": 0.07}}, "mix": {"gainDb": 2.06, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "kick", "name": "Soft kick", "kind": "auto", "role": "drums", "pattern": "drums steps=0", "instrument": {"preset": "kick", "params": {"pitch": 48, "sweep": 100, "sweepDecay": 36, "decay": 9}}, "mix": {"gainDb": -2.94, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}},
+    {"id": "snap", "name": "Dry snap", "kind": "auto", "role": "drums", "pattern": "drums steps=0", "instrument": {"preset": "snare", "params": {"tone": 210, "noise": 0.6, "body": 0.2, "noiseDecay": 26, "toneDecay": 34}}, "mix": {"gainDb": 0.06, "pan": -0.1, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "hat", "name": "Closed hat", "kind": "auto", "role": "drums", "pattern": "drums steps=0", "instrument": {"preset": "hat", "params": {"decay": 70, "level": 0.25}}, "mix": {"gainDb": -4.94, "pan": 0.25, "reverbSend": 0.08, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 0.37, "preDelayMs": 12, "damping": 0.72, "wet": 0.16},
+    "driveDb": 0,
+    "gainDb": -7,
+    "limiter": false,
+    "compression": 0
+  },
+  "sections": [
+    {
+      "id": "cue1",
+      "name": "The ground drops a step further each time",
+      "bars": [
+        {
+          "lead": "D5/8@0.54 E5/8@0.62",
+          "kick": "silent",
+          "snap": "silent",
+          "hat": "silent",
+          "bar": "timeSig=2/8 Em"
+        },
+        {
+          "lead": "G5/8.@0.8 F#5/8.@0.68 B4/4@0.66",
+          "left": "E3+B3/4.@0.46 G3+D4/4@0.4",
+          "kick": "silent",
+          "snap": "silent",
+          "hat": "silent",
+          "bar": "timeSig=5/8 Em9"
+        },
+        {
+          "lead": "D5/8@0.54 E5/8@0.62 G5/8.@0.8 F#5/8.@0.66 A4/4@0.82",
+          "left": "r/4 D3+B3/4.@0.46 G3+C4+E4/4@0.6;arp=up",
+          "saw": "r/2 r/8 C4+E4/4~@0.46",
+          "bass": "r/2 r/8 A1/8.@0.86 A1/16~@0.62",
+          "kick": "drums steps=0,0,0,0,0,0,0,0,0,0,0.92,0,0,0",
+          "snap": "silent",
+          "hat": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.56,0.24",
+          "bar": "timeSig=7/8 Em7/D Am9@6"
+        },
+        {
+          "lead": "D5/8@0.54 E5/8@0.62 G5/8@0.8 F#5/8@0.7 G4/8~@0.84",
+          "left": "r/8. G3+C4+E4/16@0.46;staccato r/4 G3+B3+E4/8~@0.52;arp=up",
+          "saw": "C4+E4/2@0.46 E4+G4/8~@0.52",
+          "bass": "A1/8@0.62 A1/8@0.72 A1/8@0.62 A1/8@0.66 C2/8~@0.86",
+          "kick": "drums steps=0,0,0.6,0,0.7,0,0,0,0.9,0",
+          "snap": "drums steps=0.6,0,0,0,0,0,0,0,0.5,0",
+          "hat": "drums steps=0.3,0,0.56,0.24,0.3,0,0.6,0.3,0,0",
+          "bar": "timeSig=5/8 tempoAt=96:62.167 Am9 Cmaj9@5"
+        },
+        {
+          "lead": "G4/8@0.84 r/8 D5/8@0.46 E5/8@0.56",
+          "left": "G3+B3+E4/8@0.52 r/8 F#3+A3+D4/4@0.3",
+          "saw": "E4+G4/8@0.52 r/8 F#4+A4/4@0.24",
+          "bass": "C2/8@0.86 r/8 D2/8@0.36 D2/8@0.42",
+          "kick": "silent",
+          "snap": "silent",
+          "hat": "drums steps=0,0,0,0,0.2,0,0.3,0.38",
+          "bar": "timeSig=4/8 tempo=93.4579 tempoAt=24:112 Cmaj9 D@3"
+        },
+        {
+          "lead": "G5/8.@0.94 F#5/8.@0.78 E4/4@0.88 B4/8@0.52 D5/8@0.5 E5/8@0.56",
+          "left": "G3+B3+D4/4@0.64 r/4 G3+B3/8@0.44;staccato r/16 G3+B3+D4/16@0.36;staccato r/4",
+          "saw": "G4+B4/2~@0.58 G4+B4/8@0.58 r/4.",
+          "bass": "E2/8.@0.94 E2/8.@0.7 E2/8@0.84 E2/8@0.56 E2/8@0.62 r/8 F#2/8@0.44",
+          "kick": "drums steps=1,0,0,0,0,0,0.7,0,0,0,0.5,0,0,0,0,0",
+          "snap": "drums steps=0,0,0,0,0.76,0,0,0,0,0,0,0,0.36,0,0,0",
+          "hat": "drums steps=0.28,0,0.6,0.26,0.3,0,0.34,0.28,0.36,0,0.56,0.24,0,0,0.3,0.4",
+          "bar": "timeSig=8/8 Em9"
+        },
+        {
+          "lead": "G5/8.@0.84 A5/8.@0.82 B5/2@0.92",
+          "left": "B3+D4+F#4/4.@0.6;arp=up G3/8@0.4 D4/8@0.42 F#4/8@0.44 A4/8@0.38",
+          "saw": "D4+A4/2.~@0.62 D4+A4/8@0.62",
+          "bass": "G2/4.@0.88 G2/2@0.56",
+          "kick": "drums steps=0.96,0,0,0,0,0,0.4,0,0,0,0,0,0,0",
+          "snap": "silent",
+          "hat": "drums steps=0,0,0.5,0,0.36,0,0.26,0,0.18,0,0,0,0,0",
+          "bar": "timeSig=7/8 tempoAt=144:83.2342 Gmaj9"
+        },
+        {
+          "lead": "A5/8@0.78 G5/8@0.68 F#5/4@0.76",
+          "left": "G3/8@0.46 B3/8@0.42 E4/8@0.46 B3/8@0.4",
+          "saw": "E4+B4/2@0.54",
+          "bass": "C2/2@0.6",
+          "kick": "silent",
+          "snap": "silent",
+          "hat": "silent",
+          "bar": "timeSig=4/8 tempo=112 Cmaj7#11"
+        },
+        {
+          "lead": "D#5/8@0.58 E5/8@0.66",
+          "left": "F#3+A3+B3/4@0.44;arp=up",
+          "saw": "F#4+A4/4@0.36",
+          "bass": "B1/4@0.5",
+          "kick": "silent",
+          "snap": "silent",
+          "hat": "silent",
+          "bar": "timeSig=2/8 tempo=84.3882 B7"
+        },
+        {
+          "lead": "G5/8.@0.95 F#5/8@0.8 E5/16@0.56 B4/4.@0.84 D5/8@0.5 E5/8@0.58",
+          "left": "B3+D4+G4/8.@0.5;arp=up B3+D4+F#4/8.@0.4;arp=up G3+B3/4@0.5 r/16 G3+B3+D4/16@0.36;staccato r/4",
+          "saw": "G4+B4/2.~@0.6 G4+B4/8@0.6 r/8",
+          "bass": "E2/8.@0.98 E2/8.@0.74 E2/8@0.88 E2/8@0.58 E2/8@0.66 E2/8@0.5 E2/8@0.56",
+          "kick": "drums steps=1,0,0,0,0,0,0.74,0,0,0,0.54,0,0,0,0,0",
+          "snap": "drums steps=0,0,0,0,0.8,0,0,0,0,0,0,0,0.66,0,0,0.24",
+          "hat": "drums steps=0.3,0,0.62,0.28,0.3,0,0.36,0.3,0.4,0,0.6,0.26,0.3,0,0.58,0.32",
+          "bar": "timeSig=8/8 tempo=112 Em9"
+        },
+        {
+          "lead": "G5/8.@0.8 F#5/8.@0.68 A4/4@0.7 D5/8@0.42 E5/8@0.48",
+          "left": "A3+D4+G4/8.@0.5;arp=up A3+D4+F#4/4~@0.44 A3+D4+F#4/16@0.44 r/16 A3/8.@0.4 r/8",
+          "saw": "D4+A4/2.@0.46 r/8",
+          "bass": "D2/8.@0.8 D2/8.@0.6 D2/4@0.68 D2/8@0.44 D2/8@0.48",
+          "kick": "drums steps=0.8,0,0,0,0,0,0.5,0,0,0,0,0,0,0",
+          "snap": "drums steps=0,0,0,0,0.56,0,0,0,0,0,0,0,0.36,0",
+          "hat": "drums steps=0.28,0,0.5,0.2,0.24,0,0.5,0,0.24,0,0.42,0.18,0,0",
+          "bar": "timeSig=7/8 D"
+        },
+        {
+          "lead": "G5/8.@0.64 F#5/8.@0.54 G4/4~@0.56 G4/16@0.56 D5/16@0.32 E5/8@0.38",
+          "left": "G3+B3+E4/4.@0.4 r/8. G3/8.@0.34 r/8",
+          "saw": "E4+G4/2~@0.34 E4+G4/8.@0.34 r/8.",
+          "bass": "C2/8.@0.62 C2/8.@0.46 C2/4@0.52 r/8 B1/8@0.34",
+          "kick": "drums steps=0.56,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snap": "drums steps=0,0,0,0,0.32,0,0,0,0,0,0,0,0,0",
+          "hat": "drums steps=0,0,0.36,0,0.2,0,0.34,0,0,0,0.28,0,0,0",
+          "bar": "Cmaj7#11"
+        },
+        {
+          "lead": "G5/8.@0.5 F#5/8.@0.42 E4/4.@0.44",
+          "left": "G3+C4/4.@0.32 r/8. E3/8.@0.3",
+          "saw": "C4+E4/2~@0.22 C4+E4/8@0.22 r/8",
+          "bass": "A1/8.@0.44 A1/8.@0.32 A1/4~@0.34 A1/16@0.34 r/16",
+          "kick": "silent",
+          "snap": "silent",
+          "hat": "drums steps=0,0,0.24,0,0,0,0.2,0,0,0,0,0",
+          "bar": "timeSig=6/8 Am13"
+        },
+        {
+          "lead": "D5/8@0.34 E5/2~@0.42 E5/8@0.42",
+          "left": "r/8 E3+B3+F#4/2~@0.28;arp=up E3+B3+F#4/8@0.28",
+          "bass": "r/8 E2/2~@0.26 E2/16@0.26 r/16",
+          "kick": "silent",
+          "snap": "silent",
+          "hat": "silent",
+          "bar": "Em9"
+        }
+      ]
+    }
+  ]
+}

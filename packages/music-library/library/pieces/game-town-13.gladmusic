@@ -1,0 +1,331 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "The Brass Buttons",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 120, "key": "B major", "timeSig": [3, 4]},
+  "seed": 120313,
+  "form": ["a", "a2", "b", "a3"],
+  "tracks": [
+    {"id": "accordion", "name": "Main melody (accordion)", "kind": "notes", "instrument": {"preset": "accordion", "params": {"release": 0.1, "brightness": 0.74}}, "mix": {"gainDb": 3.371, "pan": -0.24, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "clarinet", "name": "Clarinet, across the stall", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"release": 0.12, "vibrato": 0.35}}, "mix": {"gainDb": 4.371, "pan": 0.26, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "mandolin", "name": "Mandolin", "kind": "notes", "instrument": {"preset": "mandolin", "params": {"brightness": 0.5, "decay": 1.4}}, "mix": {"gainDb": 4.371, "pan": 0.1, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "guitar", "name": "Porch guitar, swung strokes", "kind": "notes", "instrument": {"preset": "steelGuitar", "params": {"brightness": 0.4, "decay": 0.7}}, "mix": {"gainDb": -2.129, "pan": -0.36, "reverbSend": 0.12, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Plucked double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -2.129, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}},
+    {"id": "brush", "name": "Soft snare", "kind": "notes", "instrument": {"preset": "snareDrum", "params": {"decay": 0.6, "brightness": 0.55}}, "mix": {"gainDb": 4.371, "pan": 0.18, "reverbSend": 0.12, "mute": false, "solo": false}},
+    {"id": "glock", "name": "Glockenspiel, a button in the sun", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.18}}, "mix": {"gainDb": 0.371, "pan": 0.4, "reverbSend": 0.3, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.2, "preDelayMs": 14, "damping": 0.55, "wet": 0.18},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: the call goes across the stall",
+      "mix": {
+        "accordion": {"gainDb": -1.5},
+        "clarinet": {"gainDb": -1.5},
+        "mandolin": {"gainDb": -1.5},
+        "guitar": {"gainDb": -1.5},
+        "bass": {"gainDb": -1.5},
+        "brush": {"gainDb": -1.5},
+        "glock": {"gainDb": -1.5}
+      },
+      "bars": [
+        {
+          "accordion": "F#5/4@0.78;3:2/8;accent D#5/8@0.56;staccato r/4;3:2/8 B4/8@0.54;staccato C#5/4@0.68;tenuto",
+          "mandolin": "r/4 B3+D#4+F#4/4@0.569;staccato;arp=up;chordVel=0.569,0.629 r/4",
+          "bass": "B1/4@0.62;pizz r/4 F#2/4@0.44;staccato",
+          "bar": "B"
+        },
+        {
+          "clarinet": "D#5/4@0.7;3:2/8;accent B4/8@0.52;staccato r/4;3:2/8 G#4/8@0.5;staccato A#4/4@0.62;tenuto",
+          "mandolin": "r/4 B3+D#4+F#4/4@0.519;staccato;arp=up;chordVel=0.519,0.574 r/4",
+          "bass": "G#1/4@0.58 r/4 D#2/4@0.44;staccato",
+          "bar": "G#m7"
+        },
+        {
+          "accordion": "G#5/4@0.86;3:2/8;accent F5/8@0.62;staccato r/4;3:2/8 C#5/8@0.58;staccato D#5/4@0.76;tenuto",
+          "mandolin": "r/4 B3+F4+G#4/4@0.593;staccato;arp=up;chordVel=0.512,0.7 r/4;3:2/8 B3+F4+G#4/8@0.42;staccato;arp=up;chordVel=0.363,0.496",
+          "bass": "C#2/4@0.64 r/4 G#2/4@0.48;staccato",
+          "bar": "C#7"
+        },
+        {
+          "clarinet": "E5/4@0.76;3:2/8;(1 D#5/8@0.62 C#5/4@0.66;3:2/8 A#4/8@0.56 F#4/4@0.58;1)",
+          "mandolin": "A#3+E4+F#4/4@0.457;staccato;arp=up;chordVel=0.544,0.602 r/4 r/4",
+          "bass": "F#2/4@0.6 r/4 r/4;3:2/8 C#2/8@0.42;staccato",
+          "bar": "F#7"
+        },
+        {
+          "accordion": "F#5/4@0.84;3:2/8;accent D#5/8@0.62;staccato r/4;3:2/8 B4/8@0.64;staccato B5/4~@0.92;accent",
+          "mandolin": "r/4 B3+D#4+F#4/4@0.593;staccato;arp=up;chordVel=0.593,0.657 B3+D#4+F#4/4@0.47;staccato;arp=up;chordVel=0.47,0.52",
+          "bass": "D#2/4@0.66 r/4;3:2/8 D#2/8@0.4;staccato F#2/4@0.52;staccato",
+          "bar": "B/D#"
+        },
+        {
+          "accordion": "B5/4@0.9;3:2/8 A#5/8@0.72;(1 G#5/4@0.76;3:2/8 F#5/8@0.66 E5/4@0.62;1)",
+          "clarinet": "r/4 G#4/2@0.46",
+          "mandolin": "E4/8@0.634;3:2/8 G#4/8@0.525 B4/8@0.44 r/4 r/4",
+          "bass": "E2/4@0.64 r/4 B2/4@0.48;staccato",
+          "bar": "E"
+        },
+        {
+          "clarinet": "D#5/4@0.68;3:2/8;accent C#5/8@0.54;staccato r/4;3:2/8 G#4/8@0.52;staccato B4/4@0.66;tenuto",
+          "mandolin": "r/4 B3+F4+G#4/4@0.544;staccato;arp=up;chordVel=0.469,0.642 r/4",
+          "bass": "F2/4@0.62 r/4 G#2/4@0.46;staccato",
+          "bar": "C#7/E#"
+        },
+        {
+          "clarinet": "A#4/2@0.58 r/4",
+          "mandolin": "r/4 F#4/4@0.602;3:2/8 A#4/8@0.345 C#5/4@0.56;3:2/8 E5/8@0.549",
+          "bass": "F#2/4@0.6 r/4;3:2/8 F#2/8@0.38;staccato C#2/4@0.48;3:2/8 A#1/8@0.44;staccato",
+          "glock": "r/4 r/4 F#6/4@0.34",
+          "bar": "F#7"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A: the other way round",
+      "bars": [
+        {
+          "clarinet": "F#5/4@0.8;3:2/8;accent D#5/8@0.6;staccato r/4;3:2/8 B4/8@0.58;staccato C#5/4@0.72;tenuto",
+          "mandolin": "r/4 B3+D#4+F#4/4@0.618;staccato;arp=up;chordVel=0.618,0.684 r/4;3:2/8 B3+D#4+F#4/8@0.42;staccato;arp=up;chordVel=0.42,0.465",
+          "guitar": "r/4 F#3+B3+D#4/4@0.327;staccato;chordVel=0.277,0.629 F#3+B3+D#4/4@0.27;staccato;chordVel=0.229,0.52",
+          "bass": "B1/4@0.68;pizz r/4;3:2/8 F#2/8@0.42;staccato B2/4@0.52;staccato",
+          "brush": "r/4 C4/4@0.34 C4/4@0.24;3:2/8 C4/8@0.15",
+          "bar": "B"
+        },
+        {
+          "accordion": "B4+D#5/4@0.577;3:2/8;accent;chordVel=0.74 G#4+B4/8@0.421;staccato;chordVel=0.54 r/4;3:2/8 D#4+G#4/8@0.406;staccato;chordVel=0.52 F#4+A#4/4@0.515;tenuto;chordVel=0.66",
+          "mandolin": "r/4 B3+D#4+F#4/4@0.569;staccato;arp=up;chordVel=0.569,0.629 r/4",
+          "guitar": "r/4 F#3+B3+D#4/4@0.313;staccato;chordVel=0.265,0.602 F#3+G#3+D#4/4@0.27;staccato;chordVel=0.18,0.52",
+          "bass": "G#2/4@0.64 r/4 D#2/4@0.5;staccato",
+          "brush": "r/4 C4/4@0.32 C4/4@0.24",
+          "bar": "G#m7"
+        },
+        {
+          "clarinet": "G#5/4@0.88;3:2/8;accent F5/8@0.66;staccato r/4;3:2/8 C#5/8@0.62;staccato D#5/4@0.8;tenuto",
+          "mandolin": "r/4 B3+F4+G#4/4@0.643;staccato;arp=up;chordVel=0.555,0.759 r/4;3:2/8 B3+F4+G#4/8@0.445;staccato;arp=up;chordVel=0.384,0.525",
+          "guitar": "r/4 F3+G#3+B3/4@0.401;staccato;chordVel=0.218,0.355 F3+G#3+B3/4@0.331;staccato;chordVel=0.18,0.294",
+          "bass": "C#2/4@0.7 r/4;3:2/8 G#2/8@0.42;staccato C#3/4@0.54;staccato",
+          "brush": "r/4 C4/4@0.36 C4/4@0.24;3:2/8 C4/8@0.16",
+          "bar": "C#7"
+        },
+        {
+          "accordion": "C#5+E5/4@0.624;3:2/8;(1;chordVel=0.8 B4+D#5/8@0.499;chordVel=0.64 A#4+C#5/4@0.546;3:2/8;chordVel=0.7 F#4+A#4/8@0.452;chordVel=0.58 E4+F#4/4@0.468;1);chordVel=0.6",
+          "mandolin": "A#3+E4+F#4/4@0.457;staccato;arp=up;chordVel=0.544,0.602 r/4 A#4/4@0.301;3:2/8 C#5/8@0.477",
+          "guitar": "E3+A#3+C#4/4@0.424;staccato;chordVel=0.22,0.574 r/4 E3+A#3+C#4/4@0.363;staccato;chordVel=0.189,0.492",
+          "bass": "F#2/4@0.66 E2/4@0.5;staccato C#2/4@0.5;staccato",
+          "brush": "C4/4@0.22 r/4 C4/4@0.28;3:2/8 C4/8@0.18",
+          "bar": "F#7"
+        },
+        {
+          "accordion": "D#4+A4/2.@0.343;chordVel=0.44",
+          "clarinet": "F#5/4@0.86;3:2/8;accent D#5/8@0.66;staccato r/4;3:2/8 B4/8@0.66;staccato A5/4~@0.94;accent",
+          "mandolin": "r/4 A3+D#4+F#4/4@0.492;staccato;arp=up;chordVel=0.643,0.711 A3+D#4+F#4/4@0.398;staccato;arp=up;chordVel=0.519,0.574",
+          "guitar": "r/4 D#3+A3+B3/4@0.435;staccato;chordVel=0.212,0.355 D#3+A3+B3/4@0.36;staccato;chordVel=0.175,0.294",
+          "bass": "D#2/4@0.7 r/4;3:2/8 D#2/8@0.44;staccato F#2/4@0.58;staccato",
+          "brush": "r/4 C4/4@0.38 C4/4@0.28",
+          "bar": "B7/D#"
+        },
+        {
+          "accordion": "E4+B4/2@0.359;chordVel=0.46 r/4",
+          "clarinet": "A5/4@0.92;3:2/8 G#5/8@0.76;(1 E5/4@0.78;3:2/8 C#5/8@0.68 B4/4@0.66;1)",
+          "mandolin": "E4/8@0.666;3:2/8 B4/8@0.419 E4/8@0.571 G#4/8@0.554;3:2/8 B4/8@0.44 E5/8@0.435 r/4",
+          "guitar": "r/4 E3+G#3+B3/4@0.424;staccato;chordVel=0.199,0.325 r/4",
+          "bass": "E2/4@0.68 r/4;3:2/8 B2/8@0.42;staccato E3/4@0.54;staccato",
+          "brush": "r/4 C4/4@0.3 C4/4@0.22",
+          "bar": "E"
+        },
+        {
+          "accordion": "E4+G#4/4@0.452;3:2/8;chordVel=0.58 G#4+B4/8@0.484;staccato;chordVel=0.62 r/4;3:2/8 C#4+E4/8@0.406;staccato;chordVel=0.52 C#4+E4/4@0.468;tenuto;chordVel=0.6",
+          "clarinet": "C#5/4@0.7;3:2/8 E5/8@0.78;staccato r/4;3:2/8 G#4/8@0.62;staccato A#4/4@0.74;tenuto",
+          "guitar": "r/4 E3+G#3+B3/4@0.444;staccato;chordVel=0.209,0.34 E3+A#3+C#4/4@0.424;staccato;chordVel=0.22,0.574",
+          "bass": "C#2/4@0.68 E2/4@0.54;staccato F#2/4@0.62;staccato",
+          "brush": "r/4 C4/4@0.34 C4/4@0.26;3:2/8 C4/8@0.18",
+          "bar": "C#m7 F#7@3"
+        },
+        {
+          "accordion": "B3+D#4/2@0.406;chordVel=0.52 r/4",
+          "clarinet": "B4/2@0.7 r/4",
+          "mandolin": "r/4 r/4 r/4;3:2/8 A4/8@0.585",
+          "bass": "B1/4@0.66 r/4 B2/4@0.46;3:2/8 A2/8@0.44;staccato",
+          "brush": "C4/4@0.24 r/4 r/4",
+          "glock": "r/4 F#6/4@0.36 r/4",
+          "bar": "B"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the bargain on the porch",
+      "mix": {
+        "accordion": {"gainDb": -0.5},
+        "clarinet": {"gainDb": -0.5},
+        "guitar": {"gainDb": -0.5},
+        "bass": {"gainDb": 1},
+        "brush": {"gainDb": -0.5},
+        "glock": {"gainDb": -0.5}
+      },
+      "bars": [
+        {
+          "mandolin": "B4/4@0.733;3:2/8 D5/8@0.782 E5/4@0.795;3:2/8;accent D5/8@0.74 B4/4@0.691",
+          "guitar": "r/4 G3+B3+D4/4@0.202;staccato;chordVel=0.217,0.535 G3+B3+D4/4@0.168;staccato;chordVel=0.181,0.446",
+          "bass": "G2/4@0.62;pizz r/4 D3/4@0.44;staccato",
+          "bar": "G"
+        },
+        {
+          "mandolin": "G4/2@1 r/4",
+          "guitar": "r/4 E3+G3+B3/4@0.343;staccato;chordVel=0.19,0.263 r/4",
+          "bass": "C3/4@0.66 r/4;3:2/8 E3/8@0.7;staccato G3/4@0.84;3:2/8 E3/8@0.66;staccato",
+          "bar": "Cmaj7"
+        },
+        {
+          "mandolin": "C5/8@0.753;3:2/8 D5/8@0.761 E5/8@0.738 G5/4@0.772;accent E5/4@0.7",
+          "guitar": "r/4 E3+G3+C4/4@0.384;staccato;chordVel=0.213,0.417 E3+G3+C4/4@0.323;staccato;chordVel=0.179,0.351",
+          "bass": "A2/4@0.64 r/4 E2/4@0.46;staccato",
+          "bar": "Am7"
+        },
+        {
+          "mandolin": "D5/2@0.761 r/4",
+          "guitar": "r/4 F#3+A3+C4/4@0.256;staccato;chordVel=0.166,0.395 r/4",
+          "bass": "D3/4@0.68 r/4;3:2/8 F#3/8@0.72;staccato A3/4@0.88;3:2/8 F#3/8@0.68;staccato",
+          "bar": "D7"
+        },
+        {
+          "clarinet": "D4/2.@0.44",
+          "mandolin": "B4/4@0.775;3:2/8 D5/8@0.824 E5/4@0.776;3:2/8 G5/8@0.739 A5/4@0.749;accent",
+          "guitar": "r/4 G3+B3+D4/4@0.224;staccato;chordVel=0.241,0.594 r/4",
+          "bass": "B2/4@0.7 r/4;3:2/8 G2/8@0.52;staccato B2/4@0.6;staccato",
+          "bar": "G/B"
+        },
+        {
+          "clarinet": "E4/2.@0.5",
+          "mandolin": "G5/4@0.739;3:2/8 E5/8@0.7 C#5/4@0.809;3:2/8 B4/8@0.691 G4/4@1",
+          "guitar": "r/4 G3+C#4+E4/4@0.224;staccato;chordVel=0.427,0.634 r/4",
+          "bass": "E2/4@0.7 r/4;3:2/8 B2/8@0.54;staccato E3/4@0.64;3:2/8 D3/8@0.54;staccato",
+          "bar": "Em6"
+        },
+        {
+          "accordion": "E4+F#4/2.@0.343;chordVel=0.44",
+          "clarinet": "F#4/2.@0.56",
+          "mandolin": "F#4/8@0.93;3:2/8 G#4/8@1 B4/8@0.796 C#5/4@0.83 E5/4@0.795",
+          "guitar": "r/4 E3+B3+C#4/4@0.424;staccato;chordVel=0.253,0.574 E3+B3+C#4/4@0.363;staccato;chordVel=0.217,0.492",
+          "bass": "C#3/4@0.7 r/4;3:2/8 C#3/8@0.5;staccato F#2/4@0.64;staccato",
+          "bar": "F#7sus4"
+        },
+        {
+          "accordion": "r/4 r/4 A#4/8@0.62;3:2/8;(1 C#5/8@0.7 E5/8@0.78;1)",
+          "clarinet": "A#4/2@0.62 r/4",
+          "mandolin": "C#5/2@0.83 r/4",
+          "guitar": "E3+A#3+C#4/4@0.404;staccato;chordVel=0.21,0.547 r/4 r/4",
+          "bass": "F#2/4@0.72 r/4;3:2/8 F#2/8@0.46;staccato r/4",
+          "glock": "r/4 r/4 F#6/4@0.32",
+          "bar": "F#7"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A: the wagon rolls on",
+      "mix": {
+        "accordion": {"gainDb": 1},
+        "clarinet": {"gainDb": 1},
+        "mandolin": {"gainDb": 1},
+        "guitar": {"gainDb": 1},
+        "bass": {"gainDb": 1},
+        "brush": {"gainDb": 1},
+        "glock": {"gainDb": 1}
+      },
+      "bars": [
+        {
+          "accordion": "D#5+F#5/4@0.702;3:2/8;accent;chordVel=0.9 B4+D#5/8@0.515;staccato;chordVel=0.66 r/4;3:2/8 F#4+B4/8@0.499;staccato;chordVel=0.64 G#4+C#5/4@0.624;tenuto;chordVel=0.8",
+          "clarinet": "r/4 F#4/4@0.82;3:2/8;accent D#4/8@0.66;staccato r/4;3:2/8 B3/8@0.64;staccato",
+          "mandolin": "B3/8@0.761;3:2/8 F#4/8@0.492 D#4/8@0.571 F#4/8@0.602;3:2/8 B4/8@0.398 F#4/8@0.465 D#4/8@0.666;3:2/8 F#4/8@0.492 B4/8@0.398",
+          "guitar": "r/4 F#3+B3+D#4/4@0.327;staccato;chordVel=0.277,0.629 F#3+B3+D#4/4@0.285;staccato;chordVel=0.241,0.547",
+          "bass": "B1/4@0.74;pizz D#2/4@0.58;staccato F#2/4@0.62;staccato",
+          "brush": "r/4 C4/4@0.38 C4/4@0.26;3:2/8 C4/8@0.18",
+          "bar": "B"
+        },
+        {
+          "accordion": "B4+D#5/8@0.655;3:2/8;accent;chordVel=0.84 C#5/8@0.6 B4/8@0.64;staccato r/4;3:2/8 D#4+G#4/8@0.468;staccato;chordVel=0.6 F#4+A#4/4@0.577;tenuto;chordVel=0.74",
+          "clarinet": "r/4 D#4/4@0.78;3:2/8;accent B3/8@0.66;staccato r/4;3:2/8 G#3/8@0.64;staccato",
+          "mandolin": "G#3/8@0.491;3:2/8 D#4/8@0.571 B3/8@0.539 D#4/8@0.666;3:2/8 G#4/8@0.525 D#4/8@0.539 F#4/8@0.547;3:2/8 D#4/8@0.539 G#4/8@0.554",
+          "guitar": "r/4 F#3+B3+D#4/4@0.313;staccato;chordVel=0.265,0.602 F#3+G#3+D#4/4@0.27;staccato;chordVel=0.18,0.52",
+          "bass": "G#2/4@0.7 F#2/4@0.56;staccato D#2/4@0.6;3:2/8 B1/8@0.46;staccato",
+          "brush": "r/4 C4/4@0.36 C4/4@0.26",
+          "bar": "G#m7"
+        },
+        {
+          "accordion": "F5+G#5/4@0.733;3:2/8;accent;chordVel=0.94 C#5+F5/8@0.546;staccato;chordVel=0.7 r/4;3:2/8 G#4+C#5/8@0.515;staccato;chordVel=0.66 B4+D#5/4@0.671;tenuto;chordVel=0.86",
+          "clarinet": "r/4 G#4/4@0.86;3:2/8;accent F4/8@0.7;staccato r/4;3:2/8 C#4/8@0.66;staccato",
+          "mandolin": "C#4/8@0.792;3:2/8 G#4/8@0.554 F4/8@0.492 G#4/8@0.671;3:2/8 B4/8@0.419 G#4/8@0.525 F4/8@0.602;3:2/8 G#4/8@0.554 B4/8@0.419",
+          "guitar": "r/4 F3+G#3+B3/4@0.418;staccato;chordVel=0.228,0.371 F3+G#3+B3/4@0.348;staccato;chordVel=0.19,0.309",
+          "bass": "C#2/4@0.76 F2/4@0.58;staccato G#2/4@0.64;staccato",
+          "brush": "r/4 C4/4@0.4 C4/4@0.26;3:2/8 C4/8@0.18",
+          "bar": "C#7"
+        },
+        {
+          "accordion": "E5/4@0.86;3:2/8;(1 D#5/8@0.72 C#5/4@0.76;3:2/8 A#4/8@0.66 F#4/4@0.7;1)",
+          "clarinet": "C#4/4@0.58;3:2/8;(1 D#4/8@0.6 E4/4@0.66;3:2/8 F#4/8@0.68 A#4/4@0.78;1)",
+          "mandolin": "A#3/8@0.612;3:2/8 E4/8@0.571 F#4/8@0.492 r/4 r/4",
+          "guitar": "E3+A#3+C#4/4@0.464;staccato;chordVel=0.241,0.629 r/4 E3+A#3+C#4/4@0.404;staccato;chordVel=0.21,0.547",
+          "bass": "F#2/4@0.72 E2/4@0.58;staccato C#2/4@0.58;3:2/8 E2/8@0.46;staccato",
+          "brush": "C4/4@0.24 r/4 C4/4@0.32;3:2/8 C4/8@0.2",
+          "bar": "F#7"
+        },
+        {
+          "accordion": "D#5+F#5/4@0.718;3:2/8;accent;chordVel=0.92 B4+D#5/8@0.546;staccato;chordVel=0.7 r/4;3:2/8 B4/8@0.72;staccato D#6/4~@1;accent",
+          "clarinet": "r/4 F#4/4@0.78;3:2/8;(1 G#4/8@0.72 B4/4@0.8;1)",
+          "mandolin": "D#4/8@0.792;3:2/8 F#4/8@0.52 B4/8@0.419 F#4/8@0.602;3:2/8 B4/8@0.419 D#5/8@0.401 B4/8@0.461;3:2/8 D#5/8@0.401 F#5/8@0.379",
+          "guitar": "r/4 F#3+B3+D#4/4@0.341;staccato;chordVel=0.289,0.657 F#3+B3+D#4/4@0.299;staccato;chordVel=0.253,0.574",
+          "bass": "D#2/4@0.76 r/4;3:2/8 D#2/8@0.48;staccato F#2/4@0.66;staccato",
+          "brush": "r/4 C4/4@0.42 C4/4@0.3",
+          "bar": "B/D#"
+        },
+        {
+          "accordion": "D#6/4@0.98;3:2/8 C#6/8@0.8;(1 B5/4@0.84;3:2/8 A#5/8@0.72 G#5/4@0.74;1)",
+          "clarinet": "E4/4@0.66;(1 G#4/4@0.72 B4/4@0.78;1)",
+          "mandolin": "E4/8@0.792;3:2/8 G#4/8@0.554 B4/8@0.44 G#4/8@0.613;3:2/8 B4/8@0.419 D#5/8@0.401 r/4",
+          "guitar": "r/4 E3+G#3+B3/4@0.464;staccato;chordVel=0.218,0.355 E3+G#3+B3/4@0.384;staccato;chordVel=0.18,0.294",
+          "bass": "E2/4@0.74 G#2/4@0.58;staccato B2/4@0.62;staccato",
+          "brush": "r/4 C4/4@0.34 C4/4@0.24",
+          "bar": "Emaj7"
+        },
+        {
+          "accordion": "C#5/4@0.76;3:2/8 E5/8@0.86;staccato r/4;3:2/8 G#4/8@0.68;staccato A#4/4@0.82;tenuto",
+          "clarinet": "G#4/4@0.64;3:2/8 B4/8@0.7;staccato r/4;3:2/8 E4/8@0.58;staccato E4/4@0.66;tenuto",
+          "mandolin": "r/4 G#4/8@0.554;3:2/8 B4/8@0.377 E4/8@0.539 A#3/8@0.559;3:2/8 E4/8@0.571 F#4/8@0.547",
+          "guitar": "r/4 E3+G#3+B3/4@0.464;staccato;chordVel=0.218,0.355 E3+A#3+C#4/4@0.444;staccato;chordVel=0.231,0.602",
+          "bass": "C#2/4@0.74 E2/4@0.58;staccato F#2/4@0.66;staccato",
+          "brush": "r/4 C4/4@0.36 C4/4@0.28;3:2/8 C4/8@0.18",
+          "bar": "C#m7 F#7@3"
+        },
+        {
+          "accordion": "D#4+B4/2@0.577;chordVel=0.74 r/4",
+          "clarinet": "D#4/2@0.6 r/4",
+          "mandolin": "r/4 F#4/8@0.602;3:2/8 B4/8@0.419 D#5/8@0.42 F#5/4@0.412",
+          "guitar": "r/4 F#3+B3+D#4/4@0.27;staccato;chordVel=0.229,0.52 r/4",
+          "bass": "B1/4@0.7 r/4;3:2/8 F#2/8@0.44;staccato B2/4@0.54;staccato",
+          "brush": "C4/4@0.26 r/4 r/4",
+          "glock": "r/4 r/4 F#6/4@0.36",
+          "bar": "B"
+        },
+        {
+          "mandolin": "B3/8@0.666;3:2/8 D4/8@0.539 G4/8@0.571 B4/8@0.44;3:2/8 G4/8@0.539 D4/8@0.507 C#4/8@0.602;3:2/8 E4/8@0.507 A#4/8@0.258",
+          "bass": "G2/4@0.62 D2/4@0.46;staccato F#2/4@0.56;3:2/8 C#2/8@0.44;staccato",
+          "brush": "r/4 C4/4@0.22 r/4",
+          "bar": "G F#7@3"
+        }
+      ]
+    }
+  ]
+}

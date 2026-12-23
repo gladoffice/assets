@@ -1,0 +1,184 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Cedar Teacup",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 62, "key": "Eb major", "timeSig": [3, 4]},
+  "seed": 141222,
+  "form": ["a", "a2", "b", "a3"],
+  "tracks": [
+    {"id": "mar", "name": "Main melody, marimba with soft mallets", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.55, "decay": 2, "release": 0.6, "noise": 0.06}}, "mix": {"gainDb": -2.653, "pan": 0.12, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "mar2", "name": "Second marimba, the answer", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.4, "decay": 2, "release": 0.6, "noise": 0.03}}, "mix": {"gainDb": -3.653, "pan": 0.42, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "gtr", "name": "Nylon guitar, the sway", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.35, "release": 0.3}}, "mix": {"gainDb": -7.653, "pan": -0.34, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Double bass, pizzicato", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -8.653, "pan": 0, "reverbSend": 0.1, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "pad", "name": "Warm pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 7, "harmonics": 5, "rolloff": 1.7, "attack": 0.5, "release": 1.2}}, "mix": {"gainDb": -26.653, "pan": -0.08, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "str", "name": "Soft string pad, holds the long notes", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 7, "detune": 11, "cutoff": 1700, "attack": 0.35, "release": 0.9}}, "mix": {"gainDb": -2.653, "pan": -0.16, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.2, "preDelayMs": 22, "damping": 0.6, "wet": 0.32},
+    "driveDb": 6,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.35
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: the lilt stops on D; marimba and guitar take turns",
+      "bars": [
+        {
+          "mar": "G4/8.@0.67 Bb4/16@0.49 Eb5/8@0.62 D5/4.@0.71",
+          "gtr": "Eb3+Bb3/4.@0.53;arp=up;chordVel=0.28 F4/8@0.39 D4/8@0.37 Bb3/8@0.2",
+          "bass": "Eb2/2@0.41;pizz r/4",
+          "pad": "G3+Bb3+F4/4.@0.3;chordVel=0.3,0.3 G3+Bb3+D4/4.@0.35;chordVel=0.35,0.35",
+          "str": "r/4. D5/4.@0.42",
+          "bar": "tempo=62 Ebmaj9"
+        },
+        {
+          "mar": "C5/4@0.62 Bb4/4@0.54 G4/4@0.49",
+          "gtr": "Eb3/8@0.54 Ab3/8@0.2 C4/8@0.32 Eb4/8@0.37 C4/8@0.3 Ab3/8@0.18",
+          "pad": "Eb3+Ab3+C4/2.@0.35;chordVel=0.35,0.35",
+          "bar": "Abmaj9/Eb"
+        },
+        {
+          "mar": "Ab4/8.@0.65 C5/16@0.51 F5/8@0.67 Eb5/4.@0.74",
+          "gtr": "Eb3+C4/4.@0.54;arp=up;chordVel=0.39 Ab3/8@0.2 C4/8@0.33 F4/8@0.4",
+          "pad": "Ab3+C4+Eb4/4.@0.32;chordVel=0.32,0.32 Ab3+C4+F4/4.@0.37;chordVel=0.37,0.37",
+          "str": "r/4. Eb5/4.@0.44",
+          "bar": "Fm7/Eb"
+        },
+        {
+          "mar": "F5/4@0.71 C5/2@0.59",
+          "gtr": "D3/4@0.67 Ab3/8@0.19 Bb3/8@0.21 D4/8@0.38 F4/8@0.42",
+          "bass": "D2/2@0.43;pizz r/4",
+          "pad": "Ab3+C4+F4/2@0.36;chordVel=0.36,0.36 Ab3+Bb3+F4/4@0.32;chordVel=0.32,0.32",
+          "str": "r/4 C5/2@0.39",
+          "bar": "tempoAt=96:59 Bb9/D"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': over C minor, the bass climbs A flat, A, B flat",
+      "bars": [
+        {
+          "mar": "G4/8.@0.7 Bb4/16@0.52 Eb5/8@0.65 D5/4.@0.72",
+          "gtr": "C3+G3/4.@0.55;arp=up;chordVel=0.33 Eb4/8@0.39 C4/8@0.33 G3/8@0.23",
+          "bass": "C2/2@0.48;pizz G2/4@0.39",
+          "pad": "G3+Bb3+F4/4.@0.33;chordVel=0.33,0.33 G3+Bb3+Eb4/4.@0.39;chordVel=0.39,0.39",
+          "str": "r/4. D5/4.@0.45",
+          "bar": "tempo=62 Cm9"
+        },
+        {
+          "mar": "C5/4@0.64 Eb5/4@0.68 F5/4@0.79",
+          "mar2": "Eb4/4@0.36 G4/4@0.39 Ab4/4@0.44",
+          "gtr": "Ab2/8@0.31 Eb3/8@0.43 C4/8@0.34 G4/8@0.39 Eb4/8@0.34 C4/8@0.3",
+          "bass": "Ab1/2@0.51;pizz Eb2/4@0.42",
+          "pad": "Ab3+C4+Eb4/2.@0.38;chordVel=0.38,0.38",
+          "bar": "Abmaj9"
+        },
+        {
+          "mar": "G5/8.@0.89 F5/16@0.69 Eb5/8@0.72 C5/4.@0.69",
+          "mar2": "r/4. G4/8.@0.46 F4/16@0.39 Eb4/8@0.42",
+          "gtr": "F3+A3+Eb4/4.@0.5;arp=up;chordVel=0.28,0.45 r/4 A3/8@0.2",
+          "bass": "A1/2@0.53;pizz F2/4@0.42",
+          "pad": "G3+C4+Eb4/4.@0.4;chordVel=0.4,0.4 A3+C4+Eb4/4.@0.43;chordVel=0.43,0.43",
+          "str": "r/4. C5/4.@0.44",
+          "bar": "F9/A"
+        },
+        {
+          "mar": "Bb4/4@0.67 C5/4@0.66 D5/4@0.76",
+          "gtr": "Bb2/8@0.34 F3/8@0.37 C4/8@0.34 Eb4/8@0.38 D4/8@0.41 Ab3/8@0.21",
+          "bass": "Bb1/2@0.54;pizz Bb1/4@0.43",
+          "pad": "Ab3+C4+Eb4/2@0.4;chordVel=0.4,0.4 Ab3+C4+D4/4@0.42;chordVel=0.42,0.42",
+          "str": "Ab4/2.@0.35",
+          "bar": "Bb9sus4 Bb9@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: C flat for E flat; long note first, the tune sinks",
+      "bars": [
+        {
+          "mar": "Eb5/4.@0.77 Gb4/8.@0.55 Bb4/16@0.49 Eb5/8@0.6",
+          "gtr": "B2/8@0.48 Gb3/8@0.32 Bb3/8@0.27 Eb4/4.@0.4",
+          "bass": "B1/2@0.54;pizz Gb2/4@0.42",
+          "pad": "Gb3+Bb3+Eb4/2.@0.43;chordVel=0.43,0.43",
+          "str": "Gb4/2.@0.39",
+          "bar": "Cbmaj7"
+        },
+        {
+          "mar": "Db5/4.@0.73 Gb4/8.@0.52 Bb4/16@0.47 Db5/8@0.58",
+          "gtr": "Bb2/8@0.35 Gb3/8@0.32 Db4/8@0.39 Bb3/4.@0.26",
+          "bass": "Bb1/2@0.5;pizz Db2/4@0.39",
+          "pad": "Gb3+Bb3+Db4/2.@0.4;chordVel=0.4,0.4",
+          "str": "Bb4/2.@0.41",
+          "bar": "Gb/Bb"
+        },
+        {
+          "mar": "B4/4.@0.67 Db5/8.@0.57 Eb5/16@0.51 B4/8@0.55",
+          "gtr": "Ab2/8@0.29 Eb3/8@0.41 B3/8@0.26 Gb4/8@0.41 Eb4/8@0.32 B3/8@0.21",
+          "bass": "Ab1/2@0.5;pizz Eb2/4@0.36",
+          "pad": "Gb3+B3+Eb4/2.@0.35;chordVel=0.35,0.35",
+          "str": "Eb5/2.~@0.44",
+          "bar": "Abm7"
+        },
+        {
+          "mar": "Bb4/2.@0.55",
+          "mar2": "r/4. Ab3/8.@0.38 Bb3/16@0.33 D4/8@0.38",
+          "gtr": "Bb2+F3/4.@0.3;arp=up;chordVel=0.41 r/4.",
+          "bass": "Bb1/2.@0.43;pizz",
+          "pad": "F3+Ab3+Bb3/2.@0.31;chordVel=0.31,0.31",
+          "str": "Eb5/2@0.42 D5/4@0.36",
+          "bar": "tempoAt=72:59,96:55 Bb7sus4 Bb7@3"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A'': home in octaves, up to A flat, and D reaches E flat",
+      "bars": [
+        {
+          "mar": "G4/8.@0.74 Bb4/16@0.53 Eb5/8@0.68 D5/4.@0.75",
+          "mar2": "G3/8.@0.46 Bb3/16@0.39 Eb4/8@0.47 G5/8.@0.31 Bb5/16@0.3 D6/8@0.35",
+          "gtr": "Eb3+Bb3/4.@0.56;arp=up;chordVel=0.29 F4/8@0.4 D4/8@0.38 Bb3/8@0.21",
+          "bass": "G2/2@0.47;pizz Eb2/4@0.42",
+          "pad": "G3+Bb3+F4/4.@0.33;chordVel=0.33,0.33 G3+Bb3+D4/4.@0.4;chordVel=0.4,0.4",
+          "str": "r/4. D5/4.@0.45",
+          "bar": "tempo=62 Ebmaj9/G"
+        },
+        {
+          "mar": "C5/4@0.68 Eb5/4@0.78 G5/4@0.91",
+          "mar2": "Eb4/4@0.4 G4/4@0.44 Bb4/4@0.5",
+          "gtr": "Ab2/8@0.3 Eb3/8@0.44 Bb3/8@0.24 C4/8@0.36 Eb4/8@0.39 G4/8@0.41",
+          "bass": "Ab2/2@0.51;pizz C2/4@0.43",
+          "pad": "G3+C4+Eb4/2.@0.42;chordVel=0.42,0.42",
+          "str": "C5/2.@0.36",
+          "bar": "Abmaj9"
+        },
+        {
+          "mar": "Ab5/8.@0.95 G5/16@0.78 F5/8@0.8 D5/4.@0.78",
+          "mar2": "C5/8.@0.53 Bb4/16@0.43 Ab4/8@0.47 F4/4.@0.45",
+          "gtr": "F3+C4/4.@0.51;arp=up;chordVel=0.43 Ab3/8@0.23 D4/8@0.42 F4/8@0.42",
+          "bass": "F2/4.@0.52;pizz Bb1/4.@0.5",
+          "pad": "Ab3+C4+Eb4/4.@0.41;chordVel=0.41,0.41 Ab3+C4+D4/4.@0.42;chordVel=0.42,0.42",
+          "str": "r/4. D5/4.@0.45",
+          "bar": "Fm9 Bb9@2"
+        },
+        {
+          "mar": "Eb5/2@0.79 r/4",
+          "mar2": "G4/2@0.44 r/4",
+          "gtr": "Eb3+Bb3+G4/4@0.52;arp=up;chordVel=0.27,0.41 r/8 F4/8.@0.39 Eb4/16@0.32 C4/8@0.3",
+          "bass": "Eb2/2@0.54;pizz Bb1/4@0.37",
+          "pad": "G3+Bb3+Eb4/2@0.4;chordVel=0.4,0.4 Ab3+C4+Eb4/4@0.32;chordVel=0.32,0.32",
+          "str": "Eb5/2.@0.4",
+          "bar": "tempoAt=96:59 Eb Bb9sus4@3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Stillwater Steps",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 112, "key": "G major", "timeSig": [4, 4]},
+  "seed": 20261223,
+  "form": ["intro", "a", "eflat", "b", "a2", "close"],
+  "tracks": [
+    {"id": "organ", "name": "Main melody: soft organ", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 3, "d8": 8, "d4": 4, "d223": 1, "attack": 0.022, "release": 0.13}}, "mix": {"gainDb": 11.645, "pan": 0.04, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "flute", "name": "Flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.05, "release": 0.18, "brightness": 0.35, "breath": 0.08, "vibratoDepth": 8, "vibratoRate": 4.8}}, "mix": {"gainDb": -5.355, "pan": -0.24, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "strings", "name": "Violins and violas", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.3, "release": 0.5, "vibrato": 8}}, "mix": {"gainDb": -10.355, "pan": 0.3, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "guitar", "name": "Nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.35, "decay": 1.4, "release": 0.25}}, "mix": {"gainDb": -5.355, "pan": 0.36, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4}}, "mix": {"gainDb": -5.555, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "congas", "name": "Congas", "kind": "notes", "instrument": {"preset": "congas", "params": {"pitch": 168, "decay": 0.9, "brightness": 0.4, "noise": 0.1}}, "mix": {"gainDb": -1.355, "pan": -0.38, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "maracas", "name": "Maracas", "kind": "notes", "instrument": {"preset": "shaker", "params": {"brightness": 0.4}}, "mix": {"gainDb": -2.355, "pan": 0.5, "reverbSend": 0.12, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.1, "preDelayMs": 22, "damping": 0.55, "wet": 0.22},
+    "driveDb": 5,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: the reflection",
+      "bars": [
+        {
+          "guitar": "G3+D5/8@0.29;chordVel=0.43 B4/4@0.5 C5/8@0.44 D4+A4/4@0.38;chordVel=0.79 B4/8@0.47 F#4/8~@0.54",
+          "bar": "Gmaj9"
+        },
+        {
+          "guitar": "F#4/4.@0.54 D4/8@0.43 G4/8@0.44 C5/8@0.45 E4+A4/4@0.35;chordVel=0.71",
+          "bass": "r/2. D2/4@0.46;pizz",
+          "maracas": "r/2 C4/8@0.26 C4/8@0.17 C4/8@0.3 C4/8@0.31",
+          "bar": "D9sus4"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the steps, in G",
+      "mix": {
+        "organ": {"gainDb": -0.8},
+        "guitar": {"gainDb": -1},
+        "bass": {"gainDb": -1},
+        "congas": {"gainDb": -1},
+        "maracas": {"gainDb": -1}
+      },
+      "bars": [
+        {
+          "organ": "B4/8@0.6 D5/4@0.61 C5/8@0.61 E5/4@0.46 D5/8@0.6 F#5/8~@0.52",
+          "guitar": "G3/8@0.27 r/8 D4+F#4/8@0.41;chordVel=0.39 r/8 r/8 D4+A4/8@0.44;chordVel=0.58 r/4",
+          "bass": "G2/4.@0.52 D2/8~@0.43 D2/4@0.43 C2/4~@0.51",
+          "maracas": "C4/8@0.39 C4/8@0.2 C4/8@0.29 C4/8@0.24 C4/8@0.35 C4/8@0.21 C4/8@0.31 C4/8@0.25",
+          "bar": "Gmaj9"
+        },
+        {
+          "organ": "F#5/4.@0.52 E5/8~@0.42 E5/4@0.42 r/4",
+          "guitar": "r/8 E4+B4/8@0.36;chordVel=0.46 G4/8@0.37 r/8 D5/8@0.4 B4/4@0.49 C5/8@0.42",
+          "bass": "C2/4.@0.51 G2/8~@0.46 G2/4@0.46 A1/4~@0.5",
+          "maracas": "C4/8@0.36 C4/8@0.22 C4/8@0.3 C4/8@0.21 C4/8@0.39 C4/8@0.19 C4/8@0.27 C4/8@0.31",
+          "bar": "Cmaj9"
+        },
+        {
+          "organ": "C5/8@0.61 E5/4@0.44 D5/8@0.57 G5/4.@0.58 F#5/8@0.45",
+          "guitar": "E4+A4/8@0.3;chordVel=0.66 r/8 C4+G4/8@0.4;chordVel=0.43 r/8 r/8 C4+E4/8@0.37;chordVel=0.35 r/4",
+          "bass": "A1/4.@0.5 E2/8~@0.47 E2/4@0.47 D2/4~@0.52",
+          "maracas": "C4/8@0.38 C4/8@0.21 C4/8@0.31 C4/8@0.26 C4/8@0.38 C4/8@0.22 C4/8@0.33 C4/8@0.25",
+          "bar": "Am9"
+        },
+        {
+          "organ": "E5/4@0.43 D5/8@0.56 A4/8~@0.6 A4/4@0.6 r/4",
+          "guitar": "r/8 C4+E4/8@0.37;chordVel=0.35 r/4 C4+F#4/8@0.38;chordVel=0.42 E4/8@0.32 F#4/8@0.44 A4/8@0.73",
+          "bass": "D2/4.@0.52 A2/8~@0.48 A2/4@0.48 A1/8@0.43 B1/8@0.48",
+          "congas": "r/2. C4/8@0.34 C4/8@0.38",
+          "maracas": "C4/8@0.37 C4/8@0.2 C4/8@0.3 C4/8@0.21 C4/8@0.38 C4/8@0.25 r/4",
+          "bar": "D9sus4 D13@3"
+        },
+        {
+          "organ": "B4/8@0.66 D5/4@0.67 C5/8@0.67 E5/4@0.49 D5/8@0.66 F#5/8~@0.56",
+          "guitar": "E4/8@0.34 r/8 E4+G4/8@0.4;chordVel=0.46 C4/8@0.32 r/8 D4+G4/8@0.5;chordVel=0.48 r/4",
+          "bass": "C2/4.@0.54 G2/8~@0.49 G2/4@0.49 B1/4~@0.53",
+          "congas": "G#4/8@0.31 G#4/8@0.2 E4/8@0.48 G#4/8@0.2 G#4/8@0.28 G#4/8@0.18 C4/8@0.39 C4/8@0.36",
+          "maracas": "C4/8@0.41 C4/8@0.25 C4/8@0.33 C4/8@0.26 C4/8@0.4 C4/8@0.24 C4/8@0.35 C4/8@0.31",
+          "bar": "Cmaj9"
+        },
+        {
+          "organ": "F#5/4.@0.56 E5/8~@0.46 E5/4@0.46 r/4",
+          "flute": "r/2 D6/8@0.4;(1 B5/4@0.42 C6/8@0.43",
+          "guitar": "r/8 D4+A4/8@0.48;chordVel=0.7 F#4/8@0.39 r/8 D4+G4/8@0.47;chordVel=0.45 r/8 B3+F#4/8@0.28;chordVel=0.39 r/8",
+          "bass": "B1/4.@0.53 E2/8~@0.5 E2/4@0.5 A1/4~@0.54",
+          "congas": "G#4/8@0.31 r/8 E4/8@0.44 C4/8@0.29 G#4/8@0.25 G#4/8@0.19 C4/8@0.4 C4/8@0.31",
+          "maracas": "C4/8@0.38 C4/8@0.25 C4/8@0.35 C4/8@0.24 C4/8@0.42 C4/8@0.19 C4/8@0.32 C4/16@0.33 C4/16@0.22",
+          "bar": "Bm7 Em9@3"
+        },
+        {
+          "organ": "C5/4.@0.71 D5/8@0.65 B5/4.@0.7 A5/8~@0.62",
+          "flute": "A5/4.@0.41;1) r/8 r/2",
+          "guitar": "C4+G4/8@0.38;chordVel=0.41 r/8 C4+G4/8@0.45;chordVel=0.49 r/8 r/8 E4+G4/8@0.41;chordVel=0.47 C4/8@0.36 r/8",
+          "bass": "A1/4.@0.54 E2/8~@0.5 E2/4@0.5 D2/4~@0.58",
+          "congas": "G#4/8@0.33 G#4/8@0.21 E4/8@0.49 G#4/8@0.2 G#4/8@0.32 G#4/8@0.23 C4/8@0.45 C4/8@0.38",
+          "maracas": "C4/8@0.45 C4/8@0.25 C4/8@0.35 C4/8@0.3 C4/8@0.42 C4/8@0.22 C4/8@0.38 C4/8@0.32",
+          "bar": "Am9"
+        },
+        {
+          "organ": "A5/4@0.62 G5/4@0.54 F#5/4.@0.44 r/8",
+          "guitar": "r/8 C4+E4/8@0.43;chordVel=0.41 r/8 C4+G4/8@0.46;chordVel=0.5 r/8 C4+F#4/8@0.41;chordVel=0.45 E4/8@0.35 r/8",
+          "bass": "D2/4.@0.58 A2/8~@0.5 A2/4@0.5 D2/4@0.49",
+          "congas": "G#4/8@0.33 G#4/8@0.21 E4/8@0.51 G#4/8@0.22 r/8 C4/8@0.4 r/4",
+          "maracas": "C4/8@0.43 C4/8@0.23 C4/8@0.33 C4/8@0.28 C4/8@0.4 C4/8@0.22 r/4",
+          "bar": "D9sus4 D13@3"
+        }
+      ]
+    },
+    {
+      "id": "eflat",
+      "name": "B: E flat, still water",
+      "mix": {
+        "organ": {"gainDb": -2.5},
+        "flute": {"gainDb": -1.5},
+        "strings": {"gainDb": -1},
+        "guitar": {"gainDb": -2.5},
+        "bass": {"gainDb": -2.5}
+      },
+      "bars": [
+        {
+          "organ": "G4/8@0.57 Bb4/4@0.63 Ab4/8@0.58 C5/4@0.72 Bb4/8@0.61 D5/8~@0.71",
+          "flute": "G5/2~@0.3 G5/8@0.3 r/4.",
+          "strings": "Bb3+F4/1@0.53;chordVel=0.26",
+          "guitar": "Eb3/8@0.44 Bb3/8@0.23 D4/8@0.43 F4/8~@0.44 F4/8@0.44 D4/8@0.42 Bb3/8@0.22 G3/8@0.25",
+          "bass": "Eb2/2.@0.49 Bb1/4@0.38",
+          "bar": "key={Eb major} Ebmaj9"
+        },
+        {
+          "organ": "D5/4.@0.71 C5/8~@0.67 C5/4.@0.67 r/8",
+          "flute": "r/2 Bb5/8@0.4;(1 G5/4@0.41 Ab5/8@0.42",
+          "strings": "Bb3+Eb4/1@0.41;chordVel=0.36",
+          "guitar": "Ab2/8@0.45 Eb3/8@0.34 C4/8@0.37 G4/8~@0.48 G4/4@0.48 r/4",
+          "bass": "Ab1/2.@0.51 Eb2/4@0.37",
+          "bar": "Abmaj9"
+        },
+        {
+          "organ": "Ab4/4.@0.63 C5/8@0.7 Eb5/2@0.6",
+          "flute": "F5/4.@0.4;1) r/8 r/2",
+          "strings": "Ab3+Eb4/1@0.32;chordVel=0.38",
+          "guitar": "F3/8@0.43 C4/8@0.35 Eb4/8@0.41 G4/8~@0.48 G4/8@0.48 Eb4/8@0.39 C4/8@0.34 Ab3/8@0.21",
+          "bass": "F1/2.@0.5 C2/4@0.41",
+          "bar": "Fm9"
+        },
+        {
+          "organ": "D5/4.@0.66 C5/8@0.65 D5/4.@0.69 r/8",
+          "strings": "Ab3+D4/1@0.35;chordVel=0.42",
+          "guitar": "Bb2/8@0.45 F3/8@0.35 Ab3/8@0.22 D4/8@0.47 G4/4@0.51 D4/8@0.46 Ab3+D4/8@0.24;chordVel=0.5",
+          "bass": "Bb1/2@0.49 F2/4.@0.43 Bb1/8@0.46",
+          "congas": "r/2 C4/8@0.24 r/8 C4/8@0.33 C4/8@0.39",
+          "bar": "Bb13"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "C: B major, the flute steps",
+      "mix": {"guitar": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "flute": "D#5/8@0.62 F#5/4@0.59 E5/8@0.52 G#5/4@0.63 F#5/8@0.58;(1 A#5/8~@0.72",
+          "strings": "A#3+F#4/1@0.46;chordVel=0.35",
+          "guitar": "B2+D#4/8@0.41 r/8 F#3+A#3/8@0.33;chordVel=0.25 C#4/8@0.41 r/8 C#4+F#4/8@0.49 A#3/8@0.23 r/8",
+          "bass": "B1/4.@0.55 F#2/8~@0.44 F#2/4@0.44 D#2/4@0.43",
+          "congas": "G#4/8@0.35 r/8 E4/8@0.46 r/8 r/4 C4/8@0.38 C4/8@0.36",
+          "maracas": "C4/8@0.34 r/8 C4/8@0.29 r/8 C4/8@0.34 r/8 C4/8@0.29 C4/8@0.22",
+          "bar": "key={B major} Bmaj9"
+        },
+        {
+          "organ": "r/2 D#5/8@0.45 B4/4@0.6 C#5/8@0.53",
+          "flute": "A#5/4.@0.72 G#5/8~@0.58;1) G#5/8@0.58 r/4.",
+          "strings": "G#3+D#4/1@0.35;chordVel=0.42",
+          "guitar": "r/8 G#3+D#4/8@0.23;chordVel=0.44 B3/8@0.27 r/8 F#4/8@0.49 r/8 G#3+D#4/8@0.23;chordVel=0.45 r/8",
+          "bass": "E2/4.@0.54 B1/8~@0.47 B1/4@0.47 D#2/4@0.43",
+          "congas": "G#4/8@0.34 r/8 E4/8@0.45 G#4/8@0.21 r/4 C4/8@0.38 r/8",
+          "maracas": "C4/8@0.37 r/8 C4/8@0.31 r/8 C4/8@0.39 C4/8@0.21 C4/8@0.33 C4/8@0.32",
+          "bar": "Emaj9"
+        },
+        {
+          "organ": "G#4/4.@0.58 r/8 r/2",
+          "flute": "E5/8@0.66 G#5/4@0.63 F#5/8@0.57;(1 D#6/4.@0.82;1) C#6/8~@0.71;(1",
+          "strings": "G#3+E4/1@0.4;chordVel=0.38",
+          "guitar": "C#3+E4/8@0.43;chordVel=0.39 r/8 G#3+B3/8@0.24;chordVel=0.31 E4/8@0.35 r/8 B3+E4/8@0.34;chordVel=0.4 C#4/8@0.39 r/8",
+          "bass": "C#2/4.@0.54 G#2/8~@0.49 G#2/4@0.49 F#2/4~@0.54",
+          "congas": "G#4/8@0.33 G#4/8@0.22 E4/8@0.51 G#4/8@0.24 G#4/8@0.32 G#4/8@0.21 C4/8@0.43 C4/8@0.41",
+          "maracas": "C4/8@0.44 C4/8@0.24 C4/8@0.35 C4/8@0.26 C4/8@0.42 C4/8@0.24 C4/8@0.34 C4/8@0.31",
+          "bar": "C#m9"
+        },
+        {
+          "organ": "r/2 C#5/4.@0.52 r/8",
+          "flute": "C#6/4@0.71 B5/4@0.63 A#5/4.@0.57;1) r/8",
+          "strings": "G#3+E4/2@0.4;chordVel=0.38 A#3+E4/2@0.6;chordVel=0.41",
+          "guitar": "r/8 B3+E4/8@0.31;chordVel=0.38 r/8 B3+G#4/8@0.3;chordVel=0.4 r/8 A#3+E4/8@0.28;chordVel=0.36 C#4/8@0.37 A#3+E4+G#4/8@0.26;chordVel=0.37,0.42",
+          "bass": "F#2/4.@0.54 C#2/8~@0.53 C#2/4@0.53 F#2/4@0.57",
+          "congas": "G#4/8@0.34 G#4/8@0.2 E4/8@0.55 G#4/8@0.25 C4/8@0.42 r/8 C4/8@0.47 C4/8@0.52",
+          "maracas": "C4/8@0.45 C4/8@0.28 C4/8@0.35 C4/8@0.24 C4/8@0.44 C4/8@0.25 C4/8@0.35 C4/16@0.36 C4/16@0.24",
+          "bar": "F#9sus4 F#13@3"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A2: home, steps and reflection together",
+      "bars": [
+        {
+          "organ": "B4/8@0.78 D5/4@0.77 C5/8@0.78 E5/4@0.56 D5/8@0.76 F#5/8~@0.64",
+          "flute": "D6/8@0.46 B5/4@0.44 C6/8@0.44 A5/4@0.42 B5/8@0.43;(1 A5/8~@0.43",
+          "strings": "D4+F#4/1@0.48;chordVel=0.42",
+          "guitar": "B3+F#4+A4/8@0.39;chordVel=0.54,0.84 r/8 D4+F#4/8@0.51;chordVel=0.48 r/8 r/8 D4+A4/8@0.53;chordVel=0.8 F#4/8@0.44 r/8",
+          "bass": "G2/4.@0.61 D2/8~@0.52 D2/4@0.52 C2/4~@0.57",
+          "congas": "G#4/8@0.36 G#4/8@0.24 E4/8@0.54 G#4/8@0.25 G#4/8@0.34 G#4/8@0.25 C4/8@0.46 C4/8@0.42",
+          "maracas": "C4/8@0.49 C4/8@0.27 C4/8@0.37 C4/8@0.33 C4/8@0.46 C4/8@0.26 C4/8@0.4 C4/8@0.34",
+          "bar": "key={G major} Gmaj9"
+        },
+        {
+          "organ": "F#5/4.@0.64 E5/8~@0.53 E5/4@0.53 r/4",
+          "flute": "A5/4.@0.43 G5/8~@0.39;1) G5/4@0.39 r/4",
+          "strings": "D4+G4/1@0.46;chordVel=0.3",
+          "guitar": "r/8 E4+B4/8@0.42;chordVel=0.54 G4/8@0.43 r/8 D5/8@0.44 B4/4@0.57 C5/8@0.48",
+          "bass": "C2/4.@0.57 G2/8~@0.51 G2/4@0.51 A1/4~@0.58",
+          "congas": "G#4/8@0.37 r/8 E4/8@0.52 C4/8@0.35 G#4/8@0.3 G#4/8@0.23 C4/8@0.47 C4/8@0.39",
+          "maracas": "C4/8@0.44 C4/8@0.29 C4/8@0.35 C4/8@0.27 C4/8@0.46 C4/8@0.25 C4/8@0.37 C4/8@0.42",
+          "bar": "Cmaj9"
+        },
+        {
+          "organ": "C5/8@0.79 E5/4@0.55 D5/8@0.73 B5/4.@0.8 A5/8@0.7",
+          "strings": "C4+G4/2@0.63;chordVel=0.34 C4+F#4/2@0.7;chordVel=0.51",
+          "guitar": "E4+A4/8@0.4;chordVel=0.79 r/8 C4+G4/8@0.47;chordVel=0.52 E4/8@0.36 r/8 C4+F#4/8@0.49;chordVel=0.53 E4/8@0.39 C4+F#4/8@0.45;chordVel=0.49",
+          "bass": "A1/2@0.58 D2/4.@0.57 D2/8@0.45",
+          "congas": "G#4/8@0.37 G#4/8@0.24 E4/8@0.58 G#4/8@0.24 G#4/8@0.33 C4/8@0.37 E4/8@0.56 C4/8@0.49",
+          "maracas": "C4/8@0.49 C4/8@0.26 C4/8@0.4 C4/8@0.31 C4/8@0.47 C4/8@0.28 C4/8@0.4 C4/16@0.4 C4/16@0.27",
+          "bar": "Am9 D13@3"
+        },
+        {
+          "organ": "G5/2@0.64 F#5/4@0.47 E5/8@0.42 D5/8@0.55",
+          "strings": "D4+G4/2@0.5;chordVel=0.33 C4+F#4/2@0.5;chordVel=0.37",
+          "guitar": "D#3+A#3+D4+F4/2@0.47;arp=up;chordVel=0.31,0.54,0.51 D3+A3+C4+F#4/2@0.42;arp=up;chordVel=0.24,0.41,0.49",
+          "bass": "D#2/2@0.54 D2/2@0.48",
+          "congas": "C4/8@0.5 r/4. r/2",
+          "maracas": "C4/8@0.41 r/4. r/2",
+          "bar": "tempoAt=96:106 Ebmaj9 D13@3"
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "name": "Close: two steps and a rest",
+      "bars": [
+        {
+          "organ": "B4/8@0.57 D5/4@0.56 C5/8@0.56 E5/2@0.41",
+          "flute": "r/2. D6/8@0.38;(1 B5/8~@0.42;1)",
+          "strings": "G3+E4/1@0.34;chordVel=0.27",
+          "guitar": "G3+D4+B4/4.@0.28;arp=up;chordVel=0.4,0.43 r/8 r/8 D4+A4/8@0.32;chordVel=0.53 r/4",
+          "bass": "G1/2~@0.46 G1/8@0.46 D2/4.@0.34",
+          "bar": "tempo=98 tempoAt=96:90 Gmaj9"
+        },
+        {
+          "organ": "D5/2~@0.49 D5/8@0.49 r/4.",
+          "flute": "B5/2.@0.42 r/4",
+          "strings": "B3+D4/1@0.42;chordVel=0.28",
+          "guitar": "G2+D3+A3+E4/1@0.37;arp=up;chordVel=0.31,0.18,0.33",
+          "bass": "G1/1@0.43",
+          "bar": "tempo=80 G69"
+        }
+      ]
+    }
+  ]
+}

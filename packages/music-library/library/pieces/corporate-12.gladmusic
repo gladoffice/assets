@@ -1,0 +1,378 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Honeyed Window",
+    "authors": [{"name": "Gemini 4 Neon xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 120, "key": "Eb major", "timeSig": [4, 4]},
+  "seed": 41218,
+  "form": ["intro", "verse", "turn", "return", "ending"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody: epiano", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.12, "indexDecay": 6, "decay": 1.48, "release": 0.32, "tine": 0.052}}, "mix": {"gainDb": 1.895, "pan": 0.04, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "keys", "name": "Felt piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.17, "decay": 1.15, "release": 0.22}}, "mix": {"gainDb": -0.105, "pan": -0.22, "reverbSend": 0.19, "mute": false, "solo": false}},
+    {"id": "pulse", "name": "Nylon guitar pulse", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.23, "decay": 1.12, "release": 0.16, "pluckPosition": 0.28}}, "mix": {"gainDb": 0.695, "pan": 0.26, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.13, "decay": 3.8, "release": 0.12, "cutoff": 1150, "damping": 0.44}}, "mix": {"gainDb": 1.195, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}},
+    {"id": "choir", "name": "Quiet choir pad", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.36, "release": 0.5, "detune": 4, "vibratoDepth": 3, "vibratoRate": 4.8, "breath": 0.01, "tone": 0.78}}, "mix": {"gainDb": -3.505, "pan": -0.08, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "kick", "name": "Soft kick", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "kick", "params": {"pitch": 48, "sweep": 68, "sweepDecay": 38, "decay": 11}}, "mix": {"gainDb": 0.295, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}},
+    {"id": "snare", "name": "Soft snare", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "snare", "params": {"tone": 178, "noise": 0.36, "body": 0.42, "noiseDecay": 28, "toneDecay": 26}}, "mix": {"gainDb": -2.705, "pan": -0.08, "reverbSend": 0.12, "mute": false, "solo": false}},
+    {"id": "hat", "name": "Tick hat", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "hat", "params": {"decay": 95, "level": 0.22}}, "mix": {"gainDb": -5.005, "pan": 0.24, "reverbSend": 0.07, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.35, "preDelayMs": 14, "damping": 0.65, "wet": 0.19},
+    "driveDb": 0.4,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Amber Pane",
+      "mix": {
+        "mel": {"gainDb": -2},
+        "keys": {"gainDb": -2.5},
+        "pulse": {"gainDb": -2.5},
+        "bass": {"gainDb": -3},
+        "kick": {"gainDb": -3.5},
+        "snare": {"gainDb": -2.5},
+        "hat": {"gainDb": -2.5}
+      },
+      "bars": [
+        {
+          "mel": "G4/4@0.561 Bb4/8@0.479 D5/4.@0.595 C5/4@0.512",
+          "keys": "G3+Bb3+D4+F4/2.@0.36;arp=up r/4",
+          "pulse": "Eb3/4@0.36 r/8 F4/8@0.325 Bb3/4@0.331 r/4",
+          "bass": "Eb2/2.@0.469 Bb2/4@0.371",
+          "kick": "drums steps=0.347,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "silent",
+          "bar": "Ebmaj9"
+        },
+        {
+          "mel": "Ab4/4.@0.575 G4/8@0.492 F4/4@0.528 C5/4@0.576",
+          "keys": "Ab3+C4+Eb4+F4/2@0.388 r/8 Ab3+C4+Eb4/4.@0.334",
+          "pulse": "r/8 Eb3/8@0.376 C4/4@0.348 Ab3/8@0.332 C4/4.@0.373",
+          "bass": "Eb2/2.@0.492 C2/4@0.413",
+          "kick": "drums steps=0.356,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "silent",
+          "bar": "Fm7/Eb"
+        },
+        {
+          "mel": "r/8 Bb4/8@0.565 D5/4@0.598 C5/8@0.578 Eb5/4.@0.628",
+          "keys": "G3+Bb3+D4+F4/4.@0.411 r/8 G3+Bb3+C4+Eb4/4.@0.387 Bb3+Eb4/8@0.352",
+          "pulse": "r/8 G3/8@0.439 D4/8@0.373 Bb3/8@0.352 r/8 G3/8@0.432 Eb4/4@0.379",
+          "bass": "G1/4.@0.559 D2/8@0.478 C2/2@0.512",
+          "kick": "drums steps=0.449,0,0,0,0,0,0,0,0.307,0,0.21,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "drums steps=0,0,0,0,0,0,0.19,0,0,0,0,0,0,0,0.145,0",
+          "bar": "Gm7 Cm7@3"
+        },
+        {
+          "mel": "G4/4@0.58 C5/8@0.606 Bb4/8@0.565 Eb5/4.@0.7 C5/8@0.605",
+          "keys": "G3+Bb3+C4+Eb4/4.@0.464 r/8 Ab3+Bb3+Eb4+F4/4.@0.434 Ab3+Eb4+F4/8@0.384",
+          "pulse": "r/8 Ab3/8@0.441 Eb4/8@0.421 C4/8@0.381 r/8 Bb3/8@0.44 F4/4@0.407",
+          "bass": "Ab1/4.@0.581 Eb2/8@0.487 Bb1/2@0.565",
+          "kick": "drums steps=0.429,0,0,0,0,0,0,0,0.291,0,0.216,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.301,0,0,0",
+          "hat": "drums steps=0,0,0,0,0,0,0.203,0,0,0,0,0,0,0,0.133,0",
+          "bar": "Abmaj9 Bb7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "verse",
+      "name": "Afternoon Light",
+      "bars": [
+        {
+          "mel": "Bb4/4@0.689 G4/8@0.631 C5/4.@0.71 Eb5/8@0.637 D5/8@0.616",
+          "keys": "G3+Bb3+C4+Eb4/4.@0.468 Bb3+C4+Eb4/8@0.363 r/8 Bb3+C4+Eb4/4.@0.425",
+          "pulse": "Eb3/4@0.488 C4/8@0.435 G3/4@0.438 Eb3/8@0.432 C4/4@0.465",
+          "bass": "Eb2/4.@0.614 Eb2/8@0.487 r/8 Bb1/8@0.524 Eb2/4@0.586",
+          "kick": "drums steps=0.549,0,0,0,0,0,0,0,0.388,0,0.272,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.388,0,0,0,0,0,0,0,0.443,0,0,0",
+          "hat": "drums steps=0,0,0.228,0,0,0,0.153,0,0,0,0.23,0,0,0,0.152,0",
+          "bar": "Eb6"
+        },
+        {
+          "mel": "F5/4@0.704 D5/8@0.644 Bb4/8@0.611 E5/4.@0.712 C5/8@0.619",
+          "keys": "F3+Bb3+D4/4.@0.455 Bb3+D4+F4/8@0.399 E3+Bb3+C4+E4/4.@0.444 G3+Bb3+E4/8@0.387",
+          "pulse": "r/8 F3/8@0.482 D4/8@0.429 Bb3/8@0.432 E3/4@0.47 C4/8@0.426 Bb3/8@0.424",
+          "bass": "D2/4.@0.618 r/8 C2/4@0.626 G2/4@0.548",
+          "kick": "drums steps=0.579,0,0,0,0,0,0.319,0,0,0,0.364,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.41,0,0,0,0,0,0,0,0.439,0,0,0",
+          "hat": "drums steps=0,0,0.241,0,0,0,0.146,0,0,0,0.253,0,0,0,0.15,0",
+          "bar": "Bb/D C7@3"
+        },
+        {
+          "mel": "r/8 Ab4/8@0.62 C5/4@0.682 G5/8@0.754 F5/4.@0.722",
+          "keys": "G3+Ab3+C4+Eb4/4.@0.443 Ab3+C4+Eb4/8@0.386 r/8 Ab3+C4+Eb4/4.@0.415",
+          "pulse": "F3/4@0.499 C4/8@0.443 Ab3/4@0.445 F3/8@0.403 C4/4@0.477",
+          "bass": "F1/4.@0.615 F1/8@0.494 r/8 C2/8@0.542 F1/4@0.561",
+          "choir": "F3+C4/1@0.294",
+          "kick": "drums steps=0.563,0,0,0,0,0,0,0,0.382,0,0.273,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.415,0,0,0,0,0,0,0,0.445,0,0,0",
+          "hat": "drums steps=0,0,0.236,0,0,0,0.169,0,0,0,0.228,0,0,0,0.154,0",
+          "bar": "Fm9"
+        },
+        {
+          "mel": "D5/4.@0.69 C5/8@0.649 Bb4/4@0.687 G4/4@0.657",
+          "keys": "Ab3+C4+D4+G4/4.@0.492 Ab3+D4+F4/8@0.423 G3+Bb3+Eb4/4.@0.485 Bb3+Eb4+F4/8@0.415",
+          "pulse": "r/8 F3/8@0.5 D4/8@0.469 Ab3/8@0.445 G3/4@0.522 Eb4/8@0.45 Bb3/8@0.462",
+          "bass": "Bb1/4.@0.664 r/8 G1/4@0.636 Bb1/4@0.579",
+          "choir": "D3+Ab3/2@0.332 G3+Bb3/2@0.326",
+          "kick": "drums steps=0.593,0,0,0,0,0,0.308,0,0,0,0.353,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.387,0,0,0,0,0,0,0,0.438,0,0,0",
+          "hat": "drums steps=0,0,0.234,0,0,0,0.166,0,0,0,0.248,0,0,0,0.14,0",
+          "bar": "Bb13 Eb/G@3"
+        },
+        {
+          "mel": "r/8 Eb4/8@0.605 G4/8@0.629 C5/8@0.7 D5/4.@0.752 F5/8@0.709",
+          "keys": "G3+Ab3+C4+Eb4/4@0.519 r/8 G3+C4+Eb4/8@0.44 Ab3+Bb3+D4+F4/2@0.494",
+          "pulse": "Ab3/8@0.497 Eb4/8@0.431 r/8 C4/8@0.477 Ab3/8@0.519 D4/4@0.461 Bb3/8@0.438",
+          "bass": "Ab1/4.@0.654 Eb2/8@0.582 Ab1/4.@0.627 F2/8@0.58",
+          "choir": "Eb3+Ab3/2@0.328 F3+Bb3/2@0.33",
+          "kick": "drums steps=0.566,0,0,0,0,0,0,0,0.389,0,0.274,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.392,0,0,0,0,0,0,0,0.438,0,0,0",
+          "hat": "drums steps=0,0,0.235,0,0,0,0.167,0,0,0,0.251,0,0,0,0.136,0",
+          "bar": "Abmaj7 Bb/Ab@3"
+        },
+        {
+          "mel": "Eb5/4@0.712 C5/8@0.632 G5/8@0.715 F5/4@0.68 D5/4@0.64",
+          "keys": "Ab3+C4+Eb4+G4/4.@0.507 Ab3+C4+Eb4/8@0.435 Ab3+Bb3+D4+F4/4.@0.485 Ab3+D4+F4/8@0.428",
+          "pulse": "r/8 F3/8@0.504 Eb4/8@0.472 Bb3/8@0.469 F3/4@0.519 D4/8@0.485 Ab3/8@0.46",
+          "bass": "Bb1/4.@0.646 r/8 Bb1/4@0.648 D2/4@0.574",
+          "choir": "F3+C4/2@0.356 D3+Ab3/2@0.342",
+          "kick": "drums steps=0.576,0,0,0,0,0,0.322,0,0,0,0.369,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.401,0,0,0,0,0,0,0,0.425,0,0.233,0",
+          "hat": "drums steps=0,0,0.245,0,0,0,0.149,0,0,0,0.247,0,0,0,0.149,0",
+          "bar": "Bb13sus4 Bb7@3"
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "name": "Shower on the Sill",
+      "mix": {
+        "mel": {"gainDb": -3},
+        "keys": {"gainDb": -3.8},
+        "pulse": {"gainDb": -3.8},
+        "bass": {"gainDb": -4.2},
+        "choir": {"gainDb": -1.8},
+        "kick": {"gainDb": -4.5},
+        "snare": {"gainDb": -3.5},
+        "hat": {"gainDb": -3.5}
+      },
+      "bars": [
+        {
+          "mel": "Eb4/4@0.562 G4/8@0.483 D5/4.@0.564 C5/4@0.538",
+          "keys": "G3+Bb3+D4+Eb4/2.@0.323;arp=up r/4",
+          "pulse": "r/4 G3/8@0.297 C4/8@0.243 r/8 D4/4.@0.297",
+          "bass": "C2/2.@0.435 G2/4@0.346",
+          "choir": "C3+G3/1@0.255",
+          "kick": "drums steps=0.329,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "silent",
+          "bar": "Cm9"
+        },
+        {
+          "mel": "Ab4/4@0.549 F4/8@0.496 Eb4/8@0.498 D4/4.@0.547 C4/8@0.487",
+          "keys": "Ab3+C4+Eb4+F4/4.@0.33 r/8 F3+Ab3+C4+D4/2@0.288",
+          "pulse": "r/8 F3/8@0.298 C4/4@0.285 r/4 C4/4@0.276",
+          "bass": "C2/2@0.401 D2/2@0.391",
+          "kick": "drums steps=0.334,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "silent",
+          "bar": "Fm7/C Dm7b5@3"
+        },
+        {
+          "mel": "F4/4@0.569 D4/8@0.492 C4/8@0.499 B3/4.@0.545 D4/8@0.493",
+          "keys": "F3+G3+C4+D4/2@0.301;arp=up F3+Ab3+B3+D4/2@0.317",
+          "pulse": "r/4 C4/8@0.309 D4/8@0.258 r/4 D4/4@0.286",
+          "bass": "G1/2@0.434 G1/2@0.389",
+          "choir": "D3+G3/2@0.264 D3+Ab3/2@0.272",
+          "kick": "drums steps=0.333,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "drums steps=0,0,0,0,0,0,0.154,0,0,0,0,0,0,0,0.114,0",
+          "bar": "G7sus4 G7b9@3"
+        },
+        {
+          "mel": "Eb4/4@0.537 G4/8@0.498 C4/8@0.483 Bb3/4.@0.52 G4/8@0.508",
+          "keys": "G3+Bb3+C4+Eb4/4.@0.337 r/8 G3+Bb3+C4+Eb4/2@0.305",
+          "pulse": "r/8 G3/8@0.3 Eb4/4@0.287 r/4 Eb4/4@0.247",
+          "bass": "C2/2@0.423 Bb1/2@0.371",
+          "choir": "C3+G3/2@0.257 Eb3+Bb3/2@0.243",
+          "kick": "drums steps=0.326,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.237,0,0,0",
+          "hat": "drums steps=0,0,0,0,0,0,0.138,0,0,0,0,0,0,0,0.119,0",
+          "bar": "Cm7 Cm7/Bb@3"
+        },
+        {
+          "mel": "r/8 Ab4/8@0.561 Bb4/8@0.623 C5/8@0.641 Eb5/4.@0.687 C5/8@0.647",
+          "keys": "Ab3+Bb3+C4+Eb4/2@0.378;arp=up r/8 Bb3+C4+Eb4/4.@0.345",
+          "pulse": "r/4 Ab3/8@0.372 Bb3/8@0.323 r/8 Eb4/4.@0.376",
+          "bass": "Ab1/2.@0.5 Eb2/4@0.42",
+          "choir": "Eb3+C4/1@0.33",
+          "kick": "drums steps=0.466,0,0,0,0,0,0,0,0.332,0,0.227,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.254,0,0,0",
+          "hat": "drums steps=0,0,0,0,0,0,0.209,0,0,0,0,0,0,0,0.148,0",
+          "bar": "Abadd9"
+        },
+        {
+          "mel": "Bb4/4@0.668 Ab4/8@0.636 F4/8@0.605 C5/8@0.68 Eb5/4.@0.75",
+          "keys": "Ab3+Bb3+C4+Eb4/4.@0.424 r/8 Ab3+Bb3+C4+Eb4/2@0.394",
+          "pulse": "r/8 F3/8@0.419 C4/4@0.407 r/4 Eb4/4@0.391",
+          "bass": "F1/2@0.563 Bb1/2@0.502",
+          "choir": "F3+Bb3/2@0.387 Eb3+Ab3/2@0.371",
+          "kick": "drums steps=0.447,0,0,0,0,0,0,0,0.335,0,0.252,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.351,0,0,0,0,0,0,0,0.412,0,0.214,0",
+          "hat": "drums steps=0,0,0,0,0,0,0.195,0,0,0,0,0,0,0,0.146,0",
+          "bar": "Fm11 Ab/Bb@3"
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "name": "Sun Returning",
+      "mix": {
+        "mel": {"gainDb": 0.9},
+        "keys": {"gainDb": 0.8},
+        "pulse": {"gainDb": 0.8},
+        "bass": {"gainDb": 0.8},
+        "choir": {"gainDb": 1.4},
+        "kick": {"gainDb": 0.8},
+        "snare": {"gainDb": 0.8},
+        "hat": {"gainDb": 0.8}
+      },
+      "bars": [
+        {
+          "mel": "G5/4@0.763 D5/8@0.662 Eb5/8@0.682 F5/4.@0.739 D5/8@0.643",
+          "keys": "G3+Bb3+D4+Eb4/4.@0.523;arp=up Bb3+D4+Eb4/8@0.446 F3+Bb3+D4/4.@0.478 Bb3+D4+F4/8@0.415",
+          "pulse": "Eb3/8@0.526 G3/8@0.475 D4/8@0.514 G3/8@0.461 r/8 F3/8@0.522 D4/8@0.491 Bb3/8@0.497",
+          "bass": "Eb2/4.@0.659 Bb2/8@0.589 D2/4.@0.664 F2/8@0.591",
+          "choir": "Eb3+Bb3/2@0.414 D3+Bb3/2@0.43",
+          "kick": "drums steps=0.591,0,0,0,0,0,0.382,0,0,0,0.4,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.509,0,0,0,0,0,0,0,0.554,0,0,0",
+          "hat": "drums steps=0,0,0.293,0,0,0,0.215,0,0,0,0.286,0,0,0,0.207,0",
+          "bar": "Ebmaj7 Bb/D@3"
+        },
+        {
+          "mel": "r/8 C5/8@0.677 Eb5/4@0.711 E5/8@0.732 G5/4.@0.801",
+          "keys": "G3+Bb3+C4+Eb4/4@0.504;arp=up r/8 Bb3+Eb4/8@0.45 E3+Bb3+C4+E4/4.@0.49;arp=up G3+Bb3+E4/8@0.43",
+          "pulse": "r/8 G3/8@0.558 Eb4/8@0.511 C4/8@0.477 E3/8@0.544 C4/8@0.505 Bb3/8@0.482 C4/8@0.481",
+          "bass": "C2/4@0.669 G2/4@0.553 C2/4.@0.644 G2/8@0.597",
+          "choir": "C3+G3/2@0.431 E3+Bb3/2@0.442",
+          "kick": "drums steps=0.587,0,0,0,0,0,0,0,0.426,0,0.354,0,0,0,0.206,0",
+          "snare": "drums steps=0,0,0,0,0.506,0,0,0,0,0,0,0,0.529,0,0,0",
+          "hat": "drums steps=0,0,0.313,0,0,0,0.223,0,0,0,0.286,0,0,0,0.203,0",
+          "bar": "Cm7 C7@3"
+        },
+        {
+          "mel": "F5/4@0.77 C5/8@0.656 Ab4/8@0.669 G5/4.@0.77 Eb5/8@0.692",
+          "keys": "G3+Ab3+C4+Eb4/4.@0.504;arp=up Ab3+C4+Eb4/8@0.439 Ab3+C4+Eb4+F4/4.@0.485 Ab3+C4+Eb4/8@0.433",
+          "pulse": "F3/8@0.557 Ab3/8@0.487 C4/8@0.494 Ab3/8@0.463 r/8 Eb3/8@0.545 C4/8@0.508 Ab3/8@0.467",
+          "bass": "F1/4.@0.665 C2/8@0.589 Eb2/4.@0.659 C2/8@0.569",
+          "choir": "F3+C4/2@0.451 Eb3+Ab3/2@0.433",
+          "kick": "drums steps=0.607,0,0,0,0,0,0.373,0,0,0,0.39,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.53,0,0,0,0,0,0,0,0.532,0,0,0",
+          "hat": "drums steps=0,0,0.313,0,0,0,0.225,0,0,0,0.304,0,0,0,0.188,0",
+          "bar": "Fm9 Fm7/Eb@3"
+        },
+        {
+          "mel": "F5/4@0.741 Db5/8@0.686 Ab5/4.@0.798 F5/4@0.713",
+          "keys": "F3+Ab3+Db4+Eb4/4.@0.545;arp=up Ab3+Db4+F4/8@0.467 r/8 Ab3+Db4+F4/8@0.467 F3+Ab3+Db4+Eb4/4@0.522",
+          "pulse": "F3/8@0.551 Db4/4@0.542 Ab3/8@0.51 F3/8@0.569 Db4/4@0.55 Ab3/8@0.51",
+          "bass": "Db2/4.@0.707 Ab2/8@0.623 Db2/4@0.654 Ab2/4@0.61",
+          "choir": "Db3+Ab3/1@0.448",
+          "kick": "drums steps=0.599,0,0,0,0,0,0,0,0.422,0,0.334,0,0,0,0.206,0",
+          "snare": "drums steps=0,0,0,0,0.528,0,0,0,0,0,0,0,0.535,0,0,0",
+          "hat": "drums steps=0,0,0.287,0,0,0,0.232,0,0,0,0.313,0,0,0,0.204,0",
+          "bar": "Db"
+        },
+        {
+          "mel": "Eb5/4.@0.752 C5/8@0.673 G5/4@0.756 D5/4@0.67",
+          "keys": "Ab3+C4+Eb4/4.@0.502;arp=up C4+Eb4+F4/8@0.441 Ab3+C4+D4+G4/4.@0.486 Ab3+D4+F4/8@0.421",
+          "pulse": "Ab3/8@0.556 C4/8@0.455 Eb4/8@0.5 C4/8@0.498 r/8 F3/8@0.532 D4/8@0.507 Ab3/8@0.49",
+          "bass": "C2/4.@0.645 Eb2/8@0.587 Bb1/4.@0.661 F2/8@0.592",
+          "choir": "C3+Ab3/2@0.44 D3+Ab3/2@0.433",
+          "kick": "drums steps=0.589,0,0,0,0,0,0.372,0,0,0,0.402,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.513,0,0,0,0,0,0,0,0.548,0,0,0",
+          "hat": "drums steps=0,0,0.307,0,0,0,0.227,0,0,0,0.288,0,0,0,0.209,0",
+          "bar": "Ab/C Bb13@3"
+        },
+        {
+          "mel": "Bb4/4@0.704 A4/8@0.66 D5/8@0.677 F5/4.@0.726 Eb5/8@0.648",
+          "keys": "F3+A3+Bb3+D4/4@0.516;arp=up r/8 A3+Bb3+D4/8@0.467 G3+Bb3+Eb4+F4/4.@0.49;arp=up Bb3+Eb4+F4/8@0.425",
+          "pulse": "r/8 G3/8@0.549 D4/8@0.488 Bb3/8@0.497 G3/8@0.551 F4/8@0.518 C4/8@0.466 F4/8@0.484",
+          "bass": "G1/4@0.653 D2/4@0.583 C2/4.@0.667 G2/8@0.582",
+          "choir": "D3+Bb3/2@0.39 C3+G3/2@0.392",
+          "kick": "drums steps=0.596,0,0,0,0,0,0.379,0,0,0,0.401,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.526,0,0,0,0,0,0,0,0.53,0,0.263,0",
+          "hat": "drums steps=0,0,0.296,0,0,0,0.211,0,0,0,0.314,0,0,0,0.208,0",
+          "bar": "Gm9 Cm11@3"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "name": "Still Window",
+      "mix": {
+        "mel": {"gainDb": -1.6},
+        "keys": {"gainDb": -2},
+        "pulse": {"gainDb": -2.4},
+        "bass": {"gainDb": -2.4},
+        "choir": {"gainDb": -2},
+        "kick": {"gainDb": -3},
+        "snare": {"gainDb": -2.5},
+        "hat": {"gainDb": -2.5}
+      },
+      "bars": [
+        {
+          "mel": "C5/4@0.619 Ab4/8@0.588 Bb4/8@0.593 G4/4.@0.637 Bb4/8@0.573",
+          "keys": "Ab3+Bb3+C4+Eb4/2@0.43 G3+Bb3+Eb4/2@0.391",
+          "pulse": "r/8 F3/8@0.401 C4/4@0.357 r/8 Bb3/8@0.363 Eb4/4@0.352",
+          "bass": "F1/2@0.546 G1/2@0.502",
+          "choir": "F3+Bb3/2@0.329 G3+Bb3/2@0.323",
+          "kick": "drums steps=0.426,0,0,0,0,0,0,0,0.249,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.265,0,0,0",
+          "hat": "drums steps=0,0,0,0,0,0,0.215,0,0,0,0,0,0,0,0.139,0",
+          "bar": "Fm11 Eb/G@3"
+        },
+        {
+          "mel": "C5/4.@0.632 G4/8@0.53 F4/4@0.59 C5/4@0.58",
+          "keys": "G3+Bb3+C4+Eb4/2@0.387 Ab3+C4+Eb4+F4/2@0.338",
+          "pulse": "r/8 Ab3/8@0.375 Eb4/4@0.304 r/8 Bb3/8@0.336 Eb4/4@0.315",
+          "bass": "Ab1/2@0.502 Bb1/2@0.476",
+          "choir": "Eb3+C4/2@0.287 F3+C4/2@0.27",
+          "kick": "drums steps=0.446,0,0,0,0,0,0,0,0.252,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "drums steps=0,0,0,0,0,0,0.143,0,0,0,0,0,0,0,0.116,0",
+          "bar": "Abmaj9 Bb9sus4@3"
+        },
+        {
+          "mel": "Bb4/4@0.576 G4/8@0.541 C5/8@0.531 B4/4@0.555 Eb5/8@0.532 F5/8@0.574",
+          "keys": "G3+C4+Eb4+F4/2@0.366 Ab3+B3+Eb4+F4/2@0.339",
+          "pulse": "r/8 Eb3/8@0.317 C4/4@0.278 r/8 B3/8@0.319 F4/4@0.269",
+          "bass": "Eb2/2@0.443 Ab1/2@0.439",
+          "choir": "Eb3+C4/2@0.239 Eb3+B3/2@0.246",
+          "kick": "drums steps=0.337,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "silent",
+          "bar": "Eb6/9 Abm6@3"
+        },
+        {
+          "mel": "Eb5/2.@0.619 r/4",
+          "keys": "Eb3+G3+Bb3+F4/2.@0.427;arp=up r/4",
+          "pulse": "Eb3+Bb3+F4/2.@0.4;arp=up r/4",
+          "bass": "Eb2/2.@0.516 r/4",
+          "choir": "Eb3+Bb3/2.@0.213 r/4",
+          "kick": "silent",
+          "snare": "silent",
+          "hat": "silent",
+          "bar": "Ebadd9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Aisle Markings",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 105, "key": "Db major", "timeSig": [4, 4]},
+  "seed": 32212,
+  "form": ["a", "a2", "mid", "ret"],
+  "tracks": [
+    {"id": "piano", "name": "Main melody, quiet piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.38, "decay": 3, "release": 0.6}}, "mix": {"gainDb": 6.045, "pan": -0.26, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "halo", "name": "Warm pad, upper voice", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 8, "harmonics": 4, "rolloff": 1.5, "attack": 0.5, "release": 0.8}}, "mix": {"gainDb": -17.955, "pan": 0.34, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "pad", "name": "Warm pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 8, "harmonics": 6, "rolloff": 1.5, "attack": 0.4, "release": 0.8}}, "mix": {"gainDb": -17.455, "pan": -0.08, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "guitar", "name": "Clean guitar, picked softly", "kind": "notes", "instrument": {"preset": "cleanGuitar", "params": {"brightness": 0.4, "decay": 4.5, "release": 0.2, "cutoff": 2800}}, "mix": {"gainDb": -4.455, "pan": 0.38, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.22, "decay": 8, "release": 0.16, "cutoff": 1200, "damping": 0.18}}, "mix": {"gainDb": -2.955, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "kick", "name": "Soft kick", "kind": "auto", "role": "drums", "pattern": "drums steps=0.62,0,0,0,0,0,0,0,0.44,0,0,0,0,0,0,0", "instrument": {"preset": "kick", "params": {"pitch": 50, "sweep": 50, "sweepDecay": 30, "decay": 13}}, "mix": {"gainDb": -1.955, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}},
+    {"id": "shaker", "name": "Soft shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0.2,0,0.12,0,0.26,0,0.14,0,0.2,0,0.12,0,0.28,0,0.16,0", "instrument": {"preset": "shaker", "params": {"decay": 0.7, "brightness": 0.35}}, "mix": {"gainDb": 2.545, "pan": 0.22, "reverbSend": 0.1, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.7, "preDelayMs": 18, "damping": 0.58, "wet": 0.2},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.15
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: two notes move along the bar, then turn up",
+      "bars": [
+        {
+          "piano": "F5/4@0.6 C5/2@0.5 r/4",
+          "halo": "r/4 C5/2.@0.3",
+          "pad": "Ab3+C4+Eb4/1@0.34",
+          "guitar": "r/1",
+          "bass": "Db2/2.@0.6 r/8 Eb2/8@0.36",
+          "kick": "drums steps=0.62,0,0,0,0,0,0,0,0.44,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "Dbmaj9"
+        },
+        {
+          "piano": "r/4 F5/4@0.57 C5/2@0.47",
+          "halo": "C5/2@0.2 C5/2@0.3",
+          "pad": "Ab3+C4+Eb4/1@0.31",
+          "guitar": "r/1",
+          "bass": "F2/2.@0.56 r/4",
+          "kick": "drums steps=0.62,0,0,0,0,0,0,0,0.44,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "Fm7"
+        },
+        {
+          "piano": "r/2 F5/4@0.61 Bb4/4~@0.72",
+          "halo": "r/2. Bb4/4~@0.3",
+          "pad": "Bb3+Db4+F4/1@0.33",
+          "guitar": "r/1",
+          "bass": "Gb2/2@0.58 r/8 Gb2/8@0.36 Db2/4@0.44",
+          "kick": "drums steps=0.62,0,0,0,0,0,0,0,0.46,0,0,0,0,0,0.28,0",
+          "shaker": "silent",
+          "bar": "Gbmaj7"
+        },
+        {
+          "piano": "Bb4/4 r/2 Eb5/4@0.48",
+          "halo": "Bb4/2 r/2",
+          "pad": "Ab3+Db4+Gb4/1@0.36",
+          "guitar": "r/1",
+          "bass": "Ab2/2.@0.58 r/8 Ab2/8@0.38",
+          "kick": "drums steps=0.62,0,0,0,0,0,0,0,0.44,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "Ab7sus4"
+        },
+        {
+          "piano": "Ab5/2@0.8 Gb5/8@0.52 F5/8@0.6 Eb5/4@0.48",
+          "halo": "C5/1@0.28",
+          "pad": "Ab3+Db4+F4/1@0.4",
+          "guitar": "r/1",
+          "bass": "Bb2/4.@0.62 Bb2/8@0.38 F2/2@0.5",
+          "kick": "drums steps=0.64,0,0,0,0,0,0.3,0,0.5,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "Bbm9"
+        },
+        {
+          "piano": "Db5/2.@0.41 r/4",
+          "halo": "Db5/1@0.3",
+          "pad": "Bb3+Db4+F4/1@0.38",
+          "guitar": "r/2 Ab3/8@0.36 Db4/8@0.42 F4/4@0.46",
+          "bass": "Gb2/2.@0.56 F2/4@0.42",
+          "kick": "drums steps=0.62,0,0,0,0,0,0,0,0.44,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "Gbmaj9"
+        },
+        {
+          "piano": "Gb5/4@0.49 Db5/2@0.34 r/4",
+          "halo": "r/4 Db5/2.@0.3",
+          "pad": "Gb3+Bb3+Db4+F4/1@0.35",
+          "guitar": "r/2. Bb3/8@0.36 Db4/8@0.42",
+          "bass": "Eb2/4.@0.6 Eb2/8@0.38 Bb2/2@0.46",
+          "kick": "drums steps=0.64,0,0,0,0,0,0.3,0,0.5,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "Ebm9"
+        },
+        {
+          "piano": "r/4 Eb5/4@0.43 Ab4/2@0.45",
+          "halo": "r/2 Ab4/2@0.28",
+          "pad": "Gb3+Bb3+Db4/2@0.33 Gb3+C4+Eb4/2@0.29",
+          "guitar": "Bb3/8@0.38 Db4/8@0.4 r/2 C4/8@0.38 Eb4/8@0.44",
+          "bass": "Ab2/2@0.54 r/4 C2/4@0.46",
+          "kick": "drums steps=0.62,0,0,0,0,0,0,0,0.46,0,0,0,0,0,0.28,0",
+          "shaker": "silent",
+          "bar": "Ab9sus4 Ab9@3"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': the pairs climb by step, guitar in the holes",
+      "bars": [
+        {
+          "piano": "F5/4@0.62 C5/2@0.52 r/4",
+          "halo": "r/4 C5/2.@0.3",
+          "pad": "F3+Ab3+C4+Eb4/1@0.33",
+          "guitar": "r/2 Ab3/8@0.4 C4/8@0.44 Eb4/8@0.48 F4/8@0.44",
+          "bass": "Db2/4.@0.62 Db2/8@0.4 Ab2/4@0.5 r/8 Db2/8@0.36",
+          "kick": "drums steps=0.64,0,0,0,0,0,0.3,0,0.5,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0,0.12,0,0.26,0,0.14,0,0.2,0,0.12,0,0.28,0,0.16,0",
+          "bar": "Dbmaj9"
+        },
+        {
+          "piano": "r/4 Gb5/4@0.54 Db5/2@0.38",
+          "halo": "r/2 Db5/2@0.32",
+          "pad": "Gb3+Bb3+Db4+F4/1@0.34",
+          "guitar": "Bb3/8@0.46 Db4/8@0.42 r/2 F4/8@0.42 Db4/8@0.4",
+          "bass": "Eb2/4.@0.6 Eb2/8@0.4 Bb2/4@0.5 Eb2/4@0.4",
+          "kick": "drums steps=0.64,0,0,0,0,0,0.3,0,0.5,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0,0.12,0,0.26,0,0.14,0,0.2,0,0.12,0,0.28,0,0.16,0",
+          "bar": "Ebm9"
+        },
+        {
+          "piano": "r/2 Ab5/4@0.72 Eb5/4~@0.48",
+          "halo": "r/2. Eb5/4~@0.3",
+          "pad": "F3+Ab3+C4+Eb4/1@0.36",
+          "guitar": "Ab3/8@0.46 C4/8@0.44 Eb4/8@0.48 Ab4/8@0.5 r/2",
+          "bass": "F2/4.@0.62 F2/8@0.4 C3/4@0.5 r/8 F2/8@0.38",
+          "kick": "drums steps=0.64,0,0,0,0,0,0.3,0,0.5,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0,0.12,0,0.26,0,0.14,0,0.2,0,0.12,0,0.28,0,0.16,0",
+          "bar": "Fm7"
+        },
+        {
+          "piano": "Eb5/4 r/2 F5/4@0.67",
+          "halo": "Eb5/2 Db5/2@0.28",
+          "pad": "Bb3+Db4+F4+Ab4/1@0.38",
+          "guitar": "Gb3/8@0.44 Bb3/8@0.42 Db4/8@0.46 F4/8@0.5 Ab4/8@0.52 F4/8@0.46 r/4",
+          "bass": "Gb2/4.@0.64 Gb2/8@0.42 Db3/4@0.52 Ab2/4@0.46",
+          "kick": "drums steps=0.62,0,0,0,0,0,0,0,0.46,0,0,0,0,0,0.28,0",
+          "shaker": "drums steps=0.2,0,0.12,0,0.26,0,0.14,0,0.2,0,0.12,0,0.28,0,0.16,0",
+          "bar": "Gbmaj9"
+        },
+        {
+          "piano": "Bb5/2@0.86 Ab5/8@0.76 Gb5/8@0.57 F5/4@0.67",
+          "halo": "Db5/1@0.32",
+          "pad": "F3+Ab3+Db4+F4/1@0.42",
+          "guitar": "F3/8@0.5 C4/8@0.44 Db4/8@0.48 F4/8@0.5 Db4/8@0.46 C4/8@0.42 Ab3/8@0.44 F3/8@0.4",
+          "bass": "Bb2/4.@0.68 Bb2/8@0.44 F2/4@0.52 Bb2/4@0.5",
+          "kick": "drums steps=0.64,0,0,0,0,0,0.3,0,0.5,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.24,0,0.14,0.07,0.32,0,0.16,0,0.24,0,0.14,0.08,0.34,0,0.18,0.09",
+          "bar": "Bbm9"
+        },
+        {
+          "piano": "Eb5/2@0.48 r/2",
+          "halo": "Db5/1~@0.3",
+          "pad": "Gb3+Bb3+Db4/1@0.36",
+          "guitar": "Gb3/8@0.44 Bb3/8@0.4 Db4/8@0.4 Eb4/4.@0.42 r/4",
+          "bass": "Ab2/2.@0.6 r/4",
+          "kick": "drums steps=0.56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0,0.12,0,0.24,0,0,0,0,0,0,0,0,0,0,0",
+          "bar": "Ab9sus4"
+        }
+      ]
+    },
+    {
+      "id": "mid",
+      "name": "Middle: the pair in A major, no pulse, minor turns major",
+      "bars": [
+        {
+          "piano": "C#5/4@0.39 G#4/2@0.47 r/4",
+          "halo": "C#5/1",
+          "pad": "G#3+C#4+E4/1@0.37",
+          "guitar": "r/1",
+          "bass": "A2/1@0.56",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "key={A major} Amaj7"
+        },
+        {
+          "piano": "r/4 C#5/4@0.37 F#4/2@0.36",
+          "halo": "C#5/1@0.26",
+          "pad": "F#3+A3+C#4+E4/1@0.35",
+          "guitar": "F#3+C#4+E4/1@0.36;arp=up",
+          "bass": "D2/2.@0.56 A2/4@0.42",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Dmaj9"
+        },
+        {
+          "piano": "r/2 B4/4@0.66 E5/4@0.59",
+          "halo": "B4/1@0.28",
+          "pad": "G#3+B3+E4/1@0.38",
+          "guitar": "G#3+B3+E4/2@0.4;arp=up r/2",
+          "bass": "C#2/2.@0.58 E2/4@0.44",
+          "kick": "drums steps=0.56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "C#m7"
+        },
+        {
+          "piano": "G#5/2@0.78 F#5/4@0.52 E5/4@0.56",
+          "halo": "C#5/1@0.3",
+          "pad": "A3+C#4+E4+G#4/1@0.39",
+          "guitar": "F#3/8@0.46 C#4/8@0.42 E4/8@0.46 G#4/8@0.48 E4/8@0.44 C#4/8@0.42 A3/8@0.44 C#4/8@0.42",
+          "bass": "F#2/2.@0.62 F#2/4@0.42",
+          "kick": "drums steps=0.62,0,0,0,0,0,0,0,0.44,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "F#m9"
+        },
+        {
+          "piano": "F5/2.@0.67 r/4",
+          "halo": "Db5/1@0.32",
+          "pad": "Bb3+Db4+F4+Ab4/1@0.41",
+          "guitar": "Gb3/8@0.48 Db4/8@0.44 F4/8@0.5 Ab4/8@0.52 F4/8@0.46 Db4/8@0.44 Bb3/4@0.46",
+          "bass": "Gb2/2.@0.62 r/8 Gb2/8@0.4",
+          "kick": "drums steps=0.62,0,0,0,0,0,0,0,0.44,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "key={Db major} Gbmaj9"
+        },
+        {
+          "piano": "r/4 Eb5/4@0.45 Ab4/2@0.47",
+          "halo": "Db5/2@0.28 C5/2@0.26",
+          "pad": "Gb3+Bb3+Db4/2@0.36 Gb3+C4+Eb4/2@0.31",
+          "guitar": "Bb3/8@0.4 Db4/8@0.42 r/2.",
+          "bass": "Ab2/2@0.56 r/4 C2/4@0.5",
+          "kick": "drums steps=0.56,0,0,0,0,0,0,0,0,0,0,0,0.32,0,0.4,0",
+          "shaker": "silent",
+          "bar": "Ab9sus4 Ab9@3"
+        }
+      ]
+    },
+    {
+      "id": "ret",
+      "name": "Return: the line lands at home",
+      "bars": [
+        {
+          "piano": "F5+Ab4/4@0.69;chordVel=0.43 C5+Eb4/2@0.56;chordVel=0.36 r/4",
+          "halo": "r/4 C5/2.@0.34",
+          "pad": "F3+Ab3+C4+Eb4/1@0.39",
+          "guitar": "r/4 F3/8@0.42 C4/8@0.42 Eb4/8@0.5 F4/8@0.5 Eb4/8@0.44 C4/8@0.42",
+          "bass": "Db2/4.@0.68 Ab2/8@0.42 Db3/4@0.52 r/8 Eb2/8@0.4",
+          "kick": "drums steps=0.66,0,0,0,0.34,0,0,0,0.54,0,0,0,0.34,0,0,0",
+          "shaker": "drums steps=0.24,0,0.14,0.07,0.32,0,0.16,0,0.24,0,0.14,0.08,0.34,0,0.18,0.09",
+          "bar": "Dbmaj9"
+        },
+        {
+          "piano": "r/4 F5+Ab4/4@0.66;chordVel=0.41 C5+Eb4/2@0.54;chordVel=0.35",
+          "halo": "C5/2@0.22 C5/2@0.34",
+          "pad": "F3+Ab3+C4+Eb4/1@0.37",
+          "guitar": "Ab3/8@0.48 C4/8@0.44 Eb4/4@0.48 r/4 C4/8@0.42 Eb4/8@0.48",
+          "bass": "F2/4.@0.64 C3/8@0.42 F2/4.@0.5 r/8",
+          "kick": "drums steps=0.66,0,0,0,0.34,0,0,0,0.54,0,0,0,0.34,0,0,0",
+          "shaker": "drums steps=0.24,0,0.14,0.07,0.32,0,0.16,0,0.24,0,0.14,0.08,0.34,0,0.18,0.09",
+          "bar": "Fm7"
+        },
+        {
+          "piano": "r/2 F5+Ab4/4@0.69;chordVel=0.43 Bb4+Db4/4~@0.79;chordVel=0.32",
+          "halo": "r/2. Bb4/4~@0.34",
+          "pad": "Gb3+Bb3+Db4+F4/1@0.39",
+          "guitar": "Gb3/8@0.48 Bb3/8@0.44 Db4/8@0.48 F4/8@0.52 Db4/4@0.46 r/4",
+          "bass": "Gb2/4.@0.66 Db3/8@0.42 Gb2/4@0.5 F2/4@0.46",
+          "kick": "drums steps=0.66,0,0,0,0.34,0,0,0,0.54,0,0,0,0.36,0,0.28,0",
+          "shaker": "drums steps=0.24,0,0.14,0.07,0.32,0,0.16,0,0.24,0,0.14,0.08,0.34,0,0.18,0.09",
+          "bar": "Gbmaj7"
+        },
+        {
+          "piano": "Bb4+Db4/4 r/2 Eb5/4@0.55",
+          "halo": "Bb4/2 Db5/2@0.3",
+          "pad": "Gb3+Bb3+Db4+F4/1@0.42",
+          "guitar": "Bb3/8@0.46 Db4/8@0.44 F4/8@0.48 Gb4/8@0.52 F4/8@0.48 Db4/8@0.44 r/4",
+          "bass": "Eb2/4.@0.66 Bb2/8@0.42 Eb2/4@0.5 Gb2/4@0.48",
+          "kick": "drums steps=0.66,0,0,0,0.34,0,0,0,0.54,0,0,0,0.34,0,0,0",
+          "shaker": "drums steps=0.24,0,0.14,0.07,0.32,0,0.16,0,0.24,0,0.14,0.08,0.34,0,0.18,0.09",
+          "bar": "Ebm9"
+        },
+        {
+          "piano": "Ab5/4.@0.89 Bb5/8@0.84 Ab5/8@0.76 Gb5/8@0.56 Eb5/4@0.54",
+          "halo": "Db5/2@0.32 C5/2@0.32",
+          "pad": "Gb3+Bb3+Db4/2@0.45 Gb3+C4+Eb4/2@0.43",
+          "guitar": "Gb3/8@0.5 Bb3/8@0.44 Db4/8@0.48 Eb4/8@0.5 Gb3/8@0.48 C4/8@0.44 Eb4/8@0.48 Gb4/8@0.52",
+          "bass": "Ab2/4.@0.68 Ab2/8@0.44 Bb2/4@0.52 C3/4@0.56",
+          "kick": "drums steps=0.66,0,0,0,0.34,0,0,0,0.54,0,0,0,0.36,0,0.28,0",
+          "shaker": "drums steps=0.24,0,0.14,0.07,0.32,0,0.16,0,0.24,0,0.14,0.08,0.34,0,0.18,0.09",
+          "bar": "Ab9sus4 Ab9@3"
+        },
+        {
+          "piano": "Db5+F4/2.@0.46;chordVel=0.31 r/4",
+          "halo": "Db5/1@0.34",
+          "pad": "F3+Ab3+Db4/1@0.42",
+          "guitar": "F3+Ab3+Db4/2@0.4;arp=up r/8 Ab3/8@0.4 Db4/8@0.44 Eb4/8@0.46",
+          "bass": "Db3/2@0.64 Ab2/4@0.48 F2/4@0.46",
+          "kick": "drums steps=0.64,0,0,0,0,0,0.3,0,0.5,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.2,0,0.12,0,0.26,0,0.14,0,0.2,0,0.12,0,0.28,0,0.16,0",
+          "bar": "Dbadd9"
+        },
+        {
+          "piano": "Db5/4@0.39 Ab4/2@0.48 r/4",
+          "halo": "r/4 Ab4/2.@0.3",
+          "pad": "F3+Bb3+Db4/1@0.37",
+          "guitar": "r/2 Bb3/8@0.38 Db4/8@0.4 F4/4@0.42",
+          "bass": "Gb2/2.@0.56 r/4",
+          "kick": "drums steps=0.62,0,0,0,0,0,0,0,0.44,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.18,0,0.1,0,0.22,0,0.1,0,0,0,0,0,0,0,0,0",
+          "bar": "Gbmaj9"
+        },
+        {
+          "piano": "r/4 Eb5/4@0.42 Ab4/2@0.44",
+          "halo": "r/2 Ab4/2@0.26",
+          "pad": "Gb3+Bb3+Db4/2@0.33 Gb3+C4+Eb4/2@0.29",
+          "guitar": "r/1",
+          "bass": "Ab2/2@0.54 r/4 C2/4@0.44",
+          "kick": "drums steps=0.56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "Ab9sus4 Ab9@3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Green Across the Screen",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 147, "key": "E minor", "timeSig": [4, 4]},
+  "seed": 122041,
+  "form": ["film"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody (clipped square)", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"width": 0.5, "cutoff": 3600, "attack": 0.002, "release": 0.045, "vibratoDepth": 11, "vibratoRate": 6.2}}, "mix": {"gainDb": -3.492, "pan": 0, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "second", "name": "Second square (pulse, then thirds)", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"width": 0.5, "cutoff": 1700, "attack": 0.003, "release": 0.05, "vibratoDepth": 0}}, "mix": {"gainDb": -8.492, "pan": 0.34, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "keys", "name": "Electric piano (small stabs)", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 3.8, "decay": 0.8, "release": 0.12, "tine": 0.18}}, "mix": {"gainDb": -6.492, "pan": -0.26, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "FM bass", "kind": "notes", "instrument": {"preset": "fmBass", "params": {"ratio": 1, "index": 2.8, "damping": 0.22, "decay": 2.6, "attack": 0.003, "release": 0.05}}, "mix": {"gainDb": -2.692, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "kick", "name": "Chip kick", "kind": "notes", "instrument": {"preset": "kick", "params": {"pitch": 51, "sweep": 180, "sweepDecay": 44, "decay": 14}}, "mix": {"gainDb": -4.992, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}},
+    {"id": "snare", "name": "Noise-channel snare", "kind": "notes", "instrument": {"preset": "snare", "params": {"tone": 215, "noise": 0.78, "body": 0.3, "noiseDecay": 26, "toneDecay": 34}}, "mix": {"gainDb": -6.992, "pan": 0.08, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "hat", "name": "Chip hat", "kind": "notes", "instrument": {"preset": "hat", "params": {"decay": 95, "level": 0.22}}, "mix": {"gainDb": -5.992, "pan": 0.24, "reverbSend": 0.05, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 0.42, "preDelayMs": 15, "damping": 0.72, "wet": 0.11},
+    "driveDb": 0,
+    "gainDb": -1.4,
+    "limiter": true,
+    "compression": 0.18
+  },
+  "sections": [
+    {
+      "id": "film",
+      "name": "Green across the screen",
+      "bars": [
+        {
+          "lead": "E4/8@0.455;staccato r/16 G4/16@0.365 A4/8@0.473;staccato B4/8@0.517;staccato E5/4~@0.655",
+          "keys": "r/8. r/2 B3+D4+G4/16@0.368;staccato",
+          "bass": "E2/4~@0.545 E2/16@0.545 r/8. E2/8.@0.638 E3/16@0.427",
+          "kick": "C2/8@0.374 r/4. C2/8@0.585 r/8",
+          "hat": "r/8 r/2 C2/8@0.366",
+          "bar": "timeSig=6/8 Em"
+        },
+        {
+          "lead": "E5/8@0.655 r/8",
+          "keys": "r/8 B3+D4+G4/8@0.421;staccato",
+          "bass": "r/8 E2/8@0.487;staccato",
+          "kick": "r/8 C2/8@0.358",
+          "snare": "C2/8@0.285 r/8",
+          "hat": "r/8 C2/8@0.394",
+          "bar": "timeSig=2/8 Em"
+        },
+        {
+          "lead": "D5/8@0.467;staccato B4/8@0.412;staccato A4/8.@0.39 r/16 G4/8@0.42;staccato r/16 B4/16@0.345 C5/8@0.452;staccato D5/8@0.499;staccato",
+          "keys": "r/4. B3+E4+G4/8@0.327;staccato r/2",
+          "bass": "G2/8@0.478 A2/8@0.454 B2/8.@0.468 r/16 B1/4@0.492 r/8 B1/8@0.415;staccato",
+          "kick": "r/8 C2/8@0.411 r/2.",
+          "snare": "r/4 C2/8@0.323 r/2 C2/16@0.207 C2/16@0.279",
+          "hat": "r/8 C2/8@0.35 r/8 C2/8@0.411 r/8 C2/8@0.317 C2/8@0.263 r/8",
+          "bar": "timeSig=8/8 Em G/B@5"
+        },
+        {
+          "lead": "G5/8~@0.887",
+          "keys": "C4+E4+G4/16@0.694;staccato r/16",
+          "bass": "C2/8@0.92",
+          "kick": "C2/16@0.92 r/16",
+          "snare": "C2/16@0.637 r/16",
+          "hat": "r/16 C2/16~@0.575",
+          "bar": "timeSig=1/8 tempo=73.5 tempoAt=12:147 Cmaj7"
+        },
+        {
+          "lead": "G5/8.@0.887 r/8 F#5/8@0.647;staccato G5/16@0.612",
+          "keys": "B3+E4+G4/16@0.449;staccato r/8 B3+E4+G4/8@0.566;staccato r/8 A3+C4+E4/16@0.437;staccato",
+          "bass": "C3/16@0.614 r/8 C2/8@0.671;staccato A1/8@0.775 A2/16@0.559",
+          "kick": "C2/8@0.504 r/8. C2/8@0.782 r/16",
+          "snare": "r/16 C2/8@0.748 r/16 r/4",
+          "hat": "C2/16@0.575 C2/8@0.281 C2/16@0.598 C2/16@0.27 C2/8@0.285 C2/16~@0.576",
+          "bar": "timeSig=4/8 Cmaj7 Am7@4"
+        },
+        {
+          "lead": "F#5/16@0.557 D5/8@0.559;staccato C5/8@0.511;staccato B4/8@0.51;staccato r/16 D5/16@0.442 E5/8@0.532;staccato F#5/16@0.59;staccato",
+          "keys": "r/8 A3+C4+E4/8@0.516;staccato r/4 A3+D4+F#4/16@0.362;staccato r/8.",
+          "bass": "C3/16@0.568 E3/8@0.619 C3/8@0.568 F#2/4@0.603 r/8 F#2/16@0.468;staccato",
+          "kick": "C2/8@0.515 r/8. C2/8@0.565 r/16 r/4",
+          "snare": "r/16 C2/8@0.78 r/16 C2/8@0.311 r/8. C2/8@0.409 r/16",
+          "hat": "C2/16@0.576 C2/8@0.265 C2/8@0.604 r/8 C2/8@0.443 r/8 C2/16@0.398",
+          "bar": "timeSig=6/8 tempoAt=132:73.5 Am7 D/F#@4"
+        },
+        {
+          "lead": "B5/4.@0.97 r/8",
+          "second": "r/8 G4/16@0.49 B4/16@0.421 D5/16@0.452 G5/16@0.522 D5/16@0.397 B4/16@0.397",
+          "keys": "B3+D4+G4/8@0.714;staccato r/16 B3+D4+G4/16@0.501;staccato r/8 D4+G4/8@0.623;staccato",
+          "bass": "G2/8.@0.97 G3/16@0.672 r/8 D3/8@0.692;staccato",
+          "kick": "C2/8@0.97 r/4 C2/8@0.586",
+          "snare": "C2/8@0.696 r/8 C2/8@0.804 r/8",
+          "hat": "r/8 C2/16@0.623 C2/16@0.265 C2/8@0.316 C2/8@0.663",
+          "bar": "timeSig=4/8 tempo=147 G"
+        },
+        {
+          "lead": "A5/16@0.682 B5/16@0.746 D6/4@0.887 r/8 E5/8@0.577;staccato r/16 G5/16@0.48 A5/8@0.606;staccato B5/8@0.683;staccato",
+          "second": "F#5/16@0.539 G5/16@0.568 B5/4@0.662 r/8 r/2",
+          "keys": "r/4. A3+D4+F#4/8@0.519;staccato r/2",
+          "bass": "G2/8@0.782 B2/8@0.678 A2/8@0.668 F#2/8@0.653 E2/4~@0.648 E2/16@0.648 r/8.",
+          "kick": "C2/8@0.859 C2/8@0.525 r/2.",
+          "snare": "r/4 C2/8@0.827 C2/16@0.353 C2/8@0.426 r/16 r/4.",
+          "hat": "C2/8@0.33 C2/16@0.611 C2/16@0.266 C2/8@0.307 C2/8@0.589 r/2",
+          "bar": "timeSig=8/8 G Em7@5"
+        },
+        {
+          "lead": "A5/8@0.834;staccato F5/16@0.611 C5/16@0.57 A4/4@0.73",
+          "keys": "F3+C4+F4/4@0.564 r/4",
+          "bass": "F2/2@0.84",
+          "kick": "C2/8@0.84 r/4.",
+          "snare": "C2/8@0.716 r/4.",
+          "hat": "r/4 C2/8@0.348 r/8",
+          "bar": "timeSig=4/8 F"
+        },
+        {
+          "keys": "A4/8.@0.802 C5/16@0.715 D5/8@0.805 F5/8@0.84",
+          "bass": "C3/8.@0.508 r/16 r/4",
+          "kick": "r/8 C2/8@0.371 r/4",
+          "snare": "C2/8@0.439 r/4.",
+          "hat": "C2/8@0.25 r/8 C2/8@0.376 r/8",
+          "bar": "F"
+        },
+        {
+          "lead": "B4/4~@0.852 B4/16@0.852 r/16 r/4.",
+          "second": "D4/8@0.356 D4/8@0.294 D4/8@0.375 D4/8@0.329 D4/8@0.402 D4/8@0.365",
+          "keys": "B3+D4+G4+G5/4@0.57 B4/8.@0.812 D5/16@0.746 E5/8@0.852 G5/8@0.88",
+          "bass": "G2/4.@0.88 D3/8@0.561 G3/8@0.54 r/8",
+          "kick": "C2/8@0.88 r/4 C2/8@0.449 r/4",
+          "snare": "C2/8@0.621 r/4. C2/8@0.438 r/8",
+          "hat": "r/8 C2/8@0.415 C2/8@0.269 C2/8@0.428 C2/8@0.261 C2/8@0.445",
+          "bar": "timeSig=6/8 G"
+        },
+        {
+          "lead": "C#5/4.~@0.917 C#5/16@0.917 r/8.",
+          "second": "E4/8@0.485 E4/8@0.401 E4/8@0.461 E4/8@0.412 E4/8@0.492",
+          "keys": "C#4+E4+A4+A5/4@0.638 r/4 C#5/16@0.861 E5/16@0.812",
+          "bass": "A2/2@0.93 E3/8@0.622",
+          "kick": "C2/8@0.93 r/4 C2/8@0.507 r/8",
+          "snare": "C2/8@0.681 r/4. C2/8@0.567",
+          "hat": "r/8 C2/8@0.49 C2/8@0.303 C2/8@0.53 C2/8@0.315",
+          "bar": "timeSig=5/8 A"
+        },
+        {
+          "lead": "r/4. D#5/4@0.95",
+          "second": "E4/8@0.417 E4/8@0.489 E4/8@0.449 F#4/16@0.621 F#4/16@0.43 F#4/16@0.476 F#4/16@0.499",
+          "keys": "F#5/16@0.834 A5/16@0.881 E5/16@0.846 F#5/16@0.856 A5/16@0.896 C#6/16@0.93 D#4+F#4+A4+B5/8.@0.69 r/16",
+          "bass": "A3/8@0.583 E3/8@0.551 r/8 B1/8.@0.931 B2/16@0.624",
+          "kick": "C2/8@0.452 r/4 C2/8@0.95 r/8",
+          "snare": "r/4 C2/8@0.303 C2/8@0.762 C2/16@0.343 C2/16@0.399",
+          "hat": "C2/8@0.527 C2/8@0.307 C2/8@0.531 r/8 C2/8@0.565",
+          "bar": "A B7@4"
+        },
+        {
+          "lead": "r/16 B4/16@0.693 C#5/16@0.733 D#5/16@0.796",
+          "second": "A4/16@0.518 A4/16@0.543 A4/16@0.579 A4/16@0.613",
+          "keys": "D#4+F#4+A4/8@0.466;staccato D#4+F#4+B4/8@0.526;staccato",
+          "bass": "F#2/8@0.581;staccato D#2/8@0.599;staccato",
+          "snare": "C2/16@0.47 C2/16@0.537 C2/16@0.634 C2/16@0.74",
+          "hat": "C2/8@0.383 r/8",
+          "bar": "timeSig=2/8 B7"
+        },
+        {
+          "lead": "E5/4@1 D5/8@0.732;staccato B4/8@0.672;staccato G4/8@0.672;staccato r/16 B4/16@0.588 C5/8@0.718;staccato D5/8@0.768;staccato",
+          "second": "B4/4@0.707 r/4 E4/8@0.551;staccato r/16 G4/16@0.457 A4/8@0.591;staccato B4/8@0.627;staccato",
+          "keys": "B3+E4+G4/8@0.761;staccato r/16 B3+E4+G4/16@0.527;staccato r/8 B3+D4+G4/8@0.652;staccato r/4 B3+D4+G4/16@0.463;staccato r/8.",
+          "bass": "E2/8.@1 E3/16@0.707 G2/8@0.783 E2/8@0.712;staccato B1/8.@0.785 B2/16@0.602 G2/8@0.688 B1/8@0.669;staccato",
+          "kick": "C2/8@1 r/16 C2/8@0.567 r/16 C2/8@0.631 C2/8@0.847 r/4 C2/8@0.56",
+          "snare": "C2/8@0.745 r/8 C2/8@0.901 r/4. C2/8@0.83 r/16 C2/16@0.364",
+          "hat": "r/8 C2/8@0.665 C2/8@0.33 C2/16@0.703 C2/16@0.305 C2/8@0.313 C2/8@0.644 C2/8@0.311 C2/8@0.653",
+          "bar": "timeSig=8/8 Em G/B@5"
+        },
+        {
+          "lead": "G5/4@1 F#5/16@0.734 G5/16@0.749 D5/8@0.689;staccato B4/8@0.715;staccato r/16 D5/16@0.621 E5/8@0.742;staccato F#5/8@0.809;staccato",
+          "second": "E5/4@0.761 r/4 F#4/8@0.603;staccato r/16 B4/16@0.501 C5/8@0.621;staccato D5/8@0.664;staccato",
+          "keys": "C4+E4+G4/8@0.774;staccato r/16 B3+E4+G4/16@0.522;staccato r/8 C4+E4+G4/8@0.645;staccato r/4 A3+D4+F#4/16@0.466;staccato r/8.",
+          "bass": "C2/8.@1 C3/16@0.685 E2/8@0.774 G2/8@0.746;staccato F#2/8.@0.795 D3/16@0.609 A2/8@0.678 F#2/8@0.661;staccato",
+          "kick": "C2/8@1 r/16 C2/8@0.567 r/16 C2/8@0.627 C2/8@0.855 r/8. C2/8@0.538 r/16",
+          "snare": "C2/8@0.61 r/8 C2/8@0.9 r/4. C2/8@0.85 C2/16@0.398 C2/16@0.46",
+          "hat": "r/8 C2/16@0.676 C2/16@0.31 C2/8@0.339 C2/8@0.709 C2/8@0.34 C2/8@0.661 C2/8@0.312 C2/16@0.697 C2/16~@0.3",
+          "bar": "Cmaj7 D/F#@5"
+        },
+        {
+          "lead": "B5/4@1 A5/16@0.766 B5/16@0.793 D6/8@0.891;staccato D#5/8@0.694;staccato r/16 F#5/16@0.606 A5/16@0.692 B5/16@0.729 C#6/16@0.743 D#6/16@0.787",
+          "second": "G5/4@0.814 F#5/16@0.6 G5/16@0.61 B5/8@0.71;staccato B4/8@0.582;staccato r/16 D#5/16@0.507 F#5/16@0.543 F#5/16@0.569 A5/16@0.616 A5/16@0.654",
+          "keys": "B3+D4+G4/8@0.787;staccato r/16 B3+D4+G4/16@0.537;staccato r/8 D4+G4+B4/8@0.671;staccato r/2",
+          "bass": "G2/8.@1 G3/16@0.704 B2/8@0.775 D3/8@0.765;staccato D#2/8.@0.761 B2/16@0.579 F#2/8@0.65 r/8",
+          "kick": "C2/8@1 r/16 C2/8@0.579 r/16 C2/8@0.667 C2/8@0.8 r/16 C2/8@0.514 r/8.",
+          "snare": "C2/8@0.6 r/8 C2/8@0.929 r/4. C2/16@0.545 C2/16@0.47 C2/16@0.556 C2/16@0.655",
+          "hat": "C2/16@0.3 r/16 C2/16@0.726 C2/16@0.306 C2/8@0.374 C2/16@0.737 C2/16@0.327 C2/8@0.333 C2/8@0.633 r/4",
+          "bar": "G B7/D#@5"
+        },
+        {
+          "lead": "E6/4.@1 B5/16@0.766 D6/16@0.828 E6/8@0.979;staccato r/8",
+          "second": "G5/4.@0.852 G5/16@0.595 A5/16@0.643 B5/8@0.797;staccato r/8",
+          "keys": "B3+E4+G4+B4/4~@0.712 B3+E4+G4+B4/16@0.712 r/8. B3+E4+G4+B4/8@0.688;staccato r/8",
+          "bass": "E2/4.@1 r/8 E2/8@1;staccato r/8",
+          "kick": "C2/8@1 r/4. C2/8@0.96 r/8",
+          "snare": "C2/8@0.964 r/4. C2/8@0.887 r/8",
+          "hat": "r/8 C2/8@0.402 r/2",
+          "bar": "timeSig=6/8 Em"
+        }
+      ]
+    }
+  ]
+}

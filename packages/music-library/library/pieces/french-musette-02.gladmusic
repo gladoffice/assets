@@ -1,0 +1,340 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Buttonbox Fox",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 162, "key": "A minor", "timeSig": [4, 4]},
+  "seed": 20222,
+  "form": ["intro", "a", "a2", "b", "a3", "tag"],
+  "tracks": [
+    {"id": "acc", "name": "Main melody: button accordion", "kind": "notes", "instrument": {"preset": "accordion", "params": {"attack": 0.01, "release": 0.09, "detune": 6, "brightness": 0.6, "swell": 0.12}}, "mix": {"gainDb": 3.454, "pan": 0.12, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "gtr", "name": "Nylon guitar, solo", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.5, "release": 0.12}}, "mix": {"gainDb": -1.046, "pan": -0.28, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "xyl", "name": "Xylophone", "kind": "notes", "instrument": {"preset": "xylophone", "params": {}}, "mix": {"gainDb": -0.046, "pan": -0.45, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "pmp", "name": "Rhythm guitar", "kind": "notes", "instrument": {"preset": "steelGuitar", "params": {"brightness": 0.4, "release": 0.06}}, "mix": {"gainDb": -6.046, "pan": 0.4, "reverbSend": 0.12, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.45}}, "mix": {"gainDb": -0.046, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "snr", "name": "Snare drum, soft", "kind": "notes", "instrument": {"preset": "snareDrum", "params": {"brightness": 0.3}}, "mix": {"gainDb": 3.954, "pan": 0.06, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "wbk", "name": "Woodblock", "kind": "notes", "instrument": {"preset": "woodblock", "params": {}}, "mix": {"gainDb": -1.046, "pan": 0.5, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 1.1, "preDelayMs": 12, "damping": 0.55, "wet": 0.16},
+    "driveDb": 1,
+    "gainDb": -0.35,
+    "limiter": true,
+    "compression": 0.35
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: the bass hops on tiptoe",
+      "bars": [
+        {
+          "bass": "A2/4@0.635;staccato;pizz C3/4@0.599;3:2/8 B2/8@0.512 E3/4@0.78 r/4",
+          "wbk": "r/2 r/4 C4/4@0.448",
+          "bar": "Am"
+        },
+        {
+          "pmp": "r/4 G#3+B3+D4/4@0.408;staccato G#3+B3+D4/4@0.346;3:2/8;staccato G#3+B3+D4/8@0.286;staccato G#3+B3+D4/4@0.509;staccato",
+          "bass": "r/2 E2/4@0.518 G#2/4@0.56",
+          "snr": "r/2 D2/8@0.157;3:2/8 D2/8@0.186 D2/8@0.203 D2/4@0.312",
+          "bar": "E7"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: guitar hops, accordion answers",
+      "mix": {"acc": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "gtr": "A3+A4/4@0.576;staccato C4+C5/4@0.587;3:2/8 B3+B4/8@0.501 E4+E5/4@0.85;staccato;accent r/4",
+          "pmp": "r/4 E3+A3+C4/4@0.379;staccato r/4 E3+A3+C4/4@0.412;staccato",
+          "bass": "A2/2@0.59 E2/2@0.517",
+          "bar": "Am"
+        },
+        {
+          "gtr": "r/4 E5/4@0.914;3:2/8 D5/8@0.56 C5/4@0.76;3:2/8 B4/8@0.819 A3+A4/4@0.558;staccato",
+          "pmp": "r/4 F#3+A3+C4/4@0.384;staccato r/4 F#3+A3+C4/4@0.401;staccato",
+          "bass": "A2/2@0.573 C3/2@0.532",
+          "wbk": "C4/4@0.358 r/2.",
+          "bar": "Am6"
+        },
+        {
+          "acc": "B4/4@0.483;staccato D5/4@0.497;3:2/8 C5/8@0.423 F5/2~@0.645;accent",
+          "pmp": "r/4 F3+A3+D4/4@0.393;staccato r/4 F3+A3+D4/4@0.403;staccato",
+          "bass": "B2/2@0.565 F2/2@0.507",
+          "snr": "r/4 D2/4@0.205 r/4 D2/4@0.228",
+          "bar": "Bm7b5"
+        },
+        {
+          "acc": "F5/4@0.619;3:2/8 r/8 F5/4@0.645;3:2/8 E5/8@0.544 D5/4@0.554;3:2/8 C5/8@0.464 B4/4@0.506;staccato",
+          "pmp": "r/4 G#3+B3+D4/4@0.391;staccato r/4 G#3+B3+D4/4@0.44;staccato",
+          "bass": "E2/2@0.564 B2/2@0.528",
+          "snr": "r/4 D2/4@0.193 r/4 D2/4@0.259",
+          "bar": "E7"
+        },
+        {
+          "gtr": "C4+C5/4@0.663;staccato E4+E5/4@0.724;3:2/8 D4+D5/8@0.497 G4+G5/4@0.951;staccato;accent r/4",
+          "pmp": "r/4 E3+G3+C4/4@0.428;staccato r/4 E3+G3+C#4/4@0.464;staccato",
+          "bass": "C3/2@0.598 C#3/2@0.604",
+          "snr": "r/4 D2/4@0.223 r/4 D2/4@0.26",
+          "bar": "C A7/C#@3"
+        },
+        {
+          "acc": "D5/4@0.598;staccato F5/4@0.609;3:2/8 E5/8@0.537 A5/2~@0.72;accent",
+          "pmp": "r/4 F3+A3+D4/4@0.427;staccato r/4 F3+A3+D4/4@0.467;staccato",
+          "bass": "D3/2@0.63 F2/2@0.555",
+          "snr": "r/4 D2/4@0.227 r/4 D2/4@0.264",
+          "bar": "Dm"
+        },
+        {
+          "acc": "A5/4@0.693;3:2/8 G#5/8@0.693 F5/4@0.697;3:2/8 E5/8@0.599 D5/4@0.597;3:2/8 C5/8@0.501 B4/4@0.522;staccato",
+          "pmp": "G#3+B3+D4/4@0.299;staccato G#3+B3+D4/4@0.438;staccato G#3+B3+D4/4@0.288;staccato G#3+B3+D4/4@0.453;staccato",
+          "bass": "E2/2@0.597 G#2/2@0.573",
+          "snr": "r/4 D2/4@0.247 r/4 D2/4@0.276",
+          "bar": "E7b9"
+        },
+        {
+          "acc": "A4/4@0.582;staccato r/2.",
+          "gtr": "r/2 C5/4@0.564;3:2/8 B4/8@0.614 A4/4@0.852;3:2/8 G#4/8@0.378",
+          "pmp": "E3+A3+C4/4@0.42;staccato r/2 G#3+B3+D4/4@0.354;staccato",
+          "bass": "A2/4@0.618 r/4 E2/2@0.528",
+          "snr": "D2/4@0.272 r/2.",
+          "bar": "Am E7@3"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': accordion leads, the third hop lands wrong",
+      "bars": [
+        {
+          "acc": "A4/4@0.622;staccato C5/4@0.586;3:2/8 B4/8@0.556 D#5/16@0.484;acciaccatura E5/2~@0.763;accent",
+          "pmp": "E3+A3+C4/4@0.327;staccato E3+A3+C4/4@0.478;staccato E3+A3+C4/4@0.36;staccato E3+A3+C4/4@0.494;staccato",
+          "bass": "A2/2@0.638 E2/2@0.583",
+          "snr": "D2/4@0.187 D2/4@0.297;3:2/8 D2/8@0.134 D2/4@0.164 D2/4@0.291;3:2/8 D2/8@0.12",
+          "bar": "Am"
+        },
+        {
+          "acc": "E5/4@0.733;3:2/8 r/8 E5/8@0.706;3:2/8 F5/8@0.693 E5/8@0.604 D5/8@0.643;3:2/8 C#5/8@0.599 A#4/8@0.556 A4/4@0.593;staccato",
+          "gtr": "E4+E5/4@0.56;staccato r/2.",
+          "pmp": "E3+G3+C#4/4@0.315;staccato E3+G3+C#4/4@0.44;staccato E3+G3+C#4/4@0.312;3:2/8;staccato E3+G3+C#4/8@0.284;staccato E3+G3+C#4/4@0.516;staccato",
+          "bass": "C#3/2@0.64 A2/2@0.574",
+          "snr": "D2/4@0.168 D2/4@0.297;3:2/8 D2/8@0.132 D2/4@0.174 D2/4@0.3;3:2/8 D2/8@0.129",
+          "wbk": "C4/4@0.346 r/2.",
+          "bar": "A7/C#"
+        },
+        {
+          "gtr": "B3+B4/4@0.685;staccato D4+D5/4@0.579;3:2/8 C4+C5/8@0.626 F4+F5/4@0.988;staccato;accent r/4",
+          "pmp": "F3+B3+D4/4@0.324;staccato F3+B3+D4/4@0.467;staccato F3+B3+D4/4@0.351;staccato F3+B3+D4/4@0.48;staccato",
+          "bass": "D3/2@0.629 B2/2@0.598",
+          "snr": "D2/4@0.174 D2/4@0.295;3:2/8 D2/8@0.133 D2/4@0.168 D2/4@0.307;3:2/8 D2/8@0.136",
+          "bar": "Dm6"
+        },
+        {
+          "acc": "F5/4@0.478;staccato r/2.",
+          "gtr": "r/4 F5/8@0.967;3:2/8 E5/8@0.837 D5/8@0.545 C5/8@0.754;3:2/8 B4/8@0.825 A4/8@1 G#4/4@0.598;staccato",
+          "pmp": "G#3+B3+D4/4@0.321;staccato G#3+B3+D4/4@0.444;staccato G#3+B3+D4/4@0.359;3:2/8;staccato G#3+B3+D4/8@0.287;staccato G#3+B3+D4/4@0.498;staccato",
+          "bass": "E2/2@0.607 G#2/2@0.615",
+          "snr": "D2/4@0.178 D2/4@0.301;3:2/8 D2/8@0.117 D2/4@0.176 D2/4@0.315;3:2/8 D2/8@0.148",
+          "wbk": "C4/4@0.341 r/2.",
+          "bar": "E7"
+        },
+        {
+          "acc": "C5/4@0.681;staccato E5/4@0.723;3:2/8 D5/8@0.667 F#5/16@0.541;acciaccatura G5/4@0.854;staccato;accent r/4",
+          "pmp": "E3+G3+C4/4@0.327;staccato E3+G3+C4/4@0.463;staccato E3+G3+C4/4@0.366;staccato E3+G3+C4/4@0.502;staccato",
+          "bass": "C3/2@0.671 G2/2@0.597",
+          "snr": "D2/4@0.207 D2/4@0.309;3:2/8 D2/8@0.143 D2/4@0.174 D2/4@0.325;3:2/8 D2/8@0.17",
+          "bar": "C"
+        },
+        {
+          "gtr": "D4+D5/4@0.69;staccato F4+F5/4@0.932;3:2/8 E4+E5/8@0.837 G#4+G#5/16@0.571;acciaccatura A4+A5/4@1;staccato;accent r/4",
+          "pmp": "F3+A3+D4/4@0.351;staccato F3+A3+D4/4@0.504;staccato F3+A3+D4/4@0.396;staccato F3+A3+D4/4@0.532;staccato",
+          "bass": "D3/2@0.671 A2/4@0.613 D3/4@0.656",
+          "snr": "D2/4@0.182 D2/4@0.291 D2/8@0.223;3:2/8 D2/8@0.244 D2/8@0.307 D2/4@0.389",
+          "bar": "Dm"
+        },
+        {
+          "acc": "D#5/4@0.901;staccato G5/4@0.819;3:2/8 F5/8@0.804 A5/16@0.603;acciaccatura A#5/2~@0.858;accent",
+          "pmp": "D#3+G3+A#3/4@0.545;staccato r/4 D3+G#3+A#3/4@0.587;staccato r/4",
+          "bass": "D#3/4@0.732;staccato r/4 A#2/4@0.751;staccato r/4",
+          "snr": "D2/4@0.376 r/4 D2/4@0.446 r/4",
+          "bar": "Eb Bb7@3"
+        },
+        {
+          "acc": "A#5/2@0.8 r/2",
+          "gtr": "r/2 C4/8@0.337;3:2/8 E4/8@0.411 G4/8@0.384 A#4/4@0.579",
+          "wbk": "C4/4@0.378 C4/4@0.439 r/2",
+          "bar": "Bb7 C7@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: F major, the accordion sings, the guitar jokes in the gaps",
+      "mix": {"acc": {"gainDb": -1.5}, "gtr": {"gainDb": -1}, "bass": {"gainDb": -1}},
+      "bars": [
+        {
+          "acc": "A4/2@0.405;(1 C5/4@0.453 A#4/4@0.456",
+          "pmp": "F3/4@0.313 A3+C4/4@0.241 A3/4@0.251 C4/4@0.272",
+          "bass": "F2/2.@0.509 C3/4@0.413",
+          "bar": "F"
+        },
+        {
+          "acc": "E5/1@0.46",
+          "gtr": "r/4 F3+F4/4@0.459;staccato A3+A4/4@0.416;3:2/8 G3+G4/8@0.399 C4+C5/4@0.562;staccato",
+          "pmp": "E3/4@0.276 A3+C4/4@0.247 r/2",
+          "bass": "F2/2@0.488 A2/2@0.448",
+          "bar": "Fmaj7"
+        },
+        {
+          "acc": "D5/2@0.515 C5/4@0.461 A#4/4@0.462",
+          "pmp": "F3/4@0.301 A#3+D4/4@0.265 D4/4@0.263 A#3/4@0.222",
+          "bass": "G2/2.@0.522 D3/4@0.454",
+          "bar": "Gm7"
+        },
+        {
+          "acc": "A4/2@0.439 G4/2@0.426;1)",
+          "gtr": "r/4 C4+C5/4@0.503;staccato E4+E5/4@0.585;3:2/8 D4+D5/8@0.376 G4+G5/4@0.751;staccato",
+          "pmp": "E3/4@0.269 A#3+C4/4@0.248 r/2",
+          "bass": "C3/2@0.514 G2/2@0.469",
+          "bar": "C7"
+        },
+        {
+          "acc": "E4+C5/2@0.426;(1 G4+E5/4@0.495 F4+D5/4@0.456",
+          "pmp": "E3/4@0.317 G3/8@0.257;3:2/8 C4/8@0.274 E4/8@0.301 C4/4@0.277 G3/4@0.262",
+          "bass": "A2/2.@0.548 E2/4@0.479",
+          "snr": "r/2 r/4 D2/4@0.129",
+          "bar": "Am7"
+        },
+        {
+          "acc": "C5+G5/2@0.52 C5+F#5/2@0.485",
+          "gtr": "r/4 D4+D5/4@0.486;staccato F#4+F#5/4@0.673;3:2/8 E4+E5/8@0.596 A4+A5/4@0.929;staccato",
+          "pmp": "F#3/4@0.325 C4+D4/4@0.297 r/2",
+          "bass": "D3/2@0.557 A2/4@0.481 F#2/4@0.5",
+          "snr": "r/2 r/4 D2/4@0.138",
+          "bar": "D7"
+        },
+        {
+          "acc": "C5+A5/2@0.627 C5+G5/4@0.582 A4+F5/4@0.523",
+          "pmp": "D#3/4@0.336 A3/8@0.291;3:2/8 C4/8@0.322 D#4/8@0.354 C4/4@0.303 A3/4@0.268",
+          "bass": "F2/2.@0.565 C3/4@0.468",
+          "snr": "r/4 D2/4@0.141 r/4 D2/4@0.157",
+          "bar": "F7"
+        },
+        {
+          "acc": "G#4+E5/2@0.431;1) r/2",
+          "gtr": "r/4 E3+E4/4@0.689;staccato G#3+G#4/4@0.444;3:2/8 F#3+F#4/8@0.56 B3+B4/4@0.689;staccato;accent",
+          "pmp": "r/2 G#3+B3+D4/4@0.377;staccato G#3+B3+D4/4@0.472;staccato",
+          "bass": "E2/2@0.564 F#2/4@0.566 G#2/4@0.617",
+          "snr": "r/2 D2/8@0.191;3:2/8 D2/8@0.225 D2/8@0.26 D2/4@0.391",
+          "bar": "E7"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A'': together, the hop lands right",
+      "bars": [
+        {
+          "acc": "C4+A4/4@0.745;staccato E4+C5/4@0.7;3:2/8 D4+B4/8@0.64 A4+E5/4@0.823;staccato;accent r/4",
+          "gtr": "A3+A4/4@0.657;staccato C4+C5/4@0.679;3:2/8 B3+B4/8@0.59 E4+E5/4@0.942;staccato;accent r/4",
+          "xyl": "A5/4@0.393 C6/4@0.394;3:2/8 B5/8@0.327 E6/4@0.48 r/4",
+          "pmp": "E3+A3+C4/4@0.366;staccato E3+A3+C4/4@0.501;staccato E3+A3+C4/4@0.391;staccato E3+A3+C4/4@0.56;staccato",
+          "bass": "A2/4@0.682 E2/4@0.598 A2/4@0.63 B2/4@0.63",
+          "snr": "D2/4@0.206 D2/4@0.321;3:2/8 D2/8@0.158 D2/4@0.199 D2/4@0.356;3:2/8 D2/8@0.183",
+          "wbk": "C4/4@0.336 r/4 C4/4@0.368;3:2/8 C4/8@0.231 C4/4@0.366",
+          "bar": "Am"
+        },
+        {
+          "acc": "r/4 C5+E5/4@0.753;3:2/8 B4+D5/8@0.675 r/4 C4+A4/4@0.695;staccato",
+          "gtr": "r/2 C4+C5/4@0.741;3:2/8 B3+B4/8@0.66 A3+A4/4@0.637;staccato",
+          "xyl": "E6/4@0.324 r/2.",
+          "pmp": "F#3+A3+C4/4@0.358;staccato F#3+A3+C4/4@0.475;staccato F#3+A3+C4/4@0.349;3:2/8;staccato F#3+A3+C4/8@0.318;staccato F#3+A3+C4/4@0.529;staccato",
+          "bass": "C3/4@0.655 B2/4@0.581 A2/4@0.637 C#3/4@0.637",
+          "snr": "D2/4@0.192 D2/4@0.305;3:2/8 D2/8@0.135 D2/4@0.172 D2/4@0.346;3:2/8 D2/8@0.156",
+          "bar": "Am6"
+        },
+        {
+          "acc": "r/4 F4+D5/4@0.735;3:2/8 E4+C5/8@0.682 A4+F5/4@0.844;staccato;accent r/4",
+          "gtr": "B3+B4/4@0.752;staccato r/4 F4+F5/4@0.984;staccato;accent r/4",
+          "xyl": "r/2 F6/4@0.5 r/4",
+          "pmp": "F3+B3+D4/4@0.365;staccato F3+B3+D4/4@0.519;staccato F3+B3+D4/4@0.368;staccato F3+B3+D4/4@0.555;staccato",
+          "bass": "D3/4@0.66 C3/4@0.595 B2/4@0.632 F2/4@0.589",
+          "snr": "D2/4@0.195 D2/4@0.304;3:2/8 D2/8@0.156 D2/4@0.193 D2/4@0.327;3:2/8 D2/8@0.152",
+          "wbk": "C4/4@0.329 r/4 C4/4@0.391;3:2/8 C4/8@0.254 C4/4@0.351",
+          "bar": "Dm6"
+        },
+        {
+          "acc": "r/2 F4+D5/4@0.754;3:2/8 E4+C5/8@0.701 G#4+B4/4@0.739;staccato",
+          "gtr": "r/4 F4+F5/4@0.942;3:2/8 E4+E5/8@0.843 r/4 B3+B4/4@0.707;staccato",
+          "xyl": "F6/4@0.329 r/2.",
+          "pmp": "G#3+B3+D4/4@0.338;staccato G#3+B3+D4/4@0.474;staccato G#3+B3+D4/4@0.364;3:2/8;staccato G#3+B3+D4/8@0.33;staccato G#3+B3+D4/4@0.549;staccato",
+          "bass": "E2/4@0.664 F#2/4@0.597 G#2/4@0.626 B2/4@0.601",
+          "snr": "D2/4@0.218 D2/4@0.329;3:2/8 D2/8@0.166 D2/4@0.194 D2/4@0.356;3:2/8 D2/8@0.151",
+          "bar": "E7"
+        },
+        {
+          "gtr": "C4+C5/4@0.817;staccato E4+E5/4@0.946;3:2/8 D4+D5/8@0.627 G4+G5/4@1;staccato;accent r/4",
+          "xyl": "C6/4@0.465 E6/4@0.464;3:2/8 D6/8@0.433 G6/4@0.553 r/4",
+          "pmp": "E3+G3+C4/4@0.372;staccato E3+G3+C4/4@0.499;staccato E3+G3+C#4/4@0.395;staccato E3+G3+C#4/4@0.539;staccato",
+          "bass": "C3/4@0.697 G2/4@0.585 C#3/4@0.67 A2/4@0.619",
+          "snr": "D2/4@0.218 D2/4@0.346;3:2/8 D2/8@0.174 D2/4@0.194 D2/4@0.339;3:2/8 D2/8@0.162",
+          "wbk": "C4/4@0.342 r/4 C4/4@0.415;3:2/8 C4/8@0.28 C4/4@0.393",
+          "bar": "C A7/C#@3"
+        },
+        {
+          "acc": "F4+D5/4@0.818;staccato A4+F5/4@0.802;3:2/8 G4+E5/8@0.737 C5+A5/4@0.924;staccato;accent r/4",
+          "pmp": "F3+A3+D4/4@0.397;staccato F3+A3+D4/4@0.512;staccato F3+A3+C4/4@0.417;staccato F3+A3+C4/4@0.582;staccato",
+          "bass": "D3/4@0.68 A2/4@0.628 F2/4@0.669 G2/4@0.617",
+          "snr": "D2/4@0.218 D2/4@0.311 D2/8@0.243;3:2/8 D2/8@0.282 D2/8@0.309 D2/4@0.375",
+          "bar": "Dm F@3"
+        },
+        {
+          "acc": "G#4+E5/4@0.873;staccato B4+G#5/4@0.858;3:2/8 A4+F#5/8@0.8 D5+B5/2~@0.728;accent",
+          "gtr": "E4+E5/4@0.945;staccato G#4+G#5/4@0.862;3:2/8 F#4+F#5/8@0.871 B4+B5/4@1;staccato;accent r/4",
+          "xyl": "E6/4@0.518 G#6/4@0.465;3:2/8 F#6/8@0.42 B6/4@0.565 r/4",
+          "pmp": "G#3+B3+D4/4@0.57;staccato r/4 G#3+B3+D4/4@0.622;staccato r/4",
+          "bass": "E2/4@0.741;staccato r/4 E2/4@0.78;staccato r/4",
+          "snr": "D2/4@0.383 r/4 D2/4@0.495 r/4",
+          "bar": "E7"
+        },
+        {
+          "acc": "D5+B5/4@0.794;3:2/8 r/8 C6/8@0.864;3:2/8 B5/8@0.803 A5/8@0.779 G#5/8@0.802;3:2/8 F5/8@0.784 E5/8@0.721 D5/8@0.753;3:2/8 C5/8@0.666 B4/8@0.702",
+          "gtr": "r/4 C5/8@0.945;3:2/8 B4/8@1 A4/8@1 G#4/8@0.667;3:2/8 F4/8@0.876 E4/8@0.808 D4/8@0.812;3:2/8 C4/8@0.749 B3/8@0.656",
+          "xyl": "r/4 C6/8@0.519;3:2/8 B5/8@0.47 A5/8@0.461 G#5/8@0.481;3:2/8 F5/8@0.442 E5/8@0.411 D5/8@0.474;3:2/8 C5/8@0.426 B4/8@0.438",
+          "bass": "r/4 E2/4@0.67 G#2/4@0.697 B2/4@0.728",
+          "snr": "r/4 D2/4@0.238 D2/4@0.295 D2/4@0.341",
+          "bar": "E7b9"
+        }
+      ]
+    },
+    {
+      "id": "tag",
+      "name": "Tag: one more hop, one more wrong note",
+      "bars": [
+        {
+          "acc": "C4+E4+A4/4@0.743;staccato;accent r/2.",
+          "gtr": "A3+A4/4@0.642;staccato;accent C4/4@0.349;3:2/8 B3/8@0.285 E4/4@0.455;staccato r/4",
+          "xyl": "A5/4@0.511 r/2.",
+          "pmp": "E3+A3+C4/4@0.65;staccato r/2.",
+          "bass": "A2/4@0.789;staccato r/2.",
+          "snr": "D2/4@0.461 r/2.",
+          "bar": "Am"
+        },
+        {
+          "acc": "A5/16@0.254;acciaccatura A#5/4@0.418 r/4 C5+E5+A5/4@0.777;staccato;accent r/4",
+          "gtr": "r/2 A3+E4+A4/4@0.661;staccato;accent r/4",
+          "xyl": "r/2 A5/4@0.568 r/4",
+          "pmp": "r/2 F#3+A3+C4/4@0.65;staccato r/4",
+          "bass": "r/2 A2/4@0.822;staccato r/4",
+          "snr": "r/2 D2/4@0.518 r/4",
+          "wbk": "r/4 C4/4@0.402 r/2",
+          "bar": "Bb7 Am6@3"
+        }
+      ]
+    }
+  ]
+}

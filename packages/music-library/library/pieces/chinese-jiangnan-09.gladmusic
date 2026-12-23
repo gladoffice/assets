@@ -1,0 +1,276 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "A Bridge Holds Evening",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 84, "key": "E major", "timeSig": [4, 4]},
+  "seed": 91084,
+  "form": ["intro", "a", "b", "a2", "coda"],
+  "tracks": [
+    {"id": "reed", "name": "Main melody (Clarinet, as a bawu)", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.38, "release": 0.22, "vibrato": 0.35}}, "mix": {"gainDb": 3.669, "pan": -0.05, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "dizi", "name": "Dizi", "kind": "notes", "instrument": {"preset": "dizi", "params": {"attack": 0.05, "release": 0.2, "brightness": 0.42, "buzz": 0.35, "vibratoDepth": 12}}, "mix": {"gainDb": 0.169, "pan": 0.34, "reverbSend": 0.45, "mute": false, "solo": false}},
+    {"id": "erhu", "name": "Erhu", "kind": "notes", "instrument": {"preset": "erhu", "params": {"attack": 0.07, "release": 0.24, "brightness": 0.48, "glide": 0.08, "noise": 0.05}}, "mix": {"gainDb": 2.169, "pan": -0.32, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "zheng", "name": "Guzheng", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.62, "decay": 7, "release": 0.8}}, "mix": {"gainDb": -1.331, "pan": 0.18, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "ruan", "name": "Zhongruan (nylon guitar)", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {}}, "mix": {"gainDb": -1.331, "pan": -0.26, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {}}, "mix": {"gainDb": -0.331, "pan": 0.06, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.3, "preDelayMs": 24, "damping": 0.55, "wet": 0.22},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: zither, the flute calls from far off",
+      "bars": [
+        {
+          "zheng": "E2+B2+E3/2@0.57;pedal=down;arp=up B3/8@0.42 E4/8@0.46 F#4/8@0.47 B4/8@0.54",
+          "bar": "E"
+        },
+        {
+          "dizi": "r/2 B5/4.@0.5;(1 C#6/8@0.43",
+          "zheng": "C#3+G#3/4@0.52;pedal=change;arp=up E4/8@0.43 G#4/8@0.47 B4/2@0.51",
+          "bar": "C#m7"
+        },
+        {
+          "dizi": "B5/16@0.36;acciaccatura G#5/2.@0.48;1) r/4",
+          "zheng": "A2+E3/4@0.54;pedal=change;arp=up r/8 C#4/8@0.43 E4/8@0.45 G#4/4.@0.48",
+          "bar": "Amaj7"
+        },
+        {
+          "reed": "r/2. E4/8@0.43;(1 F#4/8@0.48",
+          "zheng": "B2+F#3+A3+E4/2@0.52;pedal=change;arp=up r/2",
+          "bar": "B7sus4"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the reed tune, the held leap",
+      "bars": [
+        {
+          "reed": "G#4/4.@0.6 F#4/8@0.5 E4/8@0.48 B4/4.~@0.67",
+          "zheng": "E2+B2/2@0.55;pedal=change;arp=up r/8 G#3/8@0.41 B3/8@0.45 E4/8@0.48",
+          "bar": "E"
+        },
+        {
+          "reed": "B4/2~@0.67 B4/8@0.67;1) r/8 G#4/8@0.5;(1 B4/8@0.55",
+          "zheng": "A2/8@0.51;pedal=change E3/8@0.42 A3/8@0.44 C#4/8@0.48 G#4/4@0.5 r/4",
+          "bar": "Amaj9"
+        },
+        {
+          "reed": "C#5/4.@0.65 B4/8@0.56 G#4/8@0.52 F#4/4.~@0.54",
+          "zheng": "F#2+C#3/2@0.53;pedal=change;arp=up r/8 A3/8@0.41 E4/8@0.44 A4/8@0.48",
+          "bar": "F#m7"
+        },
+        {
+          "reed": "F#4/4~@0.54 F#4/8@0.54;1) r/8 r/4 E4/8@0.45;(1 F#4/8@0.5",
+          "dizi": "r/4 r/8 B5/8@0.46;(1 C#6/8@0.5 B5/8@0.45 F#5/4@0.44;1)",
+          "zheng": "B2+F#3/4@0.51;pedal=change;arp=up A3/4@0.41 E4/4@0.46 r/4",
+          "bar": "B7sus4"
+        },
+        {
+          "reed": "G#4/4.@0.69 F#4/8@0.57 E4/8@0.55 C#5/4.~@0.78",
+          "zheng": "C#3+G#3+E4/1@0.51;pedal=change;arp=up",
+          "ruan": "C#3/4.@0.59 G#3/8@0.36 B3/4@0.45 E4/8@0.58 B3/8@0.4",
+          "cello": "C#3/2.@0.62;pizz G#2/4@0.5",
+          "bar": "C#m7"
+        },
+        {
+          "reed": "C#5/4@0.78;1) B4/8@0.64;(1 C#5/8@0.7 E5/4.@0.83 C#5/8@0.69",
+          "zheng": "A2+E3+C#4/2@0.55;pedal=change;arp=up r/8 G#4/8@0.48 E4/8@0.44 C#4/8@0.41",
+          "ruan": "A2/4.@0.42 E3/8@0.52 G#3/4@0.39 C#4/8@0.56 G#3/8@0.35",
+          "cello": "A2/2@0.64 E3/4@0.54 B2/4@0.5",
+          "bar": "Amaj7"
+        },
+        {
+          "reed": "B4/4.@0.71 G#4/8@0.6 F#4/4.@0.62 G#4/8@0.55",
+          "zheng": "r/2;pedal=change B2+F#3+A3+E4/2@0.51;arp=up",
+          "ruan": "G#2/4.@0.46 E3/8@0.52 B2/4.@0.56 F#3/8@0.42",
+          "cello": "G#2/2@0.64 B2/2@0.6",
+          "bar": "E/G# B7sus4@3"
+        },
+        {
+          "reed": "F#4/16@0.42;acciaccatura E4/2.@0.56;1) r/4",
+          "zheng": "E3/8@0.44;pedal=change G#3/8@0.43 B3/8@0.46 E4/8@0.48 F#4/8@0.48 G#4/8@0.51 B4/4@0.55",
+          "ruan": "E3/2@0.58 r/2",
+          "cello": "E2/2@0.62 B2/4@0.48 r/4",
+          "bar": "E"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the lamps, D# where E was",
+      "bars": [
+        {
+          "reed": "r/8 D#4/8@0.54;(1 F#4/8@0.6 G#4/8@0.65 B4/4.@0.75 C#5/8@0.7",
+          "zheng": "r/4;pedal=change D#5/8@0.52 F#5/8@0.48 r/4 B5/4@0.55",
+          "cello": "G#2/2.@0.67;(1;arco D#3/4@0.64",
+          "bar": "G#m7"
+        },
+        {
+          "reed": "D#5/2~@0.82 D#5/8@0.82;1) r/8 D#5/8@0.68;(1 B4/8@0.62",
+          "zheng": "r/4;pedal=change G#5/8@0.54 D#5/8@0.49 r/8 B4/8@0.48 G#4/8@0.46 r/8",
+          "cello": "E3/2.@0.74 G#3/4@0.69;1)",
+          "bar": "Emaj7"
+        },
+        {
+          "reed": "C#5/4.@0.74 B4/8@0.64 G#4/8@0.59 F#4/4.~@0.6",
+          "zheng": "r/4;pedal=change F#5/8@0.52 C#5/8@0.48 r/8 A#4/8@0.5 C#5/8@0.52 F#5/8@0.55",
+          "cello": "F#3/2@0.74;(1 E3/2@0.71",
+          "bar": "F#7sus4 F#7/E@3"
+        },
+        {
+          "reed": "F#4/4.@0.6;1) r/8 r/2",
+          "dizi": "r/2 F#5/4.@0.5;(1 G#5/8@0.44",
+          "zheng": "B2/8@0.56;pedal=change F#3/8@0.48 B3/8@0.5 C#4/8@0.52 D#4/8@0.55 F#4/8@0.57 B4/4@0.6",
+          "cello": "D#3/2.@0.69 B2/4@0.62;1)",
+          "bar": "B/D#"
+        },
+        {
+          "dizi": "F#5/16@0.36;acciaccatura D#5/4.@0.46;1) r/8 r/2",
+          "erhu": "r/8 G#4/8@0.65;(1 B4/8@0.6 C#5/8@1 D#5/4.@1 B4/8@0.61",
+          "zheng": "C#3+G#3/2@0.56;pedal=change;arp=up r/8 E4/8@0.46 G#4/4@0.5",
+          "ruan": "C#3/4@0.55 G#3/8@0.34 D#4/8@0.52 r/8 G#3/8@0.34 E4/4@0.56",
+          "cello": "C#3/1@0.64;(1",
+          "bar": "C#m9"
+        },
+        {
+          "reed": "r/2. G#4/8@0.58;(1 B4/8@0.65",
+          "erhu": "C#5/4.@1 B4/8@0.59 G#4/2@0.67;1)",
+          "zheng": "B2+F#3/2@0.55;pedal=change;arp=up r/8 D#4/8@0.46 F#4/4@0.5",
+          "ruan": "B2/4@0.54 D#3/8@0.46 B3/8@0.42 r/8 F#3/8@0.4 D#4/4@0.52",
+          "cello": "B2/1@0.64",
+          "bar": "G#m7/B"
+        },
+        {
+          "reed": "C#5/4.@0.77 B4/8@0.68 C#5/8@0.75 E5/4.~@0.89",
+          "erhu": "r/4 A4/4@0.36;(1 A4/4@0.39 C#5/4@0.66",
+          "zheng": "A2+F#3+C#4/2@0.63;pedal=change;arp=up r/8 E4/8@0.53 A4/8@0.57 C#5/8@0.61",
+          "ruan": "A2/4@0.43 F#3/8@0.43 C#4/8@0.58 r/8 F#3/8@0.44 A3/4@0.38",
+          "cello": "A2/1@0.74",
+          "bar": "F#m7/A"
+        },
+        {
+          "reed": "E5/4@0.89 C#5/8@0.73 B4/8@0.67 F#4/4@0.6;1) E4/8@0.52;(1 F#4/8@0.58",
+          "erhu": "B4/2@0.38 A4/2@0.36;1)",
+          "zheng": "B2+F#3+A3+E4/2@0.64;pedal=change;arp=up A4/16@0.55 F#4/16@0.51 E4/16@0.49 C#4/16@0.47 B3/4@0.49",
+          "ruan": "B2/2@0.58 r/2",
+          "cello": "B2/2.@0.76;1) r/4",
+          "bar": "tempoAt=96:80,144:75 B7sus4"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A: the tune comes home, erhu beside it",
+      "bars": [
+        {
+          "reed": "G#4/4@0.77 B4/16@0.6 G#4/16@0.62 F#4/8@0.64 E4/8@0.62 B4/4.~@0.85",
+          "erhu": "r/2 E4/2@0.41;(1",
+          "zheng": "E2+B2+G#3/2@0.64;pedal=change;arp=up r/8 B4+B5/4.@0.62;chordVel=0.43",
+          "ruan": "E3/8@0.63 B3/8@0.42 E4/8@0.6 G#3/8@0.41 B3/8@0.42 E4/8@0.6 B3/8@0.45 G#3/8@0.35",
+          "cello": "E2/2.@0.7;pizz B2/4@0.54",
+          "bar": "tempo=84 E"
+        },
+        {
+          "reed": "B4/2~@0.85 B4/8@0.85;1) r/8 G#4/8@0.63;(1 B4/8@0.69",
+          "erhu": "C#4/4@0.37 E4/4@0.45 G#4/2@0.47;1)",
+          "zheng": "C#3/8@0.58;pedal=change A3/8@0.49 E4/8@0.52 G#4/8@0.56 r/2",
+          "ruan": "C#3/8@0.62 A3/8@0.35 E4/8@0.6 A3/8@0.37 E3/8@0.5 C#4/8@0.57 r/4",
+          "cello": "C#3/4.@0.66 E3/8@0.5 A2/2@0.58",
+          "bar": "A/C#"
+        },
+        {
+          "reed": "C#5/4@0.82 E5/16@0.66 C#5/16@0.65 B4/8@0.68 G#4/8@0.63 F#4/4.~@0.67",
+          "erhu": "E4/2@0.45;(1 C#4/2@0.39",
+          "zheng": "F#2+C#3+A3/2@0.64;pedal=change;arp=up r/8 F#4+F#5/4.@0.57;chordVel=0.4",
+          "ruan": "F#2/8@0.52 C#3/8@0.52 A3/8@0.37 E3/8@0.58 A3/8@0.35 C#4/8@0.58 A3/8@0.35 E3/8@0.5",
+          "cello": "F#2/4@0.68 r/8 C#3/8@0.52 F#3/4@0.58 E3/4@0.54",
+          "bar": "F#m7"
+        },
+        {
+          "reed": "F#4/4~@0.67 F#4/8@0.67;1) r/8 r/4 E4/8@0.56;(1 F#4/8@0.63",
+          "erhu": "B3/8@0.37 E4/8@0.41 F#4/8@0.49 A4/8@0.43 B4/4@0.41 A4/8@0.39 F#4/8@0.44",
+          "zheng": "B2+F#3+A3/2@0.58;pedal=change;arp=up r/2",
+          "ruan": "B2/4.@0.59 A3/8@0.36 E4/4@0.61 r/4",
+          "cello": "B2/2@0.66 F#2/4@0.54 B2/4@0.58",
+          "bar": "B7sus4"
+        },
+        {
+          "reed": "G#4/4.@0.8 F#4/8@0.67 E4/8@0.66 E5/4.~@0.93",
+          "erhu": "E4/2@0.42 G#4/2@0.46",
+          "zheng": "C#3+G#3+E4/2@0.66;pedal=change;arp=up r/8 E5+E6/4.@0.66;chordVel=0.46",
+          "ruan": "C#3/8@0.66 G#3/8@0.39 B3/8@0.48 E3/8@0.6 B3/8@0.45 E4/8@0.66 B3/8@0.46 G#3/8@0.38",
+          "cello": "C#3/1@0.76;(1;arco",
+          "bar": "C#m7"
+        },
+        {
+          "reed": "E5/4@0.93;1) C#5/8@0.77;(1 E5/8@0.84 F#5/4.@0.96 E5/8@0.82",
+          "dizi": "r/2 C#6/4@0.5;(1 B5/4@0.48",
+          "erhu": "A4/2@0.45 C#5/2@0.76",
+          "zheng": "A2/8@0.63;pedal=change E3/8@0.53 A3/8@0.55 C#4/8@0.59 E4/8@0.6 G#4/8@0.6 C#5/4@0.64",
+          "ruan": "A2/8@0.48 E3/8@0.58 C#4/8@0.64 E3/8@0.63 G#3/8@0.41 C#4/8@0.65 E4/8@0.7 C#4/8@0.59",
+          "cello": "A2/1@0.83",
+          "bar": "Amaj7"
+        },
+        {
+          "reed": "C#5/8@0.81 B4/4@0.79 G#4/8@0.69 F#4/4.@0.69 G#4/8@0.61",
+          "dizi": "G#5/4.@0.5;orn=mordent,lower=F#5 E5/8@0.42 F#5/2@0.44;1)",
+          "erhu": "B4/2@0.41 A4/4.@0.39 G#4/8@0.38",
+          "zheng": "G#2+E3+B3/2@0.64;pedal=change;arp=up B2+F#3+A3+E4/2@0.59;arp=up",
+          "ruan": "G#2/8@0.5 E3/8@0.55 B3/8@0.48 E3/8@0.53 B2/8@0.59 F#3/8@0.45 A3/4@0.37",
+          "cello": "G#2/2@0.76 B2/2@0.72",
+          "bar": "E/G# B7sus4@3"
+        },
+        {
+          "reed": "F#4/16@0.45;acciaccatura E4/2.@0.61;1) r/4",
+          "erhu": "G#4/2@0.36;1) r/2",
+          "zheng": "C#3/8@0.48;pedal=change G#3/8@0.41 B3/8@0.42 E4/8@0.45 G#4/8@0.44 B4/4.@0.48",
+          "ruan": "C#3/2@0.55 r/2",
+          "cello": "C#3/1@0.63;1)",
+          "bar": "tempoAt=96:80 C#m7"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: the line stays home",
+      "bars": [
+        {
+          "reed": "G#4/4.@0.53;(1 F#4/8@0.45 E4/8@0.43 B4/4.~@0.55",
+          "zheng": "A2+E3+C#4/1@0.45;pedal=change;arp=up",
+          "cello": "A2/1@0.54;(1",
+          "bar": "tempo=80 Amaj9"
+        },
+        {
+          "reed": "B4/2~@0.55 B4/8@0.55;1) r/8 G#4/8@0.44;(1 F#4/8@0.41",
+          "zheng": "B2+F#3+A3+E4/1@0.42;pedal=change;arp=up",
+          "cello": "B2/1@0.52",
+          "bar": "tempoAt=96:77,144:73 B7sus4"
+        },
+        {
+          "reed": "E4/1~@0.46",
+          "dizi": "r/2 B5/4.@0.42;(1 C#6/8@0.37",
+          "zheng": "E2/4@0.44;pedal=change B2/4@0.37 E3/4@0.38 G#3/4@0.4",
+          "cello": "E2/1~@0.54",
+          "bar": "tempo=78 E"
+        },
+        {
+          "reed": "E4/2@0.46;1) r/2",
+          "dizi": "B5/16@0.32;acciaccatura G#5/2.@0.4;1) r/4",
+          "zheng": "E3+B3+E4+B4/1@0.41;pedal=change;arp=up",
+          "cello": "E2/1@0.54;1)",
+          "bar": "E"
+        }
+      ]
+    }
+  ]
+}

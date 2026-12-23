@@ -1,0 +1,284 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Sailboats in Glass",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 90, "key": "Bb major", "timeSig": [6, 8]},
+  "seed": 80808,
+  "form": ["a", "a2", "b", "a3"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody, music-box tines", "kind": "notes", "instrument": {"preset": "musicBox", "params": {"brightness": 0.68, "decay": 2, "release": 1, "noise": 0.03}}, "mix": {"gainDb": 2.092, "pan": -0.06, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "wood", "name": "Wooden bars (marimba)", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.45, "decay": 1.8, "release": 0.6, "noise": 0.03}}, "mix": {"gainDb": 1.092, "pan": -0.24, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "glass", "name": "Crystal replies (glockenspiel)", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.6, "decay": 0.8, "release": 0.9, "noise": 0.02}}, "mix": {"gainDb": 1.092, "pan": 0.36, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.42, "decay": 1.3, "release": 0.8}}, "mix": {"gainDb": -4.908, "pan": 0.18, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.45, "release": 0.5, "vibrato": 14}}, "mix": {"gainDb": 0.092, "pan": -0.14, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4}}, "mix": {"gainDb": -4.908, "pan": 0.02, "reverbSend": 0.08, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 1.7, "preDelayMs": 18, "damping": 0.5, "wet": 0.2},
+    "driveDb": 2,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.6
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: sails up, tines and harp",
+      "bars": [
+        {
+          "mel": "Bb4/8@0.46 D5/8@0.53 F5/8@0.62 A5/4.@0.78",
+          "wood": "Bb3/8@0.36 D4/8@0.42 F4/8@0.5 A4/4.@0.58",
+          "harp": "Bb2+F3/4.@0.44 D4/8@0.28 F4/8@0.32 D4/8@0.26",
+          "bar": "Bbmaj7"
+        },
+        {
+          "mel": "G5/4@0.66 F5/8@0.52 D5/4.@0.48",
+          "harp": "Eb2+Bb2/4.@0.42 D4/8@0.32 Bb3/8@0.28 G3/8@0.26",
+          "bar": "Ebmaj7"
+        },
+        {
+          "mel": "C5/8@0.5 Eb5/8@0.58 G5/8@0.66 Bb5/4.@0.82",
+          "wood": "C4/8@0.38 Eb4/8@0.45 G4/8@0.52 Bb4/4.@0.6",
+          "harp": "C3+G3/4.@0.44 Eb4/8@0.3 G4/8@0.33 Eb4/8@0.28",
+          "bar": "Cm7"
+        },
+        {
+          "mel": "A5/4@0.7 G5/8@0.56 F5/4.@0.5",
+          "glass": "r/4. r/8 C6/8@0.36 D6/8@0.42",
+          "harp": "F2+C3/4.@0.42 A3/8@0.3 C4/8@0.34 Eb4/8@0.38",
+          "bar": "F7"
+        },
+        {
+          "mel": "Bb4/8@0.5 D5/8@0.58 F5/8@0.66 A5/4.@0.82",
+          "wood": "Bb3/8@0.4 D4/8@0.46 F4/8@0.53 A4/4.@0.6",
+          "glass": "F6/4.@0.46 r/4.",
+          "harp": "G2+D3/4.@0.46 Bb3/8@0.3 D4/8@0.34 F4/8@0.36",
+          "bar": "Gm9"
+        },
+        {
+          "mel": "Bb5/4@0.74 C6/8@0.8 D6/4.@0.92",
+          "wood": "Bb4/4@0.46 C5/8@0.5 D5/4.@0.58",
+          "harp": "Eb2+Bb2/4.@0.46 G3/8@0.32 Bb3/8@0.36 D4/8@0.4",
+          "bar": "Ebmaj7"
+        },
+        {
+          "mel": "C6/8@0.82 Bb5/8@0.72 A5/8@0.66 G5/8@0.62 F5/8@0.55 Eb5/8@0.5",
+          "harp": "C3+G3+Eb4/4.@0.42;arp=up F2+Eb3+A3/4.@0.38;arp=up",
+          "bar": "Cm7 F7@4"
+        },
+        {
+          "mel": "D5/2.@0.54",
+          "glass": "r/8 Bb5/8@0.34 D6/8@0.38 F6/8@0.43 A6/4@0.52",
+          "harp": "Bb2/8@0.42 F3/8@0.32 Bb3/8@0.32 D4/4.@0.34",
+          "bar": "Bb"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': open water, the wood rocks",
+      "bars": [
+        {
+          "mel": "Bb4/8@0.52 D5/8@0.6 F5/8@0.68 A5/4.@0.84",
+          "wood": "F3/8@0.44 Bb3/8@0.32 D4/8@0.36 F4/8@0.42 D4/8@0.32 Bb3/8@0.3",
+          "harp": "F3+A3+D4/2.@0.36;arp=up",
+          "bass": "Bb1/4.@0.62;pizz F2/4.@0.42",
+          "bar": "Bbmaj7"
+        },
+        {
+          "mel": "G5/4@0.7 F5/8@0.58 D5/4@0.54 F5/8@0.52",
+          "wood": "F3/8@0.42 A3/8@0.32 C4/8@0.36 D4/4.@0.4",
+          "glass": "r/4. r/8 A6/8@0.44 F6/8@0.36",
+          "bass": "D2/4.@0.58 r/4 D2/8@0.4",
+          "bar": "Dm7"
+        },
+        {
+          "mel": "Eb5/8@0.58 G5/8@0.66 Bb5/8@0.75 D6/4.@0.92",
+          "wood": "G3/8@0.46 Bb3/8@0.34 D4/8@0.38 G4/8@0.46 D4/8@0.34 Bb3/8@0.32",
+          "harp": "G3+Bb3+D4/2.@0.38;arp=up",
+          "bass": "Eb2/4.@0.62 Bb2/4.@0.44",
+          "bar": "Ebmaj7"
+        },
+        {
+          "mel": "C6/4@0.76 Bb5/8@0.64 F5/4.@0.56",
+          "wood": "F3/8@0.42 Bb3/8@0.32 D4/8@0.36 Bb3/4.@0.36",
+          "harp": "r/4. Bb3/16@0.24 D4/16@0.27 F4/16@0.3 Bb4/16@0.34 D5/16@0.38 F5/16@0.42",
+          "bass": "D2/4.@0.58 r/4 D2/8@0.38",
+          "bar": "Bb/D"
+        },
+        {
+          "mel": "C5/8@0.55 Eb5/8@0.62 G5/8@0.7 Bb5/4@0.82 C6/8@0.76",
+          "wood": "G3/8@0.46 Bb3/8@0.34 Eb4/8@0.4 G4/8@0.46 Eb4/8@0.36 Bb3/8@0.32",
+          "glass": "Eb6/4.@0.4 r/4.",
+          "harp": "G3+Bb3+Eb4/4.@0.38;arp=up r/4.",
+          "bass": "C2/4.@0.62 G2/4.@0.44",
+          "bar": "Cm7"
+        },
+        {
+          "mel": "A5/4.@0.78 C6/4@0.85 Eb6/8@0.92",
+          "wood": "A3+Eb4/4.@0.44 C4+Eb4/4.@0.48",
+          "harp": "A3/8@0.32 C4/8@0.35 Eb4/8@0.38 F4/8@0.42 A4/8@0.46 C5/8@0.5",
+          "bass": "F2/4.@0.62 F2/8@0.42 G2/8@0.46 A2/8@0.52",
+          "bar": "F7"
+        },
+        {
+          "mel": "D6/4.@0.9 Bb5/4.@0.68",
+          "wood": "D5/4.@0.6 Bb4/4.@0.46",
+          "glass": "r/4. r/8 F6/8@0.42 D6/8@0.34",
+          "harp": "Bb3+D4+F4/4.@0.46;arp=up F4/8@0.34 D4/8@0.3 Bb3/8@0.26",
+          "bass": "Bb2/4.@0.62 r/4.",
+          "bar": "Bb"
+        },
+        {
+          "mel": "A5/4.@0.56 r/4.",
+          "wood": "A4/4.@0.36 r/4.",
+          "glass": "r/8 D6/8@0.32 Gb6/8@0.36 A6/4.@0.44",
+          "harp": "A3+C4+Gb4/2.@0.34;arp=up",
+          "bass": "Gb2/2.@0.52",
+          "bar": "tempoAt=72:85 D7/F#"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: a cloud, the cello sings",
+      "bars": [
+        {
+          "harp": "G2+D3/4.@0.4 Bb4/8@0.24 D5/8@0.28 G5/8@0.32",
+          "cello": "D4/4.@0.76 C4/8@0.68 Bb3/8@0.64 G3/8@0.6",
+          "bass": "G2/4.@0.5 r/4.",
+          "bar": "tempo=90 Gm"
+        },
+        {
+          "mel": "D5/8@0.42 F5/8@0.48 A5/8@0.56 C6/4.@0.68",
+          "harp": "F2+D3+A3/2.@0.34;arp=up",
+          "cello": "A3/2.@0.56",
+          "bass": "F2/4.@0.46 r/4.",
+          "bar": "Dm/F"
+        },
+        {
+          "harp": "Eb2+Bb2/4.@0.42 Bb4/8@0.26 D5/8@0.3 Bb4/8@0.24",
+          "cello": "G3/8@0.64 Bb3/8@0.7 Eb4/8@0.76 G4/4.@0.86",
+          "bass": "Eb2/4.@0.5 r/4.",
+          "bar": "Ebmaj7"
+        },
+        {
+          "mel": "r/4. F5/8@0.52 Eb5/8@0.47 D5/8@0.44",
+          "harp": "D3+Bb3/2.@0.34;arp=up",
+          "cello": "F4/4@0.76 Eb4/8@0.66 D4/4.@0.56",
+          "bass": "D2/4.@0.5 r/4 D2/8@0.4",
+          "bar": "Bb/D"
+        },
+        {
+          "mel": "Eb5/4.@0.6 G5/4@0.68 Bb5/8@0.74",
+          "harp": "C3/8@0.42 G3/8@0.32 Eb4/8@0.36 G4/8@0.42 Eb4/8@0.34 Bb3/8@0.3",
+          "cello": "G3/4.@0.48 Bb3/4.@0.52",
+          "bass": "C2/4.@0.58 G2/4.@0.44",
+          "bar": "Cm9"
+        },
+        {
+          "mel": "C6/4.@0.8 Bb5/4@0.7 Gb5/8@0.6",
+          "glass": "r/4. r/8 Bb6/8@0.38 Gb6/8@0.32",
+          "harp": "Eb3/8@0.42 Gb3/8@0.32 C4/8@0.35 Eb4/8@0.38 C4/8@0.32 Gb3/8@0.28",
+          "cello": "Bb3/4.@0.52 C4/4.@0.56",
+          "bass": "Eb2/4.@0.58 Gb2/4.@0.46",
+          "bar": "Ebm6"
+        },
+        {
+          "mel": "F5/8@0.68 Bb5/8@0.78 D6/8@0.87 F6/4.@0.98",
+          "wood": "F4/8@0.5 Bb4/8@0.56 D5/8@0.62 F5/4.@0.7",
+          "harp": "F3/16@0.36 Bb3/16@0.39 D4/16@0.42 F4/16@0.46 Bb4/16@0.5 D5/16@0.54 F5/4.@0.58",
+          "cello": "D4/2.@0.7",
+          "bass": "F2/4.@0.68 F2/4.@0.54",
+          "bar": "Bb/F"
+        },
+        {
+          "mel": "Eb6/4@0.86 D6/8@0.72 C6/4.@0.62",
+          "wood": "Eb5/4@0.52 D5/8@0.44 C5/4.@0.4",
+          "glass": "r/4. r/8 F6/8@0.36 A6/8@0.4",
+          "harp": "F3+C4+Eb4/4.@0.42;arp=up F3+A3+Eb4/4.@0.36;arp=up",
+          "cello": "Bb3/4.@0.62 A3/4.@0.52",
+          "bass": "F2/4.@0.58 F1/4.@0.52",
+          "bar": "tempoAt=72:80 F7sus4 F7@4"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A'': home, both together",
+      "bars": [
+        {
+          "mel": "Bb4/8@0.54 D5/8@0.62 F5/8@0.7 A5/4.@0.88",
+          "wood": "Bb3/8@0.46 D4/8@0.52 F4/8@0.58 A4/4.@0.66",
+          "glass": "Bb6/4.@0.46 r/4.",
+          "harp": "Bb2+F3/4.@0.46 D4/8@0.32 F4/8@0.36 D4/8@0.3",
+          "cello": "F3/4.@0.46 D3/8@0.42 F3/8@0.46 A3/8@0.5",
+          "bass": "Bb1/4.@0.66 F2/4.@0.46",
+          "bar": "tempo=90 Bbmaj7"
+        },
+        {
+          "mel": "G5/4@0.74 F5/8@0.6 Bb4+D5/4@0.56 F5/8@0.52",
+          "wood": "G4/4@0.5 F4/8@0.42 D4/4.@0.4",
+          "harp": "Eb3+Bb3/4.@0.42 D4/8@0.34 Bb3/8@0.3 G3/8@0.28",
+          "cello": "Bb3/4.@0.52 G3/4.@0.44",
+          "bass": "Eb2/4.@0.62 r/4 Bb1/8@0.42",
+          "bar": "Ebmaj7"
+        },
+        {
+          "mel": "C5/8@0.56 Eb5/8@0.64 G5/8@0.72 Bb5/4.@0.9",
+          "wood": "C4/8@0.46 Eb4/8@0.52 G4/8@0.58 Bb4/4.@0.66",
+          "harp": "C3+G3/4.@0.46 Eb4/8@0.34 G4/8@0.38 Eb4/8@0.32",
+          "cello": "Eb3/4.@0.46 F3/8@0.42 G3/8@0.46 Bb3/8@0.5",
+          "bass": "C2/4.@0.64 G2/4.@0.46",
+          "bar": "Cm7"
+        },
+        {
+          "mel": "A5/8@0.78 Bb5/16@0.62 A5/16@0.6 G5/8@0.64 F5/4.@0.58",
+          "wood": "A4/4@0.5 G4/8@0.42 F4/4.@0.4",
+          "glass": "r/4. C6/8@0.36 D6/8@0.4 F6/8@0.45",
+          "harp": "F3+C4/4.@0.42 A3/8@0.32 C4/8@0.36 Eb4/8@0.4",
+          "cello": "C4/4.@0.54 A3/4.@0.46",
+          "bass": "F2/4.@0.62 r/8 F2/8@0.42 Gb2/8@0.46",
+          "bar": "F7"
+        },
+        {
+          "mel": "Bb4/8@0.56 D5/8@0.64 F5/8@0.72 A5/4.@0.88",
+          "wood": "Bb3/8@0.46 D4/8@0.52 F4/8@0.58 A4/4.@0.64",
+          "glass": "A6/4.@0.5 r/4.",
+          "harp": "G2+D3/4.@0.46 Bb3/8@0.32 D4/8@0.36 F4/8@0.4",
+          "cello": "Bb3/4.@0.52 A3/8@0.46 G3/8@0.44 F3/8@0.42",
+          "bass": "G2/4.@0.64 D2/4.@0.46",
+          "bar": "Gm9"
+        },
+        {
+          "mel": "Bb5/4@0.8 C6/8@0.86 G5+D6/4.@0.94",
+          "wood": "Bb4/4@0.5 C5/8@0.54 D5/4.@0.6",
+          "harp": "Eb3+Bb3/4.@0.44 G3/8@0.34 Bb3/8@0.38 D4/8@0.42",
+          "cello": "G3/2.@0.52",
+          "bass": "Eb2/4.@0.62 Bb2/4.@0.46",
+          "bar": "Ebmaj7"
+        },
+        {
+          "mel": "Eb6/8@0.86 D6/8@0.76 C6/8@0.7 Bb5/8@0.66 A5/8@0.6 C6/8@0.64",
+          "harp": "C3+G3+Eb4/4.@0.42;arp=up F3+A3+Eb4/4.@0.36;arp=up",
+          "cello": "G3/4.@0.54 A3/4.@0.48",
+          "bass": "C2/4.@0.58 F2/4.@0.5",
+          "bar": "Cm7 F7@4"
+        },
+        {
+          "mel": "D5+Bb5/4.@0.62 r/4.",
+          "wood": "D4+F4/4.@0.34 r/4.",
+          "glass": "r/4. F6/8@0.4 Eb6/8@0.36 C6/8@0.32",
+          "harp": "Bb2+F3+D4/4.@0.38;arp=up F2/8@0.32 C3/8@0.28 A3/8@0.28",
+          "cello": "Bb3/4.@0.44 r/4.",
+          "bass": "Bb1/4.@0.52 r/4.",
+          "bar": "Bb F7@4"
+        }
+      ]
+    }
+  ]
+}

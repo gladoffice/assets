@@ -1,0 +1,330 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Beyond the Last Ridge",
+    "authors": [{"name": "Claude Fable 5.2 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 72, "key": "D minor", "timeSig": [4, 4]},
+  "seed": 52019,
+  "form": ["intro", "statement", "build", "climax", "ending"],
+  "tracks": [
+    {"id": "piano", "name": "Piano (theme)", "kind": "notes", "instrument": {"preset": "piano", "params": {}}, "mix": {"gainDb": 3.624, "pan": -0.06, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "lh", "name": "Piano (left hand)", "kind": "notes", "instrument": {"preset": "piano", "params": {}}, "mix": {"gainDb": -0.376, "pan": -0.12, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "violin", "name": "Solo violin", "kind": "notes", "instrument": {"preset": "violin", "params": {}}, "mix": {"gainDb": 0.624, "pan": -0.28, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "hi", "name": "First violins (melody)", "kind": "notes", "instrument": {"preset": "stringSection", "params": {}}, "mix": {"gainDb": 1.624, "pan": -0.34, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "strings", "name": "String section", "kind": "notes", "instrument": {"preset": "stringSection", "params": {}}, "mix": {"gainDb": -5.376, "pan": 0.18, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "pad", "name": "Warm pad", "kind": "notes", "instrument": {"preset": "pad", "params": {}}, "mix": {"gainDb": -24.376, "pan": 0, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": 1.624, "pan": 0.22, "reverbSend": 0.12, "mute": false, "solo": false}},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {}}, "mix": {"gainDb": -2.376, "pan": 0.42, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "horn", "name": "French horn", "kind": "notes", "instrument": {"preset": "frenchHorn", "params": {}}, "mix": {"gainDb": -0.376, "pan": -0.2, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "choir", "name": "Choir", "kind": "notes", "instrument": {"preset": "choir", "params": {}}, "mix": {"gainDb": -8.376, "pan": 0.05, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "timp", "name": "Timpani", "kind": "notes", "instrument": {"preset": "timpani", "params": {}}, "mix": {"gainDb": 1.624, "pan": 0.12, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "crash", "name": "Crash cymbal", "kind": "notes", "instrument": {"preset": "crash", "params": {}}, "mix": {"gainDb": -0.376, "pan": 0.25, "reverbSend": 0.3, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.6, "preDelayMs": 24, "damping": 0.5, "wet": 0.3},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "bars": [
+        {
+          "hi": "A5/1~@0.22",
+          "pad": "D3+A3/1~@0.45",
+          "bass": "D2/1~@0.42",
+          "timp": "D3/4@0.3 r/2.",
+          "bar": "Dm"
+        },
+        {
+          "hi": "A5/1~@0.22",
+          "strings": "D4+A4/1@0.3",
+          "pad": "D3+A3/1@0.45",
+          "bass": "D2/1~@0.42",
+          "harp": "A4/4.@0.45 D5/8@0.4 E5/2@0.5",
+          "bar": "Dm"
+        },
+        {
+          "hi": "A5/1~@0.25",
+          "strings": "D4+F4+Bb4/1@0.38",
+          "pad": "D3+Bb3/1@0.5",
+          "bass": "D2/1~@0.45",
+          "timp": "D3/4@0.26 r/2.",
+          "bar": "Bb/D"
+        },
+        {
+          "hi": "A5/1@0.22",
+          "strings": "D4+G4+Bb4/1@0.33",
+          "pad": "D3+G3+Bb3/1@0.48",
+          "bass": "D2/1@0.42",
+          "harp": "A4/4.@0.45 D5/8@0.4 F5/2@0.5",
+          "bar": "Gm/D"
+        }
+      ]
+    },
+    {
+      "id": "statement",
+      "name": "Statement",
+      "bars": [
+        {
+          "piano": "A4/4.@0.66 D5/8@0.541 E5/4@0.594 F5/4@0.647",
+          "lh": "D2/8@0.42;pedal=change A2/8@0.409 F3/8@0.397 A3/8@0.386 D4/8@0.374 A3/8@0.363 F3/8@0.351 A2/8@0.34",
+          "pad": "D3+A3/1@0.42",
+          "bass": "D2/1@0.4",
+          "bar": "Dm"
+        },
+        {
+          "piano": "A5/2.@0.74 G5/4@0.592",
+          "lh": "Bb1/8@0.42;pedal=change F2/8@0.409 D3/8@0.397 F3/8@0.386 A3/8@0.374 F3/8@0.363 D3/8@0.351 F2/8@0.34",
+          "pad": "D3+Bb3/1@0.42",
+          "bass": "Bb1/1@0.4",
+          "bar": "Bbmaj7"
+        },
+        {
+          "piano": "C5/4.@0.7 F5/8@0.574 G5/4@0.63 A5/4@0.686",
+          "lh": "F2/8@0.44;pedal=change C3/8@0.429 F3/8@0.417 A3/8@0.406 C4/8@0.394 A3/8@0.383 F3/8@0.371 C3/8@0.36",
+          "pad": "C3+A3/1@0.42",
+          "bass": "F2/1@0.4",
+          "bar": "F"
+        },
+        {
+          "piano": "G5/2@0.7 E5/4@0.56 C5/4@0.49",
+          "lh": "C2/8@0.42;pedal=change G2/8@0.406 C3/8@0.391 F3/8@0.377 G3/8@0.363;pedal=change E3/8@0.349 C3/8@0.334 G2/8@0.32",
+          "pad": "C3+G3/1@0.42",
+          "bass": "C2/1@0.4",
+          "bar": "Csus4 C@3"
+        },
+        {
+          "piano": "D5/4.@0.76 G5/8@0.623 A5/4@0.684 Bb5/4@0.745",
+          "lh": "G1/8@0.46;pedal=change D2/8@0.449 Bb2/8@0.437 D3/8@0.426 F3/8@0.414 D3/8@0.403 Bb2/8@0.391 D2/8@0.38",
+          "strings": "Bb3+D4+F4/1@0.36",
+          "pad": "D3+Bb3/1@0.45",
+          "bass": "G1/1@0.45",
+          "bar": "Gm7"
+        },
+        {
+          "piano": "A5/2@0.8 F5/4@0.64 D5/4@0.576",
+          "lh": "F2/8@0.46;pedal=change D3/8@0.449 F3/8@0.437 A3/8@0.426 D4/8@0.414 A3/8@0.403 F3/8@0.391 D3/8@0.38",
+          "strings": "A3+D4+F4/1@0.38",
+          "pad": "D3+A3/1@0.45",
+          "bass": "F2/1@0.45",
+          "bar": "Dm/F"
+        },
+        {
+          "piano": "G5/4.@0.7 E5/8@0.56 D5/4@0.574 E5/4@0.63",
+          "lh": "E2/8@0.44;pedal=change Bb2/8@0.429 D3/8@0.417 G3/8@0.406 Bb3/8@0.394 G3/8@0.383 D3/8@0.371 Bb2/8@0.36",
+          "strings": "Bb3+D4+G4/1@0.4",
+          "pad": "E3+Bb3/1@0.45",
+          "bass": "E2/1@0.45",
+          "bar": "Em7b5"
+        },
+        {
+          "piano": "D5/2@0.68 C#5/2@0.53",
+          "lh": "A1/8@0.44;pedal=change E2/8@0.423 A2/8@0.406 D3/8@0.389 G3/8@0.371;pedal=change E3/8@0.354 C#3/8@0.337 A2/8@0.32",
+          "strings": "A3+D4+G4/2@0.42 A3+C#4+G4/2@0.46",
+          "pad": "E3+A3/1@0.45",
+          "bass": "A1/1@0.45",
+          "timp": "r/2 A2/16@0.12 A2/16@0.151 A2/16@0.183 A2/16@0.214 A2/16@0.246 A2/16@0.277 A2/16@0.309 A2/16@0.34",
+          "bar": "A7sus4 A7@3"
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "name": "Build",
+      "bars": [
+        {
+          "lh": "Bb1+Bb2/1@0.5;pedal=change",
+          "violin": "D5/4.@0.72 F5/8@0.59 G5/4@0.648 A5/4@0.706",
+          "strings": "Bb3+D4+F4+A4/1@0.48",
+          "pad": "F3+Bb3+D4/1@0.5",
+          "bass": "Bb1/1@0.55",
+          "harp": "Bb2/8@0.55 F3/8@0.531 A3/8@0.513 D4/8@0.494 F4/8@0.476 D4/8@0.457 A3/8@0.439 F3/8@0.42",
+          "bar": "Bbmaj7"
+        },
+        {
+          "lh": "C2+C3/1@0.5;pedal=change",
+          "violin": "C6/2.@0.8 Bb5/4@0.64",
+          "strings": "C4+E4+G4/1@0.5",
+          "pad": "G3+C4+E4/1@0.5",
+          "bass": "C2/1@0.55",
+          "harp": "C3/8@0.56 G3/8@0.543 C4/8@0.526 E4/8@0.509 G4/8@0.491 E4/8@0.474 C4/8@0.457 G3/8@0.44",
+          "bar": "C"
+        },
+        {
+          "lh": "D2+D3/1@0.55;pedal=change",
+          "violin": "A5/4.@0.779 D6/8@0.82 C6/4@0.738 A5/4@0.697",
+          "strings": "C4+F4+A4/1@0.55",
+          "pad": "F3+A3+D4/1@0.52",
+          "bass": "D2/1@0.6",
+          "harp": "D3/8@0.6 A3/8@0.58 C4/8@0.56 F4/8@0.54 A4/8@0.52 F4/8@0.5 C4/8@0.48 A3/8@0.46",
+          "horn": "A3/1@0.42",
+          "timp": "D3/4@0.45 r/2.",
+          "bar": "Dm7"
+        },
+        {
+          "lh": "Bb1+Bb2/2@0.58;pedal=change G1+G2/2@0.58;pedal=change",
+          "violin": "Bb5/2@0.84 G5/4@0.689 Bb5/4@0.773",
+          "strings": "Bb3+D4+F4/2@0.56 Bb3+D4+G4/2@0.6",
+          "pad": "F3+Bb3+D4/2@0.55 G3+Bb3+D4/2@0.55",
+          "bass": "Bb1/2@0.62 G1/2@0.62",
+          "harp": "Bb2/8@0.6 F3/8@0.589 Bb3/8@0.577 D4/8@0.566 G2/8@0.554 D3/8@0.543 Bb3/8@0.531 D4/8@0.52",
+          "horn": "Bb3/2@0.45 D4/2@0.5",
+          "bar": "Bb Gm7@3"
+        },
+        {
+          "piano": "r/2 G4+G5/4@0.6 Bb4+Bb5/4@0.72",
+          "lh": "C2+C3/1@0.65;pedal=change",
+          "violin": "C6/1@0.92",
+          "strings": "Bb3+F4+G4+C5/2@0.66 Bb3+E4+G4+C5/2@0.78",
+          "pad": "G3+C4+F4/2@0.58 G3+C4+E4/2@0.66",
+          "bass": "C2/2@0.65 C2/2@0.78",
+          "harp": "C3/16@0.4 F3/16@0.428 G3/16@0.456 Bb3/16@0.484 C4/16@0.512 F4/16@0.54 G4/16@0.568 Bb4/16@0.596 C5/16@0.624 E5/16@0.652 G5/16@0.68 Bb5/16@0.708 C6/16@0.736 E6/16@0.764 G6/16@0.792 Bb6/16@0.82",
+          "horn": "F4/2@0.52 E4/2@0.62",
+          "choir": "r/2 G4+C5/2@0.4",
+          "timp": "C3/16@0.16 C3/16@0.188 C3/16@0.216 C3/16@0.243 C3/16@0.271 C3/16@0.299 C3/16@0.327 C3/16@0.355 C3/32@0.383 C3/32@0.41 C3/32@0.438 C3/32@0.466 C3/32@0.494 C3/32@0.522 C3/32@0.55 C3/32@0.577 C3/32@0.605 C3/32@0.633 C3/32@0.661 C3/32@0.689 C3/32@0.717 C3/32@0.744 C3/32@0.772 C3/32@0.8",
+          "bar": "C7sus4 C7@3"
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "name": "Climax",
+      "bars": [
+        {
+          "piano": "A3+C4+F4/4@0.42;pedal=change A3+C4+F4/4@0.302 A3+C4+F4/4@0.357 A3+C4+F4/4@0.302",
+          "lh": "F1+F2/1@0.8;pedal=change",
+          "violin": "C5/4.@0.81 F5/8@0.664 G5/4@0.729 A5/4@0.794",
+          "hi": "C4+C5/4.@0.9 F4+F5/8@0.738 G4+G5/4@0.81 A4+A5/4@0.882",
+          "strings": "F3+A3+C4+F4/2@0.84 F3+A3+C4+F4/2@0.74",
+          "pad": "F2+C3+A3/1@0.6",
+          "bass": "F2/2@0.85 F2/2@0.75",
+          "harp": "F2/8@0.72 C3/8@0.703 F3/8@0.686 A3/8@0.669 C4/8@0.651 F4/8@0.634 A4/8@0.617 C5/8@0.6",
+          "horn": "C4/2.@0.78 F4/4@0.702",
+          "choir": "F4+A4+C5/1@0.6",
+          "timp": "F2/4@0.88 r/2 C3/8@0.44 C3/8@0.546",
+          "crash": "C#3/1@0.6",
+          "bar": "F"
+        },
+        {
+          "piano": "G3+C4+E4/4@0.42;pedal=change G3+C4+E4/4@0.302 G3+C4+E4/4@0.357 G3+C4+E4/4@0.302",
+          "lh": "E1+E2/1@0.78;pedal=change",
+          "violin": "D6/2.@0.855 C6/4@0.727",
+          "hi": "D5+D6/2.@0.95 C5+C6/4@0.807",
+          "strings": "E3+G3+C4+G4/2@0.82 E3+G3+C4+G4/2@0.74",
+          "pad": "E2+C3+G3/1@0.6",
+          "bass": "E2/2@0.82 E2/2@0.74",
+          "harp": "E2/8@0.72 C3/8@0.703 G3/8@0.686 C4/8@0.669 E4/8@0.651 G4/8@0.634 C5/8@0.617 E5/8@0.6",
+          "horn": "G4/4.@0.78 E4/8@0.64 G4/4@0.702 C5/4@0.764",
+          "choir": "E4+G4+C5/1@0.6",
+          "timp": "C3/4@0.78 r/2.",
+          "bar": "C/E"
+        },
+        {
+          "piano": "A3+C4+D4+F4/4@0.44;pedal=change A3+C4+D4+F4/4@0.317 A3+C4+D4+F4/4@0.374 A3+C4+D4+F4/4@0.33",
+          "lh": "D1+D2/1@0.8;pedal=change",
+          "violin": "A5/4.@0.812 D6/8@0.752 E6/4@0.812 F6/4@0.855",
+          "hi": "A4+A5/4.@0.902 D5+D6/8@0.836 E5+E6/4@0.902 F5+F6/4@0.95",
+          "strings": "D3+A3+C4+F4/2@0.85 D3+A3+C4+F4/2@0.78",
+          "pad": "D2+A2+F3/1@0.6",
+          "bass": "D2/2@0.85 D2/2@0.78",
+          "harp": "D2/8@0.72 A2/8@0.706 D3/8@0.691 F3/8@0.677 A3/8@0.663 C4/8@0.649 F4/8@0.634 A4/8@0.62",
+          "horn": "A4/2.@0.8 F4/4@0.68",
+          "choir": "F4+A4+D5/1@0.64",
+          "timp": "D3/4@0.8 r/2 A2/8@0.44 A2/8@0.56",
+          "bar": "Dm7"
+        },
+        {
+          "piano": "A3+D4+F4/4@0.48;pedal=change A3+D4+F4/4@0.355 A3+D4+F4/4@0.413 A3+D4+F4/4@0.365",
+          "lh": "Bb0+Bb1/1@0.86;pedal=change",
+          "violin": "A6/2@0.9 G6/4@0.792 F6/4@0.765",
+          "hi": "A5+A6/2@1 G5+G6/4@0.88 F5+F6/4@0.85",
+          "strings": "Bb2+F3+A3+D4+F4/2@0.92 Bb2+F3+A3+D4+F4/2@0.84",
+          "pad": "Bb2+F3+Bb3/1@0.62",
+          "bass": "Bb1/2@0.9 Bb1/2@0.82",
+          "harp": "Bb1/8@0.76 F2/8@0.743 Bb2/8@0.726 D3/8@0.709 F3/8@0.691 A3/8@0.674 D4/8@0.657 F4/8@0.64",
+          "horn": "D4/4.@0.86 F4/8@0.705 Bb4/4@0.774 A4/4@0.843",
+          "choir": "F4+Bb4+D5/1@0.7",
+          "timp": "Bb2/4@0.95 r/2.",
+          "crash": "C#3/1@0.5",
+          "bar": "Bbmaj7"
+        },
+        {
+          "piano": "Bb3+D4+F4/4@0.45;pedal=change Bb3+D4+F4/4@0.333 G3+C4+E4/4@0.405;pedal=change G3+C4+E4/4@0.342",
+          "lh": "G1+G2/2@0.8;pedal=change C2+C3/2@0.8;pedal=change",
+          "violin": "G6/2@0.855 E6/4.@0.752 D6/8@0.684",
+          "hi": "G5+G6/2@0.95 E5+E6/4.@0.836 D5+D6/8@0.76",
+          "strings": "G3+Bb3+D4+F4/2@0.86 G3+C4+E4+G4/2@0.84",
+          "pad": "G2+D3+Bb3/2@0.6 C3+G3+C4/2@0.6",
+          "bass": "G1/2@0.84 C2/2@0.84",
+          "harp": "G2/8@0.72 D3/8@0.709 G3/8@0.697 Bb3/8@0.686 C3/8@0.674 G3/8@0.663 C4/8@0.651 E4/8@0.64",
+          "horn": "Bb4/2@0.82 G4/2@0.78",
+          "choir": "G4+Bb4+D5/2@0.66 G4+C5+E5/2@0.66",
+          "timp": "G2/4@0.75 r/4 C3/32@0.334 C3/32@0.369 C3/32@0.403 C3/32@0.438 C3/32@0.472 C3/32@0.506 C3/32@0.541 C3/32@0.575 C3/32@0.609 C3/32@0.644 C3/32@0.678 C3/32@0.713 C3/32@0.747 C3/32@0.781 C3/32@0.816 C3/32@0.85",
+          "bar": "Gm7 C@3"
+        },
+        {
+          "piano": "A3+D4+F4/2@0.4;pedal=change A3+D4+F4/2@0.24",
+          "lh": "D1+D2/1@0.74;pedal=change",
+          "violin": "F6/2@0.774 E6/4@0.619 D6/4@0.526",
+          "hi": "F5+F6/2@0.86 E5+E6/4@0.688 D5+D6/4@0.585",
+          "strings": "F3+A3+D4+F4/1@0.72",
+          "pad": "D2+A2+F3/1@0.56",
+          "bass": "D2/1@0.74",
+          "harp": "D2/8@0.66 A2/8@0.626 D3/8@0.591 F3/8@0.557 A3/8@0.523 D4/8@0.489 F4/8@0.454 A4/8@0.42",
+          "horn": "A4/1@0.62",
+          "choir": "F4+A4+D5/1@0.5",
+          "timp": "D3/4@0.86 r/2.",
+          "bar": "Dm"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "name": "Ending",
+      "bars": [
+        {
+          "piano": "A4/4.@0.56;pedal=up D5/8@0.459 E5/4@0.504 F5/4@0.549",
+          "lh": "Bb1/8@0.4;pedal=change F2/8@0.386 D3/8@0.371 F3/8@0.357 A3/8@0.343 F3/8@0.329 D3/8@0.314 F2/8@0.3",
+          "strings": "Bb3+D4+F4+A4/1@0.34",
+          "pad": "Bb2+F3+Bb3/1@0.45",
+          "bass": "Bb1/1@0.45",
+          "bar": "Bbmaj7"
+        },
+        {
+          "piano": "A5/2@0.58 G5/2@0.464",
+          "lh": "G1/8@0.38;pedal=change D2/8@0.366 Bb2/8@0.351 E3/8@0.337 G3/8@0.323 E3/8@0.309 Bb2/8@0.294 D2/8@0.28",
+          "strings": "Bb3+D4+E4+G4/1@0.3",
+          "pad": "G2+D3+Bb3/1@0.42",
+          "bass": "G1/1@0.42",
+          "bar": "Gm6"
+        },
+        {
+          "piano": "G5/2@0.54 Gb5/2@0.459",
+          "lh": "D2/8@0.36;pedal=change A2/8@0.346 D3/8@0.331 G3/8@0.317 A3/8@0.303;pedal=change Gb3/8@0.289 D3/8@0.274 A2/8@0.26",
+          "strings": "A3+D4+G4/2@0.3 A3+D4+Gb4/2@0.28",
+          "pad": "D2+A2+G3/2@0.42 D2+A2+Gb3/2@0.42",
+          "bass": "D2/1~@0.42",
+          "bar": "ramp=52:2 Dsus4 D@3"
+        },
+        {
+          "piano": "D4+Gb4+A4+D5/1@0.46;arp=up",
+          "lh": "D1+D2/1@0.5;pedal=change",
+          "hi": "A5+D6/1@0.24",
+          "strings": "A3+D4+Gb4+A4/1@0.28",
+          "pad": "D2+A2+Gb3+A3/1@0.42",
+          "bass": "D2/1@0.4",
+          "harp": "D3/8@0.5 A3/8@0.48 D4/8@0.46 Gb4/8@0.44 A4/8@0.42 D5/8@0.4 A5/8@0.38 D6/8@0.36",
+          "choir": "Gb4+A4+D5/1@0.28",
+          "timp": "D3/4@0.32 r/2.",
+          "bar": "D"
+        }
+      ]
+    }
+  ]
+}

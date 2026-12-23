@@ -1,0 +1,356 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Button Mice",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 70, "key": "Db major", "timeSig": [3, 4]},
+  "seed": 201222,
+  "form": ["a", "a2", "b", "c", "a3"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody, porcelain bells (glockenspiel)", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.2, "decay": 1.4, "release": 0.4, "noise": 0.015}}, "mix": {"gainDb": 6.913, "pan": 0.26, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "cel", "name": "Toy celesta", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.62, "decay": 1.2, "release": 0.3, "noise": 0.06}}, "mix": {"gainDb": 6.913, "pan": -0.28, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "acc", "name": "Little accordion, far back", "kind": "notes", "instrument": {"preset": "accordion", "params": {"attack": 0.09, "release": 0.3, "detune": 6, "brightness": 0.25, "swell": 0.6}}, "mix": {"gainDb": -2.087, "pan": 0.1, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "mar", "name": "Tiptoe marimba", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.35, "decay": 1.5, "release": 0.4, "noise": 0.03}}, "mix": {"gainDb": 6.913, "pan": -0.14, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.4, "decay": 1.4, "release": 0.8}}, "mix": {"gainDb": 1.413, "pan": 0.2, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.36}}, "mix": {"gainDb": 0.913, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2, "preDelayMs": 20, "damping": 0.5, "wet": 0.2},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: the bells ask, the celesta answers",
+      "mix": {
+        "mel": {"gainDb": -2.5},
+        "cel": {"gainDb": -0.5},
+        "mar": {"gainDb": -2},
+        "bass": {"gainDb": -1.5}
+      },
+      "bars": [
+        {
+          "mel": "Ab5/16@0.48 F5/16@0.37 Ab5/8@0.46 Bb5/16@0.53 Gb5/16@0.41 Bb5/8@0.51 Db6/4@0.66",
+          "mar": "r/4 F3+Ab3/4@0.32 F3+Ab3/4@0.26",
+          "bass": "Db3/4@0.48;pizz r/2",
+          "bar": "tempo=70 Db"
+        },
+        {
+          "mel": "C6/8@0.58 Ab5/8@0.47 F5/4@0.42 r/4",
+          "mar": "r/4 F3+Ab3/4@0.3 r/4",
+          "bass": "C3/4@0.45 r/2",
+          "bar": "Fm7/C"
+        },
+        {
+          "cel": "Bb4/16@0.52 Gb4/16@0.41 Bb4/8@0.5 C5/16@0.57 Ab4/16@0.45 C5/8@0.55 Eb5/4@0.72",
+          "mar": "r/4 Gb3+Db4/4@0.33 Gb3+Bb3/4@0.27",
+          "bass": "Bb2/4@0.47 r/2",
+          "bar": "Gb/Bb"
+        },
+        {
+          "mel": "r/2 r/8 Ab5/8@0.42",
+          "cel": "Db5/8@0.62 Bb4/8@0.5 Ab4/4@0.46 r/4",
+          "mar": "r/4 Gb3+Db4/4@0.31 r/4",
+          "bass": "Ab2/4@0.45 r/2",
+          "bar": "Ab7sus4"
+        },
+        {
+          "mel": "F6/4.@0.78 Db6/8@0.55 Bb5/4@0.5",
+          "acc": "Db4+F4/2.@0.3",
+          "mar": "r/4 Gb3+Bb3/4@0.32 Bb3/8@0.24 Db4/8@0.28",
+          "bass": "Gb2/4.@0.52 r/4.",
+          "bar": "Gbmaj7"
+        },
+        {
+          "cel": "Eb5/4.@0.7 C5/8@0.52 Ab4/4@0.48",
+          "acc": "C4+Eb4/2.@0.29",
+          "mar": "r/4 F3+Ab3/4@0.31 Ab3/8@0.24 C4/8@0.27",
+          "bass": "F2/4.@0.49 r/4.",
+          "bar": "Fm7"
+        },
+        {
+          "mel": "Gb5/16@0.47 Eb5/16@0.37 Gb5/8@0.46 Ab5/16@0.53 F5/16@0.42 Ab5/8@0.52 C6/4@0.66",
+          "acc": "Bb3+Db4/2@0.3 Gb3+C4/4@0.29",
+          "mar": "r/4 Gb3+Bb3/4@0.33 Gb3+C4/4@0.3",
+          "bass": "Eb2/4.@0.52 r/8 Ab2/4@0.45",
+          "bar": "Ebm7 Ab7@3"
+        },
+        {
+          "mel": "Db6/2@0.55 r/4",
+          "cel": "r/4 r/8 Ab4/16@0.33 Bb4/16@0.36 Db5/4@0.44",
+          "acc": "F3+Ab3/4.@0.27 r/4.",
+          "mar": "r/4 F3+Ab3/4@0.28 r/4",
+          "bass": "Db2/4.@0.47 r/8 Ab2/4@0.36",
+          "bar": "Db"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': the celesta asks, the bells giggle",
+      "mix": {
+        "mel": {"gainDb": -1.5},
+        "cel": {"gainDb": 0.5},
+        "mar": {"gainDb": -1},
+        "bass": {"gainDb": -1}
+      },
+      "bars": [
+        {
+          "cel": "Ab4/16@0.54 F4/16@0.43 Ab4/8@0.52 Bb4/16@0.59 Gb4/16@0.47 Bb4/8@0.57 Db5/4@0.73",
+          "acc": "Ab3+Db4/2.~@0.28",
+          "mar": "r/8 F3/8@0.25 Ab3/8@0.31 F3/8@0.23 Ab3/8@0.28 F3/8@0.22",
+          "bass": "Db3/4.@0.5 r/8 Ab2/4@0.36",
+          "bar": "Db"
+        },
+        {
+          "mel": "r/2 C6/16@0.43 Ab5/16@0.35 F5/8@0.38",
+          "cel": "C5/8@0.64 Ab4/8@0.52 F4/4@0.48 r/4",
+          "acc": "Ab3+C4/2.@0.28",
+          "mar": "r/8 F3/8@0.24 Ab3/8@0.3 F3/8@0.22 r/4",
+          "bass": "C3/4.@0.47 r/4.",
+          "bar": "Fm7/C"
+        },
+        {
+          "mel": "Bb5/16@0.52 Gb5/16@0.41 Bb5/8@0.5 C6/16@0.58 Ab5/16@0.45 C6/8@0.56 Eb6/4@0.74",
+          "acc": "Gb3+Db4/2.~@0.3",
+          "mar": "r/8 Gb3/8@0.26 Bb3/8@0.32 Gb3/8@0.24 Bb3/8@0.29 Gb3/8@0.23",
+          "bass": "Bb2/4.@0.5 r/8 Gb2/4@0.37",
+          "bar": "Gb/Bb"
+        },
+        {
+          "mel": "Db6/8@0.64 Bb5/8@0.51 Ab5/4@0.46 r/4",
+          "cel": "r/2 Db5/16@0.44 Bb4/16@0.36 C5/8@0.42",
+          "acc": "Gb3+Db4/2@0.3 Gb3+C4/4@0.28",
+          "mar": "r/8 Gb3/8@0.25 Db4/8@0.31 Gb3/8@0.23 r/4",
+          "bass": "Ab2/4.@0.48 r/8 Ab2/8@0.33 r/8",
+          "bar": "Ab7sus4 Ab7@3"
+        },
+        {
+          "cel": "F5/4.@0.84 Db5/8@0.62 Bb4/4@0.57",
+          "acc": "Bb3+Db4/2.@0.33",
+          "mar": "r/4 Gb3+Bb3/4@0.33 Gb3+Bb3/4@0.28",
+          "bass": "Gb2/4.@0.54 r/4.",
+          "bar": "Gbmaj7"
+        },
+        {
+          "mel": "Eb6/4.@0.72 Db6/8@0.55 A5/4@0.51",
+          "acc": "A3+Db4/2.@0.33",
+          "mar": "r/4 Gb3+A3/4@0.32 r/4",
+          "bass": "Gb2/4.@0.5 r/4.",
+          "bar": "Gbm6"
+        },
+        {
+          "mel": "Ab5/16@0.51 F5/16@0.4 Ab5/8@0.49 Bb5/16@0.57 Gb5/16@0.45 Bb5/8@0.55 C6/4@0.69",
+          "cel": "r/2 Eb5/4@0.44",
+          "acc": "Ab3+Db4/2@0.32 Gb3+C4/4@0.3",
+          "mar": "r/8 F3/8@0.25 Ab3/8@0.31 F3/8@0.24 Gb3+C4/4@0.3",
+          "bass": "Ab2/4.@0.52 r/8 Ab2/4@0.42",
+          "bar": "Db/Ab Ab7@3"
+        },
+        {
+          "mel": "Db6/2.@0.56",
+          "acc": "F3+Ab3/4.@0.26 r/4.",
+          "mar": "r/4 F3+Ab3/4@0.25 r/4",
+          "bass": "Db2/4.@0.46 r/4.",
+          "bar": "tempoAt=96:64 Db"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the skips slowed to a waltz, A major",
+      "mix": {"mel": {"gainDb": -2}},
+      "bars": [
+        {
+          "cel": "E5/4@0.54 C#5/4@0.44 E5/4@0.52",
+          "harp": "A2/8@0.38 E3/8@0.27 A3/8@0.29 C#4/8@0.31 E4/8@0.33 C#4/8@0.26",
+          "bar": "key={A major} tempo=67 A"
+        },
+        {
+          "cel": "F#5/4@0.6 D5/4@0.48 F#5/4@0.58",
+          "harp": "A2/8@0.37 A3/8@0.28 D4/8@0.31 F#4/8@0.35 D4/4@0.28",
+          "bar": "D/A"
+        },
+        {
+          "cel": "A5/2@0.78 G#5/4@0.57",
+          "acc": "C#4/2.@0.33",
+          "harp": "F#2/8@0.41 C#3/8@0.29 A3/8@0.3 C#4/8@0.33 E4/8@0.34 C#4/8@0.27",
+          "bar": "F#m7"
+        },
+        {
+          "cel": "E5/2.@0.52",
+          "acc": "E4/4@0.48 F#4/4@0.52 G#4/4@0.57",
+          "harp": "C#3/8@0.38 G#3/8@0.27 B3/2@0.29",
+          "bar": "C#m7"
+        },
+        {
+          "mel": "C#6/4@0.53 A5/4@0.43 C#6/4@0.51",
+          "acc": "F#4/2.@0.38",
+          "harp": "B2/8@0.38 F#3/8@0.27 A3/8@0.28 D4/8@0.32 F#4/8@0.33 D4/8@0.27",
+          "bass": "B1/2.@0.43",
+          "bar": "Bm9"
+        },
+        {
+          "mel": "D6/4@0.58 B5/4@0.47 D6/4@0.56",
+          "acc": "G#4/2.@0.4",
+          "harp": "E3/8@0.38 B3/8@0.28 D4/8@0.31 G#4/4.@0.35",
+          "bass": "E2/2.@0.45",
+          "bar": "E7"
+        },
+        {
+          "mel": "F#6/2@0.76 E6/4@0.58",
+          "cel": "r/4 r/8 C#5/16@0.36 E5/16@0.39 A5/4@0.46",
+          "acc": "A4/2@0.44 G#4/4@0.4",
+          "harp": "F#2/8@0.42 C#3/8@0.3 F#3/8@0.32 A3/8@0.34 C#4/8@0.35 E4/8@0.34",
+          "bass": "F#2/2.@0.48",
+          "bar": "F#m7"
+        },
+        {
+          "mel": "Db6/2@0.54 C6/4@0.46",
+          "acc": "Gb4/2.@0.36",
+          "harp": "Ab2/8@0.36 Eb3/8@0.26 Gb3/8@0.27 Db4/8@0.29 C4+Eb4/4@0.27",
+          "bass": "Ab2/2.@0.44",
+          "bar": "key={Db major} tempoAt=96:62 Ab7sus4 Ab7@3"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C: up the stairs, down the banister, stop",
+      "bars": [
+        {
+          "mel": "r/4 Ab5/16@0.45 F5/16@0.36 Ab5/8@0.44 r/4",
+          "cel": "F5/16@0.46 Db5/16@0.37 F5/8@0.45 r/4 C6/4@0.58",
+          "mar": "r/8 F3+Ab3/8@0.27 r/8 F3+Ab3/8@0.25 r/8 F3+Ab3/8@0.27",
+          "bass": "Db2/4@0.46 r/4 Db2/4@0.36",
+          "bar": "tempo=70 Dbmaj7"
+        },
+        {
+          "mel": "Gb5/16@0.48 Eb5/16@0.39 Gb5/8@0.47 r/4 Db6/4@0.61",
+          "cel": "r/4 Bb5/16@0.52 Gb5/16@0.42 Bb5/8@0.51 r/4",
+          "mar": "r/8 Gb3+Bb3/8@0.28 r/8 Gb3+Bb3/8@0.27 r/8 Gb3+Bb3/8@0.29",
+          "bass": "Eb2/4@0.49 r/4 Eb2/4@0.39",
+          "bar": "Ebm7"
+        },
+        {
+          "mel": "r/4 C6/16@0.56 Ab5/16@0.45 C6/8@0.55 r/4",
+          "cel": "Ab5/16@0.58 F5/16@0.47 Ab5/8@0.57 r/4 Eb6/4@0.74",
+          "acc": "Ab3+Eb4/2.@0.33",
+          "mar": "r/8 Ab3+C4/8@0.31 r/8 Ab3+C4/8@0.3 r/8 Ab3+C4/8@0.32",
+          "bass": "F2/4@0.52 r/4 F2/4@0.43",
+          "bar": "Fm7"
+        },
+        {
+          "mel": "Bb5/16@0.61 Gb5/16@0.49 Bb5/8@0.59 r/4 Eb6/16@0.7 C6/16@0.57 Eb6/8@0.69",
+          "cel": "r/4 Db6/16@0.7 Bb5/16@0.57 Db6/8@0.69 r/4",
+          "acc": "Bb3+F4/2@0.39 C4+Gb4/4@0.44",
+          "mar": "r/8 Bb3+Db4/8@0.34 r/8 Bb3+Db4/8@0.33 r/8 C4+Eb4/8@0.36",
+          "bass": "Gb2/4@0.55 r/4 Ab2/4@0.52",
+          "bar": "Gbmaj7 Ab7@3"
+        },
+        {
+          "mel": "Ab6/2.@0.9",
+          "cel": "r/4 Db6/16@0.72 A5/16@0.58 Db6/8@0.7 E6/4@0.78",
+          "acc": "Db4+E4/2.@0.47",
+          "harp": "A2/16@0.5 E3/16@0.38 A3/16@0.41 Db4/16@0.44 E4/16@0.46 Ab4/16@0.49 Db5/4.@0.5",
+          "bass": "A2/2.@0.56",
+          "bar": "Amaj7"
+        },
+        {
+          "mel": "Gb6/4@0.78 F6/8@0.69 Eb6/8@0.62 Db6/8@0.57 C6/8@0.52",
+          "acc": "Db4+F4/2.@0.38",
+          "harp": "Ab2+F3+Ab3+Db4/2.@0.4;arp=up",
+          "bass": "Ab2/2.@0.5",
+          "bar": "Db/Ab"
+        },
+        {
+          "cel": "Bb5/16@0.62 Ab5/16@0.58 Gb5/16@0.55 F5/16@0.52 Eb5/16@0.5 Db5/16@0.47 C5/16@0.45 Bb4/16@0.42 Ab4/4@0.46",
+          "acc": "C4+Gb4/2@0.3 r/4",
+          "bass": "Ab2/4@0.42 r/2",
+          "bar": "Ab7"
+        },
+        {
+          "mar": "r/4 Ab3/8@0.29 r/8 C4/8@0.25 r/8",
+          "bar": "tempo=64 Ab7"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A'': side by side",
+      "mix": {"mel": {"gainDb": -1}, "cel": {"gainDb": -1.5}, "acc": {"gainDb": 1}},
+      "bars": [
+        {
+          "mel": "Ab5/16@0.55 F5/16@0.43 Ab5/8@0.53 Bb5/16@0.61 Gb5/16@0.48 Bb5/8@0.59 Db6/4@0.75",
+          "cel": "F5/16@0.46 Db5/16@0.37 F5/8@0.45 Db5/16@0.5 Bb4/16@0.4 Db5/8@0.48 F5/4@0.62",
+          "acc": "Ab4/4@0.56 F4/4@0.49 Ab4/4@0.55",
+          "mar": "r/4 F3+Ab3/4@0.34 F3+Ab3/4@0.28",
+          "bass": "Db3/4.@0.52 r/8 Ab2/4@0.38",
+          "bar": "tempo=70 Db"
+        },
+        {
+          "mel": "C6/8@0.66 Ab5/8@0.53 F5/4@0.48 r/4",
+          "cel": "Ab5/8@0.52 F5/8@0.43 C5/4@0.4 r/4",
+          "acc": "C5/4@0.6 Ab4/4@0.53 C5/4@0.61",
+          "mar": "r/4 F3+Ab3/4@0.33 F3+C4/4@0.28",
+          "bass": "C3/4.@0.49 r/4.",
+          "bar": "Fm7/C"
+        },
+        {
+          "mel": "Bb5/16@0.58 Gb5/16@0.46 Bb5/8@0.56 C6/16@0.65 Ab5/16@0.51 C6/8@0.63 Eb6/4@0.81",
+          "cel": "Db5/16@0.49 Bb4/16@0.39 Db5/8@0.47 Eb5/16@0.54 C5/16@0.43 Eb5/8@0.52 Gb5/4@0.65",
+          "acc": "Db5/2@0.64 C5/4@0.55",
+          "mar": "r/4 Gb3+Db4/4@0.35 Gb3+Bb3/4@0.29",
+          "bass": "Bb2/4.@0.52 r/8 Gb2/4@0.39",
+          "bar": "Gb/Bb"
+        },
+        {
+          "mel": "Db6/8@0.7 Bb5/8@0.56 Ab5/4@0.5 r/8 Ab5/16@0.52 C6/16@0.6",
+          "cel": "Bb5/8@0.53 Gb5/8@0.44 Eb5/4@0.41 r/4",
+          "acc": "Bb4/2@0.53 C5/4@0.54",
+          "mar": "r/4 Gb3+Db4/4@0.33 Gb3+C4/4@0.29",
+          "bass": "Ab2/4.@0.5 r/8 Ab2/4@0.38",
+          "bar": "Ab7sus4 Ab7@3"
+        },
+        {
+          "mel": "F6/4.@0.88 Db6/8@0.64 Bb5/4@0.58",
+          "cel": "Db6/4.@0.62 Bb5/8@0.48 Gb5/4@0.45",
+          "acc": "Bb4/2.@0.42",
+          "harp": "Gb2/8@0.46 Db3/8@0.33 Bb3/8@0.34 Db4/8@0.36 F4/8@0.38 Db4/8@0.3",
+          "bass": "Gb2/2.@0.54",
+          "bar": "Gbmaj7"
+        },
+        {
+          "mel": "Eb6/4.@0.76 C6/8@0.57 Ab5/4@0.53",
+          "cel": "C6/4.@0.57 Ab5/8@0.45 F5/4@0.44",
+          "acc": "Ab4/2.@0.39",
+          "harp": "F2/8@0.43 C3/8@0.31 Ab3/8@0.32 C4/8@0.34 Ab3+D4/4@0.33",
+          "bass": "F2/2@0.51 Bb1/4@0.47",
+          "bar": "Fm7 Bb7@3"
+        },
+        {
+          "mel": "Gb5/16@0.5 Eb5/16@0.39 Gb5/8@0.48 Ab5/16@0.56 F5/16@0.44 Ab5/8@0.54 C6/4@0.67",
+          "cel": "Bb4/16@0.48 Gb4/16@0.38 Bb4/8@0.46 C5/16@0.53 Ab4/16@0.42 C5/8@0.51 Eb5/4@0.62",
+          "acc": "Gb4/2.@0.35",
+          "mar": "r/4 Gb3+C4/4@0.31 Gb3+C4/4@0.27",
+          "bass": "Eb2/4@0.5 Ab2/2@0.47",
+          "bar": "tempoAt=96:67 Ebm7 Ab7@2"
+        },
+        {
+          "mel": "Db6/2@0.54 r/4",
+          "cel": "F5/2@0.44 Eb5/16@0.36 C5/16@0.31 Eb5/8@0.38",
+          "acc": "F4/2@0.29 r/4",
+          "harp": "Db3+Ab3+F4/2@0.33;arp=up r/4",
+          "bass": "Db2/2@0.45 Ab2/4@0.35",
+          "bar": "Db Ab7@3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Make Room",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 106, "key": "G major", "timeSig": [4, 4]},
+  "seed": 430432,
+  "form": ["a"],
+  "tracks": [
+    {"id": "koto", "name": "Main melody: koto", "kind": "notes", "instrument": {"preset": "koto", "params": {"brightness": 0.55, "decay": 6, "release": 0.5, "body": 0.5}}, "mix": {"gainDb": 5.9, "pan": -0.08, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "flute", "name": "Flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.05, "release": 0.2, "brightness": 0.45, "breath": 0.14, "vibratoDepth": 11}}, "mix": {"gainDb": 3.1, "pan": 0.18, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "zheng", "name": "Guzheng", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.6, "decay": 8, "release": 0.5, "body": 0.4}}, "mix": {"gainDb": -2, "pan": 0.32, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "strings", "name": "String section", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.38, "release": 0.28, "vibrato": 9, "players": 2, "timing": 0.012}}, "mix": {"gainDb": 0.2, "pan": -0.22, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.28, "vibrato": 11}}, "mix": {"gainDb": 3.4, "pan": -0.04, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bass", "name": "Double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.55, "release": 0.3}}, "mix": {"gainDb": -1.2, "pan": 0.04, "reverbSend": 0.1, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "taiko", "name": "Taiko", "kind": "notes", "instrument": {"preset": "taiko", "params": {"pitch": 98, "decay": 4.2, "brightness": 0.34, "noise": 0.18, "body": 0.32}}, "mix": {"gainDb": 0.9, "pan": 0, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 0.43, "preDelayMs": 20, "damping": 0.73, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "Make room",
+      "bars": [
+        {
+          "koto": "D5/8@0.54 E5/4.@0.74 v2: G3/4.@0.36 D4/8@0.24",
+          "bar": "timeSig=4/8 G"
+        },
+        {
+          "koto": "D5/8@0.58 G5/4.@0.82 v2: E3/4.@0.36 B3/8@0.22",
+          "bar": "Em7"
+        },
+        {
+          "koto": "A5/8@0.94 G5/8@0.8 E5/8@0.72 D5/8@0.64",
+          "zheng": "C3+G3+D4+G4/4@0.72;arp=up r/16 E4/16@0.32 G4/16@0.38 D4/16@0.3",
+          "strings": "G3+C4+E4/2@0.56;chordVel=0.5,0.58",
+          "cello": "C3/2@0.62",
+          "bass": "C2/2@0.8;pizz",
+          "taiko": "C3/2@0.62",
+          "bar": "Cadd9"
+        },
+        {
+          "koto": "E5/8@0.76 D5/4.@0.66",
+          "flute": "r/4 G5/8@0.72;(1 B5/8@0.62",
+          "zheng": "B2/8@0.5 G3/8@0.36 D4/8@0.42 G4/8@0.36",
+          "strings": "G3+B3+D4/2~G3@0.44;chordVel=0.38,0.44",
+          "cello": "B2/2@0.48",
+          "bass": "B1/4.@0.6 B1/8@0.4",
+          "bar": "G/B"
+        },
+        {
+          "flute": "C6/4@0.7;1) r/4",
+          "zheng": "A2/8@0.46 E3/8@0.32 C4/4@0.3",
+          "strings": "G3+C4+E4/4@0.32;chordVel=0.26,0.32 r/4",
+          "cello": "A2/4.@0.34 r/8",
+          "bass": "A1/4@0.55 r/4",
+          "bar": "Am7"
+        },
+        {
+          "koto": "D5/8@0.78 A5/4@0.94 B5/8@0.8 A5/8@0.7",
+          "zheng": "D3+A3+D4+F#4/8@0.78;arp=up A3/8@0.36 E4/8@0.42 F#4/8@0.44 D4/8@0.34",
+          "strings": "A3+D4+F#4/4.@0.58;chordVel=0.54,0.54 A3+D4+F#4/4~A3+F#4@0.42;chordVel=0.38,0.4",
+          "cello": "D3/4.@0.68 F#3/4@0.48",
+          "bass": "D2/4.@0.84 D2/4@0.55",
+          "taiko": "C3/4.@0.68 C3/4@0.34",
+          "bar": "timeSig=5/8 D"
+        },
+        {
+          "koto": "F#5/4@0.64 D#5/8@0.5",
+          "zheng": "D#3/8@0.4 B3/4@0.28",
+          "strings": "A3+B3+F#4/4@0.36;chordVel=0.3,0.32 r/8",
+          "cello": "D#3/4@0.42 r/8",
+          "bass": "D#2/4@0.5 r/8",
+          "bar": "timeSig=3/8 B7/D#"
+        },
+        {
+          "koto": "E4+E5/2@0.7;chordVel=0.88",
+          "flute": "r/4 G5/8@0.8;(1 B5/8@0.7",
+          "zheng": "E3+B3+E4+G4/2@0.76;arp=up",
+          "strings": "B3+E4+G4/2~E4+G4@0.56;chordVel=0.52,0.58",
+          "cello": "E3/2@0.7",
+          "bass": "E2/2@0.86",
+          "taiko": "C3/2@0.72",
+          "bar": "timeSig=4/8 tempo=106.907 Em"
+        },
+        {
+          "flute": "E6/4.@0.88 C#6/8@0.7",
+          "zheng": "C#3/8@0.5 G3/16@0.3 A3/16@0.32 E4/8@0.42 A3/8@0.28",
+          "strings": "A3+E4+G4/2@0.42;chordVel=0.4,0.4",
+          "cello": "C#3/2@0.5",
+          "bass": "C#2/4.@0.66 C#2/8@0.36",
+          "bar": "tempo=105.108 A7/C#"
+        },
+        {
+          "flute": "D6/8@0.6;1) r/8",
+          "zheng": "D3+C4/8@0.34 r/8",
+          "strings": "A3+D4+F#4/8@0.3;chordVel=0.26,0.28 r/8",
+          "cello": "D3/8@0.36 r/8",
+          "bass": "D2/8@0.5 r/8",
+          "bar": "timeSig=2/8 tempo=106 D7"
+        },
+        {
+          "koto": "D4+D5/8@0.58;chordVel=0.78 E4+E5/4.@0.64;chordVel=0.9",
+          "zheng": "G2+D3+B3/8@0.84;arp=up D4/16@0.4 G4/16@0.46 B4/16@0.5 G4/16@0.4 D4/8@0.36",
+          "strings": "B3+D4+G4/2~B3+G4@0.6;chordVel=0.56,0.64",
+          "cello": "G2/2@0.8",
+          "bass": "G2/4.@0.9 G2/8@0.5",
+          "taiko": "C3/4@0.84 r/8 C3/8@0.3",
+          "bar": "timeSig=4/8 G"
+        },
+        {
+          "koto": "D4+D5/8@0.54;chordVel=0.74 D5+G5/4.@0.6;chordVel=0.92",
+          "flute": "r/4 B5/8@0.66;(1 D6/8@0.76",
+          "zheng": "E3+B3/8@0.56 E4/16@0.38 G4/16@0.44 B4/8@0.48 G4/16@0.38 D4/16@0.34",
+          "strings": "B3+E4+G4/2@0.52;chordVel=0.52,0.54",
+          "cello": "E3/4.@0.62 D3/8@0.54",
+          "bass": "E2/4@0.78 r/8 D2/8@0.5",
+          "taiko": "C3/4@0.5 C3/4@0.32",
+          "bar": "Em7"
+        },
+        {
+          "koto": "D4+D5/8@0.58;chordVel=0.8 E5+B5/4.@0.62;chordVel=0.96",
+          "flute": "E6/4@0.8;1) r/4",
+          "zheng": "C3+G3/16@0.62 E4/16@0.4 G4/16@0.46 B4/16@0.5 C5/16@0.54 B4/16@0.46 G4/16@0.42 E4/16@0.38",
+          "strings": "C4+E4+G4/2~G4@0.6;chordVel=0.58,0.64",
+          "cello": "C3/2@0.7",
+          "bass": "C2/4.@0.82 C2/8@0.5",
+          "taiko": "C3/4@0.58 r/8 C3/8@0.34",
+          "bar": "Cmaj7"
+        },
+        {
+          "koto": "D4+D5/8@0.62;chordVel=0.86 D5+D6/4.@0.74;chordVel=1",
+          "zheng": "B2+G3/16@0.72 D4/16@0.46 G4/16@0.52 B4/16@0.56 D5/16@0.52 G5/16@0.54 D5/16@0.48 B4/16@0.46",
+          "strings": "D4+G4+B4/2@0.7;chordVel=0.68,0.8",
+          "cello": "B2/4@0.82 D3/4@0.7",
+          "bass": "B1/4@0.9 D2/4@0.7",
+          "taiko": "C3/4@0.8 r/8 C3/16@0.32 C3/16@0.4",
+          "bar": "G/B"
+        },
+        {
+          "koto": "E5+E6/8@0.66;chordVel=0.98 D5+D6/8@0.58;chordVel=0.88 B5/8@0.82 A5/8@0.76",
+          "zheng": "A2+E3+C4+G4/4@0.66;arp=up r/8 E4/8@0.34",
+          "strings": "E4+G4+C5/2~G4+C5@0.6;chordVel=0.58,0.66",
+          "cello": "A2/4.@0.72 C3/8@0.62",
+          "bass": "A1/4.@0.84 C2/8@0.56",
+          "taiko": "C3/2@0.54",
+          "bar": "Am7"
+        },
+        {
+          "koto": "B5/8@0.82 A5/4.@0.72",
+          "flute": "r/4 C6/8@0.74;(1 A5/8@0.66",
+          "zheng": "D3+A3+G4/4@0.54;arp=up A3/8@0.32 F#4/8@0.42",
+          "strings": "D4+G4+C5/4~D4+C5@0.52;chordVel=0.52,0.58 D4+F#4+C5/4@0.44;chordVel=0.42,0.5",
+          "cello": "D3/2@0.62",
+          "bass": "D2/4@0.78 D2/8@0.5 F#1/8@0.56",
+          "taiko": "r/4 C3/8@0.3 C3/8@0.4",
+          "bar": "D7sus4 D7@3"
+        },
+        {
+          "koto": "D5/8@0.7 G5/4.~@0.84",
+          "flute": "B5/2~@0.7",
+          "zheng": "G2+D3/8@0.66 G3/8@0.42 B3/8@0.44 D4/8@0.46",
+          "strings": "D4+G4+B4/2~@0.42;chordVel=0.42,0.48",
+          "cello": "G2/2~@0.6",
+          "bass": "G1/2@0.86",
+          "taiko": "C3/2@0.66",
+          "bar": "G"
+        },
+        {
+          "koto": "G5/2",
+          "flute": "B5/4.;1) r/8",
+          "zheng": "G3+D4+G4+B4+D5/2@0.46;arp=up",
+          "strings": "D4+G4+B4/4. r/8",
+          "cello": "G2/4. r/8",
+          "bass": "G1/2@0.5",
+          "bar": "G"
+        }
+      ]
+    }
+  ]
+}

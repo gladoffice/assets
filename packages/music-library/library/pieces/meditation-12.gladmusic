@@ -1,0 +1,336 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Velvet Kite",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 66, "key": "Bb minor", "timeSig": [3, 4]},
+  "seed": 121212,
+  "form": ["lift", "higher", "above", "drop", "home"],
+  "tracks": [
+    {"id": "rh", "name": "Main melody: felt piano, right hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.22, "decay": 3, "release": 0.6}}, "mix": {"gainDb": 9.199, "pan": 0.05, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "lh", "name": "Felt piano, left hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.18, "decay": 2.4, "release": 0.6}}, "mix": {"gainDb": 5.699, "pan": -0.1, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "glock", "name": "Tiny bells: glockenspiel", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.18, "decay": 1.7, "release": 1, "noise": 0.01}}, "mix": {"gainDb": 4.699, "pan": 0.34, "reverbSend": 0.6, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "cel", "name": "Tiny bells: celesta", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.4, "decay": 1.7, "release": 0.9, "noise": 0.015}}, "mix": {"gainDb": 6.699, "pan": -0.3, "reverbSend": 0.5, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "cloud", "name": "Soft clouds: strings pad", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 5, "detune": 9, "cutoff": 1300, "attack": 0.8, "release": 1.5}}, "mix": {"gainDb": 1.699, "pan": -0.12, "reverbSend": 0.45, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "choir", "name": "High clouds: airy voices", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.6, "release": 1.2, "detune": 7, "vibratoDepth": 5, "breath": 0.02, "tone": 0.95}}, "mix": {"gainDb": -0.801, "pan": 0.14, "reverbSend": 0.5, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "cello", "name": "Cello, the string of the kite", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.28, "release": 0.9, "vibrato": 5}}, "mix": {"gainDb": 5.199, "pan": -0.18, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.3, "preDelayMs": 24, "damping": 0.52, "wet": 0.36},
+    "driveDb": 0,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "lift",
+      "name": "Lift: the piano sends the kite up",
+      "bars": [
+        {
+          "rh": "r/4.;pedal=up F4/8@0.286;pedal=down Bb4/8@0.65 C5/8@0.468",
+          "lh": "Bb2/4@0.34;pedal=change F3+Db4/2@0.23;arp=up",
+          "glock": "F6/4@0.3 r/2",
+          "cloud": "F3+Bb3+Db4/2.~Bb3+Db4@0.4",
+          "bar": "Bbmadd9"
+        },
+        {
+          "rh": "F5/2.@0.658;pedal=change",
+          "lh": "Gb2/8@0.33;pedal=change Db3/8@0.23 Bb3/2@0.25",
+          "glock": "r/4 C6/8@0.337 F6/4.@0.38",
+          "cloud": "Gb3+Db4+F4/2.@0.4",
+          "bar": "Gbmaj7"
+        },
+        {
+          "rh": "r/4.;pedal=up F4/8@0.31;pedal=down Bb4/8@0.705 C5/8@0.507",
+          "lh": "F2/4@0.34;pedal=change Ab3+Db4/2@0.23",
+          "cloud": "F3+Ab3+Db4/2.~Ab3@0.42",
+          "bar": "Db/F"
+        },
+        {
+          "rh": "Ab5/4.@0.735;pedal=change Gb5/8@0.405;pedal=up Eb5/4@0.348;pedal=change",
+          "lh": "Ab2/4@0.36;pedal=change Eb3+C4/2@0.25",
+          "cloud": "Eb3+Ab3+C4/2.@0.42",
+          "bar": "Ab7"
+        },
+        {
+          "rh": "F5/2.@0.603;pedal=change",
+          "lh": "Gb2/8@0.32;pedal=change Db3/8@0.24 Ab3/8@0.25 Bb3/8@0.26 Db4/4@0.24",
+          "glock": "r/4 Ab6/8@0.355 F6/8@0.33 Db6/4@0.274",
+          "cloud": "Bb3+Db4+F4/2.~Db4@0.4",
+          "bar": "Gbmaj9"
+        },
+        {
+          "rh": "r/8;pedal=up Ab4/8@0.452;pedal=down Db5/8@0.311 Eb5/8@0.388;pedal=change F5/8@0.592 Eb5/8@0.342;pedal=change",
+          "lh": "F2+Db3/2@0.32;pedal=change Ab3/4@0.21",
+          "cloud": "F3+Ab3+Db4/2.@0.4",
+          "bar": "Db/F"
+        },
+        {
+          "rh": "Db5/2@0.326;pedal=change Bb4/4@0.571",
+          "lh": "Eb2/4@0.33;pedal=change Bb2+Gb3/4@0.23 Db4/4@0.2",
+          "cloud": "Gb3+Bb3+Db4/2.~Bb3@0.38",
+          "bar": "Ebm7"
+        },
+        {
+          "rh": "C5/2.@0.4;pedal=change",
+          "lh": "F2/8@0.31;pedal=change C3/8@0.22 Eb3/8@0.23 Bb3/8@0.24 Eb4/4@0.2",
+          "glock": "r/4. F6/8@0.38 C6/8@0.393 Bb5/8@0.35",
+          "cloud": "F3+Bb3+Eb4/2.@0.38",
+          "bar": "tempo=63 F7sus4"
+        }
+      ]
+    },
+    {
+      "id": "higher",
+      "name": "Higher: the same lift in the major",
+      "bars": [
+        {
+          "rh": "r/4.;pedal=up F4/8@0.334;pedal=down Bb4/8@0.759 C5/8@0.546",
+          "lh": "Db3/8@0.36;pedal=change Ab3/8@0.25 C4/2@0.26",
+          "glock": "F5/4@0.32 r/2",
+          "cloud": "F3+Ab3+C4/2.~Ab3+C4@0.42",
+          "cello": "Db3/2.@0.42;(1",
+          "bar": "tempo=66 Dbmaj7"
+        },
+        {
+          "rh": "F5+Ab4/4.@0.636;pedal=change;chordVel=0.358 Eb5/8@0.326 F5/4@0.526;pedal=change",
+          "lh": "C3/8@0.34;pedal=change Ab3/8@0.25 Eb4/4@0.27 C4/4@0.23",
+          "glock": "r/2 Eb6/8@0.292 F6/8@0.38",
+          "cloud": "Eb3+Ab3+C4/2.@0.42",
+          "cello": "C3/2.@0.42",
+          "bar": "Fm7/C"
+        },
+        {
+          "rh": "r/4.;pedal=up Ab4/8@0.535;pedal=down Db5/8@0.363 Eb5/8@0.454",
+          "lh": "Bb2/8@0.36;pedal=change Gb3/8@0.26 Db4/2@0.27",
+          "cloud": "Gb3+Bb3+Db4/2.@0.44",
+          "cello": "Bb2/2.@0.45",
+          "bar": "Gbmaj7/Bb"
+        },
+        {
+          "rh": "Bb5+Eb5/4.@0.827;pedal=change;chordVel=0.291 Ab5/8@0.628;pedal=up Eb5+C5/4@0.391;pedal=change;chordVel=0.262",
+          "lh": "Ab2/8@0.4;pedal=change Eb3/8@0.28 Bb3/8@0.29 C4/8@0.3 Eb4/4@0.27",
+          "cloud": "Eb3+Ab3+C4/2.@0.46",
+          "cello": "Ab2/2.@0.48;1)",
+          "bar": "Abadd9"
+        },
+        {
+          "rh": "Ab5+Db5/2@0.712;pedal=change;chordVel=0.228 F5/4@0.548",
+          "lh": "Bb2/8@0.37;pedal=change F3/8@0.27 Ab3/8@0.28 Db4/8@0.3 F4/8@0.26 Db4/8@0.24",
+          "cloud": "F3+Ab3+Db4/2.~Db4@0.44",
+          "choir": "Db4+F4/2.@0.36",
+          "cello": "Bb2/2@0.46;(1 F3/4@0.46",
+          "bar": "Bbm7"
+        },
+        {
+          "rh": "Gb5/8@0.466;pedal=up F5/8@0.57 Eb5/4@0.388;pedal=change Db5/4@0.311;pedal=change",
+          "lh": "Eb2+Bb2/4@0.35;pedal=change Gb3/8@0.25 Bb3/8@0.26 Gb3/4@0.23",
+          "cloud": "Gb3+Bb3+Db4/2.~Gb3+Db4@0.44",
+          "choir": "Db4+Gb4/2.@0.36",
+          "cello": "Gb3/2@0.42 Bb3/4@0.42",
+          "bar": "Ebm7"
+        },
+        {
+          "rh": "Eb5+Gb4/2@0.404;pedal=change;chordVel=0.241 C5/4@0.42;pedal=change",
+          "lh": "Ab2/8@0.36;pedal=change Eb3/8@0.26 Gb3/8@0.27 Db4/8@0.27 C4/4@0.24",
+          "cloud": "Gb3+Db4/2@0.42 Gb3+C4/4@0.38",
+          "choir": "Db4+Gb4/2@0.34 C4+Gb4/4@0.3",
+          "cello": "Ab3/2@0.5 Gb3/4@0.44",
+          "bar": "Ab7sus4 Ab7@3"
+        },
+        {
+          "rh": "Db5+F4/2.@0.311;pedal=change;chordVel=0.182",
+          "lh": "Db3/8@0.34;pedal=change Ab3/8@0.24 Eb4/2@0.24",
+          "cel": "r/4. Ab5/8@0.46 Db6/8@0.52 Eb6/8@0.58",
+          "cloud": "F3+Ab3+Db4/2.@0.4",
+          "cello": "F3/2.@0.42;1)",
+          "bar": "tempo=64 Dbadd9"
+        }
+      ]
+    },
+    {
+      "id": "above",
+      "name": "Above the clouds: the bells lead",
+      "bars": [
+        {
+          "rh": "r/4.;pedal=up F5/8@0.548;pedal=down C5/8@0.46 Bb4/8@0.697",
+          "lh": "Gb2/4@0.34;pedal=change Db3/4@0.25 Bb3/4@0.24",
+          "glock": "Ab6/2@0.336 r/4",
+          "cel": "Ab6/2@0.741 r/4",
+          "cloud": "F3+Bb3+Db4/2.@0.44",
+          "choir": "F4+Bb4/2.@0.44",
+          "cello": "Gb2/2.~@0.44",
+          "bar": "tempo=66 Gbmaj9"
+        },
+        {
+          "rh": "Ab4/2.@0.57;pedal=change",
+          "lh": "Gb2/4@0.31;pedal=change Eb3+C4/2@0.24;arp=up",
+          "cel": "r/4. Ab5/8@0.5 Db6/8@0.56 Eb6/8@0.62",
+          "cloud": "Eb3+Ab3+C4/2.~Eb3+Ab3+C4@0.44",
+          "choir": "Eb4+Ab4/2.~Eb4+Ab4@0.44",
+          "cello": "Gb2/2.@0.44",
+          "bar": "Ab/Gb"
+        },
+        {
+          "rh": "r/4.;pedal=up Ab5/8@0.597;pedal=down Eb5/8@0.373 C5/8@0.46",
+          "lh": "F2/4@0.35;pedal=change C3/4@0.26 Ab3/4@0.25",
+          "glock": "C7/2@0.373 r/4",
+          "cel": "C7/2@0.856 r/4",
+          "cloud": "Eb3+Ab3+C4/2.@0.46",
+          "choir": "Eb4+Ab4/2.@0.44",
+          "cello": "F2/2.@0.46",
+          "bar": "Fm7"
+        },
+        {
+          "rh": "Db5+F4/2.@0.382;pedal=change;chordVel=0.223",
+          "lh": "Bb2/8@0.36;pedal=change F3/8@0.27 Ab3/8@0.29 Db4/8@0.31 Ab3/4@0.28",
+          "glock": "r/4 F6/8@0.38 Ab6/4.@0.392",
+          "cloud": "F3+Ab3+Db4/2.@0.46",
+          "choir": "F4+Ab4/2.@0.46",
+          "cello": "Bb2/2@0.48 Db3/4@0.5",
+          "bar": "Bbm7"
+        },
+        {
+          "rh": "Bb4/8@0.761;pedal=change Eb5/8@0.404 F5/8@0.614 Bb5+Db5/4.@0.712;chordVel=0.228",
+          "lh": "Eb2/8@0.42;pedal=change Bb2/8@0.3 Gb3/8@0.32 Bb3/8@0.34 Db4/8@0.33 Bb3/8@0.3",
+          "cel": "r/4. Bb5/4.@0.5",
+          "cloud": "Gb3+Bb3+Db4/2.@0.5",
+          "choir": "Gb4+Bb4/2.@0.5",
+          "cello": "Eb3/2.@0.52;(1",
+          "bar": "tempo=68 Ebm9"
+        },
+        {
+          "rh": "C5/8@0.51;pedal=change F5/8@0.603 Ab5/8@0.677 C6+F5/4.@0.699;chordVel=0.376",
+          "lh": "F2/8@0.45;pedal=change Db3/8@0.33 Ab3/8@0.35 Db4/8@0.37 F4/8@0.36 Db4/8@0.33",
+          "cel": "r/4. C6/4.@0.56",
+          "cloud": "F3+Ab3+Db4/2.@0.54",
+          "choir": "Ab4+C5/2.@0.5",
+          "cello": "F3/2.@0.52",
+          "bar": "Dbmaj7/F"
+        },
+        {
+          "rh": "Db5/8@0.396;pedal=change Gb5/8@0.499 Ab5/8@0.735 Db6+F5/4.@0.699;chordVel=0.376",
+          "lh": "Gb2/8@0.48;pedal=change Db3/8@0.36 Bb3/8@0.38 Db4/8@0.4 F4/8@0.4 Db4/8@0.37",
+          "cel": "r/4. Db6/4.@0.62",
+          "cloud": "Gb3+Bb3+Db4/2.~Db4@0.54",
+          "choir": "Bb4+Db5/2.@0.5",
+          "cello": "Gb3/2.@0.54",
+          "bar": "Gbmaj9"
+        },
+        {
+          "rh": "Eb6+Eb5/4.@0.72;pedal=change;chordVel=0.274 Db6+Db5/8@0.547;pedal=up;chordVel=0.19 Ab5+Ab4/4@0.547;pedal=change;chordVel=0.294",
+          "lh": "Ab2/8@0.44;pedal=change Eb3/8@0.34 Ab3/8@0.37 Db4/8@0.38 C4+Eb4/4@0.32",
+          "glock": "r/8 Ab6/8@0.336 Eb7/2@0.4",
+          "cel": "Eb6/4.@0.56 Db6/8@0.46 Ab5/4@0.42",
+          "cloud": "Ab3+Db4/2@0.54 Ab3+C4/4@0.46",
+          "choir": "Ab4+Eb5/2@0.5 Ab4+C5/4@0.4",
+          "cello": "Ab3/2@0.54 Ab2/4@0.46;1)",
+          "bar": "tempo=66 Absus4 Ab@3"
+        }
+      ]
+    },
+    {
+      "id": "drop",
+      "name": "The wind drops",
+      "bars": [
+        {
+          "rh": "F5/2.@0.461;pedal=change",
+          "lh": "Db3/4@0.3;pedal=change Ab3+C4/2@0.2",
+          "cello": "Db3/2.@0.38;(1",
+          "bar": "tempo=64 Dbmaj7"
+        },
+        {
+          "rh": "r/4.;pedal=up Gb4/8@0.321;pedal=down B4/8@0.435 Db5/8@0.331",
+          "lh": "B2/4@0.31;pedal=change Gb3+Eb4/2@0.21;arp=up",
+          "choir": "Eb4+Gb4/2.~Gb4@0.36",
+          "cello": "B2/2.@0.38",
+          "bar": "Cbadd9"
+        },
+        {
+          "rh": "Gb5+Bb4/2.@0.416;pedal=change;chordVel=0.412",
+          "lh": "Bb2/4@0.29;pedal=change Gb3+Db4/2@0.2",
+          "glock": "r/4 Db6/8@0.274 Gb6/4.@0.453",
+          "choir": "Db4+Gb4+Bb4/2.@0.36",
+          "cello": "Bb2/2.@0.38",
+          "bar": "Ebm7/Bb"
+        },
+        {
+          "rh": "F5/4.@0.504;pedal=change Eb5/8@0.271;pedal=up C5/4@0.322;pedal=change",
+          "lh": "A2/4@0.29;pedal=change F3+Eb4/2@0.2;arp=up",
+          "choir": "Eb4+A4/2.@0.34",
+          "cello": "A2/2.@0.38",
+          "bar": "tempo=59 F7/A"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home: bells and piano meet",
+      "bars": [
+        {
+          "rh": "r/4.;pedal=up F4/8@0.27;pedal=down Bb4/8@0.614 C5/8@0.442",
+          "lh": "Bb2+F3+C4/2.@0.29;pedal=change;arp=up",
+          "cello": "Bb2/2.@0.36;1)",
+          "bar": "tempo=66 Bbmadd9"
+        },
+        {
+          "rh": "F5/2.@0.636;pedal=change",
+          "lh": "Gb2/8@0.31;pedal=change Db3/8@0.22 Bb3/2@0.24",
+          "glock": "r/4 C6/8@0.337 F6/4.@0.38",
+          "cloud": "Gb3+Db4+F4/2.~Db4@0.38",
+          "bar": "Gbmaj7"
+        },
+        {
+          "rh": "r/4.;pedal=up F4/8@0.334;pedal=down Bb4/8@0.759 C5/8@0.546",
+          "lh": "F2/4@0.34;pedal=change Ab3+Db4/2@0.23",
+          "cel": "r/4. F6/8@0.46 C6/8@0.48 Bb5/8@0.5",
+          "cloud": "F3+Ab3+Db4/2.~Ab3@0.42",
+          "bar": "Db/F"
+        },
+        {
+          "rh": "Ab5+C5/4.@0.804;pedal=change;chordVel=0.364 Gb5/8@0.442;pedal=up Eb5+Gb4/4@0.38;pedal=change;chordVel=0.227",
+          "lh": "Ab2/8@0.38;pedal=change Eb3/8@0.27 C4/4@0.28 Eb4/4@0.23",
+          "cel": "Ab5/2@0.54 r/4",
+          "cloud": "Eb3+Ab3+C4/2.@0.44",
+          "bar": "Ab7"
+        },
+        {
+          "rh": "F5+Ab4/2.@0.614;pedal=change;chordVel=0.346",
+          "lh": "Gb2/8@0.33;pedal=change Db3/8@0.24 Ab3/8@0.25 Bb3/8@0.26 Db4/4@0.23",
+          "glock": "r/4 Ab6/8@0.355 F6/8@0.33 Db6/4@0.274",
+          "cloud": "Bb3+Db4+F4/2.~Db4@0.42",
+          "cello": "Bb3/2@0.44;(1 Ab3/4@0.42",
+          "bar": "Gbmaj9"
+        },
+        {
+          "rh": "r/8;pedal=up Ab4/8@0.452;pedal=down Db5/8@0.311 Eb5/8@0.388;pedal=change F5/8@0.592 Eb5/8@0.342;pedal=change",
+          "lh": "F2/4@0.32;pedal=change Db3/4@0.23 Ab3/4@0.21",
+          "cloud": "F3+Ab3+Db4/2.@0.42",
+          "cello": "F3/2@0.44 Ab3/4@0.44",
+          "bar": "Db/F"
+        },
+        {
+          "rh": "Db5+Gb4/2@0.326;pedal=change;chordVel=0.213 C5/4@0.38;pedal=change",
+          "lh": "Eb2/4@0.32;pedal=change Bb2+Gb3/4@0.22 F2+Eb3/4@0.24",
+          "cloud": "Gb3+Bb3+Db4/2~Bb3@0.4 F3+Bb3+C4/4@0.36",
+          "choir": "Db4+Gb4/2@0.32 C4+Eb4/4@0.28",
+          "cello": "Gb3/2@0.42 F3/4@0.38",
+          "bar": "tempo=64 Ebm7 F7sus4@3"
+        },
+        {
+          "rh": "Bb4+F4/2.@0.602;pedal=change;chordVel=0.157;pedalAt=143:up",
+          "lh": "Gb2/8@0.3;pedal=change Db3/8@0.21 F3/4@0.22 Ab2+Eb3/4@0.23;pedalAt=47:up",
+          "glock": "r/4. F5/8@0.34 Bb5/8@0.381 C6/8@0.426",
+          "cloud": "Gb3+Bb3+Db4/2~Bb3@0.38 Ab3+Bb3+Eb4/4@0.36",
+          "choir": "Bb3+F4/2.@0.3",
+          "cello": "Gb3/2.@0.38;1)",
+          "bar": "tempo=62 Gbmaj7 Absus2@3"
+        }
+      ]
+    }
+  ]
+}

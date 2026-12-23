@@ -1,0 +1,270 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Apricot Lantern",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 62, "key": "A major", "timeSig": [3, 4]},
+  "seed": 160622,
+  "form": ["refrain", "opened", "middle", "home"],
+  "tracks": [
+    {"id": "bells", "name": "Main melody: glass bells", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.5, "decay": 2, "release": 0.9, "noise": 0.015}}, "mix": {"gainDb": 5.721, "pan": 0.05, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "flute", "name": "Flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"release": 0.25, "breath": 0.1, "vibratoDepth": 10}}, "mix": {"gainDb": 1.721, "pan": -0.18, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.42, "decay": 1.8, "release": 0.8}}, "mix": {"gainDb": -0.279, "pan": 0.24, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "str", "name": "Warm strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.36, "release": 0.95, "players": 8}}, "mix": {"gainDb": -2.279, "pan": -0.08, "reverbSend": 0.45, "mute": false, "solo": false}, "clef": "alto"},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.38, "release": 0.6, "vibrato": 9}}, "mix": {"gainDb": 3.721, "pan": 0.1, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.2, "preDelayMs": 24, "damping": 0.42, "wet": 0.45},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "refrain",
+      "name": "Refrain: bells and harp",
+      "bars": [
+        {
+          "bells": "E5/4.@0.5 F#5/8@0.46 C#6/4@0.66",
+          "harp": "A2/4@0.5;pedal=down E3/4@0.3 B3/4@0.3",
+          "bar": "Aadd9"
+        },
+        {
+          "bells": "B5/2.@0.56",
+          "harp": "G#2/4@0.44;pedal=change B3/8@0.32 E4/8@0.36 G#4/4@0.42",
+          "bar": "E/G#"
+        },
+        {
+          "bells": "E5/4.@0.46 F#5/8@0.44 A5/4@0.56",
+          "harp": "F#2/4@0.44;pedal=change C#3/4@0.28 A3/4@0.28",
+          "bar": "F#m7"
+        },
+        {
+          "bells": "G#5/2.@0.48",
+          "harp": "C#3/8@0.42;pedal=change G#3/8@0.28 B3/4@0.34 E4/4@0.38",
+          "bar": "C#m7"
+        },
+        {
+          "bells": "A5/8@0.48 B5/8@0.54 C#6/4@0.62 E6/4@0.74",
+          "harp": "D3+A3+C#4/2.@0.46;pedal=change;arp=up",
+          "str": "A3+C#4+F#4/2.@0.34;(1;chordVel=0.34,0.26",
+          "bar": "Dmaj9"
+        },
+        {
+          "bells": "D6/4.@0.68 C#6/8@0.52 A5/4@0.52",
+          "harp": "B2/4@0.46;pedal=change F#3/8@0.3 A3/8@0.3 D4/4@0.34",
+          "str": "A3+D4+F#4/2.@0.38;chordVel=0.38,0.28",
+          "bar": "Bm7"
+        },
+        {
+          "bells": "B5/4@0.56 A5/4@0.5 F#5/4@0.44",
+          "harp": "C#3/4@0.42;pedal=change E3+A3/4@0.28 F#3/4@0.32",
+          "str": "A3+C#4+E4/2@0.36;chordVel=0.36,0.36 A3+D4+F#4/4@0.32;chordVel=0.32,0.24",
+          "bar": "A/C# D@3"
+        },
+        {
+          "bells": "E5/2.@0.42",
+          "harp": "E2/8@0.42;pedal=change B2/8@0.26 E3/4@0.32 B3/4@0.3",
+          "str": "A3+B3+E4/2@0.3;chordVel=0.3,0.3 G#3+B3+E4/4@0.22;1);chordVel=0.26,0.26",
+          "bar": "Esus4 E@3"
+        }
+      ]
+    },
+    {
+      "id": "opened",
+      "name": "Refrain opened: strings, cello, flute answers",
+      "bars": [
+        {
+          "bells": "E5/4.@0.56 F#5/8@0.52 C#6+E5/4@0.72;chordVel=0.34",
+          "harp": "A2/8@0.5;pedal=change E3/8@0.3 B3/8@0.32 C#4/8@0.34 E4/4@0.38",
+          "str": "A3+C#4+E4/2.@0.36;(1;chordVel=0.36,0.36",
+          "cello": "A2/2.@0.46;(1",
+          "bar": "Aadd9"
+        },
+        {
+          "bells": "B5+G#5/2.@0.6;chordVel=0.36",
+          "flute": "r/4 E5/8@0.4;(1 F#5/8@0.44 G#5/4@0.46",
+          "harp": "G#2/8@0.46;pedal=change E3/8@0.28 B3/2@0.34",
+          "str": "G#3+B3+E4/2.@0.28;chordVel=0.38,0.38",
+          "cello": "G#2/2.@0.46",
+          "bar": "E/G#"
+        },
+        {
+          "bells": "E5/4.@0.52 F#5/8@0.5 A5/4@0.62",
+          "flute": "C#5/2@0.42;1) r/4",
+          "harp": "F#2/8@0.46;pedal=change C#3/8@0.28 E3/8@0.3 A3/8@0.32 C#4/4@0.36",
+          "str": "A3+C#4+E4/2.@0.38;1);chordVel=0.38,0.38",
+          "cello": "F#2/2.@0.48;1)",
+          "bar": "F#m7"
+        },
+        {
+          "bells": "G#5/2.@0.54",
+          "flute": "r/4 B4/8@0.4;(1 C#5/8@0.42 E5/4@0.48",
+          "harp": "C#3/4@0.44;pedal=change G#3/8@0.32 B3/4.@0.32",
+          "str": "G#3+B3+E4/2.@0.3;(1;chordVel=0.4,0.4",
+          "cello": "C#3/2.@0.48;(1",
+          "bar": "C#m7"
+        },
+        {
+          "bells": "A5/8@0.54 C#6/8@0.6 E6/4@0.7 F#6+C#6/4@0.84;chordVel=0.4",
+          "flute": "F#5/2.@0.46",
+          "harp": "D3+A3+E4/4.@0.5;pedal=change;arp=up F#4/8@0.36 A4/4@0.4",
+          "str": "F#3+A3+C#4+E4/2.@0.46;chordVel=0.48,0.48,0.46",
+          "cello": "D3/2.@0.54",
+          "bar": "Dmaj9"
+        },
+        {
+          "bells": "E6/4.@0.74 D6/8@0.6 B5/4@0.62",
+          "flute": "G#5/2.@0.32",
+          "harp": "D3/4@0.44;pedal=change B3/8@0.34 E4/8@0.34 G#4/4@0.36",
+          "str": "E3+G#3+B3+E4/2.@0.46;chordVel=0.34,0.46,0.46",
+          "cello": "D3/2.@0.52",
+          "bar": "E/D"
+        },
+        {
+          "bells": "C#6+E5/2@0.68;chordVel=0.32 A5/4@0.52",
+          "flute": "E5/2@0.42 F#5/4@0.4;1)",
+          "harp": "C#3/4@0.42;pedal=change A3+E4/4@0.32 F#3+D4/4@0.34",
+          "str": "E3+A3+C#4/2@0.42;chordVel=0.42,0.42 F#3+A3+D4/4@0.4;chordVel=0.4,0.4",
+          "cello": "C#3/2@0.5 D3/4@0.48",
+          "bar": "A/C# D@3"
+        },
+        {
+          "bells": "B5/2.@0.6",
+          "harp": "E2/8@0.46;pedal=change B2/8@0.28 E3/8@0.3 B3/8@0.34 E4/8@0.38 G#4/8@0.42",
+          "str": "A3+B3+F#4/2@0.4;chordVel=0.4,0.3 G#3+B3+E4/4@0.26;1);chordVel=0.34,0.34",
+          "cello": "E3/4@0.46 E2/2@0.44;1)",
+          "bar": "E9sus4 E@3"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle: the flute sings",
+      "bars": [
+        {
+          "flute": "A5/4.@0.56;(1 G#5/8@0.5 E5/4@0.54",
+          "harp": "F#2+C#3/4@0.46;pedal=change A4/8@0.34 E4/8@0.32 C#4/4@0.32",
+          "str": "A3+C#4+E4/2.@0.38;(1;chordVel=0.38,0.38",
+          "cello": "F#2/2.@0.5;(1",
+          "bar": "F#m9"
+        },
+        {
+          "bells": "r/4 A5/8@0.38 B5/8@0.42 C#6/4@0.5",
+          "flute": "F#5/2@0.6;1) r/4",
+          "harp": "D3/4@0.44;pedal=change F#4/8@0.32 C#4/8@0.32 A3/4@0.3",
+          "str": "A3+C#4+F#4/2.@0.42;chordVel=0.42,0.3",
+          "cello": "D3/2.@0.52",
+          "bar": "Dmaj7"
+        },
+        {
+          "flute": "G#5/4.@0.5;(1 F#5/8@0.48 C#5/4@0.54",
+          "harp": "C#3/4@0.44;pedal=change G#4/8@0.32 E4/8@0.32 B3/4@0.32",
+          "str": "G#3+B3+E4/2.@0.32;chordVel=0.42,0.42",
+          "cello": "C#3/2.@0.5",
+          "bar": "C#m7"
+        },
+        {
+          "flute": "D5/4@0.52 E5/8@0.56 F#5/8@0.6 A5/4@0.62",
+          "harp": "B2+F#3+A3+D4/2.@0.42;pedal=change;arp=up",
+          "str": "F#3+A3+D4/2.@0.44;1);chordVel=0.44,0.46",
+          "cello": "B2/2@0.52 A2/4@0.5",
+          "bar": "Bm7"
+        },
+        {
+          "flute": "B5/2@0.74 A5/8@0.62 B5/8@0.7",
+          "harp": "G2+D3/8@0.5;pedal=change B3/8@0.34 D4/8@0.36 F#4/8@0.4 D4/4@0.32",
+          "str": "G3+B3+D4+F#4/2.@0.52;(1;chordVel=0.54,0.54,0.4",
+          "cello": "G2/2.@0.6",
+          "bar": "Gmaj7"
+        },
+        {
+          "flute": "D6/4.@0.82 C#6/8@0.68 A5/8@0.6;1) r/8",
+          "harp": "F#2+D3/8@0.5;pedal=change A3/8@0.34 D4/8@0.36 F#4/8@0.4 A4/4@0.42",
+          "str": "F#3+A3+D4+A4/2.@0.54;chordVel=0.54,0.54,0.4",
+          "cello": "F#2/2.@0.6",
+          "bar": "D/F#"
+        },
+        {
+          "flute": "C#6/2@0.68;(1 A5/4@0.52",
+          "harp": "E2+B2+A3+D4/2.@0.44;pedal=change;arp=up",
+          "str": "F#3+A3+D4+F#4/2.@0.46;chordVel=0.46,0.46,0.32",
+          "cello": "E2/2.@0.54",
+          "bar": "E13sus4"
+        },
+        {
+          "flute": "B5/2@0.5;1) r/4",
+          "harp": "r/8;pedal=change B3/8@0.3 E4/2@0.3",
+          "str": "E3+G#3+B3+E4/2@0.34;1);chordVel=0.26,0.36,0.36 r/4",
+          "cello": "E2/2@0.42;1) r/4",
+          "bar": "E"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Return: bells, then flute in unison, home",
+      "bars": [
+        {
+          "bells": "E5/4.@0.48 F#5/8@0.46 C#6/4@0.64",
+          "harp": "A2/4@0.46;pedal=change E3+B3/2@0.28",
+          "bar": "Aadd9"
+        },
+        {
+          "bells": "B5+E5/2.@0.56;chordVel=0.32 v2: r/4 C#7/8@0.24 B6/4.@0.26",
+          "harp": "G#2/4.@0.42;pedal=change E4/8@0.32 G#4/4@0.34",
+          "bar": "E/G#"
+        },
+        {
+          "bells": "E5/4.@0.5 F#5/8@0.5 A5/4@0.62",
+          "flute": "E5/4.@0.36;(1 F#5/8@0.38 A5/4@0.42",
+          "harp": "F#2/8@0.44;pedal=change C#3/8@0.28 A3/4@0.32 C#4/4@0.34",
+          "str": "A3+C#4+E4/2.@0.26;(1;chordVel=0.26,0.26",
+          "bar": "F#m7"
+        },
+        {
+          "bells": "G#5/2.@0.56",
+          "flute": "G#5/2@0.32;1) r/4",
+          "harp": "C#3/4.@0.42;pedal=change G#3/4.@0.3",
+          "str": "G#3+B3+E4/2.@0.26;chordVel=0.34,0.34",
+          "cello": "C#3/4@0.46;(1 E3/4@0.5 G#3/4@0.54",
+          "bar": "C#m7"
+        },
+        {
+          "bells": "A5/8@0.56 B5/8@0.62 C#6/4@0.7 E6+A5+E7/4@0.84;chordVel=0.42,0.26",
+          "flute": "A5/8@0.42;(1 B5/8@0.46 C#6/4@0.52 E6/4@0.58",
+          "harp": "D2+A2+F#3+C#4/4.@0.38;pedal=change;arp=up E4/8@0.34 A4/4@0.4",
+          "str": "F#3+A3+C#4+F#4/2.@0.5;chordVel=0.5,0.5,0.34",
+          "cello": "A3/2.@0.54",
+          "bar": "Dmaj9"
+        },
+        {
+          "bells": "D6/4.@0.74 C#6/8@0.56 A5/4@0.54",
+          "flute": "D6/4.@0.5 C#6/8@0.42 A5/4@0.36;1)",
+          "harp": "B2+F#3/4@0.42;pedal=change A3/8@0.32 D4/4.@0.32",
+          "str": "F#3+A3+D4/2.@0.42;chordVel=0.42,0.42",
+          "cello": "F#3/2@0.52 D3/4@0.44;1)",
+          "bar": "Bm7"
+        },
+        {
+          "bells": "E5/4.@0.46 F#5/8@0.42 B5/4@0.54",
+          "harp": "E2+B2/2.@0.38;pedal=change",
+          "str": "E3+A3+D4/2.@0.3;chordVel=0.3,0.3",
+          "cello": "E2/2.@0.38;(1",
+          "bar": "tempo=59 E9sus4"
+        },
+        {
+          "bells": "A5+C#5/2.@0.46;chordVel=0.28 v2: r/4 E6/2@0.2",
+          "harp": "A2+E3+A3+C#4/2.@0.36;pedal=up;arp=up",
+          "str": "E3+A3+C#4/2.@0.32;1);chordVel=0.32,0.34",
+          "cello": "A2/2.@0.4;1)",
+          "bar": "tempo=54 A"
+        }
+      ]
+    }
+  ]
+}

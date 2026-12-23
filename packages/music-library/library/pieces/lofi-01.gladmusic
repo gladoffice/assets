@@ -1,0 +1,207 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Rain in Graphite",
+    "authors": [{"name": "Claude Fable 5.2 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 70, "key": "C minor", "timeSig": [4, 4]},
+  "seed": 70116,
+  "form": ["strokes", "shading", "window", "darker"],
+  "tracks": [
+    {"id": "rain", "name": "Main melody: piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.17, "decay": 1.05, "release": 0.24}}, "mix": {"gainDb": 6.902, "pan": -0.1, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "shells", "name": "Shells: epiano", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 0.7, "indexDecay": 6, "decay": 1.3, "release": 0.18, "tine": 0.012}}, "mix": {"gainDb": -0.098, "pan": 0.16, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "bottom", "name": "Low line: fingerBass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.16, "release": 0.08, "cutoff": 1150, "damping": 0.42}}, "mix": {"gainDb": 4.902, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}},
+    {"id": "kick", "name": "Pulse: kickDrum", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "kickDrum", "params": {"head": 2, "decay": 0.75, "brightness": 0.2}}, "mix": {"gainDb": 3.902, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}},
+    {"id": "snare", "name": "Brush: snareDrum", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "snareDrum", "params": {"snare": 4, "decay": 0.7, "brightness": 0.16}}, "mix": {"gainDb": 4.902, "pan": 0.08, "reverbSend": 0.12, "mute": false, "solo": false}},
+    {"id": "hats", "name": "Ticks: hiHat", "kind": "notes", "instrument": {"preset": "hiHat", "params": {"decay": 0.6, "brightness": 0.2}}, "mix": {"gainDb": 2.902, "pan": -0.3, "reverbSend": 0.08, "mute": false, "solo": false}},
+    {"id": "hiss", "name": "Flecks: shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "shaker", "params": {"decay": 0.5, "brightness": 0.2}}, "mix": {"gainDb": 3.902, "pan": 0.32, "reverbSend": 0.06, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.1, "preDelayMs": 8, "damping": 0.7, "wet": 0.2},
+    "driveDb": 1.5,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "strokes",
+      "name": "First strokes",
+      "bars": [
+        {
+          "rain": "G5/4.@0.551 Eb5/8@0.553 D5/4@0.485 Bb4/8@0.472 G4/8@0.482",
+          "shells": "r/8 Eb3+Bb3+D4/4.@0.412 Eb3+Bb3+D4/4.@0.356 r/8",
+          "bottom": "C2/4.@0.545 C2/8@0.402 r/8 G2/8@0.376 Bb2/4@0.46",
+          "kick": "drums steps=0.59,0,0,0,0,0,0,0.281,0.416,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.389,0,0,0.135,0,0,0,0,0.478,0,0,0",
+          "hats": "r/4;3:2/8 Gb2/8@0.265 r/4;3:2/8 Gb2/8@0.189 Gb2/4@0.17;3:2/8 Gb2/8@0.246 r/4;3:2/8 Gb2/8@0.225",
+          "bar": "Cm9"
+        },
+        {
+          "rain": "r/8 C5/8@0.587 Bb4/8@0.5 G4/8@0.508 F4/4@0.481 D4/4@0.519",
+          "shells": "C3+G3+Bb3/4.@0.394 r/4 F3+Bb3+D4/4.@0.347",
+          "bottom": "Ab1/4.@0.575 Ab1/8@0.369 G1/4.@0.52 D2/8@0.422",
+          "kick": "drums steps=0.572,0,0,0,0,0,0,0,0,0,0.387,0,0,0,0,0.248",
+          "snare": "drums steps=0,0,0,0,0.401,0,0,0,0,0,0,0,0.478,0,0,0.143",
+          "hats": "r/4;3:2/8 Gb2/8@0.27 r/4;3:2/8 Gb2/8@0.227 r/4;3:2/8 Gb2/8@0.282 r/4;3:2/8 Ab2/8@0.239",
+          "hiss": "drums steps=0,0,0,0.214,0,0,0,0,0,0,0,0.134,0,0,0,0",
+          "bar": "Abmaj9 Gm7@3"
+        },
+        {
+          "rain": "Ab4/4.@0.571 G4/8@0.553 F4/8@0.509 C4/4@0.479 D4/8@0.472",
+          "shells": "r/8 Ab3+Eb4+G4/4.@0.419 Ab3+D4+G4/4.@0.36 r/8",
+          "bottom": "F2/4.@0.561 F2/8@0.377 Bb1/4.@0.491 D2/8@0.441",
+          "kick": "drums steps=0.581,0,0,0,0,0,0,0.297,0.426,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.402,0,0,0.141,0,0,0,0,0.487,0,0,0",
+          "hats": "r/4;3:2/8 Gb2/8@0.286 r/4;3:2/8 Gb2/8@0.228 Gb2/4@0.173;3:2/8 Gb2/8@0.237 r/4;3:2/8 Gb2/8@0.233",
+          "bar": "Fm9 Bb13@3"
+        },
+        {
+          "rain": "Bb4/4@0.551 G4/8@0.559 Eb4/8@0.472 D4/4.@0.488 B3/8@0.511",
+          "shells": "G3+D4+F4/4.@0.384 r/4 F3+Ab3+B3/4.@0.346",
+          "bottom": "Eb2/4.@0.548 Eb2/8@0.402 G1/4.@0.498 B1/8@0.416",
+          "kick": "drums steps=0.574,0,0,0,0,0,0,0,0,0,0.402,0,0,0,0,0.255",
+          "snare": "drums steps=0,0,0,0,0.393,0,0,0,0,0,0,0,0.487,0,0,0.151",
+          "hats": "r/4;3:2/8 Gb2/8@0.282 r/4;3:2/8 Gb2/8@0.201 r/4;3:2/8 Gb2/8@0.248 r/4;3:2/8 Ab2/8@0.243",
+          "hiss": "drums steps=0,0,0,0.21,0,0,0,0,0,0,0,0.135,0,0,0,0",
+          "bar": "Ebmaj9 G7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "shading",
+      "name": "Shading",
+      "bars": [
+        {
+          "rain": "F5/4@0.617 Eb5/8@0.633 C5/8@0.531 Bb4/4.@0.541 F4/8@0.559",
+          "shells": "r/8 Eb3+F3+Bb3/4.@0.463 F3+Bb3+Eb4/4.@0.416 r/8",
+          "bottom": "C2/4.@0.623 C2/8@0.396 Bb1/4.@0.547 F2/8@0.457",
+          "kick": "drums steps=0.661,0,0,0,0,0,0,0.315,0.465,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.433,0,0,0.148,0,0,0,0,0.52,0,0,0",
+          "hats": "r/4;3:2/8 Gb2/8@0.289 r/4;3:2/8 Gb2/8@0.235 Gb2/4@0.232;3:2/8 Gb2/8@0.266 r/4;3:2/8 Gb2/8@0.207",
+          "hiss": "drums steps=0,0,0,0,0,0,0.22,0,0,0,0,0,0,0.136,0,0",
+          "bar": "Cm11 Bbsus4@3"
+        },
+        {
+          "rain": "r/8 Eb5/8@0.63 C5/8@0.522 Ab4/8@0.567 G4/4.@0.529 Eb4/8@0.565",
+          "shells": "C3+Eb3+G3/4.@0.458 r/4 Bb3+D4+Eb4/4.@0.4",
+          "bottom": "Ab1/4.@0.624 Ab1/8@0.441 G1/4.@0.544 Eb2/8@0.448",
+          "kick": "drums steps=0.642,0,0,0,0,0,0,0,0,0,0.433,0,0,0,0,0.283",
+          "snare": "drums steps=0,0,0,0,0.449,0,0,0,0,0,0,0,0.513,0,0,0.16",
+          "hats": "r/4;3:2/8 Gb2/8@0.307 r/4;3:2/8 Gb2/8@0.25 r/4;3:2/8 Gb2/8@0.274 r/4;3:2/8 Ab2/8@0.275",
+          "hiss": "drums steps=0,0,0,0.229,0,0,0,0,0,0,0,0.153,0,0,0,0",
+          "bar": "Abmaj7 Ebmaj7/G@3"
+        },
+        {
+          "rain": "C5/8@0.644 Ab4/8@0.639 F4/4@0.57 D4/8@0.534 B3/8@0.534 Ab3/4@0.531",
+          "shells": "r/8 F3+Ab3+C4/4.@0.464 F3+Ab3+B3/4.@0.398 r/8",
+          "bottom": "D2/4.@0.633 D2/8@0.433 G1/4.@0.549 B1/8@0.485",
+          "kick": "drums steps=0.646,0,0,0,0,0,0,0.312,0.456,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.442,0,0,0.14,0,0,0,0,0.527,0,0,0",
+          "hats": "r/4;3:2/8 Gb2/8@0.308 r/4;3:2/8 Gb2/8@0.241 Gb2/4@0.197;3:2/8 Gb2/8@0.289 r/4;3:2/8 Gb2/8@0.219",
+          "hiss": "drums steps=0,0,0,0,0,0,0.202,0,0,0,0,0,0,0.138,0,0",
+          "bar": "Dm7b5 G7b9@3"
+        },
+        {
+          "rain": "G4/2@0.605 E4/8@0.611 Db4/8@0.549 Bb3/4@0.55",
+          "shells": "Eb3+Bb3+D4/4.@0.451 r/4 E3+Bb3+Db4/4.@0.407",
+          "bottom": "C2/4.@0.617 C2/8@0.412 C2/4.@0.588 E2/8@0.48",
+          "kick": "drums steps=0.624,0,0,0,0,0,0,0,0,0,0.434,0,0,0,0,0.279",
+          "snare": "drums steps=0,0,0,0,0.449,0,0,0,0,0,0,0,0.52,0,0,0.164",
+          "hats": "r/4;3:2/8 Gb2/8@0.288 r/4;3:2/8 Gb2/8@0.227 r/4;3:2/8 Gb2/8@0.295 r/4;3:2/8 Ab2/8@0.232",
+          "hiss": "drums steps=0,0,0,0.227,0,0,0,0,0,0,0,0.143,0,0,0,0",
+          "bar": "Cm9 C7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "window",
+      "name": "Window",
+      "bars": [
+        {
+          "rain": "Bb4/2@0.401 Ab4/4@0.424 Eb4/4@0.349",
+          "shells": "Ab3+Bb3+Eb4/2.@0.3 r/4",
+          "bottom": "F2/2.@0.406 C2/8@0.261 Eb2/8@0.3",
+          "kick": "drums steps=0.347,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.263,0,0,0",
+          "hats": "r/4 r/4;3:2/8 Gb2/8@0.162 r/4 r/4;3:2/8 Gb2/8@0.166",
+          "bar": "Fm11"
+        },
+        {
+          "rain": "r/4 C5/4@0.412 Ab4/4@0.388 F4/8@0.386 Db4/8@0.364",
+          "shells": "F3+Ab3+C4/2.@0.256 r/4",
+          "bottom": "Db2/2.@0.392 Ab1/8@0.256 Db2/8@0.305",
+          "kick": "drums steps=0.348,0,0,0,0,0,0,0,0,0,0.222,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.253,0,0,0",
+          "hats": "r/4 r/4;3:2/8 Gb2/8@0.182 r/4 r/4;3:2/8 Gb2/8@0.167",
+          "bar": "Dbmaj7"
+        },
+        {
+          "rain": "D5/4.@0.406 G4/8@0.417 Bb4/4@0.374 Eb4/4@0.352",
+          "shells": "G3+Bb3+D4/2@0.281 Eb3+Ab3+Bb3/2@0.29",
+          "bottom": "Eb2/2@0.388 Ab1/4.@0.368 Eb2/8@0.294",
+          "kick": "drums steps=0.338,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.251,0,0,0",
+          "hats": "r/4 r/4;3:2/8 Gb2/8@0.195 r/4 r/4;3:2/8 Gb2/8@0.179",
+          "bar": "Ebmaj7 Absus2@3"
+        },
+        {
+          "rain": "F4/4@0.399 D4/4@0.41 Eb4/8@0.384 B3/8@0.358 G3/4@0.353",
+          "shells": "F3+Bb3+D4/2@0.255 F3+B3+Eb4/2@0.283",
+          "bottom": "G1/2@0.372 G1/4.@0.344 G2/8@0.269",
+          "kick": "drums steps=0.35,0,0,0,0,0,0,0,0,0,0.204,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.257,0,0,0",
+          "hats": "r/4 r/4;3:2/8 Gb2/8@0.185 r/4 r/4;3:2/8 Gb2/8@0.173",
+          "bar": "Gm7 G7#5@3"
+        }
+      ]
+    },
+    {
+      "id": "darker",
+      "name": "Darker lines",
+      "bars": [
+        {
+          "rain": "G5/8@0.588 F5/8@0.597 Eb5/4@0.5 C5/8@0.523 D5/4@0.506 G4/8@0.528",
+          "shells": "r/8 C3+G3+Bb3/4.@0.441 Ab3+D4+G4/4.@0.376 r/8",
+          "bottom": "Ab1/4.@0.593 Ab1/8@0.397 Bb1/4.@0.528 F2/8@0.43",
+          "kick": "drums steps=0.628,0,0,0,0,0,0,0.297,0.433,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.42,0,0,0.129,0,0,0,0,0.51,0,0,0",
+          "hats": "r/4;3:2/8 Gb2/8@0.3 r/4;3:2/8 Gb2/8@0.21 Gb2/4@0.199;3:2/8 Gb2/8@0.258 r/4;3:2/8 Gb2/8@0.228",
+          "hiss": "drums steps=0,0,0,0,0,0,0.198,0,0,0,0,0,0,0.12,0,0",
+          "bar": "Abmaj9 Bb13@3"
+        },
+        {
+          "rain": "r/8 D5/8@0.616 Bb4/8@0.511 A4/8@0.54 G4/4@0.538 E4/8@0.525 Db4/8@0.538",
+          "shells": "F3+Bb3+D4/4.@0.412 r/4 E3+Bb3+Db4/4.@0.36",
+          "bottom": "G1/4.@0.573 G1/8@0.386 C2/4.@0.516 E2/8@0.443",
+          "kick": "drums steps=0.6,0,0,0,0,0,0,0,0,0,0.425,0,0,0,0,0.262",
+          "snare": "drums steps=0,0,0,0,0.416,0,0,0,0,0,0,0,0.495,0,0,0.149",
+          "hats": "r/4;3:2/8 Gb2/8@0.256 r/4;3:2/8 Gb2/8@0.216 r/4;3:2/8 Gb2/8@0.295 r/4;3:2/8 Ab2/8@0.261",
+          "hiss": "drums steps=0,0,0,0.21,0,0,0,0,0,0,0,0.131,0,0,0,0",
+          "bar": "Gm7 C7b9@3"
+        },
+        {
+          "rain": "C5/4.@0.587 Ab4/8@0.576 F4/8@0.534 G4/4@0.541 D4/8@0.543",
+          "shells": "r/8 Ab3+C4+Eb4/4.@0.426 G3+Bb3+D4/4.@0.415 r/8",
+          "bottom": "F2/4.@0.598 F2/8@0.375 Eb2/4.@0.543 Eb2/8@0.451",
+          "kick": "drums steps=0.629,0,0,0,0,0,0,0.312,0.44,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.409,0,0,0.13,0,0,0,0,0.491,0,0,0",
+          "hats": "r/4;3:2/8 Gb2/8@0.277 r/4;3:2/8 Gb2/8@0.205 Gb2/4@0.22;3:2/8 Gb2/8@0.259 r/4;3:2/8 Gb2/8@0.227",
+          "hiss": "drums steps=0,0,0,0,0,0,0.189,0,0,0,0,0,0,0.126,0,0",
+          "bar": "Fm7 Ebmaj7@3"
+        },
+        {
+          "rain": "Ab4/4@0.581 F4/8@0.588 D4/8@0.542 Eb4/8@0.539 G4/8@0.517 B4/8@0.526 D5/8@0.524",
+          "shells": "F3+Ab3+C4/2@0.411 F3+B3+Eb4/4@0.415 r/4",
+          "bottom": "D2/4.@0.592 D2/8@0.419 G1/4.@0.551 B1/8@0.419",
+          "kick": "drums steps=0.593,0,0,0,0,0,0,0.307,0.436,0,0,0,0,0,0.395,0",
+          "snare": "drums steps=0,0,0,0,0.42,0,0,0,0,0,0,0.21,0.493,0,0,0.31",
+          "hats": "r/4;3:2/8 Gb2/8@0.301 r/4;3:2/8 Gb2/8@0.24 r/4;3:2/8 Gb2/8@0.279 r/4;3:2/8 Ab2/8@0.258",
+          "hiss": "drums steps=0,0,0,0.218,0,0,0,0,0,0,0,0.144,0,0,0,0",
+          "bar": "Dm7b5 G7#5@3"
+        }
+      ]
+    }
+  ]
+}

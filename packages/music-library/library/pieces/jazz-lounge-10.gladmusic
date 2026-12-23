@@ -1,0 +1,345 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Wool and Walnut",
+    "authors": [{"name": "Gemini 4 Neon xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 96, "key": "Bb minor", "timeSig": [3, 4]},
+  "seed": 2026121610,
+  "form": ["intro", "a", "b", "ab", "ending"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: vibraphone", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.33, "decay": 1.25, "release": 0.22, "noise": 0.012, "tremolo": 0.2, "tremoloRate": 4.4}}, "mix": {"gainDb": 4.491, "pan": -0.15, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "piano", "name": "Hushed piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.21, "decay": 1.25, "release": 0.28, "stretch": 0.85}}, "mix": {"gainDb": 4.291, "pan": 0.19, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "epiano", "name": "Electric piano comping", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 0.8, "indexDecay": 5.2, "decay": 1.7, "release": 0.2, "tine": 0.018}}, "mix": {"gainDb": -4.709, "pan": -0.25, "reverbSend": 0.15, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.29, "release": 0.16, "vibrato": 0}}, "mix": {"gainDb": -0.409, "pan": -0.02, "reverbSend": 0.06, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "ride", "name": "Ride", "kind": "notes", "instrument": {"preset": "ride", "params": {"decay": 0.72, "brightness": 0.22, "level": 0.68}}, "mix": {"gainDb": -0.109, "pan": 0.28, "reverbSend": 0.1, "mute": false, "solo": false}},
+    {"id": "brush", "name": "Brushed snare", "kind": "notes", "instrument": {"preset": "snare", "params": {"tone": 162, "noise": 0.8, "body": 0.14, "noiseDecay": 18, "toneDecay": 38}}, "mix": {"gainDb": -3.209, "pan": -0.1, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "kick", "name": "Soft kick", "kind": "notes", "instrument": {"preset": "kickDrum", "params": {"head": 2, "decay": 0.44, "brightness": 0.16, "level": 0.72}}, "mix": {"gainDb": 3.091, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.15, "preDelayMs": 12, "damping": 0.68, "wet": 0.24},
+    "driveDb": 0.8,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: Hearthlight",
+      "mix": {"lead": {"gainDb": -1}, "epiano": {"gainDb": -1}, "bass": {"gainDb": -1}},
+      "bars": [
+        {
+          "lead": "F4/4.@0.524 Eb4/8@0.491 Db4/4@0.52",
+          "epiano": "C3+Db3+Eb3+Ab3/2@0.382 r/4;3:2/8 C3+Db3+F3+Ab3/8@0.313",
+          "bass": "Bb1/2@0.558;pizz F2/4@0.468;pizz",
+          "brush": "r/4 r/4 D2/4@0.152",
+          "kick": "C2/4@0.225 r/4 r/4",
+          "bar": "Bbm11"
+        },
+        {
+          "lead": "C4/4@0.514;3:2/8 Db4/8@0.499 Eb4/4@0.527 Ab4/4@0.548",
+          "piano": "r/2 Db4/4@0.376;3:2/8 C4/8@0.324",
+          "epiano": "C3+Db3+F3+Ab3/4@0.367 r/4;3:2/8 Db3+F3+Ab3+C4/8@0.334 r/4",
+          "bass": "Ab1/2@0.533;pizz Eb2/4@0.463;pizz",
+          "brush": "r/4 D2/4@0.146 D2/4@0.152;3:2/8 D2/8@0.106",
+          "bar": "Bbm7/Ab"
+        },
+        {
+          "lead": "Bb4/2@0.558 Ab4/4@0.521",
+          "piano": "r/4 Eb4/4@0.403 Db4/4@0.374",
+          "epiano": "Bb2+Eb3+Ab3+Db4/2@0.404 r/4;3:2/8 Db3+Eb3+Ab3+Bb3/8@0.322",
+          "bass": "Gb1/2@0.562;pizz Db2/4@0.486;pizz",
+          "ride": "D3/4@0.281 r/4 D3/4@0.27",
+          "brush": "r/4 D2/4@0.186 D2/4@0.192",
+          "kick": "C2/4@0.291 r/4 r/4",
+          "bar": "Gb6/9"
+        },
+        {
+          "lead": "A4/4@0.57 G4/4@0.547;3:2/8 F4/8@0.477 Db4/4@0.531",
+          "piano": "r/2 A3+Eb4/4@0.368;3:2/8 G3/8@0.339",
+          "epiano": "Eb3+G3+A3+Db4/4@0.374 r/4 Eb3+G3+A3+Db4/4@0.353",
+          "bass": "F1/2@0.567;pizz C2/4@0.535;pizz",
+          "ride": "D3/4@0.3 D3/4@0.289;3:2/8 D3/8@0.203 D3/4@0.286",
+          "brush": "r/4 D2/4@0.211 D2/4@0.199;3:2/8 D2/8@0.138",
+          "bar": "F7#5"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: Vibraphone waltz",
+      "bars": [
+        {
+          "lead": "F4/4@0.636 C5/2@0.69",
+          "piano": "r/4 r/4;3:2/8 Ab3/8@0.436 Db4/4@0.448",
+          "epiano": "Db3+F3+Ab3+C4/4@0.414 r/4;3:2/8 Db3+F3+Ab3+C4/8@0.376 r/4",
+          "bass": "Bb1/2@0.627;pizz F2/4@0.55;pizz",
+          "ride": "D3/4@0.367 D3/4@0.338;3:2/8 D3/8@0.236 D3/4@0.325",
+          "brush": "r/4 D2/4@0.233 D2/4@0.207",
+          "kick": "C2/4@0.348 r/4 r/4",
+          "bar": "Bbm9"
+        },
+        {
+          "lead": "Bb4/4@0.648;3:2/8 C5/8@0.612 Db5/4@0.68 G4/4@0.629",
+          "piano": "r/2 F3+Bb3/4@0.448;3:2/8 C4/8@0.408",
+          "epiano": "Db3+F3+G3+C4/2@0.434 r/4;3:2/8 Db3+F3+G3+Bb3/8@0.357",
+          "bass": "Eb2/2@0.643;pizz Bb1/4@0.568;3:2/8;pizz G1/8@0.494;pizz",
+          "ride": "D3/4@0.349 r/4;3:2/8 D3/8@0.253 D3/4@0.329",
+          "brush": "r/4 D2/4@0.256;3:2/8 D2/8@0.169 D2/4@0.222",
+          "kick": "C2/4@0.324 r/4 r/4",
+          "bar": "Eb13"
+        },
+        {
+          "lead": "Db5/4.@0.682 Bb4/8@0.581 Ab4/4@0.611",
+          "piano": "r/4 Eb4/4@0.455;3:2/8 F4/8@0.423 Gb4/4@0.442",
+          "epiano": "Db3+Eb3+Gb3+Bb3/4@0.416 r/4 C3+Eb3+Gb3+Bb3/4@0.393",
+          "bass": "Ab1/2@0.665;pizz Eb2/4@0.569;pizz",
+          "ride": "D3/4@0.368 D3/4@0.341;3:2/8 D3/8@0.249 D3/4@0.331",
+          "brush": "r/4 D2/4@0.256 D2/4@0.212;3:2/8 D2/8@0.161",
+          "kick": "C2/4@0.363 r/4 r/4",
+          "bar": "Ab7sus4"
+        },
+        {
+          "lead": "Eb5/2@0.718 C5/4@0.632",
+          "piano": "r/4 F3+Ab3/4@0.456;3:2/8 Bb3/8@0.408 C4/4@0.456",
+          "epiano": "C3+Eb3+F3+Ab3/4@0.447 r/4;3:2/8 C3+Eb3+F3+Ab3/8~@0.396 C3+Eb3+F3+Ab3/4@0.387",
+          "bass": "Db2/2@0.652;pizz Ab1/4@0.553;pizz",
+          "ride": "D3/4@0.36 D3/4@0.319;3:2/8 D3/8@0.233 D3/4@0.338",
+          "brush": "r/4 D2/4@0.231 D2/4@0.207",
+          "kick": "C2/4@0.345 r/4 r/4",
+          "bar": "Dbmaj9"
+        },
+        {
+          "lead": "F5/4@0.717;3:2/8 Eb5/8@0.662 C5/4@0.677 Bb4/4@0.626",
+          "piano": "r/4 Db4/4@0.452 Ab3/4@0.438",
+          "epiano": "C3+Db3+F3+Bb3/2@0.434 r/4;3:2/8 Bb2+Db3+F3+C4/8@0.343",
+          "bass": "Gb1/2@0.633;pizz Db2/4@0.546;3:2/8;pizz C2/8@0.508;pizz",
+          "ride": "D3/4@0.371 r/4;3:2/8 D3/8@0.259 D3/4@0.333",
+          "brush": "r/4 D2/4@0.257 D2/4@0.234",
+          "kick": "C2/4@0.342 r/4 r/4",
+          "bar": "Gbmaj7#11"
+        },
+        {
+          "lead": "Gb4/4@0.622 Eb4/4@0.599;3:2/8 F4/8@0.589 Ab4/4@0.634",
+          "piano": "r/4 Bb3/4@0.459 A3/4@0.48;3:2/8 C4/8@0.42",
+          "epiano": "Bb2+Eb3+Gb3/2@0.418 A2+Eb3+Ab3/4@0.399",
+          "bass": "C2/2@0.633;pizz F1/4@0.582;pizz",
+          "ride": "D3/4@0.354 D3/4@0.323;3:2/8 D3/8@0.206 D3/4@0.309",
+          "brush": "r/4 D2/4@0.222 D2/8@0.213;3:2/8 D2/8@0.161 D2/8@0.198",
+          "kick": "C2/4@0.336 r/4 C2/4@0.192",
+          "bar": "Cm7b5 F7#9@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: Hushed piano answers",
+      "mix": {
+        "lead": {"gainDb": -1.8},
+        "piano": {"gainDb": 0.8},
+        "epiano": {"gainDb": -2.2},
+        "bass": {"gainDb": -2}
+      },
+      "bars": [
+        {
+          "lead": "G4/2@0.419 r/4",
+          "piano": "r/4 Db4/4@0.495;3:2/8 F4/8@0.475 G4/4@0.528",
+          "epiano": "Db3+G3+C4/2.@0.277",
+          "bass": "Bb1/2.@0.475;pizz",
+          "brush": "r/4 D2/4@0.157 r/4",
+          "kick": "C2/4@0.203 r/4 r/4",
+          "bar": "Bbm6"
+        },
+        {
+          "lead": "E4/4@0.425 r/4 Eb5/4@0.467",
+          "piano": "Db4/4@0.518;3:2/8 E4/8@0.481 G4/4@0.509;3:2/8 Eb4/8@0.486 Db4/4@0.495",
+          "epiano": "Db3+Eb3+G3/2@0.263 r/4",
+          "bass": "A1/2.@0.463;pizz",
+          "brush": "r/4 r/4 D2/4@0.151",
+          "bar": "A7#11"
+        },
+        {
+          "lead": "Bb4/4@0.455 r/4 C5/4@0.483",
+          "piano": "r/4;3:2/8 Eb4/8@0.452 F4/4@0.514;3:2/8 Gb4/8@0.5 Eb4/4@0.46",
+          "epiano": "C3+Gb3+Bb3/2.@0.285",
+          "bass": "Ab1/2@0.448;pizz Eb2/4@0.392;pizz",
+          "brush": "r/4 D2/4@0.157 r/4",
+          "kick": "C2/4@0.191 r/4 r/4",
+          "bar": "Ab9"
+        },
+        {
+          "lead": "Db5/2@0.494 Bb4/4@0.451",
+          "piano": "F3/4@0.5;3:2/8 Bb3/8@0.462 C4/4@0.512;3:2/8 Db4/8@0.513 F4/4@0.501",
+          "epiano": "Bb2+Db3+F3/2@0.269 r/4",
+          "bass": "G1/2.@0.467;pizz",
+          "brush": "r/4 D2/4@0.158 D2/4@0.131",
+          "bar": "Gm7b5"
+        },
+        {
+          "lead": "Ab4/4@0.489 r/4 F4/4@0.475",
+          "piano": "Bb3/16;acciaccatura C4/4@0.503 Db4/4@0.548;3:2/8 F4/8@0.504 Eb4/4@0.498",
+          "epiano": "Bb2+Db3+F3+Ab3/2@0.303 r/4;3:2/8 Bb2+Db3+F3/8@0.287",
+          "bass": "Gb1/2@0.506;pizz Db2/4@0.467;pizz",
+          "ride": "D3/4@0.257 r/4 D3/4@0.271",
+          "brush": "r/4 D2/4@0.179 D2/4@0.165",
+          "kick": "C2/4@0.249 r/4 r/4",
+          "bar": "Gbmaj9"
+        },
+        {
+          "lead": "Gb4/4@0.535;3:2/8 A4/8@0.583 C5/4@0.599 r/4",
+          "piano": "r/4 Eb4/4@0.545;3:2/8 Gb4/8@0.498 A4/4@0.57",
+          "epiano": "A2+Eb3+Gb3/4@0.343 r/4 A2+C3+Eb3+Gb3/4@0.345",
+          "bass": "F1/2@0.574;pizz C2/4@0.523;3:2/8;pizz A1/8@0.442;pizz",
+          "ride": "D3/4@0.329 D3/4@0.299;3:2/8 D3/8@0.233 D3/4@0.305",
+          "brush": "r/4 D2/4@0.227 D2/4@0.218;3:2/8 D2/8@0.175",
+          "kick": "C2/4@0.291 r/4 r/4",
+          "bar": "F7b9"
+        }
+      ]
+    },
+    {
+      "id": "ab",
+      "name": "A+B: Interwoven duet",
+      "mix": {
+        "lead": {"gainDb": 1.2},
+        "piano": {"gainDb": 1},
+        "epiano": {"gainDb": 1.2},
+        "bass": {"gainDb": 1.2},
+        "ride": {"gainDb": 1},
+        "brush": {"gainDb": 1},
+        "kick": {"gainDb": 1}
+      },
+      "bars": [
+        {
+          "lead": "F4/16;acciaccatura A4/4@0.767 C5/4@0.786 Db5/4@0.795",
+          "piano": "r/4 F3+A3/4@0.522;3:2/8 Bb3/8@0.51 C4+F4/4@0.574",
+          "epiano": "Db3+F3+A3+C4/4@0.534 r/4;3:2/8 Db3+F3+A3+C4/8@0.45 Db3+F3+A3/4@0.467",
+          "bass": "Bb1/4@0.761;pizz Db2/4@0.67;pizz F2/4@0.691;pizz",
+          "ride": "D3/4@0.444 D3/4@0.437;3:2/8 D3/8@0.288 D3/4@0.416",
+          "brush": "r/4 D2/4@0.311 D2/4@0.27;3:2/8 D2/8@0.194",
+          "kick": "C2/4@0.415 r/4 r/4",
+          "bar": "BbmMaj7"
+        },
+        {
+          "lead": "Eb5/4.@0.817 C5/8@0.731 G4/4@0.717",
+          "piano": "Ab3/4@0.538;3:2/8 C4/8@0.537 Eb4/4@0.575 G4/4@0.55",
+          "epiano": "Eb3+G3+Ab3+C4/2@0.503 r/4;3:2/8 Eb3+G3+Ab3+C4/8@0.462",
+          "bass": "F2/4@0.769;pizz Eb2/4@0.696;pizz C2/4@0.674;3:2/8;pizz B1/8@0.574;pizz",
+          "ride": "D3/4@0.474 D3/4@0.43;3:2/8 D3/8@0.301 D3/4@0.433",
+          "brush": "r/4 D2/4@0.329;3:2/8 D2/8@0.198 D2/4@0.274",
+          "kick": "C2/4@0.427 r/4 r/4",
+          "bar": "Fm9"
+        },
+        {
+          "lead": "D5/4@0.8;3:2/8 F5/8@0.789 G5/4@0.852 F5/4@0.791",
+          "piano": "r/4 Ab3+D4/4@0.558;3:2/8 F4/8@0.526 G4/4@0.596",
+          "epiano": "D3+G3+Ab3+C4/4@0.536 r/4;3:2/8 D3+G3+Ab3+C4/8~@0.475 D3+G3+Ab3+C4/4@0.464",
+          "bass": "Bb1/4@0.782;pizz D2/4@0.688;pizz F2/4@0.728;pizz",
+          "ride": "D3/4@0.457 D3/4@0.436;3:2/8 D3/8@0.325 D3/4@0.449",
+          "brush": "r/4 D2/4@0.319 D2/4@0.295;3:2/8 D2/8@0.205",
+          "kick": "C2/4@0.443 r/4 r/4",
+          "bar": "Bb13"
+        },
+        {
+          "lead": "Bb4/4@0.781;3:2/8 Db5/8@0.789 F5/4@0.814 Gb5/4@0.857",
+          "piano": "Gb3/4@0.563;3:2/8 Bb3/8@0.55 Db4/4@0.602 F4/4@0.597",
+          "epiano": "Db3+F3+Gb3+Bb3/4@0.545 r/4 Db3+F3+Gb3+Bb3/4@0.514;3:2/8 r/8",
+          "bass": "Eb2/4@0.795;pizz Gb2/4@0.694;pizz Bb2/4@0.734;3:2/8;pizz A2/8@0.623;pizz",
+          "ride": "D3/4@0.482 D3/4@0.471;3:2/8 D3/8@0.341 D3/4@0.439",
+          "brush": "r/4 D2/4@0.344;3:2/8 D2/8@0.212 D2/4@0.302",
+          "kick": "C2/4@0.465 r/4 r/4;3:2/8 C2/8@0.27",
+          "bar": "Ebm9"
+        },
+        {
+          "lead": "Ab5/4.@0.871 F5/8@0.828 Eb5/4@0.791",
+          "piano": "C4/4@0.626;3:2/8 Eb4/8@0.572 Gb4/4@0.623 F4/4@0.608",
+          "epiano": "C3+F3+Gb3+Bb3/4@0.551 r/4;3:2/8 Eb3+Gb3+Bb3+C4/8@0.507 Eb3+Gb3+Bb3+C4/4@0.531",
+          "bass": "Ab2/4@0.806;pizz Gb2/4@0.71;pizz Eb2/4@0.73;pizz",
+          "ride": "D3/4@0.498 D3/4@0.479;3:2/8 D3/8@0.33 D3/4@0.46",
+          "brush": "r/4 D2/4@0.359 D2/4@0.308;3:2/8 D2/8@0.221",
+          "kick": "C2/4@0.467 r/4 r/4",
+          "bar": "Ab13"
+        },
+        {
+          "lead": "G5/16;acciaccatura F5/4@0.857 Eb5/4@0.786;3:2/8 C5/8@0.792 Bb4/4@0.777",
+          "piano": "Ab3/4@0.573 Bb3/4@0.572;3:2/8 Db4/8@0.577 Eb4/4@0.595",
+          "epiano": "Bb2+Eb3+F3+Ab3/2@0.547 r/4;3:2/8 F3+Ab3+Bb3+Eb4/8@0.47",
+          "bass": "Db2/4@0.795;pizz F2/4@0.724;pizz Ab2/4@0.724;3:2/8;pizz G2/8@0.595;pizz",
+          "ride": "D3/4@0.478 D3/4@0.446;3:2/8 D3/8@0.33 D3/4@0.436",
+          "brush": "r/4 D2/4@0.347;3:2/8 D2/8@0.223 D2/4@0.3",
+          "kick": "C2/4@0.458 r/4 r/4;3:2/8 C2/8@0.239",
+          "bar": "Db6/9"
+        },
+        {
+          "lead": "Gb4/4@0.743;3:2/8 Bb4/8@0.774 D5/4@0.784 E5/4@0.82",
+          "piano": "r/4 E3+Bb3/4@0.557;3:2/8 C4/8@0.507 D4/4@0.557",
+          "epiano": "E3+Gb3+Bb3+D4/4@0.505 r/4;3:2/8 E3+Gb3+Bb3+D4/8~@0.468 E3+Gb3+Bb3+D4/4@0.451",
+          "bass": "C2/4@0.748;pizz E2/4@0.682;pizz Gb2/4@0.68;pizz",
+          "ride": "D3/4@0.444 D3/4@0.423;3:2/8 D3/8@0.291 D3/4@0.415",
+          "brush": "r/4 D2/4@0.313 D2/4@0.27;3:2/8 D2/8@0.2",
+          "kick": "C2/4@0.427 r/4 r/4",
+          "bar": "C7#11"
+        },
+        {
+          "lead": "Db5/4@0.777 B4/8@0.725;3:2/8 Ab4/8@0.683 Gb4/8@0.659 Eb4/4@0.631",
+          "piano": "A3/4@0.511;3:2/8 Db4/8@0.501 Eb4/4@0.537 Gb4/4@0.471",
+          "epiano": "A2+Eb3+Ab3+Db4/2@0.496 A2+Eb3+Gb3+B3/4@0.472",
+          "bass": "F2/4@0.726;pizz Eb2/4@0.676;pizz A1/4@0.649;3:2/8;pizz G1/8@0.516;pizz",
+          "ride": "D3/4@0.431 D3/4@0.38;3:2/8 D3/8@0.281 D3/4@0.375",
+          "brush": "r/4 D2/4@0.298 D2/8@0.254;3:2/8 D2/8@0.2 D2/8@0.209",
+          "kick": "C2/4@0.395 r/4 r/4",
+          "bar": "F7alt"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "name": "Ending: Settling by the fire",
+      "mix": {
+        "lead": {"gainDb": -1},
+        "piano": {"gainDb": -0.6},
+        "epiano": {"gainDb": -1.2},
+        "bass": {"gainDb": -1.2}
+      },
+      "bars": [
+        {
+          "lead": "Db4/4@0.594;3:2/8 Eb4/8@0.526 F4/4@0.575 Bb3/4@0.5",
+          "piano": "r/4 Bb3+Eb4/4@0.446 Db4/4@0.408",
+          "epiano": "Db3+Eb3+Gb3+Bb3/2@0.398 r/4;3:2/8 Db3+Eb3+Gb3/8@0.309",
+          "bass": "Gb1/2@0.592;pizz Db2/4@0.487;pizz",
+          "ride": "D3/4@0.318 r/4 D3/4@0.277",
+          "brush": "r/4 D2/4@0.221 D2/4@0.183",
+          "kick": "C2/4@0.276 r/4 r/4",
+          "bar": "Gb6"
+        },
+        {
+          "lead": "C4/4@0.521 Gb4/4@0.552;3:2/8 F4/8@0.53 Eb4/4@0.505",
+          "piano": "r/4;3:2/8 Bb3/8@0.425 C4/4@0.431 Gb3+Bb3/4@0.384",
+          "epiano": "C3+Eb3+Gb3+Bb3/2@0.373 r/4",
+          "bass": "Eb2/2@0.543;pizz Bb1/4@0.482;pizz",
+          "ride": "D3/4@0.239 r/4 D3/4@0.219",
+          "brush": "r/4 D2/4@0.173 D2/4@0.159",
+          "kick": "C2/4@0.233 r/4 r/4",
+          "bar": "Ebm6"
+        },
+        {
+          "lead": "Db4/4@0.511 A4/4@0.556;3:2/8 G4/8@0.491 F4/4@0.485",
+          "piano": "Eb4/4@0.427 Db4/4@0.401 A3+Eb4/4@0.407",
+          "epiano": "Eb3+A3+Db4/2@0.359 Eb3+F3+A3+Db4/4@0.339",
+          "bass": "F1/2@0.543;pizz B1/4@0.48;pizz",
+          "brush": "r/4 D2/4@0.138 r/4",
+          "bar": "F7b13 B7#11@3"
+        },
+        {
+          "lead": "C5/2@0.501;tenuto r/4",
+          "piano": "A3+C4+F4+A4/2@0.425;arp=up r/4",
+          "epiano": "Db3+F3+A3+C4/2@0.379;arp=up r/4",
+          "bass": "Bb1/2@0.539;pizz r/4",
+          "bar": "BbmMaj9"
+        }
+      ]
+    }
+  ]
+}

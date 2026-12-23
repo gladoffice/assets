@@ -1,0 +1,413 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "The Inverted Nave",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 81, "key": "F# minor", "timeSig": [3, 4]},
+  "seed": 810606,
+  "form": ["door", "knock", "answer", "turned", "back", "chamber"],
+  "tracks": [
+    {"id": "bell", "name": "Main melody: tubular bell", "kind": "notes", "instrument": {"preset": "bell", "params": {"index": 3.6, "decay": 2.2, "release": 0.65}}, "mix": {"gainDb": 5.163, "pan": -0.06, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vib", "name": "Vibraphone, slow motor", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.3, "decay": 1.4, "release": 0.5, "noise": 0.02, "tremolo": 0.7, "tremoloRate": 3.4}}, "mix": {"gainDb": -0.837, "pan": 0.1, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "clar", "name": "Clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.42, "release": 0.2, "vibrato": 0.5}}, "mix": {"gainDb": 0.163, "pan": 0.28, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "org", "name": "Low organ", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 0, "d513": 0, "d8": 8, "d4": 3, "d223": 0, "d2": 2, "d135": 0, "d113": 0, "d1": 0, "attack": 0.05, "release": 0.25}}, "mix": {"gainDb": -2.837, "pan": -0.22, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "ped", "name": "Organ pedals", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 6, "d513": 0, "d8": 8, "d4": 3, "d223": 0, "d2": 0, "d135": 0, "d113": 0, "d1": 0, "attack": 0.05, "release": 0.25}}, "mix": {"gainDb": 0.663, "pan": 0, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "toms", "name": "Distant toms", "kind": "notes", "instrument": {"preset": "toms", "params": {"decay": 1.2, "brightness": 0.28}}, "mix": {"gainDb": 0.163, "pan": 0.16, "reverbSend": 0.62, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 3.1, "preDelayMs": 30, "damping": 0.5, "wet": 0.45},
+    "driveDb": 1.5,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "door",
+      "name": "The door: two knocks and a crooked interval",
+      "mix": {"org": {"gainDb": -1}, "ped": {"gainDb": -2}},
+      "bars": [
+        {
+          "bell": "r/2 F#4/8@0.44 F#4/8@0.62",
+          "ped": "F#2/2.@0.5",
+          "toms": "C#2/4@0.56 r/2",
+          "bar": "F#m"
+        },
+        {
+          "bell": "C5/2.@0.68",
+          "vib": "C5/2.@0.5",
+          "org": "r/4 C3+F#3/2@0.4",
+          "ped": "F#2/2.@0.5",
+          "toms": "r/2 F#2/8@0.34 F#2/8@0.4",
+          "bar": "F#dim"
+        },
+        {
+          "org": "C#3+F#3/2.@0.42",
+          "ped": "F#2/2.@0.46",
+          "toms": "C3/4@0.46 r/2",
+          "bar": "F#m"
+        },
+        {
+          "bell": "r/2 F#4/8@0.42 F#4/8@0.54",
+          "org": "C3+F#3/2@0.4 r/4",
+          "ped": "F#2/2@0.46 r/4",
+          "toms": "r/4 C#2/4@0.32 r/4",
+          "bar": "F#dim"
+        }
+      ]
+    },
+    {
+      "id": "knock",
+      "name": "The tune: the bell over an organ bass that sinks by semitones",
+      "mix": {"bell": {"gainDb": -1}, "org": {"gainDb": -1}, "ped": {"gainDb": -1}},
+      "bars": [
+        {
+          "bell": "C5/2@0.7 B4/8@0.69 A4/8@0.54",
+          "vib": "C5/2@0.52 r/4",
+          "org": "C3+E3+A3/2.@0.48",
+          "ped": "F#2/2.@0.52",
+          "toms": "F#2/4@0.5 r/2",
+          "bar": "F#m7b5"
+        },
+        {
+          "bell": "G4/2@0.7 F#4/8@0.46 F#4/8@0.56",
+          "vib": "G4/2@0.42 r/4",
+          "org": "A3/4@0.46 G3/2@0.42 v2: B2+E3/2.@0.42",
+          "ped": "E2/2.@0.5",
+          "toms": "r/4 r/8 C#2/8@0.28 r/4",
+          "bar": "Em7"
+        },
+        {
+          "bell": "D5/2@0.76 C#5/8@0.76 B4/8@0.69",
+          "vib": "D5/2@0.56 r/4",
+          "org": "F#3/2@0.5 E3/4@0.42 v2: B2+D3/2.@0.46",
+          "ped": "D2/2.@0.54",
+          "toms": "F#2/4@0.52 r/2",
+          "bar": "Bm/D"
+        },
+        {
+          "bell": "A4/2.@0.77",
+          "vib": "A4/2.@0.44",
+          "org": "r/4 F#3+A3/4@0.44 r/4",
+          "ped": "C#2/2@0.5 r/4",
+          "toms": "r/2 F#2/8@0.44 F#2/8@0.54",
+          "bar": "F#m/C#"
+        },
+        {
+          "bell": "E5/4.@0.84 D5/8@0.64 C5/4@0.6",
+          "vib": "E5/4.@0.6 r/8 C5/4@0.42",
+          "org": "A3/2@0.54 G3/4@0.46 v2: C3+E3/2.@0.5",
+          "ped": "C2/2.@0.58",
+          "toms": "C3/4@0.6 r/4 r/8 C#2/8@0.34",
+          "bar": "Am/C"
+        },
+        {
+          "bell": "B4/2@0.83 G4/8@0.64 G4/8@0.79",
+          "vib": "B4/2@0.44 r/4",
+          "org": "D3+G3/2.@0.46",
+          "ped": "B1/2.@0.54",
+          "toms": "C#2/4@0.44 r/2",
+          "bar": "G/B"
+        },
+        {
+          "bell": "C#5/2@0.88 D5/4@0.66",
+          "vib": "C#5/2@0.58 D5/4@0.42",
+          "org": "E#3+B3/2.@0.52",
+          "ped": "G2/2.@0.56",
+          "toms": "C#2/4@0.56 r/2",
+          "bar": "G7#11"
+        },
+        {
+          "bell": "C#5/2@0.72 F#4/8@0.46 F#4/8@0.68",
+          "vib": "C#5/2@0.4 r/4",
+          "org": "F#3+B3/4@0.48 E#3+B3/4@0.42 r/4",
+          "ped": "C#2/2@0.54 r/4",
+          "toms": "C#2/4@0.5 r/8 C#2/8@0.3 r/4",
+          "bar": "C#7"
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "name": "The answer: clarinet below, the organ in three",
+      "bars": [
+        {
+          "bell": "C5/2@0.76 B4/8@0.77 A4/8@0.6",
+          "vib": "C5/2@0.54 r/4",
+          "clar": "r/4 A3/8@0.52;(1 B3/8@0.56 C4/4@0.62",
+          "org": "r/4 E3+A3/8@0.54 r/8 C3+A3/8@0.46 r/8",
+          "ped": "F#2/2@0.58 r/4",
+          "toms": "F#2/4@0.6 r/4 r/8 C#2/8@0.32",
+          "bar": "F#m7b5"
+        },
+        {
+          "bell": "G4/4.@0.79 E4/8@0.46 F#4/8@0.52 F#4/8@0.62",
+          "vib": "G4/4.@0.44 r/4.",
+          "clar": "B3/4.@0.6 G3/8@0.5 E3/4@0.48;1)",
+          "org": "r/4 E3+G3/8@0.5 r/8 r/4",
+          "ped": "E2/2@0.54 r/4",
+          "toms": "C#2/4@0.48 r/2",
+          "bar": "Em7"
+        },
+        {
+          "bell": "D5/2@0.82 C#5/8@0.83 B4/8@0.76",
+          "vib": "D5/2@0.58 r/4",
+          "clar": "r/4 F#3/8@0.54;(1 A3/8@0.58 B3/4@0.64",
+          "org": "r/4 F#3+B3/8@0.56 r/8 D3+B3/8@0.48 r/8",
+          "ped": "D2/2@0.6 r/8 D2/8@0.42",
+          "toms": "F#2/4@0.62 r/4 F#2/8@0.34 C#2/8@0.38",
+          "bar": "Bm/D"
+        },
+        {
+          "bell": "A4/2@0.77 C#5/8@0.83 C#5/8@0.99",
+          "vib": "A4/2@0.46 r/4",
+          "clar": "C#4/4.@0.66 B3/8@0.56 A3/4@0.54;1)",
+          "org": "r/4 F#3+A3/8@0.52 r/8 r/4",
+          "ped": "C#2/2@0.56 r/4",
+          "toms": "C#2/4@0.54 r/4 r/8 C#2/8@0.36",
+          "bar": "F#m/C#"
+        },
+        {
+          "bell": "F#5/4.@0.99 E5/8@0.72 D5/4@0.68",
+          "vib": "F#5/4.@0.64 r/8 D5/4@0.46",
+          "clar": "D4/4.@0.74;(1 C#4/8@0.64 B3/4@0.6",
+          "org": "D3+F#3+A3/2.@0.58",
+          "ped": "D2/2.@0.62",
+          "toms": "C3/4@0.74 r/8 F#2/8@0.4 C#2/4@0.48",
+          "bar": "D"
+        },
+        {
+          "bell": "C5/2@0.72 B4/8@0.77 A4/8@0.6",
+          "vib": "C5/2@0.5 r/4",
+          "clar": "A3/4.@0.6 B3/8@0.52 C4/4@0.54",
+          "org": "r/4 E3+A3/8@0.5 r/8 C3+A3/8@0.42 r/8",
+          "ped": "C2/2@0.56 r/4",
+          "toms": "F#2/4@0.52 r/2",
+          "bar": "Am/C"
+        },
+        {
+          "bell": "G4/2@0.74 F#4/8@0.5 F#4/8@0.62",
+          "vib": "G4/2@0.42 r/4",
+          "clar": "B3/2@0.52;1) r/4",
+          "org": "E3+G3/2@0.46 r/4",
+          "ped": "B1/2@0.52 r/4",
+          "toms": "C#2/4@0.44 r/2",
+          "bar": "Em/B"
+        },
+        {
+          "bell": "C5/2.@0.7",
+          "vib": "C5/2.@0.5",
+          "clar": "r/2 D5/8@0.52;tenuto D5/8@0.6;tenuto",
+          "org": "C3+F#3+A3/2.@0.48",
+          "ped": "A1/2@0.5 r/4",
+          "toms": "r/4 F#2/8@0.3 F#2/8@0.26 r/4",
+          "bar": "D7/A"
+        }
+      ]
+    },
+    {
+      "id": "turned",
+      "name": "The nave turned over: the clarinet sings the tune upside down",
+      "mix": {"clar": {"gainDb": 2.5}, "org": {"gainDb": -1}},
+      "bars": [
+        {
+          "vib": "r/4 D5/8@0.36 G5/8@0.4 B5/4@0.44",
+          "clar": "G4/2@0.68;(1 A4/8@0.58 B4/8@0.62",
+          "org": "D3+G3+B3/2.@0.44",
+          "ped": "G2/2.@0.46",
+          "bar": "G"
+        },
+        {
+          "vib": "r/4 G5/8@0.4 E5/8@0.34 r/4",
+          "clar": "C5/2@0.72;1) E5/8@0.6;tenuto E5/8@0.68;tenuto",
+          "org": "E3+G3+C4/2.@0.44",
+          "ped": "A2/2.@0.46",
+          "bar": "Am7"
+        },
+        {
+          "vib": "r/4 D5/8@0.38 F#5/8@0.42 A5/4@0.46",
+          "clar": "A4/2@0.72;(1 B4/8@0.63 C#5/8@0.69",
+          "org": "F#3+A3+D4/2.@0.47",
+          "ped": "B2/2.@0.48",
+          "bar": "Bm7"
+        },
+        {
+          "vib": "r/8 D5/8@0.4 A5/8@0.46 F#5/8@0.4 r/4",
+          "clar": "D5/4.@0.78 E5/8@0.74 F#5/4@0.82",
+          "org": "F#3+A3+D4/2@0.5 A3+D4/4@0.5",
+          "ped": "D3/2@0.52 D2/4@0.54",
+          "bar": "D"
+        },
+        {
+          "bell": "C5/2.@0.5",
+          "vib": "r/4 C5/8@0.42 G4/8@0.38 C5/4@0.42",
+          "clar": "G5/4.@0.92 F#5/8@0.79 E5/4@0.75",
+          "org": "G3+C4+E4/2.@0.55",
+          "ped": "C3/2.@0.55",
+          "bar": "Cmaj7"
+        },
+        {
+          "vib": "r/4 G5/8@0.42 D5/8@0.36 r/4",
+          "clar": "D5/2@0.72 C5/8@0.6 B4/8@0.56;1)",
+          "org": "G3+D4/2.@0.48",
+          "ped": "B2/2.@0.5",
+          "bar": "G/B"
+        },
+        {
+          "vib": "r/4 E5/8@0.34 G5/8@0.36 r/4",
+          "clar": "A4/4.@0.62;(1 B4/8@0.57 C5/4@0.63",
+          "org": "E3+G3+C4/2.@0.44",
+          "ped": "A2/2.@0.46",
+          "bar": "Am7"
+        },
+        {
+          "bell": "r/2 B4/8@0.63 B4/8@0.8",
+          "vib": "r/4 E5/4@0.32 r/4",
+          "clar": "B4/4.@0.6 A4/8@0.52 G4/4@0.5",
+          "org": "E3+B3/2.@0.42",
+          "ped": "G2/2.@0.46",
+          "bar": "Em/G"
+        },
+        {
+          "bell": "E#4/2@0.72 F#4/8@0.52 G#4/8@0.56",
+          "vib": "E#4/2@0.52 r/4",
+          "clar": "D4/2@0.54 C#4/4@0.48",
+          "org": "G#3+B3/2.@0.44",
+          "ped": "E#2/2.@0.52",
+          "toms": "C#2/4@0.46 r/2",
+          "bar": "C#7b9/E#"
+        },
+        {
+          "bell": "A4/4@0.77 G#4/4@0.54 F#4/8@0.52 F#4/8@0.68",
+          "vib": "A4/4@0.46 G#4/4@0.38 r/4",
+          "clar": "B3/2@0.42;1) r/4",
+          "org": "C#3+E#3+B3/2@0.48 r/4",
+          "ped": "C#2/2@0.56 r/4",
+          "toms": "C#2/4@0.44 r/4 C#2/8@0.42 C#2/8@0.54",
+          "bar": "C#7"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "The return: everybody, up to the high G",
+      "mix": {"org": {"gainDb": 1.5}, "ped": {"gainDb": 1}, "toms": {"gainDb": 1}},
+      "bars": [
+        {
+          "bell": "C5/2@0.9 B4/8@0.95 A4/8@0.77",
+          "vib": "C4+C5/2@0.66 r/4",
+          "clar": "r/8 F#3/8@0.62;(1 A3/8@0.67 C4/8@0.72 E4/4@0.78",
+          "org": "C3+E3+A3/4@0.68 C3+E3+A3/4@0.52 C3+E3+A3/4@0.56",
+          "ped": "F#2/4.@0.72 F#2/8@0.52 F#2/4@0.58",
+          "toms": "F#2/4@0.84 r/8 F#2/8@0.46 C#2/4@0.54",
+          "bar": "F#m7b5"
+        },
+        {
+          "bell": "G4/2@0.97 F#4/8@0.64 F#4/8@0.76",
+          "vib": "G3+G4/2@0.55 r/4",
+          "clar": "D4/2@0.7 B3/4@0.6;1)",
+          "org": "E3+G3+B3/4@0.6 E3+G3+B3/4@0.48 r/4",
+          "ped": "E2/2@0.66 r/4",
+          "toms": "C#2/4@0.68 r/4 F#2/8@0.42 F#2/8@0.5",
+          "bar": "Em7"
+        },
+        {
+          "bell": "D5/2@0.93 C#5/8@0.99 B4/8@0.92",
+          "vib": "D4+D5/2@0.68 r/4",
+          "clar": "r/8 F#3/8@0.64;(1 B3/8@0.69 D4/8@0.75 F#4/4@0.81",
+          "org": "D3+F#3+B3/4@0.7 D3+F#3+B3/4@0.54 D3+F#3+B3/4@0.58",
+          "ped": "D2/4.@0.74 D2/8@0.54 D2/4@0.6",
+          "toms": "F#2/4@0.86 r/8 F#2/8@0.46 C#2/4@0.54",
+          "bar": "Bm/D"
+        },
+        {
+          "bell": "A4/2@0.94 F#4/8@0.66 F#4/8@0.8",
+          "vib": "A3+A4/2@0.56 r/4",
+          "clar": "E4/4.@0.74 C#4/8@0.62 A3/4@0.6;1)",
+          "org": "C#3+F#3+A3/4@0.62 C#3+F#3+A3/4@0.5 r/4",
+          "ped": "C#2/2@0.68 r/4",
+          "toms": "C#2/4@0.7 r/4 C3/8@0.48 C3/8@0.58",
+          "bar": "F#m/C#"
+        },
+        {
+          "bell": "E5/4.@0.97 D5/8@0.78 C5/4@0.74",
+          "vib": "E4+E5/4.@0.72 r/8 C4+C5/4@0.54",
+          "clar": "C4/4.@0.72;(1 D4/8@0.74 E4/4@0.8",
+          "org": "C3+E3+A3/4@0.73 C3+E3+A3/4@0.58 E3+A3/4@0.62",
+          "ped": "C2/4.@0.76 C2/8@0.56 C2/4@0.62",
+          "toms": "C3/4@0.88 F#2/8@0.48 F#2/8@0.42 C#2/4@0.58",
+          "bar": "Am/C"
+        },
+        {
+          "bell": "B4/2@0.97 C#5/8@0.8 C#5/8@0.99",
+          "vib": "B3+B4/2@0.58 r/4",
+          "clar": "G4/2@0.82 E4/4@0.72",
+          "org": "E3+G3/4@0.66 E3+G3/4@0.58 E3+G3/4@0.66",
+          "ped": "B1/2@0.72 B1/4@0.66",
+          "toms": "C#2/4@0.72 r/8 C#2/8@0.46 F#2/8@0.58 C3/8@0.7",
+          "bar": "Em6/B"
+        },
+        {
+          "bell": "G5/2@1 F#5/8@0.89 E5/8@0.78",
+          "vib": "G4+G5/2@0.76 r/4",
+          "clar": "B4/2@0.88 A4/8@0.76 G4/8@0.72",
+          "org": "D3+G3+B3/2.@0.72",
+          "ped": "G2/2.@0.76",
+          "toms": "C#2/4@0.96 r/8 C#2/8@0.52 C#2/4@0.62",
+          "bar": "Gmaj7"
+        },
+        {
+          "bell": "D5/4@0.84 C#5/2@0.99",
+          "vib": "D4+D5/4@0.6 C#4+C#5/2@0.5",
+          "clar": "G#4/2@0.68 E#4/4@0.58;1)",
+          "org": "C#3+F#3+B3/4@0.62 C#3+E#3+B3/2@0.52",
+          "ped": "C#2/2.@0.66",
+          "toms": "C#2/4@0.7 r/2",
+          "bar": "C#7"
+        }
+      ]
+    },
+    {
+      "id": "chamber",
+      "name": "The chamber: the fifth, then a semitone short of it",
+      "bars": [
+        {
+          "bell": "A4/2@0.72 F#4/8@0.46 F#4/8@0.54",
+          "vib": "A4/2@0.42 r/4",
+          "clar": "F#4/4.@0.54;(1 E4/8@0.48 C#4/4@0.46",
+          "org": "C#3+F#3+A3/2.@0.46",
+          "ped": "F#2/2.@0.54",
+          "toms": "F#2/4@0.54 r/2",
+          "bar": "F#m"
+        },
+        {
+          "bell": "C#5/2.@0.86",
+          "vib": "C#5/2.@0.46",
+          "clar": "A3/2.@0.42;1)",
+          "org": "C#3+F#3/2.@0.42",
+          "ped": "F#2/2.@0.5",
+          "toms": "r/2 F#2/8@0.34 F#2/8@0.4",
+          "bar": "F#m"
+        },
+        {
+          "bell": "r/2 C#5/8@0.58 C#5/8@0.77",
+          "org": "D3+F#3/2.@0.42",
+          "ped": "F#2/2.@0.48",
+          "toms": "C#2/4@0.42 r/2",
+          "bar": "Dmaj7/F#"
+        },
+        {
+          "bell": "C5/2.@0.58",
+          "vib": "C5/2.@0.44",
+          "org": "C#3+F#3/4@0.42 C3+F#3/2@0.38",
+          "ped": "F#2/2@0.46 r/4",
+          "toms": "r/2 C#2/8@0.34 C#2/8@0.42",
+          "bar": "F#dim"
+        }
+      ]
+    }
+  ]
+}

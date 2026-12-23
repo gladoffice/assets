@@ -1,0 +1,274 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Moss Between Stones",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 95, "key": "G minor", "timeSig": [4, 4]},
+  "seed": 95281,
+  "form": ["intro", "theme", "middle", "home", "coda"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody (wooden pipe, low flute)", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.06, "release": 0.22, "brightness": 0.25, "breath": 0.16, "vibratoDepth": 8, "vibratoRate": 4.6}}, "mix": {"gainDb": 2.35, "pan": 0.04, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.35, "decay": 2, "release": 0.5}}, "mix": {"gainDb": -1.65, "pan": -0.28, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "vln", "name": "Violins, bowed", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.3, "release": 0.6, "players": 8, "spread": 8}}, "mix": {"gainDb": -2.65, "pan": -0.4, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "vla", "name": "Violas, bowed", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.25, "release": 0.6, "players": 6, "spread": 8}}, "mix": {"gainDb": -2.65, "pan": 0.34, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "vc", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.4}}, "mix": {"gainDb": -0.45, "pan": 0.18, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "cb", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4}}, "mix": {"gainDb": -1.65, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2, "preDelayMs": 22, "damping": 0.5, "wet": 0.26},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: harp and violas open G, the sixth step glows",
+      "bars": [
+        {
+          "harp": "G2+D3/4.@0.55;pedal=change;chordVel=0.5 G3/4.@0.31 D4/4@0.33",
+          "vla": "G3+D4/1@0.32;(1;chordVel=0.39",
+          "bar": "Gm"
+        },
+        {
+          "harp": "G2/4.@0.47;pedal=change G3/4@0.32 C4/8@0.29 E4/4@0.38",
+          "vla": "G3+E4/1@0.33;1);chordVel=0.47",
+          "bar": "C/G"
+        }
+      ]
+    },
+    {
+      "id": "theme",
+      "name": "Theme: the pipe calls G D C D E, the harp fills the long notes",
+      "bars": [
+        {
+          "mel": "G4/4@0.51 D5/4.@0.65;(1 C5/8@0.54 D5/4@0.62",
+          "harp": "G2/4.@0.55;pedal=change D3/4.@0.41 Bb3/4@0.27",
+          "vla": "Bb3+D4/1@0.46;(1;chordVel=0.39",
+          "vc": "G2/1@0.49;(1",
+          "bar": "Gm"
+        },
+        {
+          "mel": "E5/2.@0.73;1) r/4",
+          "harp": "G2/4.@0.48;pedal=change E3/4@0.39 C4/8@0.29 E4/8@0.38 G4/8@0.39",
+          "vla": "C4+E4/1@0.5;1);chordVel=0.49",
+          "vc": "G2/1@0.52;1)",
+          "bar": "C/G"
+        },
+        {
+          "mel": "F5/4.@0.72;(1 E5/8@0.6 D5/4@0.58;1) Bb4/4@0.51;(1",
+          "harp": "Bb2/4.@0.56;pedal=change F3/4.@0.4 D4/4@0.35",
+          "vla": "Bb3+D4/2@0.5;(1;chordVel=0.43 Bb3+F4/2@0.5;chordVel=0.48",
+          "vc": "Bb2/2.@0.46;(1 F3/4@0.41",
+          "bar": "Bbmaj7"
+        },
+        {
+          "mel": "C5/4@0.54 A4/2@0.48;1) r/4",
+          "harp": "A2/4.@0.43;pedal=change F3/4@0.39 C4/8@0.33 F4/8@0.4 C4/8@0.32",
+          "vla": "A3+C4/2.@0.32;1);chordVel=0.45 r/4",
+          "vc": "A2/2.@0.41;1) r/4",
+          "bar": "F/A"
+        },
+        {
+          "mel": "G4/4@0.52 D5/4.@0.67;(1 C5/8@0.58 D5/4@0.66",
+          "harp": "G2/4.@0.58;pedal=change D3/4@0.43 Bb3/4@0.27 D4/8@0.34",
+          "vla": "Bb3+D4/1@0.46;(1;chordVel=0.41",
+          "vc": "G2/2@0.47;(1 D3/2@0.48",
+          "cb": "G2/2.@0.49;pizz D2/4@0.37",
+          "bar": "Gm"
+        },
+        {
+          "mel": "E5/4.@0.73 F5/8@0.75 G5/4.@0.86;1) r/8",
+          "harp": "E2/4@0.48;pedal=change C3/4@0.44 G3/4@0.4 C4/4@0.37",
+          "vla": "C4+E4/2@0.52;chordVel=0.47 C4+G4/2@0.56;1);chordVel=0.44",
+          "vc": "C3/2@0.55 E3/2@0.57;1)",
+          "cb": "E2/2@0.49 C2/2@0.49",
+          "bar": "C/E"
+        },
+        {
+          "mel": "F5/4@0.76 D5/4.@0.68;(1 C5/8@0.57 Bb4/4@0.54",
+          "harp": "D3/4@0.54;pedal=change A3/4@0.32 Bb2/4.@0.5;pedal=change F3/8@0.43",
+          "vla": "A3+F4/2@0.39;(1;chordVel=0.51 Bb3+F4/2@0.48;chordVel=0.5",
+          "vc": "D3/2@0.49;(1 Bb2/2@0.47",
+          "cb": "D2/2@0.5 Bb1/2@0.45",
+          "bar": "Dm7 Bbmaj7@3"
+        },
+        {
+          "mel": "C5/2.@0.56;1) r/4",
+          "harp": "F2/4@0.49;pedal=change C3/4@0.42 A3/8@0.3 C4/8@0.33 F4/8@0.42 A4/8@0.36",
+          "vla": "C4+F4/2.@0.46;1);chordVel=0.46 r/4",
+          "vc": "F2/2@0.43;1) r/4 A3/4@0.49;(1",
+          "cb": "F2/2.@0.5 r/4",
+          "bar": "F"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle: the cello takes the call to B flat, the pipe lifts it from D",
+      "bars": [
+        {
+          "harp": "Bb2/4@0.48;pedal=change D5/4@0.33 F5/4@0.31 Bb4/4@0.34",
+          "vln": "Bb4+D5/1@0.16;(1;chordVel=0.43",
+          "vc": "Bb3/4@0.62 F4/4.@0.81 Eb4/8@0.65 F4/4@0.74",
+          "cb": "Bb1/2.@0.51;pizz F2/4@0.37",
+          "bar": "Bb"
+        },
+        {
+          "harp": "Eb3/4@0.37;pedal=change Bb4/4@0.29 D5/4@0.33 G5/8@0.3 D5/8@0.34",
+          "vln": "Bb4+D5/2.@0.14;1);chordVel=0.39 r/4",
+          "vc": "G4/2@0.85 F4/4@0.7 D4/4@0.59",
+          "cb": "Eb2/2.@0.51 Bb1/4@0.37",
+          "bar": "Ebmaj7"
+        },
+        {
+          "mel": "D5/4@0.57 A5/4.@0.74;(1 G5/8@0.67 A5/4@0.76",
+          "harp": "D3/8@0.5;pedal=change A3/8@0.27 C4/8@0.32 F4/4@0.4 C4/4@0.31 A3/8@0.23",
+          "vla": "C4+F4/1@0.47;(1;chordVel=0.44",
+          "vc": "A3/2@0.47 F3/2@0.46;1)",
+          "cb": "D2/2.@0.49 A1/4@0.4",
+          "bar": "Dm7"
+        },
+        {
+          "mel": "Bb5/2@0.88 A5/8@0.77 G5/8@0.69 F5/8@0.62;1) r/8",
+          "harp": "G2/8@0.58;pedal=change D3/8@0.47 Bb3/8@0.34 D4/8@0.42 F2/8@0.52 D3/8@0.48 Bb3/4@0.31",
+          "vln": "D5/1@0.5;(1",
+          "vla": "D4+G4/2@0.5;chordVel=0.44 D4+F4/2@0.46;1);chordVel=0.51",
+          "vc": "G3/2@0.51;(1 F3/2@0.5;1)",
+          "cb": "G2/2@0.56 F2/2@0.52",
+          "bar": "Gm7 Gm7/F@3"
+        },
+        {
+          "mel": "G5/4@0.7 Eb5/4.@0.66;(1 D5/8@0.55 C5/4@0.52",
+          "harp": "C3/4@0.46;pedal=change G3/8@0.34 Bb3/8@0.27 Eb4/4@0.29 Bb3/4@0.26",
+          "vln": "G4/1@0.33",
+          "vla": "Bb3+Eb4/1@0.48;(1;chordVel=0.48",
+          "vc": "Eb3/2@0.51;(1 C3/2@0.46",
+          "cb": "C2/2.@0.52 G1/4@0.38",
+          "bar": "Cm7"
+        },
+        {
+          "mel": "D5/2@0.49;1) r/2",
+          "harp": "D3/4@0.46;pedal=change G4/4@0.32 F#4/4@0.35;pedal=change A3/4@0.23",
+          "vln": "A4/2.@0.43;1) r/4",
+          "vla": "C4+G4/2@0.47;chordVel=0.34 C4+F#4/2@0.42;1);chordVel=0.29",
+          "vc": "D3/1@0.4;1)",
+          "cb": "D2/2@0.49 r/2",
+          "bar": "D7sus4 D7@3"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Return: pipe alone, then the cello answers inside the long notes",
+      "bars": [
+        {
+          "mel": "G4/4@0.46 E5/16@0.35;acciaccatura D5/4.@0.6;(1 C5/8@0.49 D5/4@0.6",
+          "harp": "G2+D3+G3/1@0.57;pedal=change;arp=up;chordVel=0.44,0.35",
+          "bar": "Gm"
+        },
+        {
+          "mel": "E5/2.@0.75;1) r/4",
+          "harp": "C3/4.@0.47;pedal=change E4/4@0.38 G4/4@0.4 C5/8@0.44",
+          "vln": "r/2 G4/4@0.33;(1 A4/4@0.54",
+          "vla": "C4+E4/1@0.54;(1;chordVel=0.53",
+          "vc": "C3/4@0.61;(1 G3/4.@0.81 F3/8@0.68 G3/4@0.75",
+          "cb": "C2/2.@0.52;pizz G2/4@0.39",
+          "bar": "C"
+        },
+        {
+          "mel": "F5/4.@0.75;(1 E5/8@0.65 D5/8@0.63 C5/8@0.58 Bb4/4@0.56",
+          "harp": "Bb2/4@0.58;pedal=change F3/4.@0.45 D4/4@0.36 F4/8@0.36",
+          "vln": "A4/2@0.5 F4/4@0.48 G4/4@0.35",
+          "vla": "D4+F4/1@0.45;chordVel=0.5",
+          "vc": "A3/2@0.71 F3/2@0.55;1)",
+          "cb": "Bb1/2.@0.53 F2/4@0.39",
+          "bar": "Bbmaj7"
+        },
+        {
+          "mel": "C5/4@0.6 A4/2@0.49;1) r/4",
+          "harp": "A2/4@0.42;pedal=change E3/4.@0.38 C4/8@0.3 E4/8@0.37 G4/8@0.4",
+          "vln": "E4/2.@0.41;1) r/4",
+          "vla": "C4+E4/2.@0.47;1);chordVel=0.42 r/4",
+          "vc": "E3/2.@0.43 r/4",
+          "cb": "A1/2.@0.5 E2/4@0.35",
+          "bar": "Am7"
+        },
+        {
+          "mel": "Bb4/4@0.6 G5/16@0.42;acciaccatura F5/4.@0.75;(1 E5/8@0.66 F5/4@0.76",
+          "harp": "Bb2/4.@0.59;pedal=change F3/4@0.43 D4/4@0.36 F4/8@0.37",
+          "vln": "D4/4@0.46;(1 A4/4.@0.66 G4/8@0.43 A4/4@0.65",
+          "vla": "Bb3+F4/1@0.51;(1;chordVel=0.5",
+          "vc": "Bb2/2@0.5;(1 D3/2@0.52;1)",
+          "cb": "Bb1/2@0.51 D2/2@0.5",
+          "bar": "Bbmaj7"
+        },
+        {
+          "mel": "G5/2.@0.88;1) r/4",
+          "harp": "C3/4@0.54;pedal=change G3/8@0.44 C4/8@0.38 E4/4@0.47 G4/4@0.44",
+          "vln": "C5/2.@0.67;1) r/4",
+          "vla": "C4+E4/2.@0.6;1);chordVel=0.54 r/4",
+          "vc": "C3/4@0.67;(1 G3/4.@0.86 F3/8@0.74 G3/4@0.81",
+          "cb": "C2/2.@0.58 G2/4@0.42",
+          "bar": "C"
+        },
+        {
+          "mel": "F5/4.@0.79;(1 E5/8@0.67 D5/4@0.63 C5/4@0.58",
+          "harp": "D3/4.@0.56;pedal=change A3/4.@0.3 C4/4@0.33",
+          "vln": "A4/4.@0.64;(1 G4/8@0.44 F4/4@0.53 E4/4@0.45",
+          "vla": "C4+F4/2@0.53;(1;chordVel=0.52 A3+C4/2@0.35;chordVel=0.49",
+          "vc": "A3/2@0.72 D3/2@0.55",
+          "cb": "D2/2@0.54 A1/2@0.45",
+          "bar": "Dm7"
+        },
+        {
+          "mel": "Bb4/4.@0.57 A4/8@0.47 G4/4.@0.49;1) r/8",
+          "harp": "G2/4@0.56;pedal=change D3/4@0.44 Bb3/4@0.27 D4/4@0.35",
+          "vln": "D4/2.@0.39;1) r/4",
+          "vla": "Bb3+D4/1@0.45;1);chordVel=0.41",
+          "vc": "G2/2.@0.45;1) r/4",
+          "cb": "G1/2.@0.5 r/4",
+          "bar": "Gm"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: the cello calls once more, the pipe settles on G",
+      "bars": [
+        {
+          "harp": "G2/4.@0.52;pedal=change D3/4.@0.37 G3/4@0.31",
+          "vc": "G3/4@0.54 D4/4.@0.7;(1 C4/8@0.57 D4/4@0.62",
+          "bar": "Gm"
+        },
+        {
+          "mel": "r/2 C5/4@0.43;(1 D5/4@0.5",
+          "harp": "G2/4.@0.52;pedal=change C4/4.@0.24 G4/4@0.3",
+          "vla": "G3+C4/1@0.29;(1;chordVel=0.42",
+          "vc": "E4/2.@0.66;1) r/4",
+          "bar": "C/G"
+        },
+        {
+          "mel": "E5/2@0.61 D5/4@0.51 A4/4@0.43",
+          "harp": "A2/4@0.46;pedal=change E3/4@0.4 D3/4@0.4;pedal=change A3/4@0.24",
+          "vla": "G3+C4/2@0.34;chordVel=0.44 F3+C4/2@0.36;chordVel=0.43",
+          "vc": "C4/2@0.46;(1 A3/2@0.43",
+          "cb": "A1/2@0.43;pizz D2/2@0.44",
+          "bar": "ramp=74:2 Am7 Dm7@3"
+        },
+        {
+          "mel": "G4/1@0.41;1)",
+          "harp": "G2+D3+Bb3+D4/1@0.54;pedal=change;arp=up;chordVel=0.42,0.21,0.27",
+          "vla": "G3+D4/1@0.28;1);chordVel=0.33",
+          "vc": "Bb3/1@0.33;1)",
+          "cb": "G1/2.@0.47 r/4",
+          "bar": "Gm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Ink Moon",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 73, "key": "Bb minor", "timeSig": [2, 4]},
+  "seed": 101222,
+  "form": ["moon", "arc", "water", "home"],
+  "tracks": [
+    {"id": "bl", "name": "Main melody: low, warm bells (vibraphone)", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.55, "decay": 1.7, "release": 0.6, "noise": 0.03, "tremolo": 0.08, "tremoloRate": 3}}, "mix": {"gainDb": 6.929, "pan": -0.06, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "tb", "name": "Bronze bell, a halo on the long notes", "kind": "notes", "instrument": {"preset": "bell", "params": {"index": 2.5, "decay": 2.2, "release": 1.2}}, "mix": {"gainDb": 1.429, "pan": 0.1, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "gz", "name": "Guzheng, dark replies", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.55, "decay": 5, "release": 0.8, "pluckPosition": 0.2, "body": 0.4, "detune": 0}}, "mix": {"gainDb": 2.929, "pan": 0.24, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "fl", "name": "Flute, breathy like a xiao", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.06, "release": 0.26, "brightness": 0.36, "breath": 0.3, "chiff": 0.06, "vibratoDepth": 11, "vibratoRate": 4.3}}, "mix": {"gainDb": 1.929, "pan": -0.2, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "vc", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.36, "release": 0.5}}, "mix": {"gainDb": 2.429, "pan": 0.14, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "st", "name": "String section, soft", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.32, "release": 0.9, "spread": 4}}, "mix": {"gainDb": -3.071, "pan": 0, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "bs", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4, "release": 0.6}}, "mix": {"gainDb": 0.929, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.1, "preDelayMs": 24, "damping": 0.55, "wet": 0.22},
+    "driveDb": 0,
+    "gainDb": -0.5,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "moon",
+      "name": "Call of the bells, reply of the zither",
+      "mix": {
+        "bl": {"gainDb": -3},
+        "tb": {"gainDb": -3},
+        "gz": {"gainDb": -3},
+        "vc": {"gainDb": -2},
+        "bs": {"gainDb": -3}
+      },
+      "bars": [
+        {
+          "bl": "Bb3/8@0.5 F4/4.@0.66",
+          "tb": "r/8 F4/4.@0.36",
+          "bs": "Bb1/2@0.56;pizz",
+          "bar": "Bbm9"
+        },
+        {
+          "bl": "Eb4/8@0.48 Db4/4.~@0.56",
+          "bs": "Bb1/2@0.4;pizz",
+          "bar": "Ebm9/Bb"
+        },
+        {
+          "bl": "Db4/8 r/8 r/4",
+          "gz": "r/8 Db4/8@0.6 C4/8@0.56 Bb3/8@0.52",
+          "bs": "Bb1/2@0.48;pizz",
+          "bar": "Gbmaj7/Bb"
+        },
+        {
+          "gz": "Gb3/8@0.62 Bb2+F3/4.@0.5;arp=up;chordVel=0.58",
+          "bar": "Bbm"
+        },
+        {
+          "bl": "Db4/8@0.54 Ab4/4.@0.74",
+          "tb": "r/8 Ab4/4.@0.38",
+          "vc": "Db3/2@0.4;(1",
+          "bs": "Gb2/2@0.52;pizz",
+          "bar": "Gbmaj9"
+        },
+        {
+          "bl": "Gb4/8@0.56 F4/4.~@0.6",
+          "vc": "Ab2/2@0.4",
+          "bs": "F2/2@0.48;pizz",
+          "bar": "Db/F"
+        },
+        {
+          "bl": "F4/8 r/8 r/4",
+          "gz": "r/8 C4/16@0.4;acciaccatura Bb3/8@0.64 Ab3/8@0.54 Gb3/8@0.54",
+          "vc": "Bb2/2@0.42",
+          "bs": "Eb2/2@0.5;pizz",
+          "bar": "Ebm9"
+        },
+        {
+          "gz": "Eb3/8@0.56 C3+F3/4.@0.46;arp=up;chordVel=0.62",
+          "vc": "C3/4.@0.38;1) r/8",
+          "bs": "F2/4.@0.48;pizz C2/8@0.36",
+          "bar": "F7sus4"
+        }
+      ]
+    },
+    {
+      "id": "arc",
+      "name": "The whole tune: up to Db and down",
+      "mix": {"gz": {"gainDb": -2}},
+      "bars": [
+        {
+          "bl": "Bb3/8@0.56 F4/4.@0.72",
+          "tb": "r/8 F4/4.@0.36",
+          "gz": "Bb2/4@0.5 Db4/8@0.44 C4/8@0.4",
+          "bs": "Bb1/4.@0.6;pizz F2/8@0.38",
+          "bar": "Bbm9"
+        },
+        {
+          "bl": "Eb4/8@0.54 Db4/4.@0.62",
+          "gz": "r/8 Bb3/8@0.38 Ab3/8@0.44 Bb3/8@0.4",
+          "vc": "Bb2/2@0.44;(1",
+          "bs": "Gb2/2@0.54;pizz",
+          "bar": "Gbmaj9"
+        },
+        {
+          "bl": "Db4/8@0.6 Ab4/4.@0.8",
+          "tb": "r/8 Ab4/4.@0.38",
+          "gz": "F3/4@0.46 Eb4/8@0.46 Db4/8@0.4",
+          "vc": "Db3/2@0.48",
+          "bs": "F2/4.@0.56;pizz Ab2/8@0.38",
+          "bar": "Db/F"
+        },
+        {
+          "bl": "Gb4/8@0.6 F4/4.@0.68",
+          "gz": "r/8 Bb2/8@0.46 F3/8@0.4 Ab3/8@0.42",
+          "vc": "Db3/4@0.48 F3/4@0.52",
+          "bs": "Bb1/2@0.54;pizz",
+          "bar": "Bbm7"
+        },
+        {
+          "bl": "Eb4/8@0.58 F4/8@0.64 Ab4/8@0.72 Bb4/8@0.8",
+          "gz": "Eb3/4@0.48 Gb3/8@0.42 Bb3/8@0.46",
+          "vc": "Gb3/4@0.56 Eb3/4@0.52",
+          "bs": "Eb2/4@0.56;pizz Bb1/4@0.46",
+          "bar": "Ebm9"
+        },
+        {
+          "bl": "Db5/4.@0.88 Bb4/8@0.7",
+          "tb": "Bb4/2@0.38",
+          "gz": "Gb2/16@0.56 Db3/16@0.44 Gb3/16@0.46 Bb3/16@0.48 Db4/16@0.5 F4/16@0.54 r/8",
+          "vc": "Db3/2@0.56",
+          "bs": "Gb2/2@0.6;pizz",
+          "bar": "Gbmaj7"
+        },
+        {
+          "bl": "Ab4/8@0.74 F4/8@0.66 Eb4/8@0.6 Db4/8@0.54",
+          "vc": "Eb3/4@0.5 Gb3/4@0.5",
+          "bs": "Ab1/2@0.52;pizz",
+          "bar": "Ab9sus4"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Middle in D flat: the call at half speed",
+      "mix": {"fl": {"gainDb": 1}},
+      "bars": [
+        {
+          "bl": "Ab3/2@0.54",
+          "gz": "Db3/16@0.5 Ab3/16@0.38 Db4/16@0.4 Eb4/16@0.42 F4/8@0.46 Db4/8@0.34",
+          "fl": "Ab4/4@0.62;(1 Eb5/4~@0.72",
+          "vc": "F3/2@0.46;1)",
+          "st": "Ab3+Eb4/2@0.44",
+          "bs": "Db2/4.@0.6;pizz Ab2/8@0.4",
+          "bar": "Dbadd9"
+        },
+        {
+          "bl": "Bb3/8@0.44 F4/4.@0.52",
+          "gz": "Bb2/16@0.5 F3/16@0.38 Ab3/16@0.4 Db4/16@0.42 r/4",
+          "fl": "Eb5/4 Db5/8@0.66 Bb4/8@0.6;1)",
+          "st": "F3+Db4/2@0.44",
+          "bs": "Bb1/2@0.54;pizz",
+          "bar": "Bbm7"
+        },
+        {
+          "gz": "F3/16@0.5 Ab3/16@0.42 Db4/16@0.44 Eb4/16@0.46 Ab4/8@0.54 F4/8@0.4",
+          "fl": "Db5/4@0.6;(1 Bb5/16@0.5;acciaccatura Ab5/4~@0.76",
+          "st": "Ab3+Db4/2@0.48",
+          "bs": "F2/4.@0.58;pizz Ab2/8@0.42",
+          "bar": "Db/F"
+        },
+        {
+          "bl": "Db4/8@0.5 Ab4/4.@0.58",
+          "tb": "r/8 Ab4/4.@0.34",
+          "gz": "Gb2/16@0.54 Db3/16@0.42 Bb3/16@0.44 Db4/16@0.46 r/4",
+          "fl": "Ab5/4 Gb5/8@0.7 F5/8@0.66;1)",
+          "vc": "Db3/2@0.46;(1",
+          "st": "Bb3+F4/2@0.5",
+          "bs": "Gb2/2@0.58;pizz",
+          "bar": "Gbmaj9"
+        },
+        {
+          "gz": "Eb3/16@0.58 Bb3/16@0.46 Db4/16@0.48 F4/16@0.52 Gb4/16@0.56 F4/16@0.48 Db4/16@0.44 Bb3/16@0.4",
+          "fl": "F5/8@0.68;(1 Ab5/8@0.76 C6/16@0.54;acciaccatura Bb5/4~@0.86",
+          "vc": "Gb3/4@0.58 Bb3/4@0.62",
+          "st": "Bb3+Gb4/2@0.56",
+          "bs": "Eb2/4.@0.64;pizz Bb1/8@0.46",
+          "bar": "Ebm9"
+        },
+        {
+          "bl": "r/4 r/8 Bb3/8@0.42",
+          "gz": "Ab2/16@0.54 Eb3/16@0.42 Bb3/16@0.42 Db4/16@0.44 Eb4/4@0.46",
+          "fl": "Bb5/8 Ab5/8@0.74 F5/8@0.66 Eb5/8@0.6",
+          "vc": "Ab3/4@0.56 Gb3/4@0.5",
+          "st": "Db4+Gb4/2@0.48",
+          "bs": "Ab1/4.@0.58;pizz Eb2/8@0.42",
+          "bar": "Ab9sus4"
+        },
+        {
+          "gz": "r/8 F4/8@0.48 Db4/8@0.48 C4/8@0.46",
+          "fl": "Eb5/16@0.42;acciaccatura Db5/4.@0.56 Bb4/8@0.48",
+          "vc": "Gb2/2@0.5",
+          "st": "Bb3+F4/2@0.42",
+          "bs": "Gb2/2@0.5;pizz",
+          "bar": "Gbmaj7"
+        },
+        {
+          "gz": "Bb3/8@0.52 C3+A3/4.@0.44;arp=up;chordVel=0.5",
+          "fl": "C5/2@0.46;1)",
+          "vc": "F2/2@0.44;1)",
+          "bs": "F2/2@0.44;pizz",
+          "bar": "tempo=66 F7"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Return: call and reply together",
+      "mix": {"bl": {"gainDb": 1}, "tb": {"gainDb": 1}},
+      "bars": [
+        {
+          "bl": "Bb3/8@0.58 F4/4.@0.76",
+          "tb": "r/8 F4/4.@0.38",
+          "gz": "r/8 Db4/8@0.6 C4/8@0.56 Bb3/8@0.54",
+          "bs": "Bb1/2@0.62;pizz",
+          "bar": "tempo=73 Bbm9"
+        },
+        {
+          "bl": "Eb4/8@0.56 Db4/4.@0.64",
+          "gz": "Gb3/8@0.62 F3/4.@0.56",
+          "bs": "Eb2/2@0.52;pizz",
+          "bar": "Ebm9"
+        },
+        {
+          "bl": "Db4/8@0.62 Ab4/4.@0.84",
+          "tb": "r/8 Ab4/4.@0.4",
+          "gz": "r/8 C4/16@0.42;acciaccatura Bb3/8@0.64 Ab3/8@0.58 Gb3/8@0.56",
+          "vc": "Bb2/2@0.5;(1",
+          "bs": "Gb2/4.@0.6;pizz Db2/8@0.42",
+          "bar": "Gbmaj9"
+        },
+        {
+          "bl": "Gb4/8@0.64 F4/4.@0.7",
+          "gz": "Eb3/8@0.6 F3/4.@0.6",
+          "vc": "Db3/2@0.54",
+          "bs": "F2/2@0.56;pizz",
+          "bar": "Db/F"
+        },
+        {
+          "bl": "Eb4/8@0.66 Db4+Bb4/4.@0.5;chordVel=0.92",
+          "tb": "r/8 Bb4/4.@0.42",
+          "gz": "Eb3/16@0.6 Bb3/16@0.5 Db4/16@0.52 F4/16@0.56 Gb4/4@0.56",
+          "fl": "Eb5/8@0.46;(1 Bb5/4.@0.62",
+          "vc": "Gb3/2@0.62",
+          "st": "Bb3+Db4/2@0.56",
+          "bs": "Eb2/4.@0.66;pizz Bb1/8@0.44",
+          "bar": "Ebm9"
+        },
+        {
+          "bl": "Ab4/8@0.76 F4/4.@0.68",
+          "gz": "r/8 C4/8@0.5 Bb3/8@0.46 Ab3/8@0.44",
+          "fl": "Ab5/8@0.48 F5/4.@0.4;1)",
+          "vc": "Eb3/2@0.52",
+          "st": "Ab3+C4/2@0.46",
+          "bs": "F2/2@0.54;pizz",
+          "bar": "ramp=58:3 Fm7"
+        },
+        {
+          "bl": "Eb4/8@0.56 Db4/4.@0.58",
+          "gz": "Gb3/8@0.52 F3/4.@0.48",
+          "vc": "Db3/2~@0.42",
+          "st": "Bb3/2@0.38",
+          "bs": "Gb2/2@0.46;pizz",
+          "bar": "Gbmaj7"
+        },
+        {
+          "bl": "F4/8@0.5 Bb3/4.@0.56",
+          "tb": "r/8 Bb4/4.@0.32",
+          "gz": "r/8 Bb2+F3/4.@0.48;chordVel=0.44",
+          "vc": "Db3/2;1)",
+          "bs": "r/8 Bb1/4.@0.5;pizz",
+          "bar": "Bbm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Clover Lane Market",
+    "authors": [{"name": "Claude Fable 5.2 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 92, "key": "F major", "timeSig": [3, 4]},
+  "seed": 4127,
+  "form": ["intro", "a", "a2", "b", "a3"],
+  "tracks": [
+    {"id": "clarinet", "name": "Clarinet tune", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.42, "release": 0.22}}, "mix": {"gainDb": 0.345, "pan": 0.04, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "tune", "name": "Piano tune and answers", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.55}}, "mix": {"gainDb": -1.655, "pan": 0.14, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "guitar", "name": "Nylon guitar picking", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.45, "decay": 1.2}}, "mix": {"gainDb": -6.655, "pan": -0.32, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "piano", "name": "Piano chords", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.36}}, "mix": {"gainDb": -9.155, "pan": 0.26, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {}}, "mix": {"gainDb": -0.655, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}},
+    {"id": "glock", "name": "Glockenspiel sparkles", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.4}}, "mix": {"gainDb": -13.655, "pan": 0.36, "reverbSend": 0.42, "mute": false, "solo": false}},
+    {"id": "kick", "name": "Kick", "kind": "auto", "role": "drums", "pattern": "drums steps=0.8,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "kickDrum", "params": {"brightness": 0.35}}, "mix": {"gainDb": -1.655, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}},
+    {"id": "snare", "name": "Brushed snare", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0.32,0,0,0,0.26,0,0,0", "instrument": {"preset": "snareDrum", "params": {"decay": 0.8, "brightness": 0.3}}, "mix": {"gainDb": -11.655, "pan": 0.08, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "shaker", "name": "Shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0.5,0,0.28,0,0.42,0,0.28,0,0.44,0,0.32,0", "instrument": {"preset": "shaker", "params": {"brightness": 0.4}}, "mix": {"gainDb": -15.655, "pan": -0.22, "reverbSend": 0.08, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.4, "preDelayMs": 14, "damping": 0.55, "wet": 0.28},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "patterns": {
+        "kick": "drums steps=0.6,0,0,0,0,0,0,0,0,0,0,0",
+        "snare": "silent",
+        "shaker": "drums steps=0.4,0,0,0,0.3,0,0,0,0.32,0,0,0"
+      },
+      "bars": [
+        {
+          "clarinet": "r/2.",
+          "tune": "F5/2.@0.6",
+          "guitar": "F3/8@0.72;pedal=down A3/8@0.45 C4/8@0.56 A3/8@0.45 F4/8@0.61 C4/8@0.47",
+          "piano": "A3+C4+F4/2.@0.5;pedal=down",
+          "bass": "F2/2.@0.77",
+          "glock": "r/2.",
+          "bar": "F"
+        },
+        {
+          "clarinet": "r/2.",
+          "tune": "r/4 C5/8@0.46 E5/8@0.5 G5/4@0.54",
+          "guitar": "E3/8@0.72;pedal=change G3/8@0.45 C4/8@0.56 G3/8@0.45 E4/8@0.61 C4/8@0.47",
+          "piano": "G3+C4+E4/2.@0.5;pedal=change",
+          "bass": "A2/2.@0.77",
+          "glock": "r/2.",
+          "bar": "Am7"
+        },
+        {
+          "clarinet": "r/2.",
+          "tune": "D5/4.@0.66 F5/8@0.62 A5/4@0.74",
+          "guitar": "F3/8@0.72;pedal=change Bb3/8@0.45 D4/8@0.56 A3/8@0.45 F4/8@0.61 D4/8@0.47",
+          "piano": "A3+D4+F4/2.@0.5;pedal=change",
+          "bass": "Bb2/2@0.77 F2/4@0.59",
+          "glock": "r/2.",
+          "shaker": "drums steps=0.5,0,0.28,0,0.42,0,0.28,0,0.44,0,0.32,0",
+          "bar": "Bbmaj7"
+        },
+        {
+          "clarinet": "r/2 A4/8@0.6 Bb4/8@0.68",
+          "tune": "G5/2@0.66 r/4",
+          "guitar": "C3/8@0.72;pedal=change G3/8@0.45 Bb3/8@0.56 G3/8@0.45 E4/8@0.61;pedal=change Bb3/8@0.47",
+          "piano": "Bb3+C4+F4/2@0.5;pedal=change Bb3+C4+E4/4@0.41;pedal=change",
+          "bass": "C3/2@0.77 E2/4@0.59",
+          "glock": "r/4 C6/2@0.4",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0.2,0,0.26,0",
+          "shaker": "drums steps=0.5,0,0.28,0,0.42,0,0.28,0,0.44,0,0.32,0",
+          "bar": "C7sus4 C7@3"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A",
+      "bars": [
+        {
+          "clarinet": "C5/4.@0.82 D5/8@0.7 F5/4@0.86",
+          "tune": "r/2.",
+          "guitar": "F3/8@0.75;pedal=change A3/8@0.47 C4/8@0.58 A3/8@0.47 F4/8@0.64 C4/8@0.49",
+          "piano": "r/4;pedal=up A3+C4+F4/4@0.46 A3+C4+F4/4@0.37",
+          "bass": "F2/2@0.83 C3/4@0.63",
+          "glock": "r/2.",
+          "bar": "F"
+        },
+        {
+          "clarinet": "E5/2@0.8 C5/4@0.64",
+          "tune": "r/2.",
+          "guitar": "E3/8@0.75;pedal=change G3/8@0.47 C4/8@0.58 G3/8@0.47 E4/8@0.64 C4/8@0.49",
+          "piano": "r/4 G3+C4+E4/4@0.46 G3+C4+E4/4@0.37",
+          "bass": "A2/2@0.83 A2/4@0.63",
+          "glock": "r/2 E6/4@0.4",
+          "bar": "Am7"
+        },
+        {
+          "clarinet": "D5/4.@0.8 F5/8@0.74 A5/4@0.92",
+          "tune": "r/2.",
+          "guitar": "F3/8@0.75;pedal=change Bb3/8@0.47 D4/8@0.58 A3/8@0.47 F4/8@0.64 D4/8@0.49",
+          "piano": "r/4 A3+D4+F4/4@0.46 A3+D4+F4/4@0.37",
+          "bass": "Bb2/2@0.83 F2/4@0.63",
+          "glock": "r/2.",
+          "bar": "Bbmaj7"
+        },
+        {
+          "clarinet": "G5/4@0.84 F5/4@0.74 E5/4@0.68",
+          "tune": "r/2.",
+          "guitar": "C3/8@0.75;pedal=change A3/8@0.47 C4/8@0.58 A3/8@0.47 E4/8@0.64;pedal=change Bb3/8@0.49",
+          "piano": "r/4 A3+C4+F4/4@0.46 Bb3+C4+E4/4@0.37",
+          "bass": "C3/2@0.83 C3/4@0.63",
+          "glock": "r/2.",
+          "bar": "F/C C7@3"
+        },
+        {
+          "clarinet": "F5/4.@0.8 E5/8@0.68 D5/4@0.72",
+          "tune": "r/2.",
+          "guitar": "D3/8@0.75;pedal=change A3/8@0.47 C4/8@0.58 A3/8@0.47 F4/8@0.64 C4/8@0.49",
+          "piano": "r/4 A3+C4+F4/4@0.46 A3+C4+F4/4@0.37",
+          "bass": "D3/2@0.83 A2/4@0.63",
+          "glock": "r/2.",
+          "bar": "Dm7"
+        },
+        {
+          "clarinet": "G5/2@0.86 Eb5/4@0.7",
+          "tune": "r/2.",
+          "guitar": "Eb3/8@0.75;pedal=change Bb3/8@0.47 Eb4/8@0.58 Bb3/8@0.47 G4/8@0.64 Eb4/8@0.49",
+          "piano": "r/4 Bb3+Eb4+G4/4@0.46 Bb3+Eb4+G4/4@0.37",
+          "bass": "Eb2/2@0.83 Bb2/4@0.63",
+          "glock": "r/2 Eb6/4@0.4",
+          "bar": "Eb"
+        },
+        {
+          "clarinet": "D5/4.@0.74 C5/8@0.64 Bb4/4@0.62",
+          "tune": "r/2.",
+          "guitar": "F3/8@0.75;pedal=change Bb3/8@0.47 D4/8@0.58 A3/8@0.47 F4/8@0.64 D4/8@0.49",
+          "piano": "r/4 A3+D4+F4/4@0.46 A3+D4+F4/4@0.37",
+          "bass": "Bb2/2@0.83 D3/4@0.63",
+          "glock": "r/2.",
+          "bar": "Bbmaj7"
+        },
+        {
+          "clarinet": "C5/2@0.66 A4/8@0.6 Bb4/8@0.68",
+          "tune": "r/4 G4/8@0.44 C5/8@0.48 r/4",
+          "guitar": "C3/8@0.75;pedal=change G3/8@0.47 Bb3/8@0.58 G3/8@0.47 E4/8@0.64;pedal=change Bb3/8@0.49",
+          "piano": "r/4 Bb3+C4+F4/4@0.46 Bb3+C4+E4/4@0.37",
+          "bass": "C3/2@0.83 E2/4@0.63",
+          "glock": "r/4 C6/2@0.42",
+          "snare": "drums steps=0,0,0,0,0.34,0,0,0,0.3,0,0.22,0.3",
+          "bar": "C7sus4 C7@3"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A'",
+      "bars": [
+        {
+          "clarinet": "C5/4.@0.84 D5/8@0.72 F5/4@0.88",
+          "tune": "r/2.",
+          "guitar": "F3/8@0.77;pedal=change A3/8@0.48 C4/8@0.6 A3/8@0.48 F4/8@0.65 C4/8@0.5",
+          "piano": "r/4 A3+C4+F4/4@0.48 A3+C4+F4/4@0.38",
+          "bass": "F2/2@0.84 C3/4@0.65",
+          "glock": "r/2.",
+          "bar": "F"
+        },
+        {
+          "clarinet": "E5/4@0.8 G5/4@0.84 C5/4@0.66",
+          "tune": "r/4 G4/8@0.5 A4/8@0.54 G4/4@0.5",
+          "guitar": "E3/8@0.77;pedal=change G3/8@0.48 C4/8@0.6 G3/8@0.48 E4/8@0.65 C4/8@0.5",
+          "piano": "r/4 G3+C4+E4/4@0.48 G3+C4+E4/4@0.38",
+          "bass": "A2/2@0.84 E2/4@0.65",
+          "glock": "r/2.",
+          "bar": "Am7"
+        },
+        {
+          "clarinet": "D5/4.@0.8 F5/8@0.76 A5/4@0.94",
+          "tune": "r/2.",
+          "guitar": "F3/8@0.77;pedal=change Bb3/8@0.48 D4/8@0.6 A3/8@0.48 F4/8@0.65 D4/8@0.5",
+          "piano": "r/4 A3+D4+F4/4@0.48 A3+D4+F4/4@0.38",
+          "bass": "Bb2/2@0.84 F2/4@0.65",
+          "glock": "r/2.",
+          "bar": "Bbmaj7"
+        },
+        {
+          "clarinet": "G5/4@0.84 F5/4@0.74 E5/4@0.68",
+          "tune": "r/2 Bb4/8@0.46 C5/8@0.5",
+          "guitar": "C3/8@0.77;pedal=change A3/8@0.48 C4/8@0.6 A3/8@0.48 E4/8@0.65;pedal=change Bb3/8@0.5",
+          "piano": "r/4 A3+C4+F4/4@0.48 Bb3+C4+E4/4@0.38",
+          "bass": "C3/2@0.84 C3/4@0.65",
+          "glock": "r/2 E6/4@0.42",
+          "bar": "F/C C7@3"
+        },
+        {
+          "clarinet": "F5/4.@0.82 E5/8@0.7 D5/4@0.74",
+          "tune": "A4/2@0.5 r/4",
+          "guitar": "D3/8@0.77;pedal=change A3/8@0.48 C4/8@0.6 A3/8@0.48 F4/8@0.65 C4/8@0.5",
+          "piano": "r/4 A3+C4+F4/4@0.48 A3+C4+F4/4@0.38",
+          "bass": "D3/2@0.84 A2/4@0.65",
+          "glock": "r/4 C6/8@0.36 F6/8@0.44 r/4",
+          "bar": "Dm7"
+        },
+        {
+          "clarinet": "G5/2@0.88 Eb5/4@0.72",
+          "tune": "r/4 Bb4/8@0.52 C5/8@0.56 Bb4/4@0.52",
+          "guitar": "Eb3/8@0.77;pedal=change Bb3/8@0.48 Eb4/8@0.6 Bb3/8@0.48 G4/8@0.65 Eb4/8@0.5",
+          "piano": "r/4 Bb3+Eb4+G4/4@0.48 Bb3+Eb4+G4/4@0.38",
+          "bass": "Eb2/2@0.84 Bb2/4@0.65",
+          "glock": "r/2.",
+          "bar": "Eb"
+        },
+        {
+          "clarinet": "G5/4.@0.84 F5/8@0.72 E5/4@0.7",
+          "tune": "r/2.",
+          "guitar": "G3/8@0.77;pedal=change Bb3/8@0.48 D4/8@0.6 Bb3/8@0.48 E4/8@0.65;pedal=change Bb3/8@0.5",
+          "piano": "r/4 Bb3+D4+F4/4@0.48 Bb3+C4+E4/4@0.38",
+          "bass": "G2/2@0.84 C3/4@0.65",
+          "glock": "r/2.",
+          "bar": "Gm7 C7@3"
+        },
+        {
+          "clarinet": "F5/2@0.74 r/4",
+          "tune": "r/4 A4/8@0.52 C5/8@0.56 Db5/4@0.62",
+          "guitar": "F3/8@0.77;pedal=change A3/8@0.48 C4/8@0.6 A3/8@0.48 Db4/8@0.65;pedal=change A3/8@0.5",
+          "piano": "r/4 A3+C4+F4/4@0.48 G3+Db4+E4/4@0.38",
+          "bass": "F2/2@0.84 A2/4@0.65",
+          "glock": "r/4 C6/8@0.4 F6/4@0.46 r/8",
+          "snare": "drums steps=0,0,0,0,0.3,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.4,0,0,0,0.3,0,0,0,0.32,0,0,0",
+          "bar": "F A7@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B",
+      "patterns": {
+        "kick": "drums steps=0.6,0,0,0,0,0,0,0,0,0,0,0",
+        "snare": "silent",
+        "shaker": "silent"
+      },
+      "bars": [
+        {
+          "clarinet": "r/2.",
+          "tune": "D5/4@0.7 F5/4@0.74 A5/4@0.82",
+          "guitar": "D3/4@0.63;pedal=change A3/8@0.4 D4/8@0.49 F4/4@0.53",
+          "piano": "A3+D4+F4/2.@0.47;pedal=down",
+          "bass": "D2/2.@0.77",
+          "glock": "r/2.",
+          "bar": "Dm"
+        },
+        {
+          "clarinet": "r/2.",
+          "tune": "G5/4.@0.78 E5/8@0.64 C5/4@0.62",
+          "guitar": "E3/4@0.63;pedal=change G3/8@0.4 C4/8@0.49 E4/4@0.53",
+          "piano": "G3+C4+E4/2.@0.47;pedal=change",
+          "bass": "A2/2.@0.77",
+          "glock": "r/2.",
+          "bar": "Am7"
+        },
+        {
+          "clarinet": "r/2.",
+          "tune": "D5/4@0.72 F5/4@0.76 Bb5/4@0.86",
+          "guitar": "F3/4@0.63;pedal=change Bb3/8@0.4 D4/8@0.49 F4/4@0.53",
+          "piano": "A3+D4+F4/2.@0.47;pedal=change",
+          "bass": "Bb2/2.@0.77",
+          "glock": "r/2.",
+          "bar": "Bbmaj7"
+        },
+        {
+          "clarinet": "r/2.",
+          "tune": "A5/4.@0.8 F5/8@0.66 C5/4@0.62",
+          "guitar": "A2/4@0.63;pedal=change F3/8@0.4 C4/8@0.49 F4/4@0.53",
+          "piano": "C4+F4+A4/2.@0.47;pedal=change",
+          "bass": "A2/2@0.77 G2/4@0.59",
+          "glock": "r/2.",
+          "bar": "F/A"
+        },
+        {
+          "clarinet": "Bb4/2.@0.42",
+          "tune": "Bb4/4@0.7 D5/4@0.74 G5/4@0.82",
+          "guitar": "G3/4@0.63;pedal=change Bb3/8@0.4 D4/8@0.49 F4/4@0.53",
+          "piano": "Bb3+D4+F4/2.@0.47;pedal=change",
+          "bass": "G2/2@0.77 D3/4@0.59",
+          "glock": "r/2.",
+          "shaker": "drums steps=0.4,0,0,0,0.3,0,0,0,0.32,0,0,0",
+          "bar": "Gm7"
+        },
+        {
+          "clarinet": "A4/2.@0.46",
+          "tune": "E5/4.@0.8 D5/8@0.68 Db5/4@0.72",
+          "guitar": "A2/4@0.63;pedal=change A3/8@0.4 Db4/8@0.49 E4/4@0.53",
+          "piano": "G3+Db4+E4/2.@0.47;pedal=change",
+          "bass": "A2/2@0.77 A2/4@0.59",
+          "glock": "r/2.",
+          "shaker": "drums steps=0.4,0,0,0,0.3,0,0,0,0.32,0,0,0",
+          "bar": "A7"
+        },
+        {
+          "clarinet": "Bb4/2@0.5 D5/4@0.54",
+          "tune": "D5/2@0.76 F5/4@0.74",
+          "guitar": "F3/8@0.7;pedal=change Bb3/8@0.44 D4/8@0.55 A3/8@0.44 F4/8@0.6 D4/8@0.46",
+          "piano": "A3+D4+F4/2.@0.47;pedal=change",
+          "bass": "Bb2/2@0.77 Bb2/4@0.59",
+          "glock": "r/2.",
+          "shaker": "drums steps=0.5,0,0.28,0,0.42,0,0.28,0,0.44,0,0.32,0",
+          "bar": "Bbmaj7"
+        },
+        {
+          "clarinet": "C5/2@0.58 A4/8@0.6 Bb4/8@0.68",
+          "tune": "G5/2@0.78 r/4",
+          "guitar": "C3/8@0.7;pedal=change G3/8@0.44 Bb3/8@0.55 G3/8@0.44 E4/8@0.6;pedal=change Bb3/8@0.46",
+          "piano": "Bb3+C4+F4/2@0.47;pedal=change Bb3+C4+E4/4@0.39;pedal=change",
+          "bass": "C3/2@0.77 E2/4@0.59",
+          "glock": "r/2 E6/4@0.36",
+          "kick": "drums steps=0.8,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0.2,0,0.26,0",
+          "shaker": "drums steps=0.5,0,0.28,0,0.42,0,0.28,0,0.44,0,0.32,0",
+          "bar": "C7sus4 C7@3"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A''",
+      "patterns": {
+        "kick": "drums steps=0.84,0,0,0,0,0,0,0,0,0,0.42,0",
+        "snare": "drums steps=0,0,0,0,0.36,0,0,0,0.3,0,0,0.14",
+        "shaker": "drums steps=0.54,0,0.3,0,0.44,0,0.3,0,0.46,0,0.34,0.2"
+      },
+      "bars": [
+        {
+          "clarinet": "C5/4.@0.86 D5/8@0.74 F5/4@0.9",
+          "tune": "r/2.",
+          "guitar": "F3/8@0.8;pedal=change A3/8@0.5 C4/8@0.62 A3/8@0.5 F4/8@0.68 C4/8@0.52",
+          "piano": "A3+C4+F4/4@0.5;pedal=up A3+C4+F4/4@0.44 A3+C4+F4/4@0.4",
+          "bass": "F2/2@0.86 C3/4@0.66",
+          "glock": "C6/4.@0.46 D6/8@0.4 F6/4@0.5",
+          "bar": "F"
+        },
+        {
+          "clarinet": "E5/2@0.82 C5/4@0.66",
+          "tune": "r/4 G4/8@0.52 A4/8@0.56 C5/4@0.56",
+          "guitar": "E3/8@0.8;pedal=change G3/8@0.5 C4/8@0.62 G3/8@0.5 E4/8@0.68 C4/8@0.52",
+          "piano": "r/4 G3+C4+E4/4@0.5 G3+C4+E4/4@0.4",
+          "bass": "A2/2@0.86 A2/8@0.66 Bb2/8@0.66",
+          "glock": "r/2 E6/4@0.4",
+          "bar": "Am7"
+        },
+        {
+          "clarinet": "D5/4.@0.82 F5/8@0.78 A5/4@0.96",
+          "tune": "r/2.",
+          "guitar": "F3/8@0.8;pedal=change Bb3/8@0.5 D4/8@0.62 A3/8@0.5 F4/8@0.68 D4/8@0.52",
+          "piano": "A3+D4+F4/4@0.5 A3+D4+F4/4@0.44 A3+D4+F4/4@0.4",
+          "bass": "Bb2/2@0.86 F2/4@0.66",
+          "glock": "D6/4.@0.46 F6/8@0.42 A6/4@0.52",
+          "bar": "Bbmaj7"
+        },
+        {
+          "clarinet": "G5/4@0.86 F5/4@0.76 E5/4@0.7",
+          "tune": "Bb4/4@0.5 A4/4@0.46 G4/4@0.44",
+          "guitar": "C3/8@0.8;pedal=change A3/8@0.5 C4/8@0.62 A3/8@0.5 E4/8@0.68;pedal=change Bb3/8@0.52",
+          "piano": "r/4 A3+C4+F4/4@0.5 Bb3+C4+E4/4@0.4",
+          "bass": "C3/2@0.86 G2/8@0.66 C3/8@0.66",
+          "glock": "r/2.",
+          "snare": "drums steps=0,0,0,0,0.34,0,0,0,0.3,0,0.22,0.3",
+          "bar": "F/C C7@3"
+        },
+        {
+          "clarinet": "F5/4.@0.84 E5/8@0.72 D5/4@0.76",
+          "tune": "r/2.",
+          "guitar": "D3/8@0.8;pedal=change A3/8@0.5 C4/8@0.62 A3/8@0.5 F4/8@0.68 C4/8@0.52",
+          "piano": "A3+C4+F4/4@0.5 A3+C4+F4/4@0.44 A3+C4+F4/4@0.4",
+          "bass": "D3/2@0.86 A2/4@0.66",
+          "glock": "r/4 C6/8@0.38 F6/8@0.44 r/4",
+          "bar": "Dm7"
+        },
+        {
+          "clarinet": "G5/2@0.9 Bb5/4@0.94",
+          "tune": "r/4 Bb4/8@0.54 Eb5/8@0.58 G5/4@0.6",
+          "guitar": "Eb3/8@0.8;pedal=change Bb3/8@0.5 Eb4/8@0.62 Bb3/8@0.5 G4/8@0.68 Eb4/8@0.52",
+          "piano": "r/4 Bb3+Eb4+G4/4@0.5 Bb3+Eb4+G4/4@0.4",
+          "bass": "Eb2/2@0.86 G2/4@0.66",
+          "glock": "r/2 Bb6/4@0.48",
+          "bar": "Eb"
+        },
+        {
+          "clarinet": "A5/4.@0.92 G5/8@0.78 F5/4@0.76",
+          "tune": "r/2.",
+          "guitar": "F3/8@0.8;pedal=change Bb3/8@0.5 D4/8@0.62 A3/8@0.5 F4/8@0.68 D4/8@0.52",
+          "piano": "A3+D4+F4/4@0.5 A3+D4+F4/4@0.44 A3+D4+F4/4@0.4",
+          "bass": "Bb2/2@0.86 D3/4@0.66",
+          "glock": "A6/4.@0.48 G6/8@0.4 F6/4@0.42",
+          "bar": "Bbmaj7"
+        },
+        {
+          "clarinet": "G5/2@0.74 E5/4@0.66",
+          "tune": "r/4 Bb4/8@0.5 C5/8@0.54 Bb4/4@0.5",
+          "guitar": "C3/8@0.8;pedal=change G3/8@0.5 Bb3/8@0.62 G3/8@0.5 E4/8@0.68;pedal=change Bb3/8@0.52",
+          "piano": "r/4 Bb3+C4+F4/4@0.5 Bb3+C4+E4/4@0.4",
+          "bass": "C3/2@0.86 E2/4@0.66",
+          "glock": "r/4 C6/8@0.38 E6/8@0.42 G6/4@0.44",
+          "kick": "drums steps=0.8,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.32,0,0,0,0.26,0,0,0",
+          "shaker": "drums steps=0.5,0,0.28,0,0.42,0,0.28,0,0.44,0,0.32,0",
+          "bar": "C7sus4 C7@3"
+        }
+      ]
+    }
+  ]
+}

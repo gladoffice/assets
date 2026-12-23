@@ -1,0 +1,146 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Pocket Acorn",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 56, "key": "F# major", "timeSig": [4, 4]},
+  "seed": 171256,
+  "form": ["pocket", "round", "home"],
+  "tracks": [
+    {"id": "rh", "name": "Main melody: electric piano, right hand", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.15, "indexDecay": 3.2, "decay": 0.5, "release": 0.6, "tine": 0.045}}, "mix": {"gainDb": 2.418, "pan": 0.05, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "lh", "name": "Electric piano, left hand", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 0.9, "indexDecay": 3.2, "decay": 0.5, "release": 0.6, "tine": 0.03}}, "mix": {"gainDb": -2.582, "pan": -0.12, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "reed", "name": "Soft drone: harmonium", "kind": "notes", "instrument": {"preset": "bandoneon", "params": {"attack": 0.2, "release": 0.8, "detune": 1.5, "brightness": 0.2, "tone": 800, "swell": 1.2}}, "mix": {"gainDb": -5.582, "pan": 0.2, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "low", "name": "Low drone: strings", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 5, "detune": 7, "cutoff": 750, "attack": 0.7, "release": 1.1}}, "mix": {"gainDb": -3.082, "pan": -0.05, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello, the steps down", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.35, "release": 0.6, "vibrato": 7}}, "mix": {"gainDb": 0.418, "pan": 0.14, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "clar", "name": "Clarinet, the answers", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.35, "release": 0.3}}, "mix": {"gainDb": 0.918, "pan": -0.3, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "mar", "name": "Marimba, the acorn", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.25, "decay": 1.6, "release": 0.5}}, "mix": {"gainDb": 2.418, "pan": 0.36, "reverbSend": 0.4, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.4, "preDelayMs": 24, "damping": 0.5, "wet": 0.36},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "pocket",
+      "name": "The circle and the pocket",
+      "bars": [
+        {
+          "rh": "C#5/8.@0.417 D#5/16@0.358 F#5/8@0.543 C#5/8@0.392 A#4/4.@0.446 r/8",
+          "lh": "F#3+C#4+F#4/2@0.253;pedal=change;arp=up;chordVel=0.253,0.275 r/8 G#3/8@0.213 A#3/8@0.223 C#4/8@0.258",
+          "reed": "F#3+C#4/1~@0.294;chordVel=0.31",
+          "low": "F#2+C#3/1~@0.384;chordVel=0.404",
+          "bar": "F#6/9"
+        },
+        {
+          "rh": "G#4/8.@0.407 A#4/16@0.325 C#5/8@0.441 G#4/8@0.359 F#4/2@0.383",
+          "lh": "B3+D#4/1@0.239;pedal=change;chordVel=0.26",
+          "reed": "F#3+C#4/1@0.279;chordVel=0.293",
+          "low": "F#2+C#3/1~@0.319;chordVel=0.336",
+          "mar": "r/2 F#5/8.@0.337 F#5/8@0.28 F#5/16@0.216 F#5/16@0.178 r/16",
+          "bar": "G#m7/F#"
+        },
+        {
+          "rh": "C#5/8.@0.522 D#5/16@0.452 F#5/8@0.622 G#5/8@0.648 D#5+A#5/4.@0.373;chordVel=0.745 F#5/8@0.6",
+          "lh": "F#3/8@0.312;pedal=change B3/8@0.261 C#4/8@0.286 D#4/8@0.32 B3+F#4/4.@0.275;chordVel=0.299 r/8",
+          "reed": "F#3+C#4/1~@0.352;chordVel=0.371",
+          "low": "F#2+C#3/1@0.395;chordVel=0.416",
+          "bar": "Bmaj9/F#"
+        },
+        {
+          "rh": "D#5/4@0.481 C#5/8@0.437 A#4/8@0.399 G#4/4.@0.42 r/8",
+          "lh": "F#3+B3+D#4/2@0.242;pedal=change;arp=up;chordVel=0.242,0.263 r/8 C#4/8@0.226 B3/8@0.208 G#3/8@0.201",
+          "reed": "F#3+C#4/2.@0.281;chordVel=0.296 r/4",
+          "low": "C#3+G#3/2.@0.303;chordVel=0.319 r/4",
+          "bar": "C#9sus4"
+        }
+      ]
+    },
+    {
+      "id": "round",
+      "name": "The other way round",
+      "bars": [
+        {
+          "rh": "r/4 F#5/8.@0.49 D#5/16@0.406 C#5/8@0.409 F#5/8@0.507 G#5/4~@0.564",
+          "lh": "E3/8@0.295;pedal=change B3/8@0.229 D#4/8@0.243 F#4/8@0.268 G#4/8@0.275 F#4/8@0.241 D#4/8@0.229 B3/8@0.221",
+          "reed": "B3+F#4/1@0.282;chordVel=0.297",
+          "cello": "E3/1@0.403;(1",
+          "bar": "Emaj9"
+        },
+        {
+          "rh": "G#5/8@0.624 r/8 G#5/8.@0.608 F#5/16@0.55 D#5/8@0.533 G#5/8@0.644 A#5/4~@0.73",
+          "lh": "D#3/8@0.353;pedal=change A#3/8@0.271 C#4/8@0.295 F#4/8@0.308 A#4/8@0.334 F#4/8@0.297 C#4/8@0.277 A#3/8@0.271",
+          "reed": "C#4+F#4/1~@0.347;chordVel=0.365",
+          "cello": "D#3/1@0.503",
+          "bar": "D#m7"
+        },
+        {
+          "rh": "A#5/8@0.796 G#5/8@0.723 F#5/8@0.714 C#5/8@0.628 F#5+C#6/2@0.495;chordVel=0.95",
+          "lh": "C#3/8@0.403;pedal=change A#3/8@0.314 C#4/8@0.347 F#4/8@0.378 A#4/4.@0.388 r/8",
+          "reed": "C#4+F#4/1@0.401;chordVel=0.422",
+          "low": "C#3+F#3/1@0.429;chordVel=0.451",
+          "cello": "C#3/1@0.629",
+          "clar": "r/2 F#4/4.@0.447;(1 G#4/8@0.488",
+          "mar": "r/2 F#5/8.@0.513 C#5/8@0.43 A#4/16@0.378 F#4/16@0.351 C#4/16@0.326",
+          "bar": "F#/C#"
+        },
+        {
+          "rh": "A#5/4@0.663 G#5/8@0.553 F#5/8@0.544 D#5/4.@0.486 r/8",
+          "lh": "B2/8@0.307;pedal=change F#3/8@0.239 C#4/8@0.257 D#4/8@0.268 E#4/4@0.251;pedal=change C#4/4@0.211",
+          "low": "B2+F#3/2@0.344;chordVel=0.362 B2+G#3/2@0.307;chordVel=0.323",
+          "cello": "B2/1@0.456",
+          "clar": "F#4/2@0.405 E#4/2@0.383",
+          "bar": "Bmaj9 C#9/B@3"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home, step by step",
+      "bars": [
+        {
+          "rh": "F#4+C#5/8.@0.276;chordVel=0.551 D#5/16@0.496 A#4+F#5/8@0.342;chordVel=0.684 C#5/8@0.527 A#4/4.@0.592 r/8",
+          "lh": "A#2/4@0.332;pedal=change F#3+C#4/4@0.24;chordVel=0.26 r/4 F#3+C#4/4@0.208;chordVel=0.226",
+          "reed": "F#3+C#4/1~@0.319;chordVel=0.336",
+          "low": "A#2+F#3/1@0.347;chordVel=0.365",
+          "cello": "A#2/1@0.481",
+          "clar": "F#4/4@0.329;1) r/4 F#4/8.@0.555;(1 D#4/16@0.494 C#4/8@0.514 F#4/8@0.544",
+          "bar": "F#/A#"
+        },
+        {
+          "rh": "G#4/8.@0.544 A#4/16@0.435 D#4+C#5/16@0.263;chordVel=0.527 D#5/16@0.552 C#5/16@0.49 G#4/16@0.451 F#4/4.@0.511 A#4/8@0.496",
+          "lh": "G#2/4@0.304;pedal=change D#3+B3/4@0.235;chordVel=0.256 r/4 D#3+F#3/4@0.207;chordVel=0.225",
+          "reed": "F#3+C#4/1@0.307;chordVel=0.323",
+          "low": "G#2+D#3/1@0.34;chordVel=0.358",
+          "cello": "G#2/1@0.478",
+          "clar": "G#4/4@0.362;1) r/4 D#4/8.@0.586;(1 C#4/16@0.512 B3/8@0.532 D#4/8@0.56",
+          "bar": "G#m9"
+        },
+        {
+          "rh": "F#4+C#5/8.@0.318;chordVel=0.636 D#5/16@0.572 A#4+F#5/8@0.372;chordVel=0.744 G#5/8@0.8 D#5+A#5/4.@0.44;chordVel=0.881 F#5/8@0.74",
+          "lh": "F#2/8@0.373;pedal=change C#3/8@0.3 G#3/8@0.312 A#3/8@0.331 B2/8@0.367;pedal=change F#3/8@0.293 C#4/8@0.31 D#4/8@0.34",
+          "reed": "F#3+C#4/1~@0.398;chordVel=0.419",
+          "low": "F#2+C#3/2@0.436;chordVel=0.459 B2+F#3/2@0.418;chordVel=0.44",
+          "cello": "F#2/2@0.582 B2/4@0.577 D#3/4@0.541",
+          "clar": "F#4/2@0.525 D#4/2@0.486",
+          "bar": "F#add9 Bmaj9@3"
+        },
+        {
+          "rh": "D#5/8.@0.529 C#5/16@0.483 A#4/8@0.489 F#4/8@0.439 G#4/2@0.495",
+          "lh": "C#3/8@0.236;pedal=change G#3/8@0.189 B3/8@0.193 D#4/8@0.21 E#4/4.@0.227;pedal=change r/8",
+          "reed": "F#3+C#4/2@0.276;chordVel=0.29 E#3+C#4/2@0.268;chordVel=0.282",
+          "low": "C#3+G#3/1@0.302;chordVel=0.318",
+          "cello": "C#3/2.@0.373;1) r/4",
+          "clar": "C#4/4.@0.328 B3/4.@0.285;1) r/4",
+          "mar": "r/2 C#5/8.@0.372 C#5/8@0.318 C#5/16@0.267 C#5/16@0.238 C#5/16@0.208",
+          "bar": "C#9sus4 C#9@3"
+        }
+      ]
+    }
+  ]
+}

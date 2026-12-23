@@ -1,0 +1,181 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "The Turn of Heat",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 98, "key": "G minor", "timeSig": [4, 4]},
+  "seed": 106,
+  "form": ["score"],
+  "tracks": [
+    {"id": "vib", "name": "Main melody: vibraphone", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.5, "decay": 1.6, "release": 0.3, "noise": 0.02, "tremolo": 0.12, "tremoloRate": 4.6}}, "mix": {"gainDb": 9.153, "pan": 0.05, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "horn", "name": "French horn", "kind": "notes", "instrument": {"preset": "frenchHorn", "params": {"attack": 0.05, "release": 0.22, "brightness": 0.5}}, "mix": {"gainDb": 8.853, "pan": -0.24, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"release": 0.22, "vibrato": 12}}, "mix": {"gainDb": 9.953, "pan": 0.22, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "viola", "name": "Viola pizzicato", "kind": "notes", "instrument": {"preset": "viola", "params": {"release": 0.4}}, "mix": {"gainDb": 2.353, "pan": -0.36, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "alto"},
+    {"id": "bass", "name": "Double bass pizzicato", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"release": 0.5}}, "mix": {"gainDb": 8.553, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "wood", "name": "Woodblock", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"size": 6.4, "brightness": 0.4}}, "mix": {"gainDb": 5.453, "pan": 0.4, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "shk", "name": "Shaker", "kind": "notes", "instrument": {"preset": "shaker", "params": {"decay": 0.7, "brightness": 0.36}}, "mix": {"gainDb": 1.953, "pan": -0.42, "reverbSend": 0.12, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 0.38, "preDelayMs": 14, "damping": 0.7, "wet": 0.15},
+    "driveDb": 0,
+    "gainDb": -7,
+    "limiter": false,
+    "compression": 0
+  },
+  "sections": [
+    {
+      "id": "score",
+      "name": "Score",
+      "bars": [
+        {
+          "vib": "D5/16@0.42 Eb5/16@0.48 D5/16@0.43 Db5/16@0.5",
+          "bar": "timeSig=2/8 Gm"
+        },
+        {
+          "vib": "D5/4.@0.68 Bb4/8@0.48 G5/16@0.38 A5/16@0.44 G5/16@0.39 F#5/16@0.46",
+          "bass": "G2/4@0.5 r/2",
+          "bar": "timeSig=6/8 Gm"
+        },
+        {
+          "vib": "G5+Bb4/4.@0.86;chordVel=0.5 F5/8@0.62 D5/4@0.56 E5/16@0.33 F5/16@0.39 E5/16@0.34 Eb5/16@0.41",
+          "horn": "D4/2.@0.68 r/4",
+          "cello": "G2/4.@0.74;(1 D3/8@0.54 G3/4.@0.5;1) r/8",
+          "bass": "G1/4.@0.85 r/8 D2/4@0.55 r/4",
+          "bar": "timeSig=8/8 Gm"
+        },
+        {
+          "vib": "E5+G4/4.@0.8;chordVel=0.5 C5/8@0.56 G4/4@0.5 r/4",
+          "horn": "C4/4.@0.68;(1 D4/8@0.56 C4/4.@0.5;1) r/8",
+          "cello": "E3/2@0.66;(1 G3/4.@0.48;1) r/8",
+          "viola": "r/2;pizz r/4 G4/16@0.36 A4/16@0.42 G4/16@0.37 F#4/16@0.44",
+          "bass": "E2/4.@0.8 r/8 C2/4@0.55 r/4",
+          "bar": "C/E"
+        },
+        {
+          "vib": "Eb5+G4/4.@0.8;chordVel=0.48 G5/8@0.64 Bb5/4@0.76 A5/8@0.44 G5/8@0.36",
+          "horn": "Bb3/4.@0.66;(1 C4/8@0.56 D4/4.@0.6;1) r/8",
+          "cello": "Eb3/4.@0.7;(1 Bb2/8@0.5 G3/4@0.5 F3/8@0.38;1) r/8",
+          "viola": "G4/8@0.7 r/8 Bb3/8@0.46 r/8 G3/8@0.44 Bb3/8@0.46 Eb4/8@0.4 r/8",
+          "bass": "Eb2/4.@0.8 Bb1/8@0.5 Eb2/4@0.55 r/4",
+          "wood": "r/4 C4/8@0.5 r/4 C4/8@0.42 r/4",
+          "bar": "Ebmaj7"
+        },
+        {
+          "vib": "F#5+C5/4.@0.8;chordVel=0.5 A4/8@0.5 D5/4@0.42 r/4",
+          "horn": "A3/4.@0.64 r/8 D4/8@0.4;(1 Eb4/8@0.46 D4/8@0.38 Db4/8@0.34;1)",
+          "cello": "D3/4.@0.7;(1 A3/8@0.52 F#3/4@0.44;1) r/4",
+          "viola": "A3/8@0.66 r/8 C4/8@0.46 F#4/8@0.5 r/8 A3/8@0.4 r/4",
+          "bass": "D2/4.@0.8 r/8 A1/8@0.5 D2/8@0.52 r/4",
+          "wood": "r/4 C4/8@0.5 r/8 C4/16@0.36 C4/16@0.42 r/4.",
+          "bar": "D7"
+        },
+        {
+          "vib": "G5+Bb4/4.@0.9;chordVel=0.55 A5/16@0.58 G5/16@0.56 F5/8@0.62 D5/8@0.52 A5/16@0.36 Bb5/16@0.42 A5/16@0.37 Ab5/16@0.44",
+          "horn": "D4/2@0.76;(1 Bb3/4.@0.54;1) r/8",
+          "cello": "G2/4@0.82;(1 D3/8@0.56 G3/8@0.56 Bb3/4@0.52;1) r/4",
+          "viola": "D4/8@0.72 Bb3/8@0.42 D4/8@0.46 G4/8@0.56 D4/8@0.44 Bb3/8@0.4 r/4",
+          "bass": "G1/4.@0.9 G2/8@0.55 D2/4@0.58 r/4",
+          "wood": "C4/8@0.6 r/8 C4/8@0.46 r/4 C4/8@0.44 r/4",
+          "shk": "C4/8@0.8 C4/8@0.36 C4/16@0.4 C4/16@0.3 C4/8@0.6 C4/8@0.34 C4/16@0.38 C4/16@0.28 C4/8@0.42 r/8",
+          "bar": "Gm"
+        },
+        {
+          "vib": "A5+C5/4.@0.9;chordVel=0.55 F5/8@0.62 C5/4@0.55 r/8 F5/8@0.42",
+          "horn": "C4/4.@0.74;(1 D4/8@0.56 F4/4.@0.56;1) r/8",
+          "cello": "A2/4.@0.8;(1 F3/8@0.56 C4/4@0.52;1) r/4",
+          "viola": "C4/8@0.72 A3/8@0.42 C4/8@0.46 F4/8@0.56 C4/8@0.44 A3/8@0.4 F3/8@0.36 r/8",
+          "bass": "A1/4.@0.9 r/8 F2/8@0.6 C2/8@0.5 A1/8@0.4 r/8",
+          "wood": "C4/8@0.6 r/8 C4/8@0.46 r/4 C4/8@0.44 C4/16@0.3 C4/16@0.34 r/8",
+          "shk": "C4/8@0.8 C4/8@0.36 C4/16@0.4 C4/16@0.3 C4/8@0.6 C4/8@0.34 C4/16@0.38 C4/16@0.28 C4/8@0.42 C4/8@0.3",
+          "bar": "F/A"
+        },
+        {
+          "vib": "Bb5+D5/4.@0.84;chordVel=0.5 D6/8@0.88 C6/4@0.72 Bb5/8@0.46 Ab5/8@0.4",
+          "horn": "F4/2@0.66;(1 Ab4/4@0.64;1) r/4",
+          "cello": "Bb2/4.@0.68;(1 F3/8@0.56 D4/4@0.58 Bb3/4@0.4;1)",
+          "viola": "D4/8@0.6 r/8 F4/8@0.46 Bb4/8@0.56 r/8 Ab4/8@0.5 F4/8@0.4 D4/8@0.36",
+          "bass": "Bb1/4.@0.75 F2/8@0.55 D2/4@0.62 F2/8@0.44 D2/8@0.42",
+          "wood": "r/4 C4/8@0.5 r/4 C4/8@0.46 r/4",
+          "shk": "C4/8@0.62 C4/8@0.36 C4/16@0.4 C4/16@0.3 C4/8@0.62 C4/8@0.36 C4/16@0.4 C4/16@0.3 C4/8@0.5 C4/8@0.32",
+          "bar": "Bb Bb7@5"
+        },
+        {
+          "vib": "Eb4/16@0.6 G4/16@0.46 Bb4/16@0.48 D5/16@0.5 F5/16@0.54 G5/16@0.58 Bb5/4.@0.6 F5/8@0.36 D5/8@0.32",
+          "horn": "Bb4/4.@0.88;(1 A4/8@0.7 G4/4.@0.62;1) r/8",
+          "cello": "Eb3/8@0.82;(1 G3/8@0.52 Bb3/8@0.56 D4/8@0.6 Bb3/8@0.5 G3/8@0.44;1) r/4",
+          "viola": "Bb3/8@0.7 r/4 Bb3/8@0.5 r/4 F4/8@0.38 r/8",
+          "bass": "Eb2/4.@0.92 Eb2/8@0.5 Bb1/4@0.55 r/4",
+          "shk": "C4/8@0.85 r/8 C4/8@0.4 C4/8@0.56 r/8 C4/8@0.4 C4/8@0.34 r/8",
+          "bar": "Ebmaj9"
+        },
+        {
+          "vib": "D4/16@0.6 F4/16@0.46 A4/16@0.48 Bb4/16@0.5 D5/16@0.55 F5/16@0.6 A5/4.@0.62 r/4",
+          "horn": "A4/4.@0.9;(1 G4/8@0.7 F4/4.@0.62;1) r/8",
+          "cello": "D3/8@0.82;(1 F3/8@0.52 Bb3/8@0.56 D4/8@0.6 Bb3/8@0.5 F3/8@0.44;1) r/4",
+          "viola": "Bb3/8@0.7 r/4 F4/8@0.5 r/8 D4/8@0.42 r/4",
+          "bass": "D2/4.@0.92 D2/8@0.5 F2/4@0.55 r/4",
+          "shk": "C4/8@0.85 r/8 C4/8@0.4 C4/8@0.56 r/8 C4/16@0.4 C4/16@0.3 C4/8@0.34 r/8",
+          "bar": "Bbmaj7/D"
+        },
+        {
+          "vib": "C4/16@0.62 Eb4/16@0.48 G4/16@0.5 Bb4/16@0.54 D5/16@0.58 Eb5/16@0.63 G5/4@0.62 Bb5/8@0.54 r/4",
+          "horn": "G4/4.@0.86;(1 A4/8@0.7 G4/8@0.56 F#4/8@0.46;1) r/4",
+          "cello": "C3/8@0.84;(1 G3/8@0.56 C4/8@0.6 Eb4/8@0.64 D4/8@0.54 C4/8@0.44;1) r/4",
+          "viola": "G3/8@0.7 r/8 Eb4/8@0.46 G4/8@0.52 r/8 Eb4/8@0.42 r/4",
+          "bass": "C2/4.@0.92 r/8 G2/8@0.5 Eb2/8@0.46 r/4",
+          "shk": "C4/8@0.85 C4/8@0.36 C4/16@0.44 C4/16@0.34 C4/8@0.6 C4/8@0.4 C4/16@0.46 C4/16@0.36 r/8 r/8",
+          "bar": "Cm9"
+        },
+        {
+          "vib": "Eb6+G5/4.@0.94;chordVel=0.6 C6/8@0.7 G5/8@0.52 r/8",
+          "horn": "G4/2@0.88 r/4",
+          "cello": "Ab2/4.@0.86;(1 Eb3/8@0.6 C4/8@0.54;1) r/8",
+          "viola": "Eb4/8@0.8 r/8 C4/8@0.44 Ab3/8@0.46 r/4",
+          "bass": "Ab1/4.@1 Eb2/8@0.6 r/4",
+          "wood": "C4/8@0.7 r/8 C4/8@0.42 C4/8@0.4 r/4",
+          "shk": "C4/8@1 C4/8@0.4 C4/16@0.4 C4/16@0.34 C4/8@0.5 r/8 r/8",
+          "bar": "timeSig=6/8 Abmaj7"
+        },
+        {
+          "vib": "D5/16@0.44 Eb5/16@0.5 D5/16@0.45 Db5/16@0.52",
+          "bar": "timeSig=2/8 D7"
+        },
+        {
+          "vib": "G5+Bb4/4.@0.86;chordVel=0.5 F5/8@0.6 D5/4.@0.54",
+          "horn": "D4/2@0.72 r/4.",
+          "cello": "G2/4.@0.78;(1 D3/8@0.54 G3/4@0.5;1) r/8",
+          "viola": "D4/8@0.7 r/8 Bb3/8@0.46 r/8 G3/8@0.42 r/4",
+          "bass": "G1/4.@0.88 r/8 D2/4@0.5 r/8",
+          "bar": "timeSig=7/8 Gm"
+        },
+        {
+          "vib": "E5+G4/4@0.64;chordVel=0.42 C5/8@0.46 Eb5+G4/4@0.58;chordVel=0.38 Bb4/8@0.42",
+          "horn": "C4/4.@0.54;(1 Bb3/4.@0.5",
+          "cello": "E3/4.@0.56;(1 Eb3/4.@0.52",
+          "viola": "G3/8@0.46 r/4 G3/8@0.42 r/4",
+          "bass": "E2/4.@0.6 Eb2/4.@0.56",
+          "wood": "r/4 C4/8@0.34 r/4 C4/8@0.28",
+          "bar": "timeSig=6/8 C/E Ebmaj7@4"
+        },
+        {
+          "vib": "G4/8@0.46 A4/8@0.5 G4/4@0.46 F#4/4@0.42",
+          "horn": "A3/2.@0.46",
+          "cello": "D3/2.@0.48",
+          "bass": "D2/4.@0.52 r/8 D2/4@0.42",
+          "bar": "tempo=97.7995 tempoAt=48:94.9367,96:91.9258 D7sus4 D7@5"
+        },
+        {
+          "vib": "G4+D4/4.@0.5;chordVel=0.34 B4/8@0.38 D5/4@0.34",
+          "horn": "B3/2.@0.44;1)",
+          "cello": "G2/2.@0.48;1)",
+          "viola": "r/4. D4/8@0.34 r/4",
+          "bass": "G1/2.@0.55",
+          "bar": "tempo=91 tempoAt=48:87,96:123.0254 G"
+        }
+      ]
+    }
+  ]
+}

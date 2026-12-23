@@ -1,0 +1,301 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Reed and Current",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 80, "key": "E major", "timeSig": [4, 4]},
+  "seed": 30303,
+  "form": ["current", "trace", "shade", "home", "still"],
+  "tracks": [
+    {"id": "flute", "name": "Main melody: bamboo flute (sao truc)", "kind": "notes", "instrument": {"preset": "dizi", "params": {"attack": 0.03, "release": 0.18, "brightness": 0.46, "breath": 0.12, "buzz": 0.12, "vibratoDepth": 10, "vibratoRate": 4.9}}, "mix": {"gainDb": 2.496, "pan": 0.03, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "tieu", "name": "Low bamboo flute (tieu)", "kind": "notes", "instrument": {"preset": "shakuhachi", "params": {"attack": 0.07, "release": 0.22, "brightness": 0.2, "breath": 0.4, "vibratoDepth": 12, "vibratoRate": 4.4}}, "mix": {"gainDb": 0.496, "pan": -0.2, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "high", "name": "High zither (dan tranh)", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.6, "decay": 5.5, "release": 0.4, "body": 0.4, "detune": 2}}, "mix": {"gainDb": 4.496, "pan": 0.34, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "low", "name": "Low zither", "kind": "notes", "instrument": {"preset": "koto", "params": {"brightness": 0.46, "decay": 3.6, "release": 0.3}}, "mix": {"gainDb": 1.996, "pan": -0.32, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "strings", "name": "Strings, far back", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.3, "release": 0.7, "vibrato": 7}}, "mix": {"gainDb": -10.504, "pan": 0.08, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -0.004, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}},
+    {"id": "block", "name": "Wooden clapper (song loan)", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"size": 9, "decay": 0.7, "brightness": 0.35}}, "mix": {"gainDb": -0.504, "pan": -0.12, "reverbSend": 0.3, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.8, "preDelayMs": 22, "damping": 0.5, "wet": 0.22},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "current",
+      "name": "The current: two zithers share one stream",
+      "mix": {"high": {"gainDb": 2}, "low": {"gainDb": 2}},
+      "bars": [
+        {
+          "high": "r/2 r/8 F#5/8@0.36 r/8 B4/8@0.34",
+          "low": "E3/4.@0.54;pedal=down B3/4.@0.44 F#3/4@0.46",
+          "bar": "Eadd9"
+        },
+        {
+          "flute": "r/2. B4/8@0.54;(1 C#5/8@0.6",
+          "high": "r/8 B4/8@0.38 E5/8@0.44 r/8 C#5/8@0.38 F#5/8@0.46 r/8 E5/8@0.36",
+          "low": "E3/4.@0.52;pedal=change C#4/4.@0.42 B3/4@0.44",
+          "bar": "Aadd9/E"
+        }
+      ]
+    },
+    {
+      "id": "trace",
+      "name": "A: the reed traces the pattern",
+      "mix": {
+        "flute": {"gainDb": -0.5},
+        "high": {"gainDb": -1},
+        "low": {"gainDb": -1},
+        "bass": {"gainDb": -1}
+      },
+      "bars": [
+        {
+          "flute": "E5/4.@0.66 F#5/4.@0.67 B4/4@0.62",
+          "high": "r/8 B4/8@0.36 E5/8@0.42 r/8 B4/8@0.36 F#5/8@0.42 r/8 E5/8@0.36",
+          "low": "E3/4.@0.52;pedal=change B3/4.@0.42 G#3/4@0.46",
+          "bar": "E"
+        },
+        {
+          "flute": "C#5/2@0.68;1) r/4 C#5/8@0.6;(1 E5/8@0.63",
+          "high": "r/8 B4/8@0.36 C#5/8@0.38 r/8 E5/16@0.42 F#5/16@0.46 B5/8@0.5 r/8 F#5/8@0.36",
+          "low": "A2/4.@0.42;pedal=change E3/4.@0.42 C#4/4@0.44",
+          "block": "r/2. C4/4@0.5",
+          "bar": "Aadd9"
+        },
+        {
+          "flute": "F#5/4.@0.66 G#5/4.@0.74 C#5/4@0.66",
+          "high": "r/8 C#5/8@0.38 F#5/8@0.44 r/8 C#5/8@0.38 G#5/8@0.46 r/8 E5/8@0.38",
+          "low": "F#3/4.@0.54;pedal=change C#4/4.@0.44 A3/4@0.46",
+          "bass": "F#2/2.@0.52;pizz C#2/4@0.44",
+          "bar": "F#m7"
+        },
+        {
+          "flute": "F#5/16@0.46;acciaccatura E5/2@0.7;1) r/8 C#5/8@0.64;(1 E5/8@0.66 F#5/8@0.66",
+          "high": "r/8 B4/8@0.38 E5/8@0.42 r/8 B5/16@0.52 G#5/16@0.48 F#5/16@0.44 E5/16@0.4 r/8 B4/8@0.36",
+          "low": "C#3/4.@0.47;pedal=change G#3/4.@0.44 B3/4@0.46",
+          "bass": "C#2/2.@0.52 G#2/4@0.46",
+          "block": "r/2. C4/8@0.5 C4/8@0.36",
+          "bar": "C#m7"
+        },
+        {
+          "flute": "G#5/8.@0.72 B5/8.@0.8 E5/8@0.68 F#5/4.@0.72;1) r/8",
+          "high": "E5/8.@0.44 G#5/8.@0.48 B4/8@0.4 r/8 G#5/16@0.46 F#5/16@0.42 E5/8@0.4 r/8",
+          "low": "G#3/8@0.5;pedal=change B3/8@0.38 E4/8@0.42 G#3/8@0.46 B3/8@0.38 E4/8@0.42 F#4/8@0.46 B3/8@0.36",
+          "strings": "G#3+B3/1@0.36",
+          "bass": "G#2/2@0.54 r/8 B2/8@0.42 G#2/4@0.44",
+          "bar": "E/G#"
+        },
+        {
+          "flute": "B5/8.@0.8;(1 C#6/8.@0.93 F#5/8@0.68 G#5/4.@0.78;1) r/8",
+          "high": "F#5/8.@0.48 G#5/8.@0.52 C#5/8@0.42 r/8 B5/16@0.5 G#5/16@0.46 E5/8@0.42 r/8",
+          "low": "A2/8@0.44;pedal=change E3/8@0.4 C#4/8@0.44 A2/8@0.4 E3/8@0.4 E4/8@0.46 A3/8@0.48 C#4/8@0.4",
+          "strings": "C#4+E4/1@0.42",
+          "bass": "A2/2@0.56 r/8 E2/8@0.44 A2/4@0.48",
+          "bar": "Amaj7"
+        },
+        {
+          "flute": "C#6/4@0.95;(1 B5/8@0.78 G#5/8@0.7 F#5/4@0.7 G#5/8@0.62 F#5/8@0.57",
+          "high": "r/8 C#5/8@0.42 E5/8@0.44 F#5/8@0.46 r/4 r/8 B4/8@0.36",
+          "low": "F#3/8@0.54;pedal=change C#4/8@0.42 E4/8@0.44 C#4/8@0.38 B2/8@0.41;pedal=change F#3/8@0.4 B3/8@0.42 E4/8@0.4",
+          "strings": "A3+C#4+E4/2@0.44 A3+B3+E4/2@0.38",
+          "bass": "F#2/2@0.55 B1/4.@0.54 F#2/8@0.42",
+          "bar": "F#m7 B7sus4@3"
+        },
+        {
+          "flute": "F#5/16@0.4;acciaccatura E5/2@0.64;1) r/2",
+          "tieu": "r/2 r/8 B3/8@0.4;(1 E4/8@0.45 F#4/8@0.5",
+          "high": "r/8 B4/8@0.38 E5/8@0.42 r/8 B4/8@0.36 F#5/8@0.42 r/4",
+          "low": "E3/4.@0.5;pedal=change B3/4.@0.42 G#3/4@0.42",
+          "strings": "G#3+B3/2@0.32 r/2",
+          "bass": "E2/2.@0.52 r/4",
+          "block": "r/2 C4/4@0.5 C4/4@0.38",
+          "bar": "E"
+        }
+      ]
+    },
+    {
+      "id": "shade",
+      "name": "B: C sharp minor, the motif upside down",
+      "mix": {"flute": {"gainDb": -1}, "tieu": {"gainDb": 2.5}, "strings": {"gainDb": 2}},
+      "bars": [
+        {
+          "tieu": "G#4/4.@0.56 F#4/4.@0.52 C#5/4@0.66",
+          "low": "C#3/4@0.45;pedal=change G#3/4.@0.42 E4/4.@0.44",
+          "strings": "C#3+G#3/1@0.36",
+          "bass": "C#2/1@0.54",
+          "bar": "C#m"
+        },
+        {
+          "tieu": "B4/2.@0.6;1) r/4",
+          "high": "r/2 r/8 G#5/8@0.44 F#5/8@0.4 D#5/8@0.36",
+          "low": "B2/4@0.41;pedal=change G#3/4.@0.42 D#4/4.@0.44",
+          "strings": "B2+G#3/1@0.38",
+          "bass": "B1/1@0.5",
+          "bar": "G#m7/B"
+        },
+        {
+          "tieu": "E4/4.@0.54;(1 D4/4.@0.52 A4/4@0.68",
+          "low": "D3/4@0.47;pedal=change A3/4.@0.42 F#4/4.@0.44",
+          "strings": "D3+A3/1@0.4",
+          "bass": "D2/1@0.54",
+          "bar": "Dmaj9"
+        },
+        {
+          "flute": "r/2. G#4/8@0.56;(1 B4/8@0.62",
+          "tieu": "G#4/2.@0.6;1) r/4",
+          "high": "r/2 r/8 B5/8@0.46 G#5/8@0.41 E5/8@0.36",
+          "low": "C#3/4@0.43;pedal=change G#3/4.@0.42 E4/4.@0.42",
+          "strings": "C#3+G#3/1@0.36",
+          "bass": "C#2/1@0.52",
+          "bar": "C#m7"
+        },
+        {
+          "flute": "C#5/4.@0.7 B4/4.@0.66 F#5/4@0.7",
+          "high": "r/4 A5/8@0.44 F#5/8@0.38 r/2",
+          "low": "F#3/8@0.5;pedal=change C#4/8@0.38 F#3/8@0.46 C#4/8@0.38 E4/8@0.42 F#3/8@0.46 A3/8@0.38 E4/8@0.42",
+          "strings": "A3+E4/1@0.38",
+          "bass": "F#2/2.@0.54 C#2/4@0.44",
+          "bar": "F#m7"
+        },
+        {
+          "flute": "E5/2.@0.72;1) r/4",
+          "tieu": "r/4 A4/4@0.42;(1 C#5/2@0.48",
+          "high": "r/2 r/8 F#5/8@0.4 A5/8@0.45 C#6/8@0.5",
+          "low": "D3/8@0.47;pedal=change A3/8@0.4 D3/8@0.43 A3/8@0.4 C#4/8@0.44 D3/8@0.43 A3/8@0.4 F#4/8@0.46",
+          "strings": "A3+C#4/1@0.42",
+          "bass": "D2/2.@0.55 A2/4@0.46",
+          "bar": "Dmaj9"
+        },
+        {
+          "flute": "F#5/4.@0.74;(1 E5/8@0.72 F#5/8@0.72 A5/8@0.79 B5/4@0.86",
+          "tieu": "A4/4.@0.44 C#5/4.@0.47 E5/4@0.48;1)",
+          "high": "r/2 E5/16@0.36 F#5/16@0.39 A5/16@0.42 F#5/16@0.44 A5/16@0.47 B5/16@0.5 A5/16@0.46 F#5/16@0.42",
+          "low": "B2/8@0.45;pedal=change F#3/8@0.42 B2/8@0.41 A3/8@0.44 E4/8@0.48 B2/8@0.43 A3/8@0.46 E4/8@0.5",
+          "strings": "A3+C#4+E4/1@0.46",
+          "bass": "B1/4@0.56 B2/4.@0.48 B1/4.@0.54",
+          "bar": "A/B"
+        },
+        {
+          "flute": "A5/4@0.88 F#5/8@0.76 D#5/4.@0.78;1) B4/8@0.66;(1 C#5/8@0.74",
+          "tieu": "F#4/2.@0.44 r/4",
+          "high": "r/4 B4/16@0.4 D#5/16@0.43 F#5/16@0.47 A5/16@0.5 B5/8@0.52 r/8 B4/32@0.34 C#5/32@0.38 D#5/32@0.41 F#5/32@0.45 A5/32@0.49 B5/32@0.53 C#6/32@0.56 D#6/32@0.6",
+          "low": "B2/8@0.47;pedal=change F#3/8@0.44 B2/8@0.43 A3/8@0.46 D#4/8@0.5 B2/8@0.45 F#3/8@0.46 D#4/8@0.5",
+          "strings": "A3+B3+D#4/2@0.5 A3+B3+D#4/2@0.56",
+          "bass": "B1/4@0.58 B2/4.@0.5 F#2/4.@0.52",
+          "bar": "B7"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "A': E major, the low flute answers",
+      "mix": {"flute": {"gainDb": 1}},
+      "bars": [
+        {
+          "flute": "E5/4.@0.82 F#5/4@0.82 G#5/16@0.7 F#5/16@0.66 B4/4@0.74",
+          "high": "E6/8@0.64 r/8 B5/8@0.42 E6/8@0.48 r/8 B5/8@0.42 F#6/8@0.5 r/8",
+          "low": "E3/8@0.6;pedal=change B3/8@0.44 E4/8@0.48 G#3/8@0.54 B3/8@0.42 E4/8@0.46 F#3/8@0.52 B3/8@0.42",
+          "strings": "G#3+B3+E4/1@0.46",
+          "bass": "E2/2@0.6 r/8 B1/8@0.46 E2/4@0.5",
+          "bar": "E"
+        },
+        {
+          "flute": "E5/16@0.56;acciaccatura C#5/2@0.78;1) r/4 C#5/8@0.68;(1 E5/8@0.72",
+          "tieu": "r/8 G#4/8.@0.56;(1 F#4/8.@0.54 C#5/8@0.66 B4/4@0.58;1) r/8",
+          "high": "r/2 r/8 F#6/16@0.44 E6/16@0.42 B5/8@0.44 r/8",
+          "low": "A2/8@0.48;pedal=change E3/8@0.44 C#4/8@0.48 A2/8@0.42 E3/8@0.42 B3/8@0.46 C#4/8@0.48 E3/8@0.4",
+          "strings": "A3+C#4+E4/1@0.42",
+          "bass": "A2/2@0.58 r/8 E2/8@0.46 A2/4@0.48",
+          "block": "r/2. C4/4@0.5",
+          "bar": "Aadd9"
+        },
+        {
+          "flute": "F#5/4.@0.8 G#5/4@0.86 B5/16@0.76 G#5/16@0.7 C#5/4@0.78",
+          "high": "r/8 C#6/8@0.44 F#6/8@0.5 r/8 C#6/8@0.42 E6/8@0.48 r/8 C#6/8@0.42",
+          "low": "F#3/8@0.58;pedal=change C#4/8@0.44 E4/8@0.48 A3/8@0.52 C#4/8@0.42 E4/8@0.46 F#3/8@0.5 C#4/8@0.42",
+          "strings": "A3+C#4+E4/1@0.46",
+          "bass": "F#2/2@0.58 r/8 C#2/8@0.46 F#2/4@0.5",
+          "bar": "F#m9"
+        },
+        {
+          "flute": "E5/2@0.78;1) r/8 C#5/8@0.72;(1 E5/8@0.74 F#5/8@0.75",
+          "tieu": "r/8 F#4/8.@0.56;(1 E4/8.@0.54 B4/8@0.66 G#4/4@0.58;1) r/8",
+          "high": "r/2 r/8 F#6/16@0.48 E6/16@0.45 B5/16@0.43 G#5/16@0.4 r/8",
+          "low": "C#3/8@0.51;pedal=change G#3/8@0.44 B3/8@0.48 E4/8@0.5 G#3/8@0.42 B3/8@0.46 E4/8@0.48 B3/8@0.4",
+          "strings": "G#3+B3+E4/1@0.44",
+          "bass": "C#2/2@0.58 r/8 G#2/8@0.46 C#2/4@0.5",
+          "block": "r/2. C4/8@0.5 C4/8@0.36",
+          "bar": "C#m7"
+        },
+        {
+          "flute": "G#5/8.@0.82 B5/8.@0.88 E5/8@0.76 F#5/4.@0.8;1) r/8",
+          "tieu": "E5/8.@0.56;(1 G#5/8.@0.6 B4/8@0.48 B4/4.@0.54;1) r/8",
+          "high": "B5/8.@0.52 E6/8.@0.54 G#5/8@0.44 r/8 G#5/16@0.42 B5/16@0.46 E6/8@0.48 r/8",
+          "low": "G#3/8.@0.56;pedal=change B3/8.@0.48 E4/8@0.48 G#3/8@0.5 B3/8@0.42 E4/8@0.46 B3/8@0.42",
+          "strings": "B3+E4/1@0.46",
+          "bass": "G#2/4.@0.58 B2/8@0.48 G#2/2@0.52",
+          "bar": "E/G#"
+        },
+        {
+          "flute": "B5/8.@0.88;(1 C#6/8.@0.99 F#5/8@0.74 G#5/4.@0.84;1) r/8",
+          "tieu": "C#5/8.@0.58;(1 E5/8.@0.62 A4/8@0.5 C#5/4.@0.56;1) r/8",
+          "high": "E6/8.@0.54 F#6/8.@0.56 B5/8@0.46 r/8 B5/16@0.44 C#6/16@0.48 E6/8@0.5 r/8",
+          "low": "A2/8.@0.48;pedal=change E3/8.@0.5 C#4/8@0.5 A2/8@0.42 E3/8@0.44 C#4/8@0.48 E4/8@0.48",
+          "strings": "A3+C#4+E4/1@0.5",
+          "bass": "A2/4.@0.6 E2/8@0.5 A2/2@0.54",
+          "bar": "Amaj7"
+        },
+        {
+          "flute": "C#6/8.@0.97;(1 E6/8.@1 G#5/8@0.8 B5/4.@0.9;1) r/8",
+          "tieu": "E5/8.@0.6;(1 G#5/8.@0.64 E5/8@0.52 E5/4.@0.58;1) r/8",
+          "high": "G#5/8.@0.54 B5/8.@0.58 E5/8@0.5 r/8 E6/16@0.48 F#6/16@0.52 E6/8@0.48 r/8",
+          "low": "C#3/8.@0.53;pedal=change G#3/8.@0.52 B3/8@0.52 C#3/8@0.47 G#3/8@0.46 B3/8@0.48 E4/8@0.5",
+          "strings": "G#3+B3+E4/1@0.52",
+          "bass": "C#2/4.@0.62 G#2/8@0.5 C#2/2@0.56",
+          "block": "r/2. C4/4@0.44",
+          "bar": "C#m7"
+        },
+        {
+          "flute": "C#6/4@0.93;(1 B5/8@0.77 G#5/8@0.68 F#5/4@0.66 G#5/8@0.58 F#5/8@0.54",
+          "tieu": "C#5/2@0.5;(1 B4/2@0.44",
+          "high": "r/8 C#6/8@0.44 A5/8@0.42 E5/8@0.38 r/2",
+          "low": "F#3/8@0.54;pedal=change C#4/8@0.44 E4/8@0.46 C#4/8@0.38 B2/8@0.41;pedal=change F#3/8@0.4 B3/8@0.42 D#4/8@0.42",
+          "strings": "A3+C#4+E4/2@0.46 A3+B3+D#4/2@0.38",
+          "bass": "F#2/2@0.58 B1/4.@0.54 F#2/8@0.42",
+          "bar": "F#m7 B7@3"
+        }
+      ]
+    },
+    {
+      "id": "still",
+      "name": "The current alone, the last step home",
+      "mix": {"flute": {"gainDb": -1}},
+      "bars": [
+        {
+          "flute": "E5/4.@0.66 F#5/4.@0.56 B4/4@0.56",
+          "tieu": "G#4/2@0.4;1) r/2",
+          "high": "r/8 B4/8@0.36 E5/8@0.42 r/8 B4/8@0.34 F#5/8@0.4 r/8 E5/8@0.32",
+          "low": "E3/4.@0.5;pedal=change B3/4.@0.42 F#3/4@0.4",
+          "strings": "G#3+B3/1@0.3",
+          "bass": "E2/1@0.52",
+          "block": "r/2. C4/4@0.4",
+          "bar": "ramp=66:2 Eadd9"
+        },
+        {
+          "flute": "E5/1@0.56;1)",
+          "tieu": "r/8 G#4/2..@0.36",
+          "high": "r/8 B4/8@0.34 E5/8@0.38 r/8 F#5/8@0.4 B5/8@0.4 E6/4@0.42",
+          "low": "E3/4.@0.46;pedal=change B3/4.@0.38 E4/4@0.36",
+          "strings": "G#3+B3/1@0.28",
+          "bass": "E2/1@0.48",
+          "bar": "E"
+        }
+      ]
+    }
+  ]
+}

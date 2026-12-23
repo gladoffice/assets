@@ -1,0 +1,197 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Glass Below Water",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 70, "key": "F# minor", "timeSig": [4, 4]},
+  "seed": 220101,
+  "form": ["a", "a2", "b", "a3"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: submerged bells (vibraphone, slow motor)", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.45, "decay": 1.7, "release": 0.9, "noise": 0.02, "tremolo": 0.35, "tremoloRate": 3.2}}, "mix": {"gainDb": 4.049, "pan": 0.04, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "glass", "name": "Glass voice, the reflection (soft synth lead)", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"width": 0.5, "cutoff": 1600, "attack": 0.07, "release": 0.45, "vibratoDepth": 9, "vibratoRate": 4.6}}, "mix": {"gainDb": -7.951, "pan": -0.12, "reverbSend": 0.45, "mute": false, "solo": false}},
+    {"id": "bell", "name": "Sunken bell (tubular bell)", "kind": "notes", "instrument": {"preset": "bell", "params": {"index": 2.4, "decay": 1, "release": 1.4}}, "mix": {"gainDb": 2.049, "pan": 0.26, "reverbSend": 0.6, "mute": false, "solo": false}},
+    {"id": "choir", "name": "Hovering choir", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.5, "release": 1.1, "detune": 8, "vibratoDepth": 6, "vibratoRate": 4.6, "breath": 0.015, "tone": 0.88}}, "mix": {"gainDb": -8.951, "pan": -0.06, "reverbSend": 0.5, "mute": false, "solo": false}},
+    {"id": "ep", "name": "Ripples (electric piano)", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.1, "decay": 1.1, "release": 0.5, "tine": 0.03}}, "mix": {"gainDb": -3.451, "pan": -0.32, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "cel", "name": "Drops of light (celesta)", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.3, "decay": 1.6, "release": 0.9, "noise": 0.01}}, "mix": {"gainDb": 2.049, "pan": 0.42, "reverbSend": 0.5, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Deep bass", "kind": "notes", "instrument": {"preset": "fmBass", "params": {"ratio": 2, "index": 0.9, "damping": 0.3, "decay": 4, "attack": 0.012, "release": 0.3}}, "mix": {"gainDb": -3.951, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.4, "preDelayMs": 28, "damping": 0.55, "wet": 0.46},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: under the glass, the tune lands on F natural",
+      "mix": {
+        "choir": {"gainDb": -1.5},
+        "ep": {"gainDb": -1},
+        "cel": {"gainDb": -1},
+        "bass": {"gainDb": -1.5}
+      },
+      "bars": [
+        {
+          "lead": "C#5/4@0.4 A5/4.@0.6 G#5/8@0.45 E5/4@0.41",
+          "bell": "F#3/1@0.52",
+          "choir": "A3+C#4+E4/1@0.4",
+          "ep": "r/2. A3/8@0.3 C#4/8@0.36",
+          "bass": "F#2/8@0.62 r/16 F#2/2~@0.5 F#2/16@0.5 r/4",
+          "bar": "F#m9"
+        },
+        {
+          "lead": "E#5/2..@0.53 r/8",
+          "choir": "A3+D4+E#4/1@0.46",
+          "ep": "D4/8@0.42 E#4/8@0.36 A4/8@0.4 B4/4@0.46 A4/8@0.36 E#4/8@0.32 D4/8@0.28",
+          "cel": "r/2 E6/8@0.34 E#6/4.@0.44",
+          "bass": "E#2/8@0.62 r/16 E#2/2~@0.5 E#2/16@0.5 r/4",
+          "bar": "Dm6/F"
+        },
+        {
+          "lead": "B4/4@0.42 G#5/4.@0.62 F#5/8@0.47 D5/4@0.43",
+          "choir": "B3+D4+F#4/1@0.44",
+          "ep": "r/2. F#3/8@0.3 B3/8@0.36",
+          "bass": "D2/8@0.62 r/16 D2/2~@0.5 D2/16@0.5 r/4",
+          "bar": "Bm6/D"
+        },
+        {
+          "lead": "E5/2~@0.54 E5/8@0.54 r/8 G#4/8@0.38 B4/8@0.46",
+          "bell": "E4/1@0.44",
+          "choir": "B3+E4+G#4/1@0.48",
+          "ep": "C#4/8@0.42 E4/8@0.36 G#4/8@0.4 B4/8@0.42 C#5/8@0.44 B4/8@0.36 r/4",
+          "cel": "r/4. D6/8@0.32 E6/8.@0.42 B6/4~@0.36 B6/16@0.36",
+          "bass": "E2/8@0.64 r/16 E2/4.@0.5 r/8. E2/16@0.44 r/16 E#2/16@0.5 r/16",
+          "bar": "C#m7/E"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': the water moves, the tune climbs",
+      "bars": [
+        {
+          "lead": "C#5/4@0.56 A5/4.@0.8 G#5/8@0.62 E5/4@0.57",
+          "choir": "C#4+E4+A4/1@0.5",
+          "ep": "F#3/8@0.46 C#4/8@0.34 E4/8@0.36 A4/8@0.42 E4/8@0.32 C#4/8@0.34 F#4/8@0.38 A4/8@0.42",
+          "bass": "F#2/8@0.68 r/16 F#2/4~@0.54 F#2/16@0.54 r/8 F#2/8@0.56 r/16 F#2/8@0.44 r/16",
+          "bar": "F#m9"
+        },
+        {
+          "lead": "E#5/4.@0.7 A5/8@0.74 C#6/2@0.92",
+          "bell": "r/2 D4/2@0.5",
+          "choir": "D4+E#4+A4/1@0.58",
+          "ep": "E#3/8@0.46 A3/8@0.36 D4/8@0.4 E#4/8@0.44 A4/8@0.48 E#4/16@0.34 A4/16@0.38 D5/8@0.46 A4/8@0.36",
+          "bass": "E#2/8@0.7 r/16 E#2/4~@0.56 E#2/16@0.56 r/8 E#2/8@0.6 r/16 E#2/8@0.46 r/16",
+          "bar": "DmMaj7/F"
+        },
+        {
+          "lead": "B5/4.@0.84 A5/8@0.7 F#5/4@0.66 D5/4@0.58",
+          "choir": "D4+F#4+A4/1@0.56",
+          "ep": "B3/8@0.46 D4/8@0.36 F#4/8@0.4 C#5/4@0.48 A4/8@0.38 F#4/8@0.36 B3/8@0.34",
+          "cel": "r/2 r/8 D6/16@0.3 F#6/16@0.34 A6/4@0.38",
+          "bass": "B1/8@0.7 r/16 B1/4~@0.56 B1/16@0.56 r/8 F#2/8@0.54 r/16 D2/8@0.48 r/16",
+          "bar": "Bm9"
+        },
+        {
+          "lead": "C#5/4@0.52 F#5/4@0.68 E#5/2@0.6",
+          "bell": "C#4/1@0.44",
+          "choir": "C#4+F#4+B4/2@0.52 C#4+E#4+B4/2@0.46",
+          "ep": "C#4/8@0.42 F#4/8@0.36 B4/8@0.42 F#4/8@0.34 E#4/4@0.36 r/4",
+          "cel": "r/2 r/16 C#6/16@0.28 E#6/8@0.32 G#6/8@0.36 B6/8@0.4",
+          "bass": "C#2/8@0.66 r/16 C#2/4..@0.52 r/4.",
+          "bar": "C#7sus4 C#7@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the light above, the tune in mirror image",
+      "bars": [
+        {
+          "glass": "A5/4@0.76 C#5/4.@0.64 D5/8@0.58 F#5/4@0.68",
+          "bell": "A3/1@0.46",
+          "choir": "C#4+F#4+A4/1@0.52",
+          "ep": "D3/8@0.46 A3/8@0.36 E4/8@0.4 F#4/8@0.38 A4/8@0.4 F#4/8@0.34 E4/8@0.34 A3/8@0.32",
+          "cel": "r/4 r/16 A6/16@0.3 F#6/16@0.27 E6/16@0.25 C#6/8@0.3 r/8. F#6/16@0.3 E6/16@0.27 C#6/16@0.25",
+          "bass": "D2/2..~@0.6 D2/16@0.6 r/16",
+          "bar": "Dmaj9"
+        },
+        {
+          "lead": "r/4 C5/4@0.5 A5/2@0.68",
+          "glass": "E#5/2..@0.72 r/8",
+          "choir": "C4+E#4+A4/1@0.58",
+          "ep": "E#3/8@0.48 C4/8@0.36 G4/8@0.42 A4/8@0.4 C5/8@0.42 A4/8@0.36 G4/8@0.36 C4/8@0.34",
+          "cel": "r/2 r/8 E6/16@0.27 G6/16@0.3 C7/8@0.36 A6/16@0.3 E6/16@0.27",
+          "bass": "E#2/2..~@0.62 E#2/16@0.62 r/16",
+          "bar": "Fmaj7"
+        },
+        {
+          "glass": "C6/4@0.96 E5/4.@0.74 E#5/8@0.68 A5/4@0.84",
+          "choir": "D4+E#4+A4/1@0.66",
+          "ep": "E#3/8@0.5 A3/16@0.36 D4/16@0.38 E#4/8@0.44 C5/8@0.46 D5/8@0.48 C5/16@0.38 A4/16@0.36 E#4/8@0.4 D4/8@0.36",
+          "cel": "r/4 r/16 C7/16@0.36 A6/16@0.32 E#6/16@0.3 E6/8@0.34 r/8. A6/16@0.36 E#6/16@0.32 E6/16@0.3",
+          "bass": "E#2/2~@0.66 E#2/8@0.66 r/16 E#2/8@0.56 r/16 E#2/16@0.6 r/16",
+          "bar": "Dm9/F"
+        },
+        {
+          "lead": "r/2 B5/8@0.74 G#5/8@0.64 E#5/8@0.57 D5/8@0.52",
+          "glass": "G#5/2~@0.86 G#5/8.@0.86 r/4 r/16",
+          "bell": "C#4/1@0.56",
+          "choir": "C#4+E#4+G#4/2.@0.7 r/4",
+          "ep": "E#3/8@0.5 B3/8@0.4 C#4/8@0.42 G#4/8@0.46 B4/4@0.44 r/4",
+          "cel": "r/8. C#6/16@0.34 E#6/16@0.38 G#6/16@0.42 B6/8@0.46 r/2",
+          "bass": "E#2/8@0.7 r/16 E#2/8@0.6 r/16 E#2/16@0.6 r/16 E#2/4~@0.58 E#2/16@0.58 r/8.",
+          "bar": "C#7/E#"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A'': tune and reflection together, E finds F sharp",
+      "bars": [
+        {
+          "lead": "C#5/4@0.64 A5/4.@0.88 G#5/8@0.7 E5/4@0.68",
+          "glass": "A4/4@0.62 C#4/4.@0.72 D4/8@0.6 F#4/4@0.66",
+          "bell": "F#3/1@0.56",
+          "choir": "A3+F#4+A4/1@0.58",
+          "ep": "F#3/8@0.5 C#4/8@0.38 E4/8@0.4 F#4/8@0.42 C#5/8@0.46 F#4/8@0.38 E4/16@0.36 F#4/16@0.38 C#4/8@0.4",
+          "bass": "F#2/8@0.76 r/16 F#2/4~@0.6 F#2/16@0.6 r/8 F#2/8@0.62 r/16 F#2/8@0.5 r/16",
+          "bar": "F#m9"
+        },
+        {
+          "lead": "F#5/4.@0.84 A5/8@0.82 C#6/2@0.98",
+          "glass": "A4/4.@0.7 F#4/8@0.64 D4/2@0.72",
+          "bell": "F#4/1@0.6",
+          "choir": "A3+D4+F#4/1@0.66",
+          "ep": "F#3/8@0.5 A3/8@0.38 D4/8@0.42 E4/8@0.42 A4/8@0.48 E4/16@0.38 F#4/16@0.4 A4/8@0.46 E4/8@0.38",
+          "cel": "r/2 r/8 E6/8@0.38 F#6/4@0.5",
+          "bass": "F#2/8@0.76 r/16 F#2/4~@0.6 F#2/16@0.6 r/8 F#2/8@0.62 r/16 C#2/8@0.54 r/16",
+          "bar": "Dmaj9/F#"
+        },
+        {
+          "lead": "B5/4.@0.8 A5/8@0.64 G#5/4@0.58 F#5/4@0.48",
+          "glass": "D5/4.@0.64 C#5/8@0.56 B4/4@0.53 A4/4@0.45",
+          "choir": "B3+D4+F#4/1@0.54",
+          "ep": "B3/8@0.46 D4/8@0.34 F#4/8@0.38 A4/4@0.42 F#4/8@0.32 D4/4@0.3",
+          "bass": "B1/8@0.68 r/16 B1/2~@0.54 B1/8@0.54 r/8.",
+          "bar": "Bm9"
+        },
+        {
+          "lead": "E#5/2..@0.44 r/8",
+          "glass": "G#4/2~@0.38 G#4/8.@0.38 r/4 r/16",
+          "bell": "C#4/2.@0.44 r/4",
+          "choir": "B3+E#4+G#4/2.@0.4 r/4",
+          "ep": "r/4 C#4/4@0.34 G#4/4@0.36 D5/8@0.38 B4/16@0.32 r/16",
+          "cel": "r/2 E#6/4@0.3 r/4",
+          "bass": "C#2/2~@0.52 C#2/8.@0.52 r/4 r/16",
+          "bar": "C#7b9"
+        }
+      ]
+    }
+  ]
+}

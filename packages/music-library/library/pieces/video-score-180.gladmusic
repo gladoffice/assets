@@ -1,0 +1,217 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "The Long Light",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 112, "key": "E minor", "timeSig": [4, 4]},
+  "seed": 180,
+  "form": ["a"],
+  "tracks": [
+    {"id": "box", "name": "Main melody: music box", "kind": "notes", "instrument": {"preset": "musicBox", "params": {"brightness": 0.5, "decay": 2, "release": 1}}, "mix": {"gainDb": 5.248, "pan": 0.06, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"decay": 1.6, "release": 0.8}}, "mix": {"gainDb": -0.152, "pan": -0.32, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "strings", "name": "Muted strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.28, "release": 0.7}}, "mix": {"gainDb": -2.752, "pan": 0, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.45, "release": 0.45}}, "mix": {"gainDb": 7.748, "pan": 0.24, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "tenor"},
+    {"id": "bass", "name": "Double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": 1.748, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "timp", "name": "Soft timpani", "kind": "notes", "instrument": {"preset": "timpani", "params": {"decay": 4, "brightness": 0.3}}, "mix": {"gainDb": 0.748, "pan": -0.1, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 1.29, "preDelayMs": 18, "damping": 0.75, "wet": 0.22},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "The Long Light",
+      "bars": [
+        {
+          "box": "E5/4@0.273;pedal=change G5/8@0.204 B5/16@0.249 F#6/16~@0.398",
+          "strings": "G3+B3+E4/2~@0.298;chordVel=0.257,0.216",
+          "bass": "E2/4.~@0.296;pizz E2/16@0.296 r/16",
+          "bar": "timeSig=4/8 tempoAt=48:115.689731,72:57.844866,84:115.518127,95:117.61158 Em9"
+        },
+        {
+          "box": "F#6/8.@0.398 E6/4.@0.297 D6/8.@0.297;pedal=change",
+          "strings": "G3+B3+E4/2~@0.298 G3+B3+E4/16@0.298 G3+B3+E4/8.~@0.323;chordVel=0.279,0.235",
+          "bass": "r/8. B2/4.@0.2 C3/8.~@0.264",
+          "bar": "timeSig=6/8 tempoAt=132:56.452754,143:108.597285 Em9 Cmaj9@5"
+        },
+        {
+          "box": "B5/8@0.218 G5/8@0.196 A5/4@0.251",
+          "strings": "G3+B3+E4/4@0.323 G3+B3+D4/4~@0.256;chordVel=0.221,0.325",
+          "bass": "C3/4@0.264 r/4",
+          "bar": "timeSig=4/8 tempoAt=72:108.376963,95:113.924051 Cmaj9"
+        },
+        {
+          "box": "B5/4.@0.196",
+          "strings": "G3+B3+D4/4.@0.256",
+          "bass": "G2/4.@0.193",
+          "bar": "timeSig=3/8 Cmaj9"
+        },
+        {
+          "box": "E5+E4/4~@0.711;pedal=change",
+          "harp": "E2+B2+G3+E4/4~@0.694;pedal=change;arp=up;chordVel=0.474,0.638,0.396",
+          "strings": "E2+E3+B3+G4/4~@0.595;chordVel=0.802,0.636,0.582",
+          "bass": "E2/4~@0.782",
+          "timp": "E2/4~@0.54",
+          "bar": "timeSig=2/8 tempoAt=24:238.314529,47:113.350126 Em9"
+        },
+        {
+          "box": "E5+E4/16@0.711 G5/8@0.472 B5/8@0.556 F#6/16~@0.828",
+          "harp": "E2+B2+G3+E4/16@0.694 B3/8@0.494 E4/8@0.352 F#4/16~@0.555",
+          "strings": "E2+E3+B3+G4/4.~@0.595",
+          "bass": "E2/16@0.782 r/4 B2/16~@0.513",
+          "timp": "E2/4.~@0.54",
+          "bar": "timeSig=3/8 tempoAt=60:113.233444,71:114.649682 Em9"
+        },
+        {
+          "box": "F#6/8.@0.828 E6+E5/8.~@0.644",
+          "harp": "F#4/16@0.555 G4/8@0.551 B4/8.~@0.378",
+          "strings": "E2+E3+B3+G4/4.~@0.595",
+          "bass": "B2/8.@0.513 E3/8.~@0.476",
+          "timp": "E2/4.~@0.54",
+          "bar": "tempoAt=60:114.705473,71:114.039534 Em9"
+        },
+        {
+          "box": "E6+E5/8.@0.644 C#6+A5/4@0.533;pedal=change A5/8@0.361 E5/8@0.329 B5/8.@0.462",
+          "harp": "B4/8.@0.378 C#3/8@0.429;pedal=change A3/8@0.238 C#4/8@0.299 E4/8@0.321 A4/8@0.327 E4/16@0.289",
+          "strings": "E2+E3+B3+G4/8.@0.595 E3+A3+E4/2~@0.561;chordVel=0.454,0.373 E3+A3+E4/8.~@0.561",
+          "bass": "E3/16@0.476 D3/8@0.42 C#3/4.@0.502 r/8 E3/8.@0.373",
+          "timp": "E2/8.@0.54 r/2 r/8.",
+          "bar": "timeSig=7/8 tempoAt=156:54.610962,167:110.759494 Em9 A/C#@3"
+        },
+        {
+          "box": "C#6/4.@0.428 G5+E5/8~@0.715;pedal=change",
+          "harp": "C#4/8@0.276 A3/8@0.219 E3/8@0.404 C3/8~@0.696;pedal=change",
+          "strings": "E3+A3+E4/4.@0.561 C3+G3+D4+E4/8~@0.746;chordVel=0.843,1,0.612",
+          "bass": "A2/4.@0.38 C3/8~@0.804",
+          "bar": "timeSig=4/8 tempoAt=72:230.477418,95:116.959064 A/C# Cmaj9@4"
+        },
+        {
+          "box": "G5+E5/8.@0.715 B5/8@0.618 D6/8@0.74 A6/16~@1",
+          "harp": "C3/16@0.696 G3/8@0.649 B3/8@0.666 E4/8@0.487 D5+G4/16~@0.522;chordVel=0.8",
+          "strings": "C3+G3+D4+E4/2~@0.746",
+          "bass": "C3/8.@0.804 G2/8@0.518 r/8 C3/16~@0.654",
+          "bar": "tempoAt=84:117.233757,95:114.02027 Cmaj9"
+        },
+        {
+          "box": "A6/8.@1 G6+B5/4~@0.841 G6+B5/16@0.841",
+          "harp": "D5+G4/8.@0.522 E4/8@0.417 D4/8@0.366 G3/16@0.582",
+          "strings": "C3+G3+D4+E4/2@0.746",
+          "bass": "C3/8.@0.654 E3/8@0.57 D3/8@0.528 C3/16@0.487",
+          "bar": "tempoAt=84:54.471925,95:116.959064 Cmaj9"
+        },
+        {
+          "box": "F#6+D6/4@0.642;pedal=change E6/8@0.475 D6/8@0.44",
+          "harp": "B2/8@0.49;pedal=change F#3/8@0.375 A3/8@0.263 D4/8@0.314",
+          "strings": "B2+F#3+A3+D4/2~@0.421;chordVel=0.575,0.496,0.715",
+          "bass": "B2/2@0.516",
+          "bar": "tempoAt=72:117.373554,95:108.173077 Bm7"
+        },
+        {
+          "box": "B5/4@0.493;pedal=change A5/8~@0.371",
+          "harp": "F#4/8@0.474 D4/8@0.261 A3/8~@0.224",
+          "strings": "B2+F#3+A3+D4/4.~@0.421",
+          "bass": "F#2/4@0.391 B2/8~@0.345",
+          "bar": "timeSig=3/8 tempoAt=48:107.742756,71:119.115145 Bm7"
+        },
+        {
+          "box": "A5/4@0.371 G5/4@0.301;pedal=change A5/8@0.239 C6/16@0.288 B5/16~@0.227;pedal=change",
+          "harp": "A3/4@0.224 A2+E3/4@0.305;pedal=change;chordVel=0.43 C4/8@0.222 E4/16@0.224 B2+F#3+A3+E4/16~@0.258;pedal=change;arp=up;chordVel=0.284,0.192,0.216",
+          "strings": "B2+F#3+A3+D4/4@0.421 A2+E3+G3+C4/4.~@0.381;chordVel=0.41,0.376,0.356 A2+E3+G3+C4/16@0.381 B2+F#3+B3+E4/16~@0.227;chordVel=0.31,0.262,0.22",
+          "bass": "B2/4@0.345 A2/4.~@0.348 A2/16@0.348 B1/16~@0.291",
+          "bar": "timeSig=6/8 tempoAt=120:59.557572,132:57.197405,143:109.0596 Bm7 Am7@3 B7sus4@6"
+        },
+        {
+          "box": "B5/4@0.227 r/4;pedal=up",
+          "harp": "B2+F#3+A3+E4/4@0.258 r/4;pedal=up",
+          "strings": "B2+F#3+B3+E4/8@0.227 D#4+A3+F#3+B2/8.@0.243;chordVel=0.179,0.208,0.152 r/8.",
+          "bass": "B1/8@0.291 r/4.",
+          "bar": "timeSig=4/8 tempoAt=48:106.036648,72:105.715718,95:113.9962 B7sus4 B7@2"
+        },
+        {
+          "box": "D6+G5/4.@0.849;pedal=change r/4.",
+          "harp": "G2+D3+B3+G4/4.@0.679;pedal=change;arp=up;chordVel=0.554,0.68,0.633 r/8 B4/8@0.379 D5/8@0.338",
+          "strings": "G4+B4+D5/2.~@0.553;chordVel=0.727,1",
+          "cello": "D4/2@0.758;(1 G4/4@0.693",
+          "bass": "G2/2.@0.867",
+          "timp": "G2/2.~@0.665",
+          "bar": "timeSig=6/8 tempoAt=120:114.183416,143:109.853529 Gmaj7"
+        },
+        {
+          "box": "r/8 B5/8@0.393 D6/8@0.498 A6/4.~@0.414;pedal=change",
+          "harp": "F#5/4@0.558 r/8 F#2+D3+A3/4.~@0.463;pedal=change;chordVel=0.36,0.255",
+          "strings": "G4+B4+D5/4.@0.553 A4+D5/4.~@0.4;chordVel=0.556",
+          "cello": "F#4/4.@0.478 E4/4@0.403 D4/8~@0.349",
+          "bass": "D3/4.@0.443 F#2/4.~@0.38",
+          "timp": "G2/4.@0.665 r/4.",
+          "bar": "tempoAt=120:228.016944,143:119.521912 Gmaj7 D/F#@4"
+        },
+        {
+          "box": "A6/16@0.414 r/4 F#5/8@0.235 A5/16@0.274 E6/8~@0.356",
+          "harp": "F#2+D3+A3/16@0.463 r/8 D5/8@0.217 r/4 r/16",
+          "strings": "A4+D5/2~@0.4 A4+D5/8~@0.4",
+          "cello": "D4/8.@0.349 A3/4.~@0.337 A3/16~@0.337",
+          "bass": "F#2/4.~@0.38 F#2/16@0.38 A2/8.~@0.255",
+          "bar": "timeSig=5/8 tempoAt=84:59.760956,108:120.1748,119:112.781955 D/F#"
+        },
+        {
+          "box": "E6/16@0.356 r/2;pedal=up r/8.",
+          "harp": "r/16 F2+C3/8@0.584;pedal=change;chordVel=0.436 A3/8@0.239 E4/8@0.303 A4/8@0.313 C5/8@0.477 E5/16@0.394",
+          "strings": "A4+D5/16@0.4 A4+C5+E5/2~@0.642;chordVel=0.505,0.566 A4+C5+E5/8.~@0.642",
+          "cello": "A3/16@0.337;1) A3/4@0.533;(1 C4/4@0.599 E4/8.@0.64",
+          "bass": "A2/16@0.255 F2/2@0.507 C3/8.@0.423",
+          "timp": "r/16 F2/2~@0.256 F2/8.~@0.256",
+          "bar": "timeSig=6/8 tempoAt=132:53.950049,143:112.262522 Fmaj7"
+        },
+        {
+          "box": "B6/4~@0.457;pedal=change B6/16@0.457 r/4.;pedal=up r/16",
+          "harp": "B5/4~@1 B5/16@1 B2+F#3+A3+E4/4.~@0.309;pedal=change;arp=up;chordVel=0.341,0.231,0.259 B2+F#3+A3+E4/16~@0.309",
+          "strings": "A4+C5+E5/4~@0.642 A4+C5+E5/16@0.642 A4+B4+E5/4.~@0.374;chordVel=0.361,0.33 A4+B4+E5/16~@0.374",
+          "cello": "G4/4~@0.768 G4/16@0.768 F#4/4.~@0.342 F#4/16~@0.342",
+          "bass": "F2/4~@0.473 F2/16@0.473 B1/4.~@0.314 B1/16~@0.314",
+          "timp": "F2/4~@0.256 F2/16@0.256 r/4. r/16",
+          "bar": "tempoAt=48:56.131261,60:112.262522,132:111.9249,143:116.115412 Fmaj7 B7sus4@3"
+        },
+        {
+          "harp": "B2+F#3+A3+E4/16@0.309 r/4. r/8.;pedal=up",
+          "strings": "A4+B4+E5/4~@0.374 A4+B4+E5/16@0.374 A4+B4+D#5/4~@0.234;chordVel=0.226,0.243 A4+B4+D#5/32@0.234 r/32",
+          "cello": "F#4/16@0.342 E4/4@0.324 D#4/4~@0.173 D#4/16@0.173;1)",
+          "bass": "B1/4~@0.314 B1/16@0.314 r/4 r/16",
+          "bar": "timeSig=5/8 tempoAt=108:55.536126,119:115.987248 B7sus4 B7@3"
+        },
+        {
+          "box": "E6+E5/4.@0.92;pedal=change F#6/4@0.765;pedal=change",
+          "harp": "E2+B2+E3+G3+B3/4.@0.731;pedal=change;arp=down;chordVel=0.499,0.63,0.672,0.644 F#4/8@0.565;pedal=change D4/8@0.332",
+          "strings": "E2+E3+B3+E4/4.@0.625;chordVel=0.843,0.668,0.562 D3+A3+D4+F#4/4@0.568;chordVel=0.54,0.779,0.462",
+          "cello": "E4/2~@0.424;(1 E4/8@0.424",
+          "bass": "E3/4.@0.891 D3/4@0.654",
+          "timp": "E2/2~@0.75 E2/8~@0.75",
+          "bar": "tempoAt=72:123.189972,96:124.501425,119:99.164927 Em D@4"
+        },
+        {
+          "box": "B5/4@0.594;pedal=change G5/4@0.457 E5+E4/4~@0.288;pedal=change",
+          "harp": "E4/8@0.376;pedal=change C4/8@0.343 D4/8@0.319;pedal=change B3/8@0.451 E2+B2/4~@0.438;pedal=change;chordVel=0.299",
+          "strings": "C3+B3+E4+G4/4@0.521;chordVel=0.509,0.428,0.465 B2+B3+E4+G4/4@0.407;chordVel=0.469,0.395,0.429 E3+B3+E4+G4/4~@0.315;chordVel=0.25,0.21,0.228",
+          "cello": "B3/2@0.505 E3/4~@0.204",
+          "bass": "C3/4@0.591 B2/4@0.528 E2/4~@0.348",
+          "timp": "E2/2@0.75 E2/4~@0.187",
+          "bar": "timeSig=6/8 tempoAt=48:89.411765,96:168.589175,120:173.685326,143:100.659289 Cmaj7 Em/B@3 Em@5"
+        },
+        {
+          "box": "E5+E4/2.~@0.288 E5+E4/8@0.288",
+          "harp": "E2+B2/8@0.438 B3/4@0.28 B4/2@0.184",
+          "strings": "E3+B3+E4+G4/2.~@0.315 E3+B3+E4+G4/8@0.315",
+          "cello": "E3/2.~@0.204 E3/8@0.204;1)",
+          "bass": "E2/2.~@0.348 E2/8@0.348",
+          "timp": "E2/2.~@0.187 E2/8@0.187",
+          "bar": "timeSig=7/8 tempoAt=72:126.596335 Em"
+        }
+      ]
+    }
+  ]
+}

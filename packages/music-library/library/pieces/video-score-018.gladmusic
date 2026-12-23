@@ -1,0 +1,129 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Home on Four Paws",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 84, "key": "G major", "timeSig": [4, 4]},
+  "seed": 180422,
+  "form": ["cue1"],
+  "tracks": [
+    {"id": "flt", "name": "Main melody: flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"release": 0.18, "brightness": 0.46, "breath": 0.12, "vibratoDepth": 13, "vibratoRate": 4.8}}, "mix": {"gainDb": 2.545, "pan": 0.04, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "clr", "name": "Clarinet, the answer", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.36, "release": 0.16}}, "mix": {"gainDb": 4.045, "pan": -0.24, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "gtr", "name": "Nylon guitar upstrokes", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.46, "release": 0.22}}, "mix": {"gainDb": -1.455, "pan": 0.26, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "clo", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.34, "release": 0.35, "vibrato": 11}}, "mix": {"gainDb": 1.545, "pan": -0.12, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bas", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.42, "release": 0.5}}, "mix": {"gainDb": 0.045, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "cel", "name": "Celesta", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.4, "decay": 1.2, "release": 0.4}}, "mix": {"gainDb": -1.455, "pan": 0.36, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 0.89, "preDelayMs": 19, "damping": 0.6, "wet": 0.21},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": false
+  },
+  "sections": [
+    {
+      "id": "cue1",
+      "name": "Four steps home",
+      "bars": [
+        {
+          "flt": "r/2 G4/8@0.54;staccato A4/8@0.54;staccato B4/8@0.56;staccato D5/8@0.64;staccato",
+          "gtr": "G3/8@0.5 B3+D4+G4/8@0.46;arp=down r/8 B3+D4+G4/8@0.38;arp=down r/8 D4+G4/8@0.28;arp=down r/4",
+          "bar": "timeSig=8/8 G"
+        },
+        {
+          "flt": "F#5/4.@0.86;(1 E5/8@0.58;1) A4/8@0.54;staccato B4/8@0.54;staccato C5/8@0.56;staccato E5/8@0.6;staccato",
+          "gtr": "E3+G3+B3+E4/8@0.54;arp=up r/4 G3+B3+E4/8@0.46;arp=down r/8 G3+C4+E4/8@0.38;arp=down r/4",
+          "bas": "C3/4.@0.8;pizz r/8 r/2",
+          "bar": "Cmaj7 Am7/C@5"
+        },
+        {
+          "flt": "G5/4.@0.84;(1 F#5/8@0.6 D5/8@0.46;1) r/8 B5/4~@0.82",
+          "gtr": "A3+D4+G4/8@0.52;arp=up r/4 A3+C4+F#4/8@0.44;arp=down r/4 B3+D4+G4/4@0.54;arp=up",
+          "bas": "D3/4@0.76 r/2 B2/4@0.72",
+          "cel": "r/2. G5+D6/4@0.42",
+          "bar": "D7sus4 D7@4 G/B@7"
+        },
+        {
+          "flt": "B5/8@0.7 r/8",
+          "clr": "G3/8@0.7;staccato A3/8@0.72;staccato",
+          "gtr": "r/8 B3+E4+G4/8@0.34;arp=down",
+          "bar": "timeSig=2/8 Cmaj7"
+        },
+        {
+          "clr": "B3/8@0.74;staccato D4/8@0.78;staccato",
+          "bar": "D7sus4"
+        },
+        {
+          "flt": "A5/4.@0.9;(1 G5/8@0.68;1) D5/8@0.5;(1 E5/8@0.5 F#5/8@0.54 A5/16@0.56;1) r/16",
+          "clr": "F#4/4.@0.62;(1 E4/8@0.48;1) r/2",
+          "gtr": "D3+G3+B3+D4/4@0.54;arp=up r/8 B3+D4+G4/8@0.46;arp=down r/8 A3+D4+F#4/8@0.42;arp=down r/4",
+          "clo": "B3/2@0.6 r/2",
+          "bas": "G2/4.@0.76 r/8 F#2/8@0.56 r/8 r/4",
+          "cel": "B5+D6/4@0.46 r/2.",
+          "bar": "timeSig=8/8 G D/F#@5"
+        },
+        {
+          "flt": "C6/4.@0.94;(1 B5/8@0.68 A5/8@0.68 G5/8@0.63 F#5/4@0.58;1)",
+          "clr": "E5/4.@0.68;(1 D5/8@0.52;1) r/2",
+          "gtr": "G3+C4+E4+G4/4@0.56;arp=up r/8 E4+G4+B4/8@0.52;arp=down r/8 A3+D4+F#4/8@0.48;arp=down r/8 A3+D4+F#4/8@0.38;arp=down",
+          "clo": "E3/2@0.64;(1 F#3/2@0.58;1)",
+          "bas": "C3/4.@0.86 r/8 D3/4.@0.66 r/8",
+          "bar": "Cmaj7 D@5"
+        },
+        {
+          "flt": "B5/2@0.52;(1 A5/2@0.48",
+          "clr": "E4/8@0.5;(2 F#4/8@0.5 G4/8@0.52 B4/8@0.54 D#5/4.@0.5 B4/8@0.42",
+          "gtr": "G3+B3+E4/4@0.42;arp=down r/4 r/8 F#4/8@0.44 D#4/8@0.38 B3/8@0.34",
+          "clo": "G3/2@0.55;(1 A3/2@0.6",
+          "bas": "E2/2@0.56 D#2/2@0.52",
+          "bar": "Em B7/D#@5"
+        },
+        {
+          "flt": "G5/4.@0.5 E5/8@0.44 D#5/4@0.5;1) r/4",
+          "clr": "B4/4.@0.42;2) r/8 r/2",
+          "gtr": "r/8 G4/8@0.36 E4/8@0.34 B3/8@0.3 A3+D#4+G4/4@0.38;arp=down r/4",
+          "clo": "B3/2@0.62 C4/4@0.58;1) r/4",
+          "bas": "D2/2@0.5 C2/4@0.5 r/4",
+          "bar": "Em7/D Cm6@5"
+        },
+        {
+          "flt": "G4/8@0.68;(1 A4/8@0.68 B4/8@0.7 D5/8@0.74",
+          "clr": "B3/8@0.56;(1 C4/8@0.56 D4/8@0.58 G4/8@0.6",
+          "gtr": "D3+G3+B3+G4/2@0.55;arp=up",
+          "clo": "D4/2@0.66;(1",
+          "bas": "B1/2@0.78",
+          "cel": "G5+B5/4@0.5 r/4",
+          "bar": "timeSig=4/8 G/B"
+        },
+        {
+          "flt": "F#5/4.@0.86 E5/4.@0.62;1)",
+          "clr": "A4/4.@0.6 G4/4.@0.46;1)",
+          "gtr": "E3+G3+C4+E4/4@0.5;arp=up G3+C4+E4/8@0.38;arp=down r/4 G3+B3+E4/8@0.34;arp=down",
+          "clo": "C4/4.@0.54 B3/4.@0.46",
+          "bas": "C2/2.@0.7",
+          "bar": "timeSig=6/8 Cmaj7"
+        },
+        {
+          "flt": "A4/8@0.56;(1 B4/8@0.56 D5/8@0.58 F#5/4.@0.7",
+          "clr": "C4/8@0.44;(1 D4/8@0.44 G4/8@0.46 C5/4.@0.46",
+          "gtr": "A3+D4+G4/4.@0.42;arp=up A3+C4+F#4/4.@0.34;arp=down",
+          "clo": "A3/2.@0.42",
+          "bas": "D2/2.@0.58",
+          "bar": "D7sus4 D7@4"
+        },
+        {
+          "flt": "G5/2@0.52;1) r/4",
+          "clr": "B4/2@0.38;1) r/4",
+          "gtr": "G2+D3+G3+B3+G4/2.@0.42;arp=up",
+          "clo": "G3/2.@0.38;1)",
+          "bas": "G2/2.@0.48",
+          "cel": "r/4 G5/8@0.5 A5/8@0.46 B5/8@0.44 D6/8@0.42",
+          "bar": "G"
+        }
+      ]
+    }
+  ]
+}

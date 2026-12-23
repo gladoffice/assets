@@ -1,0 +1,190 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Window After Rain Variation",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 89, "key": "B major", "timeSig": [4, 4]},
+  "seed": 90909,
+  "form": ["frame", "theme", "reflection", "home"],
+  "tracks": [
+    {"id": "flute", "name": "Main melody: bamboo flute (sao truc)", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.05, "release": 0.24, "brightness": 0.36, "breath": 0.17, "vibratoDepth": 11, "vibratoRate": 4.7}}, "mix": {"gainDb": 5.367, "pan": -0.04, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "zither", "name": "Zither (dan tranh)", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.55, "decay": 5.5, "release": 0.5, "body": 0.45, "detune": 2}}, "mix": {"gainDb": 1.367, "pan": 0.3, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "lute", "name": "Moon lute (dan nguyet)", "kind": "notes", "instrument": {"preset": "oud", "params": {"brightness": 0.38, "decay": 4.2, "release": 0.4}}, "mix": {"gainDb": -0.633, "pan": -0.26, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "vib", "name": "Vibraphone, soft", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.3, "decay": 1.5, "release": 0.5, "noise": 0.02}}, "mix": {"gainDb": 0.367, "pan": 0.14, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.38, "release": 0.35, "vibrato": 9}}, "mix": {"gainDb": 3.367, "pan": -0.14, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -0.633, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.95, "preDelayMs": 24, "damping": 0.5, "wet": 0.24},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "frame",
+      "name": "Frame: the zither falls alone",
+      "bars": [
+        {
+          "zither": "F#6/4@0.62;pedal=down E6/16@0.5 C#6/16@0.47 B5/16@0.43 G#5/16@0.4 F#5/4@0.56 E5/16@0.44 C#5/16@0.4 B4/8@0.42",
+          "lute": "B2+F#3+C#4/1@0.5;pedal=down;arp=up",
+          "bar": "Badd9"
+        },
+        {
+          "flute": "r/2. C#5/8@0.42;(1 E5/8@0.48",
+          "zither": "F#4/4@0.42;pedal=change r/4 B5/16@0.5 G#5/16@0.52 F#5/16@0.46 E5/16@0.4 C#5/4@0.42",
+          "lute": "F#2/8@0.46;pedal=change C#3/8@0.36 F#3/8@0.38 B3/8@0.42 C#4/2@0.44",
+          "bar": "F#7sus4"
+        }
+      ]
+    },
+    {
+      "id": "theme",
+      "name": "A: the drop hangs, runs, settles",
+      "bars": [
+        {
+          "flute": "F#5/2~@0.62 F#5/8@0.62 E5/8@0.53 C#5/8@0.47 B4/8@0.45",
+          "lute": "B2/8@0.52;pedal=change F#3/8@0.36 C#4/8@0.4 D#4/8@0.44 F#4/4@0.46 r/4",
+          "vib": "r/4 B5/2.@0.5;pedal=down",
+          "bar": "Badd9"
+        },
+        {
+          "flute": "C#5/4.@0.53 B4/8@0.43 G#4/4.@0.45;1) r/8",
+          "zither": "r/2;pedal=change B5/8@0.52 G#5/16@0.44 F#5/16@0.42 E5/16@0.4 C#5/16@0.38 B4/8@0.4",
+          "lute": "B2/8@0.46;pedal=change G#3/8@0.36 C#4/8@0.4 E4/8@0.42 r/2",
+          "bar": "E/B"
+        },
+        {
+          "flute": "G#5/2~@0.68;(1 G#5/8@0.68 F#5/8@0.58 E5/8@0.52 C#5/8@0.48",
+          "zither": "G#4/4@0.38;pedal=change r/2.",
+          "lute": "G#2/4@0.52;pedal=change B3/8@0.38 D#4/8@0.42 F#4/8@0.46 D#4/8@0.36 B3/4@0.36",
+          "vib": "r/4;pedal=change C#6/8@0.48 B5/8@0.42 r/2",
+          "bass": "G#2/2.@0.5;pizz D#2/4@0.4",
+          "bar": "G#m7"
+        },
+        {
+          "flute": "F#5/16@0.4;acciaccatura E5/4@0.58 C#5/8@0.47 B4/2@0.5;1) r/8",
+          "zither": "r/2;pedal=change F#6/8@0.54 E6/16@0.46 C#6/16@0.5 B5/16@0.47 G#5/16@0.45 F#5/16@0.43 E5/16@0.4",
+          "lute": "F#2/8@0.48;pedal=change C#3/8@0.36 F#3/8@0.36 B3/8@0.4 E4/4@0.42 r/4",
+          "bass": "F#2/2@0.5 r/4 C#2/4@0.42",
+          "bar": "F#7sus4"
+        },
+        {
+          "flute": "F#5/2~@0.64;(1 F#5/8@0.64 E5/8@0.56 C#5/8@0.54 B4/8@0.6",
+          "zither": "C#5/4@0.42;pedal=change r/2.",
+          "lute": "D#3/8@0.52;pedal=change F#3/8@0.38 B3/8@0.42 C#4/8@0.44 F#4/8@0.48 C#4/8@0.4 B3/8@0.4 F#3/8@0.38",
+          "cello": "F#3/2.@0.42;(1 D#3/4@0.44",
+          "bass": "D#2/2@0.52 r/8 D#2/8@0.4 D#2/4@0.44",
+          "bar": "B/D#"
+        },
+        {
+          "flute": "B5/4.@0.84 G#5/8@0.68 F#5/4.@0.64;1) r/8",
+          "zither": "G#4+B4+E5/2@0.5;pedal=change;arp=up r/8 B5/16@0.42 G#5/16@0.38 F#5/8@0.4 E5/8@0.36",
+          "lute": "E3/8@0.56;pedal=change B3/8@0.42 D#4/8@0.46 F#4/8@0.5 G#4/4@0.5 F#4/8@0.4 B3/8@0.38",
+          "cello": "E3/4@0.48 G#3/4@0.52 B3/2@0.58",
+          "bass": "E2/2.@0.58 B1/4@0.44",
+          "bar": "Emaj9"
+        },
+        {
+          "flute": "E5/4@0.6;(1 F#5/8@0.58 E5/8@0.53 C#5/2@0.52",
+          "zither": "r/1;pedal=up",
+          "lute": "C#3/8@0.5;pedal=change G#3/8@0.38 B3/8@0.4 E4/8@0.42 F#3/8@0.46;pedal=change B3/8@0.38 C#4/8@0.4 A#3/8@0.38",
+          "cello": "C#4/2@0.56 B3/4@0.5 A#3/4@0.46",
+          "bass": "C#2/2@0.52 F#2/2@0.5",
+          "bar": "C#m7 F#7sus4@3 F#7@4"
+        },
+        {
+          "flute": "B4/2@0.48;1) r/2",
+          "zither": "r/4;pedal=down F#6/8@0.52 D#6/16@0.44 C#6/16@0.42 B5/8@0.46 F#5/16@0.4 D#5/16@0.38 C#5/4@0.4",
+          "lute": "B2/8@0.48;pedal=change F#3/8@0.36 C#4/8@0.4 D#4/8@0.42 F#4/4@0.42 r/4",
+          "vib": "r/1;pedal=up",
+          "cello": "B3/2.@0.42;1) r/4",
+          "bass": "B1/2.@0.5 r/4",
+          "bar": "Badd9"
+        }
+      ]
+    },
+    {
+      "id": "reflection",
+      "name": "B: the shape turned upside down, moon lute, then flute",
+      "mix": {"lute": {"gainDb": 3}},
+      "bars": [
+        {
+          "zither": "r/4 r/8;pedal=change C#6/16@0.42 A#5/16@0.38 F#5/4@0.4 r/4",
+          "lute": "A#3/4.@0.58;pedal=change A#3/4@0.46 C#4/8@0.5 D#4/8@0.55 F#4/8@0.6",
+          "vib": "F#4+C#5/1@0.4;pedal=down;arp=up",
+          "bass": "D#2/1@0.52",
+          "bar": "D#m7"
+        },
+        {
+          "zither": "r/2 r/8;pedal=change D#6/16@0.44 A#5/16@0.46 F#5/16@0.42 D#5/16@0.38 C#5/8@0.4",
+          "lute": "D#4/4.@0.6;pedal=change F#4/8@0.58 G#4/4.@0.66 D#4/8@0.42",
+          "vib": "F#4+B4/2@0.38;pedal=change;arp=up D#4+A#4/2@0.36",
+          "bass": "G#2/2.@0.52 G#2/4@0.42",
+          "bar": "G#m9"
+        },
+        {
+          "flute": "C#5/2~@0.56;(1 C#5/8@0.56 E5/8@0.58 F#5/8@0.64 G#5/8@0.72",
+          "lute": "A2+E3+G#3+C#4/4.@0.38;pedal=change;arp=up C#4/8@0.29 E4/8@0.32 C#4/8@0.29 E3/4@0.29",
+          "vib": "E4+G#4/1@0.38;pedal=change;arp=up",
+          "cello": "E3/2@0.46;(1 G#3/4@0.48 A3/4@0.52",
+          "bass": "A2/2.@0.54 A2/4@0.46",
+          "bar": "Amaj7"
+        },
+        {
+          "flute": "A#5/4.@0.86 G#5/8@0.7 F#5/4@0.6;1) C#5/8@0.44;(1 E5/8@0.47",
+          "zither": "r/2 r/8;pedal=change F#6/32@0.36 E6/32@0.41 C#6/32@0.45 B5/32@0.5 A#5/32@0.47 G#5/32@0.44 F#5/32@0.41 E5/32@0.38 C#5/32@0.35 B4/32@0.32 A#4/32@0.29 G#4/32@0.26",
+          "lute": "A#2+F#3+C#4+E4/4.@0.42;pedal=change;arp=up C#4/8@0.32 F#3/2@0.3",
+          "vib": "E4+C#5/1@0.4;pedal=change;arp=up",
+          "cello": "A#3/4@0.56 C#4/4@0.58 E4/2@0.56",
+          "bass": "A#2/2.@0.56 A#2/4@0.44",
+          "bar": "F#7/A#"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "A': the theme hushed; E falls to D sharp",
+      "bars": [
+        {
+          "flute": "F#5/2~@0.5 F#5/8@0.5 E5/8@0.44 C#5/8@0.41 B4/8@0.39",
+          "zither": "F#4/2@0.34;pedal=change r/2",
+          "lute": "r/1;pedal=up",
+          "vib": "F#4+B4/1@0.34;pedal=change;arp=up",
+          "cello": "D#4/2.@0.44;1) r/4",
+          "bass": "B1/1@0.52",
+          "bar": "Badd9"
+        },
+        {
+          "flute": "E5/16@0.34;acciaccatura C#5/4.@0.49 B4/8@0.4 G#4/4.@0.42;1) r/8",
+          "zither": "r/2;pedal=change B5/8@0.46 G#5/16@0.4 F#5/16@0.38 D#5/16@0.36 C#5/16@0.34 B4/8@0.36",
+          "lute": "E3/8@0.44;pedal=down B3/8@0.36 G#3/8@0.34 B3/8@0.34 r/2",
+          "cello": "E4/4.@0.46;(1 D#4/8@0.42 B3/2@0.44;1)",
+          "bass": "E2/2.@0.5 r/4",
+          "bar": "Emaj7"
+        },
+        {
+          "flute": "B4/4@0.47;(1 C#5/4@0.51 E5/2@0.6",
+          "zither": "r/1;pedal=change",
+          "lute": "C#3/8@0.46;pedal=change G#3/8@0.36 E4/4@0.4 F#2/8@0.44;pedal=change C#3/8@0.36 B3/4@0.38",
+          "cello": "G#3/4@0.46;(1 A#3/4@0.47 C#4/2@0.5",
+          "bass": "C#2/2@0.5 F#2/2@0.48",
+          "bar": "ramp=74:2 C#m7 F#7sus4@3"
+        },
+        {
+          "flute": "D#5/2.@0.47;1)",
+          "zither": "r/8;pedal=change F#6/8@0.5 D#6/16@0.42 C#6/16@0.4 B5/16@0.38 F#5/16@0.36 D#5/4@0.42",
+          "lute": "B2+F#3+C#4/2.@0.44;pedal=change;arp=up",
+          "vib": "F#4+B4/2.@0.32;pedal=change;arp=up",
+          "cello": "B3/2.@0.4;1)",
+          "bass": "B1/2.@0.48",
+          "bar": "partial=144 Badd9"
+        }
+      ]
+    }
+  ]
+}

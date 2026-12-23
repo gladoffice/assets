@@ -1,0 +1,378 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Blue Hem of Evening",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 69, "key": "Eb major", "timeSig": [6, 8]},
+  "seed": 690438,
+  "form": ["intro", "a", "a1", "b", "a2", "coda"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody: cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.45, "vibrato": 15, "vibratoRate": 5.1, "vibratoDelay": 0.32}}, "mix": {"gainDb": 7.505, "pan": -0.06, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vla", "name": "Viola", "kind": "notes", "instrument": {"preset": "viola", "params": {"brightness": 0.34, "release": 0.5, "vibrato": 11, "vibratoRate": 4.9, "vibratoDelay": 0.35}}, "mix": {"gainDb": 4.005, "pan": 0.24, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "alto"},
+    {"id": "yat", "name": "Zither", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.62, "decay": 4.8, "release": 0.6, "pluckPosition": 0.16, "body": 0.4, "detune": 3}}, "mix": {"gainDb": 2.505, "pan": 0.34, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "lut", "name": "Plucked lute", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.36, "decay": 1.5, "release": 0.4, "pluckPosition": 0.16}}, "mix": {"gainDb": -0.495, "pan": -0.34, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "cho", "name": "Low voices", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.5, "release": 1.1, "vibratoDepth": 5, "breath": 0.03, "tone": 0.88}}, "mix": {"gainDb": -7.495, "pan": 0.04, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "drn", "name": "Bowed bass drone", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.32, "release": 0.8, "vibrato": 4, "vibratoDelay": 0.6}}, "mix": {"gainDb": 0.505, "pan": 0, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.6, "preDelayMs": 24, "damping": 0.5, "wet": 0.24},
+    "driveDb": 0,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.12
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: zither at dusk",
+      "mix": {"yat": {"gainDb": 1}},
+      "bars": [
+        {
+          "yat": "Eb3/8@0.5 Bb3/8@0.4 F4/8@0.48 G4/4.@0.6",
+          "bar": "Eb"
+        },
+        {
+          "yat": "r/4. F4/8@0.42 G4/8@0.48 Bb4/8@0.54",
+          "drn": "Eb2/2.~@0.19",
+          "bar": "Eb"
+        },
+        {
+          "yat": "C5/4.@0.62 r/8 Bb4/8@0.46 G4/8@0.42",
+          "lut": "r/4. Ab3+C4/4.@0.32",
+          "drn": "Eb2/2.~@0.19",
+          "bar": "Ab/Eb"
+        },
+        {
+          "yat": "F4/4.@0.5 r/4.",
+          "lut": "D3+Bb3/4.@0.34 r/4 Bb3/8@0.28",
+          "drn": "Eb2/2.@0.19",
+          "bar": "Bb/Eb"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the tune",
+      "mix": {"mel": {"gainDb": -1.5}, "drn": {"gainDb": -1}},
+      "bars": [
+        {
+          "mel": "Bb4/4.@0.54;(1 C5/8@0.6 Bb4/8@0.51 F4/8@0.43",
+          "lut": "Eb3/4.@0.5 G3+Bb3/4.@0.36",
+          "drn": "Eb2/2.~@0.213",
+          "bar": "Eb"
+        },
+        {
+          "mel": "G4/2@0.52;1) r/4",
+          "yat": "r/4. r/8 Bb4/8@0.42 C5/8@0.47",
+          "lut": "C3/4.@0.46 G3/8@0.32 Bb3/4@0.36",
+          "drn": "Eb2/2.@0.213",
+          "bar": "Cm7"
+        },
+        {
+          "mel": "Eb4/4@0.45;(1 F4/8@0.52 C5/4.@0.64",
+          "yat": "Eb5/4.@0.52 r/4.",
+          "lut": "Ab2/4.@0.46 Eb3+C4/4.@0.36",
+          "drn": "Eb2/2.~@0.202",
+          "bar": "Abmaj7"
+        },
+        {
+          "mel": "Bb4/4.@0.55;1) r/8 G4/8@0.45;(1 Bb4/8@0.55",
+          "yat": "r/8 D5/8@0.38 F5/8@0.42 r/4.",
+          "lut": "Bb2/4.@0.44 F3/8@0.32 D4/4@0.36",
+          "drn": "Eb2/2.@0.202",
+          "bar": "Gm7/Bb"
+        },
+        {
+          "mel": "Eb5/4.@0.68 F5/8@0.72 Eb5/8@0.61 Bb4/8@0.51",
+          "yat": "G5/4.@0.42 r/4.",
+          "lut": "C3/4.@0.5 G3+Eb4/4.@0.4",
+          "drn": "Eb2/2.~@0.235",
+          "bar": "Cm7"
+        },
+        {
+          "mel": "Eb5/16@0.5;acciaccatura C5/2@0.6;1) r/4",
+          "yat": "r/4. F5/8@0.47 Eb5/8@0.43 Bb4/8@0.39",
+          "lut": "Ab2/4.@0.46 Eb3/8@0.32 Ab3/4@0.36",
+          "drn": "Eb2/2.@0.224",
+          "bar": "Ab"
+        },
+        {
+          "mel": "C5/8@0.56;(1 Bb4/8@0.51 G4/8@0.45 F4/4@0.5 G4/8@0.41",
+          "lut": "F3+C4/4.@0.44 Bb2/4.@0.42",
+          "drn": "Bb1/2.@0.462",
+          "bar": "Fm7 Bb7sus4@4"
+        },
+        {
+          "mel": "Eb4/2@0.44;1) r/4",
+          "vla": "r/4. Bb3/8@0.34;(1 C4/8@0.38 D4/8@0.42",
+          "yat": "r/8 Bb3/8@0.36 F4/8@0.42 G4/4.@0.5",
+          "lut": "Eb3/4.@0.42 r/4.",
+          "drn": "Eb2/2.@0.213",
+          "bar": "Eb"
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "name": "A1: second fiddle joins",
+      "mix": {"mel": {"gainDb": -0.6}, "cho": {"gainDb": 2}},
+      "bars": [
+        {
+          "mel": "Bb4/4.@0.6;(1 C5/8@0.66 Bb4/8@0.56 F4/8@0.47",
+          "vla": "Eb4/2.@0.44;1)",
+          "yat": "Eb3/8@0.5 Bb3/8@0.36 F4/8@0.4 G4/4@0.46 F4/8@0.34",
+          "lut": "r/4. G3+Bb3/4.@0.34",
+          "cho": "Eb3+Bb3/2.~@0.4",
+          "drn": "Eb2/2.~@0.235",
+          "bar": "Eb"
+        },
+        {
+          "mel": "Bb4/16@0.46;acciaccatura G4/2@0.57;1) r/4",
+          "vla": "C4/4.@0.42;(1 Eb4/8@0.45 F4/8@0.48 Eb4/8@0.42",
+          "yat": "C3/8@0.46 G3/8@0.34 Eb4/8@0.38 Bb4/4@0.44 G4/8@0.35",
+          "lut": "r/4. G3+C4/4@0.34 Bb3/8@0.28",
+          "cho": "Eb3+Bb3/2.@0.4",
+          "drn": "Eb2/2.@0.224",
+          "bar": "Cm7"
+        },
+        {
+          "mel": "Eb4/8@0.48;(1 F4/8@0.52 G4/8@0.56 C5/4.@0.69",
+          "vla": "C4/4.@0.44 Eb4/4@0.46 F4/8@0.42",
+          "yat": "r/8 Ab3/8@0.4 Eb4/8@0.42 G4/4.@0.46",
+          "lut": "C3/4.@0.44 Ab3+C4/4.@0.34",
+          "cho": "Eb3+C4/2.@0.4",
+          "drn": "C2/2.@0.504",
+          "bar": "Abmaj7/C"
+        },
+        {
+          "mel": "Bb4/4@0.6;1) C5/8@0.63;(1 Bb4/8@0.58 G4/8@0.51 Bb4/8@0.6",
+          "vla": "D4/4.@0.44;1) F4/4@0.46;(1 D4/8@0.42",
+          "yat": "D3/8@0.46 Bb3/8@0.36 F4/8@0.4 r/4.",
+          "lut": "r/4. G3+D4/4.@0.33",
+          "cho": "D3+Bb3/2.@0.4",
+          "drn": "D2/2.@0.42",
+          "bar": "Gm7/D"
+        },
+        {
+          "mel": "Eb5/4.@0.74 F5/8@0.77 Eb5/8@0.66 Bb4/8@0.55",
+          "vla": "G4/4.@0.52 Eb4/4.@0.48;1)",
+          "yat": "Eb3/8@0.5 C4/8@0.38 G4/8@0.42 Bb4/4@0.48 C5/8@0.42",
+          "lut": "r/4. G3+C4/4@0.36 Eb4/8@0.32",
+          "cho": "Eb3+C4/2.@0.44",
+          "drn": "Eb2/2.@0.258",
+          "bar": "Cm7/Eb"
+        },
+        {
+          "mel": "C5/2@0.63;1) r/4",
+          "vla": "Eb4/4.@0.45;(1 F4/8@0.5 Eb4/8@0.45 C4/8@0.39",
+          "yat": "Ab2/8@0.5 Eb3/8@0.38 C4/8@0.4 Eb4/8@0.44 Ab4/8@0.48 C5/8@0.52",
+          "cho": "Eb3+C4/2.@0.42",
+          "drn": "Ab1/2.@0.528",
+          "bar": "Ab"
+        },
+        {
+          "mel": "C5/8@0.6;(1 Bb4/8@0.55 G4/8@0.49 F4/4@0.53 Eb4/8@0.43",
+          "vla": "Ab3/4.@0.31 Bb3/4.@0.28",
+          "yat": "Eb5/4.@0.44 r/4.",
+          "lut": "F3+C4/4.@0.42 Bb2+F3/4.@0.38",
+          "drn": "F2/4.@0.42 Bb1/4.@0.462",
+          "bar": "Fm7 Bb7sus4@4"
+        },
+        {
+          "mel": "G4/2.@0.5;1)",
+          "vla": "Bb3/4.@0.29;1) r/4.",
+          "yat": "Eb3/8@0.42 Bb3/8@0.34 Eb4/8@0.36 r/4.",
+          "cho": "Eb3+Bb3/2.@0.38",
+          "drn": "Eb2/2.@0.213",
+          "bar": "tempo=66 Eb"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the blue hem",
+      "mix": {"cho": {"gainDb": 3}},
+      "bars": [
+        {
+          "vla": "Gb4/4.@0.54;(1 Ab4/8@0.6 Gb4/8@0.51 Db4/8@0.43",
+          "yat": "r/4 Bb5/8@0.42 r/4 Gb5/8@0.36",
+          "cho": "Bb3/2.~@0.42",
+          "drn": "Eb2/2.@0.224",
+          "bar": "tempo=69 Ebm"
+        },
+        {
+          "vla": "Eb4/2@0.64;1) r/4",
+          "yat": "r/4 Eb5/8@0.38 r/8 Gb5/8@0.42 Bb5/8@0.46",
+          "cho": "Bb3/2.@0.42",
+          "drn": "B1/2.@0.504",
+          "bar": "Cbmaj7"
+        },
+        {
+          "mel": "Db5/4.@0.62;(1 Eb5/8@0.68 Db5/8@0.59 Ab4/8@0.5",
+          "yat": "Db5/4.@0.3 r/4 Gb4/8@0.36",
+          "cho": "Bb3/2.~@0.44",
+          "drn": "Db2/2.@0.504",
+          "bar": "Gb/Db"
+        },
+        {
+          "mel": "Bb4/2@0.58;1) r/4",
+          "vla": "r/4. Bb3/8@0.42;(1 Db4/8@0.47 Eb4/8@0.52;1)",
+          "yat": "r/4 Db5/8@0.4 Gb5/4.@0.46",
+          "cho": "Bb3/2.@0.42",
+          "drn": "Eb2/2.@0.235",
+          "bar": "Ebm7"
+        },
+        {
+          "mel": "B4/4@0.66;(1 Db5/8@0.71 Eb5/4.~@0.78",
+          "vla": "Eb4/4@0.55;(1 F4/8@0.59 Gb4/4.~@0.64",
+          "yat": "r/4. Eb4/8@0.42 Ab4/8@0.47 B4/8@0.52",
+          "lut": "Ab2+Eb3+B3/2.@0.46;arp=up",
+          "cho": "Ab3+Eb4/2.@0.46",
+          "drn": "Ab1/2.@0.576",
+          "bar": "Abm7"
+        },
+        {
+          "mel": "Eb5/8@0.78 D5/4@0.64;1) r/4.",
+          "vla": "Gb4/8@0.64 F4/4@0.53;1) r/4.",
+          "yat": "r/4. D4/8@0.42 F4/8@0.47 Ab4/8@0.53",
+          "lut": "Bb2/4.@0.4 r/4.",
+          "drn": "Bb1/4.@0.484 r/4.",
+          "bar": "tempo=62 Bb7"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A2: home",
+      "mix": {
+        "mel": {"gainDb": 1},
+        "vla": {"gainDb": 1},
+        "yat": {"gainDb": 1},
+        "lut": {"gainDb": 1},
+        "cho": {"gainDb": 1.5},
+        "drn": {"gainDb": 1}
+      },
+      "bars": [
+        {
+          "mel": "Bb4/4.@0.68;(1 C5/8@0.74 Bb4/8@0.63 F4/8@0.53",
+          "vla": "G4/4.@0.52;(1 Ab4/8@0.57 G4/8@0.49 D4/8@0.42",
+          "yat": "Eb3/8@0.56 Bb3/8@0.42 F4/8@0.46 G4/8@0.5 F4/8@0.42 Bb3/8@0.38",
+          "lut": "r/4 Bb3/8@0.32 G3+Eb4/4@0.42 Bb3/8@0.32",
+          "cho": "Eb3+Bb3+Eb4/2.@0.46",
+          "drn": "Eb2/2.~@0.269",
+          "bar": "tempo=69 Eb"
+        },
+        {
+          "mel": "Bb4/16@0.52;acciaccatura G4/2@0.64;1) r/4",
+          "vla": "Eb4/4.@0.48;1) C4/8@0.45;(1 Eb4/8@0.5 F4/8@0.54;1)",
+          "yat": "C3/8@0.52 G3/8@0.4 Eb4/8@0.44 G4/8@0.48 Bb4/8@0.53 Eb5/8@0.58",
+          "lut": "r/4. G3+C4/4.@0.38",
+          "cho": "Eb3+C4+Eb4/2.@0.46",
+          "drn": "Eb2/2.@0.258",
+          "bar": "Cm7"
+        },
+        {
+          "mel": "Eb4/4@0.56;(1 F4/8@0.63 C5/4.@0.77",
+          "vla": "C4/4.@0.5;(1 Ab4/4@0.56 G4/8@0.51",
+          "yat": "Ab2/8@0.54 Eb3/8@0.42 C4/8@0.46 G4/4.@0.52",
+          "lut": "r/4 C4/8@0.34 Ab3+Eb4/4@0.42 C4/8@0.34",
+          "cho": "Ab3+C4+Eb4/2.@0.48",
+          "drn": "Ab2/2.@0.48",
+          "bar": "Abmaj7"
+        },
+        {
+          "mel": "Bb4/4.@0.67;1) r/8 G4/8@0.58;(1 Bb4/8@0.67",
+          "vla": "G4/4@0.54 F4/8@0.49 Eb4/4.@0.52;1)",
+          "yat": "G3/8@0.5 Eb4/8@0.44 Bb4/8@0.5 Eb5/8@0.55 F5/8@0.6 G5/8@0.64",
+          "lut": "r/4 Bb3/8@0.34 G3+Eb4/4.@0.42",
+          "cho": "G3+Bb3+Eb4/2.@0.48",
+          "drn": "G2/2.@0.5",
+          "bar": "Eb/G"
+        },
+        {
+          "mel": "Eb5/4.@0.82 F5/8@0.86 Eb5/8@0.74 Bb4/8@0.64;1)",
+          "vla": "G4/4.@0.6;(1 Ab4/8@0.64 G4/8@0.56 D4/8@0.5;1)",
+          "yat": "C3/8@0.58 G3/8@0.44 D4/8@0.48 Eb4/4@0.54 G4/8@0.46",
+          "lut": "r/4 C4/8@0.36 G3+Eb4/4@0.44 C4/8@0.34",
+          "cho": "G3+C4+Eb4/2.@0.52",
+          "drn": "C2/2.@0.648",
+          "bar": "Cm7"
+        },
+        {
+          "mel": "C5/4@0.72;(1 Eb5/8@0.82 G5/4.@0.92;1)",
+          "vla": "Eb4/4@0.54;(1 G4/8@0.62 Bb4/4.@0.68;1)",
+          "yat": "r/8 Ab3/8@0.46 Eb4/8@0.5 G4/8@0.54 C5/8@0.58 Eb5/8@0.62",
+          "lut": "Ab2+Eb3+C4/2.@0.5;arp=up",
+          "cho": "Ab3+C4+G4/2.@0.56",
+          "drn": "Ab1/2.@0.672",
+          "bar": "Abmaj9"
+        },
+        {
+          "mel": "F5/8@0.82;(1 Eb5/8@0.74 C5/8@0.65 Bb4/4@0.67 C5/8@0.56",
+          "vla": "Ab4/4.@0.58;(1 F4/4@0.5 Eb4/8@0.45",
+          "yat": "r/8 C5/8@0.44 Ab4/8@0.4 r/4.",
+          "lut": "F3+C4/4.@0.44 Bb2+F3/4.@0.4",
+          "cho": "Ab3+C4+F4/4.@0.48 Bb3+F4/4.@0.44",
+          "drn": "F2/4.@0.5 Bb1/4.@0.528",
+          "bar": "Fm7 Bb7sus4@4"
+        },
+        {
+          "mel": "G4/2@0.58;1) r/4",
+          "vla": "C4/4.@0.44;1) r/4.",
+          "yat": "r/4. G5/8@0.5 Eb5/8@0.45 C5/8@0.4",
+          "lut": "C3+Ab3+Eb4/4.@0.4 r/4.",
+          "cho": "Ab3+C4+Eb4/2.@0.42",
+          "drn": "C2/2.@0.504",
+          "bar": "Abmaj7/C"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: last light",
+      "mix": {
+        "mel": {"gainDb": -1},
+        "vla": {"gainDb": -1},
+        "lut": {"gainDb": -1},
+        "cho": {"gainDb": -2},
+        "drn": {"gainDb": -3}
+      },
+      "bars": [
+        {
+          "vla": "Eb4/4.@0.48;(1 F4/8@0.52 Eb4/8@0.44 B3/8@0.38",
+          "yat": "B4/4.@0.42 r/4.",
+          "lut": "r/4. Ab3+Eb4/4.@0.3",
+          "cho": "Ab3+B3+Eb4/2.@0.4",
+          "drn": "B1/2.@0.48",
+          "bar": "Abm6/Cb"
+        },
+        {
+          "mel": "C5/8@0.52;(1 Bb4/8@0.47 G4/8@0.42 F4/4@0.46 G4/8@0.38",
+          "vla": "Bb3/2.@0.25",
+          "drn": "Bb1/2.@0.418",
+          "bar": "tempo=64 Eb/Bb Bb7sus4@4"
+        },
+        {
+          "mel": "Eb4/2.~@0.42",
+          "vla": "G3/4.@0.32;1) r/4.",
+          "yat": "r/4. C6/8@0.46 Bb5/8@0.42 F5/8@0.36",
+          "lut": "Eb3+Bb3/4.@0.34 r/4.",
+          "cho": "Eb3+Bb3/2.~@0.34",
+          "drn": "Eb2/2.~@0.202",
+          "bar": "tempo=58 Eb"
+        },
+        {
+          "mel": "Eb4/4.@0.4;1) r/4.",
+          "yat": "G5/2.@0.46",
+          "lut": "Eb3+Bb3+Eb4/2.@0.34;arp=up",
+          "cho": "Eb3+Bb3/2.@0.32",
+          "drn": "Eb2/2.@0.19",
+          "bar": "tempo=52 Eb"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Sunheld Stone",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 120, "key": "G major", "timeSig": [12, 8]},
+  "seed": 1222099,
+  "form": ["tines", "warmth", "climb", "glow", "home"],
+  "tracks": [
+    {"id": "organ", "name": "Main melody: warm organ", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 5, "d8": 8, "d4": 1, "d223": 1, "d2": 0, "attack": 0.04, "release": 0.16}}, "mix": {"gainDb": 3.475, "pan": 0.02, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "low", "name": "Organ, low hand", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 0, "d8": 8, "d4": 2, "attack": 0.18, "release": 0.4}}, "mix": {"gainDb": -18.525, "pan": -0.06, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "left", "name": "Tines, left: groups of four", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 0.7, "indexDecay": 6, "decay": 1.5, "release": 0.7, "tine": 0.18}}, "mix": {"gainDb": -24.525, "pan": -0.42, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "right", "name": "Tines, right: groups of three", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.1, "indexDecay": 6, "decay": 1.7, "release": 0.7, "tine": 0.28}}, "mix": {"gainDb": -21.525, "pan": 0.42, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.24, "release": 0.16, "cutoff": 1200}}, "mix": {"gainDb": -21.025, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "drum", "name": "Hand drum", "kind": "notes", "instrument": {"preset": "congas", "params": {"pitch": 132, "decay": 0.8, "brightness": 0.36, "noise": 0.1}}, "mix": {"gainDb": -20.525, "pan": -0.14, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "shaker", "name": "Hosho (gourd shaker)", "kind": "notes", "instrument": {"preset": "shaker", "params": {"decay": 0.7, "brightness": 0.32, "level": 0.7}}, "mix": {"gainDb": -15.525, "pan": 0.2, "reverbSend": 0.1, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.5, "preDelayMs": 18, "damping": 0.5, "wet": 0.28},
+    "driveDb": 14,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.45
+  },
+  "sections": [
+    {
+      "id": "tines",
+      "name": "The tines: a knock, a held note",
+      "bars": [
+        {
+          "left": "r/4 D4/8@0.36 B3/8@0.34 r/4 D4/8@0.36 B3/8@0.35 r/8 r/8 D4/8@0.36 B3/8@0.35 v2: G3/2@0.44 D3/2@0.43 E3/2@0.45",
+          "right": "r/2. r/4. r/8 A4/8@0.45 A4/8@0.51",
+          "bar": "G Em7@5"
+        },
+        {
+          "organ": "r/2. r/4. r/8 A4/8@0.57;staccato A4/8@0.51",
+          "left": "r/4 D4/8@0.35 G3/8@0.35 r/4 D4/8@0.35 G3/8@0.34 r/8 r/8 C4/8@0.35 A3/8@0.36 v2: C3/2@0.45 E3/2@0.45 D3/2@0.45",
+          "right": "B4/4.~@0.59 B4/4@0.59 A4/8@0.46 G4/2@0.48 r/4",
+          "shaker": "C4/8@0.33 r/4 C4/8@0.25 r/4 C4/8@0.34 r/4 C4/8@0.28 r/4",
+          "bar": "Cmaj9 D7sus4@5"
+        }
+      ]
+    },
+    {
+      "id": "warmth",
+      "name": "Warmth: the organ takes the knock up, B, D, E",
+      "bars": [
+        {
+          "organ": "B4/4.~@0.58 B4/4@0.58 A4/8@0.49 G4/4.@0.51 r/8 A4/8@0.62;staccato A4/8@0.55",
+          "left": "r/4 D4/8@0.37 B3/8@0.39 r/4 D4/8@0.38 B3/8@0.38 r/8 r/8 D4/4@0.39 v2: G3/2@0.47 D3/2@0.48 E3/2@0.48",
+          "right": "r/8 G4/4.@0.41 E4/4.@0.41 D4/4.@0.39 E4/4@0.39",
+          "bass": "G2/2.~@0.41 G2/8@0.41 r/8 E2/2@0.38",
+          "shaker": "C4/8@0.47 r/8 C4/8@0.19 C4/8@0.33 r/8 C4/8@0.18 C4/8@0.41 r/8 C4/8@0.2 C4/8@0.32 r/4",
+          "bar": "G Em7@5"
+        },
+        {
+          "organ": "D5/4.~@0.67 D5/4@0.67 C5/8@0.56 B4/4.@0.55 r/8 A4/8@0.67;staccato A4/8@0.6",
+          "left": "r/4 D4/8@0.38 G3/8@0.36 r/4 E4/8@0.36 D4/8@0.36 r/8 r/8 D4/8@0.38 B3/8@0.37 v2: C3/2@0.47 G3/2@0.48 B2/2@0.45",
+          "right": "r/8 E4/4.@0.39 G4/4.@0.4 E4/4.@0.4 G4/4@0.41",
+          "bass": "C2/2.~@0.56 C2/8@0.56 r/8 B1/2@0.48",
+          "shaker": "C4/8@0.48 r/8 C4/8@0.22 C4/8@0.35 r/8 C4/8@0.19 C4/8@0.44 r/8 C4/8@0.21 C4/8@0.34 r/4",
+          "bar": "Cadd9 G/B@5"
+        },
+        {
+          "organ": "E5/4.@0.48 D5/4@0.69 C5/8@0.59 A4/4@0.62 G4/8@0.51 E4/4.@0.17",
+          "left": "r/4 C4/8@0.38 G3/8@0.37 r/4 C4/8@0.37 A3/8@0.37 r/8 G3/8@0.38 A3/8@0.38 C4/8@0.36 v2: A2/2@0.46 E3/2@0.49 C3/2@0.48",
+          "right": "r/8 E4/4.@0.39 G4/4.@0.41 E4/4.@0.41 C4/4@0.41",
+          "bass": "A1/2.~@0.59 A1/8@0.59 r/8 C2/2@0.5",
+          "shaker": "C4/8@0.53 r/8 C4/8@0.22 C4/8@0.38 r/8 C4/8@0.21 C4/8@0.48 r/8 C4/8@0.22 C4/8@0.35 r/8 C4/8@0.23",
+          "bar": "Am7 C6@5"
+        },
+        {
+          "organ": "F#4/4@0.37 G4/8@0.53 A4/4.~@0.58 A4/4@0.58 r/8 r/8 A4/8@0.68;staccato A4/8@0.62",
+          "left": "r/4 A3/8@0.37 F#3/8@0.37 r/4 D4/8@0.37 A3/8@0.36 r/8 r/4. v2: D3/2@0.46 A2/2@0.46 D3/2@0.49",
+          "right": "r/8 D4/4.@0.39 E4/4.@0.41 D4/8@0.41 E4/8@0.44 F#4/8@0.52 r/4",
+          "bass": "D2/1@0.54 r/8 r/4.",
+          "shaker": "C4/8@0.43 r/8 C4/8@0.2 C4/8@0.34 r/4 C4/8@0.39 r/4 C4/8@0.32 r/4",
+          "bar": "D D7@5"
+        }
+      ]
+    },
+    {
+      "id": "climb",
+      "name": "The climb: the bass walks down as the tune rises to G",
+      "bars": [
+        {
+          "organ": "B4/4.~@0.71 B4/4@0.71 A4/8@0.59 G4/4@0.59 D4/8@0.08 r/8 A4/8@0.72;staccato A4/8@0.66",
+          "left": "r/4 D4/8@0.43 B3/8@0.44 r/4 D4/8@0.42 B3/8@0.44 r/8 r/8 D4/8@0.42 A3/8@0.42 v2: G3/2@0.54 D3/2@0.54 F#3/2@0.54",
+          "right": "r/8 G4/4.@0.47 E4/8@0.46 G4/4@0.45 D4/4.@0.45 F#4/4@0.45",
+          "bass": "G2/4.~@0.5 G2/4@0.5 r/8 G2/8@0.33 r/8 F#2/2@0.4",
+          "drum": "C3/8@0.52 r/4 G#3/8@0.29 r/4 C3/8@0.35 r/4 r/8 G#3/8@0.37 G#3/8@0.41",
+          "shaker": "C4/8@0.55 r/8 C4/8@0.23 C4/8@0.4 r/8 C4/8@0.22 C4/8@0.48 r/8 C4/8@0.24 C4/8@0.37 C4/8@0.28 C4/8@0.38",
+          "bar": "G D/F#@5"
+        },
+        {
+          "organ": "D5/4.~@0.76 D5/4@0.76 C5/8@0.61 B4/4.@0.62 r/8 D5/8@0.83;staccato D5/8@0.73",
+          "left": "r/4 D4/8@0.42 B3/8@0.43 r/4 D4/8@0.42 G3/8@0.42 r/8 F#3/8@0.43 B3/8@0.43 D4/8@0.41 v2: E3/2@0.54 B2/2@0.52 D3/2@0.53",
+          "right": "r/8 G4/4.@0.46 B4/8@0.47 G4/4@0.47 E4/4.@0.47 F#4/4@0.46",
+          "bass": "E2/4.~@0.52 E2/4@0.52 r/8 E2/8@0.36 r/8 D2/2@0.6",
+          "drum": "C3/8@0.51 r/4 G#3/8@0.31 r/8 G#3/8@0.24 C3/8@0.38 r/4 r/8 G#3/8@0.39 G#3/8@0.47",
+          "shaker": "C4/8@0.57 r/8 C4/8@0.25 C4/8@0.42 r/8 C4/8@0.22 C4/8@0.53 r/8 C4/8@0.25 C4/8@0.39 C4/8@0.31 C4/8@0.39",
+          "bar": "Em7 Bm7/D@5"
+        },
+        {
+          "organ": "G5+E5/4.~@0.51;chordVel=0.37 G5+E5/4@0.51;chordVel=0.37 F#5+D5/8@0.43;chordVel=0.48 E5+C5/4@0.52;chordVel=0.51 D5+B4/8@0.68;chordVel=0.42 B4+G4/4.@0.68;chordVel=0.42",
+          "low": "G3+C4+E4/1@0.31;chordVel=0.35,0.46 G3+B3+D4/2@0.26;chordVel=0.31,0.28",
+          "left": "r/4 E4+C4/8@0.43;chordVel=0.3 G3/8@0.42 r/4 E4+C4/8@0.44;chordVel=0.31 G3/8@0.43 r/8 r/8 D4+B3/8@0.43;chordVel=0.3 G3/8@0.43 v2: C3/2@0.52 G3/2@0.52 B2/2@0.52",
+          "right": "r/8 G4/4@0.46 B4/8@0.47 C5/4.@0.48 G4/4.@0.45 D4/4@0.47",
+          "bass": "C2/4.~@0.69 C2/4@0.69 r/8 G2/8@0.4 r/8 B1/2@0.58",
+          "drum": "C3/8@0.63 r/4 G#3/8@0.34 r/4 C3/8@0.43 r/8 G#3/8@0.3 C3/8@0.37 r/4",
+          "shaker": "C4/8@0.62 r/8 C4/8@0.28 C4/8@0.44 r/8 C4/8@0.25 C4/8@0.59 r/8 C4/8@0.28 C4/8@0.42 r/8 C4/8@0.31",
+          "bar": "Cmaj7 G/B@5"
+        },
+        {
+          "organ": "C5+A4/4.@0.69;chordVel=0.43 B4+G4/8@0.56;chordVel=0.35 A4+F#4/8@0.69;staccato;chordVel=0.32 A4+F#4/8@0.59;chordVel=0.27 B4+G4/4.@0.6;chordVel=0.37 r/8 B4/8@0.54;staccato B4/8@0.48",
+          "low": "A3+C4+E4/2@0.33;chordVel=0.32,0.42 F#3+C4+D4/4@0.26;chordVel=0.29,0.27 G3+B3+D4/4.@0.24;chordVel=0.27,0.25 r/4.",
+          "left": "r/4 E4/8@0.42 C4/8@0.42 r/8 A3/8@0.43 r/2. v2: A2/2@0.54 D3/4@0.53 G3/2@0.52 r/4",
+          "right": "r/8 G4/4.@0.46 A3/4@0.47 r/8 B3/8@0.47 D4/4@0.45 r/4",
+          "bass": "A1/2@0.66 D2/4@0.52 G2/4.@0.45 r/4.",
+          "drum": "C3/8@0.46 r/4 r/8 G#3/8@0.32 G#3/8@0.34 C3/8@0.43 r/4 r/4.",
+          "shaker": "C4/8@0.47 r/8 C4/8@0.21 C4/8@0.33 r/4 C4/8@0.4 r/4 r/4.",
+          "bar": "Am7 D7@3 G@4"
+        }
+      ]
+    },
+    {
+      "id": "glow",
+      "name": "The glow: E major, slow ripples, C sharp fades to C",
+      "bars": [
+        {
+          "organ": "G#4/1@0.51 B4/2@0.55",
+          "low": "G#3+B3+E4/2.~@0.31;chordVel=0.33,0.42 G#3+B3+E4/4.~@0.31;chordVel=0.33,0.42 G#3+B3+E4/4@0.31;chordVel=0.33,0.42 r/8",
+          "left": "r/8 B3/4~@0.36 B3/4.@0.36 r/8 B3/4~@0.36 B3/4.@0.36 v2: E3/2.@0.46 G#3/2.@0.45",
+          "right": "r/4 F#4/2@0.46 r/4 E4/2@0.44",
+          "bass": "E2/2.~@0.42 E2/2@0.42 r/4",
+          "bar": "Eadd9"
+        },
+        {
+          "organ": "C#5/2@0.63 B4/2@0.56 G#4/4.@0.51 r/8",
+          "low": "G#3+C#4+E4/2.~@0.33;chordVel=0.34,0.46 G#3+C#4+E4/4.~@0.33;chordVel=0.34,0.46 G#3+C#4+E4/4@0.33;chordVel=0.34,0.46 r/8",
+          "left": "r/8 G#3/4~@0.38 G#3/4.@0.38 r/8 B3/4~@0.37 B3/4.@0.37 v2: C#3/2.@0.45 E3/2.@0.47",
+          "right": "r/4 E4/2@0.47 r/4 F#4/8@0.47 E4/4.@0.45",
+          "bass": "C#2/2.~@0.54 C#2/2@0.54 r/4",
+          "bar": "C#m7"
+        },
+        {
+          "organ": "E5/2@0.45 C#5/4@0.63 C5/2@0.67 B4/4@0.58",
+          "low": "A3+C#4+E4/2.@0.41;chordVel=0.39,0.52 A3+C4+E4/4.~@0.39;chordVel=0.38,0.5 A3+C4+E4/4@0.39;chordVel=0.38,0.5 r/8",
+          "left": "r/8 E3/4~@0.36 E3/4.@0.36 r/8 A3/4~@0.38 A3/4.@0.38 v2: A2/2.@0.47 C3/2.@0.45",
+          "right": "r/4 C#4/8@0.47 E4/4.@0.47 r/4 E4/8@0.45 G4/4.@0.47",
+          "bass": "A1/2.@0.61 C2/4.~@0.53 C2/4@0.53 r/8",
+          "bar": "A Am7@4"
+        },
+        {
+          "organ": "A4/2.~@0.54 A4/8@0.54 r/4 r/8 A4/8@0.73;staccato A4/8@0.66",
+          "low": "G3+C4+D4/2.@0.29;chordVel=0.34,0.32 F#3+C4+D4/4.@0.3;chordVel=0.33,0.31 r/4.",
+          "left": "r/2. r/4. r/8 C4/8@0.38 A3/8@0.37 v2: D3/2@0.46 D3/2@0.46 D3/2@0.45",
+          "right": "r/4 C4/8@0.39 C4/8@0.44 D4/4@0.51 E4/8@0.48 E4/8@0.5 F#4/4@0.61 r/4",
+          "bass": "D2/2@0.55 D2/2@0.59 D2/2@0.68",
+          "drum": "r/4 G#3/8@0.27 G#3/8@0.3 C3/8@0.37 r/8 G#3/8@0.35 G#3/8@0.37 C3/8@0.45 r/8 G#3/8@0.44 G#3/8@0.53",
+          "shaker": "r/4 C4/8@0.21 C4/8@0.25 C4/8@0.35 r/8 C4/8@0.29 C4/8@0.33 C4/8@0.43 r/8 C4/8@0.37 C4/8@0.45",
+          "bar": "D7sus4 D7@4"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home: the last knock lets the note down",
+      "bars": [
+        {
+          "organ": "B4+D4/4.~@0.79;chordVel=0.1 B4+D4/4@0.79;chordVel=0.1 A4+D4/8@0.65;chordVel=0.08 G4+B3/4.@0.63;chordVel=0.1 r/8 A4/8@0.78;staccato A4/8@0.7",
+          "low": "G3+B3+D4/1@0.34;chordVel=0.39,0.36 G3+B3+E4/2@0.3;chordVel=0.35,0.45",
+          "left": "r/4 D4/8@0.42 B3/8@0.43 r/4 D4/8@0.45 B3/8@0.44 r/8 r/8 D4/8@0.44 B3/8@0.45 v2: G3/2@0.54 D3/2@0.54 E3/2@0.53",
+          "right": "r/8 G4/4.@0.49 E4/8@0.48 G4/4@0.5 D4/4@0.49 E4/8@0.49 G4/4@0.48",
+          "bass": "G2/4.~@0.59 G2/4@0.59 r/8 D2/8@0.49 r/8 E2/2@0.49",
+          "drum": "C3/8@0.64 r/4 G#3/8@0.35 r/4 C3/8@0.41 r/8 G#3/8@0.28 r/8 G#3/8@0.4 G#3/8@0.47",
+          "shaker": "C4/8@0.64 r/8 C4/8@0.26 C4/8@0.43 r/8 C4/8@0.24 C4/8@0.57 r/8 C4/8@0.27 C4/8@0.43 C4/8@0.34 C4/8@0.44",
+          "bar": "G Em7@5"
+        },
+        {
+          "organ": "D5+G4/4.~@0.82;chordVel=0.51 D5+G4/4@0.82;chordVel=0.51 C5+E4/8@0.67;chordVel=0.14 B4+D4/4.@0.65;chordVel=0.08 r/8 A4/8@0.77;staccato A4/8@0.71",
+          "low": "G3+C4+E4/1@0.34;chordVel=0.39,0.51 G3+B3+D4/2@0.31;chordVel=0.36,0.33",
+          "left": "r/4 D4/8@0.43 G3/8@0.44 r/4 E4/8@0.44 D4/8@0.43 r/8 G3/8@0.45 B3/8@0.45 D4/8@0.43 v2: C3/2@0.54 G3/2@0.54 B2/2@0.55",
+          "right": "r/8 E4/4.@0.48 G4/8@0.49 E4/4@0.47 G4/4@0.48 D4/8@0.49 G4/4@0.48",
+          "bass": "C2/4.~@0.7 C2/4@0.7 r/8 G2/8@0.39 r/8 B1/2@0.58",
+          "drum": "C3/8@0.62 r/4 G#3/8@0.34 r/8 G#3/8@0.26 C3/8@0.42 r/4 r/8 G#3/8@0.39 G#3/8@0.43",
+          "shaker": "C4/8@0.59 r/8 C4/8@0.25 C4/8@0.44 r/8 C4/8@0.23 C4/8@0.53 r/8 C4/8@0.27 C4/8@0.41 C4/8@0.33 C4/8@0.42",
+          "bar": "Cadd9 G/B@5"
+        },
+        {
+          "organ": "E5+G4/4.@0.55;chordVel=0.53 D5+G4/4.@0.75;chordVel=0.46 C5+G4/4@0.67;chordVel=0.41 B4+G4/8@0.6;chordVel=0.37 r/8 A4+F#4/8@0.65;staccato;chordVel=0.3 A4+F#4/8@0.5;chordVel=0.23",
+          "low": "G3+C4+E4/2.@0.31;chordVel=0.36,0.47 G3+C4+D4/4.@0.28;chordVel=0.32,0.3 r/4.",
+          "left": "r/4 C4/8@0.36 G3/8@0.35 r/8 C4/8@0.36 r/4 C4/8@0.36 A3/8@0.37 r/4 v2: A2/2.@0.46 D3/2.@0.44",
+          "right": "r/8 E4/4.@0.41 G4/4.@0.4 D4/4.@0.37 r/4",
+          "bass": "A1/4.~@0.66 A1/4@0.66 r/8 D2/4.~@0.57 D2/4@0.57 r/8",
+          "drum": "C3/8@0.49 r/4 G#3/8@0.28 r/4 C3/8@0.34 r/4 r/4.",
+          "shaker": "C4/8@0.43 r/4 C4/8@0.33 r/4 C4/8@0.37 r/4 r/4.",
+          "bar": "tempoAt=240:114 Am7 D7sus4@4 D7@6"
+        },
+        {
+          "organ": "G4+D4+B3/2.@0.53;chordVel=0.07,0.09 r/2.",
+          "left": "r/8 D4/4~@0.36 D4/4.@0.36 r/2. v2: G3/1@0.45 G3+D3/2@0.46;chordVel=0.32",
+          "right": "r/2. A4/8@0.43 A4/8@0.48 B4/2@0.53",
+          "bass": "G1/2.~@0.48 G1/2@0.48 r/4",
+          "drum": "C3/8@0.31 r/4 r/2. r/4.",
+          "shaker": "C4/8@0.3 r/4 r/2. r/4.",
+          "bar": "tempo=108 G"
+        }
+      ]
+    }
+  ]
+}

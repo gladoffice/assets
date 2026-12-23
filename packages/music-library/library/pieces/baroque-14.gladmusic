@@ -1,0 +1,202 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Hearthside Orrery",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 77, "key": "G# minor", "timeSig": [3, 4]},
+  "seed": 141222,
+  "form": ["theme", "canon", "home"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody (flute 8', upper manual)", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.05, "release": 0.16, "brightness": 0.28, "embouchure": 1, "breath": 0.07, "chiff": 0.2, "vibratoDepth": 0}}, "mix": {"gainDb": -0.075, "pan": -0.06, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "four", "name": "Flute organ, 4' stop", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 0, "d513": 0, "d8": 0, "d4": 8, "d223": 0, "d2": 0, "d135": 0, "d113": 0, "d1": 0, "attack": 0.08, "release": 0.16}}, "mix": {"gainDb": -1.575, "pan": -0.12, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "low", "name": "Flute organ, lower manual", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 0, "d513": 0, "d8": 8, "d4": 1, "d223": 0, "d2": 0, "d135": 0, "d113": 0, "d1": 0, "attack": 0.13, "release": 0.16}}, "mix": {"gainDb": 1.925, "pan": -0.2, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "lute", "name": "Lute bass", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.45, "decay": 1.4, "release": 0.5}}, "mix": {"gainDb": -3.575, "pan": 0.14, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "gamba", "name": "Bass viol (cello)", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.38, "release": 0.25, "vibrato": 5}}, "mix": {"gainDb": 0.425, "pan": 0.28, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "star", "name": "Zimbelstern (celesta)", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.35, "decay": 1.6, "release": 0.6}}, "mix": {"gainDb": -2.575, "pan": -0.34, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 2, "preDelayMs": 20, "damping": 0.55, "wet": 0.25},
+    "driveDb": 3,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "theme",
+      "name": "Theme: the small turn, then the leap out of the orbit",
+      "bars": [
+        {
+          "mel": "r/4 D#5/4@0.56 E5/8@0.62 D#5/8@0.54",
+          "four": "r/4 D#5/4@0.432 E5/8@0.454 D#5/8@0.417",
+          "lute": "r/8 D#3/8@0.387 G#3/8@0.273 B3/8@0.314 G#3/4@0.251 v2: G#2/2@0.5 F#2/4@0.422",
+          "bar": "G#m G#m/F#@3"
+        },
+        {
+          "mel": "B4/2@0.55 r/4",
+          "four": "B4/2@0.61 r/4",
+          "lute": "r/8 B2/8@0.398 G#3/8@0.273 B3/8@0.322 E4/8@0.636 B3/8@0.314 v2: E2/2.@0.546",
+          "bar": "E"
+        },
+        {
+          "mel": "r/4 C#5/4@0.46 D#5/8@0.51 C#5/8@0.44",
+          "four": "r/4 C#5/4@0.415 D#5/8@0.394 C#5/8@0.397",
+          "lute": "r/8 E3/8@0.41 G#3/8@0.259 C#4/8@0.433 E3/4@0.397 v2: C#3/2@0.67 A#2/4@0.395",
+          "bar": "C#m A#m7b5@3"
+        },
+        {
+          "mel": "B4/8@0.5 A#4/4.@0.41 r/4",
+          "four": "B4/8@0.555 A#4/4.@0.531 r/4",
+          "lute": "r/8 F##3/8@0.278 A#3/8@0.266 C#4/8@0.444 D#4/8@0.449 C#4/8@0.444 v2: D#3/2@0.603 F##2/4@0.421",
+          "bar": "D#7 D#7/F##@3"
+        },
+        {
+          "mel": "r/4 D#5/4@0.58 E5/8@0.65 D#5/8@0.61",
+          "four": "r/4 D#5/4@0.448 E5/8@0.476 D#5/8@0.471",
+          "low": "B3+D#4/2.@0.395",
+          "lute": "r/8 D#3/8@0.398 G#3/8@0.281 B3/4.@0.322 v2: G#2/2@0.492 B2/4@0.592",
+          "bar": "G#m G#m/B@3"
+        },
+        {
+          "mel": "G#5/4.@0.82 F#5/8@0.68 E5/4@0.63",
+          "four": "G#5/4.@0.542 F#5/8@0.449 E5/4@0.462",
+          "low": "B3+E4/2.@0.482",
+          "lute": "r/8 B2/8@0.444 E3/8@0.496 G#3/8@0.318 E3/8@0.459 G#3/8@0.288 v2: E2/2@0.642 C#3/4@0.67",
+          "bar": "E C#m7@3"
+        },
+        {
+          "mel": "D#5/4@0.6 C#5/4.@0.64 B4/8@0.46",
+          "four": "D#5/4@0.463 C#5/4.@0.577 B4/8@0.51",
+          "low": "B3+D#4/4@0.428 A#3+E4/2@0.372",
+          "lute": "r/4 r/8 C#3/8@0.459 A#3/8@0.296 E3/8@0.447 v2: F#3/4@0.498 F#2/2@0.51",
+          "bar": "B/F# F#7@2"
+        },
+        {
+          "mel": "B4/2@0.47 r/4",
+          "four": "B4/2@0.521 r/4",
+          "low": "B3+D#4/2@0.362 r/4",
+          "lute": "r/8 F#3/8@0.345 B3/8@0.314 D#4/4.@0.439 v2: B2/2.@0.626",
+          "gamba": "r/4 F#3/4@0.58;(1 G#3/8@0.57 F#3/8@0.52",
+          "bar": "B"
+        }
+      ]
+    },
+    {
+      "id": "canon",
+      "name": "Middle: canon of gamba and organ, rising; the hole",
+      "bars": [
+        {
+          "mel": "r/4 F#5/4@0.5 G#5/8@0.56 F#5/8@0.49",
+          "lute": "r/8 F#3/8@0.316 B3/8@0.29 D#4/8@0.418 B3/8@0.282 F#3/8@0.306 v2: B2/2.@0.615",
+          "gamba": "D#3/2@0.52;1) r/4",
+          "star": "F#6/2@0.44 r/4",
+          "bar": "B"
+        },
+        {
+          "mel": "D#5/2@0.5 r/4",
+          "lute": "r/8 F#3/8@0.316 D#4/8@0.386 F#4/8@0.467 D#4/8@0.365 F#3/8@0.306 v2: D#3/2.@0.615",
+          "gamba": "r/4 B3/4@0.63;(1 C#4/8@0.61 B3/8@0.55",
+          "star": "r/4 D#6/2@0.4",
+          "bar": "B/D#"
+        },
+        {
+          "mel": "r/4 G#5/4@0.58 A#5/8@0.65 G#5/8@0.58",
+          "lute": "r/8 B3/8@0.29 E4/8@0.541 G#4/8@0.378 E4/8@0.514 B3/8@0.282 v2: E3/2.@0.707",
+          "gamba": "G#3/2@0.56;1) r/4",
+          "star": "r/2 G#6/4~@0.42",
+          "bar": "E"
+        },
+        {
+          "mel": "E5/2@0.59 r/4",
+          "low": "A#3+E4/2.@0.315",
+          "lute": "r/8 F#3/8@0.364 A#3/8@0.296 E4/8@0.622 A#3/8@0.296 F#3/8@0.364 v2: F#2/2.@0.545",
+          "gamba": "r/4 C#4/4@0.71;(1 D#4/8@0.67 C#4/8@0.61",
+          "star": "G#6/4@0.42 r/2",
+          "bar": "F#7"
+        },
+        {
+          "mel": "r/4 A#5/4@0.72 B5/8@0.8 A#5/8@0.7",
+          "low": "A#3+D#4/2.@0.401",
+          "lute": "r/8 D#3/8@0.478 A#3/8@0.333 D#4/8@0.533 C#4/8@0.512 A#3/8@0.296 v2: F##2/2.@0.572",
+          "gamba": "A#3/2@0.63;1) r/4",
+          "star": "A#6/2@0.48 r/4",
+          "bar": "D#7/F##"
+        },
+        {
+          "mel": "F##5/2@0.43 r/4",
+          "lute": "D#3+F##3+C#4/2.@0.387;arp=up",
+          "gamba": "r/4 D#4/4@0.61;(1 E4/8@0.59 D#4/8@0.5",
+          "star": "r/4 C#6/2@0.36",
+          "bar": "ramp=66:1 D#7"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Return: the theme handed back, the turn in major",
+      "bars": [
+        {
+          "mel": "r/4 D#5/4@0.53 E5/8@0.6 D#5/8@0.55",
+          "four": "r/4 D#5/4@0.409 E5/8@0.44 D#5/8@0.424",
+          "lute": "r/8 D#3/8@0.398 G#3/8@0.281 D#4/8@0.439 G#3/4@0.259 v2: G#2/2@0.492 F#2/4@0.43",
+          "gamba": "B3/2@0.5;1) r/4",
+          "star": "r/2 B5/4~@0.38",
+          "bar": "tempo=77 G#m G#m/F#@3"
+        },
+        {
+          "mel": "C#5/8@0.6 B4/4.@0.5 r/4",
+          "four": "C#5/8@0.541 B4/4.@0.555 r/4",
+          "lute": "r/8 B2/8@0.41 G#3/8@0.281 E4/8@0.622 G#3/8@0.281 E3/8@0.447 v2: E2/2.@0.555",
+          "gamba": "r/4 B3/4@0.58;(1 C#4/4@0.56",
+          "star": "B5/4@0.38 r/2",
+          "bar": "E"
+        },
+        {
+          "mel": "r/4 D#5/4@0.62 E5/8@0.7 D#5/8@0.66",
+          "four": "r/4 D#5/4@0.479 E5/8@0.513 D#5/8@0.509",
+          "low": "G#3+B3/2.@0.288",
+          "lute": "r/8 G#3/8@0.281 B3/8@0.33 G#3/8@0.288 D#3/8@0.433 G#3/8@0.303 v2: B2/2.@0.694",
+          "gamba": "D#4/2@0.59 B3/4@0.55;1)",
+          "star": "D#6/2@0.44 r/4",
+          "bar": "G#m/B"
+        },
+        {
+          "mel": "G#5/4.@0.88 F#5/8@0.74 E5/4@0.7",
+          "four": "G#5/4.@0.581 F#5/8@0.489 E5/4@0.513",
+          "low": "G#3+C#4/2@0.364 A3+C#4/4@0.418",
+          "lute": "r/8 G#3/8@0.318 C#4/8@0.524 G#3/8@0.318 A3/8@0.312 E3/8@0.521 v2: C#3/2@0.844 C#3/4@0.67",
+          "gamba": "E4/4.@0.72;(1 D#4/8@0.65 C#4/4@0.62",
+          "star": "r/4 E6/2@0.46",
+          "bar": "C#m A/C#@3"
+        },
+        {
+          "mel": "B4/4@0.58 A#4/4.@0.54;orn=trill,upper=B4 G#4/8@0.4",
+          "low": "B3+D#4/4@0.439 C#4/2~@0.395",
+          "lute": "r/4 r/8 F##3/8@0.32 C#4/8@0.455 A#3/8@0.251 v2: D#3/4@0.637 D#3/2@0.581",
+          "gamba": "G#3/4@0.57 F##3/2@0.52",
+          "star": "r/2 C#6/4~@0.38",
+          "bar": "ramp=60:2 G#m/D# D#7@2"
+        },
+        {
+          "mel": "G#4/4@0.42 D#5/4@0.44 E#5/8@0.51 D#5/8@0.42",
+          "low": "C#4/2.@0.351",
+          "lute": "r/8 D#3/8@0.398 G#3/8@0.266 D#3/8@0.353 r/4 v2: G#2/2.@0.435",
+          "gamba": "G#3/2.@0.46;1)",
+          "star": "C#6/4@0.38 r/2",
+          "bar": "G#sus4 C#/G#@3"
+        },
+        {
+          "mel": "C5/2@0.38 r/4",
+          "low": "G#3+C4/2@0.228 r/4",
+          "lute": "r/8 D#3/8@0.398 G#3/8@0.266 C4/8@0.364 D#4/4@0.365 v2: G#2/2.@0.403",
+          "gamba": "D#3/2@0.42 r/4",
+          "star": "C6+D#6/2.@0.36",
+          "bar": "tempo=54 G#"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Five in the Window",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 81, "key": "F major", "timeSig": [4, 4]},
+  "seed": 45081,
+  "form": ["cue"],
+  "tracks": [
+    {"id": "vib", "name": "Main melody: vibraphone", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.42, "decay": 1.5, "release": 0.35, "noise": 0.03, "tremolo": 0.16, "tremoloRate": 4.8}}, "mix": {"gainDb": 10.686, "pan": 0.08, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "sax", "name": "Saxophone, the second voice", "kind": "notes", "instrument": {"preset": "saxophone", "params": {"brightness": 0.36, "release": 0.2, "vibrato": 0.9}}, "mix": {"gainDb": 9.186, "pan": -0.2, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "gtr", "name": "Nylon guitar, two-note shells", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.4, "decay": 1.2, "release": 0.12}}, "mix": {"gainDb": 1.186, "pan": -0.3, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"release": 0.25}}, "mix": {"gainDb": 9.686, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "ride", "name": "Ride cymbal", "kind": "notes", "instrument": {"preset": "ride", "params": {"decay": 0.5, "brightness": 0.32}}, "mix": {"gainDb": 5.686, "pan": 0.32, "reverbSend": 0.1, "mute": false, "solo": false}},
+    {"id": "br", "name": "Snare, brushes", "kind": "notes", "instrument": {"preset": "snare", "params": {"tone": 174, "noise": 0.87, "body": 0.06, "noiseDecay": 13, "toneDecay": 45}}, "mix": {"gainDb": -1.814, "pan": -0.1, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "kick", "name": "Bass drum, feathered", "kind": "notes", "instrument": {"preset": "kick", "params": {"pitch": 52, "sweep": 60, "sweepDecay": 34, "decay": 11}}, "mix": {"gainDb": 0.686, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 0.57, "preDelayMs": 18, "damping": 0.73, "wet": 0.34},
+    "driveDb": 0,
+    "gainDb": -7,
+    "limiter": false,
+    "compression": 0
+  },
+  "sections": [
+    {
+      "id": "cue",
+      "name": "Cue",
+      "bars": [
+        {
+          "vib": "C5/4@0.62;3:2/8 F5/8~@0.78;accent",
+          "gtr": "A3+D4/4@0.66;3:2/8 r/8",
+          "bass": "F2/4~@0.8",
+          "bar": "timeSig=2/8 tempo=81 F6"
+        },
+        {
+          "vib": "F5/4@0.78;3:2/8 E5/8@0.56 D5/4@0.6;3:2/8 A4/8~@0.68;tenuto A4/4@0.68",
+          "gtr": "A3+D4/8@0.4;3:2/8;staccato r/4 A3+E4/4@0.52 r/4",
+          "bass": "F2/8@0.8;3:2/8 r/8 G2/8~@0.62 G2/4@0.62;3:2/8 A2/8~@0.66 A2/4@0.66;3:2/8 F2/8@0.42",
+          "bar": "timeSig=6/8 F6 Fmaj7@3"
+        },
+        {
+          "vib": "Bb4/4@0.74;3:2/8 E5/8~@0.8;accent E5/4@0.8;3:2/8 D5/8@0.58 Db5/4@0.62;3:2/8 G4/8~@0.56 G4/4@0.56;3:2/8 r/8",
+          "gtr": "G3+D4/4~@0.68 G3+D4/8@0.68;3:2/8 r/4 G3+Db4/4@0.54;3:2/8 r/8 r/4",
+          "bass": "E2/4~@0.96 E2/8@0.96;3:2/8 r/8 A2/8~@0.66 A2/4@0.66;3:2/8 B2/8~@0.64 B2/4@0.64;3:2/8 Db3/8@0.42",
+          "ride": "C4/8@0.68;3:2/8 r/4 r/2.",
+          "br": "C4/8@0.5;3:2/8 r/4 C4/8@0.34;3:2/8 r/8 C4/8@0.18 r/4;3:2/8 C4/8@0.22 C4/8@0.24;3:2/8 r/4",
+          "kick": "C4/8@0.6;3:2/8 r/4 r/4 r/4;3:2/8 C4/8@0.34 r/4",
+          "bar": "timeSig=8/8 Em7b5 A7b9@5"
+        },
+        {
+          "vib": "A4/4@0.8;3:2/8;tenuto D5/8@0.72 E5/8@0.68;3:2/16 F5/16~@0.72",
+          "gtr": "F3+C4/4@0.78;3:2/8 r/8 F3+C4/16@0.42;3:2/16;staccato r/8",
+          "bass": "D3/4~@0.98 D3/16@0.98;3:2/16 r/16 B2/16~@0.7",
+          "ride": "C4/8@0.62;3:2/8 r/4 C4/16@0.4;3:2/16 r/16 C4/16@0.26",
+          "br": "C4/8@0.56;3:2/8 r/4 C4/16@0.38;3:2/16 r/8",
+          "kick": "C4/8@0.68;3:2/8 r/4 r/8",
+          "bar": "timeSig=3/8 tempo=81 tempoAt=48:40.5,64:63.895243 Dm9"
+        },
+        {
+          "vib": "F5/32@0.72 A5/4.~@0.78;accent A5/16.@0.78 Bb5/4~@0.98;accent",
+          "gtr": "r/32 F3+B3/8.~@0.58 F3+B3/32@0.58 r/4 F3+Bb3/4~@0.78",
+          "bass": "B2/8~@0.7 B2/16@0.7;3:2/16 A2/8~@0.62 A2/4@0.62;3:2/8 Gb2/8@0.48 G2/4~@0.94",
+          "ride": "r/32 C4/16@0.44 r/8 r/32 C4/8@0.34;3:2/8 r/4 C4/8@0.8;3:2/8 r/4",
+          "br": "r/8 r/16;3:2/16 C4/8@0.24 C4/8@0.32;3:2/8 r/4 C4/8@0.64;3:2/8 r/4",
+          "kick": "r/8 r/16;3:2/16 C4/8@0.36 r/4 C4/8@0.74;3:2/8 r/4",
+          "bar": "timeSig=6/8 tempo=82.957804 tempoAt=6:60.75,24:81 G13 Gm9@5"
+        },
+        {
+          "vib": "Bb5/4@0.98;3:2/8 A5/8@0.7 G5/8@0.68;3:2/8 E5/8@0.6 Db5/8~@0.58 Db5/4@0.58",
+          "gtr": "F3+Bb3/8@0.78;3:2/8 r/4 E3+Bb3/4@0.54;3:2/8 r/8 E3+Bb3/4@0.28;3:2/8 r/8",
+          "bass": "G2/8@0.94;3:2/8 r/8 C3/8~@0.7 C3/4@0.7;3:2/8 Bb2/8~@0.62 Bb2/4@0.62;3:2/8 A2/8@0.4",
+          "ride": "C4/8@0.42;3:2/8 r/8 C4/8@0.3 C4/8@0.44;3:2/8 r/4 r/4",
+          "br": "C4/8@0.4;3:2/8 r/8 C4/8@0.22 r/8;3:2/8 C4/8@0.2 r/8 C4/8@0.28;3:2/8 r/4",
+          "kick": "r/4;3:2/8 C4/8@0.38 r/2",
+          "bar": "timeSig=6/8 tempo=81 Gm9 C7b9@3"
+        },
+        {
+          "vib": "C5/2@0.54 r/4;3:2/8 G5/8~@0.34 G5/4@0.34;3:2/8 r/8",
+          "sax": "Eb4/4@0.6;3:2/8;(1 Ab4/8~@0.76 Ab4/4@0.76 G4/4@0.66;3:2/8 F4/8~@0.56 F4/4@0.56;3:2/8;1) r/8",
+          "gtr": "C4+F4/4~@0.72;arp=up C4+F4/4@0.72;3:2/8 r/8 G3+C4/4~@0.46;arp=up G3+C4/4@0.46;3:2/8 r/8",
+          "bass": "Ab2/4~@0.92 Ab2/4@0.92;3:2/8 Eb3/8~@0.58 Eb3/4@0.58;3:2/8 C3/8~@0.56 C3/4@0.56;3:2/8 r/8",
+          "ride": "C4/8@0.6;3:2/8 r/4 r/4 C4/8@0.3;3:2/8 r/8 C4/8@0.2 r/4",
+          "br": "C4/8@0.34;3:2/8 r/4 r/2 C4/8@0.18;3:2/8 r/4",
+          "kick": "C4/8@0.56;3:2/8 r/4 r/2.",
+          "bar": "timeSig=8/8 Ab6 Abmaj7@5"
+        },
+        {
+          "vib": "Eb5+G5/2@0.46 r/4;3:2/8 E5+A5/8~@0.3",
+          "sax": "F4/4@0.64;(1 Ab4/4@0.68;3:2/8 B4/8@0.72 C5/4~@0.8",
+          "gtr": "F3+B3/4~@0.6;arp=up F3+B3/4@0.6;3:2/8 r/8 E3+Bb3/4@0.56;3:2/8 r/8",
+          "bass": "Db3/4~@0.86 Db3/4@0.86;3:2/8 Ab2/8@0.52 C3/4@0.78;3:2/8 r/8",
+          "ride": "C4/8@0.56;3:2/8 r/4 C4/8@0.28;3:2/8 r/4 C4/8@0.44;3:2/8 r/4",
+          "br": "C4/8@0.36;3:2/8 r/4 r/4 C4/8@0.44;3:2/8 r/4",
+          "kick": "C4/8@0.56;3:2/8 r/4 r/4 C4/8@0.5;3:2/8 r/4",
+          "bar": "timeSig=6/8 Db9#11 C13@5"
+        },
+        {
+          "vib": "E5+A5/4@0.3;3:2/8 r/8 C5/4@0.78;3:2/8 F5/8~@0.9;accent",
+          "sax": "C5/8@0.8;3:2/8;1) r/4 E4/4@0.5;3:2/8;(1 A4/8~@0.54",
+          "gtr": "r/4 A3+D4/4@0.8;3:2/8 r/8",
+          "bass": "r/4;3:2/8 E2/8@0.42 F2/4~@0.98",
+          "ride": "r/4 C4/8@0.85;3:2/8 r/4",
+          "br": "C4/8@0.2;3:2/8 r/4 C4/8@0.56;3:2/8 r/4",
+          "kick": "r/4 C4/8@0.86;3:2/8 r/4",
+          "bar": "timeSig=4/8 C13 F6@3"
+        },
+        {
+          "vib": "F5/4@0.9;3:2/8 E5/8@0.68 D5/4@0.7;3:2/8 A4/8~@0.74;tenuto A4/8~@0.74",
+          "sax": "A4/4@0.54;3:2/8 G4/8@0.44 Gb4/4@0.46;3:2/8 C4/8~@0.44 C4/8~@0.44",
+          "gtr": "A3+D4/8@0.46;3:2/8;staccato r/4 Gb3+C4/4@0.6;3:2/8 r/8 Gb3+C4/8@0.32;3:2/16;staccato r/16",
+          "bass": "F2/8@0.98;3:2/8 r/8 E2/8~@0.7 E2/4@0.7;3:2/8 D2/8~@0.74 D2/8~@0.74",
+          "ride": "C4/8@0.46;3:2/8 r/8 C4/8@0.32 C4/8@0.48;3:2/8 r/4 C4/8@0.36;3:2/16 r/16",
+          "br": "C4/8@0.42;3:2/8 r/8 C4/8@0.24 r/4;3:2/8 C4/8@0.28 C4/8@0.36;3:2/16 r/16",
+          "kick": "r/4 r/4;3:2/8 C4/8@0.42 r/8",
+          "bar": "timeSig=5/8 F6 D7b9@3"
+        },
+        {
+          "vib": "A4/8@0.74 C5/4@0.72;3:2/8 F5/8~@0.84;accent F5/4@0.84;3:2/8 E5/8@0.64",
+          "sax": "C4/16@0.44;3:2/16;1) r/8 D4/4@0.46;3:2/8;(1 A4/8~@0.5 A4/4@0.5;3:2/8 Ab4/8@0.42",
+          "gtr": "r/8 F3+Bb3/4~@0.74 F3+Bb3/8@0.74;3:2/8 r/8 E3+Bb3/8~@0.6",
+          "bass": "D2/16@0.74;3:2/16 Gb2/8@0.52 G2/4~@0.9 G2/8@0.9;3:2/8 r/8 Gb2/8~@0.74",
+          "ride": "r/8 C4/8@0.66;3:2/8 r/4 C4/8@0.44;3:2/8 r/8 C4/8@0.4",
+          "br": "r/8 C4/8@0.54;3:2/8 r/4 C4/8@0.42;3:2/8 r/4",
+          "kick": "r/8 C4/8@0.66;3:2/8 r/4 r/4;3:2/8 C4/8@0.46",
+          "bar": "timeSig=5/8 D7b9 Gm9@2"
+        },
+        {
+          "vib": "Eb5/4@0.68 Bb4/4@0.58",
+          "sax": "Gb4/4@0.44 Db4/4@0.38",
+          "gtr": "E3+Bb3/4@0.6 r/4",
+          "bass": "Gb2/4@0.74;3:2/8 Db3/8~@0.6 Db3/4@0.6;3:2/8 Gb2/8@0.48",
+          "ride": "C4/8@0.4;3:2/8 r/4 C4/8@0.28;3:2/8 r/4",
+          "br": "r/4;3:2/8 C4/8@0.26 C4/8@0.28;3:2/8 r/4",
+          "bar": "timeSig=4/8 Gb13"
+        },
+        {
+          "vib": "A4/4@0.72;tenuto C5/4@0.42;3:2/8 F5/8~@0.5 F5/4@0.5",
+          "sax": "C4/2~@0.4 C4/4@0.4;3:2/8;1) r/8",
+          "gtr": "A3+D4/2.@0.66;arp=up",
+          "bass": "F2/2~@0.86 F2/4@0.86;3:2/8 r/8",
+          "ride": "C4/8@0.6;3:2/8 r/4 r/2",
+          "br": "C4/8@0.44;3:2/8 r/4 r/2",
+          "kick": "C4/8@0.62;3:2/8 r/4 r/2",
+          "bar": "timeSig=6/8 F6/9"
+        }
+      ]
+    }
+  ]
+}

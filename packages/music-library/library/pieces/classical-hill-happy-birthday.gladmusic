@@ -1,0 +1,118 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "minor": 1,
+  "synth": 1,
+  "meta": {
+    "title": "Happy Birthday to You",
+    "authors": [{"name": "Mildred J. Hill", "role": "composer"}],
+    "licenseText": "Public domain",
+    "source": "https://archive.org/details/SongStoriesForTheKindergarten",
+    "transcription": {
+      "edition": "Mildred J. Hill (music) and Patty S. Hill (words), Song Stories for the Kindergarten, new edition, revised; Chicago: Clayton F. Summy Co., 1896; p. 3, Good-Morning to All (voice and piano); scan ss015.gif of the archive.org item",
+      "deviations": [
+        {"kind": "corrected", "part": "Voice", "measure": 0, "what": "bars 0, 2, 4 and 6: the print's quarter note on beat 3 (Good) plays as two eighths of the same pitch (Hap-py)", "explained": "owner decision 2026-12-03: the melody as Happy Birthday to You is sung; only the rhythm of these four upbeats changes, the pitches are the print's"},
+        {"kind": "corrected", "part": "Pianoforte", "measure": 0, "what": "bars 0, 2, 4 and 6: the right hand's quarter on beat 3, which doubles the voice, plays as two eighths of the same notes", "explained": "owner decision 2026-12-03: the accompaniment follows the birthday rhythm only where the voice splits a note; every other note of the piano part is the print's"},
+        {"kind": "corrected", "part": "Voice", "measure": 1, "what": "words: the traditional birthday words (Happy birthday to you, Happy birthday dear friend) replace Good-morning to you, Good-morning dear children", "explained": "owner decision 2026-12-03: the traditional words, sung to this melody since the early 20th century; no valid copyright on them (US court, 2015 and 2016)"},
+        {"kind": "corrected", "part": "Voice", "measure": 6, "what": "bar 6, beat 2 (friend): a fermata the print does not have, also on the right hand", "explained": "owner decision 2026-12-03: the pause on the name as the song is commonly sung"},
+        {"kind": "approximated", "part": "Voice", "what": "the voice is sung by the choir preset; Brightly is played at 112 BPM", "explained": "the print gives no metronome mark; the library's usual voice preset"}
+      ],
+      "record": "https://github.com/gladoffice/gladoffice/blob/main/packages/music-library/classical/classical-hill-happy-birthday.repairs.json"
+    }
+  },
+  "global": {"bpm": 112, "key": "G major", "timeSig": [3, 4]},
+  "lyrics": {
+    "default": "en",
+    "versions": {
+      "en": {"lang": "en"},
+      "zh": {"lang": "zh"},
+      "zh-hant": {"lang": "zh-Hant"},
+      "de": {"lang": "de"},
+      "fr": {"lang": "fr"},
+      "es": {"lang": "es"},
+      "it": {"lang": "it"},
+      "ru": {"lang": "ru"},
+      "cs": {"lang": "cs"},
+      "ms": {"lang": "ms"},
+      "vi": {"lang": "vi"},
+      "ko": {"lang": "ko"},
+      "ar": {"lang": "ar"},
+      "pt": {"lang": "pt"}
+    }
+  },
+  "seed": 1,
+  "form": ["score"],
+  "tracks": [
+    {"id": "track1", "name": "Voice", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.22, "release": 0.45, "detune": 6, "vibratoDepth": 7, "vibratoRate": 5.2, "breath": 0.025, "tone": 1}}, "mix": {"gainDb": 0, "pan": 0, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "track2", "name": "Right hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.5, "decay": 1, "release": 0.3, "stretch": 1}}, "mix": {"gainDb": -2, "pan": -0.25, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "track3", "name": "Left hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.5, "decay": 1, "release": 0.3, "stretch": 1}}, "mix": {"gainDb": -2, "pan": 0.25, "reverbSend": 0.22, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.8, "preDelayMs": 20, "damping": 0.4, "wet": 0.22},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": false
+  },
+  "sections": [
+    {
+      "id": "score",
+      "name": "Happy Birthday to You",
+      "bars": [
+        {
+          "track1": "D4/8;mf;words=Brightly;lyric[en]=Hap-;lyric[zh]=祝;lyric[zh-hant]=祝;lyric[de]=Zum;lyric[fr]=Jo-;lyric[es]=Cum-;lyric[it]=Tan-;lyric[ru]={С днём};lyric[cs]=Hod-;lyric[ms]=S’la-;lyric[vi]=Mừng;lyric[ko]=생-;lyric[ar]=عِيد;lyric[pt]=Fe- D4/8;lyric[en]=-py;lyric[zh]=你;lyric[zh-hant]=你;lyric[de]=Ge-;lyric[fr]=-yeux;lyric[es]=-ple-;lyric[it]=-{ti au}-;lyric[ru]=рож-;lyric[cs]=-ně;lyric[ms]=-mat;lyric[vi]=ngày;lyric[ko]=-일;lyric[ar]=مِي-;lyric[pt]=-liz",
+          "track2": "D4/8;mf D4/8",
+          "track3": "r/4",
+          "bar": "partial=48"
+        },
+        {
+          "track1": "E4/4;lyric[en]=birth-;lyric[zh]=生;lyric[zh-hant]=生;lyric[de]=-burts-;lyric[fr]=an-;lyric[es]=-a-;lyric[it]=-gu-;lyric[ru]=-де-;lyric[cs]=štěs-;lyric[ms]=ha-;lyric[vi]=sinh;lyric[ko]=축-;lyric[ar]=-لَاد_;lyric[pt]=ní- D4/4;lyric[en]=-day;lyric[zh]=日;lyric[zh-hant]=日;lyric[de]=-tag;lyric[fr]=-ni-;lyric[es]=-ños;lyric[it]=-ri;lyric[ru]=-нья;lyric[cs]=-{tí,};lyric[ms]=-ri;lyric[vi]=nhật;lyric[ko]=-하-;lyric[pt]=-ver G4/4;lyric[en]=to;lyric[zh]=快;lyric[zh-hant]=快;lyric[de]=viel;lyric[fr]=-ver-;lyric[es]=fe-;lyric[it]=a;lyric[ru]=те-;lyric[cs]=zdra-;lyric[ms]=ja-;lyric[vi]=của;lyric[ko]=-해-;lyric[ar]=سَ-;lyric[pt]=pra",
+          "track2": "B3+E4/4 D4/4 B3+G4/4",
+          "track3": "D3/2 D3/4 v2: G2/2.",
+          "bar": ""
+        },
+        {
+          "track1": "F#4/2;lyric[en]=you;lyric[zh]=乐;lyric[zh-hant]=樂;lyric[de]=Glück;lyric[fr]=-saire;lyric[es]=-liz;lyric[it]=te;lyric[ru]=-бя;lyric[cs]=-ví;lyric[ms]=-di;lyric[vi]=bạn;lyric[ko]=-요;lyric[ar]=-عِيد;lyric[pt]=ti D4/8;lyric[en]=Hap-;lyric[zh]=祝;lyric[zh-hant]=祝;lyric[de]=Zum;lyric[fr]=Jo-;lyric[es]=Cum-;lyric[it]=Tan-;lyric[ru]={С днём};lyric[cs]=Hod-;lyric[ms]=S’la-;lyric[vi]=Mừng;lyric[ko]=생-;lyric[ar]=عِيد;lyric[pt]=Fe- D4/8;lyric[en]=-py;lyric[zh]=你;lyric[zh-hant]=你;lyric[de]=Ge-;lyric[fr]=-yeux;lyric[es]=-ple-;lyric[it]=-{ti au}-;lyric[ru]=рож-;lyric[cs]=-ně;lyric[ms]=-mat;lyric[vi]=ngày;lyric[ko]=-일;lyric[ar]=مِي-;lyric[pt]=-liz",
+          "track2": "C4+F#4/2 D4/8 D4/8",
+          "track3": "D3/2 D3/4 v2: A2/2.",
+          "bar": ""
+        },
+        {
+          "track1": "E4/4;lyric[en]=birth-;lyric[zh]=生;lyric[zh-hant]=生;lyric[de]=-burts-;lyric[fr]=an-;lyric[es]=-a-;lyric[it]=-gu-;lyric[ru]=-де-;lyric[cs]=štěs-;lyric[ms]=ha-;lyric[vi]=sinh;lyric[ko]=축-;lyric[ar]=-لَاد_;lyric[pt]=ní- D4/4;lyric[en]=-day;lyric[zh]=日;lyric[zh-hant]=日;lyric[de]=-tag;lyric[fr]=-ni-;lyric[es]=-ños;lyric[it]=-ri;lyric[ru]=-нья;lyric[cs]=-{tí,};lyric[ms]=-ri;lyric[vi]=nhật;lyric[ko]=-하-;lyric[pt]=-ver A4/4;lyric[en]=to;lyric[zh]=快;lyric[zh-hant]=快;lyric[de]=viel;lyric[fr]=-ver-;lyric[es]=fe-;lyric[it]=a;lyric[ru]=те-;lyric[cs]=zdra-;lyric[ms]=ja-;lyric[vi]=của;lyric[ko]=-해-;lyric[ar]=سَ-;lyric[pt]=pra",
+          "track2": "C4+E4/4 D4/4 C4+A4/4",
+          "track3": "D2+D3/2 D2+D3/4",
+          "bar": ""
+        },
+        {
+          "track1": "G4/2;lyric[en]=you;lyric[zh]=乐;lyric[zh-hant]=樂;lyric[de]=Glück;lyric[fr]=-saire;lyric[es]=-liz;lyric[it]=te;lyric[ru]=-бя;lyric[cs]=-ví;lyric[ms]=-di;lyric[vi]=bạn;lyric[ko]=-요;lyric[ar]=-عِيد;lyric[pt]=ti D4/8;lyric[en]=Hap-;lyric[zh]=祝;lyric[zh-hant]=祝;lyric[de]=Zum;lyric[fr]=Jo-;lyric[es]=Te;lyric[it]=Tan-;lyric[ru]={С днём};lyric[cs]=Hod-;lyric[ms]=S’la-;lyric[vi]=Mừng;lyric[ko]=사;lyric[ar]=عِيد;lyric[pt]=Fe- D4/8;lyric[en]=-py;lyric[zh]=你;lyric[zh-hant]=你;lyric[de]=Ge-;lyric[fr]=-yeux;lyric[es]=de-;lyric[it]=-{ti au}-;lyric[ru]=рож-;lyric[cs]=-ně;lyric[ms]=-mat;lyric[vi]=ngày;lyric[ko]=랑;lyric[ar]=مِي-;lyric[pt]=-liz",
+          "track2": "B3+G4/2 B3+D4/8 B3+D4/8",
+          "track3": "G2+D3/2 G2+G3/4",
+          "bar": ""
+        },
+        {
+          "track1": "D5/4;lyric[en]=birth-;lyric[zh]=生;lyric[zh-hant]=生;lyric[de]=-burts-;lyric[fr]=an-;lyric[es]=-se-;lyric[it]=-gu-;lyric[ru]=-де-;lyric[cs]=štěs-;lyric[ms]=ha-;lyric[vi]=sinh;lyric[ko]=하;lyric[ar]=-لَاد_;lyric[pt]=ní- B4/4;lyric[en]=-day;lyric[zh]=日;lyric[zh-hant]=日;lyric[de]=-tag;lyric[fr]=-ni-;lyric[es]=-a-;lyric[it]=-ri;lyric[ru]=-нья;lyric[cs]=-{tí,};lyric[ms]=-ri;lyric[vi]=nhật;lyric[ko]=는;lyric[pt]=-ver G4/4;lyric[en]=dear;lyric[zh]=快;lyric[zh-hant]=快;lyric[de]=viel;lyric[fr]=-ver-;lyric[es]=-mos;lyric[it]=a;lyric[ru]=те-;lyric[cs]=zdra-;lyric[ms]=ja-;lyric[vi]=của;lyric[ko]=친;lyric[ar]=سَ-;lyric[pt]=pra",
+          "track2": "D5/4 B4/4 G4/4 v2: D4+G4/2 D4/4",
+          "track3": "B2+G3/2 B2+G3/4",
+          "bar": ""
+        },
+        {
+          "track1": "F#4/4;lyric[en]=friend_;lyric[zh]=乐_;lyric[zh-hant]=樂_;lyric[de]=Glück_;lyric[fr]=-saire_;lyric[es]=a;lyric[it]=te_;lyric[ru]=-бя_;lyric[cs]=-ví_;lyric[ms]=-di_;lyric[vi]=bạn;lyric[ko]=구;lyric[ar]=-عِيد_;lyric[pt]=ti_ E4/4;fermata;lyric[es]=ti;lyric[vi]=thân;lyric[ko]=의 C5/8;lyric[en]=Hap-;lyric[zh]=祝;lyric[zh-hant]=祝;lyric[de]=Zum;lyric[fr]=Jo-;lyric[es]=Cum-;lyric[it]=Tan-;lyric[ru]={С днём};lyric[cs]=Hod-;lyric[ms]=S’la-;lyric[vi]=Hap-;lyric[ko]=생-;lyric[ar]=عِيد;lyric[pt]=Fe- C5/8;lyric[en]=-py;lyric[zh]=你;lyric[zh-hant]=你;lyric[de]=Ge-;lyric[fr]=-yeux;lyric[es]=-ple-;lyric[it]=-{ti au}-;lyric[ru]=рож-;lyric[cs]=-ně;lyric[ms]=-mat;lyric[vi]=-py;lyric[ko]=-일;lyric[ar]=مِي-;lyric[pt]=-liz",
+          "track2": "D4+F#4/4 C4+E4/4;fermata C4+C5/8 C4+C5/8",
+          "track3": "C3+G3/2 A2+E3+A3/4",
+          "bar": ""
+        },
+        {
+          "track1": "B4/4;lyric[en]=birth-;lyric[zh]=生;lyric[zh-hant]=生;lyric[de]=-burts-;lyric[fr]=an-;lyric[es]=-a-;lyric[it]=-gu-;lyric[ru]=-де-;lyric[cs]=štěs-;lyric[ms]=ha-;lyric[vi]=birth-;lyric[ko]=축-;lyric[ar]=-لَاد_;lyric[pt]=ní- G4/4;lyric[en]=-day;lyric[zh]=日;lyric[zh-hant]=日;lyric[de]=-tag;lyric[fr]=-ni-;lyric[es]=-ños;lyric[it]=-ri;lyric[ru]=-нья;lyric[cs]=-{tí,};lyric[ms]=-ri;lyric[vi]=-day;lyric[ko]=-하-;lyric[pt]=-ver A4/4;lyric[en]=to;lyric[zh]=快;lyric[zh-hant]=快;lyric[de]=viel;lyric[fr]=-ver-;lyric[es]=fe-;lyric[it]=a;lyric[ru]=те-;lyric[cs]=zdra-;lyric[ms]=ja-;lyric[vi]=to;lyric[ko]=-해-;lyric[ar]=سَ-;lyric[pt]=pra",
+          "track2": "B4/4 G4/4 A4/4 v2: D4/2 C4/4",
+          "track3": "D3/2 D3+F#3/4",
+          "bar": ""
+        },
+        {
+          "track1": "G4/2;fermata;lyric[en]=you;lyric[zh]=乐;lyric[zh-hant]=樂;lyric[de]=Glück;lyric[fr]=-saire;lyric[es]=-liz;lyric[it]=te;lyric[ru]=-бя;lyric[cs]=-ví;lyric[ms]=-di;lyric[vi]=you;lyric[ko]=-요;lyric[ar]=-عِيد;lyric[pt]=ti",
+          "track2": "B3+G4/2;fermata",
+          "track3": "G2+D3+G3/2;fermata",
+          "bar": "partial=96"
+        }
+      ]
+    }
+  ]
+}

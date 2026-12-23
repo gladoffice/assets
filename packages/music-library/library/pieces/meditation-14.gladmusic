@@ -1,0 +1,221 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Still Meridian",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 54, "key": "B major", "timeSig": [3, 4]},
+  "seed": 24,
+  "form": ["call", "climb", "noon", "still"],
+  "tracks": [
+    {"id": "organ", "name": "Main melody: organ, flute stop", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 0, "d513": 0, "d8": 8, "d4": 0, "d223": 0, "d2": 0, "d135": 0, "d113": 0, "d1": 0, "attack": 0.08, "release": 0.3}}, "mix": {"gainDb": 8.167, "pan": 0.02, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "flute", "name": "Flute, breath on the melody", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.09, "release": 0.3, "brightness": 0.35, "breath": 1, "chiff": 0.3, "vibratoDepth": 8, "vibratoRate": 2.2}}, "mix": {"gainDb": -15.833, "pan": -0.08, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "low", "name": "Organ, lower manual", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 0, "d513": 0, "d8": 8, "d4": 1, "d223": 0, "d2": 0, "d135": 0, "d113": 0, "d1": 0, "attack": 0.32, "release": 0.7}}, "mix": {"gainDb": -12.333, "pan": -0.14, "reverbSend": 0.42, "mute": false, "solo": false}},
+    {"id": "bell", "name": "Far bell", "kind": "notes", "instrument": {"preset": "bell", "params": {"decay": 1.1, "release": 1.6}}, "mix": {"gainDb": -12.833, "pan": -0.34, "reverbSend": 0.95, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "far", "name": "Farther bell", "kind": "notes", "instrument": {"preset": "bell", "params": {"decay": 1.3, "release": 1.6}}, "mix": {"gainDb": -11.833, "pan": 0.42, "reverbSend": 1, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.4, "decay": 1.8, "release": 0.9}}, "mix": {"gainDb": -14.833, "pan": 0.26, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.36, "release": 0.7, "vibrato": 8}}, "mix": {"gainDb": -13.833, "pan": 0.12, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.6, "preDelayMs": 28, "damping": 0.5, "wet": 0.3},
+    "driveDb": 12,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.15
+  },
+  "sections": [
+    {
+      "id": "call",
+      "name": "Call: the bell gives the note",
+      "bars": [
+        {
+          "organ": "r/4 F#5/4.@0.315 A#4/8@0.426",
+          "flute": "r/4 F#5/4.@0.31 A#4/8@0.236",
+          "low": "F#3+A#3+D#4/2.~F#3+D#4@0.225;chordVel=0.357,0.546",
+          "bell": "F#4/2.@0.5",
+          "cello": "B2/2.@0.42",
+          "bar": "Bmaj7"
+        },
+        {
+          "organ": "B4/8@0.471 C#5/8@0.539 D#5/2@0.572",
+          "flute": "B4/8@0.26 C#5/8@0.298 D#5/2@0.335",
+          "low": "F#3+C#4+D#4/2.~F#3+D#4@0.225;chordVel=0.465,0.546",
+          "far": "r/2 D#5/4@0.48",
+          "cello": "A#2/2.@0.4",
+          "bar": "D#m7/A#"
+        },
+        {
+          "organ": "r/4 G#5/4.@0.379 B4/8@0.494",
+          "flute": "r/4 G#5/4.@0.372 B4/8@0.273",
+          "low": "F#3+B3+D#4/2.~B3@0.236;chordVel=0.499,0.573",
+          "bell": "G#4/2.@0.618",
+          "cello": "G#2/2.@0.44",
+          "bar": "G#m7"
+        },
+        {
+          "organ": "C#5/8@0.539 D#5/8@0.51 E5/4@0.461 C#5/4@0.729",
+          "flute": "C#5/8@0.298 D#5/8@0.335 E5/4@0.36 C#5/4@0.285",
+          "low": "E3+B3+C#4/2.~B3@0.297;chordVel=0.499,0.488",
+          "cello": "F#2/2.@0.44",
+          "bar": "F#9sus4"
+        },
+        {
+          "organ": "B4/2@0.729 r/4",
+          "flute": "B4/2@0.285 r/4",
+          "low": "G#3+B3+D#4/2~G#3+B3@0.225;chordVel=0.475,0.546 G#3+B3+C#4/4@0.202;chordVel=0.428,0.418",
+          "bell": "r/4 F#5/8@0.374 D#5/8@0.537 r/4",
+          "far": "r/2 C#5/4@0.718",
+          "harp": "r/2 G#3/8@0.3;pedal=down B3/8@0.34",
+          "cello": "E2/2.@0.42",
+          "bar": "tempo=52 Emaj7"
+        }
+      ]
+    },
+    {
+      "id": "climb",
+      "name": "Climb: harp and cello join",
+      "mix": {"organ": {"gainDb": 0.5}},
+      "bars": [
+        {
+          "organ": "r/4 F#5/4.@0.353 A#4/8@0.471",
+          "flute": "r/4 F#5/4.@0.347 A#4/8@0.26",
+          "low": "F#3+A#3+D#4/2.@0.247;chordVel=0.392,0.6",
+          "bell": "F#4/2.@0.52",
+          "harp": "B2/4@0.42;pedal=change F#3/8@0.34 C#4/8@0.34 D#4/4@0.34",
+          "cello": "B2/2.@0.46",
+          "bar": "tempo=54 Bmaj7"
+        },
+        {
+          "organ": "B4/8@0.516 C#5/8@0.606 E5/4@0.492 G#5/4@0.442",
+          "flute": "B4/8@0.285 C#5/8@0.335 E5/4@0.384 G#5/4@0.434",
+          "low": "G#3+B3+E4/2.@0.259;chordVel=0.547,0.729",
+          "harp": "C#3/4@0.4;pedal=change G#3/8@0.32 B3/8@0.38 E4/4@0.38",
+          "cello": "C#3/2.@0.48",
+          "bar": "C#m7"
+        },
+        {
+          "organ": "B5/2@0.468 D#5/8@0.51 E5/8@0.488",
+          "flute": "B5/2@0.434 D#5/8@0.335 E5/8@0.36",
+          "low": "B3+D#4+F#4/2.~F#4@0.594;chordVel=0.682,0.998",
+          "bell": "D#5/2.@0.622",
+          "harp": "D#3/8@0.44;pedal=change B3/8@0.38 F#4/8@0.42 B4/8@0.42 F#4/4@0.38",
+          "cello": "D#3/2.@0.52",
+          "bar": "B/D#"
+        },
+        {
+          "organ": "F#5/4@0.404 G#5/2@0.442",
+          "flute": "F#5/4@0.397 G#5/2@0.434",
+          "low": "B3+E4+F#4/2.~B3+E4@0.594;chordVel=0.792,0.998",
+          "far": "r/4 r/8 E5/8@0.27 F#5/4@0.321",
+          "harp": "E3/8@0.42;pedal=change B3/8@0.38 F#4/8@0.4 G4/8@0.36 r/4",
+          "cello": "E3/4@0.52 G#3/4@0.54 B3/4@0.58",
+          "bar": "Eadd9"
+        },
+        {
+          "organ": "r/8 E5/8@0.471 D#5/8@0.491 C#5/8@0.539 B4/4~@0.792",
+          "flute": "r/8 E5/8@0.347 D#5/8@0.322 C#5/8@0.298 B4/4~@0.31",
+          "low": "F#3+B3+E4/2.~F#3+B3@0.247;chordVel=0.523,0.697",
+          "harp": "F#2/4@0.44;pedal=change C#3/8@0.36 G#3/8@0.3 r/4",
+          "cello": "C#4/4@0.56 B3/4@0.48 r/4",
+          "bar": "tempo=52 F#9sus4"
+        }
+      ]
+    },
+    {
+      "id": "noon",
+      "name": "Noon: the light turns",
+      "mix": {"organ": {"gainDb": 1}, "low": {"gainDb": 0.5}, "cello": {"gainDb": 0.5}},
+      "bars": [
+        {
+          "organ": "B4/2~@0.792 B4/8@0.561 G5/8@0.454",
+          "flute": "B4/2~@0.31 B4/8@0.31 G5/8@0.335",
+          "low": "F#3+B3+D4/2.@0.236;chordVel=0.499,0.529",
+          "bell": "D5/2.@0.46",
+          "harp": "r/8;pedal=change D3/8@0.36 B3/8@0.36 F#4/8@0.38 D4/4@0.34",
+          "cello": "G2/2.@0.48",
+          "bar": "tempo=54 Gmaj7"
+        },
+        {
+          "organ": "F#5/8@0.505 E5/8@0.438 D5/2@0.629",
+          "flute": "F#5/8@0.37 E5/8@0.33 D5/4@0.34 F#5/8@0.84 A5/8@0.96",
+          "harp": "D3/8@0.42;pedal=change A3/8@0.34 D4/8@0.38 F#4/8@0.4 r/4",
+          "cello": "F#2/2.@0.48",
+          "bar": "D/F#"
+        },
+        {
+          "organ": "r/4 D5/4.@0.755 B5/8@0.645",
+          "flute": "G5/4@0.88 D5/4.@0.38 B5/8@0.46",
+          "bell": "D5/2.@0.5",
+          "harp": "E3/8@0.42;pedal=change B3/8@0.4 F#4/8@0.42 G4/8@0.4 B4/4@0.42",
+          "cello": "E2/2.@0.54",
+          "bar": "Em9"
+        },
+        {
+          "organ": "A5/8@0.606 G5/8@0.538 A5/4@0.48 B5/4@0.575",
+          "flute": "A5/8@0.446 G5/8@0.397 A5/4@0.471 B5/4@0.533",
+          "low": "G3+A3+E4/2.@0.281;chordVel=0.354,0.792",
+          "harp": "C#3/8@0.46;pedal=change G3/8@0.42 A3/8@0.38 E4/8@0.44 G4/8@0.44 B4/8@0.46",
+          "cello": "C#3/4@0.56 E3/4@0.6 G3/4@0.64",
+          "bar": "A9/C#"
+        },
+        {
+          "organ": "C#6/2@0.609 A#5/8@0.639 G#5/8@0.555",
+          "flute": "C#6/2@0.533 A#5/8@0.471 G#5/8@0.409",
+          "low": "F#3+B3+C#4+E4/2~F#3+C#4+E4@0.304;chordVel=0.642,0.627,0.856 F#3+A#3+C#4+E4/4@0.259;chordVel=0.41,0.534,0.729",
+          "bell": "C#5/2.@0.918",
+          "far": "r/4 F#5/2@0.392",
+          "harp": "F#2+C#3+F#3+C#4+E4/2.@0.44;pedal=change;arp=up",
+          "cello": "F#3/2@0.66 F#2/4@0.54",
+          "bar": "tempo=50 F#7sus4 F#7@3"
+        }
+      ]
+    },
+    {
+      "id": "still",
+      "name": "Still: bell and organ together",
+      "bars": [
+        {
+          "organ": "F#5/2~@0.328 F#5/8@0.438 A#4/8@0.449",
+          "low": "B2+F#3+A#3+D#4/2.~D#4@0.38;chordVel=0.214,0.339,0.519",
+          "bell": "F#4/2.@0.56",
+          "bar": "tempo=54 Bmaj7"
+        },
+        {
+          "organ": "B4/8@0.471 C#5/8@0.539 D#5/2@0.572",
+          "low": "A#2+F#3+C#4+D#4/2.~F#3@0.38;chordVel=0.214,0.441,0.519",
+          "far": "r/2 D#5/4@0.48",
+          "cello": "r/4 F#3/4.@0.42 D#4/8@0.46",
+          "bar": "D#m7/A#"
+        },
+        {
+          "organ": "r/4 G#5/4.@0.379 B4/8@0.494",
+          "flute": "r/4 G#5/4.@0.372 B4/8@0.273",
+          "low": "G#2+F#3+B3/2.~B3@0.4;chordVel=0.225,0.475",
+          "bell": "G#4/2.@0.618",
+          "cello": "C#4/8@0.48 B3/8@0.44 G#3/2@0.44",
+          "bar": "G#m7"
+        },
+        {
+          "organ": "C#5/8@0.539 D#5/8@0.51 E5/4.@0.461 C#5/8@0.494",
+          "flute": "C#5/8@0.298 D#5/8@0.335 E5/4.@0.36 C#5/8@0.273",
+          "low": "F#2+E3+B3+C#4/2.@0.4;chordVel=0.283,0.475,0.465",
+          "harp": "F#2/4@0.4;pedal=change C#3/8@0.32 E3/8@0.32 B3/4@0.34",
+          "cello": "r/4 G#3/4.@0.46 E4/8@0.5",
+          "bar": "F#9sus4"
+        },
+        {
+          "organ": "B4/2@0.745 r/4",
+          "flute": "B4/2@0.291 r/4",
+          "low": "B2+F#3+D#4/2~B2+F#3@0.38;chordVel=0.214,0.519 B2+F#3+E4/4@0.34;chordVel=0.191,0.539",
+          "bell": "r/4 F#5/8@0.374 D#5/8@0.537 r/4",
+          "far": "r/2 C#5/4@0.718",
+          "harp": "B2/4@0.4;pedal=change F#3/8@0.32 B3/8@0.34 r/4",
+          "cello": "D#4/8@0.5 C#4/8@0.46 B3/2@0.44",
+          "bar": "tempo=52 B F#7sus4/B@3"
+        }
+      ]
+    }
+  ]
+}

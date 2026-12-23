@@ -1,0 +1,181 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Where the Tide Turns",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 97, "key": "C minor", "timeSig": [4, 4]},
+  "seed": 280497,
+  "form": ["tide"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody: low piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.46, "decay": 1.5, "release": 0.45}}, "mix": {"gainDb": 7.8, "pan": -0.04, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "lh", "name": "Piano, left hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.36, "decay": 1.4, "release": 0.4}}, "mix": {"gainDb": 3.8, "pan": -0.1, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.46, "decay": 1.5, "release": 0.5}}, "mix": {"gainDb": -1.2, "pan": 0.32, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.46, "release": 0.35, "vibrato": 14}}, "mix": {"gainDb": 8.2, "pan": 0.16, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "str", "name": "Strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.34, "release": 0.7, "vibrato": 9, "players": 5}}, "mix": {"gainDb": 0, "pan": -0.24, "reverbSend": 0.42, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.42, "release": 0.5}}, "mix": {"gainDb": -1.6, "pan": 0.06, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "timp", "name": "Timpani", "kind": "notes", "instrument": {"preset": "timpani", "params": {"decay": 4.5, "brightness": 0.34, "noise": 0.06, "strike": 0.6}}, "mix": {"gainDb": 4.8, "pan": -0.16, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 0.43, "preDelayMs": 20, "damping": 0.73, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "tide",
+      "name": "Tide",
+      "bars": [
+        {
+          "mel": "G3/4.@0.66;(1 Ab3/8@0.52",
+          "lh": "C1+C2/2@0.62",
+          "bar": "timeSig=4/8 Cm"
+        },
+        {
+          "mel": "G3/8@0.54 C3/4.@0.45;1)",
+          "lh": "r/8 G1/4.@0.28",
+          "harp": "r/4 r/16 C4/16@0.32 Eb4/16@0.34 G4/16@0.34",
+          "bar": "Cm Cm7/Bb@3"
+        },
+        {
+          "mel": "Ab3/4~@0.96;(1",
+          "lh": "Ab1+Ab2/4@1",
+          "harp": "C4+F4+Ab4/4@0.62;arp=up",
+          "bass": "Ab1/4@0.92;pizz",
+          "timp": "Ab2/4@0.68",
+          "bar": "timeSig=2/8 Fm/Ab"
+        },
+        {
+          "mel": "Ab3/8@0.96 Bb3/8@0.52",
+          "lh": "F1+F2/4@0.54",
+          "bass": "F1/4@0.56",
+          "bar": "Fm"
+        },
+        {
+          "mel": "Ab3/8@0.56 D3/4.@0.52;1)",
+          "lh": "G1+G2/4@0.62 r/4",
+          "harp": "r/4 B3/16@0.34 D4/16@0.36 F4/8@0.4",
+          "bass": "G1/4@0.6 r/4",
+          "bar": "timeSig=4/8 G7"
+        },
+        {
+          "mel": "r/8 G3/8@0.54;(1 Ab3/8@0.62 G3/8@0.56",
+          "lh": "C1+C2/4.@0.96 G1/8@0.44",
+          "harp": "G4/8@0.56 Eb4/8@0.44 r/4",
+          "cello": "G2/16@0.95;(1 C3/16@0.72 D3/16@0.68 Eb3/16@0.7 F3/8@0.74 Eb3/8@0.6;1)",
+          "bass": "C2/4@0.94 r/4",
+          "timp": "C3/4@0.84 r/4",
+          "bar": "Cm"
+        },
+        {
+          "mel": "Bb3/4.@0.72;1) G3/8@0.42",
+          "lh": "Bb0+Bb1/4@0.58 r/4",
+          "cello": "C3/16@0.62;(1 D3/16@0.64 Eb3/16@0.68 F3/16@0.72 G3/8@0.66 Eb3/8@0.44;1)",
+          "bass": "Bb1/4@0.6 r/4",
+          "bar": "Cm7/Bb"
+        },
+        {
+          "mel": "C4/4.@0.92;(1 D4/8@0.33",
+          "lh": "Ab1+Eb2/8@0.94 Ab2/4.@0.42",
+          "harp": "Ab4/16@0.7 C5/16@0.58 Eb5/16@0.54 r/16 r/4",
+          "cello": "Ab3/4@0.8 r/4",
+          "str": "Eb4+Ab4+C5/4@0.66 r/4",
+          "bass": "Ab1/4@0.86 r/4",
+          "timp": "Ab2/4@0.88 r/4",
+          "bar": "Ab"
+        },
+        {
+          "mel": "C4/16@0.98;1) r/16 r/8",
+          "lh": "Bb1+F2/16@1 r/16 r/8",
+          "harp": "F4+Ab4+C5/16@0.9 r/16 r/8",
+          "cello": "Ab3/16@1 r/16 r/8",
+          "str": "F4+Ab4+C5/16@1 r/16 r/8",
+          "bass": "Bb1/8@1 r/8",
+          "timp": "Bb2/8@0.92 r/8",
+          "bar": "timeSig=2/8 Fm7/Bb"
+        },
+        {
+          "mel": "G3+G4/4.@0.98;(1 F3+F4/8@0.5",
+          "lh": "Eb1+Eb2/8@0.98 Bb2/8@0.56 Eb3/8@0.58 Bb2/8@0.44",
+          "harp": "Eb5+G5/8@0.7;arp=up Eb5/16@0.56 Bb4/16@0.52 G4/8@0.44 r/8",
+          "cello": "Bb3/4.@0.98;(1 Ab3/8@0.62",
+          "str": "G4+Bb4+Eb5/4.@1 r/8",
+          "bass": "Eb2/4@0.96 r/4",
+          "timp": "Eb3/4@0.95 r/4",
+          "bar": "timeSig=4/8 Eb"
+        },
+        {
+          "mel": "Eb4/8@0.44 D4/8@0.36;1)",
+          "lh": "B1/4@0.3",
+          "cello": "G3/8@0.4 F3/8@0.36;1)",
+          "bar": "timeSig=2/8 G7/B"
+        },
+        {
+          "mel": "G2+G3/4~@0.92;(1",
+          "lh": "C1+C2/4@1",
+          "harp": "C3+G3/4@0.8",
+          "cello": "Eb3/4@0.96;(1",
+          "str": "C3+Eb3+G3/4@0.72",
+          "bass": "C2/4@0.98",
+          "timp": "C3/4@1",
+          "bar": "Cm"
+        },
+        {
+          "mel": "G2+G3/8@0.92 Ab2+Ab3/8@0.62",
+          "lh": "F1+C2/4@0.62",
+          "cello": "F3/4@0.56",
+          "str": "C3+F3+Ab3/4@0.42",
+          "bass": "F1/4@0.64",
+          "bar": "Fm"
+        },
+        {
+          "mel": "G2+G3/4.@0.68;1) r/8",
+          "lh": "G1+D2/4.@0.66 r/8",
+          "harp": "r/8 D4/16@0.4 F4/16@0.44 Ab4/16@0.48 B4/16@0.52 r/8",
+          "cello": "D3/4.@0.6;1) r/8",
+          "str": "G3+B3+F4/4.@0.42 r/8",
+          "bass": "G1/4@0.66 r/4",
+          "timp": "G2/8@0.3 G2/8@0.36 G2/8@0.44 r/8",
+          "bar": "timeSig=4/8 G7"
+        },
+        {
+          "mel": "C2+C3/2@0.96",
+          "lh": "C1+G1/2@0.98",
+          "harp": "C4+G4+C5/4@0.75;arp=up r/4",
+          "cello": "C2/2~@0.8",
+          "str": "G2+C3+Eb3+G3/2@0.6",
+          "bass": "C2/4.@0.98 r/8",
+          "timp": "C3/2@0.95",
+          "bar": "Cm"
+        },
+        {
+          "mel": "G3/4.@0.54;(1 Ab3/8@0.46",
+          "lh": "r/4. C2/8@0.34",
+          "harp": "r/4 F4/16@0.36 Ab4/16@0.4 C5/8@0.44",
+          "cello": "C2/2@0.8",
+          "str": "C3+F3+Ab3/2@0.5",
+          "bar": "Fm/C"
+        },
+        {
+          "mel": "G3/8@0.48 C4/4.~@0.6;1)",
+          "lh": "C1+C2/2@0.42",
+          "harp": "r/4 Eb4/16@0.36 G4/16@0.4 C5/16@0.42 D5/16@0.46",
+          "str": "C3+Eb3+G3/2~@0.46",
+          "bar": "Cm"
+        },
+        {
+          "mel": "C4/4@0.6 r/4",
+          "lh": "C1/4@0.5 r/4",
+          "harp": "Eb5/2@0.46",
+          "str": "C3+Eb3+G3/2@0.46",
+          "bass": "C2/4@0.5 r/4",
+          "timp": "C3/4@0.32 r/4",
+          "bar": "Cm"
+        }
+      ]
+    }
+  ]
+}

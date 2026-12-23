@@ -1,0 +1,185 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Hare in Feathergrass",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 64, "key": "G# minor", "timeSig": [4, 4]},
+  "seed": 6401,
+  "form": ["intro", "a", "b", "r", "k"],
+  "tracks": [
+    {"id": "va", "name": "Main melody, the hopping bow (viola)", "kind": "notes", "instrument": {"preset": "viola", "params": {"brightness": 0.58, "release": 0.14, "vibrato": 11, "vibratoDelay": 0.25}}, "mix": {"gainDb": 4.812, "pan": 0.04, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vc", "name": "Second bow, the chase, morin khuur manner (cello)", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.52, "release": 0.16, "vibrato": 12, "vibratoDelay": 0.3}}, "mix": {"gainDb": 3.812, "pan": -0.2, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "tenor"},
+    {"id": "gtr", "name": "Dotted plucked strings, tovshuur manner (nylon guitar)", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.52, "decay": 0.9, "release": 0.12}}, "mix": {"gainDb": 2.312, "pan": -0.3, "reverbSend": 0.12, "mute": false, "solo": false}},
+    {"id": "harp", "name": "Grass, yatga manner (harp)", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.52, "decay": 1.2, "release": 0.4}}, "mix": {"gainDb": -0.688, "pan": 0.34, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "low", "name": "Low drone, open strings (string section)", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.42, "release": 0.35, "vibrato": 0, "players": 2, "spread": 3}}, "mix": {"gainDb": -3.188, "pan": 0.08, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bass", "name": "Bass, plucked (double bass)", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -1.188, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "dr", "name": "Small skin drum (taiko)", "kind": "notes", "instrument": {"preset": "taiko", "params": {"pitch": 215, "decay": 3, "brightness": 0.4, "noise": 0.15}}, "mix": {"gainDb": -1.188, "pan": -0.08, "reverbSend": 0.16, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.4, "preDelayMs": 18, "damping": 0.52, "wet": 0.2},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Feathergrass: the dotted strings and the drone",
+      "bars": [
+        {
+          "gtr": "G#2/8.@0.29 D#3/16@0.31 G#3/8.@0.26 D#3/16@0.3 G#2/8.@0.28 D#3/16@0.31 B3/8.@0.28 G#3/16@0.18",
+          "harp": "r/2 r/4 G#4/16@0.28 A#4/16@0.21 B4/16@0.31 C#5/16@0.23",
+          "low": "G#2+D#3/1~@0.44",
+          "bar": "G#m"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "The hop, the freeze, the sniff",
+      "bars": [
+        {
+          "va": "D#5/16@0.66;staccato D#5/16@0.76;staccato G#5/8@0.92;accent F#5/8@0.72 D#5/8@0.58;staccato r/8 C#5/16@0.6;(1 D#5/16@0.26 B4/4@0.62;1)",
+          "gtr": "G#2/8.@0.3 D#3/16@0.31 G#3+B3/8.@0.21;chordVel=0.24 D#3/16@0.3 G#2/8@0.28 r/8 D#3/8.@0.42 G#3/16@0.19",
+          "low": "G#2+D#3/1@0.42",
+          "bar": "G#m"
+        },
+        {
+          "va": "C#5/16@0.66;staccato C#5/16@0.76;staccato F#5/8@0.86;accent D#5/8@0.7 C#5/8@0.56;staccato r/8 B4/16@0.6;(1 C#5/16@0.46 D#5/4@0.31;1)",
+          "gtr": "G#2/8.@0.29 C#3/16@0.34 F#3+A#3/8.@0.27;chordVel=0.22 C#3/16@0.35 G#2/4@0.27 C#3/8.@0.47 F#3/16@0.23",
+          "harp": "r/2 C#6/8@0.36 r/8 r/4",
+          "low": "G#2+D#3/1~@0.42",
+          "bar": "F#/G#"
+        },
+        {
+          "va": "D#5/16@0.72;staccato D#5/16@0.82;staccato G#5/8@0.98 B5/8@1;accent G#5/8@0.96;staccato r/8 F#5/16@0.58;(1 G#5/16@0.4 D#5/4@0.3;1)",
+          "gtr": "E2/8.@0.43 B2/16@0.31 G#3+B3/8.@0.24;chordVel=0.29 B2/16@0.32 E2/8@0.37 r/8 r/8. B2/16@0.31",
+          "harp": "r/2 r/4 r/16 G#5/16@0.24 B5/16@0.4 D#6/16@0.33",
+          "low": "G#2+D#3/1@0.44",
+          "bass": "E2/4.@0.6;pizz r/8 r/2",
+          "bar": "Emaj7"
+        },
+        {
+          "va": "F#5/16@0.86 D#5/16@0.76 C#5/16@0.68 B4/16@0.62 C#5/8.@0.84 B4/16@0.58 G#4/4@0.72 r/4",
+          "vc": "r/2 r/8 C#4/16@0.5;(1 D#4/16@0.5 B3/4@0.54;1)",
+          "gtr": "F#2/8.@0.35 C#3/16@0.38 A#3+C#4/8.@0.25;chordVel=0.38 C#3/16@0.37 G#2/8@0.28 D#3/16@0.39 G#3/16@0.21 B3/8.@0.29 D#3/16@0.26",
+          "low": "G#2+D#3/1@0.42",
+          "bass": "F#2/4@0.56 r/4 G#2/4@0.5 r/4",
+          "bar": "F# G#m@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Hiding: the cello sings the hop slowly, the bass climbs",
+      "mix": {"harp": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "va": "r/2 r/8 F#5/16@0.4;(1 G#5/16@0.26 D#5/4@0.2;1)",
+          "vc": "B3/8@0.58 B3/8@0.64 E4/4@0.72;(1 D#4/4@0.55 B3/4@0.5;1)",
+          "gtr": "E2/4.@0.32 B2/8@0.3 G#3/4@0.23 r/4",
+          "harp": "r/16 G#4/16@0.18 B4/16@0.27 D#5/16@0.18 F#5/16@0.31 D#5/16@0.16 B4/16@0.23 G#4/16@0.16 B4/8@0.25 r/8 r/16 G#4/16@0.15 B4/16@0.21 D#5/16@0.14",
+          "low": "G#3/1~@0.34",
+          "bass": "E2/2@0.58 r/2",
+          "bar": "Emaj7"
+        },
+        {
+          "va": "r/2 r/8 G#5/16@0.5;(1 A#5/16@0.24 E#5/4@0.3;1)",
+          "vc": "C#4/8@0.68 C#4/8@0.74 F#4/4@0.86;(1 E#4/4@0.66 C#4/4@0.58;1)",
+          "gtr": "E#2/4.@0.35 C#3/8@0.39 G#3/8.@0.25 C#3/16@0.33 r/4",
+          "harp": "G#5/16@0.37 E#5/16@0.22 C#5/16@0.19 G#4/16@0.2 C#5/16@0.21 E#5/16@0.24 G#5/16@0.32 C#6/16@0.29 G#5/8@0.45 r/8 r/8 C#5/16@0.28 E#5/16@0.28",
+          "low": "G#3/1@0.36",
+          "bass": "E#2/2@0.6 r/4 r/8 E#2/8@0.4",
+          "bar": "C#/E#"
+        },
+        {
+          "va": "r/2 r/8 A#5/16@0.54;(1 B5/16@0.28 F#5/4@0.44;1)",
+          "vc": "D#4/8@0.76 D#4/8@0.82 G#4/4@0.96;(1 F#4/4@0.7 D#4/4@0.64;1)",
+          "gtr": "F#2/8.@0.34 B2/16@0.28 D#3/8@0.42 F#3/8@0.31 B3/8.@0.33 F#3/16@0.26 D#3/8.@0.42 B2/16@0.29",
+          "harp": "F#5/16@0.32 D#5/16@0.18 B4/16@0.25 D#5/16@0.19 F#5/16@0.32 G#5/16@0.29 B5/16@0.53 D#6/16@0.45 B5/8@0.66 r/8 r/16 F#4/16@0.36 B4/16@0.38 D#5/16@0.24",
+          "low": "F#3/1@0.44",
+          "bass": "F#2/4.@0.64 r/8 F#2/4@0.5 r/8. F#2/16@0.4",
+          "dr": "r/2 C4/8@0.3 r/8 C4/8@0.34 C4/16@0.2 C4/16@0.24",
+          "bar": "B/F#"
+        },
+        {
+          "va": "r/2 r/4 F##4/16@0.76 G#4/16@0.82 A#4/16@0.9 C#5/16@1",
+          "vc": "D#4/8@0.84 D#4/8@0.92 A#4/4@1;accent r/2",
+          "gtr": "F##2/8.@0.4 D#3/16@0.37 A#3+C#4/8@0.33;chordVel=0.45 D#3/16@0.52 C#4/16@0.48 r/2",
+          "harp": "A#4/16@0.41 C#5/16@0.21 D#5/16@0.25 F##5/16@0.31 A#5/16@0.53 C#6/16@0.35 D#6/8@0.71 r/2",
+          "low": "D#3/2@0.6 r/2",
+          "bass": "F##2/4@0.74 F##2/8@0.6 r/8 r/2",
+          "dr": "C4/8@0.42 C4/16@0.28 C4/16@0.34 C4/8@0.56 r/8 r/2",
+          "bar": "D#7/F##"
+        }
+      ]
+    },
+    {
+      "id": "r",
+      "name": "The chase: the cello follows half a bar behind",
+      "mix": {"vc": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "va": "D#5/16@0.84;staccato D#5/16@0.94;staccato G#5/8@1;accent F#5/8@0.84 D#5/8@0.68;staccato r/8 C#5/16@0.72;(1 D#5/16@0.32 B4/4@0.72;1)",
+          "vc": "G#3/8@0.74;staccato r/8 r/4 D#4/16@0.72;staccato D#4/16@0.8;staccato G#4/8@0.94;accent F#4/8@0.74 D#4/8@0.62;staccato",
+          "gtr": "G#2/8.@0.37 D#3/16@0.35 G#3+B3/8@0.26;chordVel=0.3 D#3/16@0.45 B3/16@0.24 G#2/8.@0.33 D#3/16@0.36 B3/8.@0.36 D#3/16@0.36",
+          "harp": "r/8 G#5+B5/8@0.3;chordVel=0.4 r/4 r/2",
+          "low": "G#2+D#3/1~@0.52",
+          "bass": "G#1/8.@0.8 D#2/16@0.5 G#2/8@0.6 r/8 G#1/4@0.66 r/8. D#2/16@0.44",
+          "dr": "C4/8@0.7 C4/16@0.26 C4/16@0.32 C4/8.@0.46 C4/16@0.28 C4/8@0.54 C4/16@0.24 C4/16@0.3 C4/8.@0.42 C4/16@0.26",
+          "bar": "G#m"
+        },
+        {
+          "va": "C#5/16@0.8;staccato C#5/16@0.9;staccato F#5/8@0.96;accent D#5/8@0.8 C#5/8@0.64;staccato r/8 B4/16@0.7;(1 C#5/16@0.54 D#5/4@0.36;1)",
+          "vc": "r/8 C#4/16@0.5;(1 D#4/16@0.5 B3/4@0.54;1) C#4/16@0.7;staccato C#4/16@0.78;staccato F#4/8@0.86;accent D#4/8@0.7 C#4/8@0.6;staccato",
+          "gtr": "F#2/8.@0.39 C#3/16@0.4 F#3+C#4/8.@0.32;chordVel=0.39 C#3/16@0.4 D#3/8.@0.52 F#3/16@0.29 C#4/8@0.46 F#3/16@0.32 C#4/16@0.35",
+          "harp": "r/2 r/4 r/16 C#5/16@0.19 D#5/16@0.28 F#5/16@0.3",
+          "low": "G#2+D#3/1@0.48",
+          "bass": "F#2/8.@0.68 C#2/16@0.46 F#2/8@0.52 r/8 D#2/4@0.62 r/8 D#2/8@0.46",
+          "dr": "C4/8.@0.6 C4/16@0.28 C4/8@0.42 r/8 C4/8@0.5 C4/16@0.24 C4/16@0.3 C4/8@0.4 C4/16@0.28 C4/16@0.34",
+          "bar": "F#sus4 D#m7@3"
+        },
+        {
+          "va": "G#5/16@0.94;staccato G#5/16@1;staccato C#6/8@1;accent B5/8@1 G#5/8@0.96;staccato r/8 F#5/16@0.68;(1 G#5/16@0.46 D#5/4@0.36;1)",
+          "vc": "r/8 B3/16@0.52;(1 C#4/16@0.54 D#4/4@0.56;1) G#3/16@0.74;staccato G#3/16@0.82;staccato C#4/8@0.94;accent B3/8@0.76 G#3/8@0.64;staccato",
+          "gtr": "C#3/8.@0.72 G#3/16@0.25 B3+E#4/8@0.31;chordVel=0.51 G#3/16@0.28 B3/16@0.28 C#3/8.@0.65 G#3/16@0.24 E#4/8.@0.61 B3/16@0.27",
+          "harp": "r/8 G#5+C#6/8@0.32;chordVel=0.31 r/4 r/2",
+          "low": "G#2+D#3/1~@0.54",
+          "bass": "C#2/8.@0.8 G#2/16@0.5 C#2/8@0.6 r/8 E#2/4@0.7 r/8. G#2/16@0.46",
+          "dr": "C4/8@0.72 C4/16@0.28 C4/16@0.36 C4/8.@0.5 C4/16@0.3 C4/8@0.58 C4/16@0.26 C4/16@0.32 C4/8.@0.46 C4/16@0.3",
+          "bar": "C#9"
+        },
+        {
+          "va": "F#5/16@0.86 D#5/16@0.72 C#5/16@0.66 B4/16@0.64 C#5/16@0.72 D#5/16@0.8 F#5/16@0.88 G#5/16@1 A#5/8@1;accent F#5/8@0.88 D#5/16@0.82 C#5/16@0.76 B4/16@0.72 A#4/16@0.68",
+          "vc": "r/8 F#3/16@0.6;(1 G#3/16@0.6 B3/4@0.68;1) C#4/4@0.76;(1 A#3/4@0.62;1)",
+          "gtr": "E2/8.@0.47 B2/16@0.35 G#3+B3/8.@0.28;chordVel=0.31 B2/16@0.35 F#2/8.@0.4 C#3/16@0.44 A#3+C#4/8.@0.31;chordVel=0.44 C#3/16@0.42",
+          "harp": "G#4+B4+D#5/4@0.34;arp=up;chordVel=0.35,0.28 r/4 F#4+A#4+C#5/4@0.39;arp=up;chordVel=0.31,0.25 r/4",
+          "low": "G#2+D#3/1@0.5",
+          "bass": "E2/4@0.76 r/8. B1/16@0.46 F#2/4@0.72 C#2/4@0.56",
+          "dr": "C4/8.@0.62 C4/16@0.3 r/4 C4/8@0.56 C4/16@0.26 C4/16@0.34 C4/8@0.42 r/8",
+          "bar": "E F#@3"
+        }
+      ]
+    },
+    {
+      "id": "k",
+      "name": "Freeze, one last hop",
+      "bars": [
+        {
+          "va": "G#4/4@0.88;accent r/4 D#5/16@0.62;staccato D#5/16@0.72;staccato G#5/4@0.86 r/8",
+          "vc": "G#3/4@0.76;accent r/4 r/2",
+          "gtr": "G#2+D#3+G#3/4@0.3;chordVel=0.48,0.3 r/4 r/8 G#2+D#3+B3/4.@0.22;arp=up;chordVel=0.36,0.23",
+          "harp": "r/4 r/4 r/8 G#5+B5+D#6/4.@0.26;arp=up;chordVel=0.38,0.4",
+          "low": "G#2+D#3/4@0.52 r/2.",
+          "bass": "G#1/4@0.8 r/4 r/8 G#1/4@0.56 r/8",
+          "dr": "C4/4@0.7 r/2.",
+          "bar": "G#m"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Thimble of Starlight",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 80, "key": "D major", "timeSig": [4, 4]},
+  "seed": 191223,
+  "form": ["intro", "a", "b", "a2", "coda"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody, long silver tines (music box)", "kind": "notes", "instrument": {"preset": "musicBox", "params": {"brightness": 0.5, "decay": 2, "release": 1, "noise": 0.02}}, "mix": {"gainDb": 8.393, "pan": 0.06, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "glow", "name": "Afterglow of the long tines (vibraphone)", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.18, "decay": 1.4, "release": 0.9, "noise": 0, "attack": 0.03, "tremolo": 0.1, "tremoloRate": 2.2}}, "mix": {"gainDb": 3.393, "pan": -0.06, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "vel", "name": "Velvet chords (soft choir)", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.45, "release": 1.1, "vibratoDepth": 5, "breath": 0.015, "tone": 0.8}}, "mix": {"gainDb": -2.107, "pan": 0, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.36, "decay": 1.5, "release": 0.8}}, "mix": {"gainDb": 2.393, "pan": -0.26, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "vc", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.36, "release": 0.5, "vibrato": 10}}, "mix": {"gainDb": 5.393, "pan": 0.2, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "bells", "name": "Distant bells (tubular bells)", "kind": "notes", "instrument": {"preset": "bell", "params": {"decay": 0.8, "release": 2.4}}, "mix": {"gainDb": 4.893, "pan": 0.3, "reverbSend": 0.6, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.36, "release": 0.7}}, "mix": {"gainDb": 5.393, "pan": 0, "reverbSend": 0.1, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.4, "preDelayMs": 24, "damping": 0.55, "wet": 0.24},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Velvet chords, distant bells",
+      "bars": [
+        {
+          "vel": "G3+B3+D4+F#4/1@0.437;chordVel=0.327,0.342,0.281",
+          "bells": "r/2 A4/2@0.46",
+          "bar": "tempo=80 Gmaj7"
+        },
+        {
+          "vel": "E3+A3+D4+G4/2@0.42;chordVel=0.483,0.378,0.323 E3+A3+D4+F#4/2@0.34;chordVel=0.391,0.306,0.252",
+          "bells": "E4/1@0.4",
+          "bar": "A7sus4"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the tine rises a third and falls past home",
+      "bars": [
+        {
+          "mel": "F#5/4@0.52 A5/2@0.68 E5/4@0.5",
+          "glow": "r/4 A5/2@0.5 r/4",
+          "vel": "A3+D4+F#4/2@0.414;chordVel=0.324,0.266 A3+D4+E4/2@0.368;chordVel=0.288,0.336",
+          "bass": "F#2/1@0.46;pizz",
+          "bar": "D/F#"
+        },
+        {
+          "mel": "B4/2.@0.58 r/4",
+          "glow": "B4/2.@0.42 r/4",
+          "vel": "B3+D4+F#4/2.@0.31;chordVel=0.324,0.266 r/4",
+          "bells": "r/2 D5/2@0.36",
+          "bass": "G2/2.@0.46;pizz D2/4@0.34;pizz",
+          "bar": "Gmaj7"
+        },
+        {
+          "mel": "G5/4@0.56 B5/2@0.74 F#5/4@0.55",
+          "glow": "r/4 B5/2@0.54 r/4",
+          "vel": "B3+D4+G4/2@0.327;chordVel=0.342,0.293 B3+E4+G4/2@0.327;chordVel=0.399,0.293",
+          "bass": "E2/1@0.48;pizz",
+          "bar": "Em7"
+        },
+        {
+          "mel": "C#5/2.@0.63 r/4",
+          "glow": "C#5/2.@0.46 r/4",
+          "vel": "A3+C#4+E4/2.@0.425;chordVel=0.37,0.389 r/4",
+          "bells": "r/2 E5/2@0.38",
+          "bass": "C#2/2@0.46;pizz E2/4@0.34;pizz A2/4@0.38;pizz",
+          "bar": "A/C#"
+        },
+        {
+          "mel": "A5/4@0.64 D6/2@0.86 B5/4@0.66",
+          "glow": "r/4 D6/2@0.6 r/4",
+          "vel": "A3+D4+F#4/2@0.483;chordVel=0.378,0.311 B3+D4+F#4/2@0.378;chordVel=0.396,0.326",
+          "harp": "B2/8@0.46 F#3/8@0.317 A3/8@0.304 D4/8@0.44 F#4/8@0.538 r/4.",
+          "bass": "B1/1@0.52;pizz",
+          "bar": "Bm7"
+        },
+        {
+          "mel": "A5/2@0.7 F#5/2@0.58",
+          "glow": "A5/2@0.5 F#5/2@0.42",
+          "vel": "A3+D4+F#4/2@0.483;chordVel=0.378,0.311 F#3+A3+D4/2@0.418;chordVel=0.437,0.342",
+          "harp": "A2/8@0.44 F#3/8@0.299 A3/8@0.289 D4/8@0.42 F#4/8@0.493 D4/8@0.34 r/4",
+          "bass": "A1/2@0.48;pizz F#2/2@0.4;pizz",
+          "bar": "D/A"
+        },
+        {
+          "mel": "G5/4.@0.62 F#5/8@0.48 E5/4@0.53 D5/4@0.46",
+          "glow": "G5/4.@0.42 r/8 r/2",
+          "vel": "G3+B3+D4/2@0.437;chordVel=0.327,0.342 G3+B3+E4/2@0.437;chordVel=0.327,0.399",
+          "harp": "G2/8@0.42 D3/8@0.32 B3/8@0.324 D4/8@0.4 E3/8@0.42 B3/8@0.306 D4/8@0.36 G4/8@0.399",
+          "bass": "G2/2@0.46;pizz E2/2@0.42;pizz",
+          "bar": "Gmaj7 Em7@3"
+        },
+        {
+          "mel": "E5/2.@0.55 r/4",
+          "glow": "E5/2.@0.4 r/4",
+          "vel": "G3+A3+D4/2@0.437;chordVel=0.437,0.342 G3+A3+C#4/2@0.368;chordVel=0.368,0.32",
+          "harp": "A2/8@0.4 E3/8@0.3 G3/8@0.289 D4/8@0.38 C#4/2@0.336",
+          "bells": "r/2 A4/2@0.4",
+          "bass": "A1/1@0.44;pizz",
+          "bar": "A7sus4 A7@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: cello by night, then the motif in F and E flat light",
+      "mix": {"vel": {"gainDb": -1}, "harp": {"gainDb": -1}, "vc": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "harp": "D4/4@0.36;3:2/4 F#4/4@0.336 A4/4@0.34 C#5/4@0.334;3:2/4 A4/4@0.32 F#4/4@0.314",
+          "vc": "F#3/4@0.46;(1 B3/2@0.6 C#4/4@0.54",
+          "bass": "B1/1@0.46;pizz",
+          "bar": "Bm9"
+        },
+        {
+          "mel": "r/2 D6/8@0.46 A5/8@0.4 F#5/4@0.36",
+          "harp": "A3/4@0.274;3:2/4 D4/4@0.3 F#4/4@0.381 r/2",
+          "vc": "D4/2.@0.58;1) r/4",
+          "bass": "A1/2.@0.42;pizz A2/4@0.34;pizz",
+          "bar": "D/A"
+        },
+        {
+          "harp": "D4/4@0.38;3:2/4 A4/4@0.32 B4/4@0.36 D5/4@0.42;3:2/4 B4/4@0.34 A4/4@0.3",
+          "vc": "B3/4@0.52;(1 F#4/2@0.56 E4/4@0.56",
+          "bass": "G2/1@0.48;pizz",
+          "bar": "Gmaj9"
+        },
+        {
+          "mel": "r/2 E6/8@0.52 C#6/8@0.45 A5/4@0.4",
+          "harp": "C#4/4@0.319;3:2/4 E4/4@0.336 A4/4@0.36 r/2",
+          "vc": "C#4/1@0.56",
+          "bass": "F#2/2.@0.44;pizz C#2/4@0.34;pizz",
+          "bar": "F#m7"
+        },
+        {
+          "mel": "A5/4@0.52 C6/2@0.7 G5/4@0.52",
+          "glow": "r/4 C6/2@0.52 r/4",
+          "vel": "A3+E4+G4/1@0.437;chordVel=0.399,0.293",
+          "harp": "F3/4@0.42;3:2/4 C4/4@0.262 E4/4@0.357 A4/4@0.38;3:2/4 E4/4@0.336 C4/4@0.23",
+          "vc": "C4/1@0.5",
+          "bass": "F2/1@0.48;pizz",
+          "bar": "Fmaj9"
+        },
+        {
+          "mel": "E5/2.@0.56 r/4",
+          "glow": "E5/2.@0.42 r/4",
+          "vel": "G3+E4+G4/2.@0.414;chordVel=0.378,0.277 r/4",
+          "harp": "E3/4@0.38;3:2/4 C4/4@0.246 E4/4@0.336 G4/4@0.378;3:2/4 E4/4@0.315 C4/4@0.213",
+          "vc": "C4/2@0.46 G3/2@0.42;1)",
+          "bells": "r/2 C5/2@0.4",
+          "bass": "E2/2@0.46;pizz C2/2@0.36;pizz",
+          "bar": "C/E"
+        },
+        {
+          "mel": "G5/4@0.5 A#5/2@0.64 F5/4@0.47",
+          "glow": "r/4 A#5/2@0.48 r/4",
+          "vel": "G3+D4+F4/1@0.414;chordVel=0.324,0.317",
+          "harp": "D#3/4@0.38;3:2/4 A#3/4@0.3 D4/4@0.32 G4/2@0.357",
+          "vc": "A#3/1@0.44;(1",
+          "bass": "D#2/1@0.46;pizz",
+          "bar": "Ebmaj9"
+        },
+        {
+          "mel": "D5/2@0.48 C#5/4@0.44 E5/4@0.5",
+          "glow": "D5/2@0.36 r/2",
+          "vel": "G3+D4+E4/2@0.368;chordVel=0.288,0.336 G3+C#4+E4/4@0.322;chordVel=0.28,0.294 r/4",
+          "vc": "A3/2@0.4;1) r/2",
+          "bells": "A4/1@0.36",
+          "bass": "A1/1@0.4;pizz",
+          "bar": "tempo=76 A7sus4 A7@3"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': return over the root, peak and descent",
+      "mix": {"vel": {"gainDb": 0.8}, "harp": {"gainDb": -1.5}, "vc": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "mel": "F#5/4@0.62 A5/2@0.8 E5/4@0.6",
+          "glow": "r/4 A5/2@0.58 r/4",
+          "vel": "A3+D4+F#4/1@0.506;chordVel=0.396,0.326",
+          "harp": "D3/8@0.5 A3/8@0.274 D4/8@0.4 F#4/8@0.47 A4/8@0.46 F#4/8@0.426 D4/8@0.36 A3/8@0.243",
+          "vc": "D3/1@0.5",
+          "bells": "D5/1@0.3",
+          "bass": "D2/1@0.58;pizz",
+          "bar": "tempo=80 D"
+        },
+        {
+          "mel": "B4/2@0.66 r/8 D5/8@0.52 E5/8@0.57 F#5/8@0.62",
+          "glow": "B4/2@0.5 r/2",
+          "vel": "B3+D4+G4/2.@0.361;chordVel=0.378,0.323 r/4",
+          "harp": "D3/8@0.46 G3/8@0.289 B3/8@0.342 D4/8@0.42 G4/4@0.462 r/4",
+          "vc": "G3/2@0.5;(1 B3/4@0.54 D4/4@0.6",
+          "bass": "D2/2.@0.52;pizz D2/4@0.38;pizz",
+          "bar": "G/D"
+        },
+        {
+          "mel": "G5/4@0.68 B5/2@0.86 F#5/4@0.66",
+          "glow": "r/4 B5/2@0.62 r/4",
+          "vel": "B3+E4+G4/1@0.396;chordVel=0.483,0.354",
+          "harp": "E3/8@0.5 B3/8@0.342 E4/8@0.42 G4/8@0.462 B4/8@0.48 G4/8@0.42 E4/8@0.399 D4/8@0.36",
+          "vc": "E4/2.@0.62 D4/4@0.56;1)",
+          "bass": "E2/1@0.56;pizz",
+          "bar": "Em9"
+        },
+        {
+          "mel": "C#5/2@0.72 r/8 E5/8@0.6 F#5/8@0.66 G5/8@0.72",
+          "glow": "C#5/2@0.54 r/2",
+          "vel": "A3+C#4+F#4/2.@0.517;chordVel=0.45,0.333 r/4",
+          "harp": "F#3/8@0.422 A3/8@0.274 C#4/8@0.336 F#4/8@0.493 A4/8@0.5 C#5/8@0.458 A4/8@0.44 F#4/8@0.448",
+          "vc": "A3/2@0.54;(1 B3/4@0.58 C#4/4@0.64",
+          "bells": "r/2 A4/2@0.4",
+          "bass": "F#2/2@0.54;pizz A2/4@0.42;pizz F#2/4@0.44;pizz",
+          "bar": "Dmaj7/F#"
+        },
+        {
+          "mel": "A5/4@0.78 F#6+F#5/2@0.98;chordVel=0.62 E6/4@0.8",
+          "glow": "r/4 F#5/2@0.66 r/4",
+          "vel": "B3+D4+F#4/1@0.464;chordVel=0.486,0.4",
+          "harp": "G3/8@0.442;3:2/8 B3/8@0.36 D4/8@0.42 F#4/8@0.515;3:2/8 A4/8@0.42 B4/8@0.46 D5/8@0.52;3:2/8 B4/8@0.44 A4/8@0.42 F#4/8@0.493;3:2/8 D4/8@0.38 B3/8@0.324",
+          "vc": "D4/4@0.7 B3/2@0.62 A3/4@0.58",
+          "bells": "D5/1@0.36",
+          "bass": "G2/1@0.62;pizz",
+          "bar": "Gmaj7"
+        },
+        {
+          "mel": "D6/4.@0.82 B5/8@0.62 A5/2@0.68",
+          "glow": "D6/4.@0.58 r/8 A5/2@0.5",
+          "vel": "A3+D4+F#4/2@0.529;chordVel=0.414,0.34 A3+D4+F#4/4@0.46;chordVel=0.36,0.296 r/4",
+          "harp": "F#3/8@0.422;3:2/8 A3/8@0.289 D4/8@0.4 F#4/8@0.493;3:2/8 A4/8@0.42 D5/8@0.48 A4/8@0.42 F#4/8@0.426 D4/8@0.34 A3/8@0.228",
+          "vc": "D4/2.@0.58;1) r/4",
+          "bass": "F#2/1@0.52;pizz",
+          "bar": "D/F#"
+        },
+        {
+          "mel": "G5/4@0.58 B5/2@0.68 F#5/4@0.52",
+          "glow": "r/4 B5/2@0.5 r/4",
+          "vel": "G3+B3+E4/1@0.437;chordVel=0.327,0.399",
+          "harp": "E3/8@0.42 B3/8@0.288 D4/8@0.34 G4/8@0.378 B4/4@0.36 r/4",
+          "vc": "B3/2@0.48;(1 G3/2@0.44",
+          "bass": "E2/1@0.48;pizz",
+          "bar": "tempo=78 Em9"
+        },
+        {
+          "mel": "F#5/4@0.5 A5/2@0.6 E5/4@0.44",
+          "glow": "r/4 A5/2@0.44 r/4",
+          "vel": "G3+A3+D4/2.@0.391;chordVel=0.391,0.306 r/4",
+          "harp": "A2+E3+G3/1@0.38;arp=up;chordVel=0.38,0.323",
+          "vc": "A3/2.@0.4;1) r/4",
+          "bass": "A1/1@0.44;pizz",
+          "bar": "tempo=74 A7sus4"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Homecoming",
+      "mix": {"vel": {"gainDb": -2}},
+      "bars": [
+        {
+          "mel": "D5/1@0.56",
+          "glow": "D5/1@0.44",
+          "vel": "F#3+A3+D4/2@0.418;chordVel=0.437,0.342 G3+A#3+D4/2@0.391;chordVel=0.306,0.306",
+          "harp": "D3+A3+F#4/2@0.42;arp=up;chordVel=0.319,0.47 r/2",
+          "vc": "D3/1~@0.42",
+          "bass": "D2/1@0.5;pizz",
+          "bar": "tempo=70 D Gm/D@3"
+        },
+        {
+          "mel": "r/4 A5/4@0.42 D6/4@0.46 r/4",
+          "glow": "r/2 D6/4@0.34 r/4",
+          "vel": "F#3+A3+D4/2.@0.33;chordVel=0.345,0.27 r/4",
+          "vc": "D3/2.@0.3 r/4",
+          "bells": "D5/4@0.38 r/2.",
+          "bass": "D2/2.@0.4;pizz r/4",
+          "bar": "tempo=66 D"
+        }
+      ]
+    }
+  ]
+}

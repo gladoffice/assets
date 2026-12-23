@@ -1,0 +1,266 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Clouds in Porcelain Reprise",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 70, "key": "Ab major", "timeSig": [4, 4]},
+  "seed": 70707,
+  "form": ["prelude", "theme", "nam", "home", "close"],
+  "tracks": [
+    {"id": "flute", "name": "Main melody: bamboo flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.06, "release": 0.28, "brightness": 0.4, "breath": 0.5, "chiff": 0.12, "vibratoDepth": 14, "vibratoRate": 4.6}}, "mix": {"gainDb": 4.708, "pan": 0.04, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "erhu", "name": "Erhu (dan nhi)", "kind": "notes", "instrument": {"preset": "erhu", "params": {"attack": 0.09, "release": 0.25, "brightness": 0.45, "glide": 0.11, "noise": 0.07, "vibratoDepth": 22}}, "mix": {"gainDb": 4.708, "pan": -0.22, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "zither", "name": "Zither (dan tranh)", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.68, "decay": 5, "release": 0.6, "body": 0.4}}, "mix": {"gainDb": -1.292, "pan": 0.24, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "bamboo", "name": "Bamboo xylophone (t'rung)", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.4}}, "mix": {"gainDb": 0.708, "pan": 0.42, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "strings", "name": "Strings, far back", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.3, "release": 0.9, "vibrato": 8}}, "mix": {"gainDb": -5.292, "pan": -0.06, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.4}}, "mix": {"gainDb": 1.708, "pan": 0, "reverbSend": 0.14, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.5, "preDelayMs": 28, "damping": 0.45, "wet": 0.24},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "prelude",
+      "name": "Prelude: zither, then the flute gives the turn",
+      "bars": [
+        {
+          "zither": "r/8;pedal=down C4/16@0.34 Eb4/16@0.4 F4/16@0.42 Ab4/16@0.46 Bb4/16@0.5 C5/16@0.54 Eb5/4@0.62 r/8 Bb4/16@0.36 Ab4/16@0.3 v2: Ab2+Eb3+Bb3/1@0.56;arp=up",
+          "bar": "Abadd9"
+        },
+        {
+          "flute": "r/4 Eb5/2.@0.46",
+          "zither": "r/16;pedal=change Db4/16@0.36 F4/16@0.4 Ab4/16@0.44 C5/4@0.46 r/4 Ab4/8@0.34 F4/8@0.28 v2: Ab2/2.@0.5 r/4",
+          "bar": "Dbmaj7/Ab"
+        },
+        {
+          "flute": "F5/8@0.44 Eb5/8@0.42 C5/2@0.5 r/4",
+          "zither": "r/2;pedal=change r/8 Eb4/16@0.36 F4/16@0.42 Ab4/8@0.48 Bb4/8@0.42 v2: Ab2+Eb3/1@0.48;arp=up",
+          "strings": "r/2 Eb3+Ab3/2@0.3",
+          "bar": "Abadd9"
+        },
+        {
+          "zither": "r/8;pedal=change Bb3/8@0.38 Db4/8@0.42 Eb4/8@0.46 Ab4/4@0.54 Bb5/32@0.4 Ab5/32@0.45 F5/32@0.5 Eb5/32@0.47 C5/32@0.44 Bb4/32@0.4 Ab4/32@0.37 F4/32@0.34 v2: Eb2+Eb3/1@0.52;arp=up",
+          "strings": "Eb3+Ab3+Db4/1@0.36",
+          "bar": "Eb7sus4"
+        }
+      ]
+    },
+    {
+      "id": "theme",
+      "name": "A: the theme over zither ripples",
+      "bars": [
+        {
+          "flute": "Eb5/4.@0.62 F5/16@0.5 Eb5/16@0.48 C5/4@0.52 Eb5/4@0.58",
+          "zither": "r/16;pedal=change Eb3/16@0.4 Ab3/16@0.42 Bb3/16@0.44 C4/16@0.48 Eb4/16@0.5 C4/16@0.43 Bb3/16@0.36 Ab3/8@0.34 r/8 Eb4/8@0.4 C4/8@0.34 v2: Ab2/1@0.6",
+          "strings": "Eb3+Bb3+C4/1@0.4",
+          "bar": "Abadd9"
+        },
+        {
+          "flute": "Bb4/2.@0.52 r/4",
+          "zither": "r/4;pedal=change r/16 Eb3/16@0.36 Bb3/16@0.4 Eb4/16@0.44 F4/16@0.44 G4/16@0.5 Bb4/8@0.54 Eb5/8@0.6 Bb4/16@0.42 G4/16@0.34 v2: G2/1@0.54",
+          "strings": "G3+Bb3+Eb4/1@0.38",
+          "bar": "Eb/G"
+        },
+        {
+          "flute": "Eb5/4.@0.64 F5/16@0.52 Ab5/16@0.58 Bb5/4@0.7 Ab5/4@0.6",
+          "zither": "r/16;pedal=change C3/16@0.38 Ab3/16@0.41 C4/16@0.44 Eb4/8@0.48 C4/8@0.4 r/8 Ab3/8@0.38 C4/8@0.4 F4/8@0.44 v2: F2/1@0.58",
+          "strings": "Ab3+C4+Eb4/1@0.42",
+          "bar": "Fm7"
+        },
+        {
+          "flute": "F5/2.@0.56 r/4",
+          "zither": "r/8;pedal=change Ab3/8@0.4 C4/8@0.44 F4/8@0.48 Ab4/4@0.52 C5/16@0.56 Ab4/16@0.49 F4/16@0.43 C4/16@0.36 v2: Db3/1@0.56",
+          "strings": "Ab3+C4+F4/2@0.42 Ab3+C4+F4/2@0.46",
+          "bar": "Dbmaj7"
+        },
+        {
+          "flute": "Ab5/4.@0.66 Bb5/8@0.72 C6/2~@0.84",
+          "zither": "r/8;pedal=change Ab3/8@0.44 Eb4/8@0.49 Ab4/8@0.54 C4/16@0.44 Eb4/16@0.49 Ab4/16@0.53 Bb4/16@0.58 Eb5/8@0.62 Bb4/8@0.48 v2: C3/1@0.6",
+          "strings": "C4+Eb4+Ab4/2@0.48 C4+Eb4+Ab4/2@0.56",
+          "bass": "C3/2@0.62;pizz r/4 Eb3/4@0.46",
+          "bar": "Ab/C"
+        },
+        {
+          "flute": "C6/4@0.84 Bb5/8@0.68 Ab5/8@0.62 F5/4.@0.6 r/8",
+          "zither": "r/16;pedal=change Ab3/16@0.44 C4/16@0.48 F4/16@0.52 Ab4/8@0.54 C5/8@0.56 r/4 r/8 F4/16@0.42 C4/16@0.34 v2: Db3/1@0.58",
+          "strings": "C4+F4+Ab4/1@0.52",
+          "bass": "Db3/2@0.6 r/8 Ab2/8@0.42 F2/4@0.46",
+          "bar": "Dbmaj7"
+        },
+        {
+          "flute": "Eb5/4.@0.6 F5/16@0.5 Eb5/16@0.48 C5/4@0.52 Bb4/4@0.46",
+          "zither": "Bb2+F3+Ab3+Db4/2@0.5;pedal=change;arp=up Eb3+Bb3+Db4+Ab4/2@0.44;pedal=change;arp=up",
+          "strings": "Db4+F4+Ab4/2@0.46 Db4+Eb4+Ab4/2@0.4",
+          "bass": "Bb2/2@0.56 Eb2/2@0.52",
+          "bar": "Bbm7 Eb7sus4@3"
+        },
+        {
+          "flute": "Ab4/2.@0.44 r/4",
+          "erhu": "r/2 Ab4/2~@0.34",
+          "zither": "r/8;pedal=change Eb3/16@0.36 Ab3/16@0.4 C4/8@0.42 Bb3/8@0.34 Eb4/2@0.34 v2: Ab2/1@0.5",
+          "strings": "Ab3+C4+Eb4/2@0.36 Ab3+C4+Eb4/2@0.28",
+          "bass": "Ab2/2.@0.5 r/4",
+          "bar": "Ab"
+        }
+      ]
+    },
+    {
+      "id": "nam",
+      "name": "B: the turn in the Nam scale, erhu, then flute",
+      "bars": [
+        {
+          "erhu": "Ab4/4.@0.5 Gb4/16@0.44 Ab4/16@0.48 B4/4@0.6 Ab4/4@0.5",
+          "zither": "r/8;pedal=change Eb5/8@0.36 Ab5/8@0.42 r/8 r/2 v2: E2+E3/1@0.5;arp=up",
+          "bamboo": "r/2 r/8 B3/8@0.4 Eb4/8@0.46 r/8",
+          "strings": "E3+B3+Eb4/1@0.36",
+          "bass": "E2/1@0.42;arco",
+          "bar": "Fbmaj7"
+        },
+        {
+          "erhu": "Gb4/2.@0.48 r/4",
+          "zither": "r/2;pedal=change Eb5/16@0.5 Db5/16@0.45 B4/16@0.41 Ab4/16@0.36 Gb4/4@0.4 v2: Eb3/1@0.44",
+          "bamboo": "r/8 B3/8@0.44 Eb4/8@0.4 r/8 Gb3/4@0.38 r/4",
+          "strings": "Eb3+Gb3+B3/1@0.36",
+          "bass": "Eb2/1@0.4",
+          "bar": "Cb/Eb"
+        },
+        {
+          "erhu": "Ab4/4.@0.54 B4/16@0.5 Db5/16@0.56 Eb5/4@0.68 Db5/4@0.6",
+          "zither": "r/8;pedal=change E5/8@0.4 Ab5/8@0.44 r/8 r/2 v2: Db3+Ab3/1@0.48;arp=up",
+          "bamboo": "r/8 Ab3/8@0.42 Db4/8@0.44 r/8 Ab3/8@0.4 Db4/8@0.45 E4/8@0.5 Db4/8@0.42",
+          "strings": "Db3+Ab3+E4/1@0.42",
+          "bass": "Db2/1@0.44",
+          "bar": "Dbm7"
+        },
+        {
+          "flute": "r/2 Db5/8@0.46 Eb5/8@0.53 Gb5/8@0.61 Ab5/8@0.68",
+          "erhu": "B4/2.@0.56 r/4",
+          "zither": "r/4;pedal=change B3/16@0.4 Eb4/16@0.44 Gb4/16@0.48 Ab4/16@0.52 B4/4@0.5 r/4 v2: B2/1@0.5",
+          "bamboo": "r/8 Gb3/8@0.42 Eb4/8@0.44 r/8 B3/16@0.4 Eb4/16@0.46 Gb4/16@0.52 Eb4/16@0.46 Gb4/8@0.52 Ab4/8@0.58",
+          "strings": "B2+Gb3+Eb4/2@0.42 B2+Gb3+Eb4/2@0.52",
+          "bass": "B2/1@0.5",
+          "bar": "Abm7/Cb"
+        },
+        {
+          "flute": "Ab5/16@0.5;acciaccatura B5/4.@0.84 Db6/16@0.72 B5/16@0.7 Ab5/4@0.72 B5/4@0.82",
+          "erhu": "r/4 Ab4/4@0.3 B4/4@0.36 Eb5/4@0.42",
+          "zither": "r/16;pedal=change B2/16@0.48 E3/16@0.51 Ab3/16@0.54 B3/16@0.54 Eb4/16@0.57 Ab4/16@0.61 B4/16@0.64 Eb5/8@0.66 r/8 Ab4/16@0.52 Eb4/16@0.49 B3/16@0.45 Ab3/16@0.42 v2: E2/1@0.66",
+          "bamboo": "Ab3/8@0.44 B3/8@0.49 Eb4/8@0.54 r/8 Ab3/8@0.44 B3/8@0.49 Eb4/8@0.54 r/8",
+          "strings": "E3+B3+Eb4+Ab4/1@0.6",
+          "bass": "E2/2@0.58 E2/2@0.52",
+          "bar": "Fbmaj7"
+        },
+        {
+          "flute": "Db6/2.@0.92 r/4",
+          "erhu": "Db5/2@0.42 Bb4/2@0.4",
+          "zither": "r/16;pedal=change Db3/16@0.5 Gb3/16@0.53 Bb3/16@0.56 Db4/16@0.56 Gb4/16@0.59 Ab4/16@0.63 Bb4/16@0.66 Db5/16@0.64 Ab4/16@0.58 Gb4/16@0.52 Db4/16@0.46 Bb4/16@0.5 Db5/16@0.56 Gb5/16@0.62 Ab5/16@0.68 v2: Gb2/1@0.68",
+          "bamboo": "Bb3/8@0.46 Db4/8@0.51 Gb4/8@0.56 r/8 Gb4/16@0.54 Db4/16@0.49 Bb3/16@0.45 Db4/16@0.4 r/4",
+          "strings": "Gb3+Db4+Ab4+Bb4/2@0.62 Gb3+Db4+Ab4+Bb4/2@0.56",
+          "bass": "Gb2/1@0.6",
+          "bar": "Gbadd9"
+        },
+        {
+          "flute": "B5/4@0.74 Ab5/8@0.64 Gb5/8@0.58 Eb5/4@0.56 Db5/4@0.48",
+          "erhu": "Ab4/2@0.34 E4/2@0.28",
+          "zither": "r/8;pedal=change Ab3/8@0.44 B3/8@0.46 E4/8@0.48 Ab4/4@0.44 r/4 v2: Db3/1@0.54",
+          "bamboo": "r/2 r/8 E4/8@0.38 r/8 Db4/8@0.34",
+          "strings": "E3+B3+Db4+Ab4/1@0.46",
+          "bass": "Db2/1@0.48",
+          "bar": "Dbm7"
+        },
+        {
+          "flute": "Bb4/2.@0.42 r/4",
+          "zither": "r/4;pedal=change Bb3/16@0.36 Eb4/16@0.41 Ab4/16@0.45 Bb4/16@0.5 G4/4@0.44;pedal=change Bb5/32@0.38 Ab5/32@0.43 G5/32@0.48 Eb5/32@0.44 C5/32@0.41 Bb4/32@0.37 G4/32@0.34 Eb4/32@0.3 v2: Eb2+Eb3/1@0.5;arp=up",
+          "strings": "Bb3+Eb4+Ab4/2@0.38 Bb3+Eb4+G4/2@0.32",
+          "bass": "Eb2/2.@0.4 r/4",
+          "bar": "Ebsus4 Eb@3"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "A': the theme home, erhu in canon",
+      "mix": {"erhu": {"gainDb": -3}},
+      "bars": [
+        {
+          "flute": "Eb5/4.@0.56 F5/16@0.46 Eb5/16@0.44 C5/4@0.48 Eb5/4@0.54",
+          "zither": "r/16;pedal=change Eb3/16@0.38 Ab3/16@0.41 C4/16@0.44 Eb4/16@0.46 F4/16@0.5 Eb4/16@0.43 C4/16@0.36 Ab3/4@0.36 r/4 v2: Ab2/1@0.58",
+          "strings": "Eb3+Bb3+C4/1@0.34",
+          "bar": "Abadd9"
+        },
+        {
+          "flute": "Bb4/2.@0.5 r/4",
+          "erhu": "r/4 Eb4/4.@0.5 F4/16@0.44 Eb4/16@0.42 Bb3/4@0.42",
+          "zither": "r/8;pedal=change Bb3/16@0.38 Eb4/16@0.42 G4/4@0.46 r/4 Eb5/16@0.48 C5/16@0.43 Bb4/16@0.39 G4/16@0.34 v2: G2/1@0.54",
+          "bamboo": "r/2 r/8 Eb4/8@0.36 r/8 G4/8@0.4",
+          "strings": "Eb3+Bb3+Eb4/1@0.36",
+          "bass": "G2/2@0.52;pizz r/2",
+          "bar": "Eb/G"
+        },
+        {
+          "flute": "C5/16@0.42;acciaccatura Eb5/4.@0.64 F5/16@0.54 Ab5/16@0.6 Bb5/4@0.74 Ab5/4@0.64",
+          "erhu": "C4/2@0.42 Eb4/4@0.44 F4/4@0.48",
+          "zither": "r/16;pedal=change C3/16@0.42 F3/16@0.45 Ab3/16@0.48 C4/16@0.48 Eb4/16@0.51 Ab4/16@0.54 Eb4/16@0.44 C4/8@0.42 r/8 Eb4/8@0.44 Ab4/8@0.5 v2: F2/1@0.62",
+          "bamboo": "r/8 Ab3/8@0.38 C4/8@0.42 r/8 r/4 r/8 C4/8@0.42",
+          "strings": "Ab3+C4+Eb4/1@0.44",
+          "bass": "F2/4.@0.6 C3/8@0.44 F2/2@0.5",
+          "bar": "Fm7"
+        },
+        {
+          "flute": "F5/4@0.66 Ab5/8@0.7 Bb5/8@0.76 C6/2@0.9",
+          "erhu": "Ab4/2@0.54 F4/4@0.5 Ab4/4@0.54",
+          "zither": "r/16;pedal=change Ab3/16@0.46 C4/16@0.5 F4/16@0.54 Ab4/8@0.54 F4/8@0.46 Ab3/16@0.5 C4/16@0.55 F4/16@0.59 Ab4/16@0.64 C5/8@0.66 Eb5/8@0.6 v2: Db3/1@0.64",
+          "bamboo": "r/4 F4/8@0.42 Ab4/8@0.48 r/8 C4/8@0.44 F4/8@0.48 Ab4/8@0.52",
+          "strings": "Ab3+C4+F4/2@0.5 C4+F4+Ab4/2@0.6",
+          "bass": "Db3/4.@0.62 Ab2/8@0.46 Db3/2@0.56",
+          "bar": "Dbmaj7"
+        },
+        {
+          "flute": "B5/4@0.8 Bb5/8@0.68 Ab5/8@0.62 E5/4.@0.66 r/8",
+          "erhu": "Ab4/2@0.5 Db5/4@0.52 B4/4@0.5",
+          "zither": "r/8;pedal=change Ab3/8@0.44 B3/8@0.47 E4/8@0.5 Ab4/4@0.5 r/8 Ab3/8@0.36 v2: Db3/1@0.58",
+          "bamboo": "r/2 r/8 E4/8@0.42 r/4",
+          "strings": "B3+E4+Ab4/1@0.5",
+          "bass": "Db3/2@0.56 Db2/2@0.48",
+          "bar": "Dbm7"
+        },
+        {
+          "flute": "Eb5/4.@0.6 F5/16@0.48 Eb5/16@0.46 C5/4@0.5 Bb4/4@0.42",
+          "erhu": "C5/2@0.46 G4/2@0.36",
+          "zither": "Eb3+Ab3+C4+Eb4/2@0.46;pedal=change;arp=up Eb3+Bb3+Db4+G4/2@0.4;pedal=change;arp=up",
+          "strings": "Ab3+Eb4+Ab4/2@0.42 Bb3+Db4+G4/2@0.34",
+          "bass": "Eb2/2@0.52 Eb2/2@0.44",
+          "bar": "ramp=60:3 Ab/Eb Eb7@3"
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "name": "Close: the turn passes to the zither",
+      "mix": {"erhu": {"gainDb": -3}},
+      "bars": [
+        {
+          "flute": "Ab4/2.@0.42 r/4",
+          "erhu": "Eb4/2.@0.3 r/4",
+          "zither": "r/8;pedal=change Eb3/8@0.36 Ab3/8@0.4 C4/8@0.44 Eb4/4@0.42 F5/16@0.5 Eb5/16@0.44 C5/8@0.42 v2: Ab2/1@0.5",
+          "strings": "Ab3+C4+Eb4/1@0.32",
+          "bass": "Ab2/1@0.36;arco",
+          "bar": "Ab"
+        },
+        {
+          "flute": "Eb5/1@0.4",
+          "zither": "Ab2+Eb3+Bb3+C4+F4+Ab4/1@0.46;pedal=change;arp=up",
+          "strings": "Eb3+Bb3+C4/1@0.28",
+          "bass": "Ab2/1@0.3",
+          "bar": "Ab6/9"
+        }
+      ]
+    }
+  ]
+}

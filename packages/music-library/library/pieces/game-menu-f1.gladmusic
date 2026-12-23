@@ -1,0 +1,259 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Lantern Save Point",
+    "authors": [{"name": "Claude Fable 5.2 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 84, "key": "C# minor", "timeSig": [4, 4]},
+  "seed": 8417,
+  "form": ["a", "b", "a2"],
+  "tracks": [
+    {"id": "piano", "name": "Motif piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.42, "decay": 1.3, "release": 0.45}}, "mix": {"gainDb": -9.411, "pan": -0.08, "reverbSend": 0.42, "mute": false, "solo": false}},
+    {"id": "celesta", "name": "Celesta answers", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.4, "decay": 1.3, "release": 0.3}}, "mix": {"gainDb": -15.911, "pan": -0.3, "reverbSend": 0.5, "mute": false, "solo": false}},
+    {"id": "pad", "name": "Pad bed", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 8, "harmonics": 4, "rolloff": 2, "attack": 0.7, "release": 1.6}}, "mix": {"gainDb": -17.911, "pan": 0.1, "reverbSend": 0.5, "mute": false, "solo": false}},
+    {"id": "pluck", "name": "Pluck arpeggio", "kind": "notes", "instrument": {"preset": "pluck", "params": {"harmonics": 5, "baseDecay": 3.4, "decaySlope": 2.4, "release": 0.3}}, "mix": {"gainDb": -17.411, "pan": 0.32, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Deep bass", "kind": "notes", "instrument": {"preset": "bass", "params": {"second": 0.2, "decay": 0.75, "release": 0.12}}, "mix": {"gainDb": -10.911, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}},
+    {"id": "kick", "name": "Soft kick", "kind": "auto", "role": "drums", "pattern": "drums steps=0.72,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "kickDrum", "params": {"brightness": 0.35}}, "mix": {"gainDb": -11.911, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}},
+    {"id": "rim", "name": "Rim snare", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.6,0,0,0", "instrument": {"preset": "snareDrum", "params": {"decay": 0.7, "brightness": 0.4}}, "mix": {"gainDb": -21.411, "pan": 0.14, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "hat", "name": "Soft hat", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0.34,0,0,0,0,0,0,0,0.4,0,0,0", "instrument": {"preset": "hiHat", "params": {"decay": 0.6, "brightness": 0.4}}, "mix": {"gainDb": -24.411, "pan": -0.24, "reverbSend": 0.1, "mute": false, "solo": false}},
+    {"id": "shaker", "name": "Shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0.5,0,0.24,0.4,0.22,0,0.44,0,0.24,0,0.26,0,0.42,0,0.24,0.3", "instrument": {"preset": "shaker", "params": {"brightness": 0.4}}, "mix": {"gainDb": -28.411, "pan": 0.36, "reverbSend": 0.12, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.4, "preDelayMs": 22, "damping": 0.5, "wet": 0.5},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A",
+      "patterns": {
+        "kick": "drums steps=0.72,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+        "rim": "silent",
+        "hat": "drums steps=0,0,0,0,0.34,0,0,0,0,0,0,0,0.4,0,0,0",
+        "shaker": "silent"
+      },
+      "bars": [
+        {
+          "piano": "G#4/8@0.6;pedal=change C#5/8@0.68 D#5/4.@0.84 E5/8@0.7 B4/4@0.58",
+          "pad": "E3+B3+D#4+G#4/1@0.6",
+          "pluck": "C#4/4.@0.5 G#4/4.@0.38 B4/4@0.44",
+          "bass": "C#2/1@0.84",
+          "bar": "C#m9"
+        },
+        {
+          "piano": "G#4/2.@0.62;pedal=change r/4",
+          "pad": "E3+A3+C#4+G#4/1@0.6",
+          "pluck": "C#4/4.@0.5 G#4/4.@0.38 E4/4@0.44",
+          "bass": "A1/1@0.84",
+          "bar": "Amaj7"
+        },
+        {
+          "piano": "G#4/8@0.58;pedal=change B4/8@0.66 F#5/4.@0.82 E5/8@0.68 B4/4@0.56",
+          "pad": "E3+B3+F#4+G#4/1@0.6",
+          "pluck": "B3/4.@0.5 E4/4.@0.38 F#4/4@0.44",
+          "bass": "E2/1@0.84",
+          "bar": "Eadd9"
+        },
+        {
+          "piano": "C#5/2.@0.6;pedal=change r/4",
+          "celesta": "r/2 F#5/8@0.42 B5/8@0.5 E6/4@0.58",
+          "pad": "F#3+B3+E4+F#4/1@0.6",
+          "pluck": "B3/4.@0.5 F#4/4.@0.38 E4/4@0.44",
+          "bass": "B1/1@0.84",
+          "bar": "Bsus4"
+        },
+        {
+          "piano": "G#4/8@0.64;pedal=change C#5/8@0.72 D#5/4.@0.88 E5/8@0.78 G#5/4@0.86",
+          "pad": "E3+B3+D#4+G#4/1@0.6",
+          "pluck": "C#4/8@0.52 G#4/8@0.3 B4/8@0.38 G#4/8@0.46 D#5/8@0.34 G#4/8@0.3 B4/8@0.44 G#4/8@0.32",
+          "bass": "C#2/2.@0.86 G#2/4@0.6",
+          "kick": "drums steps=0.74,0,0,0,0,0,0,0,0,0,0.42,0,0,0,0,0",
+          "hat": "drums steps=0,0,0.3,0,0,0,0.38,0,0,0,0.3,0,0,0,0.42,0",
+          "bar": "C#m9"
+        },
+        {
+          "piano": "F#5/4.@0.8;pedal=change E5/8@0.66 C#5/2@0.6",
+          "pad": "E3+A3+C#4+G#4/1~@0.6",
+          "pluck": "C#4/8@0.52 E4/8@0.3 G#4/8@0.38 E4/8@0.46 A4/8@0.34 E4/8@0.3 G#4/8@0.44 E4/8@0.32",
+          "bass": "A1/2.@0.86 E2/4@0.6",
+          "kick": "drums steps=0.74,0,0,0,0,0,0,0,0,0,0.42,0,0,0,0,0",
+          "hat": "drums steps=0,0,0.3,0,0,0,0.38,0,0,0,0.3,0,0,0,0.42,0",
+          "bar": "Amaj7"
+        },
+        {
+          "piano": "C#5/8@0.66;pedal=change E5/8@0.74 G#5/4.@0.9 F#5/8@0.76 E5/4@0.68",
+          "pad": "E3+A3+C#4+G#4/1@0.6",
+          "pluck": "C#4/8@0.52 E4/8@0.3 G#4/8@0.38 E4/8@0.46 A4/8@0.34 E4/8@0.3 G#4/8@0.44 E4/8@0.32",
+          "bass": "F#2/2.@0.86 C#2/4@0.6",
+          "kick": "drums steps=0.74,0,0,0,0,0,0,0,0,0,0.42,0,0,0,0,0",
+          "hat": "drums steps=0,0,0.3,0,0,0,0.38,0,0,0,0.3,0,0,0,0.42,0",
+          "bar": "F#m9"
+        },
+        {
+          "piano": "E5/2@0.7;pedal=change D#5/2@0.6;pedal=change",
+          "pad": "F#3+B3+E4+F#4/2@0.6 F#3+B3+D#4+F#4/2@0.56",
+          "pluck": "B3/8@0.52 E4/8@0.3 F#4/8@0.38 E4/8@0.46 B4/8@0.34 D#4/8@0.3 F#4/8@0.44 D#4/8@0.32",
+          "bass": "B1/2@0.86 B1/4.@0.72 F#2/8@0.6",
+          "kick": "drums steps=0.74,0,0,0,0,0,0,0,0,0,0.42,0,0,0,0,0",
+          "rim": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.6,0,0,0",
+          "hat": "drums steps=0,0,0.3,0,0,0,0.36,0,0,0,0.34,0,0.3,0,0.44,0.3",
+          "bar": "Bsus4 B@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B",
+      "patterns": {
+        "kick": "drums steps=0.84,0,0,0,0,0,0.6,0,0,0,0,0,0,0,0,0",
+        "rim": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.6,0,0,0",
+        "hat": "drums steps=0.3,0,0.46,0,0.28,0,0.5,0,0.3,0,0.44,0,0.28,0,0.52,0",
+        "shaker": "drums steps=0.5,0,0.24,0.4,0.22,0,0.44,0,0.24,0,0.26,0,0.42,0,0.24,0.3"
+      },
+      "bars": [
+        {
+          "piano": "G#5/8@0.66;pedal=change C#6/8@0.74 D#6/4.@0.9 E6/8@0.76 B5/4@0.64",
+          "pad": "E3+B3+C#4+G#4/1@0.74",
+          "pluck": "C#4/8@0.66 G#4/8@0.36 B4/8@0.44 G#4/8@0.6 C#5/8@0.42 G#4/8@0.36 B4/8@0.58 E4/8@0.4",
+          "bass": "A1/4.@0.92 A1/4.@0.7 E2/4@0.64",
+          "bar": "Amaj9"
+        },
+        {
+          "piano": "G#5/2.@0.66;pedal=change r/4",
+          "pad": "E3+B3+F#4+G#4/1@0.74",
+          "pluck": "B3/8@0.66 F#4/8@0.36 G#4/8@0.44 F#4/8@0.6 B4/8@0.42 F#4/8@0.36 G#4/8@0.58 E4/8@0.4",
+          "bass": "E2/4.@0.92 E2/4.@0.7 B2/4@0.64",
+          "bar": "Eadd9"
+        },
+        {
+          "piano": "A5/8@0.66;pedal=change C#6/8@0.74 E6/4.@0.9 F#6/8@0.8 C#6/4@0.66",
+          "pad": "E3+A3+C#4+G#4/1@0.74",
+          "pluck": "C#4/8@0.66 G#4/8@0.36 A4/8@0.44 G#4/8@0.6 C#5/8@0.42 G#4/8@0.36 A4/8@0.58 E4/8@0.4",
+          "bass": "F#2/4.@0.92 F#2/4.@0.7 C#2/4@0.64",
+          "bar": "F#m9"
+        },
+        {
+          "piano": "D#6/2@0.74;pedal=change B5/4@0.6 r/4",
+          "pad": "D#3+B3+D#4+F#4/1@0.74",
+          "pluck": "B3/8@0.66 F#4/8@0.36 G#4/8@0.44 F#4/8@0.6 B4/8@0.42 F#4/8@0.36 G#4/8@0.58 D#4/8@0.4",
+          "bass": "G#2/4.@0.92 G#2/4.@0.7 D#2/4@0.64",
+          "kick": "drums steps=0.84,0,0,0,0,0,0.6,0,0,0,0,0,0,0,0.38,0",
+          "rim": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.62,0,0,0.3",
+          "bar": "G#m7"
+        },
+        {
+          "piano": "G#5/8@0.7;pedal=change C#6/8@0.78 D#6/4.@0.94 E6/8@0.84 G#6/4@0.92",
+          "pad": "E3+A3+C#4+G#4/1@0.74",
+          "pluck": "E4/8@0.66 A4/8@0.36 C#5/8@0.44 A4/8@0.6 G#4/8@0.42 A4/8@0.36 C#5/8@0.58 G#4/8@0.4",
+          "bass": "A2/4.@0.92 A2/4.@0.7 E2/4@0.64",
+          "bar": "Amaj7"
+        },
+        {
+          "piano": "F#6/4.@0.84;pedal=change E6/8@0.7 B5/2@0.64",
+          "pad": "E3+B3+E4+G#4/1@0.74",
+          "pluck": "E4/8@0.66 B4/8@0.36 E5/8@0.44 B4/8@0.6 G#4/8@0.42 B4/8@0.36 E5/8@0.58 G#4/8@0.4",
+          "bass": "G#2/4.@0.92 G#2/4.@0.7 D#2/4@0.64",
+          "bar": "E/G#"
+        },
+        {
+          "piano": "C#6/4@0.7;pedal=change A5/4@0.62 G#5/2@0.66",
+          "pad": "E3+A3+C#4+G#4/1@0.74",
+          "pluck": "E4/8@0.66 A4/8@0.36 C#5/8@0.44 A4/8@0.6 G#4/8@0.42 A4/8@0.36 C#5/8@0.58 G#4/8@0.4",
+          "bass": "F#2/4.@0.92 F#2/4.@0.7 C#2/4@0.64",
+          "bar": "F#m9"
+        },
+        {
+          "piano": "F#5/2.@0.6;pedal=change r/4",
+          "pad": "F#3+B3+E4+F#4/1@0.74",
+          "pluck": "B3/8@0.66 F#4/8@0.36 B4/8@0.44 F#4/8@0.6 C#5/8@0.42 F#4/8@0.36 B4/8@0.58 E4/8@0.4",
+          "bass": "B1/4.@0.92 B1/4.@0.7 F#2/4@0.64",
+          "kick": "drums steps=0.72,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "rim": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.6,0,0,0",
+          "hat": "drums steps=0,0,0.3,0,0,0,0.38,0,0,0,0.3,0,0,0,0.42,0",
+          "shaker": "silent",
+          "bar": "Bsus4"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A'",
+      "patterns": {
+        "kick": "drums steps=0.72,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+        "rim": "silent",
+        "hat": "drums steps=0,0,0,0,0.34,0,0,0,0,0,0,0,0.4,0,0,0",
+        "shaker": "silent"
+      },
+      "bars": [
+        {
+          "piano": "G#4/8@0.56;pedal=change C#5/8@0.64 D#5/4.@0.8 E5/8@0.66 B4/4@0.54",
+          "pad": "E3+B3+D#4+G#4/1@0.56",
+          "pluck": "C#4/4.@0.5 G#4/4.@0.38 B4/4@0.44",
+          "bass": "C#2/1@0.84",
+          "bar": "C#m9"
+        },
+        {
+          "piano": "G#4/2.@0.56;pedal=change r/4",
+          "celesta": "r/2 C#6/8@0.6 B5/8@0.5 G#5/4@0.56",
+          "pad": "E3+A3+C#4+G#4/1@0.56",
+          "pluck": "C#4/4.@0.5 G#4/4.@0.38 E4/4@0.44",
+          "bass": "A1/1@0.84",
+          "bar": "Amaj7"
+        },
+        {
+          "piano": "G#4/8@0.54;pedal=change B4/8@0.6 F#5/2.@0.76",
+          "pad": "E3+B3+F#4+G#4/1@0.56",
+          "pluck": "B3/4.@0.5 E4/4.@0.38 F#4/4@0.44",
+          "bass": "E2/1@0.84",
+          "bar": "Eadd9"
+        },
+        {
+          "piano": "r/1;pedal=up",
+          "celesta": "r/4 F#6/8@0.62 E6/8@0.52 C#6/2@0.58",
+          "pad": "F#3+B3+E4+F#4/1@0.56",
+          "pluck": "B3/4.@0.5 F#4/4.@0.38 E4/4@0.44",
+          "bass": "B1/1@0.84",
+          "kick": "drums steps=0.72,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "hat": "silent",
+          "bar": "Bsus4"
+        },
+        {
+          "piano": "G#4/8@0.6;pedal=change C#5/8@0.68 D#5/4.@0.84 E5/8@0.74 G#5/4@0.8",
+          "pad": "E3+B3+D#4+G#4/1@0.56",
+          "pluck": "C#4/4.@0.5 G#4/4.@0.38 B4/4@0.44",
+          "bass": "C#2/1@0.84",
+          "bar": "C#m9"
+        },
+        {
+          "piano": "F#5/4.@0.74;pedal=change E5/8@0.62 B4/2@0.56",
+          "celesta": "r/2 G#5/8@0.46 B5/8@0.54 E6/4@0.62",
+          "pad": "E3+B3+E4+G#4/1@0.56",
+          "pluck": "B3/4.@0.5 G#4/4.@0.38 E4/4@0.44",
+          "bass": "G#1/1@0.84",
+          "bar": "E/G#"
+        },
+        {
+          "piano": "C#5/2.@0.58;pedal=change r/4",
+          "celesta": "D#6/4.@0.66 C#6/8@0.54 G#5/2@0.56",
+          "pad": "E3+A3+C#4+G#4/1@0.56",
+          "pluck": "C#4/4.@0.5 E4/4.@0.38 G#4/4@0.44",
+          "bass": "A1/1@0.84",
+          "bar": "Amaj7"
+        },
+        {
+          "piano": "E5/2@0.64;pedal=change D#5/4@0.56;pedal=change B4/8@0.46 F#4/8@0.5",
+          "pad": "F#3+B3+E4+F#4/2@0.56 F#3+B3+D#4+F#4/2@0.52",
+          "pluck": "B3/4.@0.5 F#4/4.@0.38 D#4/4@0.44",
+          "bass": "B1/2@0.86 B1/4.@0.72 F#2/8@0.6",
+          "kick": "drums steps=0.74,0,0,0,0,0,0,0,0,0,0.42,0,0,0,0,0",
+          "hat": "drums steps=0,0,0.3,0,0,0,0.36,0,0,0,0.34,0,0.3,0,0.44,0.3",
+          "bar": "Bsus4 B@3"
+        }
+      ]
+    }
+  ]
+}

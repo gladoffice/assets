@@ -1,0 +1,217 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Slate Windowsill",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 103, "key": "Eb minor", "timeSig": [4, 4]},
+  "seed": 191222,
+  "form": ["intro", "verse", "refrain", "middle", "return", "refrain2", "coda"],
+  "tracks": [
+    {"id": "mar", "name": "Main melody (marimba)", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.34, "decay": 2, "release": 1, "noise": 0.02}}, "mix": {"gainDb": 6.833, "pan": 0.04, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "rol", "name": "Rolled marimba", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.14, "decay": 1.6, "release": 0.5, "noise": 0}}, "mix": {"gainDb": 1.833, "pan": -0.24, "reverbSend": 0.42, "mute": false, "solo": false}},
+    {"id": "stl", "name": "Fingerpicked steel guitar", "kind": "notes", "instrument": {"preset": "steelGuitar", "params": {"brightness": 0.34, "decay": 1.4, "release": 0.9}}, "mix": {"gainDb": 2.833, "pan": -0.34, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "nyl", "name": "Nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.4, "decay": 1.6, "release": 0.9}}, "mix": {"gainDb": 2.833, "pan": 0.4, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "clr", "name": "Clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.34, "release": 0.22}}, "mix": {"gainDb": 6.833, "pan": 0.22, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "bas", "name": "Double bass (plucked)", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.36, "release": 0.4}}, "mix": {"gainDb": 2.333, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.4, "preDelayMs": 22, "damping": 0.5, "wet": 0.42},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.15
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: the guitar alone",
+      "bars": [
+        {
+          "stl": "r/4 Bb3/8@0.21 F4/8@0.35 r/8 Gb3/4.@0.36 v2: Eb3/2@0.7 Bb2/2@0.24",
+          "bar": "Ebmadd9"
+        },
+        {
+          "stl": "r/4 Ab3/8@0.2 Db4/8@0.47 r/8 F4/4.@0.35 v2: Eb3/2@0.68 Ab2/2@0.19",
+          "bar": "Db/Eb"
+        }
+      ]
+    },
+    {
+      "id": "verse",
+      "name": "Verse: three steps down, a leap of a fifth, then of a sixth",
+      "bars": [
+        {
+          "mar": "Gb4/4@0.55 F4/8@0.4 Eb4/4.@0.46 Bb4/4~@0.65",
+          "stl": "r/8 Bb3/4.@0.18 r/8 F3/8@0.36 Gb3/4@0.36 v2: Eb3/2@0.68 Bb2/2@0.24",
+          "bar": "Ebm9"
+        },
+        {
+          "mar": "Bb4/2@0.64 r/2",
+          "stl": "r/8 Gb3/8@0.32 Bb3/8@0.21 r/8 Eb4/8@0.44 Db4/8@0.49 Bb3/4@0.22 v2: Cb3/2@0.52 Gb2/2@0.2",
+          "bar": "Cbmaj7"
+        },
+        {
+          "mar": "Ab4/4@0.56 Gb4/8@0.42 F4/4.@0.47 Db5/4~@0.69",
+          "stl": "r/8 Ab3/4.@0.19 r/8 Db4/8@0.41 Ab3/4@0.19 v2: F2/2@0.41 Db3/2@0.65",
+          "bar": "Db/F"
+        },
+        {
+          "mar": "Db5/4.@0.71 r/8 Cb5/4@0.5 Ab4/4@0.51",
+          "stl": "r/8 Eb3/8@0.53 Gb3/8@0.37 Cb4/8@0.29 r/8 Ab3/8@0.21 Cb4/8@0.27 Db4/8@0.53 v2: Ab2/2@0.31 Db3/2@0.78",
+          "bar": "Abm7 Db7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "refrain",
+      "name": "Refrain: opens to G flat, the leap widens to a seventh",
+      "bars": [
+        {
+          "mar": "Bb4/2@0.63 Ab4/8@0.5 Gb4/8@0.56 Gb4+Eb5/4~@0.48;chordVel=0.76",
+          "rol": "Bb3/32@0.12 Db4/32@0.12 Bb3/32@0.12 Db4/32@0.13 Bb3/32@0.14 Db4/32@0.14 Bb3/32@0.14 Db4/32@0.14 Bb3/32@0.13 Db4/32@0.18 Bb3/32@0.17 Db4/32@0.17 Bb3/32@0.16 Db4/32@0.18 Bb3/32@0.16 Db4/32@0.19 Bb3/32@0.19 Db4/32@0.21 Bb3/32@0.19 Db4/32@0.24 Bb3/32@0.19 Db4/32@0.25 Bb3/32@0.19 Db4/32@0.23 Bb3/32@0.22 Eb4/32@0.27 Bb3/32@0.24 Eb4/32@0.24 Bb3/32@0.24 Eb4/32@0.24 Bb3/32@0.24 Eb4/32@0.26",
+          "stl": "r/8 Ab3/8@0.21 Bb3/8@0.24 Db4/8@0.51 r/8 Bb3/8@0.21 Ab3/8@0.19 Bb3/8@0.22 v2: Gb2/2@0.39 Db3/2@0.72",
+          "bas": "Gb1/2.@0.53;pizz Db2/4@0.36",
+          "bar": "Gbadd9"
+        },
+        {
+          "mar": "Gb4+Eb5/4.@0.49;chordVel=0.76 Db5/8@0.51 Bb4/2@0.56",
+          "rol": "Bb3/32@0.26 Eb4/32@0.24 Bb3/32@0.24 Eb4/32@0.25 Bb3/32@0.21 Eb4/32@0.27 Bb3/32@0.23 Eb4/32@0.22 Bb3/32@0.21 Eb4/32@0.23 Bb3/32@0.21 Eb4/32@0.23 Bb3/32@0.2 Eb4/32@0.21 Bb3/32@0.2 Eb4/32@0.19 Gb3/32@0.18 Eb4/32@0.18 Gb3/32@0.16 Eb4/32@0.18 Gb3/32@0.16 Eb4/32@0.18 Gb3/32@0.14 Eb4/32@0.16 Gb3/32@0.14 Eb4/32@0.15 Gb3/32@0.14 Eb4/32@0.15 Gb3/32@0.11 Eb4/32@0.13 Gb3/32@0.12 Eb4/32@0.12",
+          "stl": "r/8 Gb3/8@0.35 Bb3/8@0.23 Eb4/8@0.4 r/8 Bb3/8@0.19 Gb3/4@0.33 v2: Cb3/2@0.55 Gb2/2@0.24",
+          "nyl": "r/2 r/8 Eb4/8@0.42 F4/8@0.51 Gb4/8@0.59",
+          "bas": "Cb2/2@0.48 r/8 Gb1/4.@0.34",
+          "bar": "Cbmaj7"
+        },
+        {
+          "mar": "Cb5/2@0.66 Bb4/8@0.52 Ab4/8@0.6 Gb5/4~@0.82",
+          "rol": "Cb4/32@0.11 Eb4/32@0.13 Cb4/32@0.14 Eb4/32@0.14 Cb4/32@0.15 Eb4/32@0.16 Cb4/32@0.16 Eb4/32@0.17 Cb4/32@0.16 Eb4/32@0.18 Cb4/32@0.19 Eb4/32@0.18 Cb4/32@0.19 Eb4/32@0.21 Cb4/32@0.2 Eb4/32@0.23 Cb4/32@0.22 Eb4/32@0.25 Cb4/32@0.23 Eb4/32@0.25 Cb4/32@0.21 Eb4/32@0.27 Cb4/32@0.22 Eb4/32@0.26 Cb4/32@0.23 Gb4/32@0.27 Cb4/32@0.24 Gb4/32@0.31 Cb4/32@0.26 Gb4/32@0.31 Cb4/32@0.26 Gb4/32@0.31",
+          "stl": "r/8 Gb3/8@0.37 Cb4/8@0.31 Eb4/8@0.41 r/8 Cb4/8@0.27 Gb3/8@0.36 Cb4/8@0.29 v2: Ab2/2@0.35 Eb3/2@0.63",
+          "bas": "Ab1/2.@0.53 Eb2/4@0.39",
+          "bar": "Abm9"
+        },
+        {
+          "mar": "Gb5/4.@0.8 F5/8@0.64 Eb5/8@0.55 Db5/4.@0.49",
+          "rol": "Cb4/32@0.25 Gb4/32@0.27 Cb4/32@0.27 Gb4/32@0.28 Cb4/32@0.28 Gb4/32@0.26 Cb4/32@0.26 Gb4/32@0.29 Cb4/32@0.27 Gb4/32@0.25 Cb4/32@0.23 Gb4/32@0.27 Cb4/32@0.23 F4/32@0.23 Cb4/32@0.22 F4/32@0.2 Cb4/32@0.19 F4/32@0.2 Cb4/32@0.15 F4/32@0.18 Cb4/32@0.14 F4/32@0.15 Cb4/32@0.14 F4/32@0.15 Ab3/32@0.1 F4/32@0.1 Ab3/32@0.09 F4/32@0.08 r/8",
+          "stl": "r/8 Ab3/8@0.21 Cb4/8@0.28 Db4/8@0.51 r/8 Cb4/8@0.23 Ab3/4@0.18 v2: Db3/2@0.87 Ab2/2@0.23",
+          "nyl": "r/2. Ab3/8@0.22 Cb4/8@0.31",
+          "bas": "Db2/2@0.51 r/4 Db2/8@0.31 Ab1/8@0.32",
+          "bar": "Db7sus4 Db7@3"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle: the clarinet turns the motif upside down",
+      "bars": [
+        {
+          "nyl": "E2+Cb3+Ab3+Eb4/4.@0.24;arp=up;chordVel=0.31,0.2,0.29 Cb4/8@0.18 Ab3/4@0.15 Cb4/4@0.18",
+          "clr": "Ab4/4.@0.49;(1 Bb4/8@0.56 Cb5/4@0.61 Eb4/4~@0.5",
+          "bas": "E1/1@0.47",
+          "bar": "Fbmaj7"
+        },
+        {
+          "mar": "r/2 Gb4/8@0.39 F4/8@0.33 Eb4/8@0.36 Bb4/8@0.47",
+          "nyl": "Eb3+Gb3+Cb4/4.@0.39;arp=up;chordVel=0.3,0.23 Bb3/8@0.15 Gb3/4@0.21 r/4",
+          "clr": "Eb4/2@0.49;1) r/2",
+          "bas": "Eb2/2.@0.42 r/4",
+          "bar": "Cbmaj7/Eb"
+        },
+        {
+          "nyl": "F2+Eb3+Ab3+Cb4/4.@0.28;arp=up;chordVel=0.41,0.21,0.24 Ab3/8@0.17 Cb4/4@0.21 Eb4/4@0.34",
+          "clr": "Cb4/4.@0.46;(1 Db4/8@0.49 Eb4/4@0.53 Ab4/4~@0.59",
+          "bas": "F1/2.@0.47 F2/4@0.31",
+          "bar": "Fm7b5"
+        },
+        {
+          "nyl": "Bb2+F3+Ab3+Eb4/2@0.28;arp=up;chordVel=0.36,0.22,0.33 r/4 Ab3+D4/4@0.19;chordVel=0.29",
+          "clr": "Ab4/4@0.6 F4/4@0.49 Eb4/4@0.49 D4/4@0.43;1)",
+          "bas": "Bb1/2.@0.49 Bb1/4@0.35",
+          "bar": "tempoAt=96:100,144:95 Bb7sus4 Bb7@4"
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "name": "Return: the motif in octaves on the sixth degree",
+      "bars": [
+        {
+          "mar": "Gb3+Gb4/4@0.39;chordVel=0.65 F3+F4/8@0.29;chordVel=0.49 Eb3+Eb4/4.@0.33;chordVel=0.54 Bb3+Bb4/4~@0.44;chordVel=0.72",
+          "stl": "r/8 Eb4/4.@0.37 r/8 Gb3/8@0.34 Bb3/4@0.2 v2: Cb3/2@0.54 Gb2/2@0.24",
+          "clr": "Eb4/2.@0.41 r/4",
+          "bas": "Cb2/2.@0.48 r/4",
+          "bar": "tempo=103 Cbmaj7"
+        },
+        {
+          "mar": "Bb3+Bb4/4.@0.47;chordVel=0.71 r/8 Cb5/4@0.59 Ab4/4@0.57",
+          "stl": "r/8 Gb3/8@0.39 Eb4/8@0.35 Cb4/8@0.32 r/8 Ab3/8@0.23 Cb4/8@0.31 Db4/8@0.56 v2: Ab2/2@0.31 Db3/2@0.84",
+          "clr": "r/2 Ab3/4@0.43;(1 Cb4/4@0.48",
+          "bas": "Ab1/2@0.49 Db2/4@0.43 Db2/8@0.32 F2/8@0.38",
+          "bar": "Abm9 Db7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "refrain2",
+      "name": "Refrain: all together, the leap is an octave",
+      "bars": [
+        {
+          "mar": "Db4+Bb4/2@0.47;chordVel=0.75 Db4+Ab4/8@0.36;chordVel=0.56 Bb3+Gb4/8@0.4;chordVel=0.66 Gb4+Eb5/4~@0.51;chordVel=0.87",
+          "rol": "Gb3/32@0.16 Db4/32@0.18 Gb3/32@0.16 Db4/32@0.18 Gb3/32@0.15 Db4/32@0.18 Gb3/32@0.17 Db4/32@0.21 Gb3/32@0.17 Db4/32@0.21 Gb3/32@0.2 Db4/32@0.21 Gb3/32@0.2 Db4/32@0.25 Gb3/32@0.21 Db4/32@0.22 Gb3/32@0.21 Db4/32@0.28 Gb3/32@0.22 Db4/32@0.27 Gb3/32@0.23 Db4/32@0.27 Gb3/32@0.23 Db4/32@0.28 Gb3/32@0.27 Eb4/32@0.28 Gb3/32@0.28 Eb4/32@0.28 Gb3/32@0.29 Eb4/32@0.29 Gb3/32@0.26 Eb4/32@0.31",
+          "stl": "r/8 Bb3/8@0.23 r/8 Db4/8@0.52 r/8 Ab3/8@0.22 r/8 Bb3/8@0.24 v2: Gb2/4@0.4 Db3/4@0.66 Bb2/4@0.32 Db3/4@0.66",
+          "nyl": "Gb3+Bb3+Db4+Gb4/2@0.31;arp=up;chordVel=0.22,0.34,0.31 r/2",
+          "clr": "Db4/2.@0.53;1) r/4",
+          "bas": "Gb1/4.@0.59 Gb1/8@0.33 r/4 Db2/4@0.45",
+          "bar": "Gbadd9"
+        },
+        {
+          "mar": "Gb4+Eb5/4.@0.52;chordVel=0.83 Gb4+Db5/8@0.36;chordVel=0.57 Eb4+Bb4/2@0.41;chordVel=0.66",
+          "rol": "Gb3/32@0.26 Eb4/32@0.27 Gb3/32@0.24 Eb4/32@0.27 Gb3/32@0.27 Eb4/32@0.27 Gb3/32@0.25 Eb4/32@0.28 Gb3/32@0.21 Eb4/32@0.28 Gb3/32@0.23 Eb4/32@0.23 Gb3/32@0.23 Eb4/32@0.25 Gb3/32@0.18 Eb4/32@0.24 Bb3/32@0.2 Eb4/32@0.23 Bb3/32@0.18 Eb4/32@0.22 Bb3/32@0.16 Eb4/32@0.19 Bb3/32@0.18 Eb4/32@0.17 Bb3/32@0.16 Eb4/32@0.16 Bb3/32@0.16 Eb4/32@0.18 Bb3/32@0.13 Eb4/32@0.14 Bb3/32@0.14 Eb4/32@0.14",
+          "stl": "r/8 Bb3/8@0.24 r/8 Eb4/8@0.4 r/8 Bb3/8@0.22 r/8 Gb3/8@0.37 v2: Cb3/4@0.59 Eb3/4@0.59 Gb2/4@0.31 Eb3/4@0.6",
+          "clr": "r/4 Gb4/4@0.59;(1 F4/8@0.55 Eb4/4.~@0.57",
+          "bas": "Cb2/4.@0.56 Cb2/8@0.31 r/4 Gb1/4@0.42",
+          "bar": "Cbmaj7"
+        },
+        {
+          "mar": "Eb4+Cb5/2@0.48;chordVel=0.77 Db4+Bb4/8@0.36;chordVel=0.61 Cb4+Ab4/8@0.42;chordVel=0.72 Ab4+Ab5/4~@0.56;chordVel=0.9",
+          "rol": "Cb4/32@0.14 Eb4/32@0.19 Cb4/32@0.17 Eb4/32@0.17 Cb4/32@0.18 Eb4/32@0.22 Cb4/32@0.21 Eb4/32@0.2 Cb4/32@0.2 Eb4/32@0.25 Cb4/32@0.21 Eb4/32@0.22 Cb4/32@0.22 Eb4/32@0.24 Cb4/32@0.23 Eb4/32@0.26 Cb4/32@0.25 Eb4/32@0.29 Cb4/32@0.26 Eb4/32@0.28 Cb4/32@0.25 Eb4/32@0.3 Cb4/32@0.27 Eb4/32@0.29 Cb4/32@0.29 Eb4/32@0.38 Cb4/32@0.31 Eb4/32@0.33 Cb4/32@0.34 Eb4/32@0.37 Cb4/32@0.35 Eb4/32@0.35",
+          "stl": "r/8 Cb4/8@0.31 r/8 Eb4/8@0.45 r/8 Cb4/8@0.32 r/8 Eb4/8@0.45 v2: Ab2/4@0.39 Eb3/4@0.69 Ab2/4@0.33 Gb3/4@0.49",
+          "nyl": "Ab3+Cb4+Eb4+Gb4/2@0.23;arp=up;chordVel=0.25,0.33,0.34 r/2",
+          "clr": "Eb4/2@0.58 Gb4/4@0.62 Ab4/4@0.64",
+          "bas": "Ab1/4.@0.61 Ab1/8@0.36 r/4 Eb2/4@0.51",
+          "bar": "Abm9"
+        },
+        {
+          "mar": "Ab4+Ab5/4.@0.58;chordVel=0.93 Gb4+Gb5/8@0.41;chordVel=0.69 F4+F5/8@0.37;chordVel=0.61 Db4+Db5/4.@0.35;chordVel=0.56",
+          "rol": "Cb4/32@0.3 Gb4/32@0.35 Cb4/32@0.33 Gb4/32@0.34 Cb4/32@0.3 Gb4/32@0.34 Cb4/32@0.27 Gb4/32@0.31 Cb4/32@0.28 Gb4/32@0.32 Cb4/32@0.25 Gb4/32@0.26 Cb4/32@0.26 Gb4/32@0.29 Cb4/32@0.24 Gb4/32@0.23 Cb4/32@0.22 F4/32@0.23 Cb4/32@0.19 F4/32@0.22 Cb4/32@0.18 F4/32@0.2 Cb4/32@0.16 F4/32@0.16 Ab3/32@0.14 F4/32@0.12 Ab3/32@0.1 F4/32@0.1 r/8",
+          "stl": "r/8 Cb4/8@0.3 r/8 Db4/8@0.5 r/8 Ab3/8@0.2 r/4 v2: Db3/4@0.97 Ab2/4@0.26 Db3/2@0.71",
+          "clr": "Cb5/4.@0.71 Bb4/8@0.57 Ab4/4.@0.51;1) r/8",
+          "bas": "Db2/2@0.58 r/4 Db2/4@0.33",
+          "bar": "tempoAt=96:99,144:94 Db7sus4 Db7@3"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: the steps slowly down, and no leap",
+      "bars": [
+        {
+          "mar": "Gb4/2@0.66 F4/2@0.55",
+          "stl": "Cb3+Gb3+Bb3+Eb4/2@0.31;arp=up;chordVel=0.29,0.17,0.25 Bb2+F3+Ab3+D4/2@0.19;arp=up;chordVel=0.28,0.13,0.25",
+          "clr": "Eb4/2@0.35;(1 D4/2@0.33",
+          "bas": "Cb2/2@0.36 Bb1/2@0.33",
+          "bar": "tempo=90 tempoAt=96:84 Cbmaj7 Bb7@3"
+        },
+        {
+          "mar": "Eb4/1@0.62",
+          "stl": "r/8 Eb3/8@0.47 F3/8@0.34 Gb3/8@0.29 Bb3/2@0.16 v2: Bb2/1@0.24",
+          "nyl": "r/2 r/8 F4+Bb4/4.@0.29;arp=up;chordVel=0.35",
+          "clr": "Eb4/2.@0.3;1) r/4",
+          "bas": "Eb2/1@0.37",
+          "bar": "tempo=80 Ebmadd9"
+        }
+      ]
+    }
+  ]
+}

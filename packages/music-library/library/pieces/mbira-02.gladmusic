@@ -1,0 +1,454 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Paper Moonboat",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 124, "key": "Ab major", "timeSig": [6, 8]},
+  "seed": 1222022,
+  "form": ["launch", "afloat", "song", "moon", "home", "drift"],
+  "tracks": [
+    {"id": "bells", "name": "Main melody: soft bells (celesta)", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.55, "decay": 1.9, "release": 0.7, "noise": 0.04}}, "mix": {"gainDb": 0.831, "pan": 0.03, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "glock", "name": "Glockenspiel, the overtone", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.25, "decay": 1.2, "release": 0.7, "noise": 0.01}}, "mix": {"gainDb": -7.169, "pan": 0.1, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "marimba", "name": "Marimba, the leading hand", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.42, "decay": 1.7, "release": 0.35, "noise": 0.03}}, "mix": {"gainDb": -3.169, "pan": -0.38, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "harp", "name": "Harp, the following hand", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.3, "release": 0.7}}, "mix": {"gainDb": -4.169, "pan": 0.4, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "clarinet", "name": "Clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.34, "release": 0.22, "vibrato": 0.15}}, "mix": {"gainDb": -2.169, "pan": -0.12, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.22, "release": 0.18, "cutoff": 1300}}, "mix": {"gainDb": -6.669, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "shaker", "name": "Hosho (gourd shaker)", "kind": "notes", "instrument": {"preset": "shaker", "params": {"decay": 0.75, "brightness": 0.32, "level": 0.7}}, "mix": {"gainDb": -0.669, "pan": 0.2, "reverbSend": 0.12, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.9, "preDelayMs": 20, "damping": 0.5, "wet": 0.24},
+    "driveDb": 4,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "launch",
+      "name": "Launch: the oar stroke over one hand, then two",
+      "bars": [
+        {
+          "bells": "C5/8@0.39 Eb5/4@0.5 C5/8@0.41 Eb5/4@0.53",
+          "marimba": "Eb3/8@0.44 C4/4@0.38 Ab3/8@0.36 C4/4@0.32",
+          "harp": "Ab2/2~@0.48 Ab2/8@0.48 r/8",
+          "bar": "Ab"
+        },
+        {
+          "bells": "Ab5/2.@0.58",
+          "glock": "Ab6/2.@0.35",
+          "marimba": "F3/8@0.45 C4/4@0.33 Ab3/8@0.36 C4/4@0.34",
+          "harp": "Db3/2~@0.42 Db3/8@0.42 r/8",
+          "bar": "Dbmaj7"
+        },
+        {
+          "bells": "F5/4@0.51 Eb5/8@0.43 Db5/4@0.47 C5/8@0.39",
+          "marimba": "F3/8@0.43 Db4/4@0.39 Ab3/8@0.35 Db4/4@0.36",
+          "harp": "Bb2/2~@0.52 Bb2/8@0.52 r/8",
+          "bar": "Bbm7"
+        },
+        {
+          "bells": "Bb4/2@0.43 r/4",
+          "glock": "Bb5/2@0.26 r/4",
+          "marimba": "Eb3/8@0.44 Db4/4@0.38 Ab3/8@0.34 Db4/8@0.35 Bb3/8@0.34",
+          "harp": "Eb3/2@0.42 r/4",
+          "bar": "Eb7sus4"
+        },
+        {
+          "bells": "C5/8@0.43 F5/4@0.54 C5/8@0.45 F5/4@0.57",
+          "marimba": "F3/8@0.45 C4/4@0.37 Ab3/8@0.39 Eb4/4@0.39",
+          "harp": "F2/2.@0.49 v2: r/8 F3/8@0.33 C4/8@0.29 r/8 Ab3/8@0.24 Eb4/8@0.29",
+          "bar": "Fm7"
+        },
+        {
+          "bells": "Bb5/2.@0.74",
+          "glock": "Bb6/2.@0.44",
+          "marimba": "G3/8@0.46 Eb4/4@0.38 Bb3/8@0.39 Eb4/4@0.36",
+          "harp": "G2/2.@0.5 v2: r/8 G3/8@0.27 Eb4/8@0.29 r/8 Bb3/8@0.26 Eb4/8@0.28",
+          "bar": "Eb/G"
+        },
+        {
+          "bells": "Ab5/4@0.58 G5/8@0.48 F5/4@0.51 Eb5/8@0.43",
+          "marimba": "Ab3/8@0.47 Eb4/4@0.39 C4/8@0.32 Eb4/4@0.36",
+          "harp": "Ab2/2.@0.49 v2: r/8 Ab3/8@0.26 Eb4/8@0.3 r/8 C4/8@0.26 Eb4/8@0.27",
+          "bar": "Abadd9"
+        },
+        {
+          "bells": "Db5/2~@0.46 Db5/8@0.46 r/8",
+          "glock": "Db6/2@0.28 r/8 r/8",
+          "marimba": "Ab3/8@0.42 Db4/4@0.4 G3/8@0.37 Db4/8@0.34 Bb3/8@0.37",
+          "harp": "Bb2/4.@0.53 Eb3/4.@0.4 v2: r/8 Ab3/8@0.24 Db4/8@0.25 r/8 G3/8@0.26 Db4/8@0.23",
+          "bar": "Bbm7 Eb7@4"
+        }
+      ]
+    },
+    {
+      "id": "afloat",
+      "name": "Afloat: the hands interlock, the wave widens",
+      "bars": [
+        {
+          "bells": "C5/8@0.45 Eb5/4@0.56 C5/8@0.46 Eb5/4@0.58",
+          "glock": "r/8 Eb6/4@0.38 r/8 Eb6/4@0.39",
+          "marimba": "Ab3/8@0.49 C4/4@0.4 Eb3/8@0.4 C4/4@0.37",
+          "harp": "r/8 Eb4/8@0.26 Ab4/8@0.33 r/8 Eb4/8@0.24 Ab4/8@0.32",
+          "bass": "Ab1/2~@0.77 Ab1/8@0.77 r/8",
+          "bar": "Ab"
+        },
+        {
+          "bells": "Ab5/2.@0.64",
+          "glock": "Ab6/2.@0.44",
+          "marimba": "Ab3/8@0.49 C4/4@0.39 F3/8@0.39 C4/8@0.36 Ab3/8@0.37",
+          "harp": "r/8 F4/8@0.34 Ab4/8@0.35 r/8 C5/8@0.51 Ab4/8@0.32",
+          "bass": "Db2/2~@0.84 Db2/8@0.84 r/8",
+          "bar": "Dbmaj7"
+        },
+        {
+          "bells": "F5/4@0.55 Eb5/8@0.47 Db5/8@0.46 Eb5/8@0.5 F5/8@0.54",
+          "marimba": "Ab3/8@0.46 Db4/4@0.41 F3/8@0.42 Db4/4@0.37",
+          "harp": "r/8 F4/8@0.34 Bb4/8@0.36 r/8 Db4/8@0.22 F4/8@0.36",
+          "bass": "Bb1/2~@0.79 Bb1/8@0.79 r/8",
+          "bar": "Bbm7"
+        },
+        {
+          "bells": "G5/2@0.6 r/4",
+          "glock": "G6/2@0.41 r/4",
+          "marimba": "G3/8@0.48 Eb4/4@0.4 Bb3/8@0.39 Eb4/8@0.38 C4/8@0.34",
+          "harp": "r/8 G4/8@0.29 Bb4/8@0.38 r/8 Eb4/8@0.27 G4/8@0.33",
+          "bass": "C2/2@0.71 G2/4@0.43",
+          "shaker": "r/2 C4/8@0.13 C4/8@0.2",
+          "bar": "Cm7"
+        },
+        {
+          "bells": "C5/8@0.49 Ab5/4@0.64 C5/8@0.51 Ab5/4@0.68",
+          "glock": "r/8 Ab6/4@0.44 r/8 Ab6/4@0.46",
+          "marimba": "Ab3/8@0.5 Eb4/4@0.4 C4/8@0.36 Eb4/4@0.39",
+          "harp": "r/8 F4/8@0.36 Ab4/8@0.35 r/8 F4/8@0.36 Ab4/8@0.35",
+          "bass": "F2/2~@0.5 F2/8@0.5 r/8",
+          "shaker": "C4/8@0.31 r/4. C4/8@0.15 C4/8@0.23",
+          "bar": "Fm7"
+        },
+        {
+          "bells": "C6/2.@0.92",
+          "glock": "C7/2.@0.63",
+          "marimba": "Ab3/8@0.51 F4/4@0.48 C4/8@0.38 F4/4@0.43",
+          "harp": "r/8 Ab4/8@0.35 C5/8@0.5 r/8 F5/8@0.37 C5/8@0.46",
+          "bass": "Db2/4.@0.88 Ab2/4.@0.43",
+          "shaker": "C4/8@0.33 r/4 C4/8@0.19 C4/8@0.14 C4/8@0.22",
+          "bar": "Dbmaj7"
+        },
+        {
+          "bells": "Bb5/4@0.74 Ab5/8@0.55 F5/4@0.55 Eb5/8@0.46",
+          "glock": "Bb6/4@0.5 r/8 F6/4@0.37 r/8",
+          "marimba": "Ab3/8@0.47 F4/4@0.43 Db4/8@0.36 Bb3/4@0.38",
+          "harp": "r/8 Ab4/8@0.33 F4/8@0.34 r/8 Bb4/8@0.34 F4/8@0.33",
+          "bass": "Eb2/2@0.73 Bb1/4@0.67",
+          "shaker": "C4/8@0.31 r/4. C4/8@0.15 C4/8@0.22",
+          "bar": "Eb9sus4"
+        },
+        {
+          "bells": "C5/2~@0.49 C5/8@0.49 r/8",
+          "glock": "C6/2@0.33 r/8 r/8",
+          "marimba": "Ab3/8@0.45 Eb4/4@0.35 C4/4.@0.3",
+          "harp": "r/8 Eb4/8@0.26 Ab4/8@0.34 Bb4/8@0.37 Ab4/8@0.3 Eb4/8@0.23",
+          "clarinet": "r/2 Eb4/8@0.38 G4/8@0.48",
+          "bass": "Ab1/2~@0.71 Ab1/8@0.71 r/8",
+          "shaker": "C4/8@0.35 r/4 C4/8@0.21 C4/8@0.14 C4/8@0.24",
+          "bar": "Ab"
+        }
+      ]
+    },
+    {
+      "id": "song",
+      "name": "A slower song on the clarinet, the bells answer",
+      "bars": [
+        {
+          "marimba": "Ab3/8@0.42 C4/8@0.31 Eb4/2@0.38",
+          "harp": "r/4. Ab3/8@0.27 C4/8@0.3 F4/8@0.38",
+          "clarinet": "Ab4/2@0.64 Bb4/8@0.57 C5/8@0.64",
+          "bass": "F2/2.@0.45",
+          "shaker": "C4/8@0.26 r/2 C4/8@0.16",
+          "bar": "Fm7"
+        },
+        {
+          "bells": "r/4. C5/8@0.35 Eb5/4@0.45",
+          "marimba": "G3/8@0.42 Bb3/8@0.36 Eb4/2@0.36",
+          "harp": "r/4. G3/8@0.27 Bb3/8@0.29 Eb4/8@0.28",
+          "clarinet": "G4/2~@0.58 G4/8@0.58 r/8",
+          "bass": "C2/2.@0.63",
+          "shaker": "C4/8@0.25 r/2 C4/8@0.17",
+          "bar": "Cm7"
+        },
+        {
+          "marimba": "F3/8@0.42 Ab3/8@0.37 C4/2@0.38",
+          "harp": "r/4. Ab3/8@0.26 C4/8@0.29 F4/8@0.37",
+          "clarinet": "F4/2@0.56 G4/8@0.53 Ab4/8@0.6",
+          "bass": "Db2/2.@0.75",
+          "shaker": "C4/8@0.27 r/2 C4/8@0.16",
+          "bar": "Dbmaj7"
+        },
+        {
+          "bells": "r/4. Eb5/8@0.4 Ab5/4@0.52",
+          "marimba": "Eb3/8@0.4 Ab3/8@0.34 C4/2@0.37",
+          "harp": "r/4. Eb4/8@0.24 Ab4/8@0.33 C5/8@0.45",
+          "clarinet": "Eb4/2~@0.49 Eb4/8@0.49 r/8",
+          "bass": "C2/2.@0.63",
+          "shaker": "C4/8@0.26 r/2 C4/8@0.16",
+          "bar": "Ab/C"
+        },
+        {
+          "bells": "F5/2@0.57 G5/8@0.51 Ab5/8@0.58",
+          "glock": "F6/2@0.31 r/8 r/8",
+          "marimba": "F3/8@0.45 Ab3/8@0.37 Db4/4@0.39 Ab3/8@0.36 Db4/8@0.36",
+          "harp": "r/8 Db4/8@0.24 F4/8@0.38 r/8 F4/8@0.35 Ab4/8@0.34",
+          "bass": "Bb1/2@0.78 F2/4@0.4",
+          "shaker": "C4/8@0.32 r/4. C4/8@0.16 C4/8@0.22",
+          "bar": "Bbm7"
+        },
+        {
+          "bells": "Eb5/2~@0.52 Eb5/8@0.52 r/8",
+          "glock": "Eb6/2@0.29 r/8 r/8",
+          "marimba": "Eb3/8@0.45 Ab3/8@0.38 C4/4@0.37 Ab3/8@0.36 C4/8@0.32",
+          "harp": "r/8 C4/8@0.29 Eb4/8@0.28 r/4.",
+          "clarinet": "r/4. C4/8@0.36 Eb4/4@0.4",
+          "bass": "C2/2@0.7 Ab2/4@0.33",
+          "shaker": "C4/8@0.33 r/4 C4/8@0.2 C4/8@0.14 C4/8@0.22",
+          "bar": "Ab/C"
+        },
+        {
+          "bells": "Db5/2@0.53 Eb5/8@0.48 F5/8@0.52",
+          "glock": "Db6/2@0.29 r/8 r/8",
+          "marimba": "F3/8@0.45 Ab3/8@0.39 Db4/4@0.37 Ab3/8@0.35 Db4/8@0.34",
+          "harp": "r/8 Db4/8@0.23 F4/8@0.36 r/8 F4/8@0.32 Ab4/8@0.33",
+          "clarinet": "F4/2~@0.41 F4/8@0.41 r/8",
+          "bass": "Db2/2@0.8 Ab2/4@0.36",
+          "shaker": "C4/8@0.33 r/4. C4/8@0.14 C4/8@0.22",
+          "bar": "Db"
+        },
+        {
+          "bells": "D5/2~@0.48 D5/8@0.48 r/8",
+          "marimba": "F3/8@0.41 Ab3/8@0.35 D4/2@0.37",
+          "harp": "r/4 D4/8@0.27 F4/8@0.33 Ab4/8@0.32 r/8",
+          "clarinet": "Ab4/2.@0.43",
+          "bass": "D2/2.@0.68",
+          "shaker": "C4/8@0.26 r/2 r/8",
+          "bar": "Dm7b5"
+        }
+      ]
+    },
+    {
+      "id": "moon",
+      "name": "Moonlight: C major over harp alone, F turns to F minor",
+      "bars": [
+        {
+          "bells": "C5/8@0.29 E5/4@0.4 C5/8@0.31 E5/4@0.42",
+          "harp": "C3/8@0.45 G3/8@0.29 D4/8@0.32 E4/4.@0.35",
+          "clarinet": "G4/2~@0.36 G4/8@0.36 r/8",
+          "bass": "C2/2.@0.54",
+          "bar": "Cadd9"
+        },
+        {
+          "bells": "G5/2.@0.45",
+          "glock": "G6/2.@0.23",
+          "harp": "E3/8@0.44 B3/8@0.3 D4/8@0.3 G4/8@0.32 B4/4@0.37",
+          "bar": "Em7"
+        },
+        {
+          "bells": "A5/4@0.52 G5/8@0.4 F5/4@0.41 E5/8@0.36",
+          "harp": "F3/8@0.46 C4/8@0.3 E4/8@0.34 A4/4.@0.33",
+          "bar": "Fmaj7"
+        },
+        {
+          "bells": "D5/2~@0.36 D5/8@0.36 r/8",
+          "harp": "D3/8@0.45 A3/8@0.27 C4/8@0.28 F4/8@0.36 A4/8@0.29 C5/8@0.44",
+          "bar": "Dm7"
+        },
+        {
+          "bells": "C5/8@0.34 F5/4@0.43 C5/8@0.36 F5/4@0.46",
+          "marimba": "A3/8@0.32 C4/4@0.3 F3/8@0.29 C4/4@0.28",
+          "harp": "F3/8@0.48 C4/8@0.3 F4/8@0.36 A4/4@0.36 r/8",
+          "clarinet": "A4/2~@0.37 A4/8@0.37 r/8",
+          "bass": "F2/2~@0.38 F2/8@0.38 r/8",
+          "bar": "F"
+        },
+        {
+          "bells": "Ab5/2.@0.52",
+          "glock": "Ab6/2.@0.26",
+          "marimba": "Ab3/8@0.36 C4/4@0.32 F3/8@0.32 C4/4@0.3",
+          "harp": "F3/8@0.48 C4/8@0.3 Eb4/8@0.29 Ab4/4.@0.39",
+          "clarinet": "Ab4/2~@0.41 Ab4/8@0.41 r/8",
+          "bass": "F2/2~@0.42 F2/8@0.42 r/8",
+          "bar": "Fm7"
+        },
+        {
+          "bells": "F5/2@0.46 Eb5/4@0.4",
+          "marimba": "Ab3/8@0.38 C4/4@0.33 F3/8@0.34 C4/8@0.31 Ab3/8@0.33",
+          "harp": "Db3/8@0.48 Ab3/8@0.32 C4/8@0.32 F4/4.@0.44",
+          "clarinet": "F4/2~@0.37 F4/8@0.37 r/8",
+          "bass": "Db2/2~@0.67 Db2/8@0.67 r/8",
+          "bar": "Dbmaj7"
+        },
+        {
+          "bells": "Bb4/2@0.4 r/4",
+          "marimba": "Ab3/8@0.42 Db4/4@0.41 Bb3/8@0.4 Db4/8@0.39 Eb4/8@0.4",
+          "harp": "Eb3/8@0.46 Bb3/8@0.34 Db4/8@0.3 F4/8@0.45 Ab4/8@0.47 Bb4/8@0.51",
+          "bass": "Eb2/4.@0.65 Eb2/4.@0.69",
+          "shaker": "r/4. C4/8@0.16 C4/8@0.22 C4/8@0.28",
+          "bar": "Eb7sus4"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home: the tune in two voices, the stroke spans an octave",
+      "bars": [
+        {
+          "bells": "C5+Ab4/8@0.55;chordVel=0.33 Eb5+C5/4@0.68;chordVel=0.41 C5+Ab4/8@0.57;chordVel=0.35 Eb5+C5/4@0.7;chordVel=0.42",
+          "glock": "r/8 Eb6/4@0.51 r/8 Eb6/4@0.52",
+          "marimba": "Eb3/8@0.55 C4/4@0.48 Ab3/8@0.44 C4/8@0.41 Eb4/8@0.44",
+          "harp": "r/8 Eb4/8@0.31 Ab4/8@0.39 r/8 Eb4/8@0.3 Ab4/8@0.39",
+          "bass": "Ab1/4.@0.87 Eb2/4@0.68 Ab1/8@0.61",
+          "shaker": "C4/8@0.41 r/8 C4/8@0.17 C4/8@0.29 C4/8@0.16 C4/8@0.25",
+          "bar": "Ab"
+        },
+        {
+          "bells": "Ab5+F5/2.@0.76;chordVel=0.42",
+          "glock": "Ab6/2.@0.57",
+          "marimba": "F3/8@0.54 C4/4@0.47 Ab3/8@0.46 C4/8@0.43 Ab3/8@0.44",
+          "harp": "r/8 F4/8@0.4 Ab4/8@0.41 r/8 C5/8@0.54 Ab4/8@0.38",
+          "clarinet": "r/8 F4/4@0.48 Ab4/4@0.57 G4/8@0.48",
+          "bass": "Db2/4.@0.9 Ab2/4.@0.42",
+          "shaker": "C4/8@0.43 r/8 C4/8@0.17 C4/8@0.32 r/8 C4/8@0.24",
+          "bar": "Dbmaj7"
+        },
+        {
+          "bells": "F5+Db5/4@0.65;chordVel=0.39 Eb5+C5/8@0.55;chordVel=0.33 Db5/8@0.54 Eb5/8@0.58 F5/8@0.63",
+          "glock": "F6/4@0.49 r/8 r/8 r/8 r/8",
+          "marimba": "F3/8@0.54 Db4/4@0.47 Ab3/8@0.45 Db4/4@0.44",
+          "harp": "r/8 F4/8@0.4 Bb4/8@0.43 r/8 Db4/8@0.27 F4/8@0.43",
+          "clarinet": "F4/2~@0.47 F4/8@0.47 r/8",
+          "bass": "Bb1/4.@0.85 F2/4@0.45 Bb1/8@0.64",
+          "shaker": "C4/8@0.42 r/8 C4/8@0.17 C4/8@0.3 C4/8@0.16 C4/8@0.25",
+          "bar": "Bbm7"
+        },
+        {
+          "bells": "G5+Eb5/2~@0.7;chordVel=0.42 G5+Eb5/8@0.7;chordVel=0.42 r/8",
+          "glock": "G6/2@0.52 r/8 r/8",
+          "marimba": "G3/8@0.53 Eb4/4@0.44 Bb3/8@0.46 Eb4/8@0.42 C4/8@0.4",
+          "harp": "r/8 G4/8@0.34 Bb4/8@0.41 r/8 G4/8@0.37 Eb4/8@0.3",
+          "clarinet": "r/4 Eb4/8@0.45 G4/4@0.55 Bb4/8@0.56",
+          "bass": "C2/4.@0.85 G2/4.@0.52",
+          "shaker": "C4/8@0.43 r/8 C4/8@0.17 C4/8@0.32 r/8 C4/8@0.24",
+          "bar": "Cm7"
+        },
+        {
+          "bells": "C5/8@0.59 C6/4@0.92 C5/8@0.61 C6/4@0.92",
+          "glock": "r/8 C7/4@0.69 r/8 C7/4@0.69",
+          "marimba": "Ab3/8@0.55 Eb4/4@0.47 C4/8@0.45 Eb4/8@0.46 F4/8@0.51",
+          "harp": "r/8 F4/8@0.43 Ab4/8@0.45 r/8 C5/8@0.56 F5/8@0.42",
+          "clarinet": "Ab4/2~@0.55 Ab4/8@0.55 r/8",
+          "bass": "F2/4.@0.6 C2/4@0.74 F2/8@0.45",
+          "shaker": "C4/8@0.43 r/8 C4/8@0.17 C4/8@0.3 C4/8@0.16 C4/8@0.25",
+          "bar": "Fm7"
+        },
+        {
+          "bells": "Eb6+Ab5/2.@0.92;chordVel=0.53",
+          "glock": "Eb7/2.@0.69",
+          "marimba": "Ab3/8@0.56 F4/4@0.52 C4/8@0.45 F4/4@0.48",
+          "harp": "r/8 Ab4/8@0.39 C5/8@0.55 Eb5/8@0.43 F5/8@0.39 Ab5/8@0.62",
+          "clarinet": "r/8 F4/8@0.49 Ab4/8@0.57 C5/4@0.64 Bb4/8@0.54",
+          "bass": "Db2/4.@0.9 Ab2/4.@0.49",
+          "shaker": "C4/8@0.4 r/8 C4/8@0.18 C4/8@0.31 C4/8@0.16 C4/8@0.24",
+          "bar": "Dbadd9"
+        },
+        {
+          "bells": "Db6+F5/4@0.91;chordVel=0.45 C6/8@0.83 Bb5+Db5/4@0.76;chordVel=0.4 Ab5/8@0.58",
+          "glock": "Db7/4@0.68 r/8 Bb6/4@0.57 r/8",
+          "marimba": "Ab3/8@0.54 Db4/4@0.48 F3/8@0.45 Db4/4@0.45",
+          "harp": "r/8 F5/8@0.36 Db5/8@0.3 r/8 Bb4/8@0.37 F4/8@0.39",
+          "clarinet": "F4/2~@0.49 F4/8@0.49 r/8",
+          "bass": "Bb1/4.@0.85 F2/4.@0.47",
+          "shaker": "C4/8@0.43 r/8 C4/8@0.17 C4/8@0.33 r/8 C4/8@0.24",
+          "bar": "Bbm7"
+        },
+        {
+          "bells": "G5+Db5/4.@0.59;chordVel=0.36 Eb5+Bb4/4.@0.52;chordVel=0.32",
+          "glock": "G6/4.@0.44 Eb6/4.@0.39",
+          "marimba": "G3/8@0.49 Db4/4@0.46 Bb3/8@0.4 Db4/8@0.38 Bb3/8@0.37",
+          "harp": "r/8 G4/8@0.32 Bb4/8@0.37 r/4.",
+          "clarinet": "Db4/2~@0.44 Db4/8@0.44 r/8",
+          "bass": "Eb2/2@0.8 Bb1/4@0.67",
+          "shaker": "C4/8@0.34 r/4 C4/8@0.2 C4/8@0.14 C4/8@0.23",
+          "bar": "Eb7"
+        }
+      ]
+    },
+    {
+      "id": "drift",
+      "name": "Drifting off: bells and clarinet call to each other",
+      "bars": [
+        {
+          "bells": "Ab4/2~@0.52 Ab4/8@0.52 r/8",
+          "marimba": "Ab3/8@0.44 C4/4@0.37 Eb3/8@0.37 C4/4@0.32",
+          "harp": "r/8 Eb4/8@0.26 C4/8@0.29 r/4.",
+          "clarinet": "C4/2~@0.4 C4/8@0.4 r/8",
+          "bass": "Ab1/2~@0.71 Ab1/8@0.71 r/8",
+          "shaker": "C4/8@0.32 r/4. C4/8@0.16 C4/8@0.23",
+          "bar": "Ab"
+        },
+        {
+          "marimba": "Ab3/8@0.43 Db4/4@0.37 F3/8@0.37 Db4/4@0.35",
+          "harp": "r/2 F4/8@0.3 Ab4/8@0.3",
+          "clarinet": "C4/8@0.36 Eb4/4@0.44 C4/8@0.37 Eb4/4@0.45",
+          "bass": "Ab1/2~@0.66 Ab1/8@0.66 r/8",
+          "shaker": "C4/8@0.32 r/4. C4/8@0.15 C4/8@0.21",
+          "bar": "Db/Ab"
+        },
+        {
+          "bells": "r/4. C5/8@0.31 Eb5/4@0.4",
+          "marimba": "Ab3/8@0.42 C4/4@0.35 Eb3/8@0.34 C4/4@0.3",
+          "harp": "r/8 Eb4/8@0.23 Ab4/8@0.29 r/4.",
+          "clarinet": "Ab4/2~@0.51 Ab4/8@0.51 r/8",
+          "bass": "Ab1/2~@0.66 Ab1/8@0.66 r/8",
+          "shaker": "C4/8@0.26 r/2 C4/8@0.16",
+          "bar": "Ab"
+        },
+        {
+          "bells": "F5/2~@0.43 F5/8@0.43 r/8",
+          "glock": "F6/2@0.26 r/8 r/8",
+          "marimba": "Ab3/8@0.41 Db4/4@0.35 F3/8@0.34 Db4/8@0.33 Ab3/8@0.32",
+          "harp": "r/2 F4/8@0.28 Ab4/8@0.28",
+          "bass": "Ab1/2~@0.59 Ab1/8@0.59 r/8",
+          "shaker": "C4/8@0.21 r/2 r/8",
+          "bar": "Db/Ab"
+        },
+        {
+          "marimba": "Ab3/8@0.38 C4/4@0.32 F3/4.@0.36",
+          "harp": "F2/2~@0.45 F2/8@0.45 r/8",
+          "clarinet": "F4/4@0.43 Eb4/8@0.36 Db4/4@0.39 C4/8@0.35",
+          "bar": "Fm7"
+        },
+        {
+          "marimba": "G3/8@0.39 Bb3/4@0.36 Eb3/4.@0.35",
+          "harp": "C3/2~@0.44 C3/8@0.44 r/8",
+          "clarinet": "Bb3/2~@0.38 Bb3/8@0.38 r/8",
+          "bar": "Cm7"
+        },
+        {
+          "bells": "Ab5/2~@0.47 Ab5/8@0.47 r/8",
+          "glock": "Ab6/2@0.28 r/8 r/8",
+          "marimba": "F3/8@0.4 C4/4@0.31 Ab3/8@0.33 C4/4@0.3",
+          "harp": "Db3/2~@0.41 Db3/8@0.41 r/8",
+          "bar": "Dbmaj7"
+        },
+        {
+          "bells": "F5/4@0.42 Eb5/8@0.36 Db5/4.@0.38",
+          "marimba": "Eb3/8@0.41 Db4/4@0.37 Ab3/8@0.33 Db4/8@0.34 Bb3/8@0.33",
+          "harp": "Eb3/2@0.39 r/4",
+          "bar": "Eb7sus4"
+        }
+      ]
+    }
+  ]
+}

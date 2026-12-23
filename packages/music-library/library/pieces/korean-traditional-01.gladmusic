@@ -1,0 +1,321 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Ember on Linen",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 60, "key": "E minor", "timeSig": [6, 8]},
+  "seed": 10128,
+  "form": ["intro", "a", "a2", "b", "top", "home", "canon", "coda"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody, plucked strings", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.48, "decay": 1.9, "release": 0.6}}, "mix": {"gainDb": 4.44, "pan": -0.06, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "low", "name": "Low plucked strings", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.4, "decay": 1.5, "release": 0.45}}, "mix": {"gainDb": -1.56, "pan": 0.34, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bow", "name": "Bowed answers, low", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.4, "release": 0.45, "vibrato": 13, "vibratoRate": 5, "vibratoDelay": 0.3}}, "mix": {"gainDb": 2.94, "pan": -0.28, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "tenor"},
+    {"id": "bow2", "name": "Bowed answers, high", "kind": "notes", "instrument": {"preset": "viola", "params": {"brightness": 0.38, "release": 0.45, "vibrato": 12, "vibratoRate": 5.1, "vibratoDelay": 0.3}}, "mix": {"gainDb": 0.44, "pan": 0.2, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "alto"},
+    {"id": "bass", "name": "Plucked bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4, "release": 0.5}}, "mix": {"gainDb": -0.56, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "kung", "name": "Round drum, low head", "kind": "notes", "instrument": {"preset": "taiko", "params": {"pitch": 104, "decay": 2.2, "brightness": 0.24, "noise": 0.08}}, "mix": {"gainDb": 3.44, "pan": -0.04, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "deok", "name": "Round drum, high head", "kind": "notes", "instrument": {"preset": "congas", "params": {"pitch": 225, "decay": 1.2, "brightness": 0.26, "noise": 0.05}}, "mix": {"gainDb": 1.44, "pan": 0.12, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.2, "preDelayMs": 20, "damping": 0.55, "wet": 0.22},
+    "driveDb": 2,
+    "gainDb": -0.5,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: the plucked strings gather",
+      "mix": {"low": {"gainDb": 3}},
+      "bars": [
+        {
+          "low": "E2+B2+G3/4.@0.35;arp=up G3/8@0.39 B3/8@0.33 F#4/8@0.46",
+          "kung": "C3/4.@0.56 r/4.",
+          "bar": "Em9"
+        },
+        {
+          "lead": "r/2 E4/16@0.31 G4/16@0.3 A4/8@0.33",
+          "low": "C3/8@0.66 G3/8@0.35 E4/8@0.37 D4/16@0.63 B3/16@0.3 G3/4@0.33",
+          "kung": "C3/4.@0.25 r/4.",
+          "bar": "Cmaj9"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "Tune: the call lands low, then higher",
+      "bars": [
+        {
+          "lead": "B4/8.@0.45 A4/16@0.29 B4/8@0.38 E4/4.@0.41",
+          "low": "E3/8@0.7 B3/8@0.28 D4/8@0.48 r/16 G3/16@0.33 B3/16@0.3 D4/16@0.5 B3/8@0.29",
+          "bass": "E2/2@0.47;pizz r/4",
+          "bar": "Em9"
+        },
+        {
+          "lead": "B4/8.@0.46 A4/16@0.31 B4/8@0.4 B4/16@0.29;acciaccatura D5/4@0.5 B4/8@0.37",
+          "low": "C3/8@0.66 G3/8@0.33 E4/8@0.36 B3+E4/4.@0.25",
+          "bow": "r/2 E3/8@0.53;(1 G3/8@0.52",
+          "bass": "C2/2~@0.49;pizz C2/8@0.49 B1/8@0.39",
+          "bar": "Cmaj9"
+        },
+        {
+          "lead": "A4/8@0.37 B4/16@0.38 A4/16@0.31 G4/8@0.37 E4/8@0.35 D4/8@0.33 E4/8@0.35",
+          "low": "A2/8@0.31 E3/8@0.57 C4/8@0.41 r/16 E3/16@0.56 G3/16@0.32 C4/16@0.4 r/8",
+          "bow": "A3/4.@0.47;1) r/4.",
+          "bass": "A1/2@0.48;pizz r/8 E2/8@0.4",
+          "kung": "C3/4.@0.41 C3/4.@0.29",
+          "bar": "Am9"
+        },
+        {
+          "lead": "E4/16@0.29;acciaccatura F#4/4.@0.5 r/4.",
+          "low": "B2/8@0.58 F#3/8@0.43 D4/8@0.44 r/4.",
+          "bow": "r/4 F#3/8@0.55;(1 A3/8@0.53 B3/8@0.6 D4/8@0.6",
+          "bass": "B1/4.@0.46;pizz F#2/4@0.43 r/8",
+          "kung": "C3/4.@0.42 C3/4@0.31 C3/8@0.28",
+          "deok": "r/4. r/8. C4/16@0.27 C4/16@0.27 C4/16@0.27",
+          "bar": "Bm7"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "Tune goes on, with the drums",
+      "bars": [
+        {
+          "lead": "A4/16@0.29;acciaccatura B4/8.@0.49 A4/16@0.33 B4/8@0.43 E4/4@0.44 G4/8@0.38",
+          "low": "G2/8@0.43 D3/8@0.63 G3/8@0.38 r/16 B3/16@0.33 D4/16@0.54 B3/16@0.33 r/8",
+          "bow": "B3/4.@0.42;1) r/4.",
+          "bass": "G1/2@0.52;pizz r/8 D2/8@0.43",
+          "kung": "C3/4.@0.61 C3/4@0.44 C3/8@0.31",
+          "deok": "r/8. C4/16@0.24;acciaccatura C4/8.@0.48 r/8. C4/8@0.33 C4/16@0.3",
+          "bar": "G6"
+        },
+        {
+          "lead": "A4/8@0.37 B4/8@0.46 D5/8@0.52 B4/4@0.47 A4/8@0.33",
+          "low": "C3/8@0.77 G3/8@0.37 E4/8@0.37 r/16 B3/16@0.31 E4/16@0.43 G4/16@0.46 E4/8@0.41",
+          "bass": "C2/2@0.51;pizz r/8 B1/8@0.42",
+          "kung": "C3/4.@0.62 C3/4.@0.47",
+          "deok": "r/8. C4/16@0.25;acciaccatura C4/8.@0.49 r/8. C4/16@0.34 C4/16@0.34 C4/16@0.33",
+          "bar": "Cmaj9"
+        },
+        {
+          "lead": "G4/8.@0.45 A4/16@0.31 G4/8@0.37 F#4/4@0.48 D4/8@0.34",
+          "low": "A2/8@0.33 E3/8@0.57 C4/8@0.44 D3/8@0.69 A3/8@0.27 r/8",
+          "bass": "A1/4.@0.51;pizz D2/4.@0.46",
+          "kung": "C3/4.@0.58 C3/4@0.46 C3/8@0.31",
+          "deok": "r/8. C4/8.@0.46 r/8. C4/8@0.29 C4/16@0.3",
+          "bar": "Am7 D9@4"
+        },
+        {
+          "lead": "E4/2@0.39 r/4",
+          "low": "E3/16@0.68 B3/16@0.29 D4/16@0.48 F#4/16@0.43 G4/8@0.43 r/4.",
+          "bow": "r/4. B3/4@0.56;(1 A3/8@0.46",
+          "bass": "E2/4.@0.48;pizz B1/4@0.42 r/8",
+          "kung": "C3/4.@0.4 r/4.",
+          "deok": "r/4. r/8. C4/8.@0.27",
+          "bar": "Em9"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Middle in the major: the bow calls, the plucked strings answer",
+      "bars": [
+        {
+          "lead": "r/4. r/16 E4/16@0.31 F#4/16@0.37 G#4/16@0.33 B4/8@0.39",
+          "low": "E3/16@0.62 B3/16@0.24 E4/16@0.31 B4/16@0.36 E4/16@0.3 B3/16@0.23 r/4.",
+          "bow": "G#3/8.@0.59 F#3/16@0.39 G#3/8@0.57 B3/4.@0.66;1)",
+          "bass": "E2/2~@0.41;pizz E2/8@0.41 r/8",
+          "kung": "C3/4.@0.29 r/4.",
+          "bar": "key={E major} Eadd9"
+        },
+        {
+          "lead": "r/4. r/16 G#4/16@0.3 B4/16@0.36 C#5/16@0.3 B4/8@0.35",
+          "low": "C#3/16@0.62 G#3/16@0.23 E4/16@0.29 B4/16@0.41 E4/16@0.32 G#3/16@0.24 r/4.",
+          "bow": "G#3/8.@0.65;(1 F#3/16@0.36 G#3/8@0.52 C#4/4.@0.67;1)",
+          "bass": "C#2/2@0.43;pizz r/8 B1/8@0.35",
+          "kung": "C3/4.@0.28 C3/4.@0.27",
+          "bar": "C#m7"
+        },
+        {
+          "lead": "r/2 C#5/16@0.29 B4/16@0.33 G#4/8@0.32",
+          "low": "A2/16@0.29 E3/16@0.55 B3/16@0.26 G#4/16@0.4 B3/16@0.26 E3/16@0.57 A3/8@0.27 r/4",
+          "bow": "C#4/8.@0.7;(1 B3/16@0.48 C#4/8@0.66 E4/4.@0.66",
+          "bow2": "r/4. A3/4.@0.25;(1",
+          "bass": "A1/2@0.48;pizz r/8 E2/8@0.36",
+          "kung": "C3/4.@0.43 C3/4.@0.29",
+          "deok": "r/4. r/8. C4/8@0.28 C4/16@0.3",
+          "bar": "Amaj9"
+        },
+        {
+          "lead": "r/4. r/16 B3/16@0.36 C#4/16@0.33 D#4/16@0.34 F#4/8@0.53",
+          "low": "B2/16@0.61 F#3/16@0.44 B3/16@0.29 F#4/16@0.43 B4/16@0.47 F#4/16@0.42 r/4.",
+          "bow": "D#4/8.@0.55 E4/16@0.46 C#4/8@0.59 B3/4.@0.61;1)",
+          "bow2": "F#3/2.@0.23;1)",
+          "bass": "B1/2~@0.46;pizz B1/8@0.46 r/8",
+          "kung": "C3/4.@0.43 C3/4.@0.32",
+          "deok": "r/8. C4/8.@0.3 r/8. C4/16@0.32 C4/16@0.31 C4/16@0.3",
+          "bar": "Badd9"
+        }
+      ]
+    },
+    {
+      "id": "top",
+      "name": "The call climbs to its highest landing",
+      "bars": [
+        {
+          "lead": "G#4/8.@0.5 F#4/16@0.45 G#4/8@0.44 C#5/4@0.42 B4/8@0.47",
+          "low": "A2/16@0.35 E3/16@0.6 B3/16@0.33 C#4/16@0.62 E4/16@0.39 C#4/16@0.58 A3/16@0.32 E4/16@0.35 G#4/16@0.42 E4/16@0.39 C#4/16@0.55 A3/16@0.26",
+          "bow": "A2/4.@0.55;(1 E3/4.@0.74",
+          "bow2": "C#4/4.@0.57;(1 E4/4.@0.7",
+          "bass": "A1/4.@0.53;pizz E2/4.@0.49",
+          "kung": "C3/4.@0.66 C3/4@0.51 C3/8@0.33",
+          "deok": "r/8. C4/8.@0.5 C4/8.@0.36 C4/16@0.52 C4/16@0.35 C4/16@0.35",
+          "bar": "Amaj7"
+        },
+        {
+          "lead": "A4/8.@0.48 G#4/16@0.44 A4/8@0.45 D#5/4@0.54 B4/8@0.52",
+          "low": "F#2/16@0.53 C#3/16@0.73 A3/16@0.31 C#4/16@0.7 E4/16@0.49 C#4/16@0.69 B2/16@0.68 F#3/16@0.5 A3/16@0.31 B3/16@0.36 D#4/16@0.56 F#4/16@0.47",
+          "bow": "F#2/4.@0.67 B2/4.@0.82;1)",
+          "bow2": "F#4/4.@0.3 D#4/4.@0.56;1)",
+          "bass": "F#1/4.@0.59;pizz B1/4.@0.51",
+          "kung": "C3/4.@0.74 C3/4@0.73 C3/8@0.55",
+          "deok": "r/8. C4/8.@0.57 C4/8.@0.38 C4/16@0.55 C4/16@0.54 C4/16@0.56",
+          "bar": "F#m7 B7@4"
+        },
+        {
+          "lead": "B4/8.@0.6 A4/16@0.45 B4/8@0.59 E5/4.@0.51",
+          "low": "B2/16@0.81 F#3/16@0.54 A3/16@0.34 E4/16@0.63 F#4/16@0.57 E4/16@0.74 C3+G3+E4+B4+E5/4.@0.42;arp=up",
+          "bow": "B2/4.@0.64;(1 C3/4.@0.72",
+          "bow2": "E4/4.@0.83;(1 G4/4.@0.97",
+          "bass": "B1/4.@0.62;pizz C2/4.@0.7",
+          "kung": "C3/4.@0.83 C3/4.@0.84",
+          "deok": "C4/8.@0.63 C4/8@0.61 C4/16@0.63 C4/4.@0.82",
+          "bar": "B7sus4 Cmaj9@4"
+        },
+        {
+          "lead": "D5/16@0.47 B4/16@0.44 A4/16@0.36 G4/16@0.34 E4/8@0.35 F#4/4@0.39 r/8",
+          "low": "r/4. B2+F#3+A3+D4/4.@0.23;arp=up",
+          "bow": "A2/4.@0.56 B2/4@0.6;1) r/8",
+          "bow2": "E4/4.@0.58 D4/4@0.49;1) r/8",
+          "bass": "A1/4.@0.47;pizz B1/4@0.4 r/8",
+          "kung": "C3/4.@0.27 r/4.",
+          "bar": "key={E minor} Am9 Bm7@4"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Tune home, softly; two bows answer",
+      "bars": [
+        {
+          "lead": "B4/8.@0.39 A4/16@0.25 B4/8@0.34 E4/4.@0.39",
+          "low": "E3/8@0.63 B3/8@0.27 D4/8@0.45 r/8 G4/16@0.42 B4/16@0.44 D5/8@0.38",
+          "bass": "E2/2@0.45;pizz r/4",
+          "kung": "C3/4.@0.27 r/4.",
+          "bar": "Em9"
+        },
+        {
+          "lead": "B4/8@0.43 A4/16@0.3 G4/16@0.28 B4/8@0.4 B4/16@0.29;acciaccatura D5/4@0.5 B4/8@0.39",
+          "low": "C3/8@0.65 G3/8@0.34 E4/8@0.35 E4+G4/4.@0.31",
+          "bow": "r/2 G3/8@0.63;(1 B3/8@0.59",
+          "bass": "C2/2@0.46;pizz r/8 B1/8@0.4",
+          "kung": "C3/4.@0.41 C3/4.@0.3",
+          "deok": "r/8. C4/8.@0.3 r/8. C4/8@0.28 C4/16@0.27",
+          "bar": "Cmaj9"
+        },
+        {
+          "lead": "A4/16@0.35 G4/16@0.3 A4/16@0.34 B4/16@0.42 D5/8@0.51 B4/8@0.46 A4/16@0.34 G4/16@0.31 E4/8@0.36",
+          "low": "A2/8@0.33 E3/8@0.6 G3/8@0.34 r/16 C4/16@0.46 E4/16@0.38 C4/16@0.48 r/8",
+          "bow": "C4/4.@0.61;1) r/4.",
+          "bass": "A1/2@0.5;pizz r/8 E2/8@0.42",
+          "kung": "C3/4.@0.61 C3/4.@0.47",
+          "deok": "r/8. C4/16@0.24;acciaccatura C4/8.@0.44 r/8. C4/16@0.29 C4/16@0.31 C4/16@0.31",
+          "bar": "Am9"
+        },
+        {
+          "lead": "E4/16@0.29;acciaccatura F#4/4.@0.53 r/4.",
+          "low": "B2/8@0.65 F#3/8@0.46 A3/8@0.25 r/4.",
+          "bow": "r/4 F#3/8@0.58;(1 A3/8@0.55 B3/8@0.63 D4/8@0.63",
+          "bow2": "r/4 D4/8@0.57;(1 F#4/8@0.23 G4/8@0.3 B4/8@0.69",
+          "bass": "B1/4.@0.51;pizz F#2/4.@0.47",
+          "kung": "C3/4.@0.61 C3/4@0.46 C3/8@0.29",
+          "deok": "r/8. C4/8.@0.44 r/8. C4/16@0.33 C4/16@0.31 C4/16@0.3",
+          "bar": "Bm7"
+        }
+      ]
+    },
+    {
+      "id": "canon",
+      "name": "The bow calls first, the plucked strings follow",
+      "mix": {"bow": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "lead": "r/4. B4/8.@0.54 A4/16@0.37 B4/8@0.48",
+          "low": "C3/8@0.68 G3/8@0.36 E4/8@0.37 r/16 G3/16@0.37 E4/16@0.39 G4/16@0.47 E4/8@0.4",
+          "bow": "B3/8.@0.71 A3/16@0.54 B3/8@0.67 E3/4.@0.79;1)",
+          "bow2": "G4/4.@0.45;1) r/4.",
+          "bass": "C2/2~@0.52;pizz C2/8@0.52 r/8",
+          "kung": "C3/4.@0.66 C3/4@0.49 C3/8@0.35",
+          "deok": "r/8. C4/16@0.26;acciaccatura C4/8.@0.49 r/8. C4/8@0.35 C4/16@0.34",
+          "bar": "Cmaj7"
+        },
+        {
+          "lead": "B4/16@0.36;acciaccatura D5/4.@0.56 B4/8.@0.51 A4/16@0.34 B4/8@0.46",
+          "low": "B2/16@0.65 G3/16@0.38 D4/16@0.53 G4/16@0.47 B4/16@0.5 G4/16@0.47 D4/8@0.69 r/4",
+          "bow": "r/8 G3/4@0.52;(1 D4/4.@0.51",
+          "bow2": "r/8 D4/4@0.52;(1 G4/4.@0.47",
+          "bass": "B1/2@0.53;pizz r/8 G1/8@0.44",
+          "kung": "C3/4.@0.65 C3/4.@0.51",
+          "deok": "r/8. C4/8.@0.49 C4/8.@0.34 C4/16@0.32 C4/16@0.36 C4/16@0.33",
+          "bar": "G/B"
+        },
+        {
+          "lead": "G4/4@0.65 A4/8@0.38 F#4/8.@0.57 E4/16@0.35 D4/8@0.36",
+          "low": "A2/8@0.33 E3/8@0.6 C4/8@0.46 D3/8@0.7 A3/8@0.26 r/8",
+          "bow": "C4/4.@0.57 A3/4.@0.52",
+          "bow2": "E4/4.@0.51 F#4/4.@0.21",
+          "bass": "A1/4.@0.5;pizz D2/4.@0.44",
+          "kung": "C3/4.@0.61 C3/4@0.47 C3/8@0.32",
+          "deok": "r/8. C4/8.@0.44 r/8. C4/8@0.3 C4/16@0.3",
+          "bar": "Am9 D9@4"
+        },
+        {
+          "lead": "E4/2@0.39 r/4",
+          "low": "E3/8@0.62 B3/8@0.27 D4/8@0.42 r/16 F#4/16@0.4 B4/16@0.38 E5/16@0.43 r/8",
+          "bow": "G3/2~@0.43 G3/8@0.43;1) r/8",
+          "bow2": "G4/4.@0.14;1) r/4.",
+          "bass": "E2/2~@0.45;pizz E2/8@0.45 r/8",
+          "kung": "C3/4.@0.42 C3/4.@0.29",
+          "deok": "r/8. C4/8.@0.27 r/4.",
+          "bar": "Em9"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Close: an open call, and the bow brings the home note",
+      "mix": {"low": {"gainDb": 3.5}, "bow": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "lead": "B4/8.@0.37 A4/16@0.24 B4/8@0.32 r/4.",
+          "low": "C3+G3+E4/4.@0.26;arp=up r/4.",
+          "bass": "C2/2@0.4;pizz r/4",
+          "kung": "r/4. C3/4.@0.25",
+          "bar": "tempo=56 tempoAt=72:50 Cmaj9"
+        },
+        {
+          "low": "E2+B2+G3+B3/2.@0.2;arp=up",
+          "bow": "E4/2.@0.51",
+          "bow2": "B3/2.@0.33",
+          "bass": "E2/2.@0.39;pizz",
+          "kung": "C3/4.@0.26 r/4.",
+          "bar": "tempo=48 Em"
+        }
+      ]
+    }
+  ]
+}

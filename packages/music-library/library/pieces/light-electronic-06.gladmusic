@@ -1,0 +1,311 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Kites of Glass",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 112, "key": "Db major", "timeSig": [4, 4]},
+  "seed": 60617,
+  "form": ["intro", "theme", "middle", "return", "coda"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: glass pluck", "kind": "notes", "instrument": {"preset": "pluck", "params": {"harmonics": 13, "baseDecay": 1.3, "decaySlope": 1.7, "release": 0.6}}, "mix": {"gainDb": -1.966, "pan": -0.06, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "celesta", "name": "Glass echo (celesta)", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.6, "decay": 1.6, "release": 0.7, "noise": 0.02}}, "mix": {"gainDb": -1.466, "pan": 0.34, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "pulse", "name": "Soft pulses (electric piano)", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 0.9, "indexDecay": 6, "decay": 2.2, "release": 0.22, "tine": 0.03}}, "mix": {"gainDb": -3.966, "pan": -0.24, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "choir", "name": "Choir pad", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.45, "release": 1.1, "detune": 7, "breath": 0.02, "tone": 0.95}}, "mix": {"gainDb": -5.466, "pan": 0.1, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Soft FM bass", "kind": "notes", "instrument": {"preset": "fmBass", "params": {"ratio": 1, "index": 1.6, "damping": 0.5, "decay": 4.5, "release": 0.16}}, "mix": {"gainDb": -2.466, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}},
+    {"id": "kick", "name": "Soft kick", "kind": "auto", "role": "drums", "pattern": "drums steps=0.5,0,0,0,0,0,0,0,0.4,0,0,0,0,0,0,0", "instrument": {"preset": "kick", "params": {"pitch": 50, "sweep": 70, "sweepDecay": 30, "decay": 9}}, "mix": {"gainDb": -0.466, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}},
+    {"id": "shaker", "name": "Shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0.3,0,0,0,0.3,0,0,0,0.3,0,0,0,0.3,0", "instrument": {"preset": "shaker", "params": {"decay": 1, "brightness": 0.34}}, "mix": {"gainDb": 0.534, "pan": 0.2, "reverbSend": 0.14, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.6, "preDelayMs": 26, "damping": 0.45, "wet": 0.24},
+    "driveDb": 0,
+    "gainDb": -0.5,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Launch",
+      "bars": [
+        {
+          "lead": "r/4 Ab4/8@0.44 Bb4/8@0.5 Eb5/2@0.66",
+          "pulse": "Db4+Eb4+Ab4/16.@0.34 r/32 Db4+Eb4+Ab4/16.@0.24 r/32 Db4+Eb4+Ab4/16.@0.3 r/32 Db4+Eb4+Ab4/16.@0.25 r/32 Db4+Eb4+Ab4/16.@0.4 r/32 Db4+Eb4+Ab4/16.@0.28 r/32 Db4+Eb4+Ab4/16.@0.34 r/32 Db4+Eb4+Ab4/16.@0.28 r/32",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Dbsus2"
+        },
+        {
+          "lead": "r/4 Bb4/8@0.42 C5/8@0.46 F5/2@0.76",
+          "celesta": "r/2 Bb5+F6/4@0.52 Db6/8@0.34 Ab5/8@0.3",
+          "pulse": "Db4+Eb4+Ab4/16.@0.36 r/32 Db4+Eb4+Ab4/16.@0.26 r/32 Db4+Eb4+Ab4/16.@0.2 r/8 r/32 Gb3+Db4+F4+Bb4/16.@0.62 r/32 Db4+F4+Bb4/16.@0.3 r/32 Db4+F4+Bb4/16.@0.38 r/32 Db4+F4+Bb4/16.@0.3 r/32",
+          "choir": "r/2 F4/2~@0.5 v2: r/2 Db4/2~@0.46 v3: r/2 Bb3/2~@0.44",
+          "bass": "r/2 Gb1/2@0.8",
+          "kick": "drums steps=0,0,0,0,0,0,0,0,0.7,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "Dbsus2 Gbmaj9@3"
+        },
+        {
+          "lead": "r/4 Db5/8@0.4 Eb5/8@0.45 Ab5/2@0.84",
+          "celesta": "r/2 Ab5+Eb6/4@0.62 Db6/8@0.36 Bb5/8@0.32",
+          "pulse": "Db4+F4+Bb4/16.@0.34 r/32 Db4+F4+Bb4/16.@0.24 r/32 Db4+F4+Bb4/16.@0.16 r/8 r/32 Ab3+Db4+Eb4+Ab4/16.@0.7 r/32 Db4+Eb4+Ab4/16.@0.32 r/32 Db4+Eb4+Ab4/16.@0.4 r/32 Db4+Eb4+Ab4/16.@0.32 r/32",
+          "choir": "F4/2@0.5 Eb4/2~@0.52 v2: Db4/1~@0.46 v3: Bb3/2@0.44 Ab3/2~@0.44",
+          "bass": "Gb1/4@0.42 r/4 Bb1/2@0.92",
+          "kick": "drums steps=0,0,0,0,0,0,0,0,0.8,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "Gbmaj9 Bbm11@3"
+        },
+        {
+          "lead": "r/4 Eb5/8@0.44 F5/8@0.5 Bb5/4.@0.86 Ab5/8@0.56",
+          "celesta": "r/2 Bb5+Eb6/4@0.6 Eb6/16@0.42 Db6/16@0.38 Bb5/16@0.34 Ab5/16@0.3",
+          "pulse": "Db4+Eb4+Ab4/16.@0.36 r/32 Db4+Eb4+Ab4/16.@0.26 r/32 Db4+Eb4+Ab4/16.@0.2 r/8 r/32 Gb3+Db4+Eb4+Bb4/16.@0.7 r/32 Db4+Eb4+Bb4/16.@0.36 r/32 Db4+Eb4+Bb4/16.@0.42 r/32 Db4+Eb4+Bb4/16.@0.34 r/32",
+          "choir": "Eb4/2@0.52 Eb4/2@0.54 v2: Db4/1~@0.46 v3: Ab3/2@0.44 Gb3/2@0.46",
+          "bass": "Bb1/4@0.45 r/4 Ab1/4.@0.88 Eb2/8@0.5",
+          "kick": "drums steps=0,0,0,0,0,0,0,0,0.78,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "Bbm11 Ab9sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "theme",
+      "name": "Kites of Glass",
+      "bars": [
+        {
+          "lead": "Db5/8@0.6 Eb5/8@0.66 Ab5/2@0.88 Gb5/8@0.64 F5/8@0.58",
+          "celesta": "r/2 Db6/8@0.32 Eb6/8@0.36 Ab6/4@0.42",
+          "pulse": "Db4+Eb4+Ab4/16.@0.46 r/32 Db4+Eb4+Ab4/16.@0.32 r/32 Db4+Eb4+Ab4/16.@0.4 r/32 Db4+Eb4+Ab4/16.@0.33 r/32 Db4+Eb4+Ab4/16.@0.44 r/32 Db4+Eb4+Ab4/16.@0.32 r/32 Db4+Eb4+Ab4/16.@0.38 r/32 Db4+Eb4+Ab4/16.@0.3 r/32",
+          "choir": "Eb4/1@0.52 v2: Db4/1~@0.46 v3: Ab3/1~@0.46",
+          "bass": "Db2/4.@0.78 Db2/8@0.5 Ab2/4@0.58 r/4",
+          "kick": "drums steps=0.66,0,0,0,0,0,0,0,0.5,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "Dbsus2"
+        },
+        {
+          "lead": "Eb5/4~@0.68 Eb5/16@0.68 r/8. F5/4.@0.82 Db5/8@0.54",
+          "celesta": "r/2 Bb5+F6/4@0.56 Db6/4@0.36",
+          "pulse": "Db4+F4+Ab4/16.@0.44 r/32 Db4+F4+Ab4/16.@0.32 r/32 Db4+F4+Ab4/16.@0.36 r/8 r/32 Gb3+Db4+F4+Bb4/16.@0.68 r/32 Db4+F4+Bb4/16.@0.34 r/32 Db4+F4+Bb4/16.@0.42 r/32 Db4+F4+Bb4/16.@0.33 r/32",
+          "choir": "F4/2@0.5 F4/2@0.56 v2: Db4/2@0.46 Db4/2~@0.48 v3: Ab3/2@0.46 Bb3/2@0.48",
+          "bass": "Db2/4~@0.66 Db2/16@0.66 r/8. Gb1/4.@0.9 Db2/8@0.54",
+          "kick": "drums steps=0.58,0,0,0,0,0,0,0,0.82,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "Dbadd9 Gbmaj9@3"
+        },
+        {
+          "lead": "Eb5/8@0.62 F5/8@0.7 Bb5/2@0.9 Ab5/8@0.5 Bb5/8@0.52",
+          "celesta": "r/4. Eb6/8@0.34 F6/8@0.38 r/4.",
+          "pulse": "Db4+Eb4+Ab4/16.@0.46 r/32 Db4+Eb4+Ab4/16.@0.33 r/32 Db4+Eb4+Ab4/16.@0.41 r/32 Db4+Eb4+Ab4/16.@0.34 r/32 Db4+F4+Bb4/16.@0.42 r/32 Db4+F4+Bb4/16.@0.3 r/4 r/32",
+          "choir": "Eb4/2.@0.5 r/4 v2: Db4/2.@0.48 r/4 v3: Ab3/2.@0.44 r/4",
+          "bass": "Bb1/4.@0.78 Bb1/8@0.5 F2/4@0.6 r/4",
+          "kick": "drums steps=0.66,0,0,0,0,0,0,0.3,0.48,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0,0,0.3,0,0,0,0.34,0,0,0,0.32,0,0,0,0,0",
+          "bar": "Bbm11"
+        },
+        {
+          "lead": "Db6/2~@0.98 Db6/8@0.98 Bb5/8@0.68 Ab5/4@0.7",
+          "celesta": "F6+Ab6/4@0.66 Ab6/8@0.4 F6/8@0.44 Db6/8@0.38 Bb5/8@0.34 F6/4@0.36",
+          "pulse": "Bb3+F4+Ab4+Db5/16.@0.76 r/32 Db4+F4+Ab4/16.@0.34 r/32 Db4+F4+Ab4/16.@0.42 r/32 Db4+F4+Ab4/16.@0.35 r/32 Db4+F4+Ab4/16.@0.46 r/32 Db4+F4+Ab4/16.@0.34 r/32 Db4+F4+Ab4/16.@0.42 r/32 Db4+F4+Ab4/16.@0.33 r/32",
+          "choir": "Ab4/1@0.64 v2: F4/1@0.56 v3: Bb3/1~@0.52",
+          "bass": "Gb1/2@0.95 Db2/4@0.62 Gb2/4@0.58",
+          "kick": "drums steps=0.92,0,0,0,0,0,0,0,0.54,0,0,0,0,0,0.34,0",
+          "shaker": "drums steps=0,0,0.34,0,0.22,0,0.4,0,0.2,0,0.34,0,0.24,0,0.42,0",
+          "bar": "Gbmaj9"
+        },
+        {
+          "lead": "Gb5/4.@0.74 F5/8@0.6 Eb5/4.@0.64 r/8",
+          "pulse": "Db4+Gb4+Bb4/16.@0.46 r/32 Db4+Gb4+Bb4/16.@0.33 r/32 Db4+Gb4+Bb4/16.@0.41 r/32 Db4+Gb4+Bb4/16.@0.33 r/32 Db4+Eb4+Bb4/16.@0.44 r/32 Db4+Eb4+Bb4/16.@0.32 r/32 Db4+Eb4+Bb4/16.@0.38 r/32 Db4+Eb4+Bb4/16.@0.3 r/32",
+          "choir": "Gb4/2@0.54 Eb4/2~@0.48 v2: Db4/1~@0.46 v3: Bb3/2@0.52 Gb3/2@0.46",
+          "bass": "Eb2/4.@0.74 Eb2/8@0.48 Ab1/4.@0.72 Ab1/8@0.46",
+          "kick": "drums steps=0.62,0,0,0,0,0,0,0,0.56,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0,0,0.3,0,0.2,0,0.38,0,0,0,0.32,0,0.2,0,0.36,0",
+          "bar": "Ebm9 Ab9sus4@3"
+        },
+        {
+          "lead": "Ab4/8@0.5 Bb4/8@0.56 Eb5/2~@0.7 Eb5/8@0.7 r/8",
+          "celesta": "r/4. Ab5/8@0.34 Bb5/8@0.38 Eb6/4.@0.46",
+          "pulse": "Db4+Eb4+Ab4/16.@0.42 r/32 Db4+Eb4+Ab4/16.@0.3 r/32 Db4+Eb4+Ab4/16.@0.36 r/32 Db4+Eb4+Ab4/16.@0.28 r/32 C4+Eb4+Ab4/16.@0.38 r/32 C4+Eb4+Ab4/16.@0.28 r/32 Ab3/16@0.28 C4/16@0.3 Eb4/16@0.33 Ab4/16@0.36",
+          "choir": "Eb4/1@0.48 v2: Db4/2@0.46 C4/2@0.44 v3: Ab3/1@0.44",
+          "bass": "Ab1/2@0.68 r/4 Ab1/8@0.46 Ab2/8@0.5",
+          "kick": "drums steps=0.56,0,0,0,0,0,0,0,0,0,0,0,0,0,0.3,0",
+          "shaker": "drums steps=0,0,0.28,0,0,0,0.32,0,0,0,0,0,0,0,0,0",
+          "bar": "Absus4 Ab@3"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Shadow below",
+      "bars": [
+        {
+          "lead": "F5/8@0.6 Eb5/8@0.54 Bb4/2@0.68 C5/8@0.5 Db5/8@0.54",
+          "pulse": "Bb2/8@0.46;pedal=down F3/8@0.32 Ab3/8@0.36 C4/8@0.44 Ab3/8@0.32 F3/8@0.3 Db3/8@0.4 F3/8@0.32",
+          "bass": "Bb1/2.@0.7 r/4",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Bbm9"
+        },
+        {
+          "lead": "Eb5/2~@0.64 Eb5/8@0.64 r/4.",
+          "celesta": "r/2 C6/8@0.42 Bb5/8@0.38 F5/4@0.46",
+          "pulse": "C3/8@0.46;pedal=change Eb3/8@0.32 Ab3/8@0.36 C4/8@0.44 r/8 Eb4/8@0.3 C4/8@0.4 Ab3/8@0.32",
+          "bass": "F2/2.@0.64 Ab1/4@0.5",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Fm7"
+        },
+        {
+          "lead": "Ab5/8@0.64 Gb5/8@0.58 Db5/2@0.72 Eb5/8@0.54 F5/8@0.58",
+          "pulse": "Bb2/8@0.483;pedal=change F3/8@0.336 Ab3/8@0.378 Db4/8@0.462 Ab3/8@0.336 F3/8@0.315 Bb3/8@0.42 F3/8@0.336",
+          "choir": "F4/1@0.42 v2: Db4/1@0.38",
+          "bass": "Gb1/2.@0.7 Db2/4@0.5",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Gbmaj9"
+        },
+        {
+          "lead": "Gb5/4@0.7 F5/2~@0.66 F5/8@0.66 r/8",
+          "celesta": "r/2 Eb6/8@0.4 Db6/8@0.36 Ab5/4@0.44",
+          "pulse": "Bb2/8@0.483;pedal=change Eb3/8@0.336 Gb3/8@0.378 Bb3/8@0.462 r/8 Eb4/8@0.315 Db4/8@0.42 Bb3/8@0.336",
+          "choir": "Gb4/1@0.5 v2: Eb4/1@0.44 v3: Bb3/1~@0.42",
+          "bass": "B1/2.@0.72 r/4",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Cbmaj7"
+        },
+        {
+          "lead": "Eb5/4.@0.6 F5/8@0.62 Gb5/4@0.7 Bb5/4@0.78",
+          "celesta": "r/2. Gb6/4@0.34",
+          "pulse": "Db4+Gb4+Bb4/4@0.42;pedal=up Db4+Gb4+Bb4/4@0.36 Db4+F4+Bb4/16.@0.42 r/32 Db4+F4+Bb4/16.@0.34 r/32 Db4+F4+Bb4/16.@0.46 r/32 Db4+F4+Bb4/16.@0.38 r/32",
+          "choir": "F4/1@0.56 v2: Db4/1~@0.5 v3: Bb3/1@0.42",
+          "bass": "Eb2/2@0.7 Eb2/4@0.56 Bb1/4@0.6",
+          "kick": "drums steps=0.44,0,0,0,0,0,0,0,0.5,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0,0,0,0,0,0,0,0,0,0,0.24,0,0.28,0,0.32,0",
+          "bar": "Ebm9"
+        },
+        {
+          "lead": "Db6/2@0.88 C6/4~@0.7 C6/16@0.7 r/8.",
+          "celesta": "r/2 r/8 Eb6/8@0.36 Ab6/8.@0.42 r/16",
+          "pulse": "Db4+Eb4+Ab4/16.@0.52 r/32 Db4+Eb4+Ab4/16.@0.38 r/32 Db4+Eb4+Ab4/16.@0.48 r/32 Db4+Eb4+Ab4/16.@0.4 r/32 C4+Eb4+Ab4/16.@0.46 r/32 C4+Eb4+Ab4/16.@0.34 r/4 r/32",
+          "choir": "Eb4/2.@0.6 r/4 v2: Db4/2@0.5 C4/4@0.52 r/4 v3: Ab3/2.@0.5 r/4",
+          "bass": "Ab1/2@0.8 Ab1/4@0.6 r/4",
+          "kick": "drums steps=0.62,0,0,0,0.4,0,0,0,0.5,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0,0,0.3,0,0.32,0,0.36,0,0.38,0.24,0.42,0,0,0,0,0",
+          "bar": "Absus4 Ab@3"
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "name": "Higher air",
+      "bars": [
+        {
+          "lead": "Db5/8@0.66 Eb5/8@0.72 Ab5/2@0.94 Gb5/8@0.7 F5/8@0.64",
+          "celesta": "r/4 Ab6/16@0.5 Eb6/16@0.34 Db6/16@0.32 Ab5/16@0.3 Db6/16@0.34 Eb6/16@0.38 Ab6/8@0.44 r/4",
+          "pulse": "Db3+Db4+F4+Ab4/8@0.56 Eb5/8@0.32 Db4+F4+Ab4/8@0.44 Ab4/8@0.34 Ab3+Db4+F4+Ab4/8@0.52 Eb5/8@0.32 Db4+F4+Ab4/8@0.44 Ab4/8@0.34",
+          "choir": "F4/1~@0.62 v2: Db4/1~@0.54 v3: Ab3/1~@0.52",
+          "bass": "Db2/4.@0.86 Db2/8@0.56 r/8 Ab2/8@0.6 Db2/4@0.64",
+          "kick": "drums steps=0.8,0,0,0,0.44,0,0,0,0.64,0,0,0,0.44,0,0,0",
+          "shaker": "drums steps=0.3,0,0.44,0.2,0.28,0,0.5,0,0.28,0,0.44,0.22,0.3,0,0.5,0",
+          "bar": "Dbadd9"
+        },
+        {
+          "lead": "Eb5/4@0.72 F5/8@0.6 Gb5/8@0.66 F5/4.@0.84 Db5/8@0.58",
+          "celesta": "r/4 Ab5/8@0.32 Db6/8@0.36 Bb5+F6/4@0.6 Ab6/16@0.4 F6/16@0.36 Db6/8@0.34",
+          "pulse": "F3+Db4+F4+Ab4/8@0.52 Db5/8@0.32 Db4+F4+Ab4/8@0.42 Db5/8@0.3 Gb3+Db4+F4+Bb4/8@0.62 Ab4/8@0.32 Db4+F4+Bb4/8@0.44 Ab4/8@0.34",
+          "choir": "F4/2@0.62 Ab4/2@0.64 v2: Db4/1~@0.54 v3: Ab3/2@0.52 Bb3/2@0.54",
+          "bass": "F2/4.@0.76 F2/8@0.52 Gb2/4.@0.82 Db2/8@0.56",
+          "kick": "drums steps=0.68,0,0,0,0.44,0,0,0,0.78,0,0,0,0.46,0,0,0",
+          "shaker": "drums steps=0.28,0,0.42,0,0.3,0,0.46,0,0.3,0,0.44,0.22,0.3,0,0.46,0.26",
+          "bar": "Dbadd9/F Gbmaj9@3"
+        },
+        {
+          "lead": "Eb5/8@0.68 F5/8@0.74 Bb5/2@0.95 Ab5/8@0.7 F5/8@0.66",
+          "celesta": "r/4 Bb6/16@0.5 F6/16@0.36 Db6/16@0.32 Bb5/16@0.3 Db6/16@0.34 F6/16@0.4 Bb6/8@0.46 Ab6/8@0.4 r/8",
+          "pulse": "F3+Db4+Eb4+Ab4/8@0.56 Db5/8@0.33 Db4+Eb4+Ab4/8@0.45 Ab4/8@0.34 Ab3+Db4+F4+Bb4/8@0.52 Ab4/8@0.33 Db4+F4+Bb4/8@0.46 Ab4/8@0.36",
+          "choir": "F4/1@0.62 v2: Db4/1@0.54 v3: Ab3/1@0.52",
+          "bass": "Bb1/4.@0.84 Bb1/8@0.56 r/8 F2/8@0.58 Ab2/4@0.6",
+          "kick": "drums steps=0.8,0,0,0,0.46,0,0,0,0.66,0,0,0,0.46,0,0,0.3",
+          "shaker": "drums steps=0.3,0,0.44,0.2,0.3,0,0.5,0,0.28,0,0.46,0.24,0.3,0,0.5,0",
+          "bar": "Bbm11"
+        },
+        {
+          "lead": "Ab5/8@0.78 Db6/8@0.86 F6/2@1 Eb6/8@0.8 Db6/8@0.74",
+          "celesta": "r/4 F6+Ab6/16@0.66 Db6/16@0.42 Bb5/16@0.38 Db6/16@0.42 F6/16@0.5 Db6/16@0.42 Ab6/8@0.52 Gb6/8@0.4 F6/8@0.38",
+          "pulse": "Gb3+Db4+F4+Ab4/8@0.62 Bb4/8@0.36 Db4+F4+Ab4/8@0.52 Db5/8@0.38 Bb3+Db4+F4+Ab4/8@0.58 Bb4/8@0.36 Db4+F4+Ab4/8@0.48 Db5/8@0.36",
+          "choir": "Ab4/1@0.74 v2: F4/1@0.64 v3: Bb3/1~@0.6",
+          "bass": "Gb1/4.@0.95 Gb2/8@0.62 Db2/4@0.68 Gb2/8@0.6 F2/8@0.56",
+          "kick": "drums steps=0.9,0,0,0,0.5,0,0,0,0.72,0,0,0,0.5,0,0,0",
+          "shaker": "drums steps=0.34,0.2,0.48,0.24,0.34,0.2,0.54,0.24,0.32,0.2,0.5,0.24,0.32,0,0.5,0",
+          "bar": "Gbmaj9"
+        },
+        {
+          "lead": "Bb5/4.@0.84 Ab5/8@0.68 Gb5/4@0.72 F5/4@0.62",
+          "celesta": "Db6+Gb6/4@0.5 r/4 Eb6/4@0.38 r/4",
+          "pulse": "Bb3+Db4+Gb4+Bb4/16.@0.54 r/32 Db4+Gb4+Bb4/16.@0.36 r/32 Db4+Gb4+Bb4/16.@0.42 r/32 Db4+Gb4+Bb4/16.@0.32 r/32 Db4+Eb4+Bb4/16.@0.46 r/32 Db4+Eb4+Bb4/16.@0.32 r/32 Db4+Eb4+Bb4/16.@0.38 r/32 Db4+Eb4+Bb4/16.@0.28 r/32",
+          "choir": "Gb4/1@0.6 v2: Db4/1~@0.52 v3: Bb3/1@0.6",
+          "bass": "Eb2/4.@0.8 Bb1/8@0.54 Ab1/4.@0.78 Ab2/8@0.52",
+          "kick": "drums steps=0.7,0,0,0,0.4,0,0,0,0.6,0,0,0,0,0,0.32,0",
+          "shaker": "drums steps=0.26,0,0.4,0,0.24,0,0.42,0,0,0,0.34,0,0,0,0.34,0",
+          "bar": "Ebm9 Ab9sus4@3"
+        },
+        {
+          "lead": "Ab4/8@0.52 Bb4/8@0.58 Eb5/2@0.74 C5/4@0.52",
+          "celesta": "r/4. Ab5/8@0.34 Bb5/8@0.38 Eb6/4.@0.46",
+          "pulse": "Db4+Eb4+Ab4/16.@0.42 r/8 r/32 Db4+Eb4+Ab4/16.@0.34 r/32 Db4+Eb4+Ab4/16.@0.28 r/32 C4+Eb4+Ab4/16.@0.36 r/8 r/32 C4+Eb4+Ab4/16.@0.28 r/8 r/32",
+          "choir": "Eb4/1@0.5 v2: Db4/2@0.52 C4/2@0.46 v3: Ab3/1~@0.44",
+          "bass": "Ab1/2@0.72 r/4 Ab1/4@0.5",
+          "kick": "drums steps=0.56,0,0,0,0,0,0,0,0.36,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0,0,0.28,0,0,0,0.28,0,0,0,0,0,0,0,0,0",
+          "bar": "Absus4 Ab@3"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Drifting",
+      "bars": [
+        {
+          "lead": "Db5/4@0.6 Eb5/4@0.62 Ab5/2@0.76",
+          "celesta": "r/2 r/8 Eb6/8@0.32 Ab6/4@0.38",
+          "pulse": "Db4+Eb4+Ab4/16.@0.42 r/32 Db4+Eb4+Ab4/16.@0.28 r/32 Db4+Eb4+Ab4/16.@0.34 r/32 Db4+Eb4+Ab4/16.@0.27 r/32 Db4+Eb4+Ab4/16.@0.36 r/32 Db4+Eb4+Ab4/16.@0.26 r/32 Db4+Eb4+Ab4/16.@0.32 r/32 Db4+Eb4+Ab4/16.@0.25 r/32",
+          "choir": "Eb4/1@0.46 v2: Db4/1~@0.38 v3: Ab3/1@0.44",
+          "bass": "Db2/2@0.72 Db2/4@0.48 r/4",
+          "kick": "drums steps=0.58,0,0,0,0,0,0,0,0.4,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0,0,0.26,0,0,0,0.3,0,0,0,0.24,0,0,0,0.24,0",
+          "bar": "Dbsus2"
+        },
+        {
+          "lead": "Gb5/4@0.58 F5/4@0.52 Eb5/4.@0.56 r/8",
+          "pulse": "Db4+F4+Ab4/16.@0.36 r/32 Db4+F4+Ab4/16.@0.25 r/32 Db4+F4+Ab4/16.@0.3 r/32 Db4+F4+Ab4/16.@0.24 r/32 Db4+F4+Ab4/2@0.3",
+          "choir": "F4/1@0.42 v2: Db4/1~@0.38 v3: Bb3/1@0.38",
+          "bass": "Db2/2.@0.58 r/4",
+          "kick": "drums steps=0.46,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0,0,0.2,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "bar": "Gbmaj9/Db"
+        },
+        {
+          "lead": "r/4 Ab4/8@0.38 Bb4/8@0.42 Eb5/2@0.54",
+          "celesta": "r/2 r/8 Eb6/4.@0.3",
+          "pulse": "Db4+Gb4+Bb4/2.@0.32 r/4",
+          "choir": "Eb4/1@0.36 v2: Db4/1~@0.38 v3: Gb3/1@0.34",
+          "bass": "Ab1/2.@0.54 r/4",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Ebm7/Ab"
+        },
+        {
+          "lead": "Db5/8@0.42 Eb5/8@0.46 Ab5/2.@0.62",
+          "celesta": "r/4. Db6/8@0.28 Eb6/8@0.32 Ab6/4.@0.38",
+          "pulse": "Ab3+Db4+F4+Ab4/1@0.36",
+          "choir": "F4/1@0.38 v2: Db4/1@0.38 v3: Ab3/1@0.36",
+          "bass": "Db2/1@0.62",
+          "kick": "drums steps=0.4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "shaker": "silent",
+          "bar": "ramp=109:1 Dbadd9"
+        }
+      ]
+    }
+  ]
+}

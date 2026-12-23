@@ -1,0 +1,270 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Willow Afterimage",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 64, "key": "G major", "timeSig": [4, 4]},
+  "seed": 640417,
+  "form": ["a", "b", "a2", "c"],
+  "tracks": [
+    {"id": "cello", "name": "Main melody, cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.6, "vibrato": 11, "vibratoDelay": 0.35}}, "mix": {"gainDb": -3.187, "pan": 0.06, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "vln", "name": "Violins", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.42, "release": 0.8}}, "mix": {"gainDb": -10.187, "pan": -0.28, "reverbSend": 0.42, "mute": false, "solo": false}},
+    {"id": "str", "name": "Soft strings, second violins and violas", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.28, "release": 0.9}}, "mix": {"gainDb": -13.187, "pan": 0.22, "reverbSend": 0.42, "mute": false, "solo": false}},
+    {"id": "keys", "name": "Distant electric piano, the reflection", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 0.9, "indexDecay": 4, "decay": 0.8, "release": 1.2, "tine": 0.04}}, "mix": {"gainDb": -10.187, "pan": 0.3, "reverbSend": 0.6, "mute": false, "solo": false}},
+    {"id": "piano", "name": "Felt piano, the river", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.16, "decay": 1.6, "release": 0.9}}, "mix": {"gainDb": -6.187, "pan": -0.2, "reverbSend": 0.38, "mute": false, "solo": false}},
+    {"id": "low", "name": "Low cellos", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.3, "release": 0.8, "vibrato": 6}}, "mix": {"gainDb": -8.187, "pan": 0, "reverbSend": 0.2, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.6, "preDelayMs": 26, "damping": 0.55, "wet": 0.36},
+    "driveDb": 6,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.35
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: the branch, cello over a slow river; E, then E flat",
+      "bars": [
+        {
+          "cello": "B3/4.@0.55;(1 E3/8@0.42 G3/8@0.46 A3/4.@0.51;1)",
+          "str": "D4+G4/1@0.29;(1;chordVel=0.29",
+          "piano": "G2/8@0.29;pedal=change D3/8@0.21 G4/8@0.34 B4/8@0.34 r/4 D5/8@0.26 A4/8@0.31",
+          "bar": "Gadd9"
+        },
+        {
+          "cello": "A3/4.@0.44;(1 D3/8@0.42 F#3/8@0.4 G3/4.@0.5;1)",
+          "str": "E4+G4/1@0.31;1);chordVel=0.29",
+          "piano": "E2/8@0.31;pedal=change B2/8@0.23 G4/8@0.32 D5/8@0.25 r/4 E5/8@0.31 B4/8@0.28",
+          "bar": "Em9"
+        },
+        {
+          "cello": "G3/8@0.47;(1 A3/8@0.47 B3/8@0.59 D4/8@0.58 E4/4@0.6 E4/4@0.66;1)",
+          "str": "G4+B4/1@0.31;(1;chordVel=0.45",
+          "piano": "C3/4@0.39;pedal=change r/4 G4/16@0.3 B4/16@0.31 D5/16@0.24 E5/16@0.32 G5/8@0.49 E5/8@0.27",
+          "low": "C2/1@0.44",
+          "bar": "Cmaj9"
+        },
+        {
+          "cello": "E4/4.@0.54;(1 D4/8@0.5 B3/4@0.49;1) r/4",
+          "str": "G4+D5/1@0.3;1);chordVel=0.46",
+          "keys": "r/2 r/8 B5/8@0.38 D6/8@0.36 E6/8~@0.41",
+          "piano": "r/8;pedal=change D4/8@0.25 G4/8@0.34 B4/8@0.32 D5/4@0.25 r/4",
+          "low": "B2/1@0.44",
+          "bar": "G/B"
+        },
+        {
+          "cello": "B3/4.@0.59;(1 E3/8@0.44 G3/8@0.5 A3/4.@0.54;1)",
+          "vln": "E5/1@0.37;(1",
+          "str": "E4+G4/1@0.34;(1;chordVel=0.32",
+          "keys": "E6/4@0.38 r/2.",
+          "piano": "A2/8@0.35;pedal=change E4/8@0.17 A4/8@0.36 G4/8@0.34 r/4 C5/8@0.36 E5/8@0.33",
+          "low": "A2/1@0.52",
+          "bar": "Am9"
+        },
+        {
+          "cello": "A3/4.@0.5;(1 D3/8@0.64 F#3/8@0.48 B3/4.@0.68;1)",
+          "vln": "D5/1@0.47",
+          "str": "F#4+A4/1@0.35;chordVel=0.32",
+          "piano": "r/8;pedal=change F#4/8@0.28 A4/8@0.37 D5/8@0.26 r/4 F#5/16@0.34 D5/16@0.23 A4/16@0.34 F#4/16@0.27",
+          "low": "B2/1@0.49",
+          "bar": "Bm7"
+        },
+        {
+          "cello": "B3/4.@0.62;(1 C4/8@0.58 D4/8@0.59 D#4/4.@0.65;1)",
+          "vln": "E5/2@0.45 D#5/2@0.6",
+          "str": "E4+G4/2@0.39;chordVel=0.36 C4+G4/2@0.54;chordVel=0.37",
+          "piano": "C3/8@0.42;pedal=change G4/8@0.35 C5/8@0.36 E5/8@0.34 A4/8@0.37;pedal=change C5/8@0.37 D#5/8@0.32 G5/8@0.55",
+          "low": "C3/1@0.47",
+          "bar": "Cmaj7 Cm6@3"
+        },
+        {
+          "cello": "D#4/4.@0.57;(1 D4/8@0.52 A3/4@0.5;1) r/4",
+          "vln": "C5/2.@0.32;1) r/4",
+          "str": "C4+G4/1@0.45;1);chordVel=0.31",
+          "keys": "r/2 r/8 A5/8@0.3 D6/8@0.34 D#6/8@0.36",
+          "piano": "G5/8@0.48;pedal=change D#5/8@0.28 C5/8@0.33 A4/8@0.34 G4/4@0.31 r/4",
+          "low": "D2/2.@0.4 r/4",
+          "bar": "Cm6/D D7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: its reflection, backwards and dark; then the cello climbs out",
+      "bars": [
+        {
+          "keys": "G5/4.@0.46 F5/8@0.37 D5/8@0.39 A5/4.@0.49 v2: D#4+A#4/1@0.25;chordVel=0.26",
+          "piano": "r/1;pedal=up",
+          "low": "D#2/1@0.36;(1",
+          "bar": "Ebmaj7"
+        },
+        {
+          "str": "D#4+G4/1@0.19;(1;chordVel=0.23",
+          "keys": "A5/4.@0.47 G5/8@0.39 D#5/8@0.42 A#5/4.@0.59 v2: C4+G4/1@0.24;chordVel=0.25",
+          "low": "C2/1@0.41",
+          "bar": "Cm6"
+        },
+        {
+          "str": "D4+A#4/1@0.26;chordVel=0.21",
+          "keys": "A#5/2@0.48 A5/8@0.43 G5/8@0.39 F5/8@0.37 D5/8@0.35 v2: D4+F4/1@0.26;chordVel=0.28",
+          "low": "G2/1@0.43",
+          "bar": "Gm9"
+        },
+        {
+          "cello": "r/2 r/4 F3/8@0.43;(1 A3/8@0.49",
+          "str": "F4+C5/1@0.3;1);chordVel=0.3",
+          "keys": "C5/2.@0.48 r/4 v2: F4+A4/2.@0.24;chordVel=0.25 r/4",
+          "low": "A2/1@0.52;1)",
+          "bar": "F/A"
+        },
+        {
+          "cello": "C4/4.@0.63;1) F3/8@0.56;(1 A3/8@0.56 A#3/4.@0.66;1)",
+          "str": "D4+F4/1@0.32;(1;chordVel=0.36",
+          "piano": "A#2/8@0.38;3:2/8;pedal=change F4/8@0.24 C5/8@0.34 D5/8@0.26;3:2/8 C5/8@0.31 F4/8@0.23 r/4 A4/8@0.36;3:2/8 D5/8@0.25 F5/8@0.4",
+          "low": "A#2/1@0.56",
+          "bar": "Bbmaj9"
+        },
+        {
+          "cello": "A#3/4.@0.65;(1 D#3/8@0.63 G3/8@0.64 C4/4.@0.73;1)",
+          "vln": "r/2 G4/2@0.34;(1",
+          "str": "D#4+G4/1@0.28;chordVel=0.35",
+          "piano": "C3/8@0.43;3:2/8;pedal=change G4/8@0.35 A#4/8@0.51 D#5/8@0.3;3:2/8 A#4/8@0.51 G4/8@0.33 r/4 C5/8@0.35;3:2/8 D#5/8@0.3 G5/8@0.52",
+          "low": "C3/1@0.52",
+          "bar": "Cm7"
+        },
+        {
+          "cello": "C4/8@0.69;(1 D4/8@0.71 D#4/8@0.75 G4/8@0.72 A4/4@0.89 A4/4@0.95;1)",
+          "vln": "D#5/2@0.54 D#5/2@0.67",
+          "str": "G4+C5/1@0.34;chordVel=0.38",
+          "piano": "A2/8@0.37;3:2/8;pedal=change D#4/8@0.28 G4/8@0.42 C5/8@0.4;3:2/8 G4/8@0.39 D#4/8@0.29 A4/8@0.44;3:2/8 C5/8@0.41 D#5/8@0.36 G5/8@0.6;3:2/8 D#5/8@0.34 C5/8@0.36",
+          "low": "A2/1@0.67",
+          "bar": "Am7b5"
+        },
+        {
+          "cello": "A4/4.@0.95;(1 G4/8@0.62 F#4/4.@0.5;1) r/8",
+          "vln": "D5/2.@0.53;1) r/4",
+          "str": "D4+C5/1@0.33;1);chordVel=0.35",
+          "piano": "D3/8@0.31;3:2/8;pedal=change A4/8@0.39 C5/8@0.37 G5/8@0.51;3:2/8 C5/8@0.35 A4/8@0.36 F#5/8@0.32;3:2/8;pedal=change C5/8@0.31 A4/8@0.34 F#4/4@0.27",
+          "low": "D2/1@0.49",
+          "bar": "tempoAt=144:61 D7sus4 D7@3"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': home, violins above the cello, the bass flows down by step",
+      "bars": [
+        {
+          "cello": "B3/4.@0.71;(1 E3/8@0.55 G3/8@0.6 A3/4.@0.66;1)",
+          "vln": "B4/4.@0.73;(1 E4/8@0.5 G4/8@0.49 A4/4.@0.58;1)",
+          "str": "D4+D5/1@0.33;(1;chordVel=0.48",
+          "keys": "r/2. A5/4@0.45",
+          "piano": "G2/16@0.34;pedal=change D3/16@0.23 G4/16@0.38 B4/16@0.37 D5/16@0.3 B4/16@0.35 r/8 r/4 D4/16@0.28 G4/16@0.36 B4/16@0.36 D5/16@0.28",
+          "low": "G2/1@0.54",
+          "bar": "tempo=64 Gadd9"
+        },
+        {
+          "cello": "A3/4.@0.6;(1 D3/8@0.67 F#3/8@0.55 G3/4.@0.69;1)",
+          "vln": "A4/4.@0.51;(1 D4/8@0.47 F#4/8@0.55 G4/4.@0.57;1)",
+          "str": "D4+D5/1@0.35;chordVel=0.51",
+          "keys": "r/2. G5/4@0.44",
+          "piano": "r/8;pedal=change D4/16@0.27 F#4/16@0.3 A4/8@0.41 D5/8@0.29 r/4;pedal=change D5/16@0.29 B4/16@0.34 G4/16@0.36 D4/16@0.26",
+          "low": "F#2/2@0.49 E2/2@0.47",
+          "bar": "D/F# Em9@3"
+        },
+        {
+          "cello": "G3/8@0.68;(1 A3/8@0.65 B3/8@0.77 D4/8@0.77 G4/4@0.73 G4/4@0.82;1)",
+          "vln": "G4/8@0.54;(1 A4/8@0.57 B4/8@0.84 D5/8@0.95 G5/2@0.55;1)",
+          "str": "E4+B4/1@0.41;chordVel=0.52",
+          "piano": "D3/8@0.3;pedal=change G4/8@0.36 B4/8@0.36 D5/8@0.28 E5/16@0.35 G5/16@0.52 B5/16@0.46 G5/16@0.49 E5/8@0.32 B4/8@0.31",
+          "low": "D2/1@0.54",
+          "bar": "Em7/D"
+        },
+        {
+          "cello": "G4/4.@0.64;(1 D4/8@0.6 B3/4@0.59;1) r/4",
+          "vln": "G5/4.@0.48;(1 D5/8@0.73 B4/4@0.61;1) r/4",
+          "str": "D4+G4/1@0.35;1);chordVel=0.35",
+          "keys": "r/2 r/8 B5/8@0.45 D6/8@0.42 G6/8~@0.47",
+          "piano": "C3/8@0.39;pedal=change r/8 G4/8@0.35 B4/8@0.33 D5/4@0.26 r/4",
+          "low": "C2/1@0.55",
+          "bar": "Cmaj9"
+        },
+        {
+          "cello": "B3/4.@0.7;(1 E3/8@0.56 G3/8@0.6 A3/4.@0.66;1)",
+          "vln": "G5/2@0.35;(1 E5/2@0.51",
+          "str": "E4+G4/1@0.37;(1;chordVel=0.34",
+          "keys": "G6/4@0.43 r/2.",
+          "piano": "B2/8@0.32;pedal=change G4/8@0.34 B4/8@0.35 E5/8@0.34 r/4 E5/8@0.32;3:2/8 B4/8@0.33 G4/8@0.32",
+          "low": "B2/1@0.58",
+          "bar": "Em7/B"
+        },
+        {
+          "cello": "A3/4.@0.59;(1 D3/8@0.7 F#3/8@0.6 B3/4.@0.78;1)",
+          "vln": "F#5/2@0.43 D5/2@0.61",
+          "str": "D4+F#4/1@0.35;chordVel=0.38",
+          "keys": "r/2. B5/4@0.46",
+          "piano": "r/4;pedal=change D4/8@0.28;3:2/8 F#4/8@0.31 B4/8@0.38 r/4 D5/8@0.28 B4/8@0.31",
+          "low": "A2/1@0.62",
+          "bar": "Bm7/A"
+        },
+        {
+          "cello": "B3/4.@0.72;(1 C4/8@0.66 D4/8@0.68 E4/4.@0.73;1)",
+          "vln": "E5/2@0.56 C5/2@0.45",
+          "str": "E4+G4/1@0.37;chordVel=0.35",
+          "piano": "C3/8@0.42;pedal=change r/8 E4/16@0.2 G4/16@0.38 C5/16@0.37 E5/16@0.35 r/4 C5/8@0.37 G4/8@0.34",
+          "low": "C2/1@0.58",
+          "bar": "Cmaj9"
+        },
+        {
+          "cello": "E4/4.@0.63;(1 D4/8@0.58 A3/4.@0.56 F#3/8@0.47;1)",
+          "vln": "D5/2@0.53 C5/2@0.34",
+          "str": "E4+G4/2@0.34;chordVel=0.32 C4+F#4/2@0.44;1);chordVel=0.33",
+          "piano": "D3/8@0.28;pedal=change C5/8@0.34 E5/8@0.31 C5/8@0.31 A4/8@0.32 F#4/8@0.25 r/4",
+          "low": "D2/1@0.47",
+          "bar": "D9sus4 D7@3"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "Afterimage: the reflection in bright colours, and the way back",
+      "bars": [
+        {
+          "cello": "G3/2@0.59;(1 G3/2@0.39;1)",
+          "vln": "B4/2.@0.39;1) r/4",
+          "str": "D4+B4/1@0.26;(1;chordVel=0.34",
+          "keys": "G5/4.@0.56 F#5/8@0.46 D5/8@0.48 A5/4.@0.57 v2: G4+B4/1@0.24;chordVel=0.25",
+          "piano": "G2+D3/2@0.24;pedal=change;arp=up;chordVel=0.25 r/2",
+          "low": "G2/1@0.42;(1",
+          "bar": "Gmaj9"
+        },
+        {
+          "str": "D#4+G4/1@0.22;chordVel=0.26",
+          "keys": "A5/4.@0.41 G5/8@0.36 D#5/8@0.36 C6/4.@0.48 v2: D#4+G4/1@0.24;chordVel=0.26",
+          "piano": "r/1;pedal=up",
+          "low": "G2/1@0.39;1)",
+          "bar": "Cm6/G"
+        },
+        {
+          "vln": "r/2 D5/2@0.39;(1",
+          "str": "E4+G4/1@0.27;chordVel=0.25",
+          "keys": "C6/4.@0.43 B5/8@0.38 G5/8@0.34 E5/4.@0.36 v2: C4+G4/1@0.22;chordVel=0.23",
+          "low": "C2/1@0.38",
+          "bar": "Cmaj9"
+        },
+        {
+          "cello": "r/2 r/8 E3/8@0.38;(1 G3/8@0.43 A3/8@0.45;1)",
+          "vln": "C5/2@0.28;1) r/2",
+          "str": "C4+G4/1@0.38;1);chordVel=0.26",
+          "piano": "D3/8@0.25;pedal=change G4/8@0.31 C5/8@0.3 E5/8@0.28 D5/4@0.22 r/4",
+          "low": "D2/2.@0.36 r/4",
+          "bar": "D9sus4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,711 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Threads in Blue",
+    "authors": [{"name": "Gemini 4 Neon xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 120, "key": "B minor", "timeSig": [2, 4]},
+  "seed": 482917,
+  "form": ["intro", "a", "b", "c", "a_prime", "ending"],
+  "tracks": [
+    {"id": "guitar", "name": "Main melody: nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.22, "decay": 1.45, "release": 0.22, "pluckPosition": 0.34}}, "mix": {"gainDb": -2.774, "pan": -0.18, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "bandoneon", "name": "Reed responses", "kind": "notes", "instrument": {"preset": "bandoneon", "params": {"attack": 0.055, "release": 0.2, "detune": 0.7, "brightness": 0.16, "tone": 740, "swell": 0.55, "level": 0.45}}, "mix": {"gainDb": 1.726, "pan": 0.22, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "strings", "name": "Strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.18, "release": 0.25, "vibrato": 6, "vibratoRate": 4.7, "vibratoDelay": 0.18, "players": 4, "spread": 7, "timing": 0.025}}, "mix": {"gainDb": 1.326, "pan": -0.24, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.2, "release": 0.28, "vibrato": 7.5, "vibratoRate": 4.5, "vibratoDelay": 0.18}}, "mix": {"gainDb": 3.126, "pan": 0.16, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.18, "release": 0.2, "vibrato": 3.5, "vibratoRate": 4.5, "vibratoDelay": 0.22}}, "mix": {"gainDb": 4.126, "pan": -0.02, "reverbSend": 0.1, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.32, "preDelayMs": 15, "damping": 0.68, "wet": 0.26},
+    "driveDb": 0.4,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: Dusk thread",
+      "bars": [
+        {
+          "guitar": "D5/8.@0.693 C#5/16@0.636 B4/8@0.683 F#4/8@0.649",
+          "strings": "D3+F#3+B3/8@0.321;staccato r/16 F#3+B3+D4/16@0.247 r/8 F#3+B3+D4/8@0.296;staccato",
+          "cello": "B2/4@0.523;tenuto D3/8@0.51 F#3/8@0.533",
+          "bass": "B1/8.@0.502 r/16 F#2/8@0.475 r/8",
+          "bar": "Bm"
+        },
+        {
+          "guitar": "A4/4@0.684 G4/8@0.689 F#4/8@0.654",
+          "strings": "D3+F#3+B3/8@0.28;staccato r/8 r/8 F#3+A3+D4/8@0.278;staccato",
+          "cello": "F#3/4.@0.525 E3/8@0.514",
+          "bass": "A1/4@0.462;tenuto r/8 A1/8@0.476",
+          "bar": "Bm/A"
+        },
+        {
+          "guitar": "r/4 B4/4@0.683",
+          "bandoneon": "D4/8.@0.604 B3/16@0.581 F#4/8@0.568 D4/8@0.619",
+          "strings": "D3+F#3+G3+B3/8@0.32;staccato r/16 F#3+B3+D4/16@0.268 r/8 F#3+B3+D4/8@0.302;staccato",
+          "cello": "D3/4@0.569;tenuto B2/4@0.523",
+          "bass": "G1/8.@0.502 D2/16@0.439 D2/8@0.484 r/8",
+          "bar": "Gmaj7"
+        },
+        {
+          "guitar": "G4/8@0.683 E4/8@0.715 F#4/8@0.729 A#4/8@0.679",
+          "bandoneon": "C#4/4@0.589 A#3/8@0.617 C#4/8@0.608",
+          "strings": "E3+G3+B3+C#4/8@0.334;staccato r/8 F#3+A#3+C#4/8@0.291;staccato r/8",
+          "cello": "E3/4@0.571 C#3/8@0.559 A#2/8@0.529",
+          "bass": "E2/8.@0.505 r/16 F#1/8.@0.496 r/16",
+          "bar": "Em6 F#7@2"
+        },
+        {
+          "guitar": "C#5/8@0.729;3:2/8 D5/8@0.69 C#5/8@0.682 B4/8@0.688 A4/8@0.725",
+          "strings": "D3+F#3+A3+C#4/8@0.308;staccato r/16 F#3+B3+C#4/16@0.264 r/8 F#3+B3+C#4/8@0.295;staccato",
+          "cello": "B2/4@0.554;tenuto F#3/4@0.546",
+          "bass": "B1/8.@0.479 r/16 F#2/8@0.468 r/8",
+          "bar": "Bm9"
+        },
+        {
+          "guitar": "G4/4.@0.728 B4/8@0.691",
+          "bandoneon": "r/8 E4/8@0.601 G4/4@0.605",
+          "strings": "E3+G3+B3/8@0.294;staccato r/8 r/8 G3+B3+D4/8@0.292;staccato",
+          "cello": "G3/4@0.558 E3/8@0.542 B2/8@0.54",
+          "bass": "G1/4@0.496;tenuto r/8 E2/8@0.489",
+          "bar": "Em/G"
+        },
+        {
+          "bandoneon": "G4/8.@0.6 F#4/16@0.579 E4/8@0.592 C#4/8@0.627",
+          "strings": "E3+G3+B3+C#4/8@0.325;staccato r/16 G3+B3+C#4/16@0.286 r/8 G3+B3+C#4/8@0.316;staccato",
+          "cello": "C#3/4@0.567 G3/8@0.552 E3/8@0.565",
+          "bass": "C#2/8.@0.497 G2/16@0.424 G2/8@0.491 r/8",
+          "bar": "C#m7b5"
+        },
+        {
+          "guitar": "r/8 B4/8@0.669 A#4/8@0.709 F#4/8@0.717",
+          "bandoneon": "B3/4@0.612 A#3/8@0.622 C#4/8@0.604",
+          "strings": "E3+F#3+B3+C#4/4@0.315;tenuto E3+F#3+A#3+C#4/4@0.305;tenuto",
+          "cello": "F#3/4@0.575 E3/8@0.531 C#3/8@0.55",
+          "bass": "F#1/4@0.479 F#1/8.@0.459 r/16",
+          "bar": "F#7sus4 F#7@2"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: Plucked calls and reed answers",
+      "bars": [
+        {
+          "guitar": "B4/8@0.605;acciaccatura D5/4@0.691 C#5/8@0.739 B4/8@0.691",
+          "strings": "D3+F#3+B3/8@0.342;staccato r/16 F#3+B3+D4/16@0.269 r/8 F#3+B3+D4/8@0.327;staccato",
+          "cello": "B2/4.@0.56 D3/8@0.577",
+          "bass": "B1/8.@0.508 r/16 F#2/8@0.51 r/8",
+          "bar": "Bm"
+        },
+        {
+          "guitar": "C#5/8.@0.725 A#4/16@0.67 F#4/8@0.732 C#5/8@0.725",
+          "strings": "E3+F#3+A#3+C#4/8@0.312;staccato r/8 r/8 E3+A#3+C#4/8@0.277;staccato",
+          "cello": "C#3/4@0.597 E3/8@0.553 F#3/8@0.536",
+          "bass": "A#1/4@0.505;staccato F#2/8.@0.5 r/16",
+          "bar": "F#7/A#"
+        },
+        {
+          "guitar": "r/4 D5/8@0.696 B4/8@0.725",
+          "bandoneon": "F#4/8.@0.645 D4/16@0.556 B3/8@0.636 D4/8@0.589",
+          "strings": "D3+F#3+B3/8@0.315;staccato r/16 F#3+A3+D4/16@0.283 r/8 F#3+A3+D4/8@0.29;staccato",
+          "cello": "A2/4@0.58;tenuto F#3/4@0.531",
+          "bass": "A1/8.@0.488 F#2/16@0.462 F#2/8@0.476 r/8",
+          "bar": "Bm/A"
+        },
+        {
+          "guitar": "G#4/8@0.736 B4/8@0.738 D5/8.@0.702 B4/16@0.685",
+          "bandoneon": "E4/4@0.654 D4/8@0.63 B3/8@0.629",
+          "strings": "D3+E3+G#3+B3/4.@0.331;tenuto r/8",
+          "cello": "G#2/4@0.565 B2/8@0.55 E3/8@0.55",
+          "bass": "G#1/4@0.517;tenuto r/8 G#1/8@0.508",
+          "bar": "E7/G#"
+        },
+        {
+          "guitar": "F#4/8@0.748 B4/8@0.766 D5/8@0.745;3:2/8 E5/8@0.744 D5/8@0.714",
+          "strings": "D3+F#3+G3+B3/8@0.35;staccato r/16 F#3+B3+D4/16@0.279 r/8 F#3+B3+D4/8@0.332;staccato",
+          "cello": "G2/4@0.575;tenuto B2/8@0.552 D3/8@0.564",
+          "bass": "G1/8.@0.544 r/16 D2/8@0.496 r/8",
+          "bar": "Gmaj7"
+        },
+        {
+          "guitar": "A4/8.@0.742 F#4/16@0.714 D4/8@0.72 A4/8@0.749",
+          "bandoneon": "r/8 D4/8@0.631 F#4/4@0.6",
+          "strings": "D3+F#3+A3/8@0.316;staccato r/8 r/8 F#3+A3+D4/8@0.303;staccato",
+          "cello": "F#2/4@0.595 A2/8@0.583 D3/8@0.577",
+          "bass": "F#1/4@0.493;tenuto r/8 F#1/8@0.487",
+          "bar": "D/F#"
+        },
+        {
+          "bandoneon": "G4/8@0.611 E4/8@0.615 B4/8.@0.604 G4/16@0.592",
+          "strings": "D3+G3+B3/8@0.319;staccato r/8 G3+B3+C#4/8@0.317;staccato r/8",
+          "cello": "E3/4@0.581 G3/8@0.543 E3/8@0.569",
+          "bass": "E2/8.@0.52 r/16 C#2/8.@0.492 r/16",
+          "bar": "Em7 C#m7b5@2"
+        },
+        {
+          "guitar": "E5/8.@0.757 C#5/16@0.711 A#4/8@0.696 F#4/8@0.715",
+          "bandoneon": "F#4/4@0.617 E4/8@0.612 C#4/8@0.614",
+          "strings": "E3+F#3+A#3+C#4/4.@0.353;tenuto r/8",
+          "cello": "F#3/4.@0.59 E3/8@0.543",
+          "bass": "F#1/8.@0.501 C#2/16@0.438 C#2/8@0.505 r/8",
+          "bar": "F#7"
+        },
+        {
+          "guitar": "F#4/8@0.757 B4/8@0.731 D5/8@0.723 F#5/8@0.764",
+          "strings": "D3+F#3+A3+B3/8@0.32;staccato r/16 F#3+A3+D4/16@0.27 r/8 F#3+A3+D4/8@0.319;staccato",
+          "cello": "D3/4@0.573;tenuto B2/4@0.563",
+          "bass": "B1/8.@0.525 r/16 F#2/8@0.501 r/8",
+          "bar": "Bm7"
+        },
+        {
+          "guitar": "D#5/8.@0.744 F#5/16@0.707 E5/8@0.745 D#5/8@0.754",
+          "bandoneon": "r/4 A3/8@0.632 B3/8@0.616",
+          "strings": "D#3+F#3+A3+B3/8@0.297;staccato r/8 r/8 D#3+A3+B3/8@0.29;staccato",
+          "cello": "D#3/4@0.564 F#3/8@0.595 A3/8@0.563",
+          "bass": "D#2/4@0.518;tenuto r/8 D#2/8@0.512",
+          "bar": "B7/D#"
+        },
+        {
+          "guitar": "r/8 F#5/8@0.717 E5/8@0.77 B4/8@0.725",
+          "bandoneon": "G3/8@0.664 B3/8@0.658 F#4/4@0.645",
+          "strings": "D3+F#3+G3+B3/2@0.361;tenuto",
+          "cello": "G3/4@0.575;tenuto F#3/8@0.587 E3/8@0.598",
+          "bass": "E2/8.@0.514 B1/16@0.463 B1/8@0.485 r/8",
+          "bar": "Em9"
+        },
+        {
+          "guitar": "C#5/8@0.772;3:2/8 D5/8@0.748 E5/8@0.738 G4/8@0.714 C#5/8@0.741",
+          "bandoneon": "E4/4@0.635 G4/8@0.625 E4/8@0.605",
+          "strings": "E3+G3+A3+C#4/16@0.282 r/8 G3+A3+C#4/8@0.304;staccato r/16 E3+G3+A3+C#4/16@0.281 r/16",
+          "cello": "A3/4@0.59 G3/8@0.574 E3/8@0.578",
+          "bass": "C#2/4@0.528;tenuto r/8 C#2/8@0.517",
+          "bar": "A7/C#"
+        },
+        {
+          "guitar": "F#5/8.@0.725 E5/16@0.681 D5/8@0.757 A4/8@0.72",
+          "strings": "D3+F#3+A3+C#4/2@0.372;tenuto",
+          "cello": "D3/4@0.594;tenuto F#3/8@0.592 A3/8@0.57",
+          "bass": "D2/4.@0.487;tenuto A1/8@0.481",
+          "bar": "Dmaj7"
+        },
+        {
+          "guitar": "B4/8@0.736 D5/8@0.719 C#5/8@0.748 G4/8@0.697",
+          "bandoneon": "F#4/4@0.615 E4/8@0.623 C#4/8@0.618",
+          "strings": "D3+F#3+G3+B3/8@0.345;staccato r/8 G3+B3+C#4/8@0.3;staccato r/8",
+          "cello": "G3/4@0.593 E3/4@0.551",
+          "bass": "G1/8.@0.54 r/16 E2/8.@0.489 r/16",
+          "bar": "Gmaj7 Em6@2"
+        },
+        {
+          "guitar": "E4/8@0.766 G4/8@0.726 F#4/8@0.725 A#4/8@0.693",
+          "bandoneon": "B3/8@0.64 G3/8@0.599 F#3/8@0.607 C#4/8@0.613",
+          "strings": "E3+G3+B3+C#4/8@0.343;staccato r/8 E3+A#3+C#4/8@0.304;staccato r/8",
+          "cello": "G3/4@0.587 F#3/8@0.547 E3/8@0.558",
+          "bass": "C#2/4@0.489 A#1/8.@0.469 r/16",
+          "bar": "C#m7b5 F#7/A#@2"
+        },
+        {
+          "guitar": "C#5/16@0.595;acciaccatura B4/4.@0.722 r/8",
+          "bandoneon": "r/8 D4/8@0.638 F#4/8@0.598 D4/8@0.591",
+          "strings": "D3+F#3+B3/8@0.303;staccato r/8 r/8 F#3+B3+D4/8@0.275;staccato",
+          "cello": "D3/4@0.566 B2/8@0.532 D3/8@0.561",
+          "bass": "B1/4@0.519;tenuto r/8 D2/8@0.5",
+          "bar": "Bm"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: Subdominant shadow and Neapolitan bloom",
+      "bars": [
+        {
+          "guitar": "E4/8@0.708 G4/8@0.718 B4/8.@0.715 E5/16@0.688",
+          "strings": "E3+G3+B3/2@0.366;tenuto",
+          "cello": "E3/8.@0.579 G3/16@0.517 B3/4@0.56",
+          "bass": "E2/8.@0.536 r/16 B1/8@0.516 r/8",
+          "bar": "Em"
+        },
+        {
+          "guitar": "D5/8@0.722 B4/8@0.696 G4/8@0.69 E4/8@0.735",
+          "bandoneon": "r/8 B3/8@0.599 G4/4@0.621",
+          "strings": "E3+G3+B3/16@0.268 r/8 G3+B3+D4/8@0.295;staccato r/16 E3+G3+B3/16@0.268 r/16",
+          "cello": "B3/8@0.565 A3/8@0.561 G3/4@0.554",
+          "bass": "D2/4@0.502;tenuto r/8 D2/8@0.482",
+          "bar": "Em/D"
+        },
+        {
+          "bandoneon": "E4/8@0.63;3:2/8 G4/8@0.635 F#4/8@0.605 E4/8@0.633 B3/8@0.606",
+          "strings": "r/8 G3+B3+C#4/8@0.271;staccato r/16 E3+G3+B3+C#4/16@0.253 r/8",
+          "cello": "G3/4@0.564;tenuto E3/8@0.559 G3/8@0.542",
+          "bass": "C#2/8.@0.495 G2/16@0.466 G2/8@0.505 r/8",
+          "bar": "C#m7b5"
+        },
+        {
+          "guitar": "G4/8@0.75 A#4/8@0.74 C#5/8.@0.734 G4/16@0.718",
+          "bandoneon": "A#3/4@0.666 C#4/8@0.652 E4/8@0.613",
+          "strings": "E3+G3+A#3+C#4/4.@0.327;tenuto r/8",
+          "cello": "F#3/4@0.558 E3/8@0.579 C#3/8@0.579",
+          "bass": "F#1/4@0.509;staccato C#2/8.@0.508 r/16",
+          "bar": "F#7b9"
+        },
+        {
+          "guitar": "F#4/4@0.736 D5/8@0.741 B4/8@0.737",
+          "strings": "D3+F#3+B3/8@0.342;staccato r/16 F#3+B3+D4/16@0.256 r/8 F#3+B3+D4/8@0.314;staccato",
+          "cello": "D3/4@0.586;tenuto F#3/4@0.554",
+          "bass": "B1/8.@0.503 r/16 F#2/8@0.503 r/8",
+          "bar": "Bm"
+        },
+        {
+          "guitar": "F4/8@0.713 G4/8@0.715 B4/8.@0.726 D5/16@0.717",
+          "bandoneon": "r/8 D4/8@0.612 F4/8@0.62 D4/8@0.602",
+          "strings": "D3+F3+G3+B3/8@0.303;staccato r/8 r/8 F3+G3+B3/8@0.301;staccato",
+          "cello": "G3/4@0.585 F3/8@0.56 D3/8@0.547",
+          "bass": "G1/4@0.49;tenuto r/8 D2/8@0.489",
+          "bar": "G7"
+        },
+        {
+          "guitar": "E5/8@0.74 B4/8@0.752 G4/8@0.744 D5/8@0.752",
+          "bandoneon": "C4+E4/4.@0.641;tenuto G4/8@0.617",
+          "strings": "E3+G3+B3+C4/2@0.347;tenuto",
+          "cello": "C3/4@0.576;tenuto G3/8@0.592 B3/8@0.574",
+          "bass": "C2/4.@0.503;tenuto G1/8@0.481",
+          "bar": "Cmaj7"
+        },
+        {
+          "guitar": "C#5/8@0.726 A#4/8@0.753 E5/8@0.728 C#5/8@0.741",
+          "bandoneon": "A#3+E4/4@0.614 F#4/8@0.598 E4/8@0.607",
+          "strings": "E3+F#3+A#3+C#4/4@0.331;tenuto E3+F#3+A#3+C#4/4@0.312;tenuto",
+          "cello": "A#3/4@0.6 F#3/8@0.582 E3/8@0.578",
+          "bass": "C#2/8.@0.513 r/16 F#1/8.@0.524 r/16",
+          "bar": "F#7/C# F#7@2"
+        },
+        {
+          "guitar": "D5/8@0.741;3:2/8 C#5/8@0.729 B4/8@0.705 G#4/8@0.75 B4/8@0.71",
+          "strings": "D3+F#3+G#3+B3/8@0.331;staccato r/16 F#3+G#3+D4/16@0.26 r/8 F#3+G#3+D4/8@0.324;staccato",
+          "cello": "D3/4@0.561 G#3/8@0.545 F#3/8@0.568",
+          "bass": "B1/8.@0.532 r/16 F#2/8@0.491 r/8",
+          "bar": "Bm6"
+        },
+        {
+          "guitar": "E5/8.@0.715 D5/16@0.676 B4/8@0.712 G4/8@0.687",
+          "bandoneon": "r/4 B3/8@0.62 D4/8@0.629",
+          "strings": "D3+E3+G3+B3/8@0.319;staccato r/8 r/8 E3+G3+B3/8@0.287;staccato",
+          "cello": "G3/4@0.575 E3/8@0.544 B2/8@0.56",
+          "bass": "G1/8.@0.511 D2/16@0.464 D2/8@0.468 r/8",
+          "bar": "G6"
+        },
+        {
+          "guitar": "r/8 G#4/8@0.72 B4/8@0.727 E5/8@0.731",
+          "bandoneon": "D4/8@0.667 B3/8@0.608 G#3/8@0.645 B3/8@0.637",
+          "strings": "D3+E3+G#3+B3/8@0.323;staccato r/16 E3+G#3+D4/16@0.26 r/8 E3+G#3+D4/8@0.313;staccato",
+          "cello": "E3/4@0.564 G#3/8@0.559 B3/8@0.576",
+          "bass": "E2/4@0.49;tenuto r/8 E2/8@0.501",
+          "bar": "E7"
+        },
+        {
+          "guitar": "C#5/4@0.766 A4/8@0.695 F#4/8@0.732",
+          "bandoneon": "E4/8@0.617 C#4/8@0.623 A3/4@0.602",
+          "strings": "E3+F#3+A3+C#4/4.@0.357;tenuto r/8",
+          "cello": "F#3/4@0.551 A3/8@0.557 C#4/8@0.538",
+          "bass": "F#1/4@0.519;staccato C#2/8.@0.494 r/16",
+          "bar": "F#m7"
+        },
+        {
+          "guitar": "B4/8@0.713 D5/8@0.756 F#5/8.@0.752 D5/16@0.682",
+          "strings": "D3+F#3+G3+B3/2@0.375;tenuto",
+          "cello": "B3/4@0.585 G3/8@0.567 D3/8@0.567",
+          "bass": "G1/4.@0.498;tenuto D2/8@0.469",
+          "bar": "Gmaj7"
+        },
+        {
+          "guitar": "B4/8@0.591;acciaccatura D5/8@0.708 B4/8@0.74 G4/8@0.751 B4/8@0.689",
+          "bandoneon": "r/8 G3/8@0.611 B3/8@0.618 D4/8@0.635",
+          "strings": "D3+G3+B3/8@0.306;staccato r/8 r/8 G3+B3+D4/8@0.298;staccato",
+          "cello": "E3/4@0.567 G3/8@0.563 B3/8@0.584",
+          "bass": "E2/4@0.505;staccato B1/8.@0.487 r/16",
+          "bar": "Em7"
+        },
+        {
+          "bandoneon": "D4/8@0.648 E4/8@0.602 G4/4@0.63",
+          "strings": "D3+E3+G3+A3/2@0.342;tenuto",
+          "cello": "A3/4@0.58 G3/8@0.531 E3/8@0.56",
+          "bass": "A1/4.@0.492;tenuto E2/8@0.476",
+          "bar": "A7sus4"
+        },
+        {
+          "guitar": "r/8 A4/8@0.732 C#5/8@0.701 E5/8@0.732",
+          "bandoneon": "G4/4@0.614 E4/8@0.623 C#4/8@0.639",
+          "strings": "E3+G3+A3+C#4/4@0.346;tenuto E3+G3+A3+C#4/4@0.333;tenuto",
+          "cello": "A3/4@0.57 G3/4@0.576",
+          "bass": "A1/4@0.502 G1/8.@0.46 r/16",
+          "bar": "A7 A7/G@2"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C: Relative D major",
+      "bars": [
+        {
+          "guitar": "F#5/4@0.717 D5/8@0.726 A4/8@0.712",
+          "strings": "D3+F#3+A3/2@0.354;tenuto",
+          "cello": "F#3/4@0.599 A3/8@0.547 D4/8@0.559",
+          "bass": "F#1/4.@0.485;tenuto A1/8@0.468",
+          "bar": "D/F#"
+        },
+        {
+          "guitar": "B4/8.@0.767 D5/16@0.711 F#5/8@0.716 E5/8@0.752",
+          "bandoneon": "r/8 B3/8@0.653 D4/8@0.618 F#4/8@0.606",
+          "strings": "D3+F#3+G3+B3/8@0.316;staccato r/8 r/8 F#3+B3+D4/8@0.314;staccato",
+          "cello": "B3/4@0.606 G3/8@0.566 F#3/8@0.559",
+          "bass": "G1/8.@0.495 D2/16@0.444 D2/8@0.517 r/8",
+          "bar": "Gmaj7"
+        },
+        {
+          "guitar": "r/4 G4/8@0.725 C#5/8@0.699",
+          "bandoneon": "E4/8@0.66;3:2/8 G4/8@0.606 F#4/8@0.629 E4/8@0.611 C#4/8@0.606",
+          "strings": "E3+G3+A3+C#4/8@0.316;staccato r/16 G3+A3+C#4/16@0.29 r/8 G3+A3+C#4/8@0.329;staccato",
+          "cello": "E3/4@0.604 G3/8@0.544 A3/8@0.571",
+          "bass": "E2/8.@0.539 r/16 A1/8@0.498 r/8",
+          "bar": "A7/E"
+        },
+        {
+          "guitar": "D5/8@0.75 F#5/8@0.739 C#5/8@0.715 A4/8@0.707",
+          "bandoneon": "F#4/4@0.654 A3+D4/4@0.639",
+          "strings": "D3+F#3+A3+C#4/2@0.374;tenuto",
+          "cello": "D3/4@0.598;tenuto A3/4@0.594",
+          "bass": "D2/4.@0.491;tenuto A1/8@0.469",
+          "bar": "Dmaj7"
+        },
+        {
+          "guitar": "A4/8@0.772 B4/8@0.758 D5/8.@0.74 F#5/16@0.707",
+          "strings": "D3+F#3+A3+B3/8@0.322;staccato r/16 F#3+A3+D4/16@0.264 r/8 F#3+A3+D4/8@0.31;staccato",
+          "cello": "B2/4@0.571 D3/8@0.553 F#3/8@0.549",
+          "bass": "B1/8.@0.529 r/16 F#2/8@0.492 r/8",
+          "bar": "Bm7"
+        },
+        {
+          "guitar": "E5/8.@0.788 D5/16@0.735 B4/8@0.764 E5/8@0.763",
+          "bandoneon": "G#3+D4/4@0.638 F#4/8@0.631 E4/8@0.613",
+          "strings": "D3+F#3+G#3+B3/2@0.359;tenuto",
+          "cello": "E3/4@0.576 G#3/8@0.6 B3/8@0.584",
+          "bass": "E2/4.@0.523;tenuto B1/8@0.499",
+          "bar": "E9"
+        },
+        {
+          "guitar": "D5/8@0.771;3:2/8 E5/8@0.727 D5/8@0.697 C#5/8@0.703 G4/8@0.718",
+          "bandoneon": "B3/4@0.644 A3/8@0.637 G3/8@0.619",
+          "strings": "D3+G3+B3/8@0.319;staccato r/8 G3+A3+C#4/8@0.3;staccato r/8",
+          "cello": "G3/4@0.57 E3/8@0.57 G3/8@0.564",
+          "bass": "E2/8.@0.532 r/16 A1/8.@0.486 r/16",
+          "bar": "Em7 A7@2"
+        },
+        {
+          "guitar": "A4/4@0.711 B4/8@0.705 C#5/8@0.725",
+          "bandoneon": "F#3+D4/4@0.617 F#3+C#4/4@0.605",
+          "strings": "D3+F#3+A3+B3/4@0.336;tenuto D3+F#3+A3+C#4/4@0.334;tenuto",
+          "cello": "F#3/4@0.574;tenuto A3/4@0.583",
+          "bass": "D2/4.@0.509;tenuto A1/8@0.479",
+          "bar": "D6 Dmaj7@2"
+        },
+        {
+          "guitar": "E5/8.@0.74 C#5/16@0.675 A4/8@0.726 F#4/8@0.694",
+          "strings": "r/8 F#3+A3+C#4/8@0.291;staccato r/16 E3+F#3+A3+C#4/16@0.258 r/8",
+          "cello": "A3/4@0.579 F#3/8@0.561 E3/8@0.55",
+          "bass": "F#1/8.@0.528 r/16 C#2/8@0.508 r/8",
+          "bar": "F#m7"
+        },
+        {
+          "guitar": "B4/8@0.729 D5/8@0.684 G4/8@0.684 B4/8@0.695",
+          "bandoneon": "D4/4@0.649 E4/8@0.639 G4/8@0.609",
+          "strings": "D3+F#3+G3+B3/8@0.332;staccato r/8 G3+B3+D4/8@0.298;staccato r/8",
+          "cello": "D3/4@0.562 E3/8@0.561 G3/8@0.555",
+          "bass": "G1/8.@0.506 r/16 E2/8.@0.483 r/16",
+          "bar": "Gmaj7 Em7@2"
+        },
+        {
+          "bandoneon": "G4/8.@0.64 E4/16@0.581 C#4/8@0.641 B3/8@0.642",
+          "strings": "E3+G3+B3+C#4/8@0.327;staccato r/16 G3+B3+C#4/16@0.276 r/8 G3+B3+C#4/8@0.314;staccato",
+          "cello": "C#3/4@0.575 G3/8@0.549 E3/8@0.576",
+          "bass": "C#2/8.@0.492 G2/16@0.47 G2/8@0.483 r/8",
+          "bar": "C#m7b5"
+        },
+        {
+          "guitar": "r/8 C#5/8@0.748 A#4/8@0.738 F#4/8@0.733",
+          "bandoneon": "E4/4@0.65 C#4/8@0.635 A#3/8@0.599",
+          "strings": "E3+F#3+A#3+C#4/4@0.341;tenuto E3+F#3+A#3+C#4/4@0.318;tenuto",
+          "cello": "F#3/4@0.591 E3/8@0.58 C#3/8@0.544",
+          "bass": "A#1/4@0.469 F#1/8.@0.459 r/16",
+          "bar": "F#7/A# F#7@2"
+        }
+      ]
+    },
+    {
+      "id": "a_prime",
+      "name": "A': Intertwined lines in counterpoint",
+      "bars": [
+        {
+          "guitar": "D5/4@0.762 C#5/8.@0.73 B4/16@0.706",
+          "bandoneon": "F#3/8@0.64 B3/8@0.648 D4/8@0.61 F#4/8@0.62",
+          "strings": "D3+F#3+A3+C#4/8@0.34;staccato r/16 F#3+B3+C#4/16@0.276 r/8 F#3+B3+C#4/8@0.312;staccato",
+          "cello": "B2/4.@0.604 D3/8@0.545",
+          "bass": "B1/8.@0.529 r/16 F#2/8@0.523 r/8",
+          "bar": "Bm9"
+        },
+        {
+          "guitar": "A4/8@0.76 F#4/8@0.719 D5/8@0.714 C#5/8@0.729",
+          "bandoneon": "F#4/4@0.668 D4/8@0.614 A3/8@0.607",
+          "strings": "D3+F#3+B3/8@0.303;staccato r/8 r/8 F#3+A3+D4/8@0.296;staccato",
+          "cello": "A2/4@0.583 D3/8@0.547 F#3/8@0.571",
+          "bass": "A1/4@0.488;tenuto r/8 A1/8@0.482",
+          "bar": "Bm/A"
+        },
+        {
+          "guitar": "B4/8@0.75;3:2/8 D5/8@0.742 C#5/8@0.738 B4/8@0.73 G#4/8@0.741",
+          "bandoneon": "F#4/8@0.65 D4/8@0.621 B3/4@0.625",
+          "strings": "D3+F#3+G#3+B3/8@0.324;staccato r/16 F#3+G#3+D4/16@0.286 r/8 F#3+G#3+D4/8@0.314;staccato",
+          "cello": "G#2/4@0.597 B2/8@0.548 D3/8@0.594",
+          "bass": "G#1/8.@0.501 D2/16@0.453 D2/8@0.485 r/8",
+          "bar": "G#m7b5"
+        },
+        {
+          "guitar": "G4/8@0.753 B4/8@0.711 A#4/8@0.764 C#5/8@0.75",
+          "bandoneon": "D4/4@0.628 C#4/8@0.647 E4/8@0.659",
+          "strings": "D3+F#3+G3+B3/8@0.333;staccato r/8 F#3+A#3+C#4/8@0.313;staccato r/8",
+          "cello": "G3/4@0.57 F#3/8@0.56 E3/8@0.59",
+          "bass": "G1/8.@0.522 r/16 F#1/8.@0.493 r/16",
+          "bar": "Gmaj7 F#7@2"
+        },
+        {
+          "guitar": "F#5/8.@0.757 E5/16@0.731 B4/8@0.718 G4/8@0.731",
+          "bandoneon": "G3/8@0.642 B3/8@0.618 E4/8@0.65 G4/8@0.617",
+          "strings": "D3+F#3+G3+B3/2@0.38;tenuto",
+          "cello": "E3/4@0.589;tenuto G3/4@0.585",
+          "bass": "E2/8.@0.514 r/16 B1/8@0.518 r/8",
+          "bar": "Em9"
+        },
+        {
+          "guitar": "E4/8@0.745 G4/8@0.742 C#5/8@0.761 E5/8@0.715",
+          "bandoneon": "G4/8.@0.652 E4/16@0.619 C#4/8@0.644 A3/8@0.666",
+          "strings": "E3+G3+A3+C#4/16@0.272 r/8 G3+A3+C#4/8@0.291;staccato r/16 E3+G3+A3+C#4/16@0.262 r/16",
+          "cello": "A3/4@0.606 G3/8@0.563 E3/8@0.589",
+          "bass": "A1/4@0.53;tenuto r/8 E2/8@0.52",
+          "bar": "A7"
+        },
+        {
+          "guitar": "F#5/8@0.773 D5/8@0.726 B4/8@0.722 F#4/8@0.71",
+          "bandoneon": "A3/8@0.639 D4/8@0.654 F#4/8@0.645 D4/8@0.612",
+          "strings": "D3+F#3+A3+C#4/4@0.334;tenuto D3+F#3+G3+B3/4@0.343;tenuto",
+          "cello": "D3/4@0.609 B2/8@0.574 D3/8@0.581",
+          "bass": "D2/8.@0.52 r/16 G1/8.@0.531 r/16",
+          "bar": "Dmaj7 Gmaj7@2"
+        },
+        {
+          "guitar": "G4/8@0.746 E4/8@0.747 C#5/8@0.705 A#4/8@0.752",
+          "bandoneon": "E4/4@0.656 G4/8@0.612 E4/8@0.66",
+          "strings": "E3+G3+B3+C#4/8@0.347;staccato r/8 G3+A#3+C#4/8@0.301;staccato r/8",
+          "cello": "G3/4@0.596 F#3/8@0.557 C#3/8@0.588",
+          "bass": "C#2/4@0.48 F#1/8.@0.498 r/16",
+          "bar": "C#m7b5 F#7b9@2"
+        },
+        {
+          "guitar": "B4/4@0.767 F#4/8@0.728 D5/8@0.702",
+          "bandoneon": "D4/8@0.651 F#4/8@0.615 B4/8.@0.606 A4/16@0.564",
+          "strings": "D3+F#3+B3/8@0.34;staccato r/16 F#3+B3+D4/16@0.29 r/8 F#3+B3+D4/8@0.303;staccato",
+          "cello": "B2/4@0.563 D3/8@0.57 F#3/8@0.543",
+          "bass": "B1/8.@0.501 r/16 F#2/8@0.522 r/8",
+          "bar": "Bm"
+        },
+        {
+          "guitar": "C#5/8@0.742 B4/8@0.7 A4/8@0.71 F#4/8@0.715",
+          "bandoneon": "F#4/4@0.63 D4/8@0.625 B3/8@0.624",
+          "strings": "D3+F#3+B3/8@0.291;staccato r/8 r/8 F#3+B3+D4/8@0.3;staccato",
+          "cello": "F#3/4@0.595 D3/8@0.563 B2/8@0.555",
+          "bass": "F#2/8.@0.52 B1/16@0.466 B1/8@0.507 r/8",
+          "bar": "Bm/F#"
+        },
+        {
+          "guitar": "G4/8.@0.776 B4/16@0.674 E5/8@0.704 G4/8@0.756",
+          "bandoneon": "E4/4@0.654 G4/8@0.627 E4/8@0.643",
+          "strings": "E3+G3+B3/4.@0.338;tenuto r/8",
+          "cello": "G3/4@0.608 E3/8@0.588 B2/8@0.58",
+          "bass": "G1/4@0.524;tenuto r/8 G1/8@0.501",
+          "bar": "Em/G"
+        },
+        {
+          "guitar": "G4/16@0.661;acciaccatura A#4/8@0.718 C#5/8@0.723 E5/8@0.757 C#5/8@0.744",
+          "bandoneon": "E4/8@0.648 G4/8@0.661 A#4/8@0.662 G4/8@0.612",
+          "strings": "E3+G3+A#3+C#4/16@0.279 r/8 G3+A#3+C#4/8@0.31;staccato r/16 E3+G3+A#3+C#4/16@0.271 r/16",
+          "cello": "A#2/4@0.592 C#3/8@0.554 E3/8@0.568",
+          "bass": "A#1/4@0.527;staccato E2/8.@0.488 r/16",
+          "bar": "A#dim7"
+        },
+        {
+          "guitar": "D5/8@0.729;3:2/8 F#5/8@0.721 E5/8@0.754 D5/8@0.739 A4/8@0.718",
+          "bandoneon": "F#4/4@0.64 D4/8@0.656 F#4/8@0.638",
+          "strings": "D3+F#3+A3+B3/2@0.366;tenuto",
+          "cello": "B2/4@0.574;tenuto A3/4@0.567",
+          "bass": "B1/4.@0.509;tenuto F#2/8@0.473",
+          "bar": "Bm7"
+        },
+        {
+          "guitar": "B4/8@0.725 G#4/8@0.727 D5/8@0.722 B4/8@0.719",
+          "bandoneon": "E4/8@0.654 D4/8@0.608 B3/8@0.634 E4/8@0.62",
+          "strings": "D3+E3+G#3+B3/8@0.321;staccato r/8 r/8 D3+G#3+B3/8@0.312;staccato",
+          "cello": "G#3/4@0.587 E3/8@0.571 D3/8@0.56",
+          "bass": "G#1/4@0.503;tenuto r/8 G#1/8@0.488",
+          "bar": "E7/G#"
+        },
+        {
+          "guitar": "E5/8@0.754 D5/8@0.706 C#5/8@0.71 B4/8@0.705",
+          "bandoneon": "G4/8@0.648 B4/8@0.604 G4/8@0.63 E4/8@0.62",
+          "strings": "D3+E3+G3+B3/8@0.34;staccato r/8 G3+B3+C#4/8@0.31;staccato r/8",
+          "cello": "G3/4@0.602 E3/8@0.553 C#3/8@0.583",
+          "bass": "G1/8.@0.539 r/16 E2/8.@0.511 r/16",
+          "bar": "G6 Em6@2"
+        },
+        {
+          "guitar": "B4/4@0.73 A#4/8@0.746 G4/8@0.702",
+          "bandoneon": "F#4/8@0.62 E4/8@0.641 C#4/8@0.647 E4/8@0.62",
+          "strings": "E3+F#3+B3+C#4/4@0.338;tenuto E3+G3+A#3+C#4/4@0.334;tenuto",
+          "cello": "F#3/4@0.571 E3/8@0.567 C#3/8@0.563",
+          "bass": "F#1/4@0.475 F#1/8.@0.478 r/16",
+          "bar": "F#7sus4 F#7b9@2"
+        },
+        {
+          "guitar": "F#4/8@0.705 B4/8@0.73 D5/8.@0.713 B4/16@0.717",
+          "bandoneon": "B3/4@0.626 F#4/8@0.623 D4/8@0.627",
+          "strings": "D3+F#3+G3+B3/2@0.369;tenuto",
+          "cello": "G2/4@0.572 B2/8@0.546 D3/8@0.571",
+          "bass": "G1/4.@0.485;tenuto D2/8@0.461",
+          "bar": "Gmaj7"
+        },
+        {
+          "guitar": "A4/8.@0.704 F#4/16@0.69 D5/8@0.725 A4/8@0.686",
+          "bandoneon": "D4/4@0.633 A3/8@0.616 D4/8@0.595",
+          "strings": "D3+F#3+A3/8@0.301;staccato r/8 r/8 F#3+A3+D4/8@0.306;staccato",
+          "cello": "F#2/4@0.574 A2/8@0.548 D3/8@0.577",
+          "bass": "F#1/4@0.486;staccato A1/8.@0.47 r/16",
+          "bar": "D/F#"
+        },
+        {
+          "guitar": "G4/8@0.708 B4/8@0.728 C#5/8@0.691 B4/8@0.697",
+          "bandoneon": "E4/8@0.65 G4/8@0.622 B3/4@0.589",
+          "strings": "E3+G3+B3+C#4/8@0.32;staccato r/16 G3+B3+C#4/16@0.264 r/8 G3+B3+C#4/8@0.316;staccato",
+          "cello": "E3/4@0.542 G3/8@0.532 B3/8@0.567",
+          "bass": "E2/8.@0.475 B1/16@0.463 B1/8@0.496 r/8",
+          "bar": "Em6"
+        },
+        {
+          "guitar": "B4/8@0.741 G4/8@0.689 E4/8@0.682 C#5/8@0.711",
+          "bandoneon": "B3/4@0.642 A#3/8@0.597 C#4/8@0.623",
+          "strings": "E3+G3+B3+C#4/4@0.321;tenuto E3+F#3+A#3+C#4/4@0.302;tenuto",
+          "cello": "G3/4@0.571 F#3/8@0.552 E3/8@0.558",
+          "bass": "C#2/4@0.488 F#1/8.@0.439 r/16",
+          "bar": "C#m7b5 F#7@2"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "name": "Ending: Thinning to blue",
+      "bars": [
+        {
+          "guitar": "D5/8.@0.673 C#5/16@0.626 B4/4@0.647",
+          "bandoneon": "r/4 F#3/8@0.586 B3/8@0.559",
+          "strings": "r/8 F#3+B3+D4/8@0.288;staccato r/16 D3+F#3+B3/16@0.222 r/8",
+          "cello": "D3/4@0.554;tenuto F#3/4@0.516",
+          "bass": "B1/8.@0.472 r/16 F#2/8@0.47 r/8",
+          "bar": "Bm"
+        },
+        {
+          "guitar": "A4/4@0.655 F#4/8@0.648 D4/8@0.656",
+          "bandoneon": "D4/4@0.561 C#4/8@0.575 B3/8@0.57",
+          "strings": "D3+F#3+B3/4.@0.321;tenuto r/8",
+          "cello": "F#3/4.@0.514 D3/8@0.497",
+          "bass": "A1/4.@0.434;tenuto F#2/8@0.45",
+          "bar": "Bm/A"
+        },
+        {
+          "bandoneon": "B3/8.@0.579 D4/16@0.507 F#4/4@0.548",
+          "strings": "D3+F#3+G3+B3/2@0.304;tenuto",
+          "cello": "B2/4@0.515;tenuto D3/4@0.524",
+          "bass": "G1/4.@0.462;tenuto D2/8@0.411",
+          "bar": "Gmaj7"
+        },
+        {
+          "guitar": "E4/8@0.663 G4/8@0.652 B4/4@0.651",
+          "bandoneon": "G4/4@0.578 E4/4@0.55",
+          "strings": "E3+G3+B3/8@0.261;staccato r/8 r/8 G3+B3+D4/8@0.274;staccato",
+          "cello": "G3/4@0.511 E3/4@0.501",
+          "bass": "G1/4.@0.446;tenuto E2/8@0.427",
+          "bar": "Em/G"
+        },
+        {
+          "guitar": "F#4/4@0.611 D4/8@0.603 B3/8@0.636",
+          "bandoneon": "D4/4.@0.537 B3/8@0.533",
+          "strings": "D3+F#3+B3/2@0.308;tenuto",
+          "cello": "F#3/2@0.51;tenuto",
+          "bass": "F#2/4.@0.394;tenuto r/8",
+          "bar": "Bm/F#"
+        },
+        {
+          "guitar": "C#4/8@0.637 E4/8@0.621 G4/8@0.631 B4/8@0.594",
+          "bandoneon": "G3/4@0.546 B3/8@0.53 E4/8@0.509",
+          "strings": "E3+G3+B3+C#4/4.@0.306;tenuto r/8",
+          "cello": "E3/4@0.476;tenuto G3/4@0.485",
+          "bass": "C#2/4.@0.382;tenuto r/8",
+          "bar": "C#m7b5"
+        },
+        {
+          "guitar": "A#4/4@0.639 F#4/8@0.599 C#4/8@0.633",
+          "bandoneon": "E4/4@0.547 C#4/4@0.532",
+          "strings": "E3+F#3+A#3+C#4/2@0.321;tenuto",
+          "cello": "F#3/4@0.475 E3/4@0.463",
+          "bass": "A#1/4@0.427;tenuto r/8 C#2/8@0.422",
+          "bar": "F#7/A#"
+        },
+        {
+          "guitar": "D4/8@0.592 F#4/8@0.617 C#5/8@0.623 B4/8@0.611",
+          "bandoneon": "F#3+B3/4.@0.527 D4/8@0.503",
+          "strings": "D3+F#3+A3+C#4/4.@0.273;tenuto r/8",
+          "cello": "D3/2@0.478;tenuto",
+          "bass": "B1/4.@0.378;tenuto r/8",
+          "bar": "Bm9"
+        },
+        {
+          "bandoneon": "D4/4@0.54 F#4/8@0.514 B3/8@0.505",
+          "cello": "B2/4@0.459;tenuto F#3/4@0.454",
+          "bass": "G1/4.@0.388;tenuto r/8",
+          "bar": "Gmaj7"
+        },
+        {
+          "guitar": "G4/4@0.605 E4/8@0.566 C#4/8@0.545",
+          "bandoneon": "B3/4@0.495 G3/4@0.511",
+          "cello": "E3/2@0.463;tenuto",
+          "bass": "E2/4.@0.369;tenuto r/8",
+          "bar": "Em6"
+        },
+        {
+          "guitar": "E4/8@0.619 G4/8@0.582 F#4/8@0.572 C#4/8@0.575",
+          "bandoneon": "B3/4@0.514 A#3/4@0.471",
+          "strings": "E3+G3+B3+C#4/4@0.268;tenuto E3+G3+A#3+C#4/4@0.256;tenuto",
+          "cello": "G3/4@0.45 F#3/4@0.455",
+          "bass": "C#2/4@0.376 F#1/8.@0.363 r/16",
+          "bar": "C#m7b5 F#7b9@2"
+        },
+        {
+          "guitar": "B3+D4+F#4+B4/4.@0.61;arp=up r/8",
+          "bandoneon": "D4+F#4/4.@0.524;tenuto r/8",
+          "strings": "D3+F#3+B3/4.@0.312;tenuto r/8",
+          "cello": "F#3/4.@0.463;tenuto r/8",
+          "bass": "B1/4.@0.453;tenuto r/8",
+          "bar": "Bm"
+        }
+      ]
+    }
+  ]
+}

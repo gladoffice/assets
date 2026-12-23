@@ -1,0 +1,211 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Two Quiet Chairs",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 64, "key": "F major", "timeSig": [4, 4]},
+  "seed": 1919,
+  "form": ["intro", "turns", "shade", "together", "places"],
+  "tracks": [
+    {"id": "organ", "name": "Main melody: soft flute organ", "kind": "notes", "instrument": {"preset": "organ", "params": {"d8": 8, "d4": 3, "d223": 1, "attack": 0.07, "release": 0.35}}, "mix": {"gainDb": 7.622, "pan": -0.2, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "bell", "name": "Second voice: ceramic bell", "kind": "notes", "instrument": {"preset": "bell", "params": {"ratio": 3.5, "index": 1.8, "indexDecay": 5, "decay": 1.1, "release": 1.4}}, "mix": {"gainDb": -7.878, "pan": 0.24, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "guitar", "name": "Nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.4, "decay": 0.9, "release": 0.7}}, "mix": {"gainDb": -14.378, "pan": 0.1, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.4, "release": 0.6, "vibrato": 8}}, "mix": {"gainDb": -12.378, "pan": -0.1, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "strings", "name": "Soft strings", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"cutoff": 1900, "attack": 0.9, "release": 1.6}}, "mix": {"gainDb": -21.378, "pan": 0, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4, "release": 0.6}}, "mix": {"gainDb": -8.378, "pan": 0, "reverbSend": 0.12, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.6, "preDelayMs": 24, "damping": 0.55, "wet": 0.24},
+    "driveDb": 7,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Before a word",
+      "bars": [
+        {
+          "guitar": "r/8 C3/8@0.48 G3/8@0.63 A3/8@0.6 C4/4.@0.7 G3/8@0.52 v2: F2/1@0.66",
+          "bar": "Fadd9"
+        },
+        {
+          "guitar": "r/8 D3/8@0.47 A3/8@0.61 Bb3/8@0.57 D4/4@0.68 r/4 v2: F2/2.@0.62 r/4",
+          "bar": "Bbmaj7/F"
+        }
+      ]
+    },
+    {
+      "id": "turns",
+      "name": "Taking turns",
+      "bars": [
+        {
+          "organ": "C5/4.@0.6;(1 Bb4/8@0.5 F4/2@0.56",
+          "guitar": "r/8 C3/8@0.36 G3/4@0.47 r/8 A3/8@0.45 C4/8@0.47 A3/8@0.4 v2: F2/1@0.5",
+          "bar": "Fadd9"
+        },
+        {
+          "organ": "G4/8@0.5 A4/8@0.58 D5/4@0.72 C5/4.@0.58;1) r/8",
+          "guitar": "r/8 F3/8@0.36 A3+D4/2@0.49 r/8 F4/8@0.43 v2: Bb2/1@0.5",
+          "bar": "Bbmaj7"
+        },
+        {
+          "bell": "F5/4.@0.6 G5/8@0.5 C6/2@0.66",
+          "guitar": "r/8 A3/8@0.35 C4/4@0.44 F4/8@0.51 E4/8@0.45 C4/8@0.39 A3/8@0.31 v2: D3/1@0.48",
+          "cello": "A3/2.@0.5;(1 G3/4@0.46",
+          "bar": "Dm7"
+        },
+        {
+          "bell": "Bb5/8@0.52 A5/8@0.5 E5/4@0.46 F5/4.@0.58 r/8",
+          "guitar": "r/8 D3/8@0.36 F3+Bb3/4@0.52 r/8 G3/8@0.43 Bb3/4@0.47 v2: G2/2@0.5 C3/2@0.45",
+          "cello": "F3/2.@0.5 D3/4@0.45",
+          "bar": "Gm7 C7sus4@3"
+        },
+        {
+          "organ": "D5/4.@0.72;(1 C5/8@0.6 G4/2@0.66",
+          "guitar": "r/8 E3/8@0.38 G3+C4/4@0.51 r/8 G3/8@0.41 C4/8@0.46 E4/8@0.46 v2: A2/1@0.52",
+          "cello": "E3/2@0.42;1) r/2",
+          "bar": "Am7"
+        },
+        {
+          "organ": "A4/8@0.6 Bb4/8@0.66 C5/8@0.72 F5/4@0.86 E5/4@0.7;1) r/8",
+          "bell": "r/2. r/8 F5/8@0.46",
+          "guitar": "r/8 F3/8@0.39 A3/8@0.51 C4/4.@0.52 r/4 v2: D3/2.@0.54 r/4",
+          "bar": "Dm9"
+        },
+        {
+          "bell": "G5/4.@0.63 A5/8@0.52 D6/2@0.71",
+          "guitar": "r/8 D3/8@0.4 F3/8@0.47 Bb3/8@0.47 D4/4@0.55 F4/8@0.53 D4/8@0.45 v2: G2/1@0.54",
+          "cello": "Bb3/2.@0.54;(1 A3/4@0.48",
+          "bar": "Gm7"
+        },
+        {
+          "bell": "C6/8@0.6 Bb5/8@0.54 F5/4@0.5 G5/4.@0.54 r/8",
+          "guitar": "r/8 G3/8@0.34 Bb3/8@0.42 F4/4.@0.46 r/4 v2: C3/2.@0.48 r/4",
+          "cello": "G3/2.@0.45;1) r/4",
+          "bar": "C7sus4"
+        }
+      ]
+    },
+    {
+      "id": "shade",
+      "name": "Same words, other light",
+      "bars": [
+        {
+          "organ": "C5/4.@0.5;(1 Bb4/8@0.42 F4/2@0.47;1)",
+          "guitar": "Db3+Ab3+C4+F4/2.@0.33;arp=up r/4",
+          "strings": "F3+Ab3+C4/1@0.42",
+          "bass": "Db2/1@0.44",
+          "bar": "Dbmaj7"
+        },
+        {
+          "bell": "F5/4.@0.46 G5/8@0.38 C6/2@0.5",
+          "guitar": "C3+Ab3+Eb4+G4/2.@0.32;arp=up r/4",
+          "strings": "Eb3+Ab3+C4/1@0.42",
+          "bass": "C2/1@0.42",
+          "bar": "Abmaj7/C"
+        },
+        {
+          "organ": "Db5/4.@0.6;(1 C5/8@0.5 Ab4/2@0.53",
+          "bell": "r/2 r/8 F5/8@0.4 Ab5/8@0.47 Bb5/8@0.54",
+          "guitar": "r/8 F3/8@0.33 Ab3/8@0.39 Db4/8@0.4 F4/4@0.47 Db4/4@0.4 v2: Bb2/1@0.44",
+          "strings": "F3+Ab3+Db4/1@0.5",
+          "bass": "Bb1/1@0.5",
+          "bar": "Bbm7"
+        },
+        {
+          "organ": "G4/2@0.5 Bb4/4.@0.6;1) r/8",
+          "bell": "C6/4.@0.64 G5/8@0.48 E5/4.@0.52 r/8",
+          "guitar": "C3+G3+Bb3/2.@0.34;arp=up r/4",
+          "strings": "F3+G3+Bb3/2@0.5 E3+G3+Bb3/4.@0.46 r/8",
+          "bass": "C2/2.@0.48 r/4",
+          "bar": "C7sus4 C7@3"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "name": "Together",
+      "bars": [
+        {
+          "organ": "C5/4.@0.72;(1 Bb4/8@0.6 F4/2@0.66",
+          "bell": "F5/4.@0.68 G5/8@0.56 C6/2@0.76",
+          "guitar": "r/8 C3/8@0.42 F3/8@0.53 G3/8@0.5 C4/8@0.61 A3/8@0.53 G3/8@0.5 A3/8@0.47 v2: F2/1@0.56",
+          "cello": "F3/2@0.54;(1 G3/4@0.56 A3/4@0.6",
+          "bass": "F1/2.@0.6 C2/4@0.48",
+          "bar": "F"
+        },
+        {
+          "organ": "G4/8@0.6 A4/8@0.68 D5/4@0.84 C5/4.@0.68;1) r/8",
+          "bell": "Bb5/8@0.6 A5/8@0.58 E5/4@0.54 F5/4.@0.64 r/8",
+          "guitar": "r/8 F3/8@0.42 Bb3/8@0.55 D4/4@0.56 A3/8@0.48 F3/8@0.42 A3/8@0.43 v2: Bb2/1@0.56",
+          "cello": "Bb3/2@0.66 A3/2@0.6",
+          "bass": "Bb1/2.@0.58 C2/4@0.5",
+          "bar": "Bbmaj7"
+        },
+        {
+          "organ": "A4/8@0.68;(1 Bb4/8@0.74 C5/8@0.8 F5/4.@0.94 E5/8@0.8 D5/8@0.72",
+          "bell": "F5/8@0.6 G5/8@0.66 A5/8@0.74 D6/4.@0.92 C6/8@0.74 Bb5/8@0.66",
+          "guitar": "r/8 F3/8@0.45 C4/8@0.59 F4/8@0.6 D4/8@0.62 C4/8@0.54 A3/8@0.5 C4/8@0.48 v2: D3/1@0.6",
+          "cello": "D4/1@0.76;1)",
+          "strings": "F3+C4/1@0.5",
+          "bass": "D2/2.@0.68 C2/4@0.54",
+          "bar": "Dm7"
+        },
+        {
+          "organ": "C5/4.@0.74 Bb4/8@0.6 F4/4@0.6;1) r/4",
+          "bell": "A5/2@0.68 F5/8@0.48 G5/8@0.52 C6/4@0.64",
+          "guitar": "r/8 F3/8@0.4 C4/4@0.55 r/8 F3/8@0.4 D4/4@0.53 v2: A2/2@0.54 Bb2/2@0.49",
+          "cello": "C4/2@0.62;(1 Bb3/2@0.56",
+          "strings": "F3+C4/2@0.48 F3+Bb3+D4/2@0.44",
+          "bass": "A1/2@0.6 Bb1/2@0.58",
+          "bar": "F/A Bbmaj7@3"
+        },
+        {
+          "organ": "G4/8@0.56;(1 A4/8@0.62 D5/4@0.74 C5/8@0.64 Bb4/8@0.58 G4/4@0.54",
+          "bell": "Bb5/8@0.56 A5/8@0.54 F5/2@0.6 E5/4@0.5",
+          "guitar": "r/8 D3/8@0.37 F3+Bb3/4@0.48 G3+F4/4@0.54 G3+E4/4@0.49 v2: G2/2@0.52 C3/2@0.47",
+          "cello": "G3/2@0.54 Bb3/2@0.58",
+          "strings": "F3+Bb3+D4/2@0.44 F3+Bb3+C4/4@0.44 E3+Bb3+C4/4@0.4",
+          "bass": "G1/2@0.56 C2/2@0.56",
+          "bar": "Gm7 C7sus4@3 C7@4"
+        },
+        {
+          "organ": "F4/2.@0.56;1) r/4",
+          "bell": "F5/2.@0.56 r/4",
+          "guitar": "r/8 C3/8@0.36 G3/8@0.47 A3/8@0.45 C4/4.@0.52 G3/8@0.38 v2: F2/1@0.48",
+          "cello": "A3/1@0.5;1)",
+          "strings": "F3+A3+C4/2@0.38 r/2",
+          "bass": "F1/2.@0.54 r/4",
+          "bar": "F"
+        }
+      ]
+    },
+    {
+      "id": "places",
+      "name": "Changing places",
+      "bars": [
+        {
+          "bell": "C6/4.@0.54 Bb5/8@0.43 F5/2@0.47",
+          "guitar": "r/8 Db3/8@0.33 G3/8@0.42 Bb3/8@0.41 Db4/4@0.47 r/4 v2: F2/2.@0.44 r/4",
+          "cello": "r/4 Db3/2.@0.46;(1",
+          "strings": "F3+Bb3+Db4/1@0.42",
+          "bass": "F1/1@0.44",
+          "bar": "ramp=57:2 Bbm6/F"
+        },
+        {
+          "organ": "F4/4.@0.44;(1 G4/8@0.41 C5/2@0.48;1)",
+          "bell": "r/2 F5/2@0.4",
+          "guitar": "r/8 C3/8@0.36 G3/4@0.38 A3+C4+F4/2@0.36;arp=up v2: F2/2@0.44 F2/2@0.4",
+          "cello": "C3/1@0.42;1)",
+          "strings": "F3+A3+C4/1@0.36",
+          "bass": "F1/1@0.42",
+          "bar": "Fadd9"
+        }
+      ]
+    }
+  ]
+}

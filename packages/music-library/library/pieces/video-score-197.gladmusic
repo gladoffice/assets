@@ -1,0 +1,181 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "The Light That Turns",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 80, "key": "F major", "timeSig": [4, 4]},
+  "seed": 197,
+  "form": ["all"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody (harp)", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.38, "decay": 2, "release": 0.5}}, "mix": {"gainDb": 11.785, "pan": -0.08, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "lh", "name": "Harp, left hand", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.34, "decay": 1.7, "release": 0.35}}, "mix": {"gainDb": 7.785, "pan": -0.16, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "cl", "name": "Clarinet, the answers", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.42, "release": 0.2, "vibrato": 0.3}}, "mix": {"gainDb": 9.785, "pan": 0.22, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "vc", "name": "Solo cello, slow roots", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.4, "release": 0.3, "vibrato": 8}}, "mix": {"gainDb": 9.585, "pan": 0.14, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "pd", "name": "Pad, soft", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 6, "harmonics": 5, "rolloff": 1.8, "attack": 0.35, "release": 0.7}}, "mix": {"gainDb": -16.215, "pan": 0, "reverbSend": 0.35, "mute": false, "solo": false}},
+    {"id": "st", "name": "Violins and violas", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.36, "release": 0.4, "vibrato": 7}}, "mix": {"gainDb": 2.785, "pan": -0.14, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "cb", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.3, "release": 0.3}}, "mix": {"gainDb": 1.785, "pan": 0.04, "reverbSend": 0.08, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 0.5, "preDelayMs": 16, "damping": 0.73, "wet": 0.17},
+    "driveDb": 0,
+    "gainDb": -7,
+    "limiter": false,
+    "compression": 0
+  },
+  "sections": [
+    {
+      "id": "all",
+      "name": "The Light That Turns",
+      "bars": [
+        {
+          "mel": "F4/8@0.285 C5/8@0.364",
+          "bar": "timeSig=2/8 Fadd9"
+        },
+        {
+          "mel": "G5/4.@0.386 F5/8@0.286 E5/8@0.197 C5/8@0.285",
+          "lh": "F2/8@0.425 C3/8@0.331 A3/8@0.236 C4/4.@0.227",
+          "bar": "timeSig=6/8 Fadd9"
+        },
+        {
+          "mel": "D5+A4/2.@0.41;arp=up;chordVel=0.219 G4/8@0.225 D5/8@0.295",
+          "lh": "D2/8@0.425 A2/8@0.346 F3/8@0.342 A3/8@0.222 C4/8@0.255 A3/8@0.195 r/4",
+          "cl": "r/4 F4/8@0.42;(1 G4/8@0.48 A4/4@0.58;1) r/4",
+          "vc": "D3/2..@0.55 r/8",
+          "pd": "F3+A3+C4/1@0.5",
+          "bar": "timeSig=8/8 Dm7"
+        },
+        {
+          "mel": "A5+D5/4.@0.425;arp=up;chordVel=0.261 G5/8@0.276 F5/4@0.305 D5/4@0.253",
+          "lh": "G2/8@0.425 D3/8@0.374 Bb3/8@0.243 F3/8@0.314 r/8 D3/8@0.317 A3/4@0.215",
+          "vc": "G2/2..@0.6 r/8",
+          "pd": "F3+Bb3+D4/1@0.5",
+          "bar": "Gm9"
+        },
+        {
+          "mel": "E5+C5/2@0.276;arp=up;chordVel=0.313 r/4 Bb4/8@0.251 F5/8@0.271",
+          "lh": "A2/8@0.425 E3/8@0.341 G3/8@0.265 C4/8@0.247 G3/8@0.242 E3/8@0.266 r/4",
+          "cl": "r/4 G4/8@0.46;(1 A4/8@0.54 C5/4@0.64;1) r/4",
+          "vc": "A2/2.@0.6 r/4",
+          "pd": "E3+G3+C4/2.@0.5 r/4",
+          "bar": "Am7"
+        },
+        {
+          "mel": "C6+F5/4.@0.369;arp=up;chordVel=0.244 Bb5/8@0.333 A5/8@0.298 F5/8@0.271 D5/8@0.261 F5/8@0.247",
+          "lh": "Bb2/8@0.425 F3/8@0.363 A3/8@0.236 D4/8@0.277 r/4 A3/8@0.208 F3/8@0.287",
+          "vc": "Bb2/1@0.58;(1",
+          "pd": "F3+A3+D4/1@0.55",
+          "bar": "Bbmaj9"
+        },
+        {
+          "mel": "G5/4@0.251 D6/8@0.235 G5/8@0.175",
+          "lh": "C3/8@0.425 G3/8@0.257 Bb3/8@0.217 r/8",
+          "vc": "C3/2@0.55;1)",
+          "pd": "F3+Bb3+D4/2@0.5",
+          "bar": "timeSig=4/8 C9sus4"
+        },
+        {
+          "lh": "Ab2/16@0.425 Eb3/16@0.309 G3/16@0.257 C4/16@0.255 D4/16@0.277 C4/16@0.227 Eb4/16@0.219 D4/16@0.237 C4/16@0.227 G3/16@0.229 Eb3/16@0.268 G3/16@0.229",
+          "cl": "C5/4.@0.78;(1 D5/8@0.7 Eb5/8@0.74 G5/8@0.84",
+          "vc": "Ab2/2.@0.6",
+          "pd": "Eb3+G3+C4/2.@0.5",
+          "cb": "Ab1/4.@0.6;pizz r/4.",
+          "bar": "timeSig=6/8 Abmaj7#11"
+        },
+        {
+          "mel": "r/2 E6/8@0.263 A5/8@0.189",
+          "lh": "G2/16@0.425 Eb3/16@0.3 G3/16@0.257 Bb3/16@0.236 Eb4/16@0.212 F4/16@0.254 Eb4/8@0.187 r/4",
+          "cl": "F5/4.@0.78;1) r/4.",
+          "vc": "G2/2@0.55 r/4",
+          "pd": "Eb3+G3+Bb3/2@0.5 r/4",
+          "bar": "Ebadd9/G"
+        },
+        {
+          "mel": "D5+A4/2@0.341;arp=up;chordVel=0.219 r/2",
+          "lh": "Bb2/16@0.425 F3/16@0.383 A3/16@0.25 D4/16@0.285 E4/16@0.266 D4/16@0.244 F4/16@0.277 E4/16@0.229 D4/16@0.244 A3/16@0.208 F3/16@0.296 A3/16@0.202 D4/8@0.231 r/8",
+          "cl": "D5/4.@0.84;(1 E5/8@0.76 F5/8@0.8 A5/4@0.92;1) r/8",
+          "vc": "Bb2/2.@0.55 r/4",
+          "pd": "F3+A3+D4/1@0.55",
+          "cb": "Bb1/2@0.76;pizz r/2",
+          "bar": "timeSig=8/8 Bbmaj7#11"
+        },
+        {
+          "mel": "C5+F4/4.@0.364;arp=up;chordVel=0.294 F5/8@0.334 E5/8@0.224 C5/8@0.313 r/4",
+          "lh": "A2/8@0.425 F3/8@0.352 C4/8@0.247 A3/4.@0.215 r/4",
+          "cl": "G5/4.@0.88 r/8 r/2",
+          "vc": "A2/2..@0.52 r/8",
+          "pd": "F3+A3+C4/1@0.5",
+          "cb": "A1/2@0.74;pizz r/2",
+          "bar": "F/A"
+        },
+        {
+          "mel": "D5+A4+F4/2.@0.41;arp=up;chordVel=0.241,0.27",
+          "lh": "D2+A2/2.@0.425;arp=up;chordVel=0.405",
+          "cl": "r/4 F4/8@0.42;(1 G4/8@0.47 A4/4@0.54",
+          "vc": "D3/2.@0.56;(1",
+          "pd": "F3+A3+C4/2.@0.45",
+          "cb": "D2/2@0.7;pizz r/4",
+          "bar": "timeSig=6/8 Dm9"
+        },
+        {
+          "mel": "r/4. D6/8@0.215 G5/8@0.17",
+          "lh": "G2/8@0.425 D3/8@0.337 F3/8@0.314 r/4",
+          "cl": "Bb4/4.@0.6 C5/4@0.58",
+          "vc": "G2/2~@0.5 G2/8;1)",
+          "pd": "F3+Bb3+D4/2~@0.45 F3+Bb3+D4/8",
+          "bar": "timeSig=5/8 Gm9"
+        },
+        {
+          "mel": "r/4. E6/8@0.282 A5/8@0.195",
+          "lh": "A2/8@0.422 E3/8@0.318 G3/8@0.249 r/4",
+          "cl": "D5/4.@0.68 E5/4@0.68;1)",
+          "vc": "A2/2~@0.55 A2/8",
+          "pd": "E3+G3+C4/2~@0.5 E3+G3+C4/8",
+          "st": "C4+E4/2~@0.4 C4+E4/8",
+          "bar": "Am7"
+        },
+        {
+          "mel": "r/2. F4/8@0.323 C5/8@0.421",
+          "lh": "Bb2/16@0.425 F3/16@0.342 A3/16@0.243 C4/16@0.272 D4/16@0.302 F4/16@0.313 D4/16@0.277 C4/16@0.255 C3/16@0.425 G3/16@0.288 Bb3/16@0.266 D4/16@0.311 F3/8@0.332 C4/8@0.28",
+          "cl": "F5/2.@0.8 r/4",
+          "vc": "Bb2/2@0.64;(1 C3/4@0.68;1) r/4",
+          "pd": "F3+A3+D4/2@0.5 F3+Bb3+D4/4@0.5 r/4",
+          "st": "A3+D4/2@0.5 Bb3+F4/4@0.58 r/4",
+          "bar": "timeSig=8/8 Bbmaj9 C9sus4@5"
+        },
+        {
+          "mel": "G5+G4/4.@0.329;chordVel=0.225 F5/8@0.377 E5/8@0.257 C5/8@0.385 G4/8@0.275 D5/8@0.362",
+          "lh": "F2/16@0.425 C3/16@0.422 F3/16@0.383 A3/16@0.266 C4/16@0.28 A3/16@0.236 F3/16@0.332 A3/16@0.236 G3/16@0.273 C4/16@0.255 A3/16@0.229 F3/16@0.323 D3/16@0.369 F3/16@0.323 A3/16@0.222 C4/16@0.24",
+          "cl": "G5/4.@0.78;(1 F5/8@0.68 E5/8@0.62 C5/8@0.56 D5/4@0.6;1)",
+          "vc": "F2/1@0.74",
+          "pd": "F3+A3+C4/1@0.6",
+          "st": "A4+F4+C4/2.@0.66 F4+D4+A3/4@0.58",
+          "cb": "F1/2.@0.85;pizz r/4",
+          "bar": "Fadd9"
+        },
+        {
+          "mel": "A5+A4/4.@0.359;chordVel=0.229 G5/8@0.329 F5/8@0.345 D5/8@0.322 E5+E4/4@0.238;chordVel=0.229",
+          "lh": "G2/16@0.425 D3/16@0.411 F3/16@0.363 Bb3/16@0.25 D4/16@0.277 Bb3/16@0.224 F3/16@0.323 Bb3/16@0.224 C3/16@0.425 G3/16@0.273 Bb3/16@0.236 D4/16@0.26 Bb3/8@0.217 G3/8@0.229",
+          "cl": "Bb4/4.@0.62;(1 C5/8@0.58 D5/8@0.62 F5/8@0.7 G5/4~@0.74",
+          "vc": "G2/2@0.7;(1 C3/2@0.66;1)",
+          "pd": "F3+Bb3+D4/2.@0.55 E3+Bb3+D4/4@0.5",
+          "st": "F4+D4+Bb3/2.@0.62 E4+D4+Bb3/4@0.52",
+          "cb": "G1/4.@0.8;pizz r/8 C2/4.@0.72 r/8",
+          "bar": "Gm9 C9sus4@5 C9@7"
+        },
+        {
+          "mel": "G5/8@0.293 C5/8@0.364 F4/2@0.323",
+          "lh": "F2/8@0.425 C3/8@0.352 A3/2@0.229",
+          "cl": "G5/4@0.58 A5/2@0.42;1)",
+          "vc": "F2/4.@0.56;(1 F2/4.@0.34;1)",
+          "pd": "F3+A3+C4/4.@0.45 r/4.",
+          "st": "F4+C4+A3/4.@0.46;(1 F4+C4+A3/4.@0.26;1)",
+          "cb": "F1/2.@0.7;pizz",
+          "bar": "timeSig=6/8 F"
+        }
+      ]
+    }
+  ]
+}

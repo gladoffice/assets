@@ -1,0 +1,254 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Steam on Porcelain",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 80, "key": "E major", "timeSig": [4, 4]},
+  "seed": 160816,
+  "form": ["a1", "a2", "b", "a3", "coda"],
+  "tracks": [
+    {"id": "rhodes", "name": "Main melody: electric piano", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.5, "indexDecay": 4, "decay": 0.75, "release": 0.3, "tine": 0.05}}, "mix": {"gainDb": -2.189, "pan": 0.05, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "chords", "name": "Electric piano, left hand", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.1, "indexDecay": 4, "decay": 1, "release": 0.25, "tine": 0.02}}, "mix": {"gainDb": -8.189, "pan": -0.14, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "clarinet", "name": "Clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.36, "release": 0.18, "vibrato": 0.35}}, "mix": {"gainDb": 1.811, "pan": 0.2, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.22, "cutoff": 1200}}, "mix": {"gainDb": -2.189, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "kick", "name": "Soft kick", "kind": "notes", "instrument": {"preset": "kick", "params": {"pitch": 52, "sweep": 120, "sweepDecay": 30, "decay": 10}}, "mix": {"gainDb": -4.689, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "snare", "name": "Soft snare", "kind": "notes", "instrument": {"preset": "snareDrum", "params": {"decay": 0.8, "brightness": 0.1}}, "mix": {"gainDb": 3.811, "pan": 0.06, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "hat", "name": "Closed hi-hat", "kind": "notes", "instrument": {"preset": "hiHat", "params": {"decay": 0.35, "brightness": 0.3}}, "mix": {"gainDb": 2.311, "pan": -0.24, "reverbSend": 0.06, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 1.4, "preDelayMs": 18, "damping": 0.62, "wet": 0.2},
+    "driveDb": 3,
+    "gainDb": -0.8,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "a1",
+      "name": "A: the motif alone, then the drums stroll in",
+      "mix": {"rhodes": {"gainDb": -2}, "chords": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "rhodes": "F#5/4.@0.64 D#5/8@0.5 E5/8@0.57 B4/4.@0.67",
+          "chords": "E2/8@0.48;pedal=change B2/8@0.35 G#3+D#4/4.@0.37 r/8 G#3+B3/4@0.28",
+          "bar": "Emaj9"
+        },
+        {
+          "rhodes": "E5/4.@0.61 C#5/8@0.47 D#5/8@0.54 G#4/4@0.63 r/8",
+          "chords": "A2/8@0.47;pedal=change E3/8@0.34 G#3+C#4/2@0.36 r/4;pedal=up",
+          "snare": "r/4 r/4 r/4 D2/8@0.21 D2/8@0.1;3:2/16 D2/16@0.31",
+          "hat": "r/4 r/4 F#2/8@0.3 F#2/8@0.31 F#2/8@0.39 F#2/8@0.3;3:2/16 F#2/16@0.22",
+          "bar": "Amaj9"
+        },
+        {
+          "rhodes": "G#4/8@0.44;3:2/16 B4/16@0.48 D#5/8@0.55 F#5/4@0.66 F5/4.@0.68 F#5/8@0.6",
+          "chords": "r/8 F#3+B3+D#4/4.@0.38 F3+B3+D4/4.@0.4 r/8",
+          "bass": "G#1/4.@0.74 D#2/8@0.5 C#2/4.@0.72 F2/8@0.5",
+          "kick": "C2/4@0.72 r/4 r/8 C2/8@0.52 r/4",
+          "snare": "r/4 D2/4@0.49 r/4 D2/4@0.52",
+          "hat": "F#2/8@0.38 F#2/8@0.22 F#2/8@0.41 F#2/8@0.19 F#2/8@0.38 F#2/8@0.21 F#2/8@0.38 F#2/8@0.22",
+          "bar": "G#m7 C#7b9@3"
+        },
+        {
+          "rhodes": "G#5/4.@0.74 E5/8@0.55 F#5/8@0.6 C#5/4.@0.65",
+          "chords": "r/8 E3+A3+C#4/4@0.4 r/8 A3+C#4+E4/4.@0.38 r/8;3:2/16 G#3+B3+D#4/16~@0.4",
+          "bass": "F#2/4.@0.58 C#2/8@0.5 B1/4.@0.72 D#2/8@0.54",
+          "kick": "C2/4@0.69 r/8 r/8;3:2/16 C2/16@0.29 r/8 C2/8@0.51 r/4",
+          "snare": "r/4 D2/4@0.48 r/4 D2/8@0.61 r/8;3:2/16 D2/16@0.19",
+          "hat": "F#2/8@0.42 F#2/8@0.18 F#2/8@0.38 F#2/8@0.19 F#2/8@0.39 F#2/8@0.22 F#2/8@0.38 F#2/8@0.32;3:2/16 F#2/16@0.21",
+          "bar": "F#m9 B13sus@3"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A: the motif leaps up instead",
+      "bars": [
+        {
+          "rhodes": "F#5/4.@0.68 D#5/8@0.53 E5/8@0.62 B5/4.@0.82",
+          "chords": "G#3+B3+D#4/4.@0.4 r/8 r/8 G#3+B3+C#4/8@0.34 G#3+D#4/4@0.36",
+          "bass": "E2/4.@0.66 E2/8@0.45 r/8 B1/8@0.56 G#1/4@0.64",
+          "kick": "C2/4@0.78 r/8 r/8;3:2/16 C2/16@0.38 r/8 C2/8@0.62 r/4",
+          "snare": "r/4 D2/4@0.62 r/4 D2/4@0.6",
+          "hat": "F#2/8@0.49 F#2/8@0.29 F#2/8@0.4 F#2/8@0.28;3:2/16 F#2/16@0.22 F#2/8@0.5 F#2/8@0.31 F#2/8@0.39 F#2/8@0.31",
+          "bar": "Emaj9"
+        },
+        {
+          "rhodes": "G#5/4@0.74 F#5/8@0.62;3:2/16 E5/16@0.52 C#5/8@0.56 C5/4.@0.67 E5/8@0.5",
+          "chords": "r/8 G#3+C#4+E4/4.@0.42 F#3+A3+C4/4.@0.44 r/8",
+          "clarinet": "r/2 r/4 E4/8@0.36;(1 F#4/8@0.42",
+          "bass": "A1/4.@0.76 E2/8@0.5 A1/4.@0.72 B1/8@0.5",
+          "kick": "C2/4@0.81 r/4 C2/4@0.59 r/8 r/8;3:2/16 C2/16@0.31",
+          "snare": "r/4 D2/8@0.62 r/8;3:2/16 D2/16@0.08 r/4 D2/8@0.62 D2/8@0.08",
+          "hat": "F#2/8@0.48 F#2/8@0.3 F#2/8@0.39 F#2/8@0.28 F#2/8@0.52 F#2/8@0.28;3:2/16 F#2/16@0.22 F#2/8@0.38 F#2/8@0.31",
+          "bar": "Amaj9 Am6@3"
+        },
+        {
+          "rhodes": "D#5/4.@0.62 B4/8@0.47 C#5/8@0.54 G#4/4.@0.6",
+          "chords": "F#3+B3+D#4/4@0.41 r/4 r/8 E3+G#3+B3/4.@0.38",
+          "clarinet": "F#4/4.@0.44 D#4/8@0.36 E4/4@0.38;1) r/4",
+          "bass": "G#1/4.@0.74 D#2/8@0.5 C#2/4.@0.72 G#1/8@0.54",
+          "kick": "C2/4@0.79 r/8 r/8;3:2/16 C2/16@0.38 r/8 C2/8@0.61 r/4",
+          "snare": "r/4 D2/4@0.62 r/4 D2/8@0.58 r/8;3:2/16 D2/16@0.19",
+          "hat": "F#2/8@0.49 F#2/8@0.3 F#2/8@0.41 F#2/8@0.31;3:2/16 F#2/16@0.18 F#2/8@0.48 F#2/8@0.31 F#2/8@0.39 F#2/8@0.32",
+          "bar": "G#m7 C#m9@3"
+        },
+        {
+          "rhodes": "F#4/8@0.44;3:2/16 A4/16@0.47 C#5/8@0.54 E5/4@0.64 B4/2@0.6",
+          "chords": "r/8 E3+A3+C#4/4.@0.4 A3+C#4+E4/4@0.38 r/4",
+          "bass": "F#1/4.@0.74 C#2/8@0.52 B1/4@0.7 r/4",
+          "kick": "C2/4@0.81 r/8 C2/8@0.41 C2/4@0.68 r/4",
+          "snare": "r/4 D2/4@0.62 r/4 r/4",
+          "hat": "F#2/8@0.48 F#2/8@0.3 F#2/8@0.38 F#2/8@0.29;3:2/16 F#2/16@0.18 F#2/4@0.4 r/4",
+          "bar": "F#m9 B13sus@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: a sunlit detour in G, the clarinet turns the motif upside down",
+      "bars": [
+        {
+          "chords": "F#3/8@0.4;pedal=change B3/8@0.3 D4/8@0.33 F#4/8@0.38 D4/8@0.31 B3/8@0.29 A3/4@0.34",
+          "clarinet": "B4/4.@0.5;(1 D5/8@0.52 C#5/8@0.55 F#5/4.@0.68;1)",
+          "bass": "G1/2.@0.68 D2/4@0.5",
+          "bar": "key={G major} Gmaj9"
+        },
+        {
+          "rhodes": "r/2 r/8 B5/8@0.27 D6/4@0.33",
+          "chords": "E3/8@0.39;pedal=change B3/8@0.3 D4/8@0.33 G4/8@0.36 D4/4@0.3 r/8 B3/8@0.28",
+          "clarinet": "E5/4.@0.64;(1 D5/8@0.55 B4/8@0.52 G4/8@0.47 A4/8@0.5;1) r/8",
+          "bass": "C2/2@0.68 r/8 G1/8@0.5 B1/4@0.52",
+          "bar": "Cmaj9"
+        },
+        {
+          "chords": "G3/8@0.41;pedal=change C4/8@0.31 D4/8@0.33 E4/8@0.36 A3/8@0.39;pedal=change C4/8@0.31 E4/8@0.35 C4/8@0.3",
+          "clarinet": "C5/4.@0.57;(1 E5/8@0.58 D5/8@0.61 G5/4.@0.74;1)",
+          "bass": "A1/2@0.7 D2/2@0.68",
+          "kick": "C2/4@0.59 r/4 C2/4@0.42 r/4",
+          "hat": "F#2/4@0.29 F#2/4@0.31 F#2/4@0.29 F#2/8@0.3 F#2/8@0.22",
+          "bar": "Am9 D9sus@3"
+        },
+        {
+          "chords": "A3/8@0.42;pedal=change D4/8@0.33 F#4/8@0.37 D4/8@0.32 G3/8@0.42;pedal=change B3/8@0.33 D4/8@0.37 F#4/8@0.4",
+          "clarinet": "F#5/4.@0.68;(1 D5/8@0.57 E5/8@0.6;3:2/16 F#5/16@0.64 G5/8@0.7 A5/4@0.77",
+          "bass": "B1/2@0.72 E2/4@0.62 D2/4@0.58",
+          "kick": "C2/4@0.62 r/8 r/8;3:2/16 C2/16@0.31 r/8 C2/8@0.48 r/4",
+          "snare": "r/4 D2/4@0.3 r/4 D2/4@0.4",
+          "hat": "F#2/8@0.31 F#2/8@0.19 F#2/8@0.28 F#2/8@0.22 F#2/8@0.38 F#2/8@0.21 F#2/8@0.4 F#2/8@0.31;3:2/16 F#2/16@0.21",
+          "bar": "Bm7 Em9@3"
+        },
+        {
+          "rhodes": "r/2 r/4 B5/8@0.3 E6/8@0.35",
+          "chords": "E3+G3+B3+F#4/2@0.46;pedal=change;arp=up G3/8@0.35 B3/8@0.33 E4/4@0.34",
+          "clarinet": "B5/4.@0.86 F#5/8@0.69 G5/8@0.72 D5/4.@0.66",
+          "bass": "C2/2@0.8 G2/4@0.48 r/4",
+          "kick": "C2/4@0.68 r/4 r/4 r/4",
+          "snare": "r/4 D2/4@0.39 r/4 D2/4@0.39",
+          "hat": "F#2/4@0.51 F#2/8@0.28 F#2/8@0.19 F#2/4@0.32 F#2/8@0.28 F#2/8@0.2",
+          "bar": "Cmaj7#11"
+        },
+        {
+          "rhodes": "r/2 r/4 B4/8@0.46;3:2/16 D#5/16@0.53 E5/8@0.6",
+          "chords": "E3+A3+C#4/2@0.4;pedal=change D#3+A3+C4/4@0.41;pedal=change r/4;pedal=up",
+          "clarinet": "E5/2@0.6 D#5/4@0.54;1) r/4",
+          "bass": "B1/2@0.74 B1/4@0.56 D#2/4@0.62",
+          "kick": "C2/4@0.58 r/8 C2/8@0.41 C2/4@0.48 r/4",
+          "snare": "r/4 D2/4@0.42 r/4 D2/8@0.29 D2/8@0.42;3:2/16 D2/16@0.52",
+          "hat": "F#2/8@0.41 F#2/8@0.21 F#2/8@0.31 F#2/8@0.18 F#2/8@0.38 F#2/8@0.31 F#2/8@0.39 F#2/8@0.48",
+          "bar": "key={E major} B9sus B7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A: home again, piano and clarinet together",
+      "mix": {"bass": {"gainDb": 0.5}, "kick": {"gainDb": 0.8}, "snare": {"gainDb": 1}},
+      "bars": [
+        {
+          "rhodes": "F#5/4.@0.78 D#5/8@0.62 E5/8@0.68 B4/4.@0.78",
+          "chords": "r/8 G#3+B3+D#4/4.@0.46 r/8 G#3+B3+C#4/4.@0.4",
+          "clarinet": "r/2 r/4 E4/8@0.4;3:2/16 F#4/16@0.42 G#4/8@0.47",
+          "bass": "E2/4.@0.74 B1/8@0.56 E2/8@0.6 G#2/8@0.48 r/8 B1/8@0.54",
+          "kick": "C2/4@0.89 r/8 r/8;3:2/16 C2/16@0.51 r/8 C2/8@0.68 r/4",
+          "snare": "r/4 D2/4@0.71 r/4 D2/4@0.68",
+          "hat": "F#2/8@0.48 F#2/8@0.31 F#2/8@0.5 F#2/8@0.32;3:2/16 F#2/16@0.3 F#2/8@0.5 F#2/8@0.28 F#2/8@0.48 F#2/8@0.28",
+          "bar": "Emaj9"
+        },
+        {
+          "rhodes": "E5/4.@0.74 C#5/8@0.58 D#5/8@0.66 G#5+E5/4.@0.82;chordVel=0.5",
+          "chords": "r/8 G#3+C#4+E4/4.@0.45 r/8;3:2/16 G#3+E4/16@0.36 C#4+E4/8@0.36 G#3+C#4/4@0.38",
+          "clarinet": "B4/2.@0.46;(1 C#5/4@0.5;1)",
+          "bass": "A1/4.@0.8 E2/8@0.54 A2/8@0.52 E2/8@0.5 C#2/4@0.6",
+          "kick": "C2/4@0.92 r/4 C2/8@0.62 r/8;3:2/16 C2/16@0.39 r/4",
+          "snare": "r/4 D2/8@0.71 r/8;3:2/16 D2/16@0.2 r/4 D2/4@0.68",
+          "hat": "F#2/8@0.49 F#2/8@0.31 F#2/8@0.52 F#2/8@0.28 F#2/8@0.5 F#2/8@0.28;3:2/16 F#2/16@0.28 F#2/8@0.5 F#2/8@0.41",
+          "bar": "Amaj9"
+        },
+        {
+          "rhodes": "B4/8@0.58;3:2/16 D#5/16@0.62 F#5/8@0.7 B5+F#5/4@0.88;chordVel=0.54 A5/8@0.76 G#5/8@0.72 F5/4@0.68",
+          "chords": "F#3+B3+D#4/4@0.45 r/8 F#3+B3/8@0.36 F3+B3+D4/4.@0.46 r/8",
+          "clarinet": "B4/1@0.44;(1",
+          "bass": "G#1/4.@0.78 D#2/8@0.54 C#2/4@0.76 F2/8@0.56 G#2/8@0.52",
+          "kick": "C2/4@0.91 r/8 r/8;3:2/16 C2/16@0.52 r/8 C2/8@0.7 r/4",
+          "snare": "r/4 D2/4@0.72 r/4 D2/8@0.72 D2/8@0.19",
+          "hat": "F#2/8@0.61 F#2/8@0.29 F#2/8@0.48 F#2/8@0.29;3:2/16 F#2/16@0.31 F#2/8@0.5 F#2/8@0.29 F#2/8@0.48 F#2/8@0.31",
+          "bar": "G#m7 C#7b9@3"
+        },
+        {
+          "rhodes": "G#5/4.@0.8 E5/8@0.62 F#5/8@0.66 C#5+F#4/4.@0.7;chordVel=0.44",
+          "chords": "r/8 E3+A3+C#4/4.@0.43 r/8 A3+C#4+E4/4.@0.4",
+          "clarinet": "A4/2@0.44 G#4/4.@0.4;1) r/8",
+          "bass": "F#2/4.@0.66 C#2/8@0.54 B1/4@0.76 r/8 B1/8@0.56",
+          "kick": "C2/4@0.82 r/8 r/8;3:2/16 C2/16@0.48 r/8 C2/8@0.61 r/4",
+          "snare": "r/4 D2/4@0.72 r/4 D2/4@0.61",
+          "hat": "F#2/8@0.52 F#2/8@0.29 F#2/8@0.52 F#2/8@0.3 F#2/8@0.48 F#2/8@0.32 F#2/4@0.4",
+          "bar": "F#m9 B13sus@3"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: a last look at the detour, then the motif stops at home",
+      "bars": [
+        {
+          "chords": "C3+G3+B3+E4/2.@0.4;pedal=change;arp=up r/4",
+          "clarinet": "B4/4.@0.6;(1 F#4/8@0.5 G4/8@0.52 D4/4.@0.5",
+          "bass": "C2/2.@0.68 r/4",
+          "kick": "C2/4@0.58 r/4 r/4 r/4",
+          "hat": "F#2/4@0.49 r/4 r/4 r/4",
+          "bar": "Cmaj7#11"
+        },
+        {
+          "rhodes": "C#5/4.@0.6 A4/8@0.46 B4/8@0.52 F#4/4.@0.56",
+          "chords": "A3+C#4/2@0.36;pedal=change A3+C4/2@0.36;pedal=change",
+          "clarinet": "E4/2@0.44 D#4/2@0.42",
+          "bass": "B1/2@0.68 F#2/4@0.46 D#2/4@0.52",
+          "kick": "C2/4@0.48 r/4 r/8 C2/8@0.41 r/4",
+          "snare": "r/4 D2/4@0.3 r/4 D2/4@0.42",
+          "hat": "F#2/4@0.29 F#2/8@0.29 F#2/8@0.2 F#2/4@0.3 F#2/8@0.3 F#2/8@0.18",
+          "bar": "B9sus B7b9@3"
+        },
+        {
+          "rhodes": "F#5/4.@0.64 D#5/8@0.48 E5/2~@0.6",
+          "chords": "B2+G#3+B3/1@0.36;pedal=change;arp=up",
+          "clarinet": "E4/2.@0.38;1) r/4",
+          "bass": "E2/1@0.62",
+          "kick": "C2/4@0.49 r/4 r/4 r/4",
+          "snare": "r/4 D2/4@0.31 r/4 r/4",
+          "hat": "F#2/4@0.29 F#2/4@0.28 F#2/4@0.21 r/4",
+          "bar": "ramp=66:2 Emaj9"
+        },
+        {
+          "rhodes": "E5/4@0.6 B5/4@0.33 E6/2@0.3",
+          "chords": "E3+G#3+C#4+F#4/1@0.33;pedal=change;arp=up",
+          "bass": "E1/1@0.5",
+          "bar": "E6/9"
+        }
+      ]
+    }
+  ]
+}

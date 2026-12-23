@@ -1,0 +1,291 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Ratchet Burrow",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 73, "key": "F minor", "timeSig": [4, 4]},
+  "seed": 731111,
+  "form": ["burrow", "steps", "niche", "back"],
+  "tracks": [
+    {"id": "flute", "name": "Main melody: flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"release": 0.2, "brightness": 0.45, "breath": 0.12, "vibratoDepth": 11, "vibratoRate": 4.8}}, "mix": {"gainDb": -1.14, "pan": 0.06, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "hps", "name": "Harpsichord", "kind": "notes", "instrument": {"preset": "harpsichord", "params": {"brightness": 0.45, "decay": 1.4, "release": 0.12, "noise": 0.05}}, "mix": {"gainDb": 3.36, "pan": -0.28, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "org", "name": "Low organ pedal", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 5, "d513": 0, "d8": 8, "d4": 3, "d223": 0, "d2": 1, "d135": 0, "d113": 0, "d1": 0, "attack": 0.08, "release": 0.35}}, "mix": {"gainDb": 2.86, "pan": 0, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "str", "name": "Low strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.35, "release": 0.6}}, "mix": {"gainDb": -3.64, "pan": 0.34, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "alto"},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.35, "release": 0.25}}, "mix": {"gainDb": -3.14, "pan": 0.05, "reverbSend": 0.1, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "far", "name": "Footsteps, far: low toms", "kind": "notes", "instrument": {"preset": "toms", "params": {"decay": 1.1, "brightness": 0.2}}, "mix": {"gainDb": 0.86, "pan": 0.22, "reverbSend": 0.75, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "near", "name": "Footsteps, near: cajon", "kind": "notes", "instrument": {"preset": "cajon", "params": {"brightness": 0.25, "buzz": 0.1}}, "mix": {"gainDb": 3.86, "pan": -0.1, "reverbSend": 0.12, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.8, "preDelayMs": 28, "damping": 0.5, "wet": 0.45},
+    "driveDb": 1.5,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "burrow",
+      "name": "The burrow: scuffs over the pedal, and two calls",
+      "bars": [
+        {
+          "hps": "E3/32@0.42;acciaccatura F3+C4/8@0.62 r/8 r/16 C4/16@0.5 Db4/16@0.58 C4/16@0.5 Ab3/8@0.54 r/8 r/16 G3/16@0.46 Ab3/16@0.52 E3/16@0.48",
+          "org": "F2/1~@0.5",
+          "bar": "Fm"
+        },
+        {
+          "flute": "r/2. r/8 C5/8@0.5;(1",
+          "hps": "F3/32@0.42;acciaccatura Gb3+Db4/8@0.6 r/8 r/16 Db4/16@0.5 Eb4/16@0.57 Db4/16@0.5 Bb3/8@0.5 r/8 r/4",
+          "org": "F2/1~@0.5",
+          "bar": "Gb/F"
+        },
+        {
+          "flute": "Ab5/4.@0.66 G5/8@0.58 E5/2~@0.56",
+          "org": "F2/1~@0.5",
+          "bar": "Fm"
+        },
+        {
+          "flute": "E5/4@0.5;1) r/2.",
+          "hps": "r/4 r/16 C4/16@0.44 Ab4/16@0.54 G4/16@0.52 E4/8@0.48 r/8 r/4",
+          "org": "F2/1@0.5",
+          "far": "r/2. A1/4@0.5",
+          "bar": "C7/F"
+        },
+        {
+          "hps": "E3/32@0.42;acciaccatura F3+C4/8@0.64 r/8 r/16 C4/16@0.52 Db4/16@0.6 C4/16@0.52 Ab3/8@0.56 r/16 F3/16@0.44 G3/16@0.48 Ab3/16@0.52 Bb3/16@0.56 G3/16@0.5",
+          "org": "F2/1~@0.54",
+          "bar": "Fm"
+        },
+        {
+          "flute": "r/2. r/8 C5/8@0.54;(1",
+          "hps": "Ab3+Db4/8@0.62 r/8 r/16 F4/16@0.54 Gb4/16@0.6 F4/16@0.52 Db4/8@0.52 r/16 Ab3/16@0.42 F3/8@0.46 r/8",
+          "org": "F2/1~@0.54",
+          "bar": "Db/F"
+        },
+        {
+          "flute": "Bb5/4.@0.74 Ab5/8@0.62 F5/2@0.6",
+          "hps": "r/2 r/4 r/16 F3/16@0.4 Gb3/16@0.46 F3/16@0.4",
+          "org": "F2/1~@0.54",
+          "bar": "Bbm/F"
+        },
+        {
+          "flute": "Gb5/4@0.64 E5/4.@0.54;1) r/8 r/4",
+          "hps": "r/2. r/16 C4/16@0.46 Bb4/16@0.56 Ab4/16@0.52",
+          "org": "F2/1@0.54",
+          "far": "r/2 A1/4@0.48 D2/4@0.46",
+          "bar": "Gb/F C7/F@2"
+        },
+        {
+          "hps": "F4/8@0.54 r/8 r/16 C4/16@0.5 Db4/16@0.56 C4/16@0.48 Ab3/8@0.52 r/8 r/16 G3/16@0.44 Ab3/16@0.5 G3/16@0.44",
+          "org": "F2/1@0.54",
+          "far": "A1/2@0.42 D2/2@0.42",
+          "bar": "Fm"
+        },
+        {
+          "flute": "r/2. r/8 C5/8@0.56;(1",
+          "hps": "C4/32@0.6 Db4/32@0.5 C4/32@0.46 Db4/32@0.5 C4/32@0.46 Db4/32@0.5 C4/32@0.46 Db4/32@0.5 C4/16@0.52 Db4/16@0.48 C4/16@0.48 Db4/16@0.46 C4/8@0.5 Db4/8@0.46 E3+Bb3+C4/4@0.44",
+          "org": "C2/1@0.5",
+          "far": "A1/2@0.48 D2/4@0.48 r/8 D2/8@0.34",
+          "bar": "C7"
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "name": "The footsteps draw closer: the call becomes a tune",
+      "bars": [
+        {
+          "flute": "Ab5/4.@0.74 G5/8@0.64 E5/4.@0.64;1) r/8",
+          "hps": "E3/32@0.4;acciaccatura F3+C4/8@0.56 r/8 r/4 r/16 C4/16@0.44 Db4/16@0.5 C4/16@0.44 Ab3/16@0.46 G3/16@0.42 Ab3/16@0.46 C4/16@0.5",
+          "org": "F2/1~@0.5",
+          "bass": "F1/4@0.6;pizz r/4 C2/4@0.5 r/4",
+          "far": "A1/2@0.56 D2/2@0.54",
+          "near": "C2/2@0.24 C2/2@0.24",
+          "bar": "Fm"
+        },
+        {
+          "flute": "r/8 F5/8@0.58;(1 G5/8@0.62 Ab5/8@0.68 F5/4@0.62;1) r/8 C5/8@0.6;(1",
+          "hps": "Ab3+Db4/8@0.54 r/8 r/4 F3+Ab3/8@0.46 r/8 r/16 F3/16@0.42 Ab3/16@0.46 Bb3/16@0.5",
+          "org": "F2/1@0.5",
+          "bass": "F1/4@0.58 r/4 Ab1/4@0.48 r/4",
+          "far": "A1/2@0.56 D2/4@0.54 r/8 D2/8@0.38",
+          "near": "C2/2@0.3 C2/2@0.3",
+          "bar": "Db/F"
+        },
+        {
+          "flute": "Bb5/4.@0.8 Ab5/8@0.68 F5/4.@0.68;1) r/8",
+          "hps": "Bb3+Db4/8@0.58 r/8 r/4 r/16 Db4/16@0.46 Eb4/16@0.52 Db4/16@0.46 Bb3/16@0.46 Ab3/16@0.44 Bb3/16@0.48 Db4/16@0.52",
+          "org": "Bb1/1@0.5",
+          "str": "F3+Db4/1@0.3",
+          "bass": "Bb1/4@0.62 r/4 F1/4@0.52 r/8 F1/8@0.4",
+          "far": "A1/2@0.56 D2/2@0.54",
+          "near": "C2/4@0.42 r/8 C2/8@0.24 C2/2@0.4",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "r/8 Gb5/8@0.64;(1 Ab5/8@0.68 Bb5/8@0.74 G5/4@0.68;1) r/8 C5/8@0.66;(1",
+          "hps": "Gb3+Bb3+Db4/8@0.56 r/8 r/4 E3+Bb3+C4/8@0.58 r/8 r/16 C4/16@0.48 Bb3/16@0.46 G3/16@0.44",
+          "org": "Gb2/2@0.5 C2/2@0.52",
+          "str": "Gb3+Db4/2@0.32 G3+E4/2@0.36",
+          "bass": "Gb1/4@0.6 r/4 C2/4@0.6 r/8 C2/8@0.44",
+          "far": "A1/2@0.54 D2/2@0.52",
+          "near": "C2/4@0.48 r/8 C2/8@0.27 C2/4@0.48 r/8 C2/8@0.3",
+          "bar": "Gbmaj7 C7@3"
+        },
+        {
+          "flute": "C6/4.@0.82 Bb5/8@0.71 Ab5/8@0.67 Bb5/8@0.72 C6/4@0.8",
+          "hps": "Ab3/16@0.6 C4/16@0.44 F4/16@0.5 C4/16@0.44 G4/16@0.54 F4/16@0.48 C4/16@0.44 F4/16@0.48 Ab3/16@0.58 C4/16@0.44 F4/16@0.5 G4/16@0.52 Ab4/16@0.56 G4/16@0.5 F4/16@0.48 C4/16@0.44",
+          "org": "Ab1/1@0.6",
+          "str": "C4+F4/4@0.32;trem=3 C4+F4/4@0.34;trem=3 C4+F4/4@0.37;trem=3 C4+F4/4@0.4;trem=3",
+          "bass": "Ab1/4@0.66 r/8 Ab1/8@0.42 Ab1/4@0.58 C2/4@0.54",
+          "far": "A1/2@0.5 D2/2@0.5",
+          "near": "C2/4@0.56 C2/4@0.42 C2/4@0.54 C2/4@0.42",
+          "bar": "Fm/Ab"
+        },
+        {
+          "flute": "Db6/2@0.88 C6/8@0.76 Bb5/8@0.71 Ab5/8@0.67 F5/8@0.62;1)",
+          "hps": "Bb3/16@0.62 Db4/16@0.46 F4/16@0.52 Db4/16@0.46 Ab4/16@0.58 F4/16@0.5 Db4/16@0.46 F4/16@0.5 Bb4/16@0.62 Ab4/16@0.54 F4/16@0.5 Db4/16@0.48 Bb3/16@0.52 Db4/16@0.48 F4/16@0.52 Db4/16@0.48",
+          "org": "Bb1/1@0.56",
+          "str": "Db4+F4/4@0.42;trem=3 Db4+F4/4@0.44;trem=3 Db4+F4/4@0.44;trem=3 Db4+F4/4@0.42;trem=3",
+          "bass": "Bb1/4@0.68 r/8 Bb1/8@0.44 Bb1/4@0.6 Db2/4@0.56",
+          "far": "A1/2@0.5 D2/2@0.5",
+          "near": "C2/4@0.62 C2/4@0.46 C2/4@0.6 C2/8@0.46 C2/8@0.36",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "Ab5/4.@0.8;(1 G5/8@0.7 E5/2@0.68;1)",
+          "hps": "E3+Bb3+C4/8@0.62 r/8 G3+Bb3+C4/8@0.54 r/8 r/16 C4/16@0.5 Db4/16@0.56 C4/16@0.5 Bb3/16@0.52 C4/16@0.54 Ab4/16@0.6 G4/16@0.58",
+          "org": "C2/1@0.56",
+          "str": "Bb3+E4/2.@0.44 r/4",
+          "bass": "C2/4@0.68 r/8 C2/8@0.44 G1/4@0.6 r/4",
+          "near": "C2/4@0.7 C2/4@0.5 C2/4@0.68 C2/4@0.5",
+          "bar": "C7b9"
+        },
+        {
+          "flute": "r/2. r/8 Ab4/8@0.54;(1",
+          "hps": "E4/8@0.58 r/8 C4/32@0.54 Db4/32@0.46 C4/32@0.42 Db4/32@0.46 C4/32@0.42 Db4/32@0.44 C4/32@0.42 Db4/32@0.44 C4/16@0.46 Db4/16@0.42 C4/16@0.42 Db4/16@0.4 C4/8@0.44 Db4/8@0.4",
+          "near": "C2/4@0.8 C2/8@0.54 r/8 r/2",
+          "bar": "C7"
+        }
+      ]
+    },
+    {
+      "id": "niche",
+      "name": "A niche with a little light: the steps have stopped",
+      "mix": {"flute": {"gainDb": -1}, "str": {"gainDb": -2}},
+      "bars": [
+        {
+          "flute": "F5/4.@0.7 Eb5/8@0.62 C5/4@0.62 Db5/8@0.62 Eb5/8@0.66",
+          "hps": "Db3/8@0.5 Ab3/8@0.42 C4/8@0.44 F4/8@0.48 Ab4/4@0.5 F4/8@0.42 C4/8@0.4",
+          "str": "F3+Ab3+Eb4/1@0.4",
+          "bass": "Db2/4@0.54 r/2 Ab1/4@0.42",
+          "bar": "Dbmaj7"
+        },
+        {
+          "flute": "F5/4@0.7 Db5/8@0.62 Bb4/8~@0.58 Bb4/4.@0.58;1) r/8",
+          "hps": "Gb2/8@0.5 Db3/8@0.42 Bb3/8@0.44 Db4/8@0.46 F4/4@0.5 r/8 Ab4/8@0.5",
+          "str": "F3+Bb3+Db4/1@0.42",
+          "bass": "Gb1/4@0.54 r/2 Db2/4@0.42",
+          "bar": "Gbmaj7"
+        },
+        {
+          "hps": "Gb5/4.@0.66 F5/8@0.58 Db5/4.@0.58 Bb4/8@0.52 v2: Eb3/8@0.46 Bb3/8@0.4 Db4/8@0.42 Bb3/8@0.4 Gb3/8@0.42 Bb3/8@0.4 Db4/8@0.42 Bb3/8@0.4",
+          "org": "Eb2/1@0.42",
+          "str": "Gb3+Bb3+Db4/1@0.42",
+          "bass": "Eb2/4@0.54 r/2 Bb1/4@0.42",
+          "bar": "Ebm7"
+        },
+        {
+          "flute": "r/2. r/8 Ab4/8@0.62;(1",
+          "hps": "Eb5/4@0.64 Db5/16@0.5 Eb5/16@0.54 C5/8@0.56 Ab4/8@0.54 Bb4/8@0.54 C5/8@0.58 r/8 v2: Ab2/8@0.48 Eb3/8@0.4 C4/8@0.42 Eb3/8@0.4 Gb3/8@0.42 Eb3/8@0.4 C4/8@0.42 Eb3/8@0.4",
+          "org": "Ab1/1@0.5",
+          "str": "Gb3+C4+Eb4/1@0.44",
+          "bass": "Ab1/4@0.56 r/2 C2/4@0.46",
+          "bar": "Ab7"
+        },
+        {
+          "flute": "Ab5/4.@0.82 Gb5/8@0.7 F5/4@0.7 Eb5/8@0.66 Db5/8@0.62",
+          "hps": "Db3/16@0.5 Ab3/16@0.42 Db4/16@0.44 F4/16@0.48 Ab4/8@0.54 Db4/8@0.44 Bb3/16@0.48 Db4/16@0.42 F4/16@0.46 Bb4/16@0.52 Ab4/16@0.5 F4/16@0.46 Db4/8@0.44",
+          "org": "Db2/2@0.46 Bb1/2@0.46",
+          "str": "F3+Ab3+Db4/2@0.5 F3+Bb3+Db4/2@0.48",
+          "bass": "Db2/4@0.58 r/4 Bb1/4@0.54 r/4",
+          "bar": "Db"
+        },
+        {
+          "flute": "Bb4/4@0.6 Db5/4@0.64 C5/4@0.58;1) r/8 C5/8@0.64;(1",
+          "hps": "G3+Bb3+Db4/8@0.5 r/8 r/16 Db4/16@0.44 Eb4/16@0.5 Db4/16@0.44 E3+Bb3/8@0.52 r/8 r/16 C4/16@0.48 Db4/16@0.54 C4/16@0.48",
+          "org": "G1/2@0.5 C2/2@0.52",
+          "str": "F3+Bb3+Db4/2@0.44 E3+Bb3+C4/2@0.4",
+          "bass": "G1/4@0.54 r/4 C2/4@0.56 r/4",
+          "far": "r/2 A1/4@0.5 D2/4@0.54",
+          "near": "r/2. C2/4@0.34",
+          "bar": "Gm7b5 C7@3"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "Overhead: scuffs, tune and steps together, then past",
+      "mix": {"flute": {"gainDb": 1}, "hps": {"gainDb": 1}, "str": {"gainDb": 0.5}},
+      "bars": [
+        {
+          "flute": "Ab5/4.@0.84 G5/8@0.72 E5/4.@0.7;1) C5/8@0.68;(1",
+          "hps": "E3/32@0.5;acciaccatura F2+F3+C4/8@0.64 r/8 r/16 C4/16@0.54 Db4/16@0.62 C4/16@0.54 Ab3/8@0.6 r/8 r/16 G3/16@0.52 Ab3/16@0.58 E3/16@0.54",
+          "org": "F2/1~@0.56",
+          "str": "Ab3+C4/4@0.4;trem=3 Ab3+C4/4@0.4;trem=3 Ab3+C4/4@0.42;trem=3 Ab3+C4/4@0.44;trem=3",
+          "bass": "F1/4@0.7 r/8 F1/8@0.46 F1/4@0.6 C2/4@0.54",
+          "far": "A1/2@0.5 D2/2@0.5",
+          "near": "C2/4@0.7 C2/4@0.5 C2/4@0.68 C2/4@0.5",
+          "bar": "Fm"
+        },
+        {
+          "flute": "Bb5/4.@0.88 Ab5/8@0.76 F5/4.@0.74;1) C5/8@0.72;(1",
+          "hps": "F3/32@0.5;acciaccatura F2+Bb3+Db4/8@0.62 r/8 r/16 Db4/16@0.56 Eb4/16@0.63 Db4/16@0.56 Bb3/8@0.6 r/8 r/16 Ab3/16@0.54 Bb3/16@0.6 F3/16@0.54",
+          "org": "F2/1@0.56",
+          "str": "Bb3+Db4/4@0.44;trem=3 Bb3+Db4/4@0.44;trem=3 Bb3+Db4/4@0.46;trem=3 Bb3+Db4/4@0.48;trem=3",
+          "bass": "F1/4@0.7 r/8 F1/8@0.46 Bb1/4@0.62 Db2/4@0.56",
+          "far": "A1/2@0.52 D2/2@0.52",
+          "near": "C2/4@0.74 C2/4@0.52 C2/4@0.72 C2/8@0.54 C2/8@0.42",
+          "bar": "Bbm/F"
+        },
+        {
+          "flute": "C6/4.@0.9 Bb5/8@0.79 C6/8@0.83 Db6/8@0.87 E6/4@0.94",
+          "hps": "E3+Bb3+C4/4@0.62 C4/8@0.54 Db4/8@0.58 C4/16@0.54 Db4/16@0.56 C4/16@0.56 Db4/16@0.58 C4/32@0.56 Db4/32@0.58 C4/32@0.58 Db4/32@0.6 C4/32@0.6 Db4/32@0.62 C4/32@0.62 Db4/32@0.66",
+          "org": "C2/1@0.6",
+          "str": "Bb3+E4/4@0.48;trem=3 Bb3+E4/4@0.52;trem=3 Bb3+E4/4@0.56;trem=3 Bb3+E4/4@0.6;trem=3",
+          "bass": "C2/4@0.72 r/8 C2/8@0.5 C2/8@0.58 C2/8@0.52 C2/8@0.6 C2/8@0.62",
+          "far": "A1/4@0.5 D2/4@0.5 A1/4@0.56 D2/4@0.6",
+          "near": "C2/4@0.76 C2/4@0.56 C2/8@0.76 C2/8@0.5 C2/8@0.7 C2/8@0.6",
+          "bar": "C7b9"
+        },
+        {
+          "flute": "F6/2@0.97 Eb6/8@0.82 Db6/8@0.76 C6/8@0.7 Bb5/16@0.62;1) r/16",
+          "hps": "Db3+Ab3+C4+F4/2@0.6;arp=up r/8 F4/8@0.52 C4/8@0.48 Ab3/8@0.44",
+          "org": "Db2/1@0.6",
+          "str": "C4+F4/2@0.56 Ab3+F4/2@0.44",
+          "bass": "Db2/2@0.74 r/4 Ab1/4@0.52",
+          "far": "A1/2@0.7 D2/2@0.56",
+          "near": "C2/2@0.86 C2/2@0.5",
+          "bar": "Dbmaj7"
+        },
+        {
+          "flute": "Ab5/4.@0.54;(1 G5/8@0.48 E5/2@0.46;1)",
+          "org": "C2/1~@0.5",
+          "str": "Bb3+E4/2.@0.3 r/4",
+          "bass": "C2/4@0.54 r/2.",
+          "far": "A1/2@0.5 D2/2@0.46",
+          "near": "C2/2@0.3 r/2",
+          "bar": "C7b9"
+        },
+        {
+          "hps": "E3+Bb3/8@0.5 r/8 C4/16@0.5 Db4/16@0.46 C4/16@0.44 Db4/16@0.46 C4/8@0.46 Db4/8@0.44 C4/4@0.42",
+          "org": "C2/2.@0.5 r/4",
+          "far": "A1/2@0.42 D2/2@0.38",
+          "bar": "C7"
+        }
+      ]
+    }
+  ]
+}

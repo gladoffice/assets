@@ -1,0 +1,96 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Marble Swagger",
+    "authors": [{"name": "Claude Fable 5.2 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 153, "key": "Bb major", "timeSig": [4, 4]},
+  "seed": 51217,
+  "form": ["s1", "s2", "s3", "s4"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: organ", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 7, "d8": 8, "d4": 0, "d223": 0, "d2": 0, "attack": 0.008, "release": 0.05}}, "mix": {"gainDb": 9.052, "pan": -0.06, "reverbSend": 0.1, "mute": false, "solo": false}},
+    {"id": "be", "name": "Marble bell", "kind": "notes", "instrument": {"preset": "bell", "params": {"ratio": 3.5, "index": 0.8, "indexDecay": 6, "decay": 0.9, "release": 0.1}}, "mix": {"gainDb": 0.449, "pan": 0.24, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "key", "name": "Piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.4, "decay": 0.9, "release": 0.12}}, "mix": {"gainDb": 1.052, "pan": -0.2, "reverbSend": 0.12, "mute": false, "solo": false}},
+    {"id": "low", "name": "Round springy bass", "kind": "notes", "instrument": {"preset": "bass", "params": {"second": 0.22, "decay": 1.1, "release": 0.05}}, "mix": {"gainDb": -0.448, "pan": 0, "reverbSend": 0.01, "mute": false, "solo": false}},
+    {"id": "kick", "name": "Round kick", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "kickDrum", "params": {"head": 1, "decay": 0.6}}, "mix": {"gainDb": 4.052, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}},
+    {"id": "sn", "name": "Tap snare", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "snareDrum", "params": {"snare": 3, "decay": 0.45}}, "mix": {"gainDb": 2.052, "pan": 0.06, "reverbSend": 0.05, "mute": false, "solo": false}},
+    {"id": "t", "name": "Marble taps", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "woodblock", "params": {"size": 6, "decay": 0.5, "brightness": 0.45}}, "mix": {"gainDb": 3.052, "pan": 0.26, "reverbSend": 0.06, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 0.7, "preDelayMs": 8, "damping": 0.6, "wet": 0.09},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "name": "Roll",
+      "mix": {"lead": {"gainDb": 11}},
+      "bars": [
+        {
+          "lead": "F4/16@0.8 G4/16@0.78 Bb4/8@0.84 D5/8@0.88 C5/8@0.8 Eb5/4@0.9 G4/8@0.78 Bb4/8@0.84",
+          "be": "r/2 r/8 D5/8@0.56 F5/4@0.62",
+          "key": "F3+G3+Bb3+D4/4@0.46 r/8 F3+G3+Bb3+D4/8@0.38 G3+Bb3+Eb4/4@0.44 r/8 G3+Bb3+Eb4/8@0.36",
+          "low": "Bb1/8@0.6 Bb2/8@0.5 r/8 D2/8@0.52 Bb1/8.@0.58 Bb2/16@0.48 G2/8@0.52 F2/8@0.54",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.4,0,0.6,0,0,0,0,0,0,0",
+          "sn": "drums steps=0,0,0,0,0.5,0,0,0,0,0,0,0,0.55,0,0,0",
+          "t": "drums steps=0,0,0.4,0.3,0,0,0,0.35,0,0,0.4,0,0,0,0.3,0",
+          "bar": "Bb6 Eb/Bb@3"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Glint",
+      "mix": {"lead": {"gainDb": 11}},
+      "bars": [
+        {
+          "lead": "D5/8@0.84 Eb5/8@0.82 G5/4@0.92 F5/8@0.86 C5/8@0.8 Bb4/4@0.84",
+          "be": "r/4 r/8 G4/16@0.54 Bb4/16@0.56 D5/4@0.64 r/8 C5/8@0.58",
+          "key": "G3+Bb3+D4/8@0.46 r/4 G3+Bb3+D4/8@0.38 F3+Bb3+C4+Eb4/4@0.44 r/4",
+          "low": "Eb2/8@0.6 Eb3/8@0.5 r/8 Bb2/8@0.52 F2/8@0.58 F3/8@0.5 C3/8@0.5 F2/8@0.54",
+          "kick": "drums steps=0.7,0,0,0,0,0,0,0,0.6,0,0,0.4,0,0,0,0",
+          "sn": "drums steps=0,0,0,0,0.5,0,0,0,0,0,0,0,0.55,0,0,0.3",
+          "t": "drums steps=0,0,0,0.35,0,0,0.4,0,0,0.3,0,0,0,0.35,0,0",
+          "bar": "Ebmaj7 F7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Bounce",
+      "mix": {"lead": {"gainDb": 11.5}},
+      "bars": [
+        {
+          "lead": "G5/8@0.9 D5/8@0.8 Bb5/8@0.92 F5/8@0.82 Ab5/8@0.9 Eb5/8@0.8 C6/8@0.94 Ab5/8@0.84",
+          "key": "r/8 F3+Bb3+D4/8@0.42 r/8 F3+Bb3+D4/8@0.4 r/8 Ab3+C4+Eb4/8@0.44 r/8 Ab3+C4+Eb4/8@0.42",
+          "low": "G2/8@0.6 r/8 G3/8@0.5 D3/8@0.5 Ab2/8@0.6 r/8 Ab3/8@0.52 Eb3/8@0.52",
+          "kick": "drums steps=0.7,0,0,0,0,0,0,0,0.65,0,0,0,0,0,0,0",
+          "sn": "drums steps=0,0,0,0,0.5,0,0,0,0,0,0,0,0.5,0,0,0",
+          "t": "drums steps=0.45,0,0,0,0,0.4,0,0,0,0.38,0,0,0.36,0,0.34,0.3",
+          "bar": "Gm7 Ab@3"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "Catch",
+      "mix": {"lead": {"gainDb": 12}},
+      "bars": [
+        {
+          "lead": "C5/8@0.84 Eb5/8@0.86 F5/16@0.86 G5/16@0.88 A5/8@0.92 Bb5/4@0.96 r/4",
+          "be": "r/2 Bb4+C5+F5/4@0.68 r/4",
+          "key": "A3+C4+Eb4/4@0.46 A3+C4+Eb4/8@0.42 r/8 Bb3+C4+D4+F4/4@0.52 r/4",
+          "low": "F2/8@0.6 F3/8@0.5 C3/8@0.52 A2/8@0.56 Bb1/4@0.66 r/4",
+          "kick": "drums steps=0.65,0,0,0,0,0,0,0,0.75,0,0,0,0,0,0,0",
+          "sn": "drums steps=0,0,0,0,0.45,0,0.35,0.45,0.65,0,0,0,0,0,0,0",
+          "t": "drums steps=0,0,0.35,0,0,0.4,0,0,0.5,0,0,0,0,0,0,0",
+          "bar": "F7 Bbadd9@3"
+        }
+      ]
+    }
+  ]
+}

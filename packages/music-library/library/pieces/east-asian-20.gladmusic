@@ -1,0 +1,266 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Moss Under Eaves",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 73, "key": "C# minor", "timeSig": [2, 4]},
+  "seed": 201222,
+  "form": ["eaves", "moss", "answer", "open", "higher", "again", "down", "last"],
+  "tracks": [
+    {"id": "z", "name": "Main melody: low guzheng", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.62, "decay": 5, "release": 0.6, "pluckPosition": 0.18, "body": 0.3, "detune": 0}}, "mix": {"gainDb": 7.139, "pan": -0.06, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "be", "name": "Porcelain bells: glockenspiel, soft mallets", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.42, "decay": 1.3, "release": 1, "noise": 0.02}}, "mix": {"gainDb": 9.139, "pan": 0.28, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "ko", "name": "Koto, soft ripples", "kind": "notes", "instrument": {"preset": "koto", "params": {"brightness": 0.42, "decay": 3.4, "release": 0.5, "pluckPosition": 0.2}}, "mix": {"gainDb": 2.139, "pan": -0.32, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "vc", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.4, "release": 0.5, "vibrato": 11}}, "mix": {"gainDb": 6.139, "pan": 0.18, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "st", "name": "String section, soft", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.34, "release": 0.8, "spread": 4}}, "mix": {"gainDb": -0.861, "pan": 0, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "bs", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.42, "release": 0.6}}, "mix": {"gainDb": 3.639, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.2, "preDelayMs": 22, "damping": 0.55, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.42
+  },
+  "sections": [
+    {
+      "id": "eaves",
+      "name": "Eaves: the bells, then the low zither",
+      "bars": [
+        {
+          "be": "G#5/4.@0.5 E5/8@0.38",
+          "bs": "C#2/2@0.5;pizz",
+          "bar": "C#m9"
+        },
+        {
+          "z": "r/4 G#2/8@0.34 C#3/8@0.44",
+          "be": "D#5/8@0.42 E5/8@0.46 r/4",
+          "bar": "C#m9"
+        }
+      ]
+    },
+    {
+      "id": "moss",
+      "name": "Theme: low zither",
+      "bars": [
+        {
+          "z": "G#3/4.@0.56;tenuto E3/8@0.52",
+          "bs": "C#2/2@0.6;pizz",
+          "bar": "C#m9"
+        },
+        {
+          "z": "D#3/8@0.56 E3/8@0.6 C#3/4@0.62",
+          "be": "r/4 r/8 G#5/8@0.34",
+          "bs": "A1/4.@0.56;pizz E2/8@0.36",
+          "bar": "Amaj7"
+        },
+        {
+          "z": "E3/8@0.6 G#3/8@0.54 A3/4@0.64",
+          "bs": "F#2/2@0.54;pizz",
+          "bar": "F#m9"
+        },
+        {
+          "z": "G#3/4.@0.5 A3/16@0.44 B3/16@0.54",
+          "be": "r/8 E6/8@0.36 B5/8@0.3 G#5/8@0.28",
+          "bs": "G#2/2@0.5;pizz",
+          "bar": "E/G#"
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "name": "Answer: from C# down an octave",
+      "bars": [
+        {
+          "z": "C#4/4.@0.72;tenuto A3/8@0.54",
+          "ko": "r/8 E4/8@0.4 D#4/8@0.32 E4/8@0.38",
+          "bs": "A1/4.@0.6;pizz E2/8@0.4",
+          "bar": "Amaj7"
+        },
+        {
+          "z": "G#3/8@0.54 A3/8@0.58 E3/4@0.66",
+          "be": "r/4 r/8 G#5/8@0.32",
+          "ko": "r/4 C#4/8@0.34 E4/8@0.4",
+          "bs": "G#1/2@0.56;pizz",
+          "bar": "C#m/G#"
+        },
+        {
+          "z": "E3/8@0.6 G#3/8@0.5 D#3/4@0.62",
+          "ko": "r/8 C#4/8@0.36 B3/8@0.32 D#4/8@0.38",
+          "bs": "F#2/4@0.52;pizz G#2/4@0.48",
+          "bar": "F#m7 G#m7@2"
+        },
+        {
+          "z": "C#3/2@0.6",
+          "be": "r/8 E5/8@0.32 r/4",
+          "ko": "r/4 E4/4@0.36",
+          "vc": "r/4 B2/8@0.42;(1 C#3/8@0.5",
+          "bs": "C#2/4.@0.56;pizz r/8",
+          "bar": "C#m"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Bridge in A major: the theme turned upward",
+      "bars": [
+        {
+          "z": "A3+A4/4.@0.58;chordVel=0.6 C#4+C#5/8@0.56;chordVel=0.52",
+          "ko": "A2/8@0.46 E3/16@0.34 A3/16@0.38 C#4/8@0.44 A3/8@0.34",
+          "vc": "E3/2@0.54;1)",
+          "st": "C#4+E4/2@0.42",
+          "bs": "A1/4.@0.62;pizz E2/8@0.4",
+          "bar": "key={A major} Amaj7"
+        },
+        {
+          "z": "D4+D5/8@0.62;chordVel=0.58 C#4+C#5/8@0.58;chordVel=0.54 E4+E5/4~@0.7;chordVel=0.68",
+          "ko": "D3/8@0.46 A3/16@0.36 D4/16@0.4 E4/8@0.44 A3/8@0.34",
+          "vc": "F#3/4.@0.54;(1 A3/8@0.56;1)",
+          "st": "A3+F#4/2@0.44;chordVel=0.34",
+          "bs": "D2/2@0.6;pizz",
+          "bar": "Dmaj9"
+        },
+        {
+          "z": "E4+E5/8 F#4+F#5/8@0.66;chordVel=0.66 E4+E5/8@0.6;chordVel=0.58 C#4+C#5/8@0.56;chordVel=0.5",
+          "ko": "F#3/8@0.42 C#4/16@0.34 E4/16@0.38 C#4/8@0.36 A3/8@0.32",
+          "vc": "A3/4@0.56;(1 F#3/4@0.5;1)",
+          "st": "A3+E4/2@0.42",
+          "bs": "F#2/4.@0.56;pizz C#2/8@0.42",
+          "bar": "F#m7"
+        },
+        {
+          "z": "B3+B4/4.@0.74;chordVel=0.6 r/8",
+          "be": "r/4 r/8 B5/8@0.34",
+          "ko": "E3/8@0.42 B3/8@0.34 r/4",
+          "vc": "G#3/8@0.52;(1 A3/8@0.56 B3/4@0.62;1)",
+          "st": "B3+E4/2@0.4",
+          "bs": "E2/2@0.54;pizz",
+          "bar": "E6"
+        }
+      ]
+    },
+    {
+      "id": "higher",
+      "name": "Bridge: up to the high A, then the light closes",
+      "bars": [
+        {
+          "z": "A3+A4/8@0.6;chordVel=0.6 C#4+C#5/8@0.62;chordVel=0.6 D4+D5/8@0.66;chordVel=0.64 E4+E5/8@0.7;chordVel=0.7",
+          "ko": "C#3/8@0.48 A3/8@0.36 E3/8@0.4 A3/8@0.38",
+          "vc": "C#4/4@0.62;(1 A3/4@0.54;1)",
+          "st": "A3+E4/2@0.48",
+          "bs": "C#2/2@0.62;pizz",
+          "bar": "A/C#"
+        },
+        {
+          "z": "F#4+F#5/4@0.76;chordVel=0.78 E4+E5/8@0.66;chordVel=0.64 F#4+F#5/8@0.72;chordVel=0.72",
+          "be": "r/4 r/8 C#6/8@0.36",
+          "ko": "D3/16@0.5 A3/16@0.4 D4/16@0.42 E4/16@0.42 F#4/8@0.46 D4/8@0.38",
+          "vc": "F#3/4@0.58;(1 A3/4@0.66;1)",
+          "st": "A3+F#4/2@0.54;chordVel=0.4",
+          "bs": "D2/4.@0.66;pizz A2/8@0.46",
+          "bar": "Dmaj7"
+        },
+        {
+          "z": "A4+A5/4@0.8;accent;chordVel=0.74 F#4+F#5/8@0.72;chordVel=0.68 E4+E5/8@0.62;chordVel=0.56",
+          "ko": "B2/16@0.54 F#3/16@0.44 B3/16@0.46 D4/16@0.46 F#4/8@0.48 D4/8@0.36",
+          "vc": "D4/4@0.74;(1 B3/4@0.6",
+          "st": "D4+F#4/2@0.58;chordVel=0.42",
+          "bs": "B1/4.@0.7;pizz F#2/8@0.46",
+          "bar": "Bm9"
+        },
+        {
+          "z": "D#4/2@0.64",
+          "be": "r/4 r/8 D#6/8@0.3",
+          "vc": "C#4/4@0.54 B#3/4@0.44;1)",
+          "st": "D#4+F#4/2@0.4;chordVel=0.28",
+          "bs": "G#1/2@0.56;pizz",
+          "bar": "key={C# minor} ramp=64:1 G#7sus4 G#7@2"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "name": "Theme again: the bells one beat behind",
+      "bars": [
+        {
+          "z": "G#3/4.@0.6;tenuto E3/8@0.54",
+          "be": "r/4 G#5/4~@0.36",
+          "bs": "C#2/2@0.6;pizz",
+          "bar": "tempo=73 C#m9"
+        },
+        {
+          "z": "D#3/8@0.58 E3/8@0.62 C#3/4@0.64",
+          "be": "G#5/8 E5/8@0.3 D#5/8@0.32 E5/8@0.35",
+          "bs": "B1/2@0.56;pizz",
+          "bar": "B6"
+        },
+        {
+          "z": "E3/8@0.62 G#3/8@0.56 A3/4@0.68",
+          "be": "C#6/4@0.35 E5/8@0.28 G#5/8@0.31",
+          "vc": "C#3/2@0.44;(1",
+          "bs": "A1/4.@0.58;pizz E2/8@0.4",
+          "bar": "Amaj7"
+        },
+        {
+          "z": "G#3/4.@0.54 A3/16@0.5 C#4/16@0.62",
+          "be": "B5/4.@0.36 r/8",
+          "ko": "r/4 B3/8@0.34 E4/8@0.42",
+          "vc": "B2/2@0.48;1)",
+          "bs": "G#1/2@0.56;pizz",
+          "bar": "E/G#"
+        }
+      ]
+    },
+    {
+      "id": "down",
+      "name": "Answer again, by way of D major",
+      "bars": [
+        {
+          "z": "E3+E4/4.@0.62;accent;chordVel=0.86 C#4/8@0.66",
+          "be": "E6/4.@0.3 r/8",
+          "ko": "F#3/8@0.44 A3/8@0.36 C#4/8@0.4 A3/8@0.34",
+          "vc": "A2/4@0.52;(1 C#3/4@0.56",
+          "st": "A3+E4/2@0.44",
+          "bs": "F#2/2@0.62;pizz",
+          "bar": "F#m7"
+        },
+        {
+          "z": "C#4/8@0.66 D4/8@0.72 A3/4@0.62",
+          "ko": "D3/8@0.44 A3/8@0.36 F#3/8@0.36 r/8",
+          "vc": "D3/2@0.58;1)",
+          "st": "A3+F#4/2@0.42;chordVel=0.3",
+          "bs": "D2/2@0.6;pizz",
+          "bar": "Dmaj7"
+        },
+        {
+          "z": "G#3/8@0.52 E3/8@0.58 D#3/4@0.62",
+          "vc": "C#3/4@0.5;(1 B#2/4@0.44;1)",
+          "bs": "G#1/2@0.54;pizz",
+          "bar": "ramp=57:3 C#m/G# G#7@2"
+        },
+        {
+          "z": "C#3/2@0.56",
+          "be": "r/8 G#5/4@0.38 E5/8@0.32",
+          "vc": "E3/2~@0.4",
+          "bs": "A1/2@0.5;pizz",
+          "bar": "Amaj7"
+        }
+      ]
+    },
+    {
+      "id": "last",
+      "name": "The bells finish their phrase",
+      "bars": [
+        {
+          "z": "G#2+C#3+G#3/2@0.44;arp=up;chordVel=0.4,0.34",
+          "be": "D#5/8@0.38 E5/8@0.42 C#6/4@0.4",
+          "vc": "E3/2@0.34",
+          "bs": "C#2/2@0.5;pizz",
+          "bar": "C#m"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Willow Clock",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 120, "key": "E minor", "timeSig": [3, 4]},
+  "seed": 80823,
+  "form": ["pendulum", "viol", "willow", "home"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody (harpsichord, right hand)", "kind": "notes", "instrument": {"preset": "harpsichord", "params": {"brightness": 0.36, "decay": 1.7, "release": 0.12, "coupler": 0.04}}, "mix": {"gainDb": 5.099, "pan": 0.08, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "left", "name": "Harpsichord, left hand", "kind": "notes", "instrument": {"preset": "harpsichord", "params": {"brightness": 0.36, "decay": 1.7, "release": 0.12, "coupler": 0}}, "mix": {"gainDb": 2.599, "pan": -0.08, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "flute", "name": "Traverso (flute)", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.04, "release": 0.18, "brightness": 0.34, "embouchure": 1, "breath": 0.08, "vibratoDepth": 5}}, "mix": {"gainDb": -3.401, "pan": 0.34, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "gamba", "name": "Bass viol (cello)", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.25, "vibrato": 5}}, "mix": {"gainDb": -0.401, "pan": -0.34, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "tenor"},
+    {"id": "lute", "name": "Walking bass (lute, gut strings)", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.42, "decay": 1.4, "release": 0.3}}, "mix": {"gainDb": -2.401, "pan": 0.02, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 1.9, "preDelayMs": 18, "damping": 0.55, "wet": 0.24},
+    "driveDb": 3,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "pendulum",
+      "name": "The pendulum: harpsichord, low and warm, over the walking lute",
+      "mix": {
+        "mel": {"gainDb": -1.5},
+        "left": {"gainDb": -1.5},
+        "flute": {"gainDb": -1.5},
+        "gamba": {"gainDb": -1.5},
+        "lute": {"gainDb": -1.5}
+      },
+      "bars": [
+        {
+          "mel": "E4/4@0.524 B3/8@0.311 E4/8@0.501 G4/4@0.643",
+          "left": "G3/2@0.257 r/4",
+          "lute": "E2/4@0.405 F#2/4@0.35 G2/4@0.307",
+          "bar": "Em"
+        },
+        {
+          "mel": "F#4/8@0.507 E4/8@0.569 D#4/2@0.561",
+          "left": "r/4 A3/8@0.391 G3/8@0.31 F#3/4@0.329",
+          "lute": "A2/4@0.259 F#2/4@0.329 B2/4@0.408",
+          "bar": "B7/A"
+        },
+        {
+          "mel": "F#4/4@0.372 B3/8@0.34 F#4/8@0.359 A4/4@0.723",
+          "left": "A3/2@0.306 r/4",
+          "lute": "D#3/4@0.571 C#3/4@0.593 B2/4@0.442",
+          "bar": "B7/D#"
+        },
+        {
+          "mel": "G4/8@0.917 F#4/8@0.394 E4/2@0.637",
+          "left": "r/4 B3/8@0.359 A3/8@0.36 G3/4@0.355",
+          "lute": "E3/4@0.554 D3/4@0.617 C#3/4@0.575",
+          "bar": "Em Em/D@2 C#m7b5@3"
+        },
+        {
+          "mel": "G4/4@0.733 E4/8@0.544 G4/8@0.706 B4/4@0.542",
+          "left": "r/4 G3/2@0.268",
+          "lute": "C3/4@0.593 D3/4@0.663 E3/4@0.567",
+          "bar": "Cmaj7 G/D@2 Em@3"
+        },
+        {
+          "mel": "A4/8@0.905 G4/8@0.727 F#4/4@0.463 D4/4@0.607",
+          "left": "r/4 A3/2@0.302",
+          "lute": "F#3/4@0.486 E3/4@0.567 D3/4@0.663",
+          "bar": "D/F# D@3"
+        },
+        {
+          "mel": "G4/8@0.783 F#4/8@0.369 E4/8@0.594 D4/8@0.457 C4/8@0.42 B3/8@0.317",
+          "left": "E3/2.@0.283",
+          "lute": "C3/4@0.593 B2/4@0.455 A2/4@0.241",
+          "bar": "C Am@3"
+        },
+        {
+          "mel": "A3/4@0.491 F#3/4@0.334 r/4",
+          "gamba": "r/4 B3/8@0.33;(1 C#4/8@0.315 D#4/4@0.354;1)",
+          "lute": "B2/4@0.454 A2/8@0.226 G2/8@0.255 F#2/4@0.308",
+          "bar": "B7"
+        }
+      ]
+    },
+    {
+      "id": "viol",
+      "name": "An octave higher, a bass viol answers; on into G major",
+      "bars": [
+        {
+          "mel": "E5/4@0.403 B4/8@0.31 E5/8@0.382 G5/4@0.461",
+          "left": "G3/8@0.297 B3/8@0.239 E4/8@0.346 B3/8@0.234 G3/4@0.214",
+          "gamba": "E4/4@0.421;(1 B3/2@0.398;1)",
+          "lute": "E2/4@0.405 F#2/4@0.35 G2/4@0.307",
+          "bar": "Em"
+        },
+        {
+          "mel": "F#5/8@0.572 E5/8@0.428 D#5/2@0.472;orn=mordent,lower=C#5",
+          "left": "A3/4@0.349 F#3+B3/4@0.191;chordVel=0.22 r/4",
+          "gamba": "r/4 F#4/8@0.419;(1 G4/8@0.422 A4/4@0.491",
+          "lute": "A2/4@0.271 F#2/4@0.344 B2/4@0.428",
+          "bar": "B7/A"
+        },
+        {
+          "mel": "F#5/4@0.426 B4/8@0.337 F#5/8@0.407 A5/4@0.688",
+          "left": "r/8 F#3/8@0.247 A3/8@0.309 B3/8@0.242 A3/8@0.309 F#3/8@0.247",
+          "gamba": "F#4/2.@0.471;1)",
+          "lute": "D#3/4@0.571 C#3/4@0.593 B2/4@0.442",
+          "bar": "B7/D#"
+        },
+        {
+          "mel": "G5/8@0.65 F#5/8@0.449 E5/4.@0.491 D5/8@0.414",
+          "left": "G3/4@0.317 B3/8@0.287 E4/8@0.339 G3+E4/4@0.203;chordVel=0.302",
+          "gamba": "G4/2@0.445;(1 E4/4@0.339",
+          "lute": "E3/4@0.554 D3/4@0.626 C3/4@0.543",
+          "bar": "Em C@3"
+        },
+        {
+          "mel": "G5/4@0.507 D5/8@0.426 G5/8@0.486 B5/4@0.582",
+          "left": "r/8 G3/8@0.257 B3/8@0.281 D4/8@0.314 B3+D4/4@0.199;chordVel=0.285",
+          "gamba": "D4/2.@0.385;1)",
+          "lute": "B2/4@0.497 C3/4@0.575 D3/4@0.672",
+          "bar": "G/B G/D@3"
+        },
+        {
+          "mel": "C6/8@0.769 B5/8@0.569 A5/2@0.803",
+          "left": "A3/8@0.371 C4/8@0.293 E4/8@0.386 C4/8@0.282 A3/4@0.258",
+          "gamba": "C4/8@0.451;(1 D4/8@0.372 E4/2@0.391",
+          "lute": "C3/4@0.645 B2/4@0.496 A2/4@0.263",
+          "bar": "Am/C Am@3"
+        },
+        {
+          "mel": "B5/4@0.635 G5/8@0.499 B5/8@0.451 A5/8@0.644 F#5/8@0.384",
+          "left": "G3+B3/4@0.269;chordVel=0.305 G3+D4/4@0.243;chordVel=0.335 F#3+A3/4@0.228;chordVel=0.302",
+          "gamba": "D4/2@0.423 C4/4@0.382",
+          "lute": "D3/4@0.674 B2/4@0.469 D3/4@0.635",
+          "bar": "G/D G/B@2 D7@3"
+        },
+        {
+          "mel": "B4+G5/2@0.221;chordVel=0.49 r/4",
+          "left": "G3/8@0.277 B3/8@0.22 D4/8@0.291 B3/8@0.21 G3/4@0.189",
+          "gamba": "B3/2@0.376;1) D4/4@0.369;(1",
+          "lute": "G2/4@0.346 A2/4@0.248 B2/8@0.442 D3/8@0.529",
+          "bar": "G"
+        }
+      ]
+    },
+    {
+      "id": "willow",
+      "name": "The pendulum upside down: viol and flute, the harpsichord ticks",
+      "mix": {
+        "mel": {"gainDb": -1},
+        "left": {"gainDb": -1},
+        "flute": {"gainDb": -1},
+        "gamba": {"gainDb": -1},
+        "lute": {"gainDb": -1}
+      },
+      "bars": [
+        {
+          "mel": "r/8 E5/8@0.202 G5/8@0.187 E5/8@0.198 G5/8@0.182 E5/8@0.193",
+          "left": "E3+G3/2@0.223;arp=up;chordVel=0.257 r/4",
+          "gamba": "G4/4@0.636 C5/8@0.692 G4/8@0.529 E4/4@0.506;1)",
+          "lute": "C3/2@0.568 G2/4@0.303",
+          "bar": "C"
+        },
+        {
+          "mel": "r/4 A5/8@0.573 G5/8@0.329 E5/8@0.334 C#5/8@0.304",
+          "left": "A3/2@0.284 r/4",
+          "gamba": "E4/8@0.513;(1 F#4/8@0.479 G4/2@0.593;1)",
+          "lute": "C#3/4@0.62 E3/4@0.492 A2/4@0.237",
+          "bar": "A7/C#"
+        },
+        {
+          "mel": "r/8 F#4/8@0.174 A4/8@0.266 F#4/8@0.17 A4/8@0.26 F#4/8@0.166",
+          "left": "F#3+A3/2@0.215;arp=up;chordVel=0.284 r/4",
+          "flute": "A5/4@0.603 D6/8@0.611;(1 A5/8@0.493 F#5/4@0.542;1)",
+          "gamba": "D4/2.@0.327;(1",
+          "lute": "D3/2@0.674 A2/4@0.248",
+          "bar": "D"
+        },
+        {
+          "mel": "r/4 F#5/8@0.425 D#5/8@0.357 B4/8@0.344 A4/8@0.503",
+          "left": "F#3+A3/2@0.231;chordVel=0.306 r/4",
+          "flute": "F#5/8@0.562;(1 G5/8@0.49 A5/2@0.562;1)",
+          "gamba": "B3/2@0.357 F#4/4@0.382",
+          "lute": "D#3/4@0.571 F#3/4@0.405 B2/4@0.469",
+          "bar": "B7/D#"
+        },
+        {
+          "left": "G3/8@0.317 B3/8@0.255 G3/8@0.234 B3/8@0.25 G3/8@0.229 B3/8@0.244",
+          "flute": "B5/2@0.732;(1 G5/4@0.562",
+          "gamba": "B4/4@0.702 E5/8@0.614 B4/8@0.574 G4/4@0.573",
+          "lute": "E3/4@0.602 D3/4@0.672 C3/4@0.575",
+          "bar": "Em Em/D@2 Cmaj7@3"
+        },
+        {
+          "mel": "r/8 F#4/8@0.25 A4/8@0.528 B4/8@0.303 C#5/8@0.408 D#5/8@0.388",
+          "left": "F#3+A3/2@0.248;arp=up;chordVel=0.328 r/4",
+          "flute": "F#5/2@0.478;1) r/4",
+          "gamba": "A4/2@0.471;1) r/4",
+          "lute": "B2/2.@0.606",
+          "bar": "tempo=115 B7"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home: the pendulum with all, up to C; then low again, and the clock stops",
+      "bars": [
+        {
+          "mel": "G4+E5/4@0.431;chordVel=0.55 B4/8@0.371 E5/8@0.45 G5/4@0.536",
+          "left": "r/4 G3+B3/4@0.254;chordVel=0.287 E3+B3/4@0.207;chordVel=0.23",
+          "gamba": "E4/2.@0.385",
+          "lute": "E2/4@0.44 F#2/4@0.381 G2/4@0.336",
+          "bar": "tempo=120 Em"
+        },
+        {
+          "mel": "F#5/8@0.641 E5/8@0.478 D#5/2@0.525",
+          "left": "r/4 F#3+B3/4@0.244;chordVel=0.281 A3+B3/4@0.215;chordVel=0.22",
+          "flute": "r/4 F#5/8@0.385;(1 G5/8@0.361 A5/4~@0.418",
+          "gamba": "F#4/2.@0.373;(1",
+          "lute": "A2/4@0.295 F#2/4@0.376 B2/4@0.469",
+          "bar": "B7/A"
+        },
+        {
+          "mel": "F#5/4@0.473 B4/8@0.371 F#5/8@0.447 A5/4@0.753",
+          "left": "r/4 A3+B3/4@0.28;chordVel=0.287 F#3+B3/4@0.199;chordVel=0.23",
+          "flute": "A5/2@0.458;1) r/4",
+          "gamba": "B3/2@0.376;1) F#4/4@0.376;(1",
+          "lute": "D#3/4@0.62 C#3/4@0.646 B2/4@0.482",
+          "bar": "B7/D#"
+        },
+        {
+          "mel": "B4+G5/8@0.276;chordVel=0.613 F#5/8@0.427 E5/2@0.471;orn=mordent,lower=D#5",
+          "left": "G3/8@0.317 B3/8@0.261 E4/8@0.386 B3/8@0.266 G3/8@0.311 B3/8@0.271",
+          "flute": "r/4 G5/8@0.438;(1 A5/8@0.414 B5/4@0.483",
+          "gamba": "G4/2.@0.445;1)",
+          "lute": "E3/4@0.602 D3/4@0.681 C#3/4@0.646",
+          "bar": "Em Em/D@2 C#m7b5@3"
+        },
+        {
+          "mel": "C5+A5/4@0.383;chordVel=0.83 E5/8@0.47 A5/8@0.78 C6/4@0.749",
+          "left": "A3/8@0.393 C4/8@0.32 E4/8@0.433 C4/8@0.326 A3/8@0.384 C4/8@0.331",
+          "flute": "C6/2@0.582 E6/4~@0.601",
+          "gamba": "E4/2@0.421;(1 A4/4@0.518",
+          "lute": "C3/4@0.645 B2/4@0.516 A2/4@0.285",
+          "bar": "Am/C Am/B@2 Am@3"
+        },
+        {
+          "mel": "B5/8@0.808 A5/8@0.777 G5/8@0.599 F#5/8@0.473 E5/8@0.507 D#5/8@0.445",
+          "left": "G3+B3/4@0.32;chordVel=0.362 A3+C4/4@0.315;chordVel=0.353 F#3+B3/4@0.264;chordVel=0.305",
+          "flute": "E6/4@0.645 C6/4@0.555 A5/4@0.503",
+          "gamba": "B4/4@0.632 A4/2@0.505",
+          "lute": "G2/4@0.392 A2/4@0.285 B2/4@0.516",
+          "bar": "Em/G Am6@2 B7@3"
+        },
+        {
+          "mel": "E4+E5/4@0.319;chordVel=0.452 B3/8@0.336 E4/8@0.511 G4/4@0.619",
+          "left": "E3+G3/2@0.258;arp=up;chordVel=0.297 r/4",
+          "flute": "G5/2@0.395;1) r/4",
+          "gamba": "G4/2@0.403;1) r/4",
+          "lute": "C3/4@0.619 B2/4@0.469 A2/4@0.244",
+          "bar": "ramp=94:2 Cmaj7 Am7@3"
+        },
+        {
+          "mel": "F#4/8@0.442 E4/8@0.495 D#4/2@0.487",
+          "left": "r/4 A3/8@0.343 G3/8@0.268 F#3/4@0.281",
+          "lute": "B2/4@0.454 A2/4@0.219 F#2/4@0.287",
+          "bar": "B7"
+        },
+        {
+          "mel": "G3+B3+E4/2.@0.19;arp=up;chordVel=0.182,0.501",
+          "left": "E3/2.@0.283",
+          "lute": "E2/2.@0.352",
+          "bar": "tempo=94 Em"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Moon Beneath Water",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 68, "key": "Bb minor", "timeSig": [4, 4]},
+  "seed": 50863,
+  "form": ["moon", "ring", "reflection", "climb", "high", "sinking"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: bowed pad, strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.42, "release": 0.8, "vibrato": 9, "players": 8}}, "mix": {"gainDb": 4.455, "pan": 0, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "under", "name": "Bowed pad, lower voices", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 5, "detune": 9, "cutoff": 1900, "attack": 0.4, "release": 1.2}}, "mix": {"gainDb": -0.045, "pan": -0.2, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "voices", "name": "Velvet drone: humming voices", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.6, "release": 1.1, "detune": 7, "vibratoDepth": 5, "breath": 0.015, "tone": 0.9}}, "mix": {"gainDb": -2.545, "pan": 0.18, "reverbSend": 0.44, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "drone", "name": "Velvet drone: low strings", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 5, "detune": 6, "cutoff": 700, "attack": 0.9, "release": 1.5}}, "mix": {"gainDb": 0.455, "pan": 0, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "vibes", "name": "Vibraphone, slow motor", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.35, "decay": 1.4, "release": 0.9, "noise": 0.01, "tremolo": 0.3, "tremoloRate": 2.4}}, "mix": {"gainDb": 2.455, "pan": -0.36, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bell", "name": "Far bell", "kind": "notes", "instrument": {"preset": "bell", "params": {"decay": 1.1, "release": 1.6}}, "mix": {"gainDb": 2.455, "pan": 0.28, "reverbSend": 0.55, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "small", "name": "Small bells", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.45, "decay": 1.9, "release": 1, "noise": 0.01}}, "mix": {"gainDb": 3.455, "pan": 0.4, "reverbSend": 0.45, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.8, "preDelayMs": 28, "damping": 0.45, "wet": 0.45},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.15
+  },
+  "sections": [
+    {
+      "id": "moon",
+      "name": "Moon: bowed pad over one drone",
+      "bars": [
+        {
+          "lead": "F4/2.@0.45;(1 Gb4/8@0.31 F4/8@0.43",
+          "drone": "Bb1+Bb2/1~@0.42",
+          "bell": "Bb4/1@0.42",
+          "small": "F5/2@0.3 r/2",
+          "bar": "Bbm"
+        },
+        {
+          "lead": "Db5/2@0.56 C5/4.@0.3 Ab4/8@0.48",
+          "voices": "Gb3+Db4/2@0.28 Ab3+C4/2@0.28",
+          "drone": "Bb1+Bb2/1@0.42",
+          "bar": "Gbmaj7/Bb Ab/Bb@3"
+        },
+        {
+          "lead": "Bb4/2.@0.51;1) r/4",
+          "voices": "Gb3+Eb4/2.@0.3 Gb3+Db4/4@0.27",
+          "drone": "Bb1+Bb2/1~@0.42",
+          "vibes": "r/4 Bb5/8@0.36 F5/8@0.31 Eb5/4@0.28 r/4",
+          "bell": "r/2. Eb5/4@0.36",
+          "bar": "Ebm7/Bb"
+        },
+        {
+          "lead": "Ab4/4.@0.42;(1 Gb4/8@0.2 F4/4.@0.31;1) r/8",
+          "voices": "F3+Db4/1@0.25",
+          "drone": "Bb1+Bb2/1@0.42",
+          "small": "r/2 r/8 F5/8@0.3 Db6/4@0.38",
+          "bar": "Bbm7"
+        }
+      ]
+    },
+    {
+      "id": "ring",
+      "name": "Ring: the leap widens, vibraphone turns in threes",
+      "mix": {"lead": {"gainDb": 0.5}},
+      "bars": [
+        {
+          "lead": "F4/2@0.41;(1 Gb4/8@0.26 Ab4/8@0.51 Gb4/8@0.3 F4/8@0.3",
+          "under": "Bb3+Db4/1@0.32",
+          "drone": "Gb2+Db3/1~@0.42",
+          "vibes": "r/8 Db5/8@0.29 Ab5/8@0.34 F5/8@0.29 Db5/8@0.27 Ab5/8@0.32 F5/8@0.28 r/8",
+          "bell": "Bb4/2.@0.34 r/4",
+          "bar": "Gbmaj9"
+        },
+        {
+          "lead": "Eb5/2.@0.66 Db5/8@0.2 Bb4/8@0.53",
+          "under": "Bb3+Gb4/2.@0.38 Db4+Gb4/4@0.36",
+          "drone": "Gb2+Db3/1@0.42",
+          "vibes": "r/8 Gb5/8@0.31 Db6/8@0.37 Bb5/8@0.32 Gb5/8@0.29 Db6/8@0.34 Bb5/4@0.29",
+          "bar": "Ebm7/Gb"
+        },
+        {
+          "lead": "C5/2.@0.4 Db5/8@0.2 C5/8@0.41",
+          "under": "Eb4+Ab4/1@0.36",
+          "drone": "Ab1+Ab2+Eb3/1~@0.42",
+          "vibes": "r/8 Eb5/8@0.3 Bb5/8@0.34 C6/8@0.3 r/2",
+          "bell": "r/2 Eb5/2@0.36",
+          "bar": "Abadd9"
+        },
+        {
+          "lead": "Ab4/2.@0.39;1) r/4",
+          "under": "Db4+Gb4/2@0.34 C4+Gb4/2@0.31",
+          "drone": "Ab1+Ab2+Eb3/1@0.4",
+          "small": "r/4 Db6/4@0.38 C6/4@0.34 Ab5/4@0.29",
+          "bar": "Ab7sus4 Ab7@3"
+        }
+      ]
+    },
+    {
+      "id": "reflection",
+      "name": "Reflection: the tune upside down, deep; bells upright",
+      "bars": [
+        {
+          "lead": "F4/2.@0.38;(1 Eb4/8@0.2 F4/8@0.42",
+          "drone": "Db2+Ab2/1~@0.42",
+          "small": "F5/2.@0.32 Gb5/8@0.28 F5/8@0.28",
+          "bar": "Db"
+        },
+        {
+          "lead": "Ab3/2@0.45 Bb3/4.@0.56 Db4/8@0.47",
+          "voices": "Gb4+Bb4/1@0.24",
+          "drone": "Db2+Ab2/1@0.42",
+          "small": "Db6/2@0.4 C6/4.@0.34 Ab5/8@0.28",
+          "bar": "Gbadd9/Db"
+        },
+        {
+          "lead": "C4/2.@0.65;1) r/4",
+          "voices": "F4+Ab4/1@0.25",
+          "drone": "Db2+Ab2/1~@0.42",
+          "vibes": "r/2 Ab4/8@0.28 C5/8@0.3 Eb5/4@0.32",
+          "small": "Bb5/2@0.32 r/2",
+          "bar": "Dbmaj7"
+        },
+        {
+          "lead": "Db4/4.@0.78;(1 Eb4/8@0.49 F4/4.@0.51;1) r/8",
+          "voices": "Eb4+Ab4/2@0.25 F4+Ab4/2@0.25",
+          "drone": "Db2+Ab2/1@0.42",
+          "bell": "r/2 Ab4/2@0.38",
+          "small": "Ab5/4.@0.36 Gb5/8@0.31 F5/2@0.29",
+          "bar": "Dbadd9"
+        }
+      ]
+    },
+    {
+      "id": "climb",
+      "name": "Climb to the high octave",
+      "mix": {"lead": {"gainDb": 1.8}, "under": {"gainDb": 0.5}, "drone": {"gainDb": 0.5}},
+      "bars": [
+        {
+          "lead": "Gb4/2.@0.29;(1 F4/8@0.43 Gb4/8@0.46",
+          "under": "Bb3+Db4/1@0.36",
+          "drone": "Eb2+Bb2/1@0.46",
+          "vibes": "r/8 Bb4/8@0.29 Db5/8@0.32 F5/8@0.36 r/8 Bb4/8@0.31 Db5/8@0.34 F5/8@0.38",
+          "bar": "Ebm9"
+        },
+        {
+          "lead": "Bb4/2@0.67 Ab4/4@0.35 Bb4/4@0.73",
+          "under": "C4+Eb4/1@0.4",
+          "drone": "Ab1+Ab2+Eb3/1@0.48",
+          "vibes": "r/8 C5/8@0.32 Eb5/8@0.35 Bb5/8@0.4 r/8 C5/8@0.34 Eb5/8@0.37 Bb5/8@0.42",
+          "bell": "r/2. Eb5/4@0.42",
+          "bar": "Abadd9"
+        },
+        {
+          "lead": "Db5/2@0.76 Bb4/4@0.73 Db5/4@0.61",
+          "under": "Bb3+F4/1@0.45",
+          "voices": "Gb3+Db4/1@0.42",
+          "drone": "Gb2+Db3/1@0.52",
+          "vibes": "Bb4/8@0.38 Db5/8@0.35 F5/8@0.38 Bb5/8@0.42 Db5/8@0.36 F5/8@0.39 Bb5/8@0.42 Db6/8@0.46",
+          "bar": "Gbmaj7"
+        },
+        {
+          "lead": "C5/4.@0.61 Db5/8@0.82 Eb5/2@1;1)",
+          "under": "Eb4+Bb4/2@0.48 Eb4+A4/2@0.52",
+          "voices": "F3+Bb3+C4/2@0.44 F3+A3+C4/2@0.5",
+          "drone": "F2+C3/1@0.56",
+          "vibes": "C5/8@0.4 Eb5/8@0.37 F5/8@0.4 Bb5/8@0.44 C5/8@0.38 Eb5/8@0.42 A5/8@0.46 C6/8@0.5",
+          "bar": "F7sus4 F7@3"
+        }
+      ]
+    },
+    {
+      "id": "high",
+      "name": "High moon: the tune an octave up, everybody",
+      "mix": {
+        "lead": {"gainDb": 2.5},
+        "under": {"gainDb": 1.5},
+        "voices": {"gainDb": 1},
+        "drone": {"gainDb": 1}
+      },
+      "bars": [
+        {
+          "lead": "F5/2.@0.69;(1 Gb5/8@0.31 F5/8@0.58",
+          "under": "F4+Bb4+Db5/1@0.52",
+          "voices": "F3+Db4+F4/1@0.48",
+          "drone": "Bb1+Bb2+F3/1@0.6",
+          "vibes": "Bb3/8@0.44 F4/8@0.38 Ab4/8@0.42 Bb3/8@0.38 F4/8@0.36 Ab4/8@0.42 Bb3/8@0.36 F4/8@0.38",
+          "bell": "Bb4/1@0.56",
+          "bar": "Bbm7"
+        },
+        {
+          "lead": "Db5+Db6/2@1 C5+C6/4.@0.78 Ab4+Ab5/8@0.69",
+          "under": "Bb4+F5/2@0.56 C5+Eb5/2@0.52",
+          "voices": "Gb3+Db4+F4/2@0.52 Ab3+C4+Eb4/2@0.48",
+          "drone": "Gb2+Db3/2@0.6 Ab2+Eb3/2@0.58",
+          "vibes": "Gb3/8@0.44 Db4/8@0.4 F4/8@0.42 Bb4/8@0.44 Ab3/8@0.42 Eb4/8@0.38 Ab4/8@0.4 C5/8@0.42",
+          "small": "Db6/2@0.5 r/2",
+          "bar": "Gbmaj7 Ab@3"
+        },
+        {
+          "lead": "Bb4+Bb5/2.@0.34;1) r/4",
+          "under": "Db5+Gb5/2.@0.46 Bb4+Gb5/4@0.4",
+          "voices": "Gb3+Db4+Eb4/1@0.42",
+          "drone": "Eb2+Bb2/1@0.54",
+          "vibes": "r/4 Db5/8@0.42 Bb4/8@0.38 F4/4@0.35 r/4",
+          "small": "r/2 F6/8@0.44 Db6/8@0.38 Bb5/4@0.33",
+          "bar": "Ebm9"
+        },
+        {
+          "lead": "Ab5/4.@0.58;(1 Gb5/8@0.23 F5/4.@0.37;1) r/8",
+          "under": "Ab4+Db5/1@0.38",
+          "voices": "Ab3+Db4+F4/1@0.34",
+          "drone": "F2+Db3/1@0.48",
+          "bell": "r/2 Ab4/2@0.42",
+          "bar": "Db/F"
+        }
+      ]
+    },
+    {
+      "id": "sinking",
+      "name": "Sinking: the reflection in the minor, no close",
+      "bars": [
+        {
+          "lead": "F4/2.@0.39;(1 Eb4/8@0.35 F4/8@0.35",
+          "voices": "Ab4+C5/1@0.25",
+          "drone": "F2+C3/1~F2@0.42",
+          "vibes": "r/4 C6/8@0.35 Ab5/8@0.31 F5/4@0.28 r/4",
+          "bar": "Dbmaj7/F"
+        },
+        {
+          "lead": "Ab3/2@0.57 Bb3/4.@0.59 Db4/8@0.46",
+          "voices": "F4+Db5/1@0.24",
+          "drone": "F2+Bb2/1@0.42",
+          "bell": "r/4 Bb4/2.@0.36",
+          "bar": "Bbm7/F"
+        },
+        {
+          "lead": "C4/2.@0.6;1) r/4",
+          "voices": "Eb4+Bb4/1@0.23",
+          "drone": "F2+Bb2/1~@0.42",
+          "vibes": "r/2 F5/8@0.3 Bb5/8@0.32 Eb6/4@0.36",
+          "bar": "F7sus4"
+        },
+        {
+          "under": "Bb3+Db4+Gb4/1@0.3",
+          "drone": "F2+Bb2/1@0.4",
+          "small": "r/4 Bb5/4@0.31 Ab5/4.@0.36 Gb5/8@0.32",
+          "bar": "Ebm7/F"
+        }
+      ]
+    }
+  ]
+}

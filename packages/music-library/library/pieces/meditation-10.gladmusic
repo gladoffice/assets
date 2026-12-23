@@ -1,0 +1,303 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Reed Compass",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 58, "key": "B major", "timeSig": [3, 4]},
+  "seed": 100410,
+  "form": ["a", "a2", "b", "c"],
+  "tracks": [
+    {"id": "flute", "name": "Main melody: end-blown flute (shakuhachi)", "kind": "notes", "instrument": {"preset": "shakuhachi", "params": {"attack": 0.09, "release": 0.35, "brightness": 0.22, "breath": 1, "vibratoDepth": 14, "vibratoRate": 3.8, "vibratoDelay": 0.5}}, "mix": {"gainDb": 4.295, "pan": -0.06, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "bell", "name": "Distant bell", "kind": "notes", "instrument": {"preset": "bell", "params": {"decay": 2.6, "release": 1.6}}, "mix": {"gainDb": 3.295, "pan": 0.34, "reverbSend": 0.62, "mute": false, "solo": false}},
+    {"id": "glock", "name": "Farther bells: glockenspiel", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.18, "release": 1}}, "mix": {"gainDb": 1.295, "pan": -0.42, "reverbSend": 0.66, "mute": false, "solo": false}},
+    {"id": "guitar", "name": "Nylon guitar, low arcs", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"release": 1}}, "mix": {"gainDb": 0.295, "pan": 0.22, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello, the second voice", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.28, "release": 0.5}}, "mix": {"gainDb": 2.795, "pan": -0.24, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "drone", "name": "Deep drones: low strings", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 5, "detune": 8, "cutoff": 700, "attack": 1, "release": 1.4}}, "mix": {"gainDb": -1.705, "pan": 0, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "drum", "name": "Soft low drum: taiko", "kind": "notes", "instrument": {"preset": "taiko", "params": {"pitch": 124, "decay": 2.2, "brightness": 0.25, "noise": 0.12}}, "mix": {"gainDb": 1.295, "pan": 0.06, "reverbSend": 0.3, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 3.2, "preDelayMs": 28, "damping": 0.55, "wet": 0.24},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: the point and two small arcs",
+      "bars": [
+        {
+          "flute": "F#4/2@0.42;(1 G#4/8@0.44 B4/8@0.53",
+          "bell": "B4/2.@0.4",
+          "drone": "B1+F#2+B2/2.~@0.5",
+          "bar": "B"
+        },
+        {
+          "flute": "C#5/4.@0.64 B4/8@0.48 G#4/4@0.43",
+          "drone": "B1+F#2+B2/2.~@0.5",
+          "bar": "Badd9"
+        },
+        {
+          "flute": "F#4/2.@0.4;1)",
+          "glock": "r/4 C#6/4.@0.36 B5/8@0.3",
+          "drone": "B1+F#2+B2/2.~@0.5",
+          "bar": "Bsus2"
+        },
+        {
+          "bell": "r/4 F#5/2@0.42",
+          "glock": "F#6/2@0.3 r/4",
+          "guitar": "B2/8@0.325 F#3/8@0.27 B3/8@0.264 C#4/8@0.39 F#4/4@0.47",
+          "drone": "B1+F#2+B2/2.@0.5",
+          "bar": "Badd9"
+        },
+        {
+          "flute": "F#4/2@0.47;(1 G#4/8@0.5 B4/8@0.6",
+          "guitar": "B2/4@0.369 F#3/8@0.27 B3/8@0.255 r/4",
+          "cello": "B2/2.~@0.34",
+          "drone": "B1+F#2+B2/2.~@0.52",
+          "bar": "B"
+        },
+        {
+          "flute": "D#5/4.@0.74 C#5/8@0.56 B4/4@0.5",
+          "guitar": "r/8 F#3/8@0.28 C#4/8@0.379 B3/8@0.247 F#3/4@0.27",
+          "cello": "B2/2.@0.34",
+          "drone": "B1+F#2+B2/2.@0.52",
+          "bar": "Badd9"
+        },
+        {
+          "flute": "G#4/4@0.46 B4/2~@0.52",
+          "guitar": "r/8 G#3/8@0.247 B3/8@0.264 E4/8@0.497 B3/4@0.238",
+          "cello": "E3/2.@0.38;(1",
+          "drone": "B1+F#2+B2/2.~@0.5",
+          "bar": "E/B"
+        },
+        {
+          "flute": "B4/4@0.52;1) r/2",
+          "bell": "r/4 F#5/2@0.44",
+          "glock": "r/4 D#6/4.@0.38 C#6/8@0.32",
+          "guitar": "B2/8@0.325 F#3/8@0.28 B3/8@0.272 C#4/8@0.39 D#4/8@0.482 F#4/8@0.54",
+          "cello": "F#3/2@0.38;1) r/4",
+          "drone": "B1+F#2+B2/2.@0.5",
+          "drum": "r/2 C2/4@0.2",
+          "bar": "Badd9"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A2: the arcs grow, the bass moves",
+      "bars": [
+        {
+          "flute": "F#4/4.@0.5;(1 G#4/8@0.47 B4/8@0.55 D#5/8@0.65",
+          "guitar": "G#2/8@0.33 D#3/8@0.325 B3/8@0.289 D#4/8@0.446 B3/8@0.264 F#3/8@0.28",
+          "cello": "B3/2.@0.42;(1",
+          "drone": "G#1+D#2+G#2/2.~@0.55",
+          "drum": "C2/4@0.36 r/4 C2/4@0.2",
+          "bar": "G#m7"
+        },
+        {
+          "flute": "F#5/2@0.78 D#5/8@0.57 C#5/8@0.52",
+          "guitar": "G#2/8@0.306 D#3/8@0.314 F#3/8@0.31 B3/8@0.298 D#4/4@0.435",
+          "cello": "G#3/2.@0.42",
+          "drone": "G#1+D#2+G#2/2.@0.55",
+          "drum": "C2/2.@0.3",
+          "bar": "G#m7"
+        },
+        {
+          "flute": "D#5/4.@0.64 C#5/8@0.5 B4/8@0.47 G#4/8@0.43",
+          "guitar": "E2/8@0.387 B2/8@0.347 G#3/8@0.272 B3/8@0.289 C#4/8@0.401 G#3/8@0.247",
+          "cello": "E3/2.@0.4;1)",
+          "drone": "E2+B2/2.@0.52",
+          "drum": "C2/4@0.35 r/4 C2/4@0.19",
+          "bar": "E69"
+        },
+        {
+          "flute": "F#4/2@0.42;1) r/4",
+          "bell": "r/2 F#5/4@0.4",
+          "guitar": "D#3/8@0.412 F#3/8@0.3 B3/8@0.289 F#4/8@0.493 D#4/8@0.435 B3/8@0.264",
+          "cello": "F#3/4@0.44;(1 B3/2@0.5",
+          "drone": "D#2+B2/2.@0.5",
+          "drum": "C2/2.@0.28",
+          "bar": "B/D#"
+        },
+        {
+          "flute": "G#4/4.@0.5;(1 B4/8@0.55 C#5/8@0.63 D#5/16@0.68 F#5/16@0.73",
+          "guitar": "C#3/8@0.522 G#3/8@0.264 B3/8@0.298 E4/8@0.566 B3/8@0.281 G#3/8@0.255",
+          "cello": "E3/2.@0.45;1)",
+          "drone": "C#2+G#2/2.@0.56",
+          "drum": "C2/4@0.38 r/4 C2/4@0.22",
+          "bar": "C#m7"
+        },
+        {
+          "flute": "G#5/4.@0.81 F#5/8@0.67 D#5/4@0.6",
+          "glock": "r/4 B6/2@0.38",
+          "guitar": "D#3/8@0.455 B3/8@0.298 D#4/8@0.47 F#4/8@0.529 D#4/8@0.423 B3/8@0.264",
+          "cello": "F#3/2.@0.48;(1",
+          "drone": "D#2+B2/2.@0.58",
+          "drum": "C2/2.@0.36",
+          "bar": "B/D#"
+        },
+        {
+          "flute": "F#5/4@0.66 D#5/4@0.57 B4/4@0.5",
+          "guitar": "E2/8@0.378 B2/8@0.336 F#3/8@0.31 G#3/8@0.272 B3/4@0.281",
+          "cello": "G#3/2@0.46 F#3/4@0.42;1)",
+          "drone": "E2+B2/2.@0.54",
+          "drum": "C2/4@0.34 r/4 C2/4@0.2",
+          "bar": "E69"
+        },
+        {
+          "flute": "C#5/2@0.56;1) r/4",
+          "glock": "r/4 F#6/4@0.34 C#6/4@0.32",
+          "guitar": "F#2/8@0.369 C#3/8@0.382 F#3/8@0.32 B3/8@0.298 A#3/4@0.34",
+          "cello": "B3/2@0.5;(1 A#3/4@0.42;1)",
+          "drone": "F#2+C#3/2.@0.5",
+          "bar": "F#sus4 F#@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the ground turns to D, the cello sings",
+      "bars": [
+        {
+          "bell": "D5/2.@0.46",
+          "glock": "r/2 A6/8@0.3 F#6/8@0.27",
+          "cello": "F#3/2@0.52;(1 A3/8@0.55 B3/8@0.62",
+          "drone": "D2+A2+D3/2.~@0.48",
+          "bar": "key={D major} D"
+        },
+        {
+          "glock": "r/2 D6/8@0.27 A5/8@0.25",
+          "cello": "D4/4.@0.74 B3/8@0.58 A3/4@0.52",
+          "drone": "D2+A2+D3/2.@0.48",
+          "bar": "D6"
+        },
+        {
+          "flute": "r/4 F#5/4@0.56;(1 D5/8@0.5 B4/8@0.47",
+          "guitar": "B2+F#3+A3+D4/2.@0.271;arp=up",
+          "cello": "F#3/2.@0.46;1)",
+          "drone": "B1+F#2+B2/2.@0.5",
+          "bar": "Bm7"
+        },
+        {
+          "flute": "A4/4.@0.47 B4/8@0.52 D5/4@0.6",
+          "bell": "r/4 A4/2@0.4",
+          "glock": "r/2 A5/8@0.28 D6/8@0.31",
+          "guitar": "A2+F#3+A3+D4/2.@0.194;arp=up",
+          "cello": "D3/2@0.42;(1 F#3/4@0.46",
+          "drone": "A1+A2+D3/2.@0.52",
+          "bar": "D/A"
+        },
+        {
+          "flute": "E5/4.@0.64 F#5/8@0.69 A5/4@0.75",
+          "guitar": "G2/8@0.357;3:2/8 D3/8@0.42 F#3/8@0.33 A3/8@0.283;3:2/8 B3/8@0.315 D4/8@0.522 F#4/8@0.529;3:2/8 D4/8@0.471 B3/8@0.289",
+          "cello": "B3/2.@0.54",
+          "drone": "G1+D2+B2/2.@0.6",
+          "drum": "C2/4@0.32 r/4 C2/4@0.24",
+          "bar": "Gmaj9"
+        },
+        {
+          "flute": "B5/2@0.83 A5/8@0.69 F#5/8@0.65",
+          "glock": "r/4 C#6/8@0.36 E6/8@0.4 B6/4@0.42",
+          "guitar": "A2/8@0.307;3:2/8 E3/8@0.423 A3/8@0.291 B3/8@0.34;3:2/8 C#4/8@0.444 E4/8@0.621 F#4/8@0.564;3:2/8 E4/8@0.538 C#4/8@0.379",
+          "cello": "C#4/2.@0.6;1)",
+          "drone": "A1+E2+C#3/2.@0.64",
+          "drum": "C2/4@0.44 C2/4@0.24 C2/4@0.3",
+          "bar": "A6"
+        },
+        {
+          "flute": "E5/2@0.64 F#5/8@0.6 D5/8@0.53",
+          "guitar": "E2/8@0.378 B2/8@0.347 G3/8@0.281 B3/8@0.298 F#4/4@0.47",
+          "cello": "G3/2@0.5;(1 B3/4@0.48",
+          "drone": "E2+B2/2.@0.54",
+          "drum": "C2/2.@0.32",
+          "bar": "Em9"
+        },
+        {
+          "flute": "C#5/2@0.5;1) r/4",
+          "bell": "r/2 F#5/4@0.42",
+          "guitar": "F#2+C#3+F#3+B3/2@0.24;arp=up A#3/4@0.3",
+          "cello": "B3/2@0.46 A#3/4@0.38",
+          "drone": "F#2+C#3/2.@0.46",
+          "bar": "key={B major} F#sus4 F#@3"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "A3: three circles, flute, cello, bells",
+      "bars": [
+        {
+          "flute": "F#4/2@0.44;(1 G#4/8@0.46 B4/8@0.55",
+          "bell": "B4/2.@0.42",
+          "cello": "B3/2@0.42;1) r/4",
+          "drone": "B1+F#2+B2/2.~@0.48",
+          "bar": "B"
+        },
+        {
+          "flute": "D#5/16@0.58 C#5/4~@0.66 C#5/16@0.66 B4/8@0.5 G#4/4@0.45",
+          "guitar": "B2/8@0.379 F#3/8@0.28 B3/8@0.272 C#4/8@0.379 B3/8@0.247 F#3/8@0.27",
+          "cello": "F#3/2@0.42;(1 G#3/8@0.45 B3/8@0.5",
+          "drone": "B1+F#2+B2/2.~@0.48",
+          "drum": "C2/4@0.32 r/4 C2/4@0.18",
+          "bar": "Badd9"
+        },
+        {
+          "flute": "F#4/2@0.42;1) G#4/8@0.52;(1 B4/8@0.61",
+          "glock": "F#6/2@0.34 G#6/8@0.32 B6/8@0.38",
+          "guitar": "B2/8@0.379 G#3/8@0.255 B3/8@0.281 E4/8@0.538 B3/8@0.264 G#3/8@0.247",
+          "cello": "C#4/4.@0.55 B3/8@0.45 G#3/4@0.41",
+          "drone": "B1+F#2+B2/2.@0.5",
+          "drum": "C2/2.@0.29",
+          "bar": "E/B"
+        },
+        {
+          "flute": "F#5/4.@0.8 D#5/8@0.62 C#5/4@0.58",
+          "glock": "C#7/4.@0.42 B6/8@0.34 G#6/4@0.31",
+          "guitar": "D#3/8@0.434 F#3/8@0.31 B3/8@0.298 F#4/8@0.505 D#4/8@0.423 B3/8@0.264",
+          "cello": "F#3/2.@0.46",
+          "drone": "D#2+B2/2.@0.54",
+          "drum": "C2/4@0.36 r/4 C2/4@0.2",
+          "bar": "B/D#"
+        },
+        {
+          "flute": "D#5/4.@0.67 C#5/8@0.54 B4/4@0.5",
+          "glock": "F#6/2@0.3 r/4",
+          "guitar": "E2/8@0.369 B2/8@0.325 F#3/8@0.31 G#3/8@0.272 C#4/8@0.369 B3/8@0.247",
+          "cello": "G#3/2.@0.46",
+          "drone": "E2+B2/2.@0.52",
+          "drum": "C2/2.@0.28",
+          "bar": "E69"
+        },
+        {
+          "flute": "G#4/4@0.48 B4/4@0.52 C#5/4@0.57",
+          "guitar": "C#3/8@0.471 G#3/8@0.247 E4/8@0.497 B3/8@0.255 F#3/8@0.28 C#4/8@0.336",
+          "cello": "E3/2@0.42 F#3/4@0.4",
+          "drone": "C#2+G#2/2@0.5 F#2+C#3/4@0.46",
+          "drum": "C2/4@0.27 r/4 C2/4@0.16",
+          "bar": "C#m7 F#sus4@3"
+        },
+        {
+          "flute": "B4/2.@0.48;1)",
+          "bell": "B4/2.@0.4",
+          "glock": "r/4 C#6/4.@0.34 B5/8@0.29",
+          "guitar": "B2/8@0.358 F#3/8@0.27 C#4/8@0.336 D#4/8@0.388 F#4/4@0.423",
+          "cello": "D#3/2.@0.4;1)",
+          "drone": "B1+F#2+B2/2.~@0.48",
+          "bar": "B"
+        },
+        {
+          "bell": "r/4 F#5/2@0.42",
+          "glock": "F#6/2@0.29 r/4",
+          "guitar": "B2+F#3+C#4/2.@0.303;arp=up",
+          "drone": "B1+F#2+B2/2.@0.48",
+          "bar": "F#sus4/B"
+        }
+      ]
+    }
+  ]
+}

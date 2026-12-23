@@ -1,0 +1,299 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Inkstone Current",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 89, "key": "F minor", "timeSig": [4, 4]},
+  "seed": 90917,
+  "form": ["a", "a2", "b", "c"],
+  "tracks": [
+    {"id": "keys", "name": "Main melody, muted keys", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.24, "decay": 2, "release": 0.5}}, "mix": {"gainDb": 7.07, "pan": -0.06, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "left", "name": "Muted keys, left hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.16, "decay": 1.6, "release": 0.4}}, "mix": {"gainDb": 2.07, "pan": -0.1, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "harp", "name": "Plucked strings", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.42, "decay": 1.1, "release": 0.4, "pluckPosition": 0.12}}, "mix": {"gainDb": 0.57, "pan": 0.3, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "viola", "name": "Bowed answer", "kind": "notes", "instrument": {"preset": "viola", "params": {"brightness": 0.45, "release": 0.35, "vibrato": 16, "vibratoRate": 5.2, "vibratoDelay": 0.35}}, "mix": {"gainDb": 4.07, "pan": 0.18, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "alto"},
+    {"id": "cello", "name": "Low bowed line", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.36, "release": 0.5, "vibrato": 9}}, "mix": {"gainDb": 4.57, "pan": -0.22, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "strings", "name": "Bowed layer, far back", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.32, "release": 0.9, "players": 8}}, "mix": {"gainDb": -3.93, "pan": 0, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "buk", "name": "Soft barrel drum", "kind": "notes", "instrument": {"preset": "taiko", "params": {"pitch": 92, "decay": 2.4, "brightness": 0.22, "noise": 0.1}}, "mix": {"gainDb": -1.93, "pan": 0.06, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.1, "preDelayMs": 18, "damping": 0.55, "wet": 0.22},
+    "driveDb": 3,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: the figure, keys alone, then a low bow",
+      "mix": {"keys": {"gainDb": -1.5}, "left": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "keys": "C5/4@0.477 F5/8@0.566;3:2/8 Eb5/4@0.362 C5/2@0.46",
+          "left": "F2/4@0.434;pedal=down C3/4@0.274;3:2/8 F3/8@0.288 Ab3/4@0.332 C3/4@0.261",
+          "bar": "Fm"
+        },
+        {
+          "keys": "Bb4/4@0.63;3:2/8 C5/8@0.443 Ab4/8@0.508;3:2/8 F4/4~@0.312 F4/4@0.312 r/4",
+          "left": "Db2/4@0.405;pedal=change Ab2/4@0.278;3:2/8 Db3/8@0.276 F3/4@0.31 C4/4@0.341;3:2/8 Ab3/8@0.262",
+          "bar": "Dbmaj7"
+        },
+        {
+          "keys": "C5/4@0.513 F5/8@0.597;3:2/8 Ab5/4@0.639 F5/4@0.555;3:2/8 Eb5/8@0.349 C5/4@0.495",
+          "left": "Bb2/4@0.41;pedal=change F3/4@0.292;3:2/8 Ab3/8@0.303 Db4/4@0.343 Ab3/4@0.269",
+          "bar": "Bbm7"
+        },
+        {
+          "keys": "Bb4/4@0.647;3:2/8 C5/8@0.46 F5/16@0.297;acciaccatura Eb5/2@0.367 r/4",
+          "left": "C3/4@0.41;pedal=change G3/4@0.267;3:2/8 Bb3/8@0.299 Eb3/4@0.26 Bb3/8@0.325;3:2/8 G3/8@0.283 Eb3/8@0.266",
+          "bar": "Cm7"
+        },
+        {
+          "keys": "C5/4@0.527 F5/8@0.593;3:2/8 Eb5/4@0.403 C5/2@0.505",
+          "left": "Ab2/4@0.434;pedal=change Eb3/4@0.313;3:2/8 Ab3/8@0.319 C4/4@0.339 Eb3/4@0.279",
+          "cello": "Ab2/1@0.32;(1",
+          "bar": "Ab"
+        },
+        {
+          "keys": "Bb4/4@0.679 Eb5/8@0.417;3:2/8 C5/4@0.554 Bb4/2@0.612",
+          "left": "G2/4@0.423;pedal=change Eb3/4@0.295;3:2/8 Bb3/8@0.311 G3/4@0.302 r/4",
+          "cello": "G2/1@0.34;1)",
+          "bar": "Eb/G"
+        },
+        {
+          "keys": "Ab4/4@0.49 C5/8@0.574;3:2/8 Bb4/4@0.666 Ab4/4@0.469 Bb4/4@0.633;3:2/8 C5/8@0.455",
+          "left": "Db2/4@0.398;pedal=change Ab2/4@0.278;3:2/8 F3/8@0.296 Eb2/4@0.379;pedal=change Bb2/4@0.281;3:2/8 G3/8@0.3",
+          "cello": "Db3/2@0.37;(1 Eb3/2@0.4;1)",
+          "bar": "Db Eb@3"
+        },
+        {
+          "keys": "F4/2.@0.352 r/4",
+          "left": "F2/4@0.41;pedal=change C3/4@0.276;3:2/8 F3/8@0.291 Ab3/4@0.336;3:2/8 Bb3/8@0.301 C4/4@0.317",
+          "harp": "r/2 r/4;3:2/8 F4/8@0.301 Ab4/8@0.358;3:2/8 C5/4@0.473",
+          "cello": "F3/2.@0.34 r/4",
+          "bar": "Fm"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': plucked current, bowed answers, the end turns up",
+      "mix": {"viola": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "keys": "C5/4@0.527 F5/8@0.621;3:2/8 Eb5/4@0.406 C5/4~@0.51 C5/8@0.51;3:2/8 Eb5/4@0.307",
+          "left": "F2/4@0.437;pedal=change C3/4@0.279 Ab3+C4/2@0.27",
+          "harp": "r/4 F3/8@0.34;3:2/8 C4/8@0.318 F4/8@0.394 Ab4/4@0.462 F4/8@0.35;3:2/8 C4/4@0.268",
+          "cello": "F2/2.@0.36;(1 C3/4@0.36;1)",
+          "bar": "Fm"
+        },
+        {
+          "keys": "Bb4/4@0.676;3:2/8 C5/8@0.48 Ab4/8@0.556;3:2/8 F4/4~@0.352 F4/4@0.352 r/4",
+          "left": "Db2/4@0.416;pedal=change Ab2/4@0.28 F3/2@0.268",
+          "harp": "Db3/8@0.395;3:2/8 Ab3/8@0.255 F4/8@0.381 r/2.",
+          "viola": "r/2 C4/4@0.42;(1 F4/8@0.52;3:2/8 Eb4/4@0.48",
+          "cello": "Db3/1@0.36",
+          "bar": "Dbmaj7"
+        },
+        {
+          "keys": "C5/4@0.547 F5/8@0.625;3:2/8 Ab5/4@0.687 Bb5/4@0.719 Ab5/8@0.595;3:2/8 F5/4@0.516",
+          "left": "Bb1/4@0.452;pedal=change F2/4@0.288 Db3+Ab3/2@0.29",
+          "harp": "r/8;3:2/8 F3/8@0.322 Ab3/8@0.244 Db4/4@0.395 F4/8@0.43;3:2/8 Db4/4@0.371 Ab3/4@0.241",
+          "viola": "C4/2@0.42 Db4/2@0.4;1)",
+          "cello": "Bb2/1@0.4",
+          "bar": "Bbm7"
+        },
+        {
+          "keys": "Eb5/4@0.375;3:2/8 F5/8@0.482 Eb5/2@0.365 r/4",
+          "left": "Eb2/4@0.433;pedal=change Bb2/4@0.265 G3/2@0.269",
+          "harp": "r/4 r/4;3:2/8 Eb3/8@0.326 Bb3/8@0.334;3:2/8 Eb4/8@0.346 F4/8@0.465 Ab4/16@0.322;acciaccatura Bb4/4@0.53",
+          "cello": "Eb3/2.@0.38;(1 Db3/4@0.36",
+          "bar": "Eb"
+        },
+        {
+          "keys": "C5/4@0.572 F5/8@0.645;3:2/8 Eb5/4@0.432 C5/4@0.545;3:2/8 Bb4/8@0.596 C5/4@0.513",
+          "left": "C3/4@0.43;pedal=change Ab3/4@0.281 Eb3/2@0.273",
+          "harp": "C3/4@0.426;3:2/8 Eb3/8@0.33 Ab3/4@0.271 C4/8@0.337;3:2/8 Ab3/4@0.241 r/4",
+          "viola": "Ab3/2.@0.36;(1 C4/4@0.4",
+          "cello": "C3/1@0.38;1)",
+          "bar": "Ab/C"
+        },
+        {
+          "keys": "Bb4/4@0.719 Eb5/8@0.444;3:2/8 C5/4@0.6 Bb4/4@0.685;3:2/8 Ab4/8@0.446 Bb4/4@0.631",
+          "left": "Bb2/4@0.408;pedal=change F3/4@0.267 Db3/2@0.264",
+          "harp": "r/4 F3/8@0.35;3:2/8 Ab3/8@0.261 Db4/8@0.396 F4/4@0.439 Db4/8@0.39;3:2/8 Ab3/4@0.243",
+          "viola": "Db4/2@0.42 F4/2@0.44;1)",
+          "cello": "Bb2/1@0.4",
+          "bar": "Bbm7"
+        },
+        {
+          "keys": "Ab4/4@0.557 C5/8@0.632;3:2/8 Bb4/4@0.755 Ab4/4@0.549 Bb4/4@0.771;3:2/8 C5/8@0.633",
+          "left": "Db2/4@0.443;pedal=change Ab2/4@0.297 F2/4@0.424;pedal=change C3/4@0.291",
+          "harp": "Db3/4@0.428;3:2/8 Ab3/8@0.262 F4/4@0.447 F3/8@0.386;3:2/8 C4/8@0.36 F4/8@0.447 Ab4/4@0.498",
+          "viola": "F4/2@0.44;(1 Ab4/2@0.46",
+          "cello": "Db3/2@0.42;(1 C3/2@0.42",
+          "bar": "Db Fm@3"
+        },
+        {
+          "keys": "Eb5/2.@0.451 r/4",
+          "left": "Eb2/4@0.445;pedal=change Bb2/4@0.286 G3+Bb3/2@0.308",
+          "harp": "r/4 Eb3/8@0.37;3:2/8 Bb3/8@0.337 Eb4/8@0.339 F4/8@0.453;3:2/8 Ab4/8@0.484 Bb4/8@0.509 C5/8@0.625;3:2/8 Eb5/8@0.513 F5/8@0.552",
+          "viola": "G4/2.@0.46;1) r/4",
+          "cello": "Bb2/1@0.44;1)",
+          "buk": "r/2. F2/8@0.209;3:2/8 F2/4@0.304",
+          "bar": "Ebsus4 Eb@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the light of A flat, the walk upwards",
+      "mix": {"viola": {"gainDb": 2}},
+      "bars": [
+        {
+          "keys": "r/1",
+          "left": "Ab2/4@0.427;3:2/8;pedal=change Eb3/8@0.3 Ab3/4@0.336 C4/4@0.373;3:2/8 Eb4/8@0.338 C4/4@0.301",
+          "harp": "C4+Eb4+Ab4/2@0.4;arp=up r/4;3:2/8 Eb4/8@0.274 Ab4/4@0.446",
+          "viola": "Eb4/4@0.46;(1 Ab4/2@0.54 Bb4/4@0.54;3:2/8 C5/8@0.5",
+          "cello": "Ab2/2.@0.42;(1 Eb3/4@0.4;1)",
+          "buk": "F2/4~@0.409 F2/4@0.409;3:2/8 F2/8@0.191 F2/4@0.265 r/4",
+          "bar": "Ab"
+        },
+        {
+          "keys": "r/4 r/4;3:2/8 C5/8@0.501 Eb5/4@0.405 C5/8@0.549;3:2/8 Bb4/4@0.654",
+          "left": "G2/4@0.411;3:2/8;pedal=change Eb3/8@0.277 Bb3/4@0.331 G3/4@0.288 r/4",
+          "harp": "Eb3+Bb3+Eb4/4@0.429;arp=up r/2.",
+          "viola": "Bb4/2.@0.52;1) r/4",
+          "cello": "G2/1@0.42",
+          "buk": "F2/4@0.35 r/4 r/4;3:2/8 F2/8@0.189 F2/4@0.272",
+          "bar": "Eb/G"
+        },
+        {
+          "keys": "r/1",
+          "left": "F2/4@0.452;3:2/8;pedal=change C3/8@0.306 Ab3/4@0.353 C4/4@0.374;3:2/8 Eb4/8@0.344 C4/4@0.305",
+          "harp": "Ab3+C4+F4/2@0.329;arp=up r/8;3:2/8 C4/8@0.296 Eb4/8@0.289 Ab4/4@0.457",
+          "viola": "F4/4@0.5;3:2/8;(1 Ab4/8@0.52 C5/2@0.56;1) Eb5/4@0.42;3:2/8;(1 F5/8@0.38",
+          "cello": "F2/2.@0.44;(1 C3/4@0.42;1)",
+          "strings": "Ab3+C4/1@0.36",
+          "buk": "F2/4~@0.438 F2/4@0.438;3:2/8 F2/8@0.197 F2/4@0.307 r/4",
+          "bar": "Fm7"
+        },
+        {
+          "keys": "r/4 r/4;3:2/8 F5/8@0.526 Ab5/4@0.66 F5/8@0.562;3:2/8 Eb5/4@0.382",
+          "left": "Db2/4@0.431;3:2/8;pedal=change Ab2/8@0.302 F3/4@0.344 C4/4@0.364;3:2/8 Ab3/8@0.315 F3/4@0.31",
+          "harp": "F3+Ab3+C4/4@0.448;arp=up r/2 Ab3/8@0.264;3:2/8 C4/8@0.332 F4/8@0.434",
+          "viola": "F5/4@0.46 C5/4@0.54 Ab4/2@0.52;1)",
+          "cello": "Db3/2@0.44;(1 Ab2/2@0.44;1)",
+          "strings": "Ab3+Db4/1@0.4",
+          "buk": "F2/4@0.394 r/4 r/8;3:2/8 F2/4@0.235 F2/4@0.313",
+          "bar": "Dbmaj7"
+        },
+        {
+          "keys": "Eb5+Eb4/4@0.402;chordVel=0.249 Ab5+Ab4/8@0.664;3:2/8;chordVel=0.412 F5+F4/4@0.588;chordVel=0.365 Eb5+Eb4/2@0.387;chordVel=0.24",
+          "left": "C2/4@0.48;3:2/8;pedal=change C3/8@0.324 Ab3/4@0.349 C4/4@0.371;3:2/8 Ab3/8@0.345 C3/4@0.327",
+          "harp": "Ab3/8@0.311;3:2/8 C4/8@0.371 Eb4/8@0.389 Ab4/4@0.513 Eb4/8@0.365;3:2/8 C4/4@0.332 Eb4/4@0.334",
+          "viola": "Ab4/2@0.52;(1 C5/2@0.54;1)",
+          "cello": "C3/1@0.48",
+          "strings": "Eb4+Ab3+C4/1@0.48",
+          "buk": "F2/4~@0.489 F2/4@0.489;3:2/8 F2/8@0.231 F2/4@0.328 F2/8@0.194;3:2/8 F2/4@0.266",
+          "bar": "Ab/C"
+        },
+        {
+          "keys": "F5+F4/4@0.569;chordVel=0.353 Bb5+Bb4/8@0.72;3:2/8;chordVel=0.446 Ab5+Ab4/4@0.643;chordVel=0.399 F5+F4/2@0.56;chordVel=0.347",
+          "left": "Bb1/4@0.498;3:2/8;pedal=change F2/8@0.329 Db3/4@0.363 Ab3/4@0.375;3:2/8 F3/8@0.337 Db3/4@0.343",
+          "harp": "Bb3/8@0.392;3:2/8 Db4/8@0.454 F4/8@0.474 Ab4/4@0.547 F4/8@0.453;3:2/8 Db4/4@0.405 F4/8@0.407;3:2/8 Ab4/8@0.476 C5/8@0.571",
+          "viola": "Db5/2.@0.5 C5/4@0.48",
+          "cello": "Bb2/2@0.5;(1 F3/2@0.52;1)",
+          "strings": "F4+Ab3+Db4/1@0.49",
+          "buk": "F2/4~@0.531 F2/4@0.531;3:2/8 F2/8@0.263 F2/4@0.373 F2/8@0.249;3:2/8 F2/4@0.328",
+          "bar": "Bbm7"
+        },
+        {
+          "keys": "Ab5+Ab4/4@0.667;chordVel=0.414 C6+C5/8@0.616;3:2/8;chordVel=0.382 Bb5+Bb4/4@0.712;chordVel=0.441 Ab5+Ab4/4@0.637;chordVel=0.395 F5+F4/4@0.547;3:2/8;chordVel=0.339 Eb5+Eb4/8@0.346;chordVel=0.215",
+          "left": "Db2/4@0.517;3:2/8;pedal=change Ab2/8@0.365 F3/4@0.411 C4/4@0.387;3:2/8 Ab3/8@0.356 F3/4@0.341",
+          "harp": "Db4/8@0.459;3:2/8 F4/8@0.48 Ab4/8@0.525 C5/4@0.624 Ab4/8@0.486;3:2/8 F4/4@0.44 Db4/4@0.407",
+          "viola": "F5/2@0.5;(1 Db5/4@0.45 Ab4/4@0.45;1)",
+          "cello": "Db3/2@0.56;(1 Ab3/2@0.52;1)",
+          "strings": "F4+Ab3+Db4/1@0.5",
+          "buk": "F2/4~@0.583 F2/4@0.583;3:2/8 F2/8@0.252 F2/4@0.363 r/4",
+          "bar": "Db"
+        },
+        {
+          "keys": "C5/2~@0.552 C5/8@0.552;3:2/8 r/4 r/4",
+          "left": "C2/4@0.422;pedal=change G2/4@0.299;3:2/8 C3/8@0.286 Bb3/4@0.284 r/4",
+          "harp": "r/4 r/4;3:2/8 Bb4/8@0.405 F4/8@0.386;3:2/8 Eb4/8@0.278 C4/8@0.265 r/4",
+          "viola": "Ab4/16@0.36;acciaccatura G4/2.@0.4 r/4",
+          "cello": "C3/2.@0.42 r/4",
+          "strings": "F4+G3+C4/2@0.34 r/2",
+          "buk": "F2/1@0.327",
+          "bar": "tempoAt=96:83,144:76 C7sus4 Cm7@3"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "A'': home, keys and bow together, then receding",
+      "mix": {"keys": {"gainDb": -1}, "left": {"gainDb": -1.5}, "viola": {"gainDb": -3}},
+      "bars": [
+        {
+          "keys": "C5/4@0.456 F5/8@0.546;3:2/8 Eb5/4@0.346 C5/2@0.446",
+          "left": "F2/4@0.412;pedal=change C3/4@0.255;3:2/8 F3/8@0.285 Ab3/2@0.292",
+          "bar": "tempo=89 Fm"
+        },
+        {
+          "keys": "Bb4/4@0.598;3:2/8 C5/8@0.416 Bb4/16@0.34;acciaccatura Ab4/8@0.485;3:2/8 F4/4~@0.304 F4/4@0.304 r/4",
+          "left": "Db2/4@0.393;pedal=change Ab2/4@0.255 F3/2@0.258",
+          "harp": "r/2 r/4;3:2/8 Ab3/8@0.225 C4/8@0.308;3:2/8 F4/4@0.392",
+          "cello": "r/2 Ab2/4@0.32;(1 Db3/4@0.36",
+          "bar": "Dbmaj7"
+        },
+        {
+          "keys": "C5/4@0.518 F5/8@0.597;3:2/8 Eb5/4@0.401 C5/2@0.496",
+          "left": "C3/4@0.387;pedal=change Ab3/4@0.274 Eb3/2@0.251",
+          "harp": "r/2 Ab3/8@0.241;3:2/8 Eb4/4@0.32 C4/4@0.282",
+          "viola": "C4/4@0.42;(1 F4/8@0.5;3:2/8 Eb4/4@0.48 C4/2@0.42;1)",
+          "cello": "C3/1@0.38;1)",
+          "bar": "Ab/C"
+        },
+        {
+          "keys": "Bb4/4@0.664 Eb5/8@0.407;3:2/8 C5/4@0.552 Bb4/2@0.599",
+          "left": "Bb2/4@0.411;pedal=change F3/4@0.282 Db3/2@0.236",
+          "harp": "r/2 F3/8@0.33;3:2/8 Db4/4@0.351 Ab3/4@0.217",
+          "viola": "Bb3/4@0.42;(1 Eb4/8@0.48;3:2/8 C4/4@0.46 Bb3/2@0.4;1)",
+          "cello": "Bb2/1@0.38",
+          "bar": "Bbm7"
+        },
+        {
+          "keys": "Ab4/4@0.48 C5/8@0.56;3:2/8 Bb4/4@0.665 Ab4/4@0.45 Bb4/4@0.597;3:2/8 C5/8@0.447",
+          "left": "Db2/4@0.375;pedal=change Ab2/4@0.273 Eb2/4@0.364;pedal=change Bb2/4@0.264",
+          "harp": "r/4 F4/4@0.346 r/4 G3/4@0.271",
+          "viola": "Ab3/4@0.4;(1 C4/8@0.45;3:2/8 Bb3/4@0.43 Ab3/4@0.38 Bb3/4@0.38;3:2/8 C4/8@0.36;1)",
+          "cello": "Db3/2@0.37;(1 Eb3/2@0.36",
+          "bar": "Db Eb@3"
+        },
+        {
+          "keys": "F4/2.@0.319 r/4",
+          "left": "F2/4@0.372;pedal=change C3/4@0.249;3:2/8 F3/8@0.275 Ab3/4@0.285 C3/4@0.237",
+          "harp": "r/2 r/8;3:2/8 C4/8@0.281 F4/8@0.352 Ab4/4@0.405",
+          "cello": "F3/1@0.34;1)",
+          "bar": "ramp=72:3 Fm"
+        },
+        {
+          "keys": "C5/4@0.397 F5/8@0.434;3:2/8 Eb5/4@0.287 C5/2@0.37",
+          "left": "Db2/4@0.33;pedal=change Ab2/4@0.243 F3/2@0.232",
+          "cello": "Ab2/1@0.28",
+          "bar": "Dbmaj7"
+        },
+        {
+          "keys": "F4+C4/1@0.267;chordVel=0.166",
+          "left": "F2/4@0.307;pedal=change C3/2.@0.212",
+          "harp": "r/4 F3+C4+F4+Ab4/2.@0.249;arp=up",
+          "bar": "Fm"
+        }
+      ]
+    }
+  ]
+}

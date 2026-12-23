@@ -1,0 +1,257 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Acorn Clockwork",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 96, "key": "G# minor", "timeSig": [3, 4]},
+  "seed": 1896,
+  "form": ["wind", "gather", "open", "wheels", "unwind"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: electric piano", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.3, "indexDecay": 4.5, "decay": 0.75, "release": 0.16, "tine": 0.05}}, "mix": {"gainDb": 3.057, "pan": 0, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "lh", "name": "Electric piano, left hand", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 0.8, "indexDecay": 5, "decay": 1.2, "release": 0.14, "tine": 0.03}}, "mix": {"gainDb": 3.257, "pan": -0.14, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "cel", "name": "Celesta", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.42, "decay": 1.2, "release": 0.25}}, "mix": {"gainDb": 8.057, "pan": 0.34, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "hps", "name": "Harpsichord", "kind": "notes", "instrument": {"preset": "harpsichord", "params": {"brightness": 0.38, "release": 0.05, "noise": 0.02}}, "mix": {"gainDb": 7.557, "pan": -0.38, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "pno", "name": "Piano, low part", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.36, "decay": 1.1, "release": 0.16}}, "mix": {"gainDb": 8.057, "pan": -0.06, "reverbSend": 0.12, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "mbx", "name": "Music box", "kind": "notes", "instrument": {"preset": "musicBox", "params": {"brightness": 0.4, "decay": 1.5, "release": 0.3}}, "mix": {"gainDb": 6.557, "pan": 0.52, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 1.5, "preDelayMs": 16, "damping": 0.5, "wet": 0.16},
+    "driveDb": 0,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "wind",
+      "name": "Winding up",
+      "bars": [
+        {
+          "lead": "D#5/8.@0.54;staccato B4/16@0.39 D#5/8.@0.58;staccato B4/16@0.42 G#5/4@0.71",
+          "lh": "r/2 G#2/8@0.5;staccato B3+D#4/8@0.38;staccato",
+          "bar": "G#m"
+        },
+        {
+          "lead": "F#5/8.@0.62 E5/16@0.45 D#5/8.@0.56 C#5/16@0.41 B4/4@0.5",
+          "lh": "E3/8@0.5;staccato r/8 B3+D#4/8@0.4;staccato r/8 G#3+B3/4@0.36",
+          "bar": "E"
+        },
+        {
+          "lead": "C#5/8.@0.52;staccato A#4/16@0.39 C#5/8.@0.58;staccato A#4/16@0.45 F##5/4@0.75",
+          "lh": "D#3/8@0.52;staccato r/8 A#3+C#4/8@0.42;staccato r/8 F##3+C#4/4@0.48",
+          "bar": "D#7"
+        },
+        {
+          "lead": "G#5/8@0.66;staccato r/8 D#5/8@0.52;staccato r/8 G#4/4@0.45",
+          "lh": "r/8 B3+D#4/8@0.4;staccato r/8 B3+D#4/8@0.36;staccato G#2+G#3/4@0.5",
+          "bar": "G#m"
+        }
+      ]
+    },
+    {
+      "id": "gather",
+      "name": "The answers gather",
+      "bars": [
+        {
+          "lead": "D#5/8.@0.62;staccato B4/16@0.46 D#5/8.@0.66;staccato B4/16@0.5 G#5/4@0.8",
+          "lh": "G#2/8@0.54;staccato B3+D#4/8@0.4;staccato r/8 B3+D#4/8@0.42;staccato r/4",
+          "cel": "r/2 D#6/8.@0.5;staccato B5/16@0.38",
+          "bar": "G#m"
+        },
+        {
+          "lead": "F#5/8.@0.7 E#5/16@0.54 D#5/8.@0.64 C#5/16@0.48 B4/4@0.58",
+          "lh": "E#3/8@0.54;staccato B3+C#4/8@0.42;staccato r/8 B3+C#4/8@0.42;staccato G#3/8@0.46;staccato C#4/8@0.4;staccato",
+          "hps": "r/2 G#4/8.@0.54;staccato E#4/16@0.42",
+          "bar": "C#7/E#"
+        },
+        {
+          "lead": "E5/8.@0.66;staccato C#5/16@0.5 E5/8.@0.72;staccato C#5/16@0.54 A#5/4@0.88",
+          "lh": "F#2/8@0.56;staccato A#3+C#4/8@0.44;staccato r/8 A#3+E4/8@0.48;staccato r/4",
+          "cel": "r/2 E6/8.@0.54;staccato C#6/16@0.42",
+          "bar": "F#7"
+        },
+        {
+          "lead": "B5/8@0.82;staccato r/8 F#5/8@0.66;staccato r/8 B4/4@0.58",
+          "lh": "B2/8@0.56;staccato D#4+F#4/8@0.46;staccato r/8 D#4+F#4/8@0.42;staccato r/4",
+          "hps": "r/2 D#4/16@0.46 F#4/16@0.5 B4/16@0.54 D#5/16@0.6",
+          "pno": "r/2 B2/8.@0.56;staccato F#2/16@0.46",
+          "bar": "B"
+        },
+        {
+          "lead": "D#5/8.@0.68;staccato B4/16@0.5 r/2",
+          "lh": "r/4 r/8 B3+F#4/8@0.42;staccato r/8 B3+D#4/8@0.4;staccato",
+          "cel": "r/4 F#6/8.@0.54;staccato D#6/16@0.42 r/4",
+          "hps": "r/2 B4/8.@0.56;staccato G#4/16@0.44",
+          "pno": "G#1+G#2/8@0.6;staccato r/8 r/2",
+          "bar": "G#m7"
+        },
+        {
+          "lead": "E5/8.@0.7;staccato C#5/16@0.52 r/4 A#4/8.@0.54 C#5/16@0.6",
+          "lh": "r/4 r/8 B3+E4/8@0.46;staccato r/8 A#3+E4/8@0.5;staccato",
+          "cel": "r/4 G#6/8.@0.58;staccato E6/16@0.44 r/4",
+          "pno": "C#2+C#3/8@0.6;staccato r/8 r/4 F#2/4@0.56",
+          "bar": "C#m7 F#7@3"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Under the lid",
+      "bars": [
+        {
+          "lead": "D#5/2@0.66;(1 F#5/8.@0.54 G#5/16@0.6;1)",
+          "lh": "r/8 F#3/8@0.38;(1 B3/8@0.42 D#4/8@0.48 B3/8@0.42 F#3/8@0.36;1)",
+          "pno": "B1+B2/2.@0.52",
+          "mbx": "F#6/8@0.36;staccato r/8 D#6/8@0.28;staccato r/8 F#6/8@0.32;staccato r/8",
+          "bar": "B"
+        },
+        {
+          "lead": "A#5/2@0.74 F#5/4@0.56",
+          "lh": "r/8 F#3/8@0.4;(1 A#3/8@0.44 C#4/8@0.48 F#4/8@0.5 C#4/8@0.42;1)",
+          "hps": "r/4 C#5/8.@0.46;staccato A#4/16@0.36 r/4",
+          "pno": "D#2/2@0.5 C#3/4@0.42",
+          "mbx": "C#6/8@0.32;staccato r/8 F#6/8@0.36;staccato r/8 C#6/8@0.28;staccato r/8",
+          "bar": "D#m7"
+        },
+        {
+          "lead": "B5/4.@0.82;(1 G#5/8@0.66 E5/4@0.58;1)",
+          "lh": "r/8 G#3/8@0.42;(1 B3/8@0.46 E4/8@0.5 G#4/8@0.54 B3/8@0.42;1)",
+          "pno": "E2/2@0.54 B2/4@0.44",
+          "mbx": "G#6/8@0.38;staccato r/8 E6/8@0.3;staccato r/8 G#6/8@0.34;staccato r/8",
+          "bar": "E"
+        },
+        {
+          "lead": "F##5/2@0.72 F#5/8.@0.54 E5/16@0.46",
+          "lh": "r/8 F##3/8@0.42;(1 B3/8@0.46 C#4/8@0.5 B3/4@0.4;1)",
+          "hps": "r/4 B4/8.@0.44;staccato F##4/16@0.42 r/4",
+          "pno": "E2/2@0.5 F##2/4@0.46",
+          "mbx": "E6/8@0.32;staccato r/8 F##6/8@0.36;staccato r/8 r/4",
+          "bar": "Em6"
+        },
+        {
+          "lead": "D#5/2@0.68;(1 F#5/8.@0.6 G#5/16@0.66;1)",
+          "lh": "r/8 F#3/8@0.42;(1 B3/8@0.46 D#4/8@0.5 F#4/8@0.54 D#4/8@0.46;1)",
+          "cel": "D#6/2@0.38 F#6/8.@0.36 G#6/16@0.4",
+          "pno": "F#2/2.@0.52",
+          "mbx": "r/8 F#6/8@0.36;staccato r/8 B5/8@0.3;staccato r/8 F#6/8@0.34;staccato",
+          "bar": "B/F#"
+        },
+        {
+          "lead": "B5/2@0.82 C#6/8.@0.86 B5/16@0.72",
+          "lh": "r/8 E3/8@0.44;(1 G#3/8@0.48 B3/8@0.52 E4/8@0.56 G#4/8@0.58;1)",
+          "cel": "B6/2@0.48 C#7/8.@0.5 B6/16@0.42",
+          "hps": "r/4 G#4/8.@0.48;staccato E4/16@0.38 r/4",
+          "pno": "C#2/2@0.56 G#2/4@0.5",
+          "mbx": "r/8 G#6/8@0.4;staccato r/8 E6/8@0.32;staccato r/8 G#6/8@0.38;staccato",
+          "bar": "C#m7"
+        },
+        {
+          "lead": "A5/4.@0.84;(1 E5/8@0.64 C#5/4@0.58;1)",
+          "lh": "r/8 E3/8@0.46;(1 A3/8@0.5 C#4/8@0.54 E4/4@0.48;1)",
+          "cel": "A6/4.@0.48 E6/8@0.38 C#6/4@0.34",
+          "pno": "A1+A2/2.@0.56",
+          "mbx": "r/8 E6/8@0.36;staccato r/8 C#6/8@0.3;staccato r/4",
+          "bar": "A"
+        },
+        {
+          "lead": "C#5/8.@0.6;staccato A#4/16@0.46 r/2",
+          "lh": "F##3+C#4/8@0.5;staccato r/8 r/2",
+          "cel": "r/4 C#6/8.@0.5;staccato A#5/16@0.38 r/4",
+          "hps": "r/2 C#5/8.@0.52;staccato A#4/16@0.42",
+          "pno": "D#2+D#3/8@0.62;staccato r/8 r/2",
+          "bar": "D#7"
+        }
+      ]
+    },
+    {
+      "id": "wheels",
+      "name": "All the wheels",
+      "bars": [
+        {
+          "lead": "D#5/8.@0.76;staccato B4/16@0.58 D#5/8.@0.8;staccato B4/16@0.62 G#5/4@0.92;accent",
+          "lh": "r/8. B3+D#4/16@0.52 r/8. B3+D#4/16@0.54 G#3+B3+D#4/8@0.62;staccato r/8",
+          "cel": "D#6/8.@0.54;staccato B5/16@0.4 D#6/8.@0.58;staccato B5/16@0.44 G#6/4@0.66",
+          "hps": "r/2 D#5/16@0.64 B4/16@0.52 G#4/16@0.48 B4/16@0.54",
+          "pno": "G#1+G#2/8@0.72;staccato r/8 D#2/8@0.58;staccato r/8 B1/8@0.6;staccato r/8",
+          "mbx": "r/8 G#6/8@0.44;staccato r/8 G#6/8@0.44;staccato r/8 B6/8@0.48;staccato",
+          "bar": "G#m"
+        },
+        {
+          "lead": "F#5/8.@0.84 E5/16@0.66 D#5/8.@0.76 C#5/16@0.6 B4/4@0.7",
+          "lh": "r/8. B3+E4/16@0.52 r/8. G#3+B3/16@0.5 G#3+E4/8@0.56;staccato G#3/8@0.42;staccato",
+          "cel": "F#6/8.@0.6 E6/16@0.46 D#6/8.@0.54 C#6/16@0.42 B5/4@0.48",
+          "hps": "r/2 E4/16@0.52 G#4/16@0.54 B4/16@0.58 E5/16@0.64",
+          "pno": "E2/8@0.7;staccato r/8 B1/8@0.58;staccato r/8 G#1/8@0.58;staccato r/8",
+          "mbx": "r/8 B6/8@0.44;staccato r/8 G#6/8@0.42;staccato r/4",
+          "bar": "E"
+        },
+        {
+          "lead": "C#5/8.@0.74;staccato A#4/16@0.6 D#5/8.@0.8 F##5/16@0.76 C#6/4@0.98;accent",
+          "lh": "r/8. A#3+C#4/16@0.54 r/8. F##3+C#4/16@0.56 A#3+C#4+F##4/4@0.68",
+          "cel": "C#6/8.@0.54;staccato A#5/16@0.42 D#6/8.@0.6 F##6/16@0.56 C#7/4@0.7",
+          "hps": "r/4 F##4/8.@0.54;staccato A#4/16@0.5 C#5/16@0.68 A#4/16@0.56 F##4/16@0.5 A#4/16@0.56",
+          "pno": "D#2/8@0.72;staccato r/8 F##2/8@0.62;staccato r/8 A#2/4@0.74;accent",
+          "mbx": "r/8 A#6/8@0.46;staccato r/8 A#6/8@0.48;staccato r/8 A#6/8@0.52;staccato",
+          "bar": "D#7"
+        },
+        {
+          "lead": "B5/4@0.88 G#5/8.@0.72 F#5/16@0.58 E5/4@0.62",
+          "lh": "G#3+B3+E4/4@0.58 r/4 E3/8@0.46 B3/8@0.4",
+          "hps": "E4+G#4/8@0.58;staccato r/8 r/2",
+          "pno": "E1+E2/2.@0.66",
+          "mbx": "r/2 G#6/8.@0.5;staccato E6/16@0.38",
+          "bar": "E"
+        }
+      ]
+    },
+    {
+      "id": "unwind",
+      "name": "Unwinding",
+      "bars": [
+        {
+          "lead": "D#5/4@0.62 B4/8@0.46 D#5/4@0.58 B4/8@0.42",
+          "lh": "D#3/4@0.52 G#3+B3/8@0.4 r/4.",
+          "mbx": "D#6/8@0.38;staccato r/8 D#6/8@0.32;staccato r/8 D#6/8@0.36;staccato r/8",
+          "bar": "G#m/D#"
+        },
+        {
+          "lead": "G#5/2@0.66 r/4",
+          "lh": "C#3/4@0.5 E#3+B3/8@0.4 r/4.",
+          "cel": "r/2 E#6/8@0.5 C#6/8@0.42",
+          "mbx": "D#6/8@0.34;staccato r/4 D#6/8@0.3;staccato r/4",
+          "bar": "C#7"
+        },
+        {
+          "lead": "F#5/4@0.56;(1 E5/8@0.42 D#5/4.@0.48;1)",
+          "lh": "B2/4.@0.46 G#3+B3/4.@0.36",
+          "mbx": "D#6/8@0.32;staccato r/8 r/4 D#6/8@0.28;staccato r/8",
+          "bar": "G#m/B"
+        },
+        {
+          "lead": "C#5/4.@0.46 A#4/4.@0.38",
+          "lh": "A#2/4.@0.44 F##3+C#4/4.@0.36",
+          "cel": "r/2 F##6/4@0.4",
+          "mbx": "r/4 D#6/8@0.26;staccato r/8 r/4",
+          "bar": "D#7/A#"
+        },
+        {
+          "lead": "G#4/4@0.36 r/2",
+          "lh": "G#2/2.@0.38",
+          "mbx": "D#6/8.@0.6;staccato B5/16@0.46 D#6/4@0.56 B5/4@0.42",
+          "bar": "G#m"
+        },
+        {
+          "lead": "r/4 G#5/2@0.58",
+          "lh": "r/4 B3+D#4/2@0.44",
+          "cel": "r/4 G#6/2@0.46",
+          "pno": "r/4 G#1+G#2/2@0.56",
+          "mbx": "r/4 G#6/2@0.58",
+          "bar": "ramp=78:1 G#m"
+        }
+      ]
+    }
+  ]
+}

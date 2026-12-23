@@ -1,0 +1,502 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "A Thread Aloft",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 81, "key": "Eb major", "timeSig": [2, 4]},
+  "seed": 220707,
+  "form": ["a", "a2", "b", "a3", "s", "coda"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody, wooden bars (ranat part)", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.48, "decay": 1.9, "release": 0.4, "noise": 0.02}}, "mix": {"gainDb": 4.701, "pan": -0.06, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "gongs", "name": "Metal bells (khong wong part)", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.45, "decay": 1.2, "release": 0.7, "noise": 0.01}}, "mix": {"gainDb": 3.201, "pan": 0.34, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "reed", "name": "Reed pipe (pi part)", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.45, "release": 0.15, "vibrato": 0.6}}, "mix": {"gainDb": 4.201, "pan": 0.12, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "khaen", "name": "Free reeds (khaen part)", "kind": "notes", "instrument": {"preset": "accordion", "params": {"attack": 0.02, "release": 0.12, "detune": 0, "brightness": 0.45}}, "mix": {"gainDb": 3.701, "pan": -0.36, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "lute", "name": "Plucked lute (krajappi part)", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.4, "decay": 1.2, "release": 0.3}}, "mix": {"gainDb": -2.299, "pan": -0.26, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "ching", "name": "Ching part (small triangle)", "kind": "notes", "instrument": {"preset": "triangle", "params": {"size": 6, "decay": 0.45, "brightness": 0.4}}, "mix": {"gainDb": -5.299, "pan": 0.44, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Plucked bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.42, "release": 0.3}}, "mix": {"gainDb": -1.299, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.6, "preDelayMs": 16, "damping": 0.5, "wet": 0.2},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: the wood alone, three tosses",
+      "bars": [
+        {
+          "mel": "r/4 Bb3/16@0.44 Eb4/16@0.48 F4/8@0.56",
+          "bar": "Eb"
+        },
+        {
+          "mel": "C5/8@0.71 C5/4@0.21;trem=3 Bb4/8@0.48",
+          "lute": "Eb3+Bb3/4.@0.26 r/8",
+          "bar": "Eb6"
+        },
+        {
+          "mel": "G4/4@0.51 Eb4/16@0.44 F4/16@0.51 G4/8@0.59",
+          "lute": "G3/8@0.26 Eb4/8@0.3 r/4",
+          "bar": "Eb/G"
+        },
+        {
+          "mel": "Eb5/8@0.75 Eb5/4@0.23;trem=3 C5/8@0.52",
+          "lute": "Ab3/8@0.26 C4/8@0.31 Eb4/8@0.31 r/8",
+          "bar": "Ab"
+        },
+        {
+          "mel": "Bb4/4@0.54 F4/16@0.48 G4/16@0.54 Bb4/8@0.64",
+          "lute": "Bb2/8@0.3 G3/8@0.26 Eb4/4@0.3",
+          "bar": "Eb/Bb"
+        },
+        {
+          "mel": "F5/4@0.8 Eb5/16@0.61 C5/16@0.56 Bb4/8@0.56",
+          "lute": "F3/8@0.38 C4/8@0.33 Ab3/8@0.26 Eb4/8@0.33",
+          "bass": "F2/2@0.46;pizz",
+          "bar": "Fm7"
+        },
+        {
+          "mel": "C5/4@0.64 Bb4/16@0.51 G4/16@0.46 F4/8@0.46",
+          "lute": "Ab3/8@0.26 Eb4/8@0.31 C4/8@0.31 G3/8@0.25",
+          "bass": "Ab2/4.@0.44;pizz r/8",
+          "bar": "Abmaj7"
+        },
+        {
+          "mel": "G4/4.@0.51 Bb4/8@0.44",
+          "lute": "Bb2/8@0.34 Eb3/8@0.31 G3/8@0.26 Eb4/8@0.3",
+          "bass": "Bb1/2@0.44;pizz",
+          "bar": "Eb/Bb"
+        },
+        {
+          "mel": "F4/4@0.44 Bb3/16@0.44 Eb4/16@0.49 F4/8@0.57",
+          "gongs": "r/8 Bb5/4.@0.33",
+          "lute": "Bb2/8@0.31 Ab3/8@0.23 r/4",
+          "bass": "Bb1/4@0.38;pizz r/4",
+          "bar": "Bb7sus4"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': the bells answer, offbeats begin",
+      "bars": [
+        {
+          "mel": "Bb4/16@0.36;acciaccatura C5/4.@0.79 Bb4/8@0.52",
+          "gongs": "r/4 Bb4/16@0.38 Eb5/16@0.43 F5/8@0.49",
+          "lute": "r/8 G3+Eb4/8@0.34 r/8 G3+Bb3/8@0.25",
+          "ching": "r/8 C3/8@0.27 r/8 C3/8@0.18",
+          "bass": "C2/4.@0.54;pizz G2/8@0.38",
+          "bar": "Cm7"
+        },
+        {
+          "mel": "G4/8.@0.59 F4/16@0.43 Eb4/16@0.52 F4/16@0.58 G4/8@0.68",
+          "gongs": "C6/4.@0.56 r/8",
+          "lute": "r/8 F3+Bb3/8@0.31 r/8 D4/8@0.29",
+          "ching": "r/8 C3/8@0.25 r/8 r/8",
+          "bass": "G2/4.@0.5;pizz G2/8@0.32",
+          "bar": "Gm7"
+        },
+        {
+          "mel": "Eb5/4.@0.85 C5/8@0.59",
+          "gongs": "r/4 Eb5/16@0.4 F5/16@0.45 G5/8@0.5",
+          "lute": "r/8 Eb3+C4/8@0.36 r/8 G3+C4/8@0.29",
+          "ching": "r/8 C3/8@0.29 r/8 C3/8@0.18",
+          "bass": "Ab2/4@0.52;pizz Eb2/4@0.41",
+          "bar": "Abmaj7"
+        },
+        {
+          "mel": "Bb4/8.@0.61 G4/16@0.45 F4/16@0.54 G4/16@0.61 Bb4/8@0.74",
+          "gongs": "Eb6/4.@0.59 r/8",
+          "lute": "r/8 Eb3+Bb3/8@0.32 r/4",
+          "ching": "r/8 C3/8@0.25 C3/8@0.14 C3/8@0.22",
+          "bass": "G2/4@0.5;pizz r/8 Eb2/8@0.38",
+          "bar": "Eb/G"
+        },
+        {
+          "mel": "F5/8.@0.9 G5/16@0.67 Eb5/16@0.72 C5/16@0.63 Bb4/8@0.65",
+          "lute": "r/8 Eb3+Ab3/8@0.32 r/8 Ab3+Eb4/8@0.34",
+          "ching": "r/8 C3/8@0.31 r/8 C3/8@0.22",
+          "bass": "F2/4.@0.56;pizz C3/8@0.4",
+          "bar": "Fm7"
+        },
+        {
+          "mel": "C5/8.@0.72 Eb5/16@0.54 Bb4/16@0.59 G4/16@0.54 F4/8@0.54",
+          "gongs": "r/4 r/8 F5+C6/8@0.32",
+          "lute": "r/8 F3+Ab3/8@0.29 C4/16@0.27 r/16 F3+Eb4/8@0.32",
+          "ching": "r/8 C3/8@0.27 r/8 r/8",
+          "bass": "Bb2/4@0.52;pizz Bb1/4@0.45",
+          "bar": "Bb7sus4"
+        },
+        {
+          "mel": "G4/4.@0.59 F4/8@0.45",
+          "gongs": "r/8 Bb5/16@0.4 G5/16@0.34 F5/4@0.34",
+          "lute": "r/8 Eb3+Bb3/8@0.32 r/8 G3+Eb4/8@0.29",
+          "ching": "r/8 C3/8@0.22 r/8 C3/8@0.14",
+          "bass": "Eb2/4.@0.54;pizz Bb2/8@0.38",
+          "bar": "Eb"
+        },
+        {
+          "mel": "Eb4/4.@0.5 r/8",
+          "reed": "r/4 F4/8@0.49;(1 G4/8@0.56",
+          "lute": "r/8 G3+Bb3/8@0.25 r/4",
+          "bass": "Eb2/2@0.47;pizz",
+          "bar": "Eb"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the reed pipe, then the climb",
+      "bars": [
+        {
+          "mel": "D4/8@0.25 F4/8@0.19 r/8 Bb4/8@0.23",
+          "reed": "D5/4.@0.67 C5/8@0.55;1)",
+          "ching": "C3/8@0.21 r/8 r/8 r/8",
+          "bass": "D2/4.@0.46;pizz r/8",
+          "bar": "Bb/D"
+        },
+        {
+          "mel": "G3/8@0.25 D4/8@0.19 F4/8@0.22 r/8",
+          "reed": "Bb4/4@0.55;(1 G4/8@0.46 Bb4/8@0.52",
+          "bass": "G2/4.@0.43;pizz D2/8@0.33",
+          "bar": "Gm7"
+        },
+        {
+          "mel": "C4/8@0.25 G4/8@0.2 r/4",
+          "gongs": "r/4 F5/16@0.36 G5/16@0.41 Bb5/8@0.46",
+          "reed": "C5/2~@0.6",
+          "ching": "C3/8@0.19 r/8 r/8 r/8",
+          "bass": "C3/4.@0.45;pizz G2/8@0.33",
+          "bar": "Cm7"
+        },
+        {
+          "mel": "A3/8@0.25 C4/16@0.19 F4/16@0.22 G4/16@0.24 F4/16@0.2 C4/8@0.19",
+          "gongs": "C6/4.@0.5 r/8",
+          "reed": "C5/8@0.6;1) r/8 F4/8@0.5;(1 G4/8@0.57",
+          "bass": "A2/4.@0.45;pizz F2/8@0.34",
+          "bar": "F/A"
+        },
+        {
+          "mel": "Bb3/16@0.3 C4/16@0.19 D4/16@0.2 F4/16@0.23 G4/16@0.26 F4/16@0.2 D4/16@0.19 C4/16@0.18",
+          "reed": "D5/4@0.71 F5/4@0.77",
+          "khaen": "D4+F4/2@0.29",
+          "ching": "C3/8@0.22 r/8 r/8 C3/8@0.14",
+          "bass": "Bb2/4.@0.52;pizz F2/8@0.38",
+          "bar": "Bb"
+        },
+        {
+          "mel": "Eb4/16@0.31 F4/16@0.22 G4/16@0.24 Bb4/16@0.26 D5/16@0.3 Bb4/16@0.24 G4/16@0.23 F4/16@0.2",
+          "reed": "G5/4.@0.86 F5/8@0.72",
+          "khaen": "D4+G4/2@0.34",
+          "ching": "r/8 C3/8@0.21 r/8 C3/8@0.14",
+          "bass": "Eb2/4.@0.55;pizz Bb2/8@0.4",
+          "bar": "Ebmaj7"
+        },
+        {
+          "mel": "G4/16@0.3 F4/16@0.23 D4/16@0.2 C4/16@0.2 D4/16@0.24 F4/16@0.22 G4/8@0.25",
+          "reed": "D5/4@0.67 C5/8@0.58 Bb4/8@0.57",
+          "khaen": "Eb4+G4/2@0.31",
+          "ching": "r/8 C3/8@0.19 r/8 r/8",
+          "bass": "C3/4@0.48;pizz G2/4@0.4",
+          "bar": "Cm7"
+        },
+        {
+          "mel": "F4/16@0.28 C4/16@0.19 Eb4/16@0.19 F4/16@0.22 A4/8@0.25 r/8",
+          "gongs": "r/4 r/8 C6/8@0.36",
+          "reed": "C5/4.@0.62;1) r/8",
+          "khaen": "Eb4+Bb4/4@0.31;(1 C4+A4/4@0.28;1)",
+          "bass": "F2/4@0.5;pizz A2/4@0.41",
+          "bar": "F7sus4 F@2"
+        },
+        {
+          "mel": "r/4 F4/16@0.45 G4/16@0.5 Bb4/8@0.58",
+          "reed": "F4/2@0.4;(1",
+          "ching": "r/8 C3/8@0.15 r/8 r/8",
+          "bass": "Bb2/4.@0.45;pizz Bb2/8@0.31",
+          "bar": "Bb"
+        },
+        {
+          "mel": "C5/4@0.65 G4/16@0.52 Bb4/16@0.57 C5/8@0.65",
+          "gongs": "r/8 G5/8@0.33 r/4",
+          "reed": "G4/2@0.46",
+          "khaen": "r/8 Eb4+G4/8@0.31;staccato r/8 Eb4+G4/8@0.34;staccato",
+          "lute": "r/4 G3/8@0.31 Eb4/8@0.36",
+          "ching": "r/8 C3/8@0.19 r/8 C3/8@0.21",
+          "bass": "Bb2/4@0.48;pizz Bb1/8@0.36 Bb2/8@0.4",
+          "bar": "Cm7/Bb"
+        },
+        {
+          "mel": "Eb5/4@0.76 Bb4/16@0.6 C5/16@0.65 Eb5/8@0.74",
+          "gongs": "r/8 Ab5/8@0.4 r/8 C6/8@0.43",
+          "reed": "Ab4/2@0.55",
+          "khaen": "r/8 Eb4+Ab4/8@0.38;staccato r/8 Eb4+Ab4/8@0.43;staccato",
+          "lute": "Ab3/8@0.33 C4/8@0.38 Eb4/8@0.43 C4/8@0.36",
+          "ching": "r/8 C3/8@0.24 C3/8@0.15 C3/8@0.28",
+          "bass": "Bb2/8@0.52;pizz Bb2/8@0.4 Bb1/8@0.43 Bb2/8@0.46",
+          "bar": "Ab/Bb"
+        },
+        {
+          "mel": "F5/4@0.86 Bb3/16@0.45 Eb4/16@0.52 F4/8@0.64",
+          "gongs": "Bb5+F6/4@0.52 r/4",
+          "reed": "Bb4/4@0.64;1) r/4",
+          "khaen": "F4+Ab4/4@0.36 r/4",
+          "lute": "Ab3+Eb4/4@0.4 r/4",
+          "ching": "C3/8@0.34 r/8 r/8 r/8",
+          "bass": "Bb1/4@0.6;pizz r/4",
+          "bar": "tempo=78 Bb7sus4"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A'': wood in octaves, reed in the round",
+      "mix": {"mel": {"gainDb": -1.5}, "lute": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "mel": "C4+C5/8@0.68;chordVel=0.95 C4+C5/4@0.23;trem=3;chordVel=0.32 Bb3+Bb4/8@0.48;chordVel=0.66",
+          "gongs": "r/8 G5/8@0.42 C6/4@0.46",
+          "reed": "r/4 Bb3/16@0.6;(1 Eb4/16@0.64 F4/8@0.72",
+          "khaen": "r/8 Eb4+G4/8@0.42;staccato r/8 Eb4+G4/8@0.34;staccato",
+          "lute": "Ab3/16@0.34 C4/16@0.32 Eb4/16@0.36 C4/16@0.3 r/8 Eb4/8@0.36",
+          "ching": "C3/8@0.36 C3/8@0.26 r/8 C3/8@0.28",
+          "bass": "Ab2/4.@0.72;pizz Eb2/8@0.48",
+          "bar": "tempo=81 Abmaj7"
+        },
+        {
+          "mel": "G3+G4/8.@0.5;chordVel=0.7 F3+F4/16@0.37;chordVel=0.52 Eb3+Eb4/16@0.45;chordVel=0.62 F3+F4/16@0.49;chordVel=0.68 G3+G4/8@0.58;chordVel=0.8",
+          "gongs": "r/8 Bb5/8@0.36 r/4",
+          "reed": "C5/4.@0.84 Bb4/8@0.68;1)",
+          "khaen": "r/8 Eb4+Bb4/8@0.42;staccato r/4",
+          "lute": "r/8 Eb4/16@0.36 Bb3/16@0.26 G3/8@0.28 Bb3/8@0.28",
+          "ching": "r/8 C3/8@0.3 r/8 C3/8@0.22",
+          "bass": "G2/4@0.64;pizz Eb2/4@0.5",
+          "bar": "Eb/G"
+        },
+        {
+          "mel": "Eb4+Eb5/8@0.71;chordVel=0.98 Eb4+Eb5/4@0.24;trem=3;chordVel=0.34 C4+C5/8@0.52;chordVel=0.72",
+          "gongs": "r/8 C6/8@0.44 Eb6/4@0.5",
+          "reed": "r/4 Eb4/16@0.62;(1 F4/16@0.66 G4/8@0.74",
+          "khaen": "r/8 Eb4+Ab4/8@0.44;staccato r/8 Eb4+Ab4/8@0.36;staccato",
+          "lute": "F3/16@0.42 C4/16@0.34 Eb4/16@0.38 C4/16@0.32 r/8 Ab3/8@0.3",
+          "ching": "r/8 C3/8@0.32 r/8 C3/8@0.28",
+          "bass": "F2/4.@0.68;pizz C3/8@0.48",
+          "bar": "Fm7"
+        },
+        {
+          "mel": "Bb3+Bb4/8.@0.53;chordVel=0.74 G3+G4/16@0.4;chordVel=0.56 F3+F4/16@0.48;chordVel=0.66 G3+G4/16@0.53;chordVel=0.74 Bb3+Bb4/8@0.63;chordVel=0.88",
+          "gongs": "r/8 F5+Bb5/8@0.36 r/4",
+          "reed": "Eb5/4.@0.88 C5/8@0.7;1)",
+          "khaen": "r/8 Eb4+Ab4/8@0.44;staccato r/8 F4+Ab4/8@0.42;staccato",
+          "lute": "r/8 Eb4/8@0.38 Ab3/16@0.28 C4/16@0.32 Eb4/8@0.38",
+          "ching": "r/8 C3/8@0.32 C3/8@0.18 C3/8@0.28",
+          "bass": "Bb2/4@0.66;pizz Bb1/4@0.54",
+          "bar": "Bb7sus4"
+        },
+        {
+          "mel": "G4+G5/4@0.72;chordVel=1 F4+F5/16@0.58;chordVel=0.8 Eb4+Eb5/16@0.55;chordVel=0.76 C4+C5/8@0.55;chordVel=0.76",
+          "gongs": "G5+Eb6/4.@0.5 r/8",
+          "reed": "Eb5/4@0.86;(1 C5/16@0.7 Bb4/16@0.66 G4/8@0.66",
+          "khaen": "r/8 Eb4+Bb4/8@0.44;staccato r/8 Eb4+G4/8@0.38;staccato",
+          "lute": "G3/16@0.32 Eb4/16@0.36 C4/16@0.32 Eb4/16@0.36 r/8 Bb3/8@0.28",
+          "ching": "C3/8@0.38 C3/8@0.26 r/8 C3/8@0.28",
+          "bass": "C2/4.@0.74;pizz G2/8@0.52",
+          "bar": "Cm7"
+        },
+        {
+          "mel": "Eb4+Eb5/8.@0.63;chordVel=0.88 C4+C5/16@0.49;chordVel=0.68 Bb3+Bb4/8@0.5;chordVel=0.7 G3+G4/8@0.45;chordVel=0.62",
+          "reed": "C5/8.@0.76 Ab4/16@0.6 G4/8@0.62 Eb4/8@0.56;1)",
+          "khaen": "r/8 C4+G4/8@0.4;staccato r/4",
+          "lute": "r/8 Eb4/8@0.36 Ab3/8@0.28 C4/8@0.34",
+          "ching": "r/8 C3/8@0.28 r/8 r/8",
+          "bass": "Ab2/4@0.64;pizz Eb2/4@0.5",
+          "bar": "Abmaj7"
+        },
+        {
+          "mel": "Bb3+Bb4/4@0.52;chordVel=0.72 G3+G4/16@0.46;chordVel=0.64 Bb3+Bb4/16@0.52;chordVel=0.72 C4+C5/8@0.6;chordVel=0.84",
+          "gongs": "r/8 F5+Bb5/4.@0.4",
+          "khaen": "r/8 D4+F4/4.@0.42",
+          "lute": "G3/8@0.3 D4/8@0.34 r/4",
+          "ching": "r/8 C3/8@0.26 r/8 C3/8@0.24",
+          "bass": "G2/4.@0.62;pizz D2/8@0.46",
+          "bar": "Gm7"
+        },
+        {
+          "mel": "F4+F5/4@0.68;chordVel=0.94 Bb3+Bb4/16@0.55;chordVel=0.76 C4+C5/16@0.6;chordVel=0.84 Eb4+Eb5/8@0.68;chordVel=0.94",
+          "gongs": "r/8 C6/8@0.46 r/4",
+          "reed": "Ab4/4@0.72;(1 G4/16@0.66 Ab4/16@0.72 C5/8@0.8",
+          "khaen": "r/8 Eb4+Ab4/8@0.46;staccato r/8 Eb4+Ab4/8@0.5;staccato",
+          "lute": "F3/16@0.42 Ab3/16@0.32 C4/16@0.36 Eb4/16@0.42 r/8 Eb4/8@0.44",
+          "ching": "r/8 C3/8@0.32 C3/8@0.22 C3/8@0.34",
+          "bass": "F2/4@0.68;pizz Ab2/8@0.52 Bb2/8@0.58",
+          "bar": "Fm7"
+        },
+        {
+          "mel": "Bb4+Bb5/8@0.72;chordVel=1 Bb4+Bb5/4@0.29;trem=3;chordVel=0.4 G4+G5/8@0.62;chordVel=0.86",
+          "gongs": "Eb6/8@0.62 C6/16@0.46 Bb5/16@0.44 G5/16@0.42 Bb5/16@0.44 C6/8@0.5",
+          "reed": "G5/4.@0.92 Eb5/8@0.78",
+          "khaen": "Eb4+G4+Bb4/2@0.33",
+          "lute": "Eb3/8@0.5 Bb3/8@0.36 Eb4/8@0.42 Bb3/8@0.32",
+          "ching": "C3/8@0.44 C3/8@0.26 r/8 C3/8@0.3",
+          "bass": "Eb2/4.@0.8;pizz Bb2/8@0.56",
+          "bar": "Eb"
+        },
+        {
+          "mel": "F4+F5/8.@0.66;chordVel=0.92 Eb4+Eb5/16@0.53;chordVel=0.74 C4+C5/8@0.55;chordVel=0.76 Bb3+Bb4/8@0.49;chordVel=0.68",
+          "gongs": "C6/4@0.44 r/4",
+          "reed": "C5/4@0.76 Ab4/8@0.64 G4/8@0.62",
+          "khaen": "r/8 Eb4+G4/8@0.42;staccato r/8 C4+G4/8@0.36;staccato",
+          "lute": "r/8 C4/16@0.36 Eb4/16@0.38 Ab3/8@0.28 r/8",
+          "ching": "r/8 C3/8@0.3 r/8 C3/8@0.24",
+          "bass": "Ab2/4@0.66;pizz C3/8@0.48 Ab2/8@0.46",
+          "bar": "Abmaj7"
+        },
+        {
+          "mel": "C4+C5/8@0.56;chordVel=0.78 Bb3+Bb4/8@0.5;chordVel=0.7 G3+G4/8@0.46;chordVel=0.64 F3+F4/8@0.42;chordVel=0.58",
+          "reed": "Eb4/4@0.6 D4/4@0.56",
+          "khaen": "F4+Ab4/4@0.32;(1 D4+F4/4@0.28;1)",
+          "lute": "r/8 F3+Ab3/8@0.3 r/8 F3+Bb3/8@0.28",
+          "ching": "r/8 C3/8@0.24 r/8 r/8",
+          "bass": "Bb2/4@0.62;pizz Bb1/4@0.52",
+          "bar": "Bb7sus4 Bb7@2"
+        },
+        {
+          "mel": "Eb3+Eb4/4.@0.43;chordVel=0.6 r/8",
+          "gongs": "r/8 Bb5/4.@0.36",
+          "reed": "Eb4/4@0.52;1) Bb3/16@0.56;(1 Eb4/16@0.6 F4/8@0.68",
+          "lute": "r/8 G3+Eb4/8@0.32 r/4",
+          "bass": "Eb2/2@0.58;pizz",
+          "bar": "Eb"
+        }
+      ]
+    },
+    {
+      "id": "s",
+      "name": "C: reed and wood share the theme",
+      "bars": [
+        {
+          "reed": "C5/4.@0.61 Bb4/8@0.48",
+          "khaen": "Eb4+G4/2@0.23",
+          "lute": "Ab3/8@0.25 Eb4/8@0.31 C4/8@0.3 Eb4/8@0.27",
+          "ching": "r/8 C3/8@0.19 r/8 C3/8@0.12",
+          "bass": "Ab2/2@0.44;pizz",
+          "bar": "Abmaj7"
+        },
+        {
+          "mel": "r/4 Eb4/16@0.42 F4/16@0.47 G4/8@0.55",
+          "reed": "G4/4.@0.48;1) r/8",
+          "khaen": "Eb4+Bb4/4.@0.22 r/8",
+          "lute": "r/8 G3/8@0.23 Eb4/4@0.28",
+          "ching": "r/8 C3/8@0.17 r/8 r/8",
+          "bass": "G2/4.@0.41;pizz r/8",
+          "bar": "Eb/G"
+        },
+        {
+          "mel": "Eb5/8@0.67 Eb5/4@0.2;trem=3 C5/8@0.48",
+          "gongs": "r/4 r/8 F5+C6/8@0.25",
+          "lute": "F3/8@0.33 C4/8@0.3 Ab3/8@0.23 C4/8@0.27",
+          "ching": "r/8 C3/8@0.17 r/8 C3/8@0.12",
+          "bass": "F2/2@0.42;pizz",
+          "bar": "Fm7"
+        },
+        {
+          "mel": "Bb4/4@0.5 r/4",
+          "reed": "r/4 F4/8@0.42;(1 G4/8@0.48",
+          "lute": "Bb2/8@0.31 G3/8@0.23 Eb4/8@0.28 r/8",
+          "ching": "r/8 C3/8@0.14 r/8 r/8",
+          "bass": "Bb1/4.@0.41;pizz r/8",
+          "bar": "Eb/Bb"
+        },
+        {
+          "gongs": "r/4 r/8 G5+C6/8@0.27",
+          "reed": "C5/4@0.59 Bb4/8@0.5 G4/8@0.45",
+          "khaen": "C4+Eb4/2@0.22",
+          "lute": "Ab3/8@0.25 C4/8@0.28 Eb4/8@0.3 r/8",
+          "ching": "r/8 C3/8@0.14 r/8 r/8",
+          "bass": "Ab2/2@0.41;pizz",
+          "bar": "Abmaj7"
+        },
+        {
+          "gongs": "r/4 r/8 F5+Bb5/8@0.23",
+          "reed": "Bb4/4@0.53 G4/8@0.44 F4/8@0.41",
+          "khaen": "Bb3+D4/2@0.2",
+          "lute": "G3/8@0.23 D4/8@0.27 r/4",
+          "bass": "G2/2@0.39;pizz",
+          "bar": "Gm7"
+        },
+        {
+          "reed": "G4/4@0.47 F4/4@0.41",
+          "khaen": "Ab3+Eb4/2@0.19",
+          "lute": "F3/8@0.3 C4/8@0.27 Bb2/8@0.3 Ab3/8@0.2",
+          "ching": "r/8 C3/8@0.12 r/8 r/8",
+          "bass": "F2/4@0.39;pizz Bb1/4@0.37",
+          "bar": "Fm7 Bb7sus4@2"
+        },
+        {
+          "mel": "r/4 Bb3/16@0.39 Eb4/16@0.44 F4/8@0.51",
+          "reed": "Eb4/4.@0.39;1) r/8",
+          "khaen": "G3+Eb4/4.@0.17 r/8",
+          "lute": "Eb3+Bb3/4@0.23 r/4",
+          "bass": "Eb2/4.@0.39;pizz r/8",
+          "bar": "Eb"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: the last toss stays up",
+      "bars": [
+        {
+          "mel": "C5/8@0.54 C5/4@0.16;trem=3 Bb4/8@0.37",
+          "lute": "r/8 C4/8@0.24 Eb4/4@0.24",
+          "bass": "Eb2/2@0.34;pizz",
+          "bar": "Ab/Eb"
+        },
+        {
+          "mel": "G4/4.@0.39 r/8",
+          "gongs": "r/4 Bb4/16@0.27 Eb5/16@0.3 F5/8@0.34",
+          "lute": "r/8 Bb3/8@0.18 G3/4@0.19",
+          "ching": "r/8 C3/8@0.12 r/8 r/8",
+          "bar": "Eb"
+        },
+        {
+          "gongs": "C6/4.@0.38 Bb5/8@0.29",
+          "lute": "r/8 C4/8@0.23 Eb4/4@0.23",
+          "bass": "Eb2/2@0.31;pizz",
+          "bar": "Ab/Eb"
+        },
+        {
+          "mel": "r/4 Eb4/16@0.34 F4/16@0.38 G4/8@0.44",
+          "gongs": "G5/4@0.29 r/4",
+          "lute": "r/8 Bb3/8@0.18 r/4",
+          "bar": "tempo=78 Eb"
+        },
+        {
+          "mel": "Bb4/4@0.46 G4/8@0.37 F4/8@0.34",
+          "lute": "F3/8@0.24 Ab3/8@0.18 Eb4/4@0.22",
+          "bass": "Bb1/2@0.33;pizz",
+          "bar": "tempo=74 Bb7sus4"
+        },
+        {
+          "mel": "Eb4/2@0.35",
+          "gongs": "r/4 F5/16@0.23 G5/16@0.26 Bb5/8@0.29",
+          "lute": "Eb3+Bb3/4.@0.22 r/8",
+          "bass": "Eb2/2@0.34;pizz",
+          "bar": "tempo=69 Eb"
+        },
+        {
+          "mel": "Eb3+Bb3/2@0.23",
+          "gongs": "Eb6/2@0.3",
+          "lute": "Eb3+Bb3+G4/2@0.19;arp=up",
+          "ching": "C3/8@0.15 r/8 r/8 r/8",
+          "bass": "Eb2/2@0.3;pizz",
+          "bar": "tempo=64 Eb"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Citrus Constellations",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 78, "key": "Eb minor", "timeSig": [4, 4]},
+  "seed": 50578,
+  "form": ["a", "b", "c"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody, rounded synth", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"width": 0.5, "cutoff": 1650, "attack": 0.012, "release": 0.16, "vibratoDepth": 7, "vibratoRate": 5}}, "mix": {"gainDb": -12.825, "pan": 0.02, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "duo", "name": "Second rounded synth, the companion", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"width": 0.5, "cutoff": 950, "attack": 0.02, "release": 0.18, "vibratoDepth": 5, "vibratoRate": 4.6}}, "mix": {"gainDb": -16.325, "pan": -0.24, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "sparks", "name": "Plucked sparks", "kind": "notes", "instrument": {"preset": "pluck", "params": {"harmonics": 11, "baseDecay": 3.6, "decaySlope": 1.2, "release": 0.45}}, "mix": {"gainDb": -16.825, "pan": -0.38, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "glints", "name": "High plucked sparks", "kind": "notes", "instrument": {"preset": "pluck", "params": {"harmonics": 5, "baseDecay": 2.2, "decaySlope": 1.5, "release": 1.1}}, "mix": {"gainDb": -18.325, "pan": 0.44, "reverbSend": 0.48, "mute": false, "solo": false}},
+    {"id": "pad", "name": "Glowing pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 7, "harmonics": 7, "rolloff": 1.45, "attack": 0.32, "release": 1}}, "mix": {"gainDb": -32.825, "pan": 0, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "air", "name": "High string pad, the light", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 5, "detune": 10, "cutoff": 1900, "attack": 0.6, "release": 1.2}}, "mix": {"gainDb": -13.825, "pan": 0.2, "reverbSend": 0.42, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Round synth bass", "kind": "notes", "instrument": {"preset": "bass", "params": {"second": 0.34, "decay": 0.7, "release": 0.2}}, "mix": {"gainDb": -18.825, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.3, "preDelayMs": 24, "damping": 0.45, "wet": 0.36},
+    "driveDb": 6,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: the hopscotch motif, the bass climbs",
+      "bars": [
+        {
+          "lead": "Gb5/8.@0.54;staccato Gb5/16@0.44 Ab5/8@0.61;staccato Eb5/8@0.46 Bb5/4.@0.76 r/8",
+          "sparks": "r/8 Bb4/8@0.391 r/8 Db5/8@0.391 F5/16@0.445 Db5/16@0.353 Bb4/8@0.391 r/8 Db5/8@0.391",
+          "glints": "r/2 r/8 Bb6/16@0.428 F6/16@0.386 Db6/8@0.46 r/8",
+          "pad": "Gb3+Bb3+Db4+F4/1@0.52",
+          "bass": "Eb2/4.@0.66 Bb2/8@0.46 Eb2/4@0.56 r/4",
+          "bar": "Ebm9"
+        },
+        {
+          "lead": "Ab5/4@0.64 Gb5/8@0.52 F5/8@0.47 C5/4.@0.44 r/8",
+          "sparks": "r/8 C5/8@0.384 r/8 Eb5/8@0.407 r/4 C5/16@0.475 Eb5/16@0.404 F5/16@0.453 Ab5/16@0.415",
+          "pad": "Ab3+C4+Eb4+F4/1@0.55",
+          "bass": "Eb2/4.@0.62 Eb3/8@0.42;staccato Eb2/4@0.52 r/8 Db2/8@0.48",
+          "bar": "Ab6/Eb"
+        },
+        {
+          "lead": "Gb5/8.@0.57;staccato Gb5/16@0.46 Ab5/8@0.65;staccato Eb5/8@0.49 Db6/4.@0.86 Cb6/8@0.64",
+          "sparks": "r/8 Bb4/8@0.409 r/8 Eb5/8@0.409 Gb5/16@0.466 Eb5/16@0.37 Bb4/8@0.409 r/8 Eb5/8@0.409",
+          "glints": "r/2 r/8 Eb6/16@0.446 Gb6/16@0.403 Bb6/4@0.48",
+          "pad": "Gb3+Bb3+Db4+Eb4/1@0.56",
+          "bass": "Cb2/4.@0.68 Gb2/8@0.48 Cb2/4@0.58 r/4",
+          "bar": "Cbmaj9"
+        },
+        {
+          "lead": "Bb5/4@0.69 Ab5/8@0.55 F5/8@0.46 Ab5/4.@0.51 r/8",
+          "sparks": "r/8 Ab4/8@0.402 r/8 Db5/8@0.425 r/4 F5/16@0.495 Ab5/16@0.421 Db6/16@0.472 Ab5/16@0.432",
+          "pad": "F3+Ab3+Db4+Eb4/1@0.54",
+          "bass": "Db2/4.@0.66 Ab2/8@0.48 Db2/4@0.56 r/8 Cb2/8@0.5",
+          "bar": "Dbadd9"
+        },
+        {
+          "lead": "Bb5/8.@0.64;staccato Bb5/16@0.5 Cb6/8@0.72;staccato Gb5/8@0.52 Db6/4.@0.86 r/8",
+          "sparks": "r/8 Db5/8@0.446 r/8 Gb5/8@0.446 Ab5/16@0.509 Gb5/16@0.403 Db5/16@0.446 Bb4/16@0.403 Db5/16@0.48 Gb5/16@0.403 Ab5/16@0.446 Gb5/16@0.403",
+          "glints": "r/2 r/8 Db7/16@0.446 Ab6/16@0.403 Gb6/8@0.48 r/8",
+          "pad": "Gb3+Bb3+Db4+Ab4/1@0.58",
+          "bass": "Bb1/8.@0.72;staccato Bb1/16@0.46 r/8 Gb2/8@0.52 Bb1/4@0.62 r/4",
+          "bar": "Gbadd9/Bb"
+        },
+        {
+          "lead": "Cb6/4@0.72 Bb5/8@0.58 Ab5/8@0.51 Eb5/4.@0.44 r/8",
+          "sparks": "r/8 Eb5/8@0.446 r/8 Gb5/8@0.446 r/8 Bb4/16@0.446 Eb5/16@0.403 Gb5/16@0.48 Bb5/16@0.403 Gb5/16@0.446 Eb5/16@0.403",
+          "pad": "Gb3+Bb3+Eb4+Gb4/1@0.58",
+          "bass": "Cb2/8.@0.7;staccato Cb2/16@0.46 r/8 Gb2/8@0.52 Cb2/4@0.6 r/8 Cb2/8@0.5",
+          "bar": "Cbmaj7"
+        },
+        {
+          "lead": "Eb5/16@0.46 F5/16@0.52 Gb5/16@0.59 Ab5/16@0.67 C6/4.@0.9 Bb5/8@0.66 Ab5/4@0.58",
+          "sparks": "Ab4/4@0.53 r/8 C5/16@0.486 Eb5/16@0.442 Gb5/16@0.562 Eb5/16@0.448 C5/8@0.5 Eb5/16@0.545 Gb5/16@0.461 Ab5/8@0.514",
+          "glints": "r/2 r/8 Eb6/16@0.465 Gb6/16@0.42 C7/4@0.5",
+          "pad": "Ab3+C4+Eb4+Gb4/1@0.62",
+          "bass": "C2/8.@0.74;staccato C2/16@0.48 r/8 Ab2/8@0.54 C2/4@0.62 Eb2/8@0.54 C2/8@0.5",
+          "bar": "Ab7/C"
+        },
+        {
+          "lead": "Bb5/8.@0.68;staccato Ab5/16@0.48 Gb5/8@0.53 Eb5/8@0.42 F5/4.@0.45 r/8",
+          "sparks": "r/8 Ab4/8@0.416 r/8 Eb5/8@0.393 F5/16@0.435 Eb5/16@0.339 Ab4/8@0.37 r/4",
+          "glints": "r/2 r/8 Ab6/16@0.374 F6/16@0.335 Eb6/4@0.395",
+          "pad": "Ab3+Db4+Eb4+Gb4/2@0.58 Ab3+Db4+Eb4+F4/2@0.5",
+          "bass": "Db2/4.@0.68 Ab2/8@0.5 Db2/4.@0.56 r/8",
+          "bar": "Db9sus4 Dbadd9@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: low and long, the plucks keep hopping",
+      "bars": [
+        {
+          "lead": "r/8 Eb4/8@0.36 Ab4/8@0.42 Bb4/8@0.48 Cb5/2@0.59",
+          "sparks": "r/2 Bb5/8.@0.678;staccato Bb5/16@0.538 Cb6/8@0.64;staccato Gb5/8@0.595",
+          "pad": "Eb3+Gb3+Cb4/1@0.5",
+          "air": "Eb5+Bb5/1@0.5",
+          "bass": "Ab2/2.@0.52 r/4",
+          "bar": "Abm9"
+        },
+        {
+          "lead": "Bb4/4.@0.5 Ab4/8@0.4 F4/4.@0.39 r/8",
+          "sparks": "r/2 Ab5/8.@0.636;staccato Ab5/16@0.504 Bb5/8@0.6;staccato F5/8@0.558",
+          "glints": "r/4 r/8 Eb7/8@0.391 r/2",
+          "pad": "F3+Cb4+Eb4/1@0.5",
+          "air": "Eb5+Bb5/1@0.46",
+          "bass": "Db2/2.@0.54 Ab2/8@0.4 r/8",
+          "bar": "Db13"
+        },
+        {
+          "lead": "r/8 Db4/8@0.37 Gb4/8@0.43 Ab4/8@0.49 Bb4/2@0.6",
+          "sparks": "r/2 F5/8.@0.636;staccato F5/16@0.504 Ab5/8@0.6;staccato Db5/8@0.558",
+          "pad": "F3+Bb3+Db4/1@0.5",
+          "air": "Db5+Ab5/1@0.48",
+          "bass": "Bb1/2.@0.54 r/4",
+          "bar": "Gbmaj7/Bb"
+        },
+        {
+          "lead": "Ab4/4.@0.51 Gb4/8@0.42 Eb4/8@0.39 Gb4/8@0.46 Bb4/4@0.55",
+          "sparks": "r/2 Eb5/8.@0.657;staccato Eb5/16@0.527 Gb5/8@0.63;staccato Bb5/8@0.591",
+          "glints": "r/4 r/8 Db7/8@0.391 r/2",
+          "pad": "Eb3+Bb3+Db4/1@0.53",
+          "air": "Db5+Gb5/1@0.5",
+          "bass": "Cb2/2.@0.56 Gb2/8@0.44 r/8",
+          "bar": "Cbmaj9"
+        },
+        {
+          "lead": "r/8 Cb5/8@0.5 Eb5/8@0.59 F5/8@0.68 Ab5/4.@0.82 Gb5/8@0.66",
+          "duo": "r/2 Cb5/2@0.5",
+          "sparks": "Ab4/16@0.424 Cb5/16@0.34 Eb5/8@0.381 r/4 F5/16@0.466 Eb5/16@0.374 Cb5/16@0.419 Ab4/16@0.382 Cb5/16@0.46 Eb5/16@0.391 F5/16@0.437 Ab5/16@0.399",
+          "pad": "Eb3+Ab3+Cb4/1@0.58",
+          "air": "Ab5+Eb6/1@0.5",
+          "bass": "F2/2.@0.6 Cb2/4@0.5",
+          "bar": "Fm7b5"
+        },
+        {
+          "lead": "F5/4.@0.73 Eb5/8@0.55 D5/4@0.62 r/4",
+          "duo": "Ab4/4.@0.52 Ab4/8@0.44 F4/4@0.5 r/4",
+          "sparks": "Eb5/16@0.424 F5/16@0.345 Ab5/16@0.393 Bb5/16@0.364 Ab5/16@0.445 F5/16@0.383 Eb5/16@0.435 Bb4/16@0.402 D5/16@0.519 F5/16@0.421 Ab5/16@0.477 F5/16@0.44 Ab5/16@0.535 Bb5/16@0.459 D6/16@0.518 F6/16@0.478",
+          "glints": "r/2. Bb6/4@0.5",
+          "pad": "F3+Ab3+Bb3+Eb4/2@0.6 F3+Ab3+Bb3+D4/2@0.66",
+          "air": "Ab5+Eb6/2@0.52 Ab5+D6/2@0.56",
+          "bass": "Bb1/4.@0.68 Bb1/8@0.5 F2/4@0.58 Bb2/8@0.6;staccato r/8",
+          "bar": "Bb7sus4 Bb7@3"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "A': two synths, the octave leap, home on Gb",
+      "bars": [
+        {
+          "lead": "Gb5/8.@0.68;staccato Gb5/16@0.54 Ab5/8@0.75;staccato Eb5/8@0.56 Bb5/4.@0.9 r/8",
+          "duo": "Eb5/8.@0.52;staccato Eb5/16@0.44 F5/8@0.56;staccato Bb4/8@0.46 Gb5/4.@0.62 r/8",
+          "sparks": "r/8 Bb4/8@0.484 r/8 Db5/16@0.484 Bb4/16@0.437 F5/16@0.551 Db5/16@0.437 Bb4/16@0.484 Db5/16@0.437 F5/16@0.52 Bb5/16@0.437 F5/16@0.484 Db5/16@0.437",
+          "glints": "Bb6/4@0.551 r/4 r/8 Bb6/16@0.484 F6/16@0.437 Db6/8@0.52 r/8",
+          "pad": "Gb3+Bb3+Db4+F4/1@0.62",
+          "bass": "Eb2/8.@0.78;staccato Eb2/16@0.5 r/8 Bb2/8@0.56 Eb2/4@0.66 r/8 Eb2/8@0.5",
+          "bar": "Ebm9"
+        },
+        {
+          "lead": "Ab5/4@0.76 Gb5/8@0.6 F5/16@0.52 Eb5/16@0.46 C5/4@0.58 r/4",
+          "duo": "F5/4@0.56 Eb5/8@0.46 Db5/16@0.42 C5/16@0.4 Ab4/4@0.46 r/4",
+          "sparks": "r/8 C5/8@0.477 r/8 Eb5/16@0.5 C5/16@0.457 Ab4/16@0.583 C5/16@0.467 Eb5/16@0.523 F5/16@0.478 Ab5/16@0.575 F5/16@0.488 Ab5/16@0.546 C6/16@0.499",
+          "pad": "Ab3+C4+Eb4+F4/1@0.62",
+          "bass": "Eb2/8.@0.74;staccato Eb2/16@0.48 r/8 Eb3/8@0.46;staccato Eb2/4@0.62 r/8 Db2/8@0.54",
+          "bar": "Ab6/Eb"
+        },
+        {
+          "lead": "Gb5/8.@0.7;staccato Gb5/16@0.56 Ab5/8@0.78;staccato Eb5/8@0.6 Eb6/4.@1 Db6/8@0.8",
+          "duo": "Eb5/8.@0.54;staccato Eb5/16@0.46 F5/8@0.58;staccato Cb5/8@0.48 Gb5/4.@0.66 F5/8@0.56",
+          "sparks": "r/8 Bb4/8@0.521 r/8 Eb5/8@0.521 Gb5/16@0.594 Eb5/16@0.47 Bb4/16@0.521 Eb5/16@0.47 Gb5/16@0.56 Bb5/16@0.47 Gb5/16@0.521 Eb5/16@0.47",
+          "glints": "r/2 Bb6/16@0.562 Gb6/16@0.44 Eb6/16@0.481 Gb6/16@0.429 Db6/16@0.505 Eb6/16@0.419 Bb5/8@0.458",
+          "pad": "Gb3+Bb3+Db4+Eb4/1@0.68",
+          "air": "Bb4+Eb5/1@0.5",
+          "bass": "Cb2/8.@0.8;staccato Cb2/16@0.52 r/8 Gb2/8@0.58 Cb2/4@0.68 Gb2/8@0.56 Cb2/8@0.52",
+          "bar": "Cbmaj9"
+        },
+        {
+          "lead": "Cb6/8.@0.82 Bb5/16@0.66 Ab5/8@0.68 Gb5/8@0.58 F5/4@0.53 Ab5/4@0.6",
+          "duo": "Eb5/8.@0.56 Db5/16@0.44 Cb5/8@0.48 Bb4/8@0.44 Ab4/4@0.46 Cb5/4@0.5",
+          "sparks": "r/8 Ab4/8@0.439 r/8 Cb5/8@0.425 r/8 Db5/8@0.412 F5/8@0.435 r/8",
+          "pad": "Gb3+Ab3+Cb4+Eb4/2@0.64 F3+Ab3+Cb4+Eb4/2@0.58",
+          "air": "Ab4+Eb5/1@0.48",
+          "bass": "Db2/4.@0.74 Ab2/8@0.54 Db2/4@0.6 Ab2/4@0.52",
+          "bar": "Db9sus4 Db9@3"
+        },
+        {
+          "lead": "Gb5/8.@0.56;staccato Gb5/16@0.42 Gb5/4.@0.52 r/8 r/4",
+          "duo": "Bb4/8.@0.46;staccato Bb4/16@0.4 Bb4/4.@0.48 r/8 r/4",
+          "sparks": "r/4 r/8 Db5/8@0.372 Gb5/4@0.424 r/4",
+          "glints": "r/2 Bb5/8.@0.731;staccato Bb5/16@0.57 Cb6/8@0.675;staccato Gb5/8@0.621",
+          "pad": "Gb3+Ab3+Bb3+Db4/1@0.56",
+          "air": "Bb4+Db5/1@0.42",
+          "bass": "Gb2/4.@0.66 Db2/8@0.44 Gb2/4.@0.52 r/8",
+          "bar": "Gbadd9"
+        },
+        {
+          "sparks": "r/4 r/8 Eb5/8@0.393 r/8 Ab4/8@0.407 Db5/16@0.445 Eb5/16@0.377 F5/16@0.421 Ab5/16@0.383",
+          "glints": "Db6/4.@0.721 r/8 r/2",
+          "pad": "Gb3+Bb3+Db4+Eb4/2@0.52 F3+Ab3+Db4+Eb4/2@0.5",
+          "bass": "Cb2/4.@0.6 r/8 Db2/4.@0.56 Db2/8@0.42",
+          "bar": "Cbmaj9 Dbadd9@3"
+        }
+      ]
+    }
+  ]
+}

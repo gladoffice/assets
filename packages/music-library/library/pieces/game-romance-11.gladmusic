@@ -1,0 +1,232 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Raindrop on the Glass",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 73, "key": "F# major", "timeSig": [3, 4]},
+  "seed": 111122,
+  "form": ["intro", "a", "b", "c", "coda"],
+  "tracks": [
+    {"id": "fl", "name": "Main melody (flute)", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.05, "release": 0.2, "brightness": 0.42, "breath": 0.14, "vibratoDepth": 9, "vibratoRate": 4.8}}, "mix": {"gainDb": 3.426, "pan": 0.1, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vc", "name": "Cello, the answer", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.28, "vibrato": 11, "vibratoDelay": 0.25}}, "mix": {"gainDb": 5.426, "pan": -0.2, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "tenor"},
+    {"id": "ep", "name": "Electric piano, the rain", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.2, "indexDecay": 2.8, "decay": 0.75, "release": 0.5, "tine": 0.05}}, "mix": {"gainDb": -4.574, "pan": -0.1, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "gtr", "name": "Clean guitar, quiet", "kind": "notes", "instrument": {"preset": "cleanGuitar", "params": {"brightness": 0.4, "decay": 5, "release": 0.35, "pickupPosition": 0.36, "cutoff": 2700}}, "mix": {"gainDb": -4.574, "pan": 0.34, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.2, "decay": 6, "cutoff": 1200}}, "mix": {"gainDb": -2.074, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.2, "preDelayMs": 24, "damping": 0.55, "wet": 0.24},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Rain",
+      "bars": [
+        {
+          "ep": "r/8 C#5/8@0.48 r/8 r/16 C#5/16@0.36 r/8 C#5/8@0.46 v2: F#2+C#3/2.@0.42;pedal=change v3: r/4 A#3+G#4/2@0.32",
+          "bar": "tempo=73 F#add9"
+        },
+        {
+          "ep": "r/16 C#5/8@0.38 r/16 r/16 C#5/8@0.5 r/16 r/8 C#6/8@0.31 v2: F#2+D#3/2.@0.4;pedal=change v3: r/4 A#3+F#4/2@0.3",
+          "gtr": "r/8 D#4/8@0.448 F#4/8@0.496 A#4/8@0.436 F#4/8@0.472 D#4/8@0.412",
+          "bar": "Bmaj7/F#"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "The flute asks and waits",
+      "bars": [
+        {
+          "fl": "r/8 A#5/4@0.544;(1 G#5/16@0.508 F#5/16@0.544 C#5/4@0.436",
+          "ep": "r/8 r/16 C#5/16@0.36 r/4 r/4 v2: F#2+C#3+G#3+A#3/2.@0.36;pedal=change",
+          "gtr": "r/8 C#4/8@0.532 A#3/8@0.328 F#4/8@0.472 E#4/4@0.496",
+          "bar": "F#maj9"
+        },
+        {
+          "fl": "D#5/2@0.484;1) r/4",
+          "ep": "r/8 r/16 C#5/16@0.34 r/4 C#5/8@0.48 r/16 C#5/16@0.36 v2: B2+F#3+A#3+C#4/2.@0.36;pedal=change",
+          "gtr": "r/8 D#4/8@0.46 A#3/8@0.316 F#4/8@0.472 r/4",
+          "bar": "Bmaj9"
+        },
+        {
+          "ep": "r/8 C#5/8@0.43 r/16 C#5/8@0.5 r/16 r/16 C#5/8@0.41 r/16 v2: G#2+D#3/2.@0.4;pedal=change v3: r/4 B3+F#4/2@0.3",
+          "gtr": "r/8 B3/8@0.388 D#4/8@0.448 F#4/8@0.556 B4/8@0.484 A#4/8@0.4",
+          "bar": "G#m7"
+        },
+        {
+          "ep": "r/16 C#5/8@0.38 r/16 r/16 C#6/8@0.29 r/16 r/8 C#5/8@0.46 v2: A#2+E#3/2.@0.38;pedal=change v3: r/4 G#3+C#4/2@0.28",
+          "gtr": "G#4/4.@0.58 E#4/8@0.484 C#4/8@0.448 E#4/8@0.484",
+          "bar": "A#m7"
+        },
+        {
+          "fl": "r/8 B5/4@0.654;(1 A#5/16@0.616 G#5/16@0.628 D#5/4@0.484",
+          "ep": "r/8 r/16 C#5/16@0.36 r/4 r/8 C#5/8@0.41 v2: B2+F#3+A#3+D#4/2.@0.4;pedal=change",
+          "gtr": "r/8 F#4/8@0.544 D#4/8@0.448 A#4/8@0.436 F#4/8@0.472 r/8",
+          "bar": "Bmaj7"
+        },
+        {
+          "fl": "E#5/2@0.544;1) r/4",
+          "ep": "r/8 C#5/8@0.34 r/8 C#5/8@0.38 r/16 C#5/8@0.5 C#5/16@0.38 v2: E#2+C#3+G#3/2.@0.4;pedal=change",
+          "gtr": "r/8 G#3/8@0.304 C#4/8@0.388 G#4/8@0.496 r/4",
+          "bar": "C#/E#"
+        },
+        {
+          "ep": "r/8 C#5/8@0.43 r/8 r/16 C#5/16@0.41 r/8 C#6/8@0.29 v2: D#2+C#3/2.@0.42;pedal=change v3: r/4 F#3+A#3+C#4/2@0.28",
+          "gtr": "r/8 A#4/8@0.472 F#4/8@0.508 E#4/8@0.508 C#4/8@0.472 A#3/8@0.328",
+          "bar": "D#m9"
+        },
+        {
+          "ep": "r/8 r/16 C#5/16@0.43 r/8 C#5/8@0.34 r/4 v2: C#3+F#3+A#3/2.@0.34;pedal=change",
+          "gtr": "r/8 A#3/8@0.316 C#4/8@0.436 F#4/8@0.544 A#4/8@0.472 r/8",
+          "bar": "F#/C#"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Another light",
+      "bars": [
+        {
+          "fl": "r/8 C#5/8@0.616;(1 E5/8@0.58 F#5/4@0.58 E5/8@0.544",
+          "ep": "r/8 A3/8@0.3 C#4/8@0.32 F#4/8@0.36 C#5/4@0.4 v2: D3/2.@0.38;pedal=change",
+          "bass": "D2/2.@0.6",
+          "bar": "key={A major} Dmaj9"
+        },
+        {
+          "fl": "C#5/2@0.46;1) r/4",
+          "ep": "r/8 A3/8@0.3 C#4/8@0.32 E4/8@0.36 A4/4@0.36 v2: C#3/2.@0.36;pedal=change",
+          "gtr": "r/2 C#5/8@0.34 B4/8@0.34",
+          "bass": "C#2/2@0.56 r/4",
+          "bar": "A/C#"
+        },
+        {
+          "fl": "r/8 D5/8@0.64;(1 F#5/8@0.604 A5/4@0.724 G#5/8@0.64",
+          "ep": "r/8 F#3/8@0.32 D4/8@0.34 A4/8@0.4 C#5/4@0.42 v2: B2/2.@0.4;pedal=change",
+          "gtr": "A4/4@0.412 r/2",
+          "bass": "B1/2@0.62 F#2/4@0.5",
+          "bar": "Bm9"
+        },
+        {
+          "fl": "E5/4.@0.544;1) F#5/8@0.592;(1 G#5/4@0.64",
+          "ep": "r/8 E3/8@0.32 A3/8@0.34 G#4/8@0.42 C#5/4@0.4 v2: A2/2.@0.42;pedal=change",
+          "gtr": "r/4 C#4+E4/2@0.316;arp=up",
+          "bass": "A1/2.@0.62",
+          "bar": "Amaj7"
+        },
+        {
+          "fl": "B5/4.@0.71 A5/8@0.696 F#5/4@0.556",
+          "ep": "r/8 D3/8@0.36 F#3/8@0.38 B3/8@0.42 F#4/8@0.44 B4/8@0.46 v2: G#2/2.@0.46;pedal=change",
+          "gtr": "r/4 D4+F#4/2@0.376;arp=up",
+          "bass": "G#1/2@0.66 B1/4@0.56",
+          "bar": "G#m7b5"
+        },
+        {
+          "fl": "G#5/2@0.46;1) r/4",
+          "ep": "r/4 r/16 C#5/8@0.31 r/16 C#5/8@0.48 r/16 C#5/16@0.38 v2: C#3+G#3+B3+F#4/2@0.36;pedal=up r/4",
+          "bass": "C#2/2@0.56 r/4",
+          "bar": "tempoAt=96:68 C#9sus4"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "The cello answers",
+      "bars": [
+        {
+          "fl": "A#5/4.@0.616;(1 G#5/16@0.58 F#5/16@0.628 C#5/4@0.508",
+          "ep": "r/8 C#5/8@0.36 r/16 C#5/8@0.41 r/16 r/4 v2: F#2+C#3+G#3+A#3/2.@0.38;pedal=down",
+          "gtr": "r/8 C#4/8@0.532 F#4/8@0.52 G#4/8@0.52 E#4/4@0.508",
+          "bass": "F#2/2.@0.54",
+          "bar": "key={F# major} tempo=73 F#maj9"
+        },
+        {
+          "fl": "D#5/2@0.532;1) r/4",
+          "ep": "r/8 r/16 C#5/16@0.36 r/4 C#5/8@0.48 r/16 C#5/16@0.36 v2: B2+F#3+A#3+C#4/2.@0.38;pedal=change",
+          "gtr": "r/8 D#4/8@0.46 F#4/8@0.496 A#4/8@0.412 F#4/8@0.448 r/8",
+          "bass": "B1/2@0.58 r/4",
+          "bar": "Bmaj9"
+        },
+        {
+          "vc": "F#3/4.@0.52;(1 G#3/16@0.46 A#3/16@0.508 D#4/4@0.604",
+          "ep": "r/8 C#5/8@0.43 r/16 C#5/8@0.5 r/16 r/16 C#5/8@0.41 r/16 v2: G#2+D#3/2.@0.4;pedal=change v3: r/4 B3+F#4/2@0.3",
+          "gtr": "r/8 B3/8@0.388 D#4/8@0.448 F#4/8@0.556 B4/8@0.484 A#4/8@0.4",
+          "bass": "G#1/2.@0.56",
+          "bar": "G#m7"
+        },
+        {
+          "fl": "r/2 r/8 A#5/8@0.654;(1",
+          "vc": "C#4/2@0.592;1) r/4",
+          "ep": "r/16 C#5/8@0.38 r/16 r/16 C#6/8@0.29 r/16 r/8 C#5/8@0.46 v2: A#2+E#3/2.@0.38;pedal=change v3: r/4 G#3+C#4/2@0.28",
+          "gtr": "G#4/4.@0.58 E#4/8@0.484 C#4/8@0.448 E#4/8@0.484",
+          "bass": "A#1/2@0.56 E#2/4@0.48",
+          "bar": "A#m7"
+        },
+        {
+          "fl": "D#6/4.@0.78 C#6/16@0.71 B5/16@0.696 F#5/4@0.556",
+          "vc": "F#3/2.@0.46;(1",
+          "ep": "r/8 C#5/8@0.41 r/4 r/8 C#5/8@0.43 v2: B2+F#3+A#3+D#4/2.@0.42;pedal=change",
+          "gtr": "r/8 D#4/8@0.484 F#4/8@0.532 A#4/8@0.46 F#4/8@0.484 D#4/8@0.448",
+          "bass": "B1/2.@0.62",
+          "bar": "Bmaj7"
+        },
+        {
+          "fl": "G#5/2@0.58;1) r/4",
+          "vc": "G#3/2@0.508 A#3/4@0.94",
+          "ep": "r/8 r/16 C#5/16@0.41 r/4 C#5/8@0.5 r/16 C#5/16@0.38 v2: C#3+G#3+E#4/2.@0.4;pedal=change",
+          "gtr": "r/8 C#4/8@0.532 G#4/8@0.52 B4/8@0.436 G#4/4@0.484",
+          "bass": "E#2/2@0.6 C#2/4@0.54",
+          "bar": "C#7/E#"
+        },
+        {
+          "fl": "r/4. E#5/16@0.78;(1 F#5/16@0.752 B5/4@0.828",
+          "vc": "B3/4.@0.724 C#4/16@0.616 D#4/16@0.616 G#4/4@0.828",
+          "ep": "r/8 C#5/8@0.48 r/8 C#5/8@0.38 r/8 C#5/8@0.46 v2: C#3+G#3+B3+F#4/2.@0.42;pedal=change",
+          "gtr": "C#4+F#4+B4/2@0.28;arp=up r/4",
+          "bass": "C#2/2@0.64 G#1/4@0.54",
+          "bar": "C#9sus4"
+        },
+        {
+          "fl": "A#5/2.@0.628;1)",
+          "vc": "F#4/2@0.532;1) r/4",
+          "ep": "r/8 r/16 C#5/16@0.46 r/8 C#6/8@0.31 r/8 C#5/8@0.46 v2: F#2+C#3+A#3/2.@0.42;pedal=change v3: r/4 G#4/2@0.3",
+          "gtr": "r/8 C#4/8@0.556 F#4/8@0.568 A#4/8@0.472 G#4/8@0.496 F#4/8@0.484",
+          "bass": "F#2/2.@0.58",
+          "bar": "F#add9"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Back into the rain",
+      "bars": [
+        {
+          "vc": "A#3/4.@0.616;(1 G#3/16@0.472 F#3/16@0.436 C#3/4@0.604",
+          "ep": "r/8 C#5/8@0.41 r/8 r/16 C#5/16@0.41 r/8 C#5/8@0.36 v2: D#2+C#3/2.@0.38;pedal=change v3: r/4 F#3+A#3+E#4/2@0.24",
+          "gtr": "r/4 E#4/8@0.508 C#4/8@0.448 A#3/4@0.328",
+          "bass": "D#2/2@0.52 r/4",
+          "bar": "D#m9"
+        },
+        {
+          "fl": "r/4 F#5/4@0.496;(1 D#5/4@0.424",
+          "vc": "D#3/2@0.616;1) r/4",
+          "ep": "r/8 C#5/8@0.43 r/8 C#5/8@0.34 r/4 v2: B2+F#3+A#3+C#4/2.@0.34;pedal=change",
+          "gtr": "r/2 r/8 F#4/8@0.508",
+          "bar": "Bmaj9"
+        },
+        {
+          "fl": "C#5/2@0.364;1) r/4",
+          "ep": "r/4 r/16 C#6/8@0.29 r/16 C#5/8@0.46 r/16 C#5/16@0.38 v2: C#3+G#3+D#4/2.@0.34;pedal=change",
+          "gtr": "r/8 B3/8@0.352 F#4/8@0.472 B4/4.@0.412",
+          "bar": "tempoAt=96:69 C#9sus4"
+        }
+      ]
+    }
+  ]
+}

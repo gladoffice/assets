@@ -1,0 +1,285 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Kettle on Low",
+    "authors": [{"name": "Gemini 4 Neon xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 92, "key": "Bb major", "timeSig": [4, 4]},
+  "seed": 482917,
+  "form": ["a", "a2", "b", "a3"],
+  "tracks": [
+    {"id": "flute", "name": "Flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.045, "release": 0.14, "brightness": 0.2, "embouchure": 0.85, "breath": 0.07, "chiff": 0, "vibratoDepth": 5, "vibratoRate": 4.6}}, "mix": {"gainDb": 0.992, "pan": 0.06, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "nylon", "name": "Nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.24, "decay": 1.05, "release": 0.14, "pluckPosition": 0.3}}, "mix": {"gainDb": 1.992, "pan": 0.28, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "steel", "name": "Steel guitar", "kind": "notes", "instrument": {"preset": "steelGuitar", "params": {"brightness": 0.24, "decay": 1, "release": 0.14, "pluckPosition": 0.32}}, "mix": {"gainDb": 2.492, "pan": -0.26, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "piano", "name": "Piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.14, "decay": 1.05, "release": 0.22, "stretch": 0.2}}, "mix": {"gainDb": 1.492, "pan": 0.16, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.18, "decay": 3.4, "release": 0.12, "pluckPosition": 0.34, "cutoff": 1050, "damping": 0.44}}, "mix": {"gainDb": 3.492, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}},
+    {"id": "cajon_low", "name": "Cajon 1", "kind": "auto", "role": "drums", "pattern": "drums steps=0.62,0,0,0,0,0,0.22,0,0.48,0,0,0,0,0,0.18,0 pitch=60", "instrument": {"preset": "cajon", "params": {"pitch": 76, "decay": 0.68, "brightness": 0.22, "buzz": 0.08, "body": 0.9, "attack": 0.002, "release": 0.04}}, "mix": {"gainDb": 1.492, "pan": -0.04, "reverbSend": 0.04, "mute": false, "solo": false}},
+    {"id": "cajon_top", "name": "Cajon 2", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0.36,0,0,0,0,0,0,0,0.4,0,0,0 pitch=67", "instrument": {"preset": "cajon", "params": {"pitch": 118, "decay": 0.34, "brightness": 0.24, "buzz": 0.22, "body": 0.55, "attack": 0.002, "release": 0.03}}, "mix": {"gainDb": 4.992, "pan": 0.14, "reverbSend": 0.07, "mute": false, "solo": false}},
+    {"id": "shaker", "name": "Shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0.28,0,0.16,0,0.24,0,0.18,0,0.3,0,0.15,0,0.25,0,0.19,0", "instrument": {"preset": "shaker", "params": {"decay": 0.52, "brightness": 0.22, "level": 0.46}}, "mix": {"gainDb": 2.992, "pan": 0.32, "reverbSend": 0.06, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.05, "preDelayMs": 12, "damping": 0.72, "wet": 0.18},
+    "driveDb": 0.8,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: full warm bed with two-bar flute motif",
+      "bars": [
+        {
+          "flute": "F4/4@0.49 Bb4/2@0.51 C5/8@0.48 D5/8@0.52",
+          "steel": "Bb2/8@0.56 F3/8@0.37 C4/8@0.42 F3/8@0.35 Bb2/8@0.51 D4/8@0.42 F3/8@0.34 C4/8@0.37",
+          "piano": "D3+F3+C4/2.@0.42 C3+F3+Bb3/4@0.33",
+          "bass": "Bb1/2.@0.64 F2/4@0.48",
+          "bar": "Bbadd9"
+        },
+        {
+          "flute": "C5/4.@0.51 A4/8@0.44 F4/4@0.4 r/4",
+          "steel": "D3/8@0.55 C4/8@0.36 A3/8@0.41 F4/8@0.44 D3/8@0.46 A3/8@0.39 A3/8@0.36 C4/8@0.37",
+          "piano": "C3+F3+A3/2@0.41 r/8 D3+F3+A3/4.@0.31",
+          "bass": "D2/4.@0.62 D2/8@0.41 A2/2@0.48",
+          "bar": "Dm7"
+        },
+        {
+          "flute": "G4/4@0.48 C5/2@0.52 Bb4/8@0.47 G4/8@0.44",
+          "steel": "Eb3/8@0.58 G3/8@0.37 Bb3/8@0.44 G3/8@0.35 Eb3/8@0.51 C4/8@0.44 G3/8@0.34 Bb3/8@0.38",
+          "piano": "G3+Bb3+C4/2.@0.43 Eb3+G3+C4/4@0.3",
+          "bass": "Eb2/2.@0.64 Bb2/4@0.45",
+          "bar": "Eb6"
+        },
+        {
+          "flute": "F4/2.@0.44 r/4",
+          "steel": "D3/8@0.57 Bb3/8@0.37 F3/8@0.42 D4/8@0.43 D3/8@0.48 F4/8@0.36 F3/8@0.36 Bb3/8@0.37",
+          "piano": "D3+F3+Bb3/2@0.41 r/8 F3+Bb3/4.@0.33",
+          "bass": "D2/2@0.64 F2/4@0.48 Bb1/4@0.5",
+          "bar": "Bb/D"
+        },
+        {
+          "flute": "r/4 G4/4@0.47 D5/4@0.53 C5/8@0.49 Bb4/8@0.45",
+          "steel": "C3/8@0.55 G3/8@0.36 Bb3/8@0.43 G3/8@0.36 C3/8@0.5 D4/8@0.41 G3/8@0.35 Bb3/8@0.37",
+          "piano": "Eb3+G3+Bb3/2.@0.44 D3+G3+C4/4@0.34",
+          "bass": "C2/2.@0.64 G2/4@0.49",
+          "bar": "Cm9"
+        },
+        {
+          "flute": "Bb4/2@0.47 G4/4@0.47 A4/4@0.46",
+          "steel": "F2/8@0.54 C3/8@0.37 Bb3/8@0.42 C4/8@0.34 F2/8@0.49 C3/8@0.36 A3/8@0.41 C4/8@0.34",
+          "piano": "Eb3+G3+Bb3/2@0.43 r/8 C3+F3+A3/4.@0.33",
+          "bass": "F2/4.@0.63 F2/8@0.41 C2/2@0.48",
+          "bar": "F7sus4 F@3"
+        },
+        {
+          "flute": "Bb4/4.@0.49 D5/8@0.53 C5/4@0.49 Bb4/8@0.42 A4/8@0.44",
+          "steel": "G2/8@0.56 D3/8@0.34 F3/8@0.42 D3/8@0.32 G2/8@0.51 Bb3/8@0.44 D3/8@0.36 F3/8@0.37",
+          "piano": "D3+F3+Bb3/2.@0.42 F3+G3+Bb3/4@0.33",
+          "bass": "G1/2.@0.62 D2/4@0.47",
+          "bar": "Gm7"
+        },
+        {
+          "flute": "G4/4@0.46 Bb4/8@0.46 G4/8@0.43 F4/4@0.42 r/4",
+          "steel": "F2/8@0.58 G3/8@0.38 C3/8@0.39 Bb3/8@0.43 F2/8@0.48 Eb4/8@0.37 C3/8@0.36 G3/8@0.39",
+          "piano": "Eb3+G3+Bb3/2@0.43 r/8 F3+G3+Bb3/4.@0.32",
+          "bass": "F2/2@0.64 C3/4@0.47 A1/4@0.51",
+          "bar": "Eb/F"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': nylon guitar enters in quiet dialogue",
+      "bars": [
+        {
+          "flute": "F4/4@0.45 Bb4/2@0.5 D5/4@0.5",
+          "steel": "Bb2/8@0.55 C4/8@0.37 F3/8@0.38 D4/8@0.44 Bb2/8@0.5 F4/8@0.38 F3/8@0.37 C4/8@0.39",
+          "piano": "D3+F3+C4/2.@0.44 C3+F3+Bb3/4@0.32",
+          "bass": "Bb1/2.@0.62 F2/4@0.49",
+          "bar": "Bbadd9"
+        },
+        {
+          "flute": "C5/2@0.45 r/2",
+          "nylon": "r/2 A3/8@0.45 C4/8@0.48 A3/4@0.39",
+          "steel": "A2/8@0.54 D3/8@0.36 F3/8@0.41 D3/8@0.36 A2/8@0.49 C4/8@0.44 D3/8@0.33 F3/8@0.36",
+          "piano": "C3+F3+A3/2@0.41 r/8 C3+D3+A3/4.@0.34",
+          "bass": "A1/2@0.61 D2/4@0.5 G1/4@0.48",
+          "bar": "Dm7/A"
+        },
+        {
+          "nylon": "r/4 G3/8@0.4 Bb3/4.@0.45 D4/4@0.42",
+          "steel": "Eb3/8@0.57 Bb3/8@0.36 G3/8@0.39 D4/8@0.42 Eb3/8@0.47 F4/8@0.37 G3/8@0.36 Bb3/8@0.4",
+          "piano": "D3+G3+Bb3/2.@0.44 Eb3+G3+D4/4@0.3",
+          "bass": "Eb2/2.@0.65 Bb2/4@0.47",
+          "bar": "Ebmaj7"
+        },
+        {
+          "flute": "r/2 D5/8@0.46 C5/8@0.45 Bb4/4@0.44",
+          "nylon": "Bb3/4.@0.45 F3/8@0.37 D4/4@0.4 r/4",
+          "steel": "D3/8@0.57 F3/8@0.35 Bb3/8@0.41 F3/8@0.33 D3/8@0.51 D4/8@0.41 F3/8@0.34 Bb3/8@0.36",
+          "piano": "D3+F3+Bb3/2@0.4 r/8 F3+Bb3/4.@0.32",
+          "bass": "D2/4.@0.63 D2/8@0.41 F2/2@0.47",
+          "bar": "Bb/D"
+        },
+        {
+          "flute": "G4/4.@0.47 Bb4/8@0.5 D5/4@0.52 C5/4@0.46",
+          "steel": "C3/8@0.57 Bb3/8@0.35 G3/8@0.4 D4/8@0.42 C3/8@0.49 Eb4/8@0.37 G3/8@0.38 Bb3/8@0.38",
+          "piano": "Eb3+G3+Bb3/2.@0.44 D3+G3+C4/4@0.34",
+          "bass": "C2/2.@0.61 G2/4@0.48",
+          "bar": "Cm9"
+        },
+        {
+          "flute": "Bb4/2@0.48 r/2",
+          "nylon": "r/2 C4/8@0.42 Eb4/8@0.48 C4/4@0.41",
+          "steel": "Eb3/8@0.58 G3/8@0.35 Bb3/8@0.42 G3/8@0.32 Eb3/8@0.5 C4/8@0.43 G3/8@0.36 Bb3/8@0.37",
+          "piano": "G3+Bb3+C4/2@0.41 r/8 Eb3+G3+C4/4.@0.33",
+          "bass": "Eb2/4.@0.62 Eb2/8@0.41 Bb2/2@0.49",
+          "bar": "Eb6"
+        },
+        {
+          "nylon": "r/4 Bb3/4@0.46 D4/8@0.45 Bb3/8@0.4 G3/4@0.38",
+          "steel": "Bb2/8@0.54 G3/8@0.37 F3/8@0.4 D4/8@0.42 Bb2/8@0.49 F4/8@0.35 F3/8@0.34 G3/8@0.39",
+          "piano": "D3+G3+Bb3/2.@0.45 F3+G3+D4/4@0.33",
+          "bass": "Bb1/2.@0.63 F2/4@0.49",
+          "bar": "Bb6"
+        },
+        {
+          "flute": "r/2 F4/4@0.42 r/4",
+          "nylon": "r/4 G3/8@0.43 Bb3/8@0.44 Eb4/2@0.41",
+          "steel": "Bb2/8@0.54 F3/8@0.37 G3/8@0.41 D4/8@0.37 Bb2/8@0.5 F3/8@0.36 Ab3/8@0.39 Eb4/8@0.38",
+          "piano": "D3+G3+Bb3/2@0.39 r/8 Eb3+Ab3+Bb3/4.@0.33",
+          "bass": "Bb1/2@0.62 F2/4@0.46 Ab1/4@0.5",
+          "bar": "Bb6 Bb7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: flute rests while nylon guitar answers over subdominant lift",
+      "bars": [
+        {
+          "nylon": "r/4 G3/4@0.43 D4/4.@0.46 Bb3/8@0.42",
+          "steel": "Eb3/8@0.56 G3/8@0.38 D4/8@0.4 Bb3/8@0.33 G3/8@0.45 D4/8@0.38 Bb3/8@0.36 F4/8@0.37",
+          "piano": "D3+G3+Bb3/2.@0.45 Eb3+G3+D4/4@0.33",
+          "bass": "Eb2/2.@0.64 Bb2/4@0.45",
+          "bar": "Ebmaj7"
+        },
+        {
+          "nylon": "A3/2@0.41 r/8 C4/8@0.45 F4/4@0.41",
+          "steel": "D3/8@0.57 A3/8@0.35 C4/8@0.43 A3/8@0.34 D3/8@0.51 F4/8@0.41 A3/8@0.36 C4/8@0.38",
+          "piano": "C3+F3+A3/2@0.39 r/8 D3+F3+A3/4.@0.32",
+          "bass": "D2/2@0.6 A2/4@0.47 A1/4@0.52",
+          "bar": "Dm7"
+        },
+        {
+          "nylon": "r/8 Bb3/4@0.44 D4/8@0.45 Bb3/4@0.4 A3/4@0.4",
+          "steel": "G2/8@0.53 D3/8@0.37 Bb3/8@0.43 A3/8@0.36 D3/8@0.44 Bb3/8@0.4 A3/8@0.34 F4/8@0.39",
+          "piano": "F3+A3+Bb3/2.@0.43 D3+G3+A3/4@0.3",
+          "bass": "G1/2.@0.64 D2/4@0.47",
+          "bar": "Gm9"
+        },
+        {
+          "nylon": "r/2 G3/8@0.42 Bb3/8@0.41 D4/4@0.42",
+          "steel": "F2/8@0.54 Bb2/8@0.38 D3/8@0.43 Bb2/8@0.34 F2/8@0.49 G3/8@0.44 Bb2/8@0.36 D3/8@0.37",
+          "piano": "D3+G3+Bb3/2@0.41 r/8 F3+G3+Bb3/4.@0.34",
+          "bass": "F2/4.@0.61 F2/8@0.4 Bb2/2@0.49",
+          "bar": "Bb6/F"
+        },
+        {
+          "nylon": "r/4 G3/4@0.46 Eb4/4.@0.47 C4/8@0.39",
+          "steel": "Eb3/8@0.53 G3/8@0.35 C4/8@0.43 Bb3/8@0.35 G3/8@0.48 C4/8@0.39 Bb3/8@0.34 G4/8@0.37",
+          "piano": "G3+Bb3+C4/2.@0.44 Eb3+G3+C4/4@0.3",
+          "bass": "Eb2/2.@0.64 Bb2/4@0.48",
+          "bar": "Eb6"
+        },
+        {
+          "nylon": "A3/2@0.41 r/8 C4/8@0.41 F4/4@0.42",
+          "steel": "D3/8@0.55 A3/8@0.35 C4/8@0.41 A3/8@0.34 D3/8@0.52 F4/8@0.42 A3/8@0.37 C4/8@0.37",
+          "piano": "C3+F3+A3/2@0.4 r/8 D3+F3+A3/4.@0.33",
+          "bass": "D2/4.@0.63 D2/8@0.41 A2/2@0.5",
+          "bar": "Dm7"
+        },
+        {
+          "nylon": "r/8 Bb3/4@0.47 D4/8@0.48 Bb3/4@0.43 G3/4@0.41",
+          "steel": "C3/8@0.57 G3/8@0.35 D4/8@0.41 Bb3/8@0.35 G3/8@0.46 D4/8@0.38 Bb3/8@0.35 Eb4/8@0.37",
+          "piano": "Eb3+G3+Bb3/2.@0.42 D3+G3+C4/4@0.34",
+          "bass": "C2/2.@0.62 G2/4@0.47",
+          "bar": "Cm9"
+        },
+        {
+          "nylon": "r/2 Eb4/8@0.45 Bb3/8@0.4 G3/4@0.38",
+          "steel": "F2/8@0.54 C3/8@0.37 G3/8@0.43 C3/8@0.32 F2/8@0.51 Bb3/8@0.43 C3/8@0.36 G3/8@0.36",
+          "piano": "Eb3+G3+Bb3/2@0.41 r/8 F3+G3+Bb3/4.@0.34",
+          "bass": "F2/2@0.61 C3/4@0.48 A1/4@0.48",
+          "bar": "Eb/F"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A'': flute returns and turns around seamlessly into bar 1",
+      "bars": [
+        {
+          "flute": "F4/4@0.46 Bb4/2@0.54 C5/8@0.49 D5/8@0.51",
+          "steel": "Bb2/8@0.58 F3/8@0.35 C4/8@0.4 F3/8@0.36 Bb2/8@0.51 D4/8@0.44 F3/8@0.34 C4/8@0.38",
+          "piano": "D3+F3+C4/2.@0.43 C3+F3+Bb3/4@0.32",
+          "bass": "Bb1/2.@0.65 F2/4@0.46",
+          "bar": "Bbadd9"
+        },
+        {
+          "flute": "C5/4@0.48 D5/8@0.52 C5/8@0.47 A4/4@0.43 r/4",
+          "nylon": "r/2 C4/8@0.45 F4/8@0.47 C4/4@0.39",
+          "steel": "D3/8@0.58 C4/8@0.38 A3/8@0.41 F4/8@0.43 D3/8@0.5 A3/8@0.38 A3/8@0.38 C4/8@0.39",
+          "piano": "C3+F3+A3/2@0.41 r/8 D3+F3+A3/4.@0.33",
+          "bass": "D2/4.@0.62 D2/8@0.41 A2/2@0.48",
+          "bar": "Dm7"
+        },
+        {
+          "flute": "G4/4@0.46 C5/4.@0.55 Bb4/8@0.46 A4/8@0.44 G4/8@0.45",
+          "nylon": "r/4 G3/8@0.42 C4/4.@0.43 Eb4/4@0.42",
+          "steel": "Eb3/8@0.55 G3/8@0.36 Bb3/8@0.41 G3/8@0.33 Eb3/8@0.5 C4/8@0.43 G3/8@0.34 Bb3/8@0.39",
+          "piano": "G3+Bb3+C4/2.@0.41 Eb3+G3+C4/4@0.34",
+          "bass": "Eb2/2.@0.64 Bb2/4@0.47",
+          "bar": "Eb6"
+        },
+        {
+          "flute": "F4/2@0.47 Bb4/4@0.48 r/4",
+          "nylon": "Bb3/4.@0.44 F3/8@0.38 D4/4@0.38 r/4",
+          "steel": "D3/8@0.54 Bb3/8@0.37 F3/8@0.42 D4/8@0.44 D3/8@0.5 F4/8@0.37 F3/8@0.36 Bb3/8@0.37",
+          "piano": "D3+F3+Bb3/2@0.41 r/8 F3+Bb3/4.@0.34",
+          "bass": "D2/2@0.61 F2/4@0.47 Bb1/4@0.49",
+          "bar": "Bb/D"
+        },
+        {
+          "flute": "r/4 G4/8@0.45 Bb4/8@0.47 D5/4.@0.54 C5/8@0.48",
+          "steel": "C3/8@0.54 G3/8@0.34 Bb3/8@0.41 G3/8@0.35 C3/8@0.5 D4/8@0.41 G3/8@0.33 Bb3/8@0.37",
+          "piano": "Eb3+G3+Bb3/2.@0.43 D3+G3+C4/4@0.31",
+          "bass": "C2/2.@0.61 G2/4@0.45",
+          "bar": "Cm9"
+        },
+        {
+          "flute": "Bb4/4@0.47 A4/4@0.48 G4/4.@0.46 F4/8@0.43",
+          "steel": "G2/8@0.55 F3/8@0.38 D3/8@0.4 Bb3/8@0.42 G2/8@0.47 D4/8@0.37 D3/8@0.37 F3/8@0.38",
+          "piano": "D3+F3+Bb3/2@0.4 r/8 F3+G3+Bb3/4.@0.33",
+          "bass": "G1/4.@0.64 G1/8@0.41 D2/2@0.49",
+          "bar": "Gm7"
+        },
+        {
+          "flute": "G4/4@0.47 C5/4@0.52 Bb4/4@0.49 G4/4@0.45",
+          "steel": "Eb3/8@0.57 G3/8@0.35 Bb3/8@0.43 G3/8@0.32 Eb3/8@0.49 C4/8@0.43 G3/8@0.36 Bb3/8@0.39",
+          "piano": "G3+Bb3+C4/2.@0.44 Eb3+G3+C4/4@0.33",
+          "bass": "Eb2/2.@0.62 Bb2/4@0.45",
+          "bar": "Eb6"
+        },
+        {
+          "flute": "Bb4/4@0.49 G4/4@0.46 F4/4@0.42 r/4",
+          "steel": "F2/8@0.58 C3/8@0.37 G3/8@0.43 Bb3/8@0.36 F2/8@0.54 G3/8@0.36 Bb3/8@0.41 C4/8@0.4",
+          "piano": "Eb3+G3+Bb3/2@0.43 F3+G3+Bb3/2@0.38",
+          "bass": "F2/2@0.6 C2/4@0.46 A1/4@0.52",
+          "bar": "Eb/F"
+        }
+      ]
+    }
+  ]
+}

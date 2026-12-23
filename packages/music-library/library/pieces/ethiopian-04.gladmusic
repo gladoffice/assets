@@ -1,0 +1,240 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Velvet Bookmark",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 84, "key": "D minor", "timeSig": [4, 4]},
+  "seed": 40484,
+  "form": ["r1", "e1", "r2", "m", "r3", "coda"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: plucked strings (warm guitar, played like a krar)", "kind": "notes", "instrument": {"preset": "cleanGuitar", "params": {"brightness": 0.45, "decay": 7.5, "release": 0.35, "cutoff": 2700}}, "mix": {"gainDb": 2.233, "pan": -0.06, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "org", "name": "Warm organ", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 3, "d513": 0, "d8": 8, "d4": 3, "d223": 1, "d2": 0, "d135": 0, "d113": 0, "d1": 0, "attack": 0.09, "release": 0.35}}, "mix": {"gainDb": 3.733, "pan": -0.22, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "sq", "name": "Distant square", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"width": 0.5, "cutoff": 1300, "attack": 0.05, "release": 0.35, "vibratoDepth": 8, "vibratoRate": 4.6}}, "mix": {"gainDb": -8.267, "pan": 0.36, "reverbSend": 0.55, "mute": false, "solo": false}},
+    {"id": "vib", "name": "Vibraphone", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.32, "decay": 1.6, "release": 0.9, "noise": 0.02, "tremolo": 0.18, "tremoloRate": 3.2}}, "mix": {"gainDb": 1.733, "pan": 0.2, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.24, "decay": 7.5, "release": 0.16, "cutoff": 1200}}, "mix": {"gainDb": -1.767, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}},
+    {"id": "dr", "name": "Soft hand drum (djembe, tuned low)", "kind": "notes", "instrument": {"preset": "djembe", "params": {"pitch": 200, "decay": 1, "brightness": 0.3, "noise": 0.35}}, "mix": {"gainDb": 0.733, "pan": 0.1, "reverbSend": 0.16, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.2, "preDelayMs": 22, "damping": 0.6, "wet": 0.28},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.12
+  },
+  "sections": [
+    {
+      "id": "r1",
+      "name": "Refrain: the plucked strings alone",
+      "mix": {"lead": {"gainDb": -1}},
+      "bars": [
+        {
+          "lead": "A4/4.@0.468 D5/8@0.446 Bb4/8@0.499 A4/4.@0.452 v2: D3/2.@0.296 A3/4@0.187",
+          "bar": "Dm"
+        },
+        {
+          "lead": "F4/8@0.455 E4/8@0.359 F4/8@0.491 A4/2@0.499 r/8 v2: Bb2/2@0.296 F3/4@0.187 Bb3/4@0.218",
+          "bar": "Bbmaj7"
+        },
+        {
+          "lead": "Bb4/4.@0.53 A4/8@0.452 F4/8@0.473 E4/4.@0.335 v2: G2/2@0.296 E3/4@0.218 Bb3/4@0.187",
+          "bar": "Gm7 Em7b5@3"
+        },
+        {
+          "lead": "D4/8@0.4 E4/8@0.374 F4/8@0.491 E4/2@0.328 r/8 v2: A2/2@0.296 G3/4@0.187 r/4",
+          "org": "r/2 G3+D4/2@0.265;chordVel=0.265",
+          "bar": "A7sus4"
+        }
+      ]
+    },
+    {
+      "id": "e1",
+      "name": "Organ chorale, with the far square repeating the answers",
+      "mix": {"sq": {"gainDb": 2}},
+      "bars": [
+        {
+          "org": "E4/2@0.911 D4/4@0.468 C4/4@0.515 v2: F3+A3/1@0.425;chordVel=0.425",
+          "sq": "r/4. F5/8@0.357 E5/8@0.323 F5/8@0.374 A5/4~@0.442",
+          "bass": "F2/4.@0.527 C3/8@0.34 A2/2@0.425",
+          "bar": "Fmaj7"
+        },
+        {
+          "lead": "r/2 r/8 F3/8@0.221 Bb3/8@0.255 D4/8@0.357",
+          "org": "D4/2.@0.493 C4/4@0.535 v2: F3+Bb3/1@0.425;chordVel=0.425",
+          "sq": "A5/2@0.442 r/2",
+          "bass": "G2/2@0.527 C3/2@0.442",
+          "bar": "Gm7 C7sus4@3"
+        },
+        {
+          "lead": "C4/4.@0.272 r/8 r/2",
+          "org": "C4/2@0.555 D4/2@0.527 v2: E3+G3/2@0.425;chordVel=0.425 F3+A3/2@0.459;chordVel=0.459",
+          "sq": "r/4. D5/8@0.374 E5/8@0.357 F5/8@0.425 E5/4~@0.391",
+          "bass": "A2/2@0.527 Bb2/2@0.493",
+          "dr": "C2/16@0.3 r/16 r/16 r/16 r/16 r/16 E2/16@0.2 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "bar": "Am7 Bbmaj7@3"
+        },
+        {
+          "lead": "r/2. E4/8@0.374 F4/8@0.515",
+          "org": "E4/2@0.974 D4/2@0.459 v2: G3+Bb3/2@0.459;chordVel=0.459 G3+A3/2@0.408;chordVel=0.408",
+          "sq": "E5/4.@0.391 r/8 r/2",
+          "bass": "G2/2@0.527 A2/4@0.459 A1/4@0.425",
+          "dr": "C2/16@0.3 r/16 r/16 r/16 r/16 r/16 E2/16@0.2 r/16 r/16 r/16 r/16 r/16 r/16 r/16 E2/16@0.2 r/16",
+          "bar": "Gm6 A7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "name": "Refrain, with bass and hand drum",
+      "mix": {"org": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "lead": "F4+A4/4.@0.693;chordVel=0.594 D5/8@0.558 Bb4/8@0.612 A4/4.@0.567",
+          "org": "r/4 F3+A3+D4/4@0.396;chordVel=0.396,0.396 F3+A3+E4/2@0.432;chordVel=0.432,0.798",
+          "bass": "D2/4.@0.648 D2/8@0.378 A2/4.@0.504 r/8",
+          "dr": "C2/16@0.62 r/16 r/16 r/16 r/16 r/16 E2/16@0.36 r/16 r/16 r/16 r/16 r/16 C2/16@0.3 r/16 E2/16@0.2 r/16",
+          "bar": "Dm9"
+        },
+        {
+          "lead": "F4/8@0.567 E4/8@0.45 F4/8@0.609 A4/2@0.63 r/8",
+          "org": "r/4 F3+A3+D4/2.@0.414;chordVel=0.414,0.414",
+          "vib": "r/2. D5+F5/4@0.306;chordVel=0.306",
+          "bass": "Bb1/4.@0.63 F2/8@0.414 Bb2/4.@0.504 A2/8@0.396",
+          "dr": "C2/16@0.62 r/16 r/16 r/16 r/16 r/16 E2/16@0.36 r/16 r/16 r/16 E2/16@0.2 r/16 C2/16@0.3 r/16 r/16 r/16",
+          "bar": "Bbmaj7"
+        },
+        {
+          "lead": "Bb4/4.@0.648 D5/8@0.543 F5/8@0.488 E5/4.@0.454",
+          "org": "r/4 F3+Bb3+D4/4@0.414;chordVel=0.414,0.414 G3+Bb3+D4/2@0.45;chordVel=0.45,0.45",
+          "vib": "r/2 r/8 G4+E5/4.@0.288;chordVel=0.288",
+          "bass": "G2/4.@0.648 D2/8@0.414 E2/4.@0.558 G2/8@0.414",
+          "dr": "C2/16@0.62 r/16 r/16 r/16 r/16 r/16 E2/16@0.36 r/16 r/16 r/16 r/16 r/16 C2/16@0.3 r/16 E2/16@0.2 r/16",
+          "bar": "Gm7 Em7b5@3"
+        },
+        {
+          "lead": "D5/4.@0.515 Bb4/8@0.54 A4/4.@0.504 D4/8~@0.504",
+          "org": "r/4 G3+D4+E4/4@0.432;chordVel=0.432,0.798 G3+A3+D4/2@0.396;chordVel=0.396,0.396",
+          "bass": "A2/4.@0.612 E2/8@0.396 A1/4.@0.522 A2/8@0.414",
+          "dr": "C2/16@0.62 r/16 r/16 r/16 r/16 r/16 E2/16@0.36 r/16 E2/16@0.2 r/16 r/16 r/16 C2/16@0.3 r/16 E2/16@0.36 E2/16@0.2",
+          "bar": "A7sus4"
+        }
+      ]
+    },
+    {
+      "id": "m",
+      "name": "Middle: the head at half speed in the major form of the mode",
+      "mix": {"lead": {"gainDb": -3}, "org": {"gainDb": -2}, "sq": {"gainDb": 5}},
+      "bars": [
+        {
+          "lead": "D4/4@0.492 Gb3/8@0.282 B3/8@0.317 D4/8@0.41 Gb4/8@0.472 D4/8@0.39 B3/8@0.299",
+          "org": "Gb3+B3+D4/1@0.422;chordVel=0.422,0.422",
+          "sq": "A4/2.@0.493;(1 D5/4@0.563",
+          "vib": "r/2 Gb5/4@0.299 B4/4@0.264",
+          "bass": "G2/2.@0.563 D3/4@0.387",
+          "dr": "C2/16@0.3 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "bar": "Gmaj7"
+        },
+        {
+          "lead": "A3/8@0.317 D4/8@0.41 E4/8@0.387 Gb4/8@0.513 A4/4@0.475 E4/8@0.37 D4/8@0.39",
+          "org": "Gb3+A3+D4/2.@0.422;chordVel=0.422,0.422 E3+A3+D4/4@0.405;chordVel=0.405,0.405",
+          "sq": "B4/4@0.528 A4/2@0.493;1) r/4",
+          "vib": "r/2. D5/8@0.282 E5/8@0.317",
+          "bass": "Gb2/2.@0.546 A2/4@0.387",
+          "bar": "D/F#"
+        },
+        {
+          "lead": "G3/8@0.352 B3/8@0.387 D4/8@0.492 Gb4/8@0.554 B4/4@0.546 Gb4/8@0.513 D4/8@0.472",
+          "org": "G3+B3+D4/1@0.475;chordVel=0.475,0.475",
+          "sq": "Gb5/4@0.581;(1 E5/4@0.546 Gb5/4@0.616 A5/4~@0.686",
+          "vib": "B5/2@0.334 r/2",
+          "bass": "E2/2.@0.581 B2/4@0.44",
+          "bar": "Em9"
+        },
+        {
+          "lead": "G3/8@0.37 Bb3/8@0.405 D4/8@0.513 F4/8@0.575 D4/8@0.472 r/8 E4/8@0.44 F4/8@0.595",
+          "org": "F3+Bb3+D4/2.@0.44;chordVel=0.44,0.44 G3+A3+D4/4@0.422;chordVel=0.422,0.422",
+          "sq": "A5/2@0.686 Bb5/4@0.598 A5/4@0.51;1)",
+          "vib": "r/2 D5/2@0.264",
+          "bass": "G2/2.@0.563 A2/4@0.493",
+          "dr": "r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 E2/16@0.2 r/16 E2/16@0.36 r/16",
+          "bar": "ramp=78:1 Gm9 A7sus4@4"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "name": "Refrain over new harmony, then the climb",
+      "mix": {"org": {"gainDb": -1.5}, "sq": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "lead": "D4+A4/4.@0.857;chordVel=0.735 Bb4/16@0.483;acciaccatura D5/8@0.717 Bb4/8@0.777 A4/4.@0.704",
+          "org": "D4/2@0.588 C4/2@0.637 v2: F3+Bb3/1@0.525;chordVel=0.525",
+          "bass": "Bb2/4.@0.777 F2/8@0.504 Bb2/4@0.63 D3/4@0.525",
+          "dr": "C2/16@0.62 r/16 r/16 r/16 r/16 r/16 E2/16@0.36 r/16 r/16 E2/16@0.2 E2/16@0.2 r/16 C2/16@0.3 r/16 E2/16@0.2 r/16",
+          "bar": "tempo=84 Bbmaj7"
+        },
+        {
+          "lead": "F4/8@0.71 E4/8@0.567 F4/8@0.771 A4/2@0.777 r/8",
+          "org": "C4/2@0.661 D4/4@0.588 C4/4@0.637 v2: F3+A3/1@0.525;chordVel=0.525",
+          "sq": "r/2 F5/8@0.504 E5/8@0.462 F5/8@0.525 A5/8~@0.609",
+          "bass": "A2/4.@0.756 C3/8@0.504 F2/4.@0.63 A2/8@0.462",
+          "dr": "C2/16@0.62 r/16 r/16 r/16 r/16 r/16 E2/16@0.36 r/16 r/16 r/16 E2/16@0.2 r/16 C2/16@0.3 r/16 E2/16@0.36 r/16",
+          "bar": "F/A"
+        },
+        {
+          "lead": "Bb4/4.@0.819 A4/8@0.693 F4/8@0.735 E4/4.@0.588",
+          "org": "D4/1@0.588 v2: F3+Bb3/2@0.546;chordVel=0.546 G3+Bb3/2@0.546;chordVel=0.546",
+          "sq": "A5/4.@0.609 r/8 r/2",
+          "vib": "r/2. D5+G5/4@0.315;chordVel=0.315",
+          "bass": "G2/4.@0.756 D3/8@0.504 E2/4.@0.672 E2/8@0.462",
+          "dr": "C2/16@0.62 r/16 r/16 r/16 r/16 r/16 E2/16@0.36 r/16 r/16 E2/16@0.2 E2/16@0.2 r/16 C2/16@0.3 r/16 E2/16@0.2 r/16",
+          "bar": "Gm7 Em7b5@3"
+        },
+        {
+          "lead": "D4/8@0.661 E4/8@0.609 F4/8@0.783 A4/4@0.777 D5/8@0.651 F5/8@0.504 A5/8~@0.98",
+          "org": "D4/2@0.609 C4/2@0.686 v2: F3+A3/1@0.567;chordVel=0.567",
+          "bass": "F2/4.@0.777 A2/8@0.546 D3/4.@0.672 F2/8@0.525",
+          "dr": "C2/16@0.62 r/16 r/16 r/16 r/16 r/16 E2/16@0.36 r/16 r/16 E2/16@0.2 E2/16@0.2 r/16 C2/16@0.3 r/16 E2/16@0.36 E2/16@0.2",
+          "bar": "Dm/F"
+        },
+        {
+          "lead": "A5/4@0.98 F5/8@0.53 E5/8@0.49 D5/8@0.584 Bb4/8@0.672 A4/8@0.609 F4/8@0.637",
+          "org": "F3+Bb3+D4/2@0.609;chordVel=0.609,0.609 G3+A3+D4/2@0.525;chordVel=0.525,0.525",
+          "vib": "A5/2@0.378 r/2",
+          "bass": "G2/2@0.777 A2/4@0.609 A1/4@0.546",
+          "dr": "C2/16@0.62 r/16 r/16 r/16 r/16 r/16 r/16 r/16 C2/16@0.3 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "bar": "Gm9 A7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: the head an octave lower, alone",
+      "mix": {"lead": {"gainDb": -1}, "org": {"gainDb": -1}, "sq": {"gainDb": 1}},
+      "bars": [
+        {
+          "lead": "E4/4@0.416 D4/2.@0.429",
+          "org": "F3+A3+D4/2.@0.352;chordVel=0.352,0.352 r/4",
+          "sq": "r/2 D5/8@0.32 E5/8@0.296 F5/8@0.336 E5/8~@0.304",
+          "bass": "Bb1/1@0.48",
+          "dr": "C2/16@0.3 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "bar": "ramp=76:1 Bbmaj7"
+        },
+        {
+          "lead": "A3/4.@0.368 D4/8@0.578 Bb3/8@0.384 A3/4.@0.304 v2: G2/1@0.256",
+          "sq": "E5/4.@0.304 r/8 r/2",
+          "bar": "ramp=64:2 Gm6"
+        },
+        {
+          "lead": "F3/8@0.272 E3/8@0.224 D3/2.@0.272",
+          "org": "r/4 F3+A3+E4/2.@0.288;chordVel=0.288,0.532",
+          "vib": "r/2 A4+E5/2@0.192;chordVel=0.192",
+          "bass": "r/4 D2/2.@0.4",
+          "bar": "Dmadd9"
+        }
+      ]
+    }
+  ]
+}

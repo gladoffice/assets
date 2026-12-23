@@ -1,0 +1,215 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Spore Shadows",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 63, "key": "D minor", "timeSig": [3, 4]},
+  "seed": 20263,
+  "form": ["a", "b", "c"],
+  "tracks": [
+    {"id": "mar", "name": "Main melody: marimba", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.42, "decay": 2, "release": 0.9}}, "mix": {"gainDb": 7.206, "pan": 0.08, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "vla", "name": "Viola", "kind": "notes", "instrument": {"preset": "viola", "params": {"brightness": 0.42, "release": 0.6}}, "mix": {"gainDb": 3.206, "pan": -0.3, "reverbSend": 0.38, "mute": false, "solo": false}},
+    {"id": "low", "name": "Low marimba", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.3, "decay": 1.8, "release": 0.6}}, "mix": {"gainDb": 5.206, "pan": 0.22, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "str", "name": "Strings, muted, far back", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.3, "release": 1.2}}, "mix": {"gainDb": -3.794, "pan": 0.12, "reverbSend": 0.55, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, bowed", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4, "release": 0.6}}, "mix": {"gainDb": 4.206, "pan": 0, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "wall", "name": "Far wall: woodblock taps", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"size": 9, "brightness": 0.3}}, "mix": {"gainDb": 1.206, "pan": 0.62, "reverbSend": 1, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 3.1, "preDelayMs": 32, "damping": 0.5, "wet": 0.45},
+    "driveDb": 1.5,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.15
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: three notes and their shadow",
+      "bars": [
+        {
+          "mar": "A4/4@0.26 E5/4@0.35 F4+F5/4~@0.31;chordVel=0.37",
+          "bass": "D2/2.~@0.6",
+          "bar": "Dm9"
+        },
+        {
+          "mar": "F4+F5/2.@0.31;chordVel=0.37",
+          "vla": "r/4 F4/4@0.32;(1 Bb3/4@0.23",
+          "bass": "D2/2@0.6 r/4",
+          "wall": "C4/8@0.4 r/8 r/2",
+          "bar": "Dm"
+        },
+        {
+          "mar": "A4/4@0.27 E5/4@0.39 G4+G5/4~@0.36;chordVel=0.47",
+          "vla": "A3/2.@0.17;1)",
+          "bass": "C2/2.~@0.44",
+          "bar": "Am7/C"
+        },
+        {
+          "mar": "G4+G5/2.@0.36;chordVel=0.47",
+          "vla": "r/4 G4/4@0.6;(1 C4/4@0.33",
+          "bass": "C2/2.@0.44",
+          "wall": "C4/8@0.36 r/8 C4/8@0.46 r/8 r/4",
+          "bar": "C"
+        },
+        {
+          "mar": "A4/8@0.29 E5/8@0.43 A4+A5/4.@0.47;chordVel=0.68 G5/8@0.54",
+          "vla": "Bb3/2@0.24;1) r/4",
+          "low": "r/4 F3/8@0.25 A3/8@0.24 D4/4@0.24",
+          "str": "D4+F4/2.@0.2;chordVel=0.21",
+          "bass": "Bb1/2.@0.41",
+          "bar": "Bbmaj7"
+        },
+        {
+          "mar": "F4+F5/4.@0.43;chordVel=0.49 E5/8@0.35 C5/4@0.25",
+          "vla": "r/4 A3/4@0.22;(1 C4/4@0.39",
+          "low": "r/4 F3/8@0.24 A3/8@0.23 C4/4@0.22",
+          "str": "C4+F4/2.@0.3;chordVel=0.23",
+          "bass": "A1/2@0.5 C2/4@0.45",
+          "bar": "Fmaj7/A"
+        },
+        {
+          "mar": "D4+D5/4.@0.33;chordVel=0.37 C#5/8@0.27 Bb4/4@0.29",
+          "vla": "E4/2@0.42 D4/4@0.43",
+          "low": "r/4 G3/8@0.23 Bb3/8@0.22 D4/4@0.2",
+          "str": "Bb3+D4/2.@0.27;chordVel=0.26",
+          "bass": "G1/2.@0.62",
+          "bar": "Gm6"
+        },
+        {
+          "mar": "A3+A4/2.@0.26;chordVel=0.27",
+          "vla": "C#4/2.@0.33;1)",
+          "str": "A3+E4/2.@0.24;chordVel=0.25",
+          "bass": "A1/2@0.46 A2/4@0.6",
+          "bar": "A7"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the shadow asks, the marimba answers",
+      "bars": [
+        {
+          "vla": "D4/4@0.49;(1 A4/4@0.71 Bb4/4@0.76",
+          "low": "Eb3/8@0.3;3:2/8 Bb3/8@0.22 D4/8@0.23 G3/8@0.26;3:2/8 Bb3/8@0.22 D4/8@0.24 Eb4/8@0.25;3:2/8 D4/8@0.2 Bb3/8@0.21",
+          "str": "G4+D5/2.@0.15;chordVel=0.3",
+          "bass": "Eb2/2.@0.6",
+          "bar": "Ebmaj7"
+        },
+        {
+          "mar": "r/4 Bb5/4@0.4 Eb5/4@0.32",
+          "vla": "Bb4/4.@0.71 A4/8@0.63 G4/4@0.24;1)",
+          "low": "C3/8@0.39;3:2/8 G3/8@0.24 Bb3/8@0.24 D4/8@0.23;3:2/8 Bb3/8@0.21 G3/8@0.22 r/4",
+          "str": "G4+D5/2@0.15;chordVel=0.31 r/4",
+          "bass": "C2/2.@0.5",
+          "bar": "Cm9"
+        },
+        {
+          "mar": "D4+D5/2.@0.29;chordVel=0.33",
+          "vla": "C4/4@0.44;(1 G4/4@0.61 Ab4/4@0.85",
+          "low": "r/8;3:2/8 Eb3/8@0.24 G3/8@0.27 C4/8@0.23;3:2/8 G3/8@0.24 C4/8@0.21 Eb4/8@0.25;3:2/8 C4/8@0.2 G3/8@0.23",
+          "str": "G4+C5/2.@0.15;chordVel=0.31",
+          "bass": "Ab1/2.@0.6",
+          "bar": "Abmaj7"
+        },
+        {
+          "mar": "r/4 Ab5/4@0.41 C#5/4@0.33",
+          "vla": "Ab4/4.@0.83 G4/8@0.27 F4/4@0.28;1)",
+          "low": "F3/8@0.29;3:2/8 Ab3/8@0.23 Eb4/8@0.23 C4/8@0.21;3:2/8 Ab3/8@0.22 G3/8@0.22 r/4",
+          "str": "F4+C5/2@0.19;chordVel=0.31 r/4",
+          "bass": "F2/2.@0.6",
+          "bar": "Fm9"
+        },
+        {
+          "mar": "C4+C5/2.@0.3;chordVel=0.32",
+          "vla": "F4/4@0.39;(1 C5/4@0.55 C#5/4@0.59",
+          "low": "C#3/8@0.34;3:2/8 Ab3/8@0.25 C4/8@0.23 F3/8@0.28;3:2/8 Ab3/8@0.26 C4/8@0.25 Eb4/8@0.29;3:2/8 C4/8@0.24 Ab3/8@0.26",
+          "str": "F4+Ab4/2.@0.21;chordVel=0.25",
+          "bass": "C#2/2.@0.59",
+          "bar": "Dbmaj7"
+        },
+        {
+          "mar": "r/8 E4/8@0.28 G4/8@0.3 A4/8@0.35 C#5/8@0.42 E5/8@0.55",
+          "vla": "C#5/4@0.57 C#5/4@0.48;1) r/4",
+          "low": "C#3/8@0.32;3:2/8 G3/8@0.27 Bb3/8@0.26 r/2",
+          "str": "E4+G4/2.@0.26;chordVel=0.15",
+          "bass": "C#2/2.@0.59",
+          "bar": "A7/C#"
+        },
+        {
+          "mar": "Bb4+Bb5/4@0.59;chordVel=0.72 A5/8@0.72 G5/8@0.52 E5/8@0.41 C#5/8@0.28",
+          "bass": "A1/2.@0.5",
+          "bar": "ramp=57:1 A7b9"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "A again: both from one note, the wall counts to three",
+      "bars": [
+        {
+          "mar": "A3+A4/4@0.26;chordVel=0.27 E4+E5/4@0.29;chordVel=0.37 F4+F5/4~@0.43;chordVel=0.49",
+          "vla": "A4/4@0.69;(1 D4/4@0.46 C4/4@0.46",
+          "bass": "D2/2.~@0.6",
+          "bar": "tempo=63 Dm9"
+        },
+        {
+          "mar": "F4+F5/2.@0.43;chordVel=0.49",
+          "vla": "C4/2@0.4 B3/4@0.28;1)",
+          "low": "r/4 A3/8@0.2 E4/8@0.2 F4/4@0.23",
+          "bass": "D2/2.@0.6",
+          "wall": "C4/8@0.44 r/8 r/2",
+          "bar": "Dm7 Bm7b5/D@3"
+        },
+        {
+          "mar": "A3+A4/4@0.27;chordVel=0.28 E4+E5/4@0.32;chordVel=0.41 G4+G5/4@0.49;chordVel=0.62",
+          "vla": "A4/4@0.45;(1 D4/4@0.48 Bb3/4@0.29",
+          "bass": "Bb1/2.~@0.41",
+          "bar": "Gm6/Bb"
+        },
+        {
+          "mar": "r/4 A4/8@0.22 E5/8@0.27 G5/4@0.36",
+          "vla": "Bb3/2@0.26 C4/4@0.4;1)",
+          "str": "Bb3+D4/2.@0.25;chordVel=0.22",
+          "bass": "Bb1/2.@0.41",
+          "wall": "C4/8@0.42 r/8 C4/8@0.52 r/8 r/4",
+          "bar": "Gm7/Bb"
+        },
+        {
+          "mar": "A4/8@0.35 E5/8@0.54 Bb4+Bb5/4.@0.74;chordVel=0.91 A5/8@0.74",
+          "vla": "D4/4@0.55;(1 G4/2@0.75",
+          "low": "r/4 G3/8@0.29;3:2/8 D4/8@0.23 F4/8@0.26 Bb3/8@0.27;3:2/8 F4/8@0.25 D4/8@0.23",
+          "str": "Bb3+F4/2.@0.3;chordVel=0.24",
+          "bass": "G1/2@0.74 D2/4@0.6",
+          "bar": "Gm9"
+        },
+        {
+          "mar": "G4+G5/4.@0.54;chordVel=0.69 F5/8@0.39 D5/4@0.33",
+          "vla": "Bb4/2@0.76 A4/4@0.71",
+          "low": "E3/8@0.27;3:2/8 Bb3/8@0.25 D4/8@0.24 G3/8@0.27;3:2/8 Bb3/8@0.24 D4/8@0.22 E4/8@0.24;3:2/8 D4/8@0.19 Bb3/8@0.2",
+          "str": "Bb3+E4/2.@0.29;chordVel=0.31",
+          "bass": "E2/2.@0.6",
+          "bar": "Em7b5"
+        },
+        {
+          "mar": "E4+E5/4.@0.4;chordVel=0.5 C#5/8@0.28 Bb3+Bb4/4@0.27;chordVel=0.27",
+          "vla": "G4/2@0.27 E4/4@0.36",
+          "low": "r/4 E3/8@0.2 G3/8@0.22 r/4",
+          "str": "A3+C#4/2.@0.26;chordVel=0.31",
+          "bass": "A1/2.@0.49",
+          "bar": "A7b9"
+        },
+        {
+          "mar": "r/2.",
+          "vla": "C#4/2@0.29;1) r/4",
+          "str": "A3+E4/2@0.24;chordVel=0.23 r/4",
+          "bass": "A1/2.@0.42",
+          "wall": "C4/8@0.44 r/8 C4/8@0.54 r/8 C4/8@0.66 r/8",
+          "bar": "A7"
+        }
+      ]
+    }
+  ]
+}

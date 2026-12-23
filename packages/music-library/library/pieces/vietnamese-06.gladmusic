@@ -1,0 +1,389 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Thread of Rain Encore",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 84, "key": "B minor", "timeSig": [2, 4]},
+  "seed": 60684,
+  "form": ["drips", "thread", "ripples", "clearing", "longest", "settle"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: square lead", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"width": 0.5, "cutoff": 2400, "attack": 0.018, "release": 0.16, "vibratoDepth": 9, "vibratoRate": 4.8}}, "mix": {"gainDb": -4.134, "pan": -0.04, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "flute", "name": "Bamboo flute (sao truc)", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.05, "release": 0.22, "brightness": 0.38, "breath": 0.16, "vibratoDepth": 11, "vibratoRate": 4.7}}, "mix": {"gainDb": 3.366, "pan": 0.22, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "zither", "name": "Zither (dan tranh)", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.6, "decay": 5.5, "release": 0.5, "body": 0.4, "detune": 2}}, "mix": {"gainDb": 2.366, "pan": 0.34, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "bamboo", "name": "Bamboo xylophone (dan t'rung)", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.36, "decay": 1.8, "release": 0.4, "noise": 0.02}}, "mix": {"gainDb": 3.066, "pan": -0.3, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "strings", "name": "Strings, far back", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.32, "release": 0.8, "vibrato": 8}}, "mix": {"gainDb": -3.134, "pan": 0, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.22, "cutoff": 1300}}, "mix": {"gainDb": -1.134, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}},
+    {"id": "block", "name": "Foot clapper (song loan)", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"brightness": 0.35}}, "mix": {"gainDb": 0.866, "pan": 0.12, "reverbSend": 0.24, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.9, "preDelayMs": 22, "damping": 0.52, "wet": 0.22},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "drips",
+      "name": "Intro: bamboo drips alone",
+      "bars": [
+        {
+          "bamboo": "B2/8.@0.5 F#3/8.@0.37 C#4/8@0.42",
+          "bar": "Bm9"
+        },
+        {
+          "bamboo": "B2/16@0.5 F#3/8.@0.38 D4/8.@0.48 C#4/16@0.34",
+          "bar": "Bm9"
+        }
+      ]
+    },
+    {
+      "id": "thread",
+      "name": "A1: three drops, a thread of a sixth, then a seventh",
+      "mix": {"lead": {"gainDb": -1}},
+      "bars": [
+        {
+          "lead": "r/8 F#4/8@0.42;staccato F#4/8@0.47;staccato F#4/8@0.54",
+          "bamboo": "B2+F#3/8@0.5 r/16 C#4/16@0.36 D4/8@0.46 r/8",
+          "bar": "Bm9"
+        },
+        {
+          "lead": "D5/4.@0.68 E5/8@0.58",
+          "bamboo": "G2/8.@0.54 D3/8.@0.4 A3/8@0.46",
+          "bar": "Gmaj7"
+        },
+        {
+          "lead": "B4/4.@0.55 A4/8@0.48",
+          "bamboo": "A2/16@0.5 E3/8.@0.38 C#4/8.@0.48 B3/16@0.34",
+          "bar": "Aadd9"
+        },
+        {
+          "lead": "F#4/4.@0.46 r/8",
+          "zither": "r/8 F#5/8@0.4 F#5/8@0.45 F#5/8@0.52",
+          "bamboo": "F#2/8@0.46 E3/16@0.33 A3/16@0.37 C#4/8@0.46 A3/16@0.35 E3/16@0.31",
+          "bar": "F#m7"
+        },
+        {
+          "lead": "r/8 F#4/8@0.44;staccato F#4/8@0.5;staccato F#4/8@0.58",
+          "zither": "B5/4.@0.58 A5/8@0.42",
+          "bamboo": "E2+D3/8@0.5 r/16 G3/16@0.36 B3/8@0.46 r/8",
+          "bar": "Em9"
+        },
+        {
+          "lead": "E5/4@0.74 F#5/16@0.64 E5/16@0.6 D5/8@0.62",
+          "bamboo": "A2/8.@0.57 E3/8.@0.42 G3/8@0.48",
+          "bar": "A7sus4"
+        },
+        {
+          "lead": "B4/4@0.58 A4/8@0.52 F#4/8@0.47",
+          "bamboo": "D3/16@0.5 A3/8.@0.38 F#4/8.@0.48 C#4/16@0.34",
+          "bar": "Dmaj7"
+        },
+        {
+          "lead": "E4/4.@0.48 r/8",
+          "zither": "r/8 A4/16@0.36 B4/16@0.4 C#5/16@0.45 E5/16@0.49 F#5/16@0.54 B5/16@0.58",
+          "bamboo": "F#2+E3/8@0.45 r/16 B3/16@0.32 C#4/8@0.41 r/8",
+          "bar": "F#7sus4"
+        }
+      ]
+    },
+    {
+      "id": "ripples",
+      "name": "A2: an octave; bass and zither ripples",
+      "bars": [
+        {
+          "lead": "r/8 F#4/8@0.48;staccato F#4/16@0.52 F#4/16@0.55 F#4/8@0.62",
+          "zither": "B4+F#5+C#6/2@0.45;arp=up",
+          "bamboo": "r/8 B3/16@0.34 C#4/16@0.38 D4/8@0.43 B3/8@0.31",
+          "bass": "B1/4.@0.6 F#2/8@0.44",
+          "bar": "Bm9"
+        },
+        {
+          "lead": "E5/16@0.5;acciaccatura F#5/4.@0.82 E5/8@0.68",
+          "zither": "r/8 B4/16@0.36 D5/16@0.39 A5/16@0.43 B5/16@0.46 A5/16@0.4 D5/16@0.34",
+          "bamboo": "r/16 D3/16@0.34 G3/8@0.4 r/16 B3/16@0.34 D4/8@0.41",
+          "bass": "G2/4.@0.6 D2/8@0.44",
+          "block": "r/8 C4/8@0.3 r/8 C4/16@0.24 C4/16@0.28",
+          "bar": "Gmaj7"
+        },
+        {
+          "lead": "D5/8@0.66 E5/8@0.68 B4/4@0.58",
+          "zither": "r/4 A4/16@0.36 D5/16@0.39 F#5/16@0.43 A5/16@0.46",
+          "bamboo": "r/8 A3/16@0.34 D4/16@0.38 E4/8@0.43 A3/8@0.31",
+          "bass": "F#2/4@0.58 A2/8@0.44 F#2/8@0.48",
+          "block": "r/8 C4/8@0.3 r/4",
+          "bar": "D/F#"
+        },
+        {
+          "lead": "A4/4@0.52 r/8 B4/8@0.54",
+          "zither": "r/8 A4/16@0.36 C#5/16@0.4 E5/16@0.43 A5/16@0.47 B5/16@0.5 C#6/16@0.54",
+          "bamboo": "r/16 E3/16@0.32 A3/8@0.37 r/16 C#4/16@0.32 E4/8@0.39",
+          "bass": "A2/4.@0.58 A2/8@0.42",
+          "block": "r/4 C4/8@0.44 r/8",
+          "bar": "A"
+        },
+        {
+          "lead": "D5/4@0.66 E5/8@0.7 F#5/8@0.76",
+          "zither": "D6/4.@0.56 B5/8@0.4",
+          "bamboo": "r/8 G3/16@0.36 B3/16@0.39 D4/8@0.45 G3/8@0.32",
+          "bass": "E2/4.@0.62 B2/8@0.46",
+          "block": "r/8 C4/8@0.3 r/8 C4/16@0.24 C4/16@0.28",
+          "bar": "Em7"
+        },
+        {
+          "lead": "E5/4@0.74 D5/16@0.62 C#5/16@0.6 A4/8@0.56",
+          "zither": "r/8 A4/16@0.36 C#5/16@0.39 F#5/16@0.43 A5/16@0.46 F#5/16@0.4 C#5/16@0.34",
+          "bamboo": "r/16 E3/16@0.36 A3/8@0.41 r/16 C#4/16@0.36 E4/8@0.43",
+          "bass": "F#2/4.@0.62 C#3/8@0.44",
+          "block": "r/8 C4/8@0.3 r/4",
+          "bar": "F#m7"
+        },
+        {
+          "lead": "B4/8@0.6 D5/8@0.66 C#5/8@0.6 A4/8@0.52",
+          "zither": "r/4 E5/16@0.38 A5/16@0.43 C#6/16@0.47 E6/16@0.52",
+          "bamboo": "r/8 D4/8@0.42 r/8 C#4/16@0.36 E4/16@0.42",
+          "bass": "G2/4@0.62 A2/4@0.62",
+          "bar": "G A@2"
+        },
+        {
+          "lead": "B4/4.@0.56 r/8",
+          "flute": "r/4 r/8 A4/8@0.46",
+          "zither": "F#6/8@0.56 D6/16@0.44 B5/16@0.4 F#5/8@0.38 r/8",
+          "bamboo": "F#3/8.@0.45 B3/8.@0.34 C#4/8@0.39",
+          "bass": "B2/4@0.6 B1/4@0.5",
+          "block": "r/4 C4/8@0.44 r/8",
+          "bar": "Bm"
+        }
+      ]
+    },
+    {
+      "id": "clearing",
+      "name": "B: the flute sings in G, then the lead climbs",
+      "bars": [
+        {
+          "flute": "B4/8@0.54 D5/8@0.6 E5/8@0.64 G5/8@0.7",
+          "zither": "B4/8@0.36;3:2/8 D5/8@0.39 A5/8@0.43 B5/8@0.46;3:2/8 A5/8@0.4 D5/8@0.34",
+          "strings": "D3+A3+B3/2@0.36",
+          "bass": "G2/2@0.58",
+          "bar": "Gadd9"
+        },
+        {
+          "flute": "A5/4.@0.8 F#5/8@0.68",
+          "zither": "A4/8@0.36;3:2/8 D5/8@0.39 F#5/8@0.41 A5/8@0.44;3:2/8 F#5/8@0.39 D5/8@0.34",
+          "strings": "D3+A3+D4/2@0.4",
+          "bass": "F#2/2@0.56",
+          "bar": "D/F#"
+        },
+        {
+          "flute": "G5/8@0.72 E5/8@0.63 D5/8@0.58 B4/8@0.53",
+          "zither": "B4/8@0.36;3:2/8 D5/8@0.39 G5/8@0.41 B5/8@0.44;3:2/8 G5/8@0.39 D5/8@0.34",
+          "strings": "D3+G3+B3/2@0.4",
+          "bass": "E2/2@0.56",
+          "bar": "Em7"
+        },
+        {
+          "flute": "D5/4.@0.6 r/8",
+          "zither": "B4/8@0.38;3:2/8 F#5/8@0.43 A5/8@0.47 D6/8@0.52;3:2/8 A5/8@0.44 F#5/8@0.36",
+          "strings": "D3+F#3+B3/2@0.38",
+          "bass": "D2/4.@0.56 D2/8@0.44",
+          "bar": "Bm7/D"
+        },
+        {
+          "lead": "r/8 B4/8@0.46;staccato B4/8@0.52;staccato B4/8@0.6",
+          "flute": "E5/2@0.42",
+          "zither": "B4/8@0.36;3:2/8 E5/8@0.39 G5/8@0.41 B5/8@0.44;3:2/8 G5/8@0.39 E5/8@0.34",
+          "strings": "E3+G3+B3/2@0.42",
+          "bass": "C2/2@0.6",
+          "bar": "Cmaj7"
+        },
+        {
+          "lead": "G5/4.@0.8 E5/8@0.66",
+          "flute": "D5/2@0.44",
+          "zither": "B4/8@0.38;3:2/8 D5/8@0.41 A5/8@0.45 D6/8@0.48;3:2/8 A5/8@0.42 D5/8@0.36",
+          "bamboo": "r/4 r/8 D4/8@0.4",
+          "strings": "D3+G3+D4/2@0.46",
+          "bass": "B1/4.@0.6 B1/8@0.46",
+          "bar": "G/B"
+        },
+        {
+          "lead": "D5/8@0.66 E5/8@0.72 G5/8@0.79 A5/8@0.86",
+          "flute": "A4/4@0.48 D5/4@0.56",
+          "zither": "A4/8@0.4;3:2/8 D5/8@0.44 E5/8@0.47 A5/8@0.51;3:2/8 D6/8@0.54 E6/8@0.58",
+          "bamboo": "A3/8@0.4 B3/8@0.45 D4/8@0.49 E4/8@0.54",
+          "strings": "E3+G3+D4/2@0.54",
+          "bass": "A1/4@0.62 A1/8@0.48 E2/8@0.54",
+          "bar": "A7sus4"
+        },
+        {
+          "lead": "F#5/4.@0.86 r/8",
+          "flute": "B5/4@0.76 A#5/4@0.72",
+          "zither": "F#4+C#5+F#5/4@0.42;arp=up C#5/32@0.36 E5/32@0.39 F#5/32@0.43 A#5/32@0.46 B5/32@0.5 C#6/32@0.53 E6/32@0.57 F#6/32@0.6",
+          "bamboo": "F#3+C#4/8@0.5 B3/8@0.4 A#3/16@0.42 C#4/16@0.44 E4/8@0.52",
+          "strings": "E3+B3+C#4/4@0.6 E3+A#3+C#4/4@0.62",
+          "bass": "F#2/4@0.66 F#2/8@0.5 F#1/8@0.56",
+          "block": "r/4 C4/16@0.34 C4/16@0.38 C4/8@0.46",
+          "bar": "F#7sus4 F#7@2"
+        }
+      ]
+    },
+    {
+      "id": "longest",
+      "name": "A3: a tenth; the flute lets the drops fall",
+      "bars": [
+        {
+          "lead": "r/8 F#4/8@0.56;staccato F#4/8@0.64;staccato F#4/8@0.74",
+          "flute": "B5/4.@0.68 r/8",
+          "zither": "F#5+B5+F#6/4@0.5;arp=up r/4",
+          "bamboo": "F#3/16@0.46 A3/16@0.36 B3/8@0.48 A3/16@0.36 B3/16@0.4 D4/8@0.5",
+          "strings": "F#3+B3+D4/2@0.54",
+          "bass": "B1/4.@0.68 F#2/8@0.52",
+          "block": "r/8 C4/8@0.32 r/8 C4/16@0.26 C4/16@0.3",
+          "bar": "Bm9"
+        },
+        {
+          "lead": "F#5/16@0.6;acciaccatura A5/4.@0.95 F#5/8@0.82",
+          "flute": "r/8 D6/8@0.62;staccato D6/8@0.66;staccato D6/8@0.74",
+          "zither": "B4/16@0.42 D5/16@0.46 A5/16@0.5 D5/16@0.48 B4/16@0.47 D5/16@0.45 A5/16@0.44 B5/16@0.42",
+          "bamboo": "D3/16@0.46 G3/16@0.36 B3/8@0.48 G3/16@0.36 B3/16@0.4 D4/8@0.5",
+          "strings": "G3+B3+D4/2@0.6",
+          "bass": "G2/4.@0.68 D2/8@0.5",
+          "block": "r/8 C4/8@0.32 r/4",
+          "bar": "Gmaj9"
+        },
+        {
+          "lead": "E5/8@0.76 F#5/8@0.78 D5/4@0.7",
+          "flute": "B5/4.@0.68 A5/8@0.58",
+          "zither": "B4/8@0.4 B5/16@0.46 E5/16@0.4 D5/8@0.38 G5/8@0.4",
+          "bamboo": "r/16 D3/16@0.4 G3/8@0.46 r/16 B3/16@0.4 D4/8@0.48",
+          "strings": "G3+B3+D4/2@0.54",
+          "bass": "E2/4.@0.66 B2/8@0.5",
+          "block": "r/8 C4/8@0.32 r/8 C4/16@0.26 C4/16@0.3",
+          "bar": "Em7"
+        },
+        {
+          "lead": "B4/4@0.64 r/8 A4/8@0.56",
+          "flute": "F#5/4.@0.58 r/8",
+          "zither": "r/8 A4/16@0.38 C#5/16@0.42 F#5/16@0.45 A5/16@0.49 C#6/16@0.52 E6/16@0.56",
+          "bamboo": "E3/16@0.44 A3/16@0.35 C#4/8@0.46 A3/16@0.35 C#4/16@0.38 E4/8@0.48",
+          "strings": "F#3+A3+C#4/2@0.5",
+          "bass": "F#2/4.@0.64 F#2/8@0.48",
+          "block": "r/4 C4/8@0.46 r/8",
+          "bar": "F#m7"
+        },
+        {
+          "lead": "r/8 F#4/8@0.5;staccato F#4/16@0.54 F#4/16@0.58 F#4/8@0.66",
+          "zither": "F#6/8@0.58 D6/16@0.44 B5/16@0.42 A5/8@0.42 r/8",
+          "bamboo": "D3/16@0.44 A3/16@0.35 B3/8@0.46 A3/16@0.35 B3/16@0.38 D4/8@0.48",
+          "strings": "D3+F#3+B3/2@0.5",
+          "bass": "G2/4.@0.64 B2/8@0.5",
+          "block": "r/8 C4/8@0.32 r/8 C4/16@0.26 C4/16@0.3",
+          "bar": "Gmaj7"
+        },
+        {
+          "lead": "E5/4@0.82 F#5/16@0.72 E5/16@0.68 D5/8@0.7",
+          "flute": "r/8 A5/8@0.6;staccato A5/8@0.64;staccato A5/8@0.71",
+          "zither": "A4/16@0.38 D5/16@0.41 E5/16@0.43 A5/16@0.46 E5/16@0.43 D5/16@0.41 A4/16@0.39 D5/16@0.36",
+          "bamboo": "r/16 E3/16@0.38 G3/8@0.44 r/16 A3/16@0.38 D4/8@0.46",
+          "strings": "E3+G3+D4/2@0.52",
+          "bass": "A2/4@0.64 G2/8@0.48 E2/8@0.5",
+          "block": "r/8 C4/8@0.32 r/4",
+          "bar": "A7sus4"
+        },
+        {
+          "lead": "C#5/4@0.66 B4/8@0.58 A4/8@0.53",
+          "flute": "F#5/4.@0.64 E5/8@0.54",
+          "zither": "r/8 F#5/16@0.36 A5/16@0.39 C#6/16@0.41 E6/16@0.44 C#6/16@0.38 A5/16@0.32",
+          "bamboo": "r/8 A3/16@0.35 C#4/16@0.39 E4/8@0.44 A3/8@0.31",
+          "strings": "F#3+A3+C#4/2@0.46",
+          "bass": "D2/4.@0.6 A2/8@0.46",
+          "block": "r/8 C4/8@0.28 r/4",
+          "bar": "Dmaj7"
+        },
+        {
+          "lead": "F#4/4.@0.52 r/8",
+          "flute": "C#5/4@0.52 A#4/4@0.48",
+          "zither": "r/8 F#5/8@0.4 F#5/8@0.44 F#5/8@0.5",
+          "bamboo": "E3/8@0.42 B3/8@0.4 A#3/8@0.4 r/8",
+          "strings": "E3+B3+C#4/4@0.42 E3+A#3+C#4/4@0.42",
+          "bass": "F#2/4@0.58 F#2/4@0.48",
+          "block": "r/4 C4/8@0.42 r/8",
+          "bar": "F#7sus4 F#7@2"
+        }
+      ]
+    },
+    {
+      "id": "settle",
+      "name": "Coda: the thread let go, the layers leave",
+      "mix": {
+        "lead": {"gainDb": -2.5},
+        "zither": {"gainDb": -1},
+        "bamboo": {"gainDb": -1.5},
+        "strings": {"gainDb": -1},
+        "bass": {"gainDb": -1}
+      },
+      "bars": [
+        {
+          "lead": "r/8 F#4/8@0.4;staccato F#4/8@0.45;staccato F#4/8@0.5",
+          "flute": "B4/4.@0.42 r/8",
+          "zither": "B5/4.@0.5 A5/8@0.36",
+          "bamboo": "D3/8.@0.45 A3/8.@0.34 B3/8@0.39",
+          "strings": "D3+F#3+B3/2@0.38",
+          "bass": "G2/2@0.54",
+          "bar": "Gmaj7"
+        },
+        {
+          "lead": "D5/4.@0.6 E5/8@0.51",
+          "bamboo": "D3/16@0.42 F#3/8.@0.32 B3/8.@0.4 A3/16@0.29",
+          "strings": "D3+F#3+A3/2@0.34",
+          "bass": "D2/2@0.52",
+          "bar": "Bm7/D"
+        },
+        {
+          "lead": "B4/4.@0.5 A4/8@0.44",
+          "zither": "r/8 E5/16@0.34 G5/16@0.36 B5/8@0.42 G5/8@0.32",
+          "bamboo": "E3/8.@0.43 G3/8.@0.32 B3/8@0.37",
+          "strings": "E3+G3+B3/2@0.32",
+          "bass": "C2/2@0.52",
+          "bar": "Cmaj7"
+        },
+        {
+          "lead": "F#4/4.@0.42 r/8",
+          "zither": "r/8 A4/8@0.32 D5/8@0.36 F#5/8@0.4",
+          "bamboo": "D3+F#3/8@0.39 r/16 A3/16@0.28 D4/8@0.36 r/8",
+          "strings": "D3+F#3+A3/2@0.26",
+          "bass": "B1/2@0.5",
+          "bar": "Bm7"
+        },
+        {
+          "lead": "r/8 F#4/8@0.35;staccato F#4/8@0.39;staccato F#4/8@0.44",
+          "bamboo": "B2+G3/8@0.37 r/16 B3/16@0.27 D4/8@0.34 r/8",
+          "bass": "E2/2@0.46",
+          "bar": "ramp=66:3 Em9"
+        },
+        {
+          "lead": "B4/4.@0.5 A4/8@0.42",
+          "bamboo": "E3/8.@0.38 A3/8.@0.28 C#4/8@0.32",
+          "bass": "F#2/2@0.46",
+          "bar": "F#m7"
+        },
+        {
+          "lead": "B4/2~@0.44",
+          "zither": "r/8 F#5/8@0.42 F#5/8@0.38 F#5/8@0.34",
+          "bamboo": "B2/8.@0.39 F#3/8.@0.29 C#4/8@0.33",
+          "bass": "B1/2~@0.46",
+          "bar": "Bm9"
+        },
+        {
+          "lead": "B4/4 r/4",
+          "zither": "B4+F#5+C#6/2@0.36;arp=up",
+          "bamboo": "B2+F#3/2@0.32",
+          "bass": "B1/2",
+          "bar": "Bm9"
+        }
+      ]
+    }
+  ]
+}

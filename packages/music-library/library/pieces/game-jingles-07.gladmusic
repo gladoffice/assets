@@ -1,0 +1,77 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Keyhole Lantern Variation",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 113, "key": "F# major", "timeSig": [4, 4]},
+  "seed": 7107,
+  "form": ["a", "b", "c"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: muted viola plucks", "kind": "notes", "instrument": {"preset": "viola", "params": {"brightness": 0.55, "release": 0.14}}, "mix": {"gainDb": 6.223, "pan": -0.05, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Tiptoe bass plucks", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.55, "release": 0.25}}, "mix": {"gainDb": 4.223, "pan": 0.08, "reverbSend": 0.12, "mute": false, "solo": false}},
+    {"id": "str", "name": "Shadow strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.36, "release": 0.55, "players": 7, "spread": 8}}, "mix": {"gainDb": 2.723, "pan": -0.25, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.4, "vibrato": 9}}, "mix": {"gainDb": 4.723, "pan": 0.2, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "cel", "name": "Lantern celesta", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.5, "decay": 1.5, "release": 0.5}}, "mix": {"gainDb": -1.277, "pan": 0.28, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.48, "decay": 1.2, "release": 0.4}}, "mix": {"gainDb": -0.277, "pan": -0.32, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "wood", "name": "Keyhole click (woodblock)", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"size": 7.5, "decay": 0.6, "brightness": 0.5}}, "mix": {"gainDb": 7.723, "pan": 0.12, "reverbSend": 0.26, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2, "preDelayMs": 22, "damping": 0.55, "wet": 0.22},
+    "driveDb": 0,
+    "gainDb": -0.5,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "Dark corridor",
+      "mix": {"lead": {"gainDb": -1.5}, "bass": {"gainDb": -2.5}, "str": {"gainDb": -1}},
+      "bars": [
+        {
+          "lead": "F#4/8@0.44;staccato;pizz A4/8@0.5;staccato C#5/8@0.58;staccato r/8 D5/8.@0.7 C#5/16@0.52 G#4/8@0.45;staccato r/8",
+          "bass": "F#2/8@0.6;pizz r/4 F#2/8@0.42 D2/8@0.62 r/4 C#2/8@0.5",
+          "str": "F#3+A3+C#4/2@0.3;trem=3 F#3+A3+D4/2@0.4;trem=3",
+          "cello": "r/4 C#3/4@0.42;(1 D3/2@0.52;1)",
+          "cel": "r/2. r/8 D6/16@0.42 C#6/16@0.32",
+          "harp": "r/4 r/8 A3+C#4/8@0.4;staccato r/2",
+          "bar": "F#m Dmaj7@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "The key turns",
+      "mix": {"bass": {"gainDb": -1}},
+      "bars": [
+        {
+          "lead": "G#4/8@0.56;staccato B4/8@0.63;staccato D5/8@0.72;staccato r/8 E#5/8.@0.92 D5/16@0.7 C#5/8@0.62;staccato r/8",
+          "bass": "B1/8@0.76 r/4 D2/8@0.62 C#2/8@0.85 r/8 r/4",
+          "str": "F#3+B3+D4/2@0.52;trem=3 B3+D4+G#4/4@0.7;trem=3 r/4",
+          "cello": "D3/2@0.6;(1 E#3/4@0.75;1) r/4",
+          "harp": "r/4 r/8 D4/16@0.44 F#4/16@0.5 r/2",
+          "wood": "r/2. r/8 C4/16@0.9 C4/16@0.6",
+          "bar": "Bm6 C#7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "The door opens",
+      "bars": [
+        {
+          "lead": "F#4/8@0.84 A#4/8@0.88 C#5/8@0.94 D#5/16@0.98 C#5/16@0.84 F#5/2@1",
+          "bass": "A#1/8@0.9 r/8 B1/8@0.84 C#2/8@0.9 F#1/2@1",
+          "str": "A#3+C#4+F#4/4@0.72 B3+F#4/8@0.7 C#4+G#4/8@0.76 C#4+F#4+A#4+F#5/2@0.8;chordVel=0.78,0.8,0.62",
+          "cello": "F#3/4@0.7 D#3/8@0.7 E#3/8@0.76 F#3/2@0.82",
+          "cel": "F#5/8@0.5 A#5/8@0.54 C#6/8@0.6 D#6/16@0.62 C#6/16@0.52 F#6/4@0.72 C#6/16@0.34 F#6/16@0.38 A#6/8@0.46",
+          "harp": "F#3/16@0.52 A#3/16@0.46 C#4/16@0.48 F#4/16@0.52 D#4/16@0.5 F#4/16@0.54 G#4/16@0.56 B4/16@0.6 F#3+C#4+A#4+C#5+F#5/2@0.74;arp=up",
+          "bar": "F#/A# B@2 F#@3"
+        }
+      ]
+    }
+  ]
+}

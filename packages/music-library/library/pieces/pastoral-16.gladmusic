@@ -1,0 +1,306 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Thread of Sorrel",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 92, "key": "F minor", "timeSig": [4, 4]},
+  "seed": 161222,
+  "form": ["intro", "theme", "middle", "home", "coda"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody (harp)", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.36, "decay": 2.4, "release": 0.6}}, "mix": {"gainDb": 4.931, "pan": -0.05, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "gtr", "name": "Nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.4, "decay": 1.8, "release": 0.3}}, "mix": {"gainDb": 0.431, "pan": -0.3, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "mnd", "name": "Mandolin", "kind": "notes", "instrument": {"preset": "mandolin", "params": {"brightness": 0.4, "decay": 2.2, "release": 0.12}}, "mix": {"gainDb": 1.431, "pan": 0.34, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "piz", "name": "Violins and violas, plucked", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.4, "players": 5}}, "mix": {"gainDb": -0.069, "pan": 0.2, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "vc", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {}}, "mix": {"gainDb": 1.431, "pan": 0.12, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "dr", "name": "Low strings, the drone", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.34, "release": 0.9, "vibrato": 3, "players": 4, "spread": 5}}, "mix": {"gainDb": -0.069, "pan": -0.1, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "cb", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": 1.431, "pan": 0, "reverbSend": 0.1, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.1, "preDelayMs": 22, "damping": 0.55, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Drone and guitar",
+      "bars": [
+        {
+          "gtr": "F3/4@0.58;pedal=change C4/4@0.41 F4/2@0.6",
+          "dr": "C3/1~@0.4 v2: F2/1@0.4",
+          "bar": "Fm"
+        },
+        {
+          "gtr": "F3/4@0.51;pedal=change F4/4@0.43 D4/2@0.7",
+          "dr": "C3/1@0.4 v2: F2/1~@0.46",
+          "bar": "Fm6"
+        }
+      ]
+    },
+    {
+      "id": "theme",
+      "name": "The tune on the harp; the others gather",
+      "mix": {"mel": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "mel": "C5/8@0.64 Bb4/8@0.39 C5/4@0.74 F4/2@0.51",
+          "gtr": "F3/2@0.49;pedal=change r/8 C4/8@0.32 Ab3/8@0.2 C4/8@0.32",
+          "dr": "C3/1~@0.46 v2: F2/1@0.46",
+          "bar": "Fm"
+        },
+        {
+          "mel": "r/8 Ab4/8@0.39 Bb4/8@0.48 C5/8@0.69 D5/2@0.64",
+          "gtr": "Bb3/2@0.26;pedal=change r/8 D4/8@0.42 F4/8@0.4 D4/8@0.35",
+          "dr": "C3/1@0.46 v2: F2/1~@0.48",
+          "bar": "Bb/F"
+        },
+        {
+          "mel": "C5/8@0.64 Bb4/8@0.42 C5/4@0.74 F5/4.@0.63 Eb5/8@0.52",
+          "gtr": "F3/4@0.51;pedal=change C4/4@0.35 Ab3/8@0.21 C4/8@0.32 Eb4/8@0.41 C4/8@0.3",
+          "dr": "C3/1~@0.5 v2: F2/1@0.48",
+          "bar": "Fm7"
+        },
+        {
+          "mel": "D5/4.@0.62 C5/8@0.64 Bb4/2@0.45",
+          "gtr": "F3/4@0.49;pedal=change Bb3/4@0.23 D4/8@0.72;pedal=up C4/8@0.44 D4/4@0.74",
+          "dr": "C3/1@0.5 v2: F2/1~@0.46",
+          "bar": "Bb/F"
+        },
+        {
+          "mel": "Eb5/8@0.52 D5/8@0.5 Eb5/4@0.57 Ab4/2@0.59",
+          "gtr": "Ab3/8@0.27;pedal=change C4/8@0.32 Eb4/8@0.44 C4/8@0.3 Ab3/8@0.22 C4/8@0.32 Eb4/8@0.41 C4/8@0.3",
+          "piz": "r/4 C4+Eb4/8@0.38;pizz r/8 r/4 C4+Eb4/8@0.34 r/8",
+          "dr": "C3/1~@0.46 v2: F2/1@0.46",
+          "bar": "Ab/F"
+        },
+        {
+          "mel": "D5/8@0.55 C5/8@0.53 D5/4@0.6 G4/2@0.72",
+          "gtr": "G3/8@0.31;pedal=change Bb3/8@0.2 Eb4/8@0.41 Bb3/8@0.2 r/8 Bb3/8@0.21 Eb4/8@0.41 Bb3/8@0.2",
+          "piz": "r/4 Bb3+Eb4/8@0.5;pizz r/8 r/2",
+          "dr": "C3/1@0.46 v2: F2/1~@0.44",
+          "bar": "Eb/F"
+        },
+        {
+          "mel": "C5/4.@0.74 Bb4/8@0.45 Ab4/4@0.54 G4/4@0.37",
+          "gtr": "Ab3/8@0.27;pedal=change C4/8@0.32 Eb4/8@0.41 C4/8@0.3 Bb3/8@0.23;pedal=change Eb4/8@0.36 G3/4@0.29",
+          "piz": "r/4 C4+Eb4/8@0.4;pizz r/8 r/4 Bb3+Eb4/8@0.36 r/8",
+          "dr": "C3/1~@0.44 v2: F2/1@0.44",
+          "bar": "Ab/F Eb/F@3"
+        },
+        {
+          "mel": "F4/2.@0.48 r/4",
+          "gtr": "F3/8@0.49;pedal=change C4/8@0.32 Ab3/8@0.2 C4/8@0.32 F3/2@0.45",
+          "mnd": "r/2 Ab4/8@0.64 Bb4/8@0.29 C5/8@0.58 D5/8@0.62",
+          "piz": "r/4 Ab3+C4/8@0.36;pizz r/8 r/2",
+          "dr": "C3/1@0.44 v2: F2/1@0.42",
+          "bar": "Fm"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "The drone moves to A flat",
+      "bars": [
+        {
+          "mel": "C5/4@0.69 Eb5/4@0.54 G5/2@0.5",
+          "gtr": "Ab3/8@0.29;pedal=change C4/8@0.35 Eb4/8@0.41 Ab3/8@0.27 C4/8@0.35 Eb4/8@0.41 G4/8@0.41 Eb4/8@0.34",
+          "mnd": "Eb5/4@0.55 r/2.",
+          "piz": "C4+Eb4/8@0.42;pizz r/4 Eb4+Ab4/8@0.4 r/4 C4+Eb4/8@0.38 r/8",
+          "dr": "Eb3/1~@0.5 v2: Ab2/1~@0.5",
+          "cb": "Ab1/2.@0.6;pizz Eb2/4@0.5",
+          "bar": "Abmaj7"
+        },
+        {
+          "mel": "F5/4.@0.56 Eb5/8@0.51 D5/2@0.6",
+          "gtr": "Ab3/8@0.28;pedal=change D4/8@0.45 F4/8@0.43 Ab3/8@0.25 D4/8@0.42 F4/8@0.43 Bb3/8@0.23 F4/8@0.35",
+          "mnd": "r/2 r/8 F5/8@0.53 Bb5/8@0.48 F5/8@0.48",
+          "piz": "D4+F4/8@0.42;pizz r/4 F4+Bb4/8@0.4 r/4 D4+F4/8@0.38 r/8",
+          "dr": "Eb3/1@0.5 v2: Ab2/1@0.5",
+          "cb": "Ab1/2.@0.56;pizz Ab1/4@0.46",
+          "bar": "Bb/Ab"
+        },
+        {
+          "mel": "C5/4@0.74 Eb5/4@0.57 Ab5/2@0.89",
+          "gtr": "Ab3/8@0.31;pedal=change Eb4/8@0.41 C4/8@0.37 Ab4/8@0.39 Eb4/8@0.39 C4/8@0.35 Ab3/8@0.25 C4/8@0.35",
+          "mnd": "r/2 Ab5/2@0.55",
+          "piz": "C4+Eb4/8@0.44;pizz r/4 Eb4+Ab4/8@0.42 r/4 Eb4+Ab4/8@0.4 r/8",
+          "dr": "Eb3/1~@0.54 v2: Ab2/1@0.52",
+          "cb": "Ab1/2@0.62;pizz Eb2/4@0.5 C2/4@0.5",
+          "bar": "Ab"
+        },
+        {
+          "mel": "G5/4.@0.5 F5/8@0.52 Eb5/2@0.56",
+          "gtr": "G3/8@0.36;pedal=change Bb3/8@0.24 Eb4/8@0.44 G3/8@0.33 Bb3/8@0.24 Eb4/8@0.44 F4/8@0.47 Eb4/8@0.39",
+          "mnd": "r/2 r/8 Bb5/8@0.46 G5/8@0.53 F5/8@0.5",
+          "piz": "Bb3+Eb4/8@0.42;pizz r/4 Eb4+G4/8@0.4 r/2",
+          "dr": "Eb3/1@0.54 v2: G2/1@0.52",
+          "cb": "G1/2.@0.6;pizz Bb1/4@0.52",
+          "bar": "Eb/G"
+        },
+        {
+          "mel": "F5/8@0.54 Eb5/8@0.49 F5/4@0.59 C5/2@0.8",
+          "gtr": "F3/8@0.58;pedal=change C4/8@0.39 Eb4/8@0.47 Ab3/8@0.27 C4/8@0.39 Eb4/8@0.47 F4/8@0.5 Eb4/8@0.41",
+          "piz": "Ab3+C4/8@0.46;pizz r/4 C4+Eb4/8@0.42 r/4 Eb4+Ab4/8@0.42 r/8",
+          "vc": "Ab3/1@0.42",
+          "dr": "C3/1@0.54 v2: F2/1@0.54",
+          "cb": "F1/2.@0.64;pizz Ab1/4@0.54",
+          "bar": "Fm7"
+        },
+        {
+          "mel": "F5/8@0.58 Eb5/8@0.53 F5/4@0.64 Bb5/2@0.4",
+          "gtr": "Bb2/8@0.47;pedal=change F3/8@0.51 Bb3/8@0.3 D4/8@0.66 F4/8@0.73 D4/8@0.61 Bb3/8@0.27 F3/8@0.47",
+          "mnd": "F5/8@0.55 Eb5/8@0.48 F5/4@0.66 Bb5/2@0.74",
+          "piz": "Bb3+D4/8@0.5;pizz r/8 D4+F4/8@0.46 r/8 F4+Bb4/4@0.52 D4+F4/8@0.44 r/8",
+          "vc": "Bb3/4@0.5;(1 D4/2.@0.58;1)",
+          "dr": "F3/1@0.56 v2: Bb2/1@0.56",
+          "cb": "Bb1/2@0.7;pizz F1/4@0.54 Bb1/4@0.56",
+          "bar": "Bb"
+        },
+        {
+          "mel": "G5/4.@0.5 F5/8@0.58 Eb5/2@0.58",
+          "gtr": "C3/8@0.78;pedal=change G3/8@0.35 Bb3/8@0.3 Eb4/8@0.54 G4/8@0.47 Eb4/8@0.44 Bb3/8@0.24 G3/8@0.28",
+          "mnd": "G5/4.@0.74 F5/8@0.57 C5/2@0.58",
+          "piz": "G3+Eb4/8@0.48;pizz r/4 Eb4+G4/8@0.44 r/4 Bb3+Eb4/8@0.4 r/8",
+          "vc": "Eb4/2@0.56;(1 C4/2@0.48;1)",
+          "dr": "G3/1~@0.54 v2: C3/1@0.54",
+          "cb": "C2/2@0.66;pizz G1/4@0.52 C2/4@0.52",
+          "bar": "Cm7"
+        },
+        {
+          "mel": "D5/2.@0.56 r/4",
+          "gtr": "C3/4.@0.58;pedal=change G3/8@0.28 Bb3/2@0.23",
+          "vc": "Bb3/2.@0.4 r/4",
+          "dr": "G3/1@0.54 v2: C3/1@0.48",
+          "cb": "C2/2.@0.52;pizz r/4",
+          "bar": "Gm/C"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home to the F drone, all together",
+      "bars": [
+        {
+          "mel": "C5+C4/8@0.69;chordVel=0.26 Bb4+Bb3/8@0.45;chordVel=0.21 C5+C4/4@0.8;chordVel=0.29 F4+F3/2@0.56;chordVel=0.37",
+          "gtr": "F3/8@0.58;pedal=change C4/8@0.37 Ab3/8@0.24 C4/8@0.39 F3/8@0.51 Ab3/8@0.24 C4/8@0.39 Eb4/8@0.44",
+          "piz": "r/4 Ab3+C4/8@0.44;pizz r/8 r/8 Ab3+C4/8@0.38 r/4",
+          "vc": "Ab3/4.@0.46;(1 Bb3/8@0.42 C4/2@0.54;1)",
+          "dr": "C3/1~@0.56 v2: F2/1@0.58",
+          "cb": "F1/2.@0.66;pizz C2/4@0.52",
+          "bar": "Fm"
+        },
+        {
+          "mel": "r/8 Ab4/8@0.5 Bb4/8@0.55 C5/8@0.8 D5/2@0.69",
+          "gtr": "F3/8@0.53;pedal=change Bb3/8@0.24 D4/8@0.51 Bb3/8@0.23 F3/8@0.49 D4/8@0.48 F4/8@0.47 D4/8@0.45",
+          "piz": "r/4 D4+F4/8@0.42;pizz r/8 r/8 D4+F4/8@0.4 F4+Bb4/8@0.42 r/8",
+          "vc": "Bb3/2@0.48;(1 F4/2@0.56;1)",
+          "dr": "C3/1@0.56 v2: F2/1~@0.56",
+          "cb": "F1/1@0.6;pizz",
+          "bar": "Bb/F"
+        },
+        {
+          "mel": "C5/8@0.8 Bb4/8@0.51 C5/4@0.8 F5/4.@0.67 Eb5/8@0.58",
+          "gtr": "F3/8@0.58;pedal=change C4/8@0.39 Eb4/8@0.47 C4/8@0.37 Ab3/8@0.28 Eb4/8@0.44 C4/8@0.37 Eb4/8@0.44",
+          "mnd": "r/2 Ab5/4.@0.59 G5/8@0.53",
+          "piz": "r/4 C4+Eb4/8@0.44;pizz r/8 r/8 C4+Eb4/8@0.42 Eb4+Ab4/8@0.44 r/8",
+          "vc": "Eb4/4.@0.54;(1 C4/8@0.46 Ab3/2@0.54;1)",
+          "dr": "C3/1~@0.56 v2: F2/1@0.56",
+          "cb": "F1/2.@0.68;pizz C2/4@0.54",
+          "bar": "Fm7"
+        },
+        {
+          "mel": "D5/4.@0.7 C5/8@0.74 Bb4/2@0.53",
+          "gtr": "F3/8@0.53;pedal=change Bb3/8@0.23 D4/8@0.48 Bb3/8@0.23 D4/8@0.76;pedal=up C4/8@0.47 D4/4@0.76",
+          "mnd": "F5/4.@0.59 Eb5/8@0.48 D5/2@0.5",
+          "piz": "r/4 D4+F4/8@0.54;pizz r/8 r/2",
+          "vc": "Bb3/4.@0.5;(1 C4/8@0.44 D4/2@0.5;1)",
+          "dr": "C3/1@0.54 v2: F2/1~@0.52",
+          "cb": "F1/2.@0.6;pizz F1/4@0.48",
+          "bar": "Bb/F"
+        },
+        {
+          "mel": "Eb5/8@0.53 D5/8@0.53 Eb5/4@0.58 Ab4/2@0.62",
+          "gtr": "Ab3/8@0.28;pedal=change Eb4/8@0.39 C4/8@0.35 Eb4/8@0.39 Ab3/8@0.25 C4/8@0.32 Eb4/8@0.39 C4/8@0.3",
+          "piz": "r/4 C4+Eb4/8@0.38;pizz r/8 r/8 C4+Eb4/8@0.34 r/4",
+          "vc": "C4/2@0.48;(1 F4/2@0.52;1)",
+          "dr": "C3/1~@0.5 v2: F2/1@0.5",
+          "cb": "F1/2.@0.58;pizz C2/4@0.46",
+          "bar": "Ab/F"
+        },
+        {
+          "mel": "D5/8@0.55 C5/8@0.53 D5/4@0.61 G4/2@0.72",
+          "gtr": "G3/8@0.31;pedal=change Eb4/8@0.36 Bb3/8@0.2 Eb4/8@0.36 G3/4@0.28 Bb3/4@0.21",
+          "piz": "r/4 Bb3+Eb4/8@0.34;pizz r/8 r/2",
+          "vc": "Bb3/4.@0.44;(1 C4/8@0.4 Eb4/2@0.48;1)",
+          "dr": "C3/1@0.48 v2: F2/1~@0.46",
+          "cb": "F1/1@0.52;pizz",
+          "bar": "Eb/F"
+        },
+        {
+          "mel": "C5/4.@0.69 Bb4/8@0.42 Ab4/4@0.5 G4/4@0.35",
+          "gtr": "Ab3/8@0.24;pedal=change C4/8@0.3 Eb4/4@0.36 Bb3/4@0.2;pedal=change G3/4@0.28",
+          "vc": "Ab3/2@0.42;(1 Eb4/2@0.42;1)",
+          "dr": "C3/1~@0.44 v2: F2/1@0.44",
+          "cb": "F1/1@0.46;pizz",
+          "bar": "Ab/F Eb/F@3"
+        },
+        {
+          "mel": "F4/2.@0.46 r/4",
+          "gtr": "F3/4@0.45;pedal=change C4/4@0.3 Ab3/2@0.21",
+          "mnd": "r/4 C6/8@0.27 Bb5/8@0.27 C6/4@0.28 F5/4@0.39",
+          "vc": "C4/2.@0.34 r/4",
+          "dr": "C3/1@0.42 v2: F2/1~@0.42",
+          "cb": "F1/1@0.42;pizz",
+          "bar": "Fm"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "They recede",
+      "mix": {"mel": {"gainDb": -2}},
+      "bars": [
+        {
+          "mel": "r/8 Ab4/8@0.29 Bb4/8@0.34 C5/8@0.49 D5/2@0.53",
+          "gtr": "Bb3/2.@0.2;pedal=change r/4",
+          "dr": "C3/1~@0.4 v2: F2/1@0.4",
+          "bar": "Bb/F"
+        },
+        {
+          "gtr": "C4/8@0.73;pedal=up Bb3/8@0.4 C4/4@0.76 F3/2@0.86",
+          "dr": "C3/1@0.38 v2: F2/1~@0.4",
+          "bar": "Fm"
+        },
+        {
+          "mel": "C5/8@0.49 Bb4/8@0.31 C5/4@0.57 F5/2@0.49",
+          "gtr": "r/4 Ab3/4@0.2;pedal=change C4/4@0.3 Eb4/4@0.34",
+          "dr": "C3/1~@0.38 v2: F2/1@0.38",
+          "bar": "Fm7"
+        },
+        {
+          "mel": "D5/4.@0.47 C5/8@0.42 Bb4/2@0.31",
+          "gtr": "Bb3/2@0.2;pedal=change D4/8@0.56;pedal=up C4/8@0.35 D4/4@0.51",
+          "dr": "C3/1@0.36 v2: F2/1~@0.38",
+          "bar": "Bb/F"
+        },
+        {
+          "mel": "C5/4@0.46 Bb4/4@0.28 Ab4/4@0.31 G4/4@0.22",
+          "gtr": "Ab3/2@0.2;pedal=change Bb3/4@0.2;pedal=change G3/4@0.25",
+          "dr": "C3/1~@0.36 v2: F2/1@0.36",
+          "bar": "ramp=76:2 Ab/F Eb/F@3"
+        },
+        {
+          "mel": "F4+F3/1@0.4;chordVel=0.31",
+          "gtr": "F3/4@0.38;pedal=change D4/4@0.48 C4/2@0.35",
+          "dr": "C3/1@0.32 v2: F2/1@0.32",
+          "bar": "Fm"
+        }
+      ]
+    }
+  ]
+}

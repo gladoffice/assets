@@ -1,0 +1,321 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Glass Estuary",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 71, "key": "Bb major", "timeSig": [3, 4]},
+  "seed": 710627,
+  "form": ["intro", "a", "b", "a2", "coda"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody, glassy bells", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.2, "decay": 2, "release": 1, "noise": 0.01}}, "mix": {"gainDb": -5.247, "pan": -0.06, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "vib", "name": "Vibraphone, the reflection", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.28, "decay": 2, "release": 1, "noise": 0.01}}, "mix": {"gainDb": -3.247, "pan": 0.3, "reverbSend": 0.42, "mute": false, "solo": false}},
+    {"id": "pad", "name": "Slow pad, the water", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 7, "harmonics": 5, "rolloff": 1.7, "attack": 0.9, "release": 1.5}}, "mix": {"gainDb": -31.747, "pan": 0, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "str", "name": "High string pad, the light", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 4, "detune": 10, "cutoff": 2000, "attack": 1.1, "release": 1.6}}, "mix": {"gainDb": -7.247, "pan": -0.24, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello, the channel", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.36, "release": 0.5, "vibrato": 11, "vibratoDelay": 0.4}}, "mix": {"gainDb": -4.247, "pan": 0.14, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "piano", "name": "Felt piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.16, "decay": 1.6, "release": 0.9}}, "mix": {"gainDb": -5.247, "pan": -0.32, "reverbSend": 0.26, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.3, "preDelayMs": 26, "damping": 0.45, "wet": 0.4},
+    "driveDb": 6,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Still water: pads and one distant note",
+      "bars": [
+        {
+          "pad": "Bb2+F3+C4/2.@0.5",
+          "piano": "Bb1+F2/2.@0.4",
+          "bar": "Bbadd9"
+        },
+        {
+          "vib": "r/4 E5/2@0.3",
+          "pad": "Bb2+G3+C4/2.@0.5",
+          "str": "r/4 E4+G4/2@0.4",
+          "bar": "C/Bb"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the tide, up and hold, down and hold; the crest climbs C, D, E",
+      "mix": {"lead": {"gainDb": -1.5}, "pad": {"gainDb": -1}},
+      "bars": [
+        {
+          "lead": "F5/8@0.44;pedal=change A5/8@0.52 C6/2@0.64",
+          "vib": "r/2 C5/4@0.27",
+          "pad": "Bb2+F3+A3+D4/2.@0.46",
+          "piano": "Bb1+F2/2.@0.42",
+          "bar": "Bbmaj9"
+        },
+        {
+          "lead": "Bb5/8@0.52;pedal=change G5/8@0.45 E5/2@0.42",
+          "vib": "r/2 E4/4@0.25",
+          "pad": "Bb2+E3+G3+C4/2.@0.46",
+          "piano": "r/4 G3/4@0.24 C4/4@0.28",
+          "bar": "C/Bb"
+        },
+        {
+          "lead": "F5/8@0.48;pedal=change A5/8@0.56 D6/4.@0.7 C6/8@0.5",
+          "vib": "r/2 D5/4@0.29",
+          "pad": "F3+A3+C4/2.@0.5",
+          "cello": "Bb2/2@0.4;(1 Bb2/4@0.46",
+          "piano": "Bb1/4@0.42 F3/4@0.27 C4/4@0.3",
+          "bar": "Bbmaj9"
+        },
+        {
+          "lead": "A5/2.@0.46;pedal=change",
+          "vib": "r/4 F5/8@0.3 C5/8@0.27 A4/4@0.24",
+          "pad": "F3+A3+C4/2.@0.48",
+          "str": "r/4 C5/2@0.4",
+          "cello": "A2/2.@0.44;1)",
+          "piano": "r/4 C4/4@0.26 F4/4@0.3",
+          "bar": "F/A"
+        },
+        {
+          "lead": "G5/8@0.52;pedal=change Bb5/8@0.6 E6/2@0.76",
+          "vib": "r/2 E5/4@0.31",
+          "pad": "G3+Bb3+E4/2.@0.52",
+          "str": "Bb4+D5/2.@0.46",
+          "cello": "G2/2.@0.5;(1",
+          "piano": "G1/4@0.45 D3/4@0.3 Bb3/4@0.33",
+          "bar": "Gm6"
+        },
+        {
+          "lead": "D6/8@0.58;pedal=change Bb5/8@0.49 G5/2@0.44",
+          "vib": "r/2 G4/4@0.27",
+          "pad": "G3+Bb3+D4/2.@0.5",
+          "str": "Bb4/2.@0.42",
+          "cello": "G2/2@0.46 D3/4@0.42;1)",
+          "piano": "r/4 D4/4@0.27 Bb3/4@0.24",
+          "bar": "Gm7"
+        },
+        {
+          "lead": "A5/4@0.54;pedal=change F5/4@0.47 D5/4@0.41",
+          "pad": "F3+A3+D4/2.@0.48",
+          "str": "A4/2.@0.4",
+          "cello": "F2/2@0.46;(1 A2/4@0.42",
+          "piano": "F1/4@0.42 A3/4@0.26 C4/4@0.28",
+          "bar": "Dm7/F"
+        },
+        {
+          "lead": "E5/2.@0.5;pedal=change",
+          "vib": "r/4 C5/4@0.27 G4/4@0.23",
+          "pad": "F2+G3+C4/2.@0.44",
+          "str": "G4+C5/2.@0.36",
+          "cello": "F2/4@0.4;1) r/4 F4/4@0.44;(1",
+          "piano": "r/4 G3/4@0.24 r/4",
+          "bar": "C/F"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: under cloud, G flat; the cello sings, the bells answer",
+      "bars": [
+        {
+          "lead": "r/2.;pedal=up",
+          "pad": "Gb2+Db3+Gb3+Bb3/2.@0.5",
+          "cello": "F4/2@0.6 Db4/4@0.54",
+          "piano": "Gb1/2@0.42 Db3/4@0.28",
+          "bar": "key={Db major} Gbmaj7"
+        },
+        {
+          "lead": "r/4;pedal=down Ab5/8@0.36 C6/8@0.42 Eb6/4@0.52",
+          "pad": "Gb2+Eb3+Ab3+C4/2.@0.5",
+          "cello": "Eb4/4@0.58 C4/2@0.52;1)",
+          "piano": "Gb2/2.@0.32",
+          "bar": "Ab/Gb"
+        },
+        {
+          "lead": "r/2.;pedal=change",
+          "vib": "r/4 Eb5/2@0.28",
+          "pad": "F2+Eb3+Ab3+C4/2.@0.5",
+          "cello": "Ab3/4@0.54;(1 C4/4@0.58 Eb4/4@0.62",
+          "piano": "F1/2@0.42 C3/4@0.28",
+          "bar": "Fm7"
+        },
+        {
+          "lead": "r/4;pedal=change Db6/8@0.48 Ab5/8@0.42 F5/4@0.4",
+          "pad": "Bb2+Db3+F3+Ab3/2.@0.5",
+          "cello": "Db4/4@0.6 Db4/2@0.54;1)",
+          "piano": "Bb1/2@0.42 F3/4@0.28",
+          "bar": "Bbm7"
+        },
+        {
+          "lead": "r/2.;pedal=change",
+          "vib": "r/4 Bb4/4@0.25 Db5/4@0.28",
+          "pad": "Eb2+Db3+Gb3+Bb3/2.@0.52",
+          "str": "Bb4/2.@0.36",
+          "cello": "Gb4/2@0.7;(1 F4/4@0.5",
+          "piano": "Eb2/2@0.44 Bb2/4@0.3",
+          "bar": "Ebm9"
+        },
+        {
+          "lead": "r/4;pedal=change Gb5/8@0.42 Bb5/8@0.48 Db6/4@0.56",
+          "pad": "Ab2+Db3+Gb3+Bb3/2.@0.52",
+          "str": "Bb4+Db5/2.@0.4",
+          "cello": "Eb4/4.@0.62 Db4/8@0.52 Bb3/4@0.5;1)",
+          "piano": "Ab1/2@0.42 Eb3/4@0.3",
+          "bar": "Ab9sus4"
+        },
+        {
+          "lead": "G5/8@0.5;pedal=change Bb5/8@0.57 D6/2@0.68",
+          "vib": "r/2 D5/4@0.31",
+          "pad": "Eb2+D3+G3+Bb3/2.@0.54",
+          "str": "Bb4+D5/2.@0.46",
+          "cello": "G3/2.@0.5;(1",
+          "piano": "Eb2/8@0.44 Bb2/8@0.28 G3/8@0.32 D4/8@0.35 Bb3/4@0.3",
+          "bar": "key={Bb major} Ebmaj7"
+        },
+        {
+          "lead": "C6/8@0.58;pedal=change A5/8@0.5 F5/2@0.46",
+          "vib": "r/2 F4/4@0.28",
+          "pad": "F2+Eb3+G3+A3/2.@0.54",
+          "str": "A4+Eb5/2.@0.46",
+          "cello": "F3/4@0.5 Eb3/4@0.48 C3/4@0.46;1)",
+          "piano": "F1/8@0.45 C3/8@0.29 A3/8@0.33 Eb4/8@0.36 C4/4@0.3",
+          "bar": "ramp=68:1 F9"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': bells and vibraphone together, the E goes home to a high F",
+      "mix": {"vib": {"gainDb": -1.5}, "cello": {"gainDb": -2}},
+      "bars": [
+        {
+          "lead": "F5/8@0.54;pedal=change A5/8@0.62 C6/2@0.74",
+          "vib": "F4/8@0.4 A4/8@0.45 C5/2@0.54",
+          "pad": "Bb2+F3+A3+D4/2.@0.56",
+          "str": "A4+D5/2.@0.5",
+          "cello": "r/4 F3/4@0.5;(1 A3/4@0.55",
+          "piano": "Bb1/8@0.52 F3/8@0.32 A3/8@0.35 D4/8@0.39 C4/8@0.34 A3/8@0.31",
+          "bar": "tempo=71 Bbmaj9"
+        },
+        {
+          "lead": "Bb5/8@0.62;pedal=change G5/8@0.54 E5/2@0.5",
+          "vib": "Bb4/8@0.45 G4/8@0.4 E4/4@0.38 C5/8@0.36 E5/8@0.4",
+          "pad": "Bb2+G3+C4+E4/2.@0.56",
+          "str": "G4+C5/2.@0.5",
+          "cello": "C4/2@0.6 Bb3/4@0.54;1)",
+          "piano": "Bb1/8@0.48 G3/8@0.31 C4/8@0.35 E4/8@0.38 C4/4@0.32",
+          "bar": "C/Bb"
+        },
+        {
+          "lead": "F5/8@0.57;pedal=change A5/8@0.66 D6/4@0.8 E6/8@0.5 D6/8@0.42",
+          "vib": "F4/8@0.42 A4/8@0.48 D5/4@0.58 E5/8@0.45 D5/8@0.42",
+          "pad": "D3+A3+C4+F4/2.@0.58",
+          "str": "A4+D5/2.@0.52",
+          "cello": "A3/4@0.56;(1 C4/4@0.6 D4/4@0.64",
+          "piano": "D2/8@0.52 A3/8@0.33 C4/8@0.36 F4/8@0.4 C4/8@0.35 A3/8@0.32",
+          "bar": "Dm7"
+        },
+        {
+          "lead": "C6/4@0.64;pedal=change A5/2@0.54",
+          "vib": "C5/4@0.46 A4/2@0.4",
+          "pad": "C3+A3+C4+F4/2.@0.58",
+          "str": "A4+C5/2.@0.52",
+          "cello": "F4/2.@0.7",
+          "piano": "C2/8@0.5 A3/8@0.32 C4/8@0.35 F4/8@0.39 A4/4@0.4",
+          "bar": "F/C"
+        },
+        {
+          "lead": "G5/8@0.63;pedal=change Bb5/8@0.72 E6/2@0.86",
+          "vib": "G4/8@0.46 Bb4/8@0.53 E5/2@0.63",
+          "pad": "G2+G3+Bb3+E4/2.@0.62",
+          "str": "C5+E5/2.@0.58",
+          "cello": "E4/4@0.68 C4/2@0.62;1)",
+          "piano": "G1/8@0.55 E3/8@0.35 Bb3/8@0.39 C4/8@0.42 E4/8@0.45 C4/8@0.38",
+          "bar": "C7/G"
+        },
+        {
+          "lead": "Bb5/8@0.7;pedal=change D6/8@0.79 F6/2@0.95",
+          "vib": "Bb4/8@0.52 D5/8@0.58 F5/2@0.7",
+          "pad": "F2+F3+Bb3+D4/2.@0.66",
+          "str": "D5+F5/2.@0.62",
+          "cello": "D4/4@0.72;(1 D4/2@0.66",
+          "piano": "F1/8@0.58 F3/8@0.37 Bb3/8@0.41 D4/8@0.45 F4/8@0.48 D4/8@0.4",
+          "bar": "Bb/F"
+        },
+        {
+          "lead": "D6/8@0.76;pedal=change C6/8@0.68 Bb5/8@0.62;pedal=change A5/8@0.56 Bb5/4@0.58",
+          "vib": "D5/8@0.55 C5/8@0.49 Bb4/8@0.45 A4/8@0.4 Bb4/4@0.42",
+          "pad": "Eb2+G3+Bb3+D4/2.@0.62",
+          "str": "G4+D5/2.@0.54",
+          "cello": "Bb3/4@0.6 G3/2@0.55",
+          "piano": "Eb2/8@0.53 Bb3/8@0.34 D4/8@0.37 G4/8@0.4 D4/4@0.32",
+          "bar": "Ebmaj7#11"
+        },
+        {
+          "lead": "G5/2.@0.48;pedal=change",
+          "vib": "G4/2.@0.35",
+          "pad": "F2+G3+Bb3+Eb4/2.@0.54",
+          "str": "Bb4/2.@0.44",
+          "cello": "F3/2@0.52 Eb3/4@0.48",
+          "piano": "F1/4@0.44 Bb3/4@0.29 Eb4/4@0.28",
+          "bar": "Eb/F"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: ebb, the E asked once more and answered",
+      "bars": [
+        {
+          "lead": "F5/8@0.4;pedal=change A5/8@0.45 C6/2@0.54",
+          "vib": "r/2 C5/4@0.26",
+          "pad": "Bb2+F3+A3+D4/2.@0.46",
+          "cello": "D3/2.@0.46",
+          "piano": "Bb1+F2/2.@0.4",
+          "bar": "Bbmaj9"
+        },
+        {
+          "lead": "Bb5/8@0.45;pedal=change G5/8@0.39 E5/2@0.37",
+          "vib": "r/2 E4/4@0.23",
+          "pad": "Bb2+E3+G3+C4/2.@0.44",
+          "cello": "C3/2.@0.42",
+          "bar": "C/Bb"
+        },
+        {
+          "lead": "r/2.;pedal=change",
+          "vib": "Bb4/8@0.38 G4/8@0.34 Eb4/2@0.33",
+          "pad": "Bb2+Eb3+G3+Bb3/2.@0.44",
+          "str": "r/4 G4/2@0.32",
+          "cello": "Bb2/2.@0.42;1)",
+          "piano": "r/4 G3/4@0.22 Bb3/4@0.24",
+          "bar": "Eb/Bb"
+        },
+        {
+          "lead": "E5/2.@0.42;pedal=change",
+          "vib": "r/2 E4/4@0.22",
+          "pad": "Bb2+E3+G3+C4/2.@0.42",
+          "str": "G4/2.@0.3",
+          "bar": "ramp=66:3 C/Bb"
+        },
+        {
+          "lead": "F5/2.@0.46;pedal=change",
+          "vib": "r/4 C5/4@0.25 D5/4@0.27",
+          "pad": "Bb2+F3+D4/2.~@0.44",
+          "str": "F4+Bb4/2.~@0.32",
+          "cello": "Bb2/2.~@0.42",
+          "piano": "Bb1+F2/2.@0.4",
+          "bar": "Bbadd9"
+        },
+        {
+          "lead": "r/4 F6/2@0.3",
+          "pad": "Bb2+F3+D4/2@0.44 r/4",
+          "str": "F4+Bb4/2@0.32 r/4",
+          "cello": "Bb2/2@0.42 r/4",
+          "bar": "Bbadd9"
+        }
+      ]
+    }
+  ]
+}

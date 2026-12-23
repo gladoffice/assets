@@ -1,0 +1,199 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Window Orchard",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 60, "key": "C major", "timeSig": [4, 4]},
+  "seed": 110612,
+  "form": ["a", "a2", "b", "a3"],
+  "tracks": [
+    {"id": "bells", "name": "Main melody, soft porcelain bells (vibraphone, motor off)", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 1, "decay": 0.65, "release": 1, "noise": 0.01, "attack": 0.004, "tremolo": 0}}, "mix": {"gainDb": -0.524, "pan": -0.06, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "glaze", "name": "Porcelain bells, the glaze an octave above (music box)", "kind": "notes", "instrument": {"preset": "musicBox", "params": {"brightness": 0.8, "decay": 2, "release": 1, "noise": 0.01, "attack": 0.002}}, "mix": {"gainDb": -7.524, "pan": -0.06, "reverbSend": 0.42, "mute": false, "solo": false}},
+    {"id": "small", "name": "Small bells, one in three (celesta)", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.8, "decay": 1.6, "release": 1, "noise": 0.01}}, "mix": {"gainDb": -4.524, "pan": 0.34, "reverbSend": 0.45, "mute": false, "solo": false}},
+    {"id": "high", "name": "High bells, the echo (glockenspiel)", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.18, "decay": 1.4, "release": 1, "noise": 0.01}}, "mix": {"gainDb": -8.524, "pan": -0.42, "reverbSend": 0.6, "mute": false, "solo": false}},
+    {"id": "pad", "name": "Luminous pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 8, "harmonics": 7, "rolloff": 1.5, "attack": 0.6, "release": 1.4}}, "mix": {"gainDb": -27.024, "pan": 0.05, "reverbSend": 0.35, "mute": false, "solo": false}},
+    {"id": "light", "name": "String pad, the light above", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 5, "detune": 10, "cutoff": 2600, "attack": 1, "release": 1.6}}, "mix": {"gainDb": -8.524, "pan": 0.16, "reverbSend": 0.45, "mute": false, "solo": false}},
+    {"id": "low", "name": "Low pad, the ground", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 5, "harmonics": 5, "rolloff": 1.4, "attack": 0.35, "release": 1.1}}, "mix": {"gainDb": -24.024, "pan": 0, "reverbSend": 0.18, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.6, "preDelayMs": 26, "damping": 0.42, "wet": 0.42},
+    "driveDb": 4,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "The bells fall: C G A, then G D E",
+      "bars": [
+        {
+          "bells": "C6/4.@0.58 G5/8@0.4 A5/2@0.5",
+          "glaze": "C7/4.@0.58 G6/8@0.4 A6/2@0.5",
+          "small": "r/8 A4/4.@0.36 E4/4.@0.3 C5/8~@0.38",
+          "pad": "A3+C4+E4+G4/1@0.42",
+          "low": "F2/1@0.46",
+          "bar": "Fmaj9"
+        },
+        {
+          "bells": "G5/4.@0.52 D5/8@0.36 E5/2@0.44",
+          "glaze": "G6/4.@0.52 D6/8@0.36 E6/2@0.44",
+          "small": "C5/4@0.38 G4/4.@0.33 C5/4.@0.35",
+          "high": "r/2 r/8 G6/8.@0.34 D6/16@0.24 E6/8~@0.3",
+          "pad": "G3+C4+D4+G4/1@0.4",
+          "low": "E2/1@0.44",
+          "bar": "Cadd9/E"
+        },
+        {
+          "bells": "D5/8@0.38 E5/8@0.43 F5/8@0.49 A5/8@0.56 D6/4.@0.69 C6/8@0.52",
+          "glaze": "D6/8@0.38 E6/8@0.43 F6/8@0.49 A6/8@0.56 D7/4.@0.69 C7/8@0.52",
+          "small": "A4/4.@0.36 D4/4.@0.33 C5/4@0.39",
+          "high": "E6/8@0.3 r/2. r/8",
+          "pad": "F3+A3+C4+E4/1@0.45",
+          "low": "D2/1@0.48",
+          "bar": "Dm9"
+        },
+        {
+          "bells": "B5/4@0.57 G5/2~@0.45 G5/8@0.45 r/8",
+          "glaze": "B6/4@0.57 G6/2~@0.45 G6/8@0.45 r/8",
+          "small": "r/8 B4/4.@0.36 G4/8@0.27 A4/8@0.31 B4/8@0.35 D5/8@0.4",
+          "pad": "G3+B3+D4+A4/1@0.43",
+          "low": "G2/2.@0.46 A2/4@0.4",
+          "bar": "Gadd9"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "They climb one step, and turn to E",
+      "bars": [
+        {
+          "bells": "C6/4.@0.61 G5/8@0.42 A5/4.@0.53 C6/8@0.52",
+          "glaze": "C7/4.@0.61 G6/8@0.42 A6/4.@0.53 C7/8@0.52",
+          "small": "r/4 E4/8@0.36 A4/4@0.31 C5/8@0.4 G4/4@0.32",
+          "pad": "A3+C4+E4+G4/1@0.47",
+          "light": "E5/1@0.42",
+          "low": "F2/1~@0.52",
+          "bar": "Fmaj9"
+        },
+        {
+          "bells": "D6/4.@0.69 A5/8@0.46 B5/4.@0.58 G5/8@0.45",
+          "glaze": "D7/4.@0.69 A6/8@0.46 B6/4.@0.58 G6/8@0.45",
+          "small": "D4/8@0.37 G4/4@0.32 B4/8@0.4 D5/4@0.35 G4/8@0.37 D4/8~@0.3",
+          "pad": "B3+D4+G4/1@0.5",
+          "light": "D5/1@0.46",
+          "low": "F2/1@0.52",
+          "bar": "G/F"
+        },
+        {
+          "bells": "C6/8@0.58 B5/8@0.53 A5/8@0.48 E5/2~@0.46 E5/8@0.46",
+          "glaze": "C7/8@0.58 B6/8@0.53 A6/8@0.48 E6/2~@0.46 E6/8@0.46",
+          "small": "D4/8@0.3 E4/8@0.37 C5/4@0.33 B4/8@0.39 G4/4.@0.32",
+          "high": "r/2 r/8 B6/8@0.32 E6/4@0.27",
+          "pad": "A3+C4+E4+G4/1@0.48",
+          "light": "C5/2@0.46 B4/2@0.42",
+          "low": "A2/1@0.5",
+          "bar": "Am9"
+        },
+        {
+          "bells": "A5/4.@0.5 F#5/8@0.36 G#5/4.@0.47 r/8",
+          "glaze": "A6/4.@0.5 F#6/8@0.36 G#6/4.@0.47 r/8",
+          "small": "r/4 B4/8@0.33 E4/4.@0.28 r/4",
+          "high": "r/2. G#6/4@0.3",
+          "pad": "B3+E4+A4/2@0.43 B3+E4+G#4/2@0.45",
+          "light": "B4/2.@0.38 r/4",
+          "low": "E2/1@0.5",
+          "bar": "Esus4 E@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Other light: A major, and F sharp that becomes F",
+      "bars": [
+        {
+          "bells": "r/8 E5/8@0.4 C#6/4@0.66 B5/4.@0.55 A5/8@0.43",
+          "glaze": "r/8 E6/8@0.4 C#7/4@0.66 B6/4.@0.55 A6/8@0.43",
+          "high": "A6/4@0.32 r/2.",
+          "pad": "A3+C#4+E4+B4/1@0.52",
+          "bar": "key={A major} Aadd9"
+        },
+        {
+          "bells": "G#5/4@0.49 A5/8@0.45 E5/2@0.41 r/8",
+          "glaze": "G#6/4@0.49 A6/8@0.45 E6/2@0.41 r/8",
+          "high": "r/2 r/8 E6/8@0.29 C#7/4@0.36",
+          "pad": "F#3+A3+C#4+E4/1@0.48",
+          "light": "r/4 C#5/2.@0.4",
+          "bar": "F#m9"
+        },
+        {
+          "bells": "A5/4.@0.5 E5/8@0.35 F#5/2@0.46",
+          "glaze": "A6/4.@0.5 E6/8@0.35 F#6/2@0.46",
+          "small": "r/4 A4/4.@0.32 C#5/4.@0.35",
+          "pad": "A3+C#4+E4+F#4/1@0.48",
+          "light": "C#5/1@0.44",
+          "low": "D2+A2/1@0.48",
+          "bar": "Dmaj9"
+        },
+        {
+          "bells": "A5/4.@0.53 E5/8@0.37 F5/4@0.48 G5/8@0.47 B5/8@0.56",
+          "glaze": "A6/4.@0.53 E6/8@0.37 F6/4@0.48 G6/8@0.47 B6/8@0.56",
+          "small": "A4/4.@0.34 D4/4.@0.3 r/4",
+          "pad": "A3+C4+D4+F4/2@0.46 F3+B3+D4/2@0.44",
+          "light": "C5/2@0.47 B4/2@0.45",
+          "low": "D2/2@0.48 G2/2@0.5",
+          "bar": "key={C major} tempoAt=144:55 Dm9 G7@3"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "The climb completed: C, D, E, and home",
+      "bars": [
+        {
+          "bells": "C6/4.@0.7 G5/8@0.49 A5/2@0.61",
+          "glaze": "C7/4.@0.7 G6/8@0.49 A6/2@0.61",
+          "small": "r/8 G4/8@0.41 A4/8@0.34 C5/8@0.37 E4/8@0.42 A4/8@0.35 C5/8@0.39 G4/8@0.43",
+          "high": "r/2. C7/4@0.33",
+          "pad": "A3+C4+E4+G4/1@0.56",
+          "light": "C5/1@0.54",
+          "low": "F2+C3/1@0.56",
+          "bar": "tempo=60 Fmaj9"
+        },
+        {
+          "bells": "D6/4.@0.78 A5/8@0.54 B5/4@0.65 D6/4@0.71",
+          "glaze": "D7/4.@0.78 A6/8@0.54 B6/4@0.65 D7/4@0.71",
+          "small": "B4/8@0.36 D5/8@0.39 D4/8@0.44 G4/8@0.37 B4/8@0.41 G4/8@0.45 B4/8@0.39 D5/8@0.43",
+          "high": "G6/4.@0.36 r/2 r/8",
+          "pad": "G3+D4+G4+A4/1@0.59",
+          "light": "D5/1@0.59",
+          "low": "B2/1@0.6",
+          "bar": "G/B"
+        },
+        {
+          "bells": "E6/4.@0.9 B5/8@0.62 C6/2@0.72",
+          "glaze": "E7/4.@0.9 B6/8@0.62 C7/2@0.72",
+          "small": "E4/8@0.48 G4/8@0.41 B4/8@0.45 E4/8@0.46 G4/8@0.39 D5/8@0.43 C5/8@0.4 G4/8@0.35",
+          "high": "G6+B6/4@0.4 r/4. E7/8@0.36 G6/4@0.29",
+          "pad": "G3+E4+G4+B4+D5/2@0.64 G3+E4+G4+C5+D5/2@0.58",
+          "light": "E5+G5/1@0.6",
+          "low": "C2+G2+C3/1@0.68",
+          "bar": "Cmaj9 Cadd9@3"
+        },
+        {
+          "bells": "B5/8@0.59 A5/8@0.53 E5/8@0.45 G5/2@0.48 r/8",
+          "glaze": "B6/8@0.59 A6/8@0.53 E6/8@0.45 G6/2@0.48 r/8",
+          "small": "r/8 G4/4.@0.36 E4/4.@0.3 r/8",
+          "high": "r/2 r/8 C7/8.@0.31 G6/16@0.22 A6/8@0.27",
+          "pad": "C4+E4+G4+B4/2.@0.52 C4+E4+G4/4@0.42",
+          "light": "E5/2.@0.48 r/4",
+          "low": "A2/2.@0.52 G2/4@0.42",
+          "bar": "Am9 C/G@4"
+        }
+      ]
+    }
+  ]
+}

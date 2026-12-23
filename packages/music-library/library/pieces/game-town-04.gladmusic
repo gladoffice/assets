@@ -1,0 +1,388 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "A Basket of Figs",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 116, "key": "G# minor", "timeSig": [6, 8]},
+  "seed": 1160604,
+  "form": ["a", "a2", "b", "c", "a3"],
+  "tracks": [
+    {"id": "accordion", "name": "Main melody (accordion)", "kind": "notes", "instrument": {"preset": "accordion", "params": {"release": 0.08, "brightness": 0.7}}, "mix": {"gainDb": 5.389, "pan": -0.16, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "harp", "name": "Harp beside the stall", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.35}}, "mix": {"gainDb": 2.389, "pan": 0.26, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "mandolin", "name": "Mandolin", "kind": "notes", "instrument": {"preset": "mandolin", "params": {"brightness": 0.5, "decay": 1.4}}, "mix": {"gainDb": 6.389, "pan": 0.3, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Plucked double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": 0.389, "pan": -0.04, "reverbSend": 0.05, "mute": false, "solo": false}},
+    {"id": "cajon", "name": "Cajon", "kind": "notes", "instrument": {"preset": "cajon", "params": {}}, "mix": {"gainDb": 2.389, "pan": -0.24, "reverbSend": 0.1, "mute": false, "solo": false}},
+    {"id": "tambourine", "name": "Tambourine", "kind": "notes", "instrument": {"preset": "tambourine", "params": {"decay": 0.6, "brightness": 0.4}}, "mix": {"gainDb": 2.389, "pan": 0.42, "reverbSend": 0.14, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.3, "preDelayMs": 14, "damping": 0.55, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: the basket sets out",
+      "mix": {
+        "accordion": {"gainDb": -2},
+        "harp": {"gainDb": -2},
+        "mandolin": {"gainDb": -2},
+        "bass": {"gainDb": -2},
+        "cajon": {"gainDb": -2},
+        "tambourine": {"gainDb": -2}
+      },
+      "bars": [
+        {
+          "accordion": "D#5/4@0.61 G#5/8@0.772;accent F#5/16@0.824;(1 E5/16@0.693 D#5/16@0.754 C#5/16@0.678 B4/8@0.704;1)",
+          "mandolin": "r/8 D#4+G#4/8@0.606;staccato;arp=up;chordVel=0.592 B4/8@0.29 r/8 D#4+G#4/8@0.557;staccato;arp=up;chordVel=0.545 B4/8@0.274",
+          "bass": "G#2/4@0.58;pizz r/8 D#2/4@0.48;pizz r/8",
+          "bar": "G#m"
+        },
+        {
+          "accordion": "G#4/8@0.674;staccato G#4/8@0.602;staccato B4/8@0.681;staccato C#5/4.@0.654;tenuto",
+          "mandolin": "r/8 E4+G#4/8@0.528;staccato;arp=up;chordVel=0.592 B4/8@0.29 G#4/8@0.526 B4/8@0.373 E5/8@0.376",
+          "bass": "C#3/4@0.56;pizz r/8 C#3/8@0.46;pizz B2/8@0.42;pizz G#2/8@0.42;pizz",
+          "bar": "C#m7"
+        },
+        {
+          "accordion": "C#5/4@0.598 F#5/8@0.863;accent E5/16@0.746;(1 D#5/16@0.766 C#5/16@0.69 B4/16@0.544 A#4/8@0.675;1)",
+          "mandolin": "r/8 E4+A#4/8@0.528;staccato;arp=up;chordVel=0.293 C#5/8@0.292 r/8 E4+A#4/8@0.486;staccato;arp=up;chordVel=0.269 C#5/8@0.277",
+          "bass": "F#2/4@0.58;pizz r/8 C#3/4@0.46;pizz r/8",
+          "bar": "F#7"
+        },
+        {
+          "accordion": "F#4/8@0.539;staccato F#4/8@0.481;staccato A#4/8@0.652;staccato B4/4.@0.617;tenuto",
+          "mandolin": "r/8 F#4+B4/8@0.422;staccato;arp=up;chordVel=0.381 D#5/8@0.268 F#4/8@0.441 B4/8@0.373 D#5/8@0.376",
+          "bass": "B2/4@0.56;pizz r/8 B2/8@0.46;pizz A#2/8@0.42;pizz F#2/8@0.42;pizz",
+          "bar": "B"
+        },
+        {
+          "accordion": "B4/8@0.704;(1 E5/8@0.806 G#5/8@0.727 B5/4.@0.774;accent;1)",
+          "mandolin": "r/8 E4+G#4/8@0.587;staccato;arp=up;chordVel=0.658 B4/8@0.322 r/8 E4+G#4/8@0.54;staccato;arp=up;chordVel=0.605 B4/8@0.305",
+          "bass": "E2/4@0.6;pizz r/8 G#2/4@0.5;pizz r/8",
+          "tambourine": "r/4. C4/4.@0.289",
+          "bar": "E"
+        },
+        {
+          "accordion": "A#5/16@0.959;(1 G#5/16@0.832 F#5/16@0.757 E5/16@0.662 C#5/8@0.792;1) E5/8@0.772;staccato E5/8@0.659;staccato C#5/8@0.715;staccato",
+          "mandolin": "r/8 E4+G#4/8@0.558;staccato;arp=up;chordVel=0.625 C#5/8@0.309 r/8 E4+G#4/8@0.513;staccato;arp=up;chordVel=0.575 C#5/8@0.292",
+          "bass": "A#2/4@0.58;pizz r/8 C#3/4@0.5;pizz r/8",
+          "tambourine": "r/4. C4/4.@0.306",
+          "bar": "A#m7b5"
+        },
+        {
+          "accordion": "D#5/8@0.903;staccato D#5/8@0.797;staccato E5/8@0.795;staccato F##5/4.@0.711;tenuto",
+          "mandolin": "C#4+A#4/8@0.629;staccato;arp=up;chordVel=0.325 C#4+A#4/8@0.528;staccato;arp=up;chordVel=0.273 r/8 C#4+F##4+A#4/4.@0.795;arp=up;chordVel=0.795,0.388",
+          "bass": "D#2/8@0.56;staccato;pizz D#2/8@0.48;staccato;pizz r/8 A#2/4.@0.54;pizz",
+          "tambourine": "C4/8@0.26 C4/8@0.2 r/8 C4/4.@0.34",
+          "bar": "D#7"
+        },
+        {
+          "mandolin": "A#5/16@0.35 G#5/16@0.325 F##5/16@0.322 E5/16@0.337 D#5/8@0.444 C#5/8@0.428;staccato A#4/8@0.286;staccato F##4/8@0.621;staccato",
+          "bass": "D#3/4@0.5;pizz r/8 r/8 D#2/8@0.46;pizz F##2/8@0.5;pizz",
+          "cajon": "r/2 r/8 F##3/8@0.24",
+          "tambourine": "r/4. C4/8@0.18 C4/8@0.24 C4/8@0.32",
+          "bar": "D#7"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A: hands join in",
+      "bars": [
+        {
+          "accordion": "D#5/4@0.666 F##5/16@0.441;acciaccatura G#5/8@0.808;accent F#5/16@0.869;(1 E5/16@0.735 D#5/16@0.803 C#5/16@0.725 B4/8@0.75;1)",
+          "mandolin": "G#4/16@0.568 B4/16@0.243 D#5/16@0.268 B4/16@0.259 G#4/16@0.477 B4/16@0.243 r/8 D#4+G#4/8@0.673;staccato;arp=up;chordVel=0.658 B4/8@0.322",
+          "bass": "G#2/4@0.62;pizz G#2/8@0.38;pizz D#3/4@0.5;pizz B2/8@0.42;pizz",
+          "cajon": "C3/4@0.5 F##3/8@0.16 F##3/4@0.32 F##3/8@0.15",
+          "tambourine": "C4/8@0.24 C4/8@0.14 C4/8@0.2 C4/8@0.4 C4/8@0.15 C4/8@0.21",
+          "bar": "G#m"
+        },
+        {
+          "accordion": "G#4/8@0.723;staccato G#4/8@0.626;staccato B4/8@0.727;staccato C#5/4.@0.672;tenuto",
+          "mandolin": "r/8 E4+G#4/8@0.587;staccato;arp=up;chordVel=0.658 B4/8@0.322 E5/16@0.402 D#5/16@0.348 C#5/16@0.362 B4/16@0.365 G#4/8@0.71",
+          "bass": "C#3/4@0.6;pizz G#2/8@0.4;pizz C#3/4@0.5;pizz r/8",
+          "cajon": "C3/4@0.5 F##3/8@0.16 F##3/4@0.32 F##3/8@0.15",
+          "tambourine": "C4/8@0.24 C4/8@0.14 C4/8@0.2 C4/8@0.4 C4/8@0.15 C4/8@0.21",
+          "bar": "C#m7"
+        },
+        {
+          "accordion": "C#5/4@0.654 F#5/8@0.915;accent E5/16@0.798;(1 D#5/16@0.827 C#5/16@0.737 B4/16@0.583 A#4/8@0.72;1)",
+          "mandolin": "A#4/16@0.328 C#5/16@0.232 E5/16@0.268 C#5/16@0.246 A#4/16@0.276 C#5/16@0.232 r/8 E4+A#4/8@0.587;staccato;arp=up;chordVel=0.325 C#5/8@0.325",
+          "bass": "F#2/4@0.62;pizz F#2/8@0.38;pizz C#3/4@0.5;pizz A#2/8@0.42;pizz",
+          "cajon": "C3/4@0.5 C3/8@0.26 F##3/4@0.34 C3/8@0.22",
+          "tambourine": "C4/8@0.24 C4/8@0.14 C4/8@0.2 C4/8@0.4 C4/8@0.15 C4/8@0.21",
+          "bar": "F#7"
+        },
+        {
+          "accordion": "F#4/8@0.569;staccato F#4/8@0.5;staccato A#4/8@0.675;staccato B4/8@0.704;(1 C#5/8@0.868 D#5/8@0.996;1)",
+          "mandolin": "r/8 D#4+F#4/8@0.673;staccato;arp=up;chordVel=0.551 D#5/8@0.298 F#5/16@0.354 E5/16@0.348 D#5/16@0.335 C#5/16@0.348 B4/8@0.457",
+          "bass": "B2/4@0.6;pizz r/8 B2/8@0.5;pizz A#2/8@0.5;pizz G#2/8@0.54;pizz",
+          "cajon": "C3/4@0.5 F##3/8@0.18 F##3/8@0.32 F##3/16@0.18 F##3/16@0.22 F##3/8@0.34",
+          "tambourine": "C4/8@0.24 C4/8@0.14 C4/8@0.2 C4/8@0.4 C4/8@0.15 C4/8@0.21",
+          "bar": "B"
+        },
+        {
+          "accordion": "E5/8@0.863;(1 G#5/8@0.745 B5/8@0.755 C#6/4.@0.855;accent;1)",
+          "mandolin": "E4/16@0.625 G#4/16@0.393 B4/16@0.328 E5/16@0.246 B4/16@0.345 G#4/16@0.393 r/8 E4+B4/8@0.616;staccato;arp=up;chordVel=0.445 G#4/8@0.525",
+          "bass": "E2/4@0.64;pizz B2/8@0.42;pizz E3/4@0.56;pizz r/8",
+          "cajon": "C3/4@0.54 C3/8@0.281 F##3/4@0.367 C3/8@0.238",
+          "tambourine": "C4/8@0.264 C4/8@0.154 C4/8@0.22 C4/8@0.44 C4/8@0.165 C4/8@0.231",
+          "bar": "E"
+        },
+        {
+          "accordion": "B5/16@1;(1 A#5/16@0.912 G#5/16@0.81 F#5/16@0.757 D#5/8@0.877;1) F#5/8@0.77;staccato F#5/8@0.655;staccato D#5/8@0.797;staccato",
+          "mandolin": "r/8 F#4+B4/8@0.469;staccato;arp=up;chordVel=0.423 D#5/8@0.298 r/8 F#4+B4/8@0.431;staccato;arp=up;chordVel=0.39 D#5/8@0.282",
+          "bass": "D#3/4@0.6;pizz r/8 B2/4@0.5;pizz r/8",
+          "cajon": "C3/4@0.5 F##3/8@0.16 F##3/4@0.32 F##3/8@0.15",
+          "tambourine": "C4/8@0.24 C4/8@0.14 C4/8@0.2 C4/8@0.4 C4/8@0.15 C4/8@0.21",
+          "bar": "B/D#"
+        },
+        {
+          "accordion": "C#5+E5/8@0.59;staccato;chordVel=0.795 C#5+E5/8@0.506;staccato;chordVel=0.681 B4+D#5/8@0.465;staccato;chordVel=0.823 A#4+C#5/4@0.372;(1;chordVel=0.616 F#4+A#4/8@0.362;1);chordVel=0.63",
+          "mandolin": "r/8 E4+G#4/8@0.54;staccato;arp=up;chordVel=0.605 B4/8@0.296 r/8 E4+A#4/8@0.517;staccato;arp=up;chordVel=0.286 C#5/8@0.286",
+          "bass": "C#3/4@0.56;pizz r/8 F#2/4@0.5;pizz r/8",
+          "cajon": "C3/4@0.425 F##3/8@0.136 F##3/4@0.272 F##3/8@0.128",
+          "tambourine": "C4/8@0.192 C4/8@0.112 C4/8@0.16 C4/8@0.32 C4/8@0.12 C4/8@0.168",
+          "bar": "C#m7 F#7@4"
+        },
+        {
+          "accordion": "D#4+F#4+B4/4.@0.39;chordVel=0.344,0.526 r/4.",
+          "harp": "r/4. B3/8@0.383 D#4/8@0.351 A4/8@0.42",
+          "mandolin": "F#4+B4+D#5/4.@0.578;arp=up;chordVel=0.435,0.465 r/4.",
+          "bass": "B2/4.@0.52;pizz F#2/8@0.4;pizz B1/4@0.46;pizz",
+          "cajon": "C3/4.@0.4 r/4.",
+          "tambourine": "r/4. C4/4.@0.238",
+          "bar": "B B7@4"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the harp beside the stall",
+      "mix": {
+        "accordion": {"gainDb": -1.5},
+        "harp": {"gainDb": -3.5},
+        "mandolin": {"gainDb": -1.5},
+        "bass": {"gainDb": -1.5},
+        "cajon": {"gainDb": -1.5},
+        "tambourine": {"gainDb": -1.5}
+      },
+      "bars": [
+        {
+          "harp": "B4/4@0.638 B4/8@0.532 D#5/4@0.531 E5/8@0.435 v2: G#3/8@0.261 B3/8@0.297 E4/8@0.307 G#4/4.@0.314",
+          "bass": "E3/2@0.5;pizz r/4",
+          "bar": "key={E major} E"
+        },
+        {
+          "harp": "F#5/4.@0.72 D#5/4.@0.486 v2: F#3/8@0.254 B3/8@0.297 D#4/8@0.265 F#4/4.@0.383",
+          "bass": "D#3/2@0.48;pizz r/4",
+          "bar": "B/D#"
+        },
+        {
+          "harp": "B4/4@0.671 B4/8@0.564 D#5/4@0.559 E5/8@0.471 v2: E3/8@0.329 G#3/8@0.279 B3/8@0.319 E4/4.@0.33",
+          "bass": "C#3/2@0.5;pizz B2/4@0.36;pizz",
+          "bar": "C#m7"
+        },
+        {
+          "accordion": "r/4. C#5/8@0.383;staccato C#5/8@0.332;staccato E5/8@0.363;staccato",
+          "harp": "G#4+G#5/2.@0.72;chordVel=0.72 v2: E3/8@0.355 A3/8@0.29 C#4/8@0.271 E4/8@0.33 C#4/8@0.224 A3/8@0.247",
+          "bass": "A2/2@0.52;pizz r/4",
+          "bar": "Amaj7"
+        },
+        {
+          "accordion": "E4+G#4/2.@0.21;chordVel=0.308",
+          "harp": "B4+B5/4@0.72;chordVel=0.72 G#5/8@0.72 E5/4@0.435 F#5/8@0.72 v2: E3/8@0.379 B3/8@0.342 E4/8@0.351 G#4/4.@0.335",
+          "bass": "G#2/2@0.52;pizz r/4",
+          "bar": "E/G#"
+        },
+        {
+          "accordion": "E4+A4/2.@0.21;chordVel=0.271",
+          "harp": "A5/4@0.72 F#5/8@0.699 C#5/4.@0.459 v2: E3/8@0.355 A3/8@0.282 C#4/8@0.264 F#4/4.@0.414",
+          "bass": "F#2/2@0.52;pizz A2/4@0.38;pizz",
+          "bar": "F#m7"
+        },
+        {
+          "accordion": "E4+A4/2.@0.234;chordVel=0.303",
+          "harp": "C#5/4@0.473 C#5/8@0.42 E5/4@0.471 F#5/8@0.72 v2: E3/8@0.379 A3/8@0.298 C#4/8@0.278 E4/4.@0.371",
+          "bass": "A2/2@0.54;pizz r/4",
+          "bar": "A6"
+        },
+        {
+          "accordion": "D#4+G4/4.@0.269;chordVel=0.381 r/4.",
+          "harp": "G5/2.@0.72 v2: G3/8@0.307 A#3/8@0.312 C#4/8@0.292 D#4/8@0.36 G4/8@0.42 A#4/8@0.496",
+          "bass": "D#2/4.@0.54;pizz r/8 G2/8@0.44;pizz A#2/8@0.48;pizz",
+          "tambourine": "r/4. C4/8@0.18 C4/8@0.24 C4/8@0.32",
+          "bar": "D#7"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C: the basket moves on",
+      "mix": {
+        "accordion": {"gainDb": -0.5},
+        "harp": {"gainDb": -1.5},
+        "mandolin": {"gainDb": -0.5},
+        "bass": {"gainDb": -0.5},
+        "cajon": {"gainDb": -0.5},
+        "tambourine": {"gainDb": -0.5}
+      },
+      "bars": [
+        {
+          "accordion": "F#5/16@0.668;(1 E5/16@0.557 D#5/16@0.608 C#5/16@0.55 B4/8@0.591;1) r/4.",
+          "harp": "r/4. B4/8@0.638 B4/8@0.554 D#5/8@0.531",
+          "mandolin": "r/8 D#4+G#4/8@0.539;staccato;arp=up;chordVel=0.526 r/8 r/4.",
+          "bass": "B1/4@0.54;pizz r/8 B1/4@0.42;pizz r/8",
+          "tambourine": "r/4. C4/4.@0.255",
+          "bar": "key={G# minor} G#m/B"
+        },
+        {
+          "accordion": "G#5/16@0.731;(1 F#5/16@0.646 E5/16@0.567 D#5/16@0.62 C#5/8@0.715;1) r/4.",
+          "harp": "r/4. C#5/8@0.473 C#5/8@0.42 E5/8@0.447",
+          "mandolin": "r/8 E4+G#4/8@0.493;staccato;arp=up;chordVel=0.552 r/8 r/4.",
+          "bass": "C#2/4@0.56;pizz r/8 C#2/4@0.44;pizz r/8",
+          "cajon": "C3/4.@0.34 r/4 C3/8@0.2",
+          "tambourine": "r/4. C4/4.@0.289",
+          "bar": "C#m"
+        },
+        {
+          "accordion": "A#5/16@0.819;(1 G#5/16@0.709 F##5/16@0.662 E5/16@0.578 D#5/8@0.797;1) r/4.",
+          "harp": "r/4. D#5/8@0.586 D#5/8@0.516 F##5/8@0.72",
+          "mandolin": "r/8 C#4+F##4/8@0.597;staccato;arp=up;chordVel=0.703 A#4/8@0.235 r/8 C#4+F##4/8@0.549;staccato;arp=up;chordVel=0.646 A#4/8@0.222",
+          "bass": "D#2/4@0.58;pizz D#2/8@0.38;pizz D#2/4@0.48;pizz D#2/8@0.4;pizz",
+          "cajon": "C3/4@0.425 F##3/8@0.136 F##3/4@0.272 F##3/8@0.128",
+          "tambourine": "C4/8@0.192 C4/8@0.112 C4/8@0.16 C4/8@0.32 C4/8@0.12 C4/8@0.168",
+          "bar": "D#7"
+        },
+        {
+          "accordion": "B5/16@0.915;(1 A#5/16@0.807 G#5/16@0.731 F#5/16@0.679 E5/8@0.738;1) r/4.",
+          "harp": "r/4. E5/8@0.482 E5/8@0.422 G#5/8@0.72",
+          "mandolin": "r/8 E4+G#4/8@0.599;staccato;arp=up;chordVel=0.671 B4/8@0.329 E4/16@0.591 G#4/16@0.37 B4/16@0.31 E5/16@0.232 B4/16@0.325 G#4/16@0.37",
+          "bass": "E2/4@0.6;pizz E2/8@0.4;pizz E2/4@0.52;pizz E2/8@0.44;pizz",
+          "cajon": "C3/4@0.475 F##3/8@0.152 F##3/4@0.304 F##3/8@0.142",
+          "tambourine": "C4/8@0.228 C4/8@0.133 C4/8@0.19 C4/8@0.38 C4/8@0.142 C4/8@0.199",
+          "bar": "E"
+        },
+        {
+          "accordion": "C#6/16@1;(1 B5/16@0.915 A#5/16@0.83 G#5/16@0.753 E#5/8@0.78;1) B5/16@1;(1 A#5/16@0.924 G#5/16@0.843 F#5/16@0.802 E#5/8@0.846;1)",
+          "harp": "C#4/8@0.42 E#4/8@0.488 G#4/8@0.57 B4/8@0.638 C#5/8@0.48 E#5/8@0.573",
+          "mandolin": "C#5/16@0.38 G#4/16@0.382 E#4/16@0.459 G#4/16@0.405 B4/16@0.335 G#4/16@0.382 C#5/16@0.405 G#4/16@0.407 E#4/16@0.489 G#4/16@0.433 B4/16@0.357 C#5/16@0.259",
+          "bass": "E#2/8@0.58;pizz E#2/8@0.44;pizz E#2/8@0.5;pizz E#2/8@0.56;pizz E#2/8@0.48;pizz E#2/8@0.56;pizz",
+          "cajon": "C3/4@0.525 F##3/8@0.189 F##3/8@0.336 F##3/16@0.189 F##3/16@0.231 F##3/8@0.357",
+          "tambourine": "C4/8@0.264 C4/8@0.154 C4/8@0.22 C4/8@0.44 C4/8@0.165 C4/8@0.231",
+          "bar": "C#7/E#"
+        },
+        {
+          "accordion": "A#4+D#5/8@0.549;staccato;chordVel=0.983 A#4+D#5/8@0.482;staccato;chordVel=0.863 C#5+E5/8@0.624;staccato;chordVel=0.84 C#5+F##5/4.@0.53;accent;chordVel=0.728",
+          "harp": "r/4. A#3+C#4+F##4+A#4+D#5/4.@0.473;arp=up;chordVel=0.462,0.72,0.556,0.486",
+          "mandolin": "C#4+A#4/8@0.729;staccato;arp=up;chordVel=0.377 C#4+A#4/8@0.629;staccato;arp=up;chordVel=0.325 r/8 C#4+F##4+A#4/8@0.629;staccato;arp=up;chordVel=0.629,0.325 r/4",
+          "bass": "F##2/8@0.62;staccato;pizz F##2/8@0.54;staccato;pizz r/8 F##2/8@0.62;staccato;pizz r/4",
+          "cajon": "C3/8@0.48 C3/8@0.38 r/8 C3/8@0.52 r/8 F##3/8@0.24",
+          "tambourine": "C4/8@0.32 C4/8@0.26 r/8 C4/8@0.44 r/4",
+          "bar": "D#7/F##"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A: both tunes at once",
+      "mix": {
+        "accordion": {"gainDb": 0.5},
+        "harp": {"gainDb": -2},
+        "mandolin": {"gainDb": -1},
+        "bass": {"gainDb": 0.5},
+        "cajon": {"gainDb": 0.5},
+        "tambourine": {"gainDb": 0.5}
+      },
+      "bars": [
+        {
+          "accordion": "B4+D#5/4@0.479;chordVel=0.74 D#5+G#5/8@0.833;accent;chordVel=0.853 D#5+F#5/16@0.674;(1;chordVel=0.935 C#5+E5/16@0.587;chordVel=0.798 B4+D#5/16@0.455;chordVel=0.863 A#4+C#5/16@0.447;chordVel=0.784 G#4+B4/8@0.572;1);chordVel=0.818",
+          "harp": "B3/4@0.72 B3/8@0.72 D#4/4@0.497 E4/8@0.704",
+          "mandolin": "r/8 D#4+G#4+B4/8@0.7;staccato;arp=up;chordVel=0.581,0.44 B4/8@0.339 r/8 D#4+G#4+B4/8@0.673;staccato;arp=up;chordVel=0.559,0.423 B4/16@0.319 B4/16@0.243",
+          "bass": "G#2/4@0.68;pizz G#2/8@0.42;pizz D#3/4@0.54;pizz B2/8@0.46;pizz",
+          "cajon": "C3/4@0.55 C3/8@0.286 F##3/4@0.374 C3/8@0.242",
+          "tambourine": "C4/8@0.276 C4/8@0.161 C4/8@0.23 C4/8@0.46 C4/8@0.172 C4/8@0.241",
+          "bar": "G#m"
+        },
+        {
+          "accordion": "E4+G#4/8@0.44;staccato;chordVel=0.795 E4+G#4/8@0.38;staccato;chordVel=0.686 G#4+B4/8@0.541;staccato;chordVel=0.772 G#4+C#5/4.@0.455;tenuto;chordVel=0.71",
+          "harp": "G#4/4.@0.72 E4/4.@0.64",
+          "mandolin": "r/8 E4+G#4+B4/8@0.599;staccato;arp=up;chordVel=0.57,0.432 E5/8@0.304 E5/16@0.434 D#5/16@0.376 C#5/16@0.391 B4/16@0.394 G#4/8@0.767",
+          "bass": "C#3/4@0.64;pizz G#2/8@0.42;pizz C#3/8@0.52;pizz B2/8@0.48;pizz G#2/8@0.48;pizz",
+          "cajon": "C3/4@0.54 F##3/8@0.173 F##3/4@0.346 F##3/8@0.162",
+          "tambourine": "C4/8@0.264 C4/8@0.154 C4/8@0.22 C4/8@0.44 C4/8@0.165 C4/8@0.231",
+          "bar": "C#m7"
+        },
+        {
+          "accordion": "A#4+C#5/4@0.44;chordVel=0.728 C#5+F#5/8@0.784;accent;chordVel=0.967 C#5+E5/16@0.633;(1;chordVel=0.861 B4+D#5/16@0.474;chordVel=0.9 A#4+C#5/16@0.467;chordVel=0.819 G#4+B4/16@0.546;chordVel=0.641 F#4+A#4/8@0.46;1);chordVel=0.798",
+          "harp": "A#3/4@0.587 A#3/8@0.491 C#4/4@0.608 D#4/8@0.514",
+          "mandolin": "r/8 E4+A#4+C#5/8@0.61;staccato;arp=up;chordVel=0.287,0.445 C#5/8@0.342 r/8 E4+A#4+C#5/8@0.587;staccato;arp=up;chordVel=0.276,0.428 C#5/16@0.304 C#5/16@0.232",
+          "bass": "F#2/4@0.68;pizz F#2/8@0.42;pizz C#3/4@0.54;pizz A#2/8@0.46;pizz",
+          "cajon": "C3/4@0.55 C3/8@0.286 F##3/4@0.374 C3/8@0.242",
+          "tambourine": "C4/8@0.276 C4/8@0.161 C4/8@0.23 C4/8@0.46 C4/8@0.172 C4/8@0.241",
+          "bar": "F#7"
+        },
+        {
+          "accordion": "D#4+F#4/8@0.451;staccato;chordVel=0.637 D#4+F#4/8@0.388;staccato;chordVel=0.549 F#4+A#4/8@0.434;staccato;chordVel=0.753 F#4+B4/8@0.44;(1;chordVel=0.772 G#4+C#5/8@0.588;chordVel=0.945 B4+D#5/8@0.607;1);chordVel=1",
+          "harp": "F#4/4.@0.72 D#4/4.@0.491",
+          "mandolin": "r/8 D#4+F#4+B4/8@0.687;staccato;arp=up;chordVel=0.478,0.432 D#5/8@0.304 F#5/16@0.382 E5/16@0.376 D#5/16@0.362 C#5/16@0.375 B4/8@0.494",
+          "bass": "B2/4@0.64;pizz F#2/8@0.42;pizz B2/8@0.52;pizz A#2/8@0.48;pizz F#2/8@0.48;pizz",
+          "cajon": "C3/4@0.55 F##3/8@0.198 F##3/8@0.352 F##3/16@0.198 F##3/16@0.242 F##3/8@0.374",
+          "tambourine": "C4/8@0.264 C4/8@0.154 C4/8@0.22 C4/8@0.44 C4/8@0.165 C4/8@0.231",
+          "bar": "B"
+        },
+        {
+          "accordion": "B4+E5/8@0.615;(1;chordVel=0.931 E5+G#5/8@0.66;chordVel=0.79 G#5+B5/8@0.557;chordVel=0.788 G#5+C#6/4.@0.504;accent;1);chordVel=0.787",
+          "harp": "B3/4@0.72 B3/8@0.72 D#4/4@0.514 E4/8@0.72",
+          "mandolin": "r/8 E4+G#4+B4/8@0.66;staccato;arp=up;chordVel=0.628,0.476 E5/8@0.338 r/8 E4+G#4+B4/8@0.634;staccato;arp=up;chordVel=0.604,0.457 E5/16@0.304 E5/16@0.232",
+          "bass": "E2/4@0.7;pizz B2/8@0.46;pizz G#2/4@0.58;pizz B2/8@0.48;pizz",
+          "cajon": "C3/4@0.59 C3/8@0.307 F##3/4@0.401 C3/8@0.26",
+          "tambourine": "C4/8@0.3 C4/8@0.175 C4/8@0.25 C4/8@0.5 C4/8@0.188 C4/8@0.263",
+          "bar": "E"
+        },
+        {
+          "accordion": "G#5+B5/16@0.683;(1;chordVel=1 F#5+A#5/16@0.61;chordVel=0.971 E5+G#5/16@0.541;chordVel=0.877 D#5+F#5/16@0.594;chordVel=0.824 C#5+E5/8@0.641;1);chordVel=0.863 C#5+E5/8@0.674;staccato;chordVel=0.909 C#5+E5/8@0.59;staccato;chordVel=0.795 E5+G#5/8@0.645;staccato;chordVel=0.772",
+          "harp": "G#4/4.@0.72 E4/8@0.617 G#4/8@0.72 B4/8@0.72",
+          "mandolin": "r/8 E4+G#4+B4/8@0.641;staccato;arp=up;chordVel=0.61,0.462 E5/8@0.329 r/8 E4+G#4+B4/8@0.616;staccato;arp=up;chordVel=0.587,0.445 E5/16@0.295 E5/16@0.225",
+          "bass": "C#3/4@0.66;pizz G#2/8@0.44;pizz r/4.",
+          "cajon": "C3/4@0.55 r/8 r/4.",
+          "tambourine": "C4/8@0.28 C4/8@0.17 C4/8@0.23 r/4.",
+          "bar": "C#m7"
+        },
+        {
+          "accordion": "E5+A5/4.@0.552;accent;chordVel=0.758 C#5+E5/8@0.657;(1;chordVel=0.886 A4+C#5/8@0.49;chordVel=0.894 C#5+E5/8@0.641;1);chordVel=0.863",
+          "harp": "C#5/4@0.633 C#5/8@0.53 E4/8@0.64 A4/8@0.645 C#5/8@0.574",
+          "mandolin": "r/8 E4+A4+C#5/8@0.641;staccato;arp=up;chordVel=0.483,0.467 E5/8@0.329 r/8 E4+A4+C#5/8@0.616;staccato;arp=up;chordVel=0.464,0.449 E5/16@0.295 E5/16@0.225",
+          "bass": "A2/4@0.7;pizz E2/8@0.46;pizz A2/4@0.56;pizz C#3/8@0.5;pizz",
+          "cajon": "C3/4@0.575 C3/8@0.299 F##3/4@0.391 C3/8@0.253",
+          "tambourine": "C4/8@0.276 C4/8@0.161 C4/8@0.23 C4/8@0.46 C4/8@0.172 C4/8@0.241",
+          "bar": "A"
+        },
+        {
+          "accordion": "A#4+D#5/8@0.653;staccato;chordVel=1 A#4+D#5/8@0.579;staccato;chordVel=1 C#5+E5/8@0.725;staccato;chordVel=0.977 C#5+F##5/4.@0.567;accent;chordVel=0.779",
+          "harp": "r/4. F##3/8@0.72 C#4/8@0.526 A#4/8@0.671",
+          "mandolin": "C#4+A#4/8@0.754;staccato;arp=up;chordVel=0.39 C#4+A#4/8@0.654;staccato;arp=up;chordVel=0.338 r/8 C#4+F##4+A#4/4.@0.703;arp=up;chordVel=0.703,0.343",
+          "bass": "D#3/8@0.62;staccato;pizz D#3/8@0.54;staccato;pizz r/8 D#2/4@0.64;pizz F##2/8@0.5;pizz",
+          "cajon": "C3/8@0.5 C3/8@0.4 r/8 C3/8@0.54 F##3/8@0.22 F##3/8@0.28",
+          "tambourine": "C4/8@0.34 C4/8@0.27 r/8 C4/8@0.46 C4/8@0.2 C4/8@0.26",
+          "bar": "D#7"
+        },
+        {
+          "accordion": "B4+D#5+G#5/4.@0.539;chordVel=0.549,0.747 r/4.",
+          "harp": "G#3+D#4+B4/4.@0.47;arp=up;chordVel=0.478,0.707 r/4.",
+          "mandolin": "D#4+G#4+B4/4.@0.826;arp=up;chordVel=0.727,0.601 E5/16@0.402 D#5/16@0.348 C#5/16@0.362 B4/16@0.365 A#4/8@0.351",
+          "bass": "G#2/4.@0.66;pizz D#2/8@0.5;pizz r/8 F##2/8@0.5;pizz",
+          "cajon": "C3/4.@0.5 r/4 F##3/8@0.2",
+          "tambourine": "r/4. C4/4.@0.34",
+          "bar": "G#m D#7@4"
+        }
+      ]
+    }
+  ]
+}

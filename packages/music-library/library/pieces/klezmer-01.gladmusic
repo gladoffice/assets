@@ -1,0 +1,189 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Window at Dusk",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 90, "key": "Bb major", "timeSig": [4, 4]},
+  "seed": 901801,
+  "form": ["intro", "tune", "middle", "home"],
+  "tracks": [
+    {"id": "cl", "name": "Main melody, clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.4, "release": 0.22, "vibrato": 0.4}}, "mix": {"gainDb": 7.129, "pan": -0.04, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vn", "name": "Violin", "kind": "notes", "instrument": {"preset": "violin", "params": {"brightness": 0.4, "release": 0.3, "vibrato": 14}}, "mix": {"gainDb": 4.629, "pan": -0.32, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "acc", "name": "Accordion", "kind": "notes", "instrument": {"preset": "accordion", "params": {"attack": 0.045, "release": 0.22, "detune": 6, "brightness": 0.4}}, "mix": {"gainDb": 4.129, "pan": 0.28, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "gtr", "name": "Nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.4, "release": 0.5}}, "mix": {"gainDb": -0.371, "pan": -0.24, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vc", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.4, "release": 0.35}}, "mix": {"gainDb": 1.129, "pan": 0.16, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4}}, "mix": {"gainDb": 1.129, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2, "preDelayMs": 20, "damping": 0.58, "wet": 0.22},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Four soft steps down, and a climb",
+      "bars": [
+        {
+          "cl": "r/2 r/8 F4/8@0.36;(1 G4/8@0.4;3:2/8 A4/8@0.45 C5/8@0.53",
+          "acc": "D4+Bb4/4@0.46;tenuto C4+A4/4@0.4;tenuto Bb3+G4/4@0.42;tenuto A3+F4/4@0.36;tenuto",
+          "bar": "Bb F/A@2 Gm@3 F@4"
+        }
+      ]
+    },
+    {
+      "id": "tune",
+      "name": "The tune at the window",
+      "bars": [
+        {
+          "cl": "D5/2@0.62;1) r/8 F4/8@0.42;(1 G4/8@0.46;3:2/8 A4/8@0.51 C5/8@0.6",
+          "gtr": "r/8 F3/8@0.51 Bb3/8@0.38 D4/8@0.66 Bb3/8@0.33 F3/8@0.44 r/4",
+          "bass": "Bb2/2.@0.52;pizz A2/4@0.4",
+          "bar": "Bb F/A@4"
+        },
+        {
+          "cl": "Bb4/2.@0.5;1) r/4",
+          "acc": "r/4 Bb3+G4/4@0.36;tenuto Bb3+F4/4@0.38;tenuto G3+Eb4/4@0.34;tenuto",
+          "gtr": "D3+G3+Bb3/2@0.31;arp=up r/2",
+          "bass": "G2/2@0.5 F2/2@0.4",
+          "bar": "Gm Gm7/F@3"
+        },
+        {
+          "cl": "F5/16@0.44;acciaccatura;(1 Eb5/2@0.68;1) r/8 G4/8@0.45;(1 A4/8@0.5;3:2/8 Bb4/8@0.55 D5/8@0.64",
+          "gtr": "r/8 Bb3/8@0.35 Eb4/8@0.59 G4/8@0.5 Eb4/8@0.52 Bb3/8@0.3 r/4",
+          "bass": "Eb2/2@0.54 C2/2@0.44",
+          "bar": "Eb Cm7@3"
+        },
+        {
+          "cl": "C5/4.@0.58 A4/8@0.47 F4/4@0.42;1) r/4",
+          "acc": "r/4 A3+C4/4@0.32;tenuto Bb3+D4/4@0.36;tenuto C4+Eb4/4@0.42;tenuto",
+          "gtr": "F3/8@0.53 C4/8@0.46 Eb4/8@0.52 r/8 r/2",
+          "bass": "F2/2@0.52 r/4 F2/4@0.36",
+          "bar": "F7"
+        },
+        {
+          "cl": "Eb5/16@0.42;acciaccatura;(1 D5/2@0.64;1) r/8 Bb4/8@0.52;(1 C5/8@0.58;3:2/8 D5/8@0.64 Eb5/8@0.7",
+          "gtr": "F3/8@0.56 Bb3/8@0.32 D4/8@0.64 Bb3/8@0.32 A3/8@0.32 C4/8@0.46 F4/8@0.61 C4/8@0.46",
+          "vc": "r/4 D3/4@0.38;(1 F3/4@0.44 A3/4@0.52",
+          "bass": "Bb2/2@0.54 A2/2@0.48",
+          "bar": "Bb F/A@3"
+        },
+        {
+          "cl": "F5/4.@0.82 Eb5/8@0.7 D5/8@0.68 C5/8@0.61 Bb4/8@0.56 G4/8@0.5",
+          "acc": "D4+F4/2@0.32;(1 Bb3+Eb4/2@0.3",
+          "gtr": "r/8 Ab3/8@0.31 D4/8@0.62 F4/8@0.61 r/8 G3/8@0.34 Bb3/8@0.35 Eb4/8@0.52",
+          "vc": "Ab3/2@0.56 G3/2@0.48",
+          "bass": "Ab2/2@0.56 G2/2@0.5",
+          "bar": "Bb7/Ab Eb/G@3"
+        },
+        {
+          "cl": "Gb4/4.@0.52;1) Bb4/8@0.55;(1 Eb5/8@0.68 D5/8@0.6 C5/8@0.54 A4/8@0.48",
+          "acc": "Bb3+Eb4/2@0.32 A3+Eb4/2@0.28;1)",
+          "gtr": "r/8 Gb3/8@0.44 Bb3/8@0.35 Eb4/8@0.57 r/8 A3/8@0.28 C4/8@0.46 r/8",
+          "vc": "Gb3/2@0.5 F3/2@0.42",
+          "bass": "Gb2/2@0.54 F2/2@0.46",
+          "bar": "Ebm/Gb F7@3"
+        },
+        {
+          "cl": "Bb4/2@0.48;1) r/2",
+          "acc": "r/4 Bb3+F4/4@0.32;tenuto C4+Gb4/4@0.38;tenuto C4+A4/4@0.36;tenuto",
+          "gtr": "F3+Bb3+D4/2@0.33;arp=up r/2",
+          "vc": "D3/2.@0.36;1) r/4",
+          "bass": "Bb1/2@0.5 D2/2@0.44",
+          "bar": "Bb D7@3"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "The light goes: violin and low clarinet",
+      "bars": [
+        {
+          "vn": "Gb4/16@0.4;acciaccatura;(1 G4/2@0.52 D5/4@0.56;1) Db5/8@0.66;3:2/8;(1 Bb4/8@0.48 G4/8@0.45",
+          "gtr": "D3/8@0.7;3:2/8 G3/8@0.31 Bb3/8@0.32 D4/8@0.59;3:2/8 Bb3/8@0.3 G3/8@0.29 D3/8@0.61;3:2/8 G3/8@0.29 Bb3/8@0.3 D4/4@0.54",
+          "bass": "G1/2.@0.52 r/4",
+          "bar": "Gm"
+        },
+        {
+          "cl": "r/2 r/8 D4/8@0.44;(1 Eb4/8@0.48;3:2/8 Gb4/8@0.55 A4/8@0.6",
+          "vn": "A4/2.@0.52;1) r/4",
+          "gtr": "Gb3/8@0.44;3:2/8 A3/8@0.26 C4/8@0.46 D4/8@0.57;3:2/8 C4/8@0.43 A3/8@0.24 Gb3/4@0.38 r/4",
+          "bass": "Gb1/2.@0.5 r/4",
+          "bar": "D7/F#"
+        },
+        {
+          "cl": "G4/2.@0.5;1) r/4",
+          "vn": "A4/16@0.42;acciaccatura;(1 Bb4/2@0.52 F5/4@0.74;1) Eb5/8@0.7;3:2/8;(1 D5/8@0.4 Bb4/8@0.48",
+          "acc": "r/2 G3+Eb4/2@0.26",
+          "gtr": "Eb3/8@0.61;3:2/8 G3/8@0.33 Bb3/8@0.33 Eb4/8@0.54;3:2/8 G4/8@0.48 Eb4/8@0.52 Bb3/8@0.32;3:2/8 G3/8@0.31 Bb3/8@0.32 Eb4/4@0.52",
+          "vc": "Eb3/1@0.36;(1",
+          "bass": "Eb2/2.@0.52 Bb1/4@0.4",
+          "bar": "Eb"
+        },
+        {
+          "cl": "r/4 r/8 F4/8@0.48;(1 Gb4/8@0.54;3:2/8 A4/8@0.6 C5/8@0.68 Gb5/8@0.8;3:2/8 F5/8@0.72 Eb5/8@0.62",
+          "vn": "C5/2@0.46;1) r/2",
+          "acc": "r/4 A3+C4/4@0.34;tenuto C4+Eb4/4@0.4;tenuto Eb4+Gb4/4@0.44;tenuto",
+          "gtr": "F3+A3+Eb4/2@0.35;arp=up r/2",
+          "vc": "F2/2.@0.46;1) r/4",
+          "bass": "F2/2.@0.54 r/4",
+          "bar": "tempoAt=144:80 F7b9"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Tune and steps together, and home",
+      "mix": {"vn": {"gainDb": -3}},
+      "bars": [
+        {
+          "cl": "D5/16@0.56;acciaccatura Db5/16@0.5;acciaccatura D5/2@0.7;1) r/8 F4/8@0.5;(1 G4/8@0.56;3:2/8 A4/8@0.62 C5/8@0.7",
+          "vn": "F4/2@0.46 r/4 Bb3/8@0.49;3:2/8;(1 C4/8@0.53 Eb4/8@0.55",
+          "acc": "D4+Bb4/4@0.46;tenuto C4+A4/4@0.41;tenuto Bb3+G4/4@0.43;tenuto A3+F4/4@0.38;tenuto",
+          "gtr": "F3/8@0.56 D4/8@0.57 C4/8@0.46 F4/8@0.54 Bb3/8@0.33 D4/8@0.52 A3/8@0.27 C4/8@0.41",
+          "bass": "Bb2/4@0.52 A2/4@0.42 G2/4@0.45 F2/4@0.38",
+          "bar": "tempo=90 Bb F/A@2 Gm@3 F@4"
+        },
+        {
+          "cl": "Bb4/2@0.62;1) r/8 Bb4/8@0.62;(1 C5/8@0.68;3:2/8 D5/8@0.75 F5/8@0.84",
+          "vn": "D4/2@0.48;1) r/8 D4/8@0.48;(1 Eb4/8@0.54;3:2/8 F4/8@0.6 Ab4/8@0.66",
+          "acc": "Bb3+G4/2@0.38;(1 Ab3+F4/2@0.46",
+          "gtr": "D3/8@0.73 G3/8@0.34 Bb3/8@0.35 D4/8@0.62 F3/8@0.6 D4/8@0.69 Ab3/8@0.38 Bb3/8@0.44",
+          "vc": "r/4 Bb2/4@0.46;(1 D3/4@0.54 F3/4@0.62",
+          "bass": "G2/2@0.52 F2/4@0.48 D2/4@0.52",
+          "bar": "Gm Bb7/F@3"
+        },
+        {
+          "cl": "Ab5/16@0.62;acciaccatura G5/2@0.96 Gb5/4.@0.8 Eb5/8@0.62",
+          "vn": "Bb4/2@0.7;1) Bb4/4.@0.6;(1 Gb4/8@0.5;1)",
+          "acc": "G3+Bb3+Eb4/2@0.46 Gb3+Bb3+Eb4/2@0.36;1)",
+          "gtr": "Eb3+Bb3+Eb4+G4/4.@0.4;arp=up Bb3/8@0.3 Eb3+Bb3+Eb4+Gb4/2@0.34;arp=up",
+          "vc": "Bb3/2@0.66;1) Eb3/4@0.5;(1 Gb3/4@0.48",
+          "bass": "Eb2/2@0.66 Gb2/2@0.52",
+          "bar": "tempoAt=144:84 Eb Ebm/Gb@3"
+        },
+        {
+          "cl": "D5/2@0.48;1) r/8 F4/8@0.36;(1 G4/8@0.4;3:2/8 A4/8@0.44 C5/8@0.52",
+          "gtr": "F3+Bb3+D4/2@0.31;arp=up A3+C4+Eb4/2@0.24;arp=up",
+          "vc": "F3/2@0.38 Eb3/2@0.32",
+          "bass": "F2/2@0.46 r/2",
+          "bar": "ramp=68:1 Bb/F F7@3"
+        },
+        {
+          "cl": "Bb4/1@0.44;1)",
+          "vn": "r/2 F5/2@0.55",
+          "acc": "F3+D4/4@0.38;tenuto Eb3+C4/4@0.34;tenuto D3+Bb3/2@0.3;tenuto",
+          "gtr": "r/2 F3/8@0.39 Bb3/8@0.23 D4/4@0.39",
+          "vc": "D3/4@0.32;1) Bb2/2.@0.28",
+          "bass": "Bb1/1@0.46",
+          "bar": "Bb"
+        }
+      ]
+    }
+  ]
+}

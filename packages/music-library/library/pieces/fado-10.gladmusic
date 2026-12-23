@@ -1,0 +1,292 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Two Paper Kites",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 72, "key": "G major", "timeSig": [3, 4]},
+  "seed": 720310,
+  "form": ["intro", "a", "e", "b", "r", "coda"],
+  "tracks": [
+    {"id": "chimes", "name": "Main melody (round chimes, vibraphone)", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.45, "decay": 1.6, "release": 0.42}}, "mix": {"gainDb": 7.785, "pan": -0.22, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "guitarra", "name": "Guitarra portuguesa (bright steel courses)", "kind": "notes", "instrument": {"preset": "mandolin", "params": {"decay": 2.2, "release": 0.16, "detune": 5}}, "mix": {"gainDb": 7.785, "pan": 0.3, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "viola", "name": "Nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.4, "decay": 1.4, "release": 0.3}}, "mix": {"gainDb": 5.285, "pan": -0.1, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Double bass (pizzicato)", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"release": 0.3}}, "mix": {"gainDb": 5.785, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "accordion", "name": "Soft accordion", "kind": "notes", "instrument": {"preset": "accordion", "params": {"attack": 0.09, "release": 0.35, "detune": 5, "brightness": 0.45}}, "mix": {"gainDb": -3.215, "pan": 0.1, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 2, "preDelayMs": 22, "damping": 0.5, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: a first tug on the string",
+      "bars": [
+        {
+          "chimes": "r/2 B4/8@0.34 D5/8~@0.45",
+          "viola": "G2/8@0.23 D3/8@0.45 G3/8@0.16 B3/8@0.15 D4/8@0.33 B3/8@0.13",
+          "bar": "G"
+        },
+        {
+          "chimes": "D5/4@0.43 r/4 B4/8@0.35 D5/8@0.45;(1",
+          "viola": "G2/8@0.2 E3/8@0.34 G3/8@0.18 C4/8@0.26 E4/4@0.25",
+          "bar": "Cmaj7/G"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the chimes climb, the guitar glides down in answer",
+      "bars": [
+        {
+          "chimes": "G5/4.@0.51;1) F#5/8@0.45 B4/8@0.34 D5/8@0.46;(1",
+          "viola": "G2/8@0.28 D3/8@0.44 B3/8@0.2 D4/8@0.37 G3/8@0.18 B3/8@0.2",
+          "bar": "G"
+        },
+        {
+          "chimes": "A5/4.@0.57;1) G5/8@0.47 B4/8@0.34 D5/8@0.48;(1",
+          "viola": "F#2/8@0.33 D3/8@0.45 A3/8@0.16 D4/8@0.36 F#3/8@0.26 A3/8@0.17",
+          "bar": "D/F#"
+        },
+        {
+          "chimes": "B5/4.@0.61;1) A5/8@0.51 E5/8@0.43 G5/8@0.48;(1",
+          "viola": "E2/8@0.34 B2/8@0.35 G3/8@0.25 B3/8@0.23 D4/8@0.44 B3/8@0.22",
+          "bar": "Em7"
+        },
+        {
+          "chimes": "A5/2.@0.44;1)",
+          "guitarra": "r/2 A5/8@0.26 F#5/8@0.3",
+          "viola": "D3/8@0.55 A3/8@0.13 D4/8@0.33 G4/8@0.33 F#4/4@0.36",
+          "bar": "tempoAt=96:70 Dsus4 D@3"
+        },
+        {
+          "guitarra": "E5/4@0.56 D5/16@0.42 C5/16@0.41 B4/16@0.36 C5/16@0.39 G4/8@0.44 C5/8@0.46",
+          "viola": "C3/8@0.51 G3/8@0.21 C4/8@0.27 E4/8@0.29 G3/8@0.19 C4/8@0.3",
+          "bass": "C2/2@0.42;pizz E2/4@0.33",
+          "bar": "tempo=72 C"
+        },
+        {
+          "guitarra": "D5/4@0.5 C5/16@0.4 B4/16@0.39 A4/16@0.32 B4/16@0.45 G4/8@0.45 B4/8@0.47",
+          "viola": "B2/8@0.38 G3/8@0.19 B3/8@0.23 D4/8@0.41 G3/8@0.22 B3/8@0.22",
+          "bass": "B1/2@0.44 D2/4@0.34",
+          "bar": "G/B"
+        },
+        {
+          "guitarra": "C5/8@0.52 B4/8@0.46 A4/8@0.41 E5/8@0.62 D5/8@0.54 C5/8@0.46",
+          "viola": "A2/8@0.2 E3/8@0.4 G3/8@0.21 C4/8@0.28 E4/8@0.3 C4/8@0.29",
+          "bass": "A1/2@0.44 E2/4@0.35",
+          "bar": "Am7"
+        },
+        {
+          "chimes": "r/2 B4/8@0.4 D5/8@0.49;(1",
+          "guitarra": "B4/4.@0.55 A4/8@0.36 r/4",
+          "viola": "D3/8@0.52 A3/8@0.12 D4/8@0.38 C4/8@0.3 A3/4@0.16",
+          "bass": "D2/2@0.44 F#2/4@0.32",
+          "bar": "D7"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "name": "Exchange: two bars each, then one each",
+      "bars": [
+        {
+          "chimes": "G5/4.@0.64;1) F#5/8@0.57 B4/8@0.4 D5/8@0.55;(1",
+          "guitarra": "G4/4@0.59 r/2",
+          "viola": "G2/4@0.31 D3+G3+B3/4@0.41;chordVel=0.16,0.18 D3+G3+B3/8@0.37;chordVel=0.13,0.15 D4/8@0.36",
+          "bass": "G2/2@0.47 D2/4@0.43",
+          "bar": "G"
+        },
+        {
+          "chimes": "A5/4@0.68;1) B5/16@0.54 A5/16@0.49 G5/16@0.47 A5/16@0.5 F#5/8@0.47 D#5/8@0.48;(1",
+          "viola": "F#2/4@0.41 D#3+A3+B3/4@0.37;chordVel=0.13,0.21 D#3+A3+B3/4@0.33;chordVel=0.11,0.17",
+          "bass": "F#2/2@0.47 B1/4@0.43",
+          "bar": "B7/F#"
+        },
+        {
+          "chimes": "E5/4@0.6;1) r/2",
+          "guitarra": "F#5/8@0.29;acciaccatura G5/4@0.57 F#5/16@0.4 E5/16@0.46 D5/16@0.41 E5/16@0.43 B4/8@0.48 E5/8@0.48",
+          "viola": "E2/4@0.39 E3+G3+B3/4@0.32;chordVel=0.17,0.19 E3+G3+B3/8@0.29;chordVel=0.15,0.17 B2/8@0.42",
+          "bass": "E2/2@0.49 B1/4@0.45",
+          "bar": "Em"
+        },
+        {
+          "chimes": "r/2 E5/8@0.46 G5/8@0.54;(1",
+          "guitarra": "A5/4@0.5 G5/16@0.47 F#5/16@0.42 E5/16@0.45 F#5/16@0.39 C#5/8@0.47 E5/8@0.46",
+          "viola": "C#3/4@0.61 E3+G3+A3/4@0.35;chordVel=0.21,0.18 E3+A3+C#4/4@0.35;chordVel=0.14,0.33",
+          "bass": "C#2/2@0.55 E2/4@0.44",
+          "bar": "A7/C#"
+        },
+        {
+          "chimes": "B5/4.@0.66;1) G5/8@0.54 E5/8@0.45 G5/8@0.49",
+          "viola": "C3/8@0.54 G3/8@0.27 B3/8@0.25 E4/8@0.34 r/4",
+          "bass": "C2/2.@0.45",
+          "bar": "Cmaj7"
+        },
+        {
+          "guitarra": "A5/8@0.18;acciaccatura A#5/4.@0.31 G5/8@0.33 F5/8@0.32 G#5/8@0.29",
+          "viola": "C3/8@0.47 G3/8@0.23 A#3/8@0.22 D#4/8@0.35 D3+G#3+F4/4@0.42;chordVel=0.12,0.29",
+          "bass": "C2/2@0.42 D2/4@0.37",
+          "bar": "tempoAt=96:69 Cm7 Bb7/D@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: above the clouds in E flat, the guitar sings long notes",
+      "bars": [
+        {
+          "guitarra": "G5/2@0.42 F5/8@0.33 Eb5/8@0.31",
+          "viola": "Eb3+Bb3+Eb4/2@0.31;arp=up;chordVel=0.1,0.24 Bb3/8@0.11 G3/8@0.14",
+          "accordion": "G3+Bb3/2.@0.3;chordVel=0.35",
+          "bar": "key={Eb major} tempo=71 Eb"
+        },
+        {
+          "chimes": "r/4 Eb5/8@0.41;(1 G5/8@0.42 C6/4@0.4;1)",
+          "guitarra": "C5/2@0.41 r/4",
+          "viola": "Ab2+Eb3+C4/2@0.1;arp=up;chordVel=0.29,0.21 Ab3/8@0.1 C4/8@0.21",
+          "accordion": "Ab3+C4/2.@0.39;chordVel=0.4",
+          "bar": "Abmaj7"
+        },
+        {
+          "guitarra": "Eb5/4@0.35 G5/4@0.32 Bb5/4@0.27",
+          "viola": "G2/8@0.26 Eb3/8@0.43 Bb3/8@0.15 Eb4/8@0.31 Bb3/8@0.12 Eb4/8@0.25",
+          "bass": "G1/2.@0.38",
+          "accordion": "Bb3+Eb4/2.@0.41;chordVel=0.47",
+          "bar": "tempo=72 Eb/G"
+        },
+        {
+          "chimes": "r/2 C5/8@0.35 F5/8@0.47",
+          "guitarra": "C6/4.@0.28 A5/8@0.29 F5/4@0.36",
+          "viola": "A2/8@0.21 F3/8@0.38 C4/8@0.27 F4/8@0.32 C4/8@0.24 A3/8@0.12",
+          "bass": "A1/2@0.41 C2/4@0.36",
+          "accordion": "C4+F4/2.@0.44;chordVel=0.48",
+          "bar": "F/A"
+        },
+        {
+          "chimes": "Bb4/8@0.5 D5/8@0.47 G5/8@0.48 D5/8@0.47 Bb4/8@0.49 D5/8@0.47",
+          "guitarra": "G5/4@0.42 Bb5/4@0.34 D6/4@0.42",
+          "viola": "Bb2/8@0.37 G3/8@0.3 D4/8@0.41 G4/8@0.39 D4/8@0.35 Bb3/8@0.21",
+          "bass": "Bb1/2@0.48 Bb1/4@0.43",
+          "accordion": "D4+G4/2.@0.54;chordVel=0.62",
+          "bar": "tempo=74 Gm/Bb"
+        },
+        {
+          "chimes": "A4/8@0.58 C5/8@0.5 Gb5/8@0.51 C5/8@0.5 B4/8@0.51 D5/8@0.69;(1",
+          "guitarra": "C6/4@0.32 A5/4@0.43 Gb5/4@0.39",
+          "viola": "C3/8@0.59 Gb3/8@0.38 A3/8@0.18 D4/8@0.47 D3+A3+D4+Gb4/4@0.47;arp=up;chordVel=0.16,0.33,0.37",
+          "bass": "C2/2@0.5 D2/4@0.5",
+          "accordion": "D4+Gb4/2.@0.54;chordVel=0.51",
+          "bar": "tempoAt=48:71,96:65 D7/C D@3"
+        }
+      ]
+    },
+    {
+      "id": "r",
+      "name": "Return: the two tunes intertwined",
+      "bars": [
+        {
+          "chimes": "G5/4.@0.72;1) F#5/8@0.64 B4/8@0.45 D5/8@0.67;(1",
+          "guitarra": "G5/8@0.4 D5/16@0.37 B4/16@0.42 G4/16@0.53 B4/16@0.47 D5/8@0.48 G4/8@0.53 B4/8@0.46",
+          "viola": "G2/8@0.36 D3/8@0.48 G3/8@0.3 B3/8@0.27 D3/8@0.51 B3/8@0.24",
+          "bass": "G2/2@0.52 D2/4@0.45",
+          "bar": "key={G major} tempo=73 G"
+        },
+        {
+          "chimes": "A5/4.@0.76;1) G5/8@0.58 B4/8@0.45 D5/8@0.71;(1",
+          "guitarra": "r/16 F#4/16@0.48 A4/16@0.38 D5/16@0.44 F#5/8@0.4 D5/8@0.44 D4/8@0.53 F#4/8@0.47",
+          "viola": "F#2/8@0.42 D3/8@0.49 A3/8@0.21 D4/8@0.43 F#3/8@0.3 A3/8@0.22",
+          "bass": "F#2/4.@0.51 A1/8@0.41 D2/4@0.44",
+          "bar": "D/F#"
+        },
+        {
+          "chimes": "B5/4.@0.84;1) A5/8@0.69 E5/8@0.53 G5/8@0.6;(1",
+          "guitarra": "E5/8@0.54 B4/16@0.44 G4/16@0.55 E4/16@0.62 G4/16@0.57 B4/8@0.52 G4/8@0.52 B4/8@0.54",
+          "viola": "E2/8@0.47 B2/8@0.39 G3/8@0.28 B3/8@0.26 E3/8@0.43 G3/8@0.31",
+          "bass": "E2/2@0.53 B1/4@0.47",
+          "bar": "Em7"
+        },
+        {
+          "chimes": "A5/2.@0.68;1)",
+          "guitarra": "F#4/16@0.53 A4/16@0.41 D5/16@0.49 F#5/16@0.43 A5/8@0.41 D6/8@0.34 A5/8@0.35 F#5/8@0.43",
+          "viola": "D3/8@0.64 A3/8@0.21 D4/8@0.47 F#4/8@0.41 D4/8@0.39 A3/8@0.17",
+          "bass": "D2/4.@0.52 A1/8@0.42 D2/4@0.47",
+          "bar": "D"
+        },
+        {
+          "chimes": "G5/4.@0.8 F#5/8@0.67 B4/8@0.5 D5/8@0.74;(1",
+          "guitarra": "E5/4@0.63 D5/16@0.55 C5/16@0.5 B4/16@0.47 C5/16@0.46 G4/8@0.6 B4/8@0.6",
+          "viola": "C3/8@0.62 G3/8@0.27 C4/8@0.36 E4/8@0.44 G3/8@0.27 C4/8@0.32",
+          "bass": "C2/2@0.57 E2/4@0.46",
+          "accordion": "E4/2.@0.62",
+          "bar": "C"
+        },
+        {
+          "chimes": "A5/4.@0.93;1) G5/8@0.66 B4/8@0.53 D5/8@0.79;(1",
+          "guitarra": "D5/4@0.69 C5/16@0.58 B4/16@0.51 A4/16@0.46 B4/16@0.53 G4/8@0.61 B4/8@0.62",
+          "viola": "B2/8@0.61 G3/8@0.28 B3/8@0.28 D4/8@0.54 G3/8@0.26 B3/8@0.28",
+          "bass": "B1/4.@0.62 D2/8@0.44 G2/4@0.47",
+          "accordion": "D4/2@0.72 G4/4@0.81",
+          "bar": "G/B"
+        },
+        {
+          "chimes": "B5/4@0.85;1) C6/16@0.84 B5/16@0.75 A5/16@0.68 B5/16@0.72 E5/8@0.67 G5/8@0.74;(1",
+          "guitarra": "C5/8@0.7 B4/8@0.62 A4/8@0.53 E5/8@0.72 C5/8@0.57 E5/8@0.62",
+          "viola": "A2/8@0.3 E3/8@0.51 G3/8@0.3 C4/8@0.4 E4/8@0.44 C4/8@0.35",
+          "bass": "A1/2@0.62 E2/4@0.52",
+          "accordion": "E4/2@0.73 A4/4@0.82",
+          "bar": "Am7"
+        },
+        {
+          "chimes": "D6/4.@0.94;1) C6/8@0.83 A5/8@0.7 F#5/8@0.7",
+          "guitarra": "F#4/8@0.71 A4/16@0.5 C5/16@0.63 D5/16@0.6 C5/16@0.59 A4/8@0.53 F#4/8@0.62 A4/8@0.49",
+          "viola": "D3/8@0.67 A3/8@0.23 C4/8@0.39 F#4/8@0.45 D3+A3+C4/4@0.48;arp=up;chordVel=0.17,0.34",
+          "bass": "D2/2@0.63 D2/4@0.56",
+          "accordion": "F#4+A4/2@0.67;chordVel=0.83 D4+F#4/4@0.63;chordVel=0.6",
+          "bar": "tempoAt=48:71,96:67 D7"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: the tug again, both up in the air",
+      "bars": [
+        {
+          "chimes": "G5/2@0.57 r/4",
+          "guitarra": "r/2 G4/8@0.51 B4/8@0.47",
+          "viola": "G2/8@0.3 D3/8@0.47 G3/8@0.24 B3/8@0.22 D4/4@0.4",
+          "bass": "G1/2.@0.4",
+          "accordion": "D4+G4/2.@0.41;chordVel=0.47",
+          "bar": "tempo=71 G"
+        },
+        {
+          "guitarra": "E5/2@0.47 D#5/4@0.4",
+          "viola": "G2/8@0.28 E3/8@0.4 G3/8@0.22 C4/8@0.29 G3+C4+D#4/4@0.14;arp=up;chordVel=0.19,0.25",
+          "bass": "G1/2.@0.34",
+          "accordion": "E4+G4/2@0.33;chordVel=0.42 D#4+G4/4@0.38;chordVel=0.42",
+          "bar": "C/G Cm/G@3"
+        },
+        {
+          "chimes": "r/2 B4/8@0.33 D5/8@0.4",
+          "guitarra": "D5/2@0.37 r/4",
+          "viola": "G2/8@0.21 D3/8@0.42 G3/8@0.17 B3/8@0.15 r/4",
+          "accordion": "D4+G4/2@0.27;chordVel=0.31 r/4",
+          "bar": "ramp=58:2 G"
+        },
+        {
+          "chimes": "G5/2.@0.44",
+          "guitarra": "r/4 D5/8@0.26 G5/8@0.26 B5/4@0.2",
+          "viola": "G2+D3+G3+B3/2.@0.1;arp=up;chordVel=0.36,0.12,0.14",
+          "bass": "G1/2.@0.28",
+          "bar": "G"
+        }
+      ]
+    }
+  ]
+}

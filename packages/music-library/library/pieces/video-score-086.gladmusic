@@ -1,0 +1,193 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "A Measured Dose",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 108, "key": "G minor", "timeSig": [4, 4]},
+  "seed": 86108,
+  "form": ["a"],
+  "tracks": [
+    {"id": "vib", "name": "Main melody (vibraphone)", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.36, "decay": 1.4, "release": 0.2, "noise": 0.03, "tremolo": 0.12, "tremoloRate": 4.8}}, "mix": {"gainDb": 3.962, "pan": -0.08, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "gtr", "name": "Nylon guitar, replies", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.56, "release": 0.2}}, "mix": {"gainDb": 1.462, "pan": 0.3, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "comp", "name": "Nylon guitar, chords", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.42, "release": 0.12}}, "mix": {"gainDb": -6.038, "pan": -0.36, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Upright bass (pizzicato)", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.5, "release": 0.12}}, "mix": {"gainDb": -1.038, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "flute", "name": "Flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"release": 0.16, "brightness": 0.35, "breath": 0.12, "vibratoDepth": 10}}, "mix": {"gainDb": -5.038, "pan": 0.16, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "shk", "name": "Shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0.22,0,0.22,0.12,0.36,0,0.22,0.12", "instrument": {"preset": "shaker", "params": {"decay": 0.6, "brightness": 0.38}}, "mix": {"gainDb": -0.538, "pan": 0.42, "reverbSend": 0.08, "mute": false, "solo": false}},
+    {"id": "stk", "name": "Cross-stick", "kind": "notes", "instrument": {"preset": "snare", "params": {"tone": 700, "noise": 0.15, "body": 0.6, "noiseDecay": 90, "toneDecay": 55}}, "mix": {"gainDb": -1.038, "pan": -0.18, "reverbSend": 0.12, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 0.75, "preDelayMs": 17, "damping": 0.63, "wet": 0.17},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": false
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "Head and reply, pour, B flat, break, return, coda",
+      "bars": [
+        {
+          "vib": "Bb4/4.@0.64 A4/8@0.5 F5/4~@0.78",
+          "comp": "G2+F3+Bb3+D4/4.@0.36;arp=up;chordVel=0.46,0.33,0.49 F3+Bb3+D4/8@0.28;chordVel=0.2,0.31 r/4",
+          "shk": "silent",
+          "bar": "timeSig=6/8 Gm9"
+        },
+        {
+          "vib": "F5/8@0.78 D5/4@0.52 r/4.",
+          "gtr": "r/4 Bb3/8@0.39 A3/8@0.29 E4/4@0.66",
+          "comp": "C3+E3+Bb3+D4/4@0.35;chordVel=0.35,0.24,0.35 r/2",
+          "shk": "silent",
+          "bar": "C9"
+        },
+        {
+          "vib": "Bb4/4.@0.78 A4/8@0.56",
+          "comp": "Eb3+Bb3+D4+G4/4@0.59;chordVel=0.42,0.63,0.39 r/8 Eb3+Bb3+D4/8@0.35;chordVel=0.25,0.38",
+          "bass": "Eb2/4@0.74;pizz r/8 Bb1/8@0.46",
+          "shk": "drums steps=0.36,0,0.22,0.12,0.36,0,0.22,0.12",
+          "stk": "C4/8@0.52 r/8 r/8 C4/8@0.36",
+          "bar": "timeSig=4/8 Ebmaj7#11"
+        },
+        {
+          "vib": "G5/4.@0.86 F5/8@0.62 D5/8@0.52 r/4.",
+          "gtr": "r/2 r/8 Ab3/8@0.36 G3/8@0.33 F4/8@0.48",
+          "comp": "r/4 F3+A3+C4/4@0.39;chordVel=0.24,0.39 F3+Ab3+B3/8@0.35;chordVel=0.23,0.25 r/4.",
+          "bass": "D2/4@0.6 r/8 A2/8@0.42 G2/8@0.54 r/4.",
+          "shk": "drums steps=0.22,0,0.22,0.12,0.36,0,0.22,0.12,0.22,0,0,0,0,0,0,0",
+          "stk": "r/8 r/8 C4/8@0.36 r/8 C4/8@0.36 r/8 r/8 r/8",
+          "bar": "timeSig=8/8 Dm7 G7b9@5"
+        },
+        {
+          "vib": "Bb5/4.@0.96 A5/8@0.7 G5/8@0.62 Eb5/4@0.58",
+          "gtr": "Eb4/4@0.46 r/8 r/2",
+          "comp": "Eb3+G3+Bb3+D4/4@0.65;chordVel=0.47,0.47,0.7 r/8 Eb3+G3+Bb3+D4/8@0.43;chordVel=0.31,0.31,0.47 r/8 Eb3+G3+Bb3+D4/8@0.37;chordVel=0.27,0.27,0.4 r/8",
+          "bass": "C2/4@0.8 r/8 G2/8@0.5 r/8 C2/8@0.48 r/8",
+          "shk": "drums steps=0.36,0,0.22,0.12,0.22,0,0.36,0.12,0.22,0,0.36,0.12,0.22,0",
+          "stk": "C4/8@0.52 r/8 r/8 C4/8@0.36 r/8 C4/8@0.36 r/8",
+          "bar": "timeSig=7/8 Cm9"
+        },
+        {
+          "vib": "D5/4.@0.76 C5/8@0.58 A4/8@0.5 G4/8@0.42 r/8",
+          "gtr": "r/2 r/8 C4/8@0.41 Eb4/8@0.38",
+          "comp": "Eb3+A3+D4/4@0.48;chordVel=0.29,0.52 r/8 Eb3+A3+D4/8@0.35;chordVel=0.21,0.38 r/4.",
+          "bass": "F2/4@0.62 r/8 C2/8@0.44 r/4.",
+          "shk": "drums steps=0.36,0,0.22,0.12,0.22,0,0.36,0.12,0,0,0,0,0,0",
+          "stk": "C4/8@0.36 r/8 r/8 C4/8@0.36 r/8 r/8 r/8",
+          "bar": "F13"
+        },
+        {
+          "vib": "D4/4.@0.96 C4/8@0.62 A4/4.@0.86",
+          "comp": "Bb2+F3+A3+C4/4@0.58;arp=up;chordVel=0.74,0.45,0.74 A3/8@0.23 F3/8@0.33 C4/8@0.39 A3/8@0.2 F3/8@0.3",
+          "bass": "Bb1/4@0.86 r/8 r/2",
+          "flute": "F5/2..@0.46",
+          "shk": "drums steps=0.36,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "stk": "C4/8@0.52 r/8 r/8 r/8 r/8 r/8 r/8",
+          "bar": "Bbmaj9"
+        },
+        {
+          "vib": "G4/4@0.64 F4/8@0.5 D5/8@0.56 r/8 Eb5+C5/4.@1;chordVel=0.58",
+          "gtr": "r/2 r/4 F#4/8@0.52 Eb4/8@0.52",
+          "comp": "Eb3/8@0.43 Bb3/8@0.24 G3/8@0.22 r/4 F#3+C4+Eb4/4@0.65;chordVel=0.76,0.76 r/8",
+          "bass": "Eb2/4@0.52 r/4. D2/4.@0.9",
+          "flute": "G5/4.@0.42 r/4 F#5/4.~@0.56",
+          "shk": "drums steps=0,0,0,0,0,0,0,0,0,0,0.36,0,0,0,0,0",
+          "stk": "r/8 r/8 r/8 r/8 r/8 C4/8@0.52 r/8 r/8",
+          "bar": "timeSig=8/8 tempo=106.99 tempoAt=120:93.85 Ebmaj9 D7b9@6"
+        },
+        {
+          "vib": "D5+A4/4@0.54;chordVel=0.31",
+          "gtr": "C4/8@0.5 A3/8@0.28",
+          "flute": "F#5/4@0.56",
+          "shk": "silent",
+          "bar": "timeSig=2/8 tempo=86.33 D7b9"
+        },
+        {
+          "gtr": "F#3/8@0.33 A3/8@0.24 C4/16@0.35 D4/16@0.4 Eb4/16@0.39 F#4/16@0.38",
+          "shk": "silent",
+          "bar": "timeSig=4/8 tempo=108 D7"
+        },
+        {
+          "vib": "Bb4+D4/4.@0.92;chordVel=0.53 A4/8@0.64 F5+Bb4/4.@0.96;chordVel=0.56 D5/8@0.62",
+          "gtr": "r/2 Bb3/4.@0.47 A3/8@0.32",
+          "comp": "F3+Bb3+D4/4@0.65;chordVel=0.47,0.7 r/8 F3+Bb3+D4/8@0.41;chordVel=0.3,0.45 r/8 F3+Bb3+D4/8@0.35;chordVel=0.25,0.38 r/4",
+          "bass": "G2/4@0.82 r/8 D2/8@0.52 G2/4@0.58 r/8 D2/8@0.46",
+          "shk": "drums steps=0.36,0.12,0.22,0.12,0.36,0.12,0.22,0.12,0.36,0.12,0.22,0.12,0.36,0.12,0.22,0.12",
+          "stk": "C4/8@0.52 r/8 r/8 C4/8@0.36 r/8 r/8 C4/8@0.36 r/8",
+          "bar": "timeSig=8/8 Gm9"
+        },
+        {
+          "vib": "E5+Bb4/4@0.74;chordVel=0.43 D5/8@0.46 C5/8@0.4",
+          "gtr": "E4/4@0.7 r/4",
+          "comp": "r/8 E3+Bb3+D4/8@0.42;chordVel=0.28,0.42 r/4",
+          "bass": "C2/8@0.6 r/4.",
+          "shk": "drums steps=0.36,0.12,0.22,0.12,0,0,0,0",
+          "stk": "r/8 C4/8@0.36 r/8 r/8",
+          "bar": "timeSig=4/8 C9"
+        },
+        {
+          "vib": "Bb4+D4/4@0.98;chordVel=0.57 A4/8@0.7 Bb5+D5/4@1;chordVel=0.58",
+          "comp": "Eb3+Bb3+D4/4@0.72;chordVel=0.52,0.78 r/8 Eb3+Bb3+D4+G4/4@0.46;chordVel=0.33,0.49,0.3",
+          "bass": "Eb2/4@0.9 r/8 Bb2/4@0.56",
+          "flute": "r/4. Bb5/4@0.7",
+          "shk": "drums steps=0.36,0.12,0.22,0.12,0.22,0.12,0.36,0.12,0.22,0.12",
+          "stk": "C4/8@0.52 r/8 r/8 C4/8@0.36 r/8",
+          "bar": "timeSig=5/8 Ebmaj7#11"
+        },
+        {
+          "vib": "A5+C5/4.@0.9;chordVel=0.52 F#5/8@0.56 r/8",
+          "gtr": "r/4. C4/8@0.43 Eb4/8@0.46",
+          "comp": "F#3+C4+Eb4/4.@0.41;chordVel=0.48,0.48 r/4",
+          "bass": "D2/4@0.62 r/4.",
+          "flute": "A5/4.@0.62 r/4",
+          "shk": "drums steps=0.22,0.12,0.22,0.12,0.22,0,0,0,0,0",
+          "stk": "C4/8@0.36 r/8 r/8 r/8 r/8",
+          "bar": "D7b9"
+        },
+        {
+          "vib": "G5+Bb4/4.@1;chordVel=0.58 F5/8@0.66 D5/4@0.56 r/4",
+          "gtr": "r/2 r/8 Bb3/8@0.42 A3/8@0.32 F4/8@0.65",
+          "comp": "F3+Bb3+D4/4@0.69;chordVel=0.5,0.75 r/8 F3+Bb3+D4/8@0.41;chordVel=0.3,0.45 F3+Bb3+D4/4@0.33;chordVel=0.24,0.35 r/4",
+          "bass": "G2/4@0.86 r/8 D2/8@0.5 G2/4@0.54 r/4",
+          "flute": "G5/2@0.58 r/2",
+          "shk": "drums steps=0.36,0.12,0.22,0.12,0.36,0,0.22,0.12,0.36,0,0.22,0.12,0.22,0,0.22,0",
+          "stk": "C4/8@0.52 r/8 r/8 C4/8@0.36 r/8 r/8 C4/8@0.36 r/8",
+          "bar": "timeSig=8/8 Gm9"
+        },
+        {
+          "vib": "Bb4/4.@0.68 A4/8@0.54 E5/4.@0.76",
+          "gtr": "E4/4@0.54 r/8 r/2",
+          "comp": "E3+Bb3+D4/4@0.49;chordVel=0.33,0.49 r/8 E3+Bb3+D4/8@0.35;chordVel=0.24,0.35 r/4.",
+          "bass": "C2/4@0.62 r/8 G2/8@0.44 r/4.",
+          "shk": "drums steps=0.22,0,0.22,0.12,0.22,0,0.22,0.12,0.22,0,0.22,0.12,0,0",
+          "stk": "C4/8@0.36 r/8 r/8 C4/8@0.36 r/8 r/8 r/8",
+          "bar": "timeSig=7/8 C9"
+        },
+        {
+          "vib": "r/2 Eb5/4@0.52",
+          "gtr": "Bb3/4.@0.5 A3/8@0.35 Eb4/4@0.69",
+          "comp": "Eb3+G3+D4/4.@0.39;chordVel=0.28,0.42 r/4.",
+          "bass": "Eb2/4@0.58 r/8 Bb1/8@0.4 r/4",
+          "shk": "drums steps=0.22,0,0,0,0.22,0,0,0,0.22,0,0,0",
+          "bar": "timeSig=6/8 Ebmaj7#11"
+        },
+        {
+          "vib": "Bb4/4.@0.62 A4/4@0.5",
+          "comp": "Eb3+G3+C4/4.@0.37;chordVel=0.27,0.37 F#3+C4+Eb4/4@0.28;chordVel=0.33,0.33",
+          "bass": "C2/4@0.52 r/8 D2/4@0.5",
+          "shk": "silent",
+          "bar": "timeSig=5/8 Cm7 D7b9@4"
+        },
+        {
+          "vib": "G4+D4/2.@0.68;chordVel=0.39",
+          "gtr": "r/4 D5/2@0.33",
+          "comp": "G2+D3+Bb3+E4/2.@0.39;arp=up;chordVel=0.59,0.36,0.54",
+          "bass": "G1/2.@0.62",
+          "shk": "silent",
+          "bar": "timeSig=6/8 Gm6"
+        }
+      ]
+    }
+  ]
+}

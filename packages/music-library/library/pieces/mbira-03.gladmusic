@@ -1,0 +1,296 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Window Hearth",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 112, "key": "Db major", "timeSig": [12, 8]},
+  "seed": 1223033,
+  "form": ["open", "a", "b", "a2", "end"],
+  "tracks": [
+    {"id": "tines", "name": "Main melody: warm electric tines", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.5, "indexDecay": 3.2, "decay": 0.65, "release": 0.45, "tine": 0.12}}, "mix": {"gainDb": 0.794, "pan": -0.1, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "kora", "name": "Kora, plucked answers", "kind": "notes", "instrument": {"preset": "kora", "params": {"brightness": 0.5, "release": 0.7, "buzz": 0.06}}, "mix": {"gainDb": 1.594, "pan": 0.34, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "marimba", "name": "Marimba, rocking figure", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.3, "decay": 0.9, "release": 0.3, "noise": 0.02}}, "mix": {"gainDb": 0.794, "pan": -0.38, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "low", "name": "Electric tines, soft chords", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 0.7, "decay": 0.7, "release": 0.5, "tine": 0.02}}, "mix": {"gainDb": -8.206, "pan": 0.12, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "clarinet", "name": "Low clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.3, "release": 0.25, "vibrato": 0.25}}, "mix": {"gainDb": -2.206, "pan": 0.18, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.2, "release": 0.16, "cutoff": 1100}}, "mix": {"gainDb": -0.206, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "shaker", "name": "Gourd shaker", "kind": "notes", "instrument": {"preset": "shaker", "params": {"decay": 0.8, "brightness": 0.3, "level": 0.7}}, "mix": {"gainDb": -0.206, "pan": -0.24, "reverbSend": 0.1, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.7, "preDelayMs": 16, "damping": 0.58, "wet": 0.2},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.6
+  },
+  "sections": [
+    {
+      "id": "open",
+      "name": "The hearth: marimba, soft chords, the answer before the question",
+      "bars": [
+        {
+          "marimba": "Db3/4@0.52 Ab3/8~@0.35 Ab3/8@0.35 F3/8@0.4 Ab3/8~@0.31 Ab3/8@0.31 Db4/4@0.43 Ab3/4@0.41 Eb4/8@0.31",
+          "low": "Db3+Ab3+Eb4/1.@0.46;arp=up;chordVel=0.39,0.39",
+          "bar": "Dbadd9"
+        },
+        {
+          "kora": "r/4. r/8 Ab4/8@0.5 Bb4/8@0.68 Db5/4@0.44 Bb4/8@0.71 Ab4/4.@0.54",
+          "marimba": "Db3/4@0.49 Ab3/8~@0.34 Ab3/8@0.34 r/4 r/8 Gb3/4@0.42 Bb3/4@0.38 Db4/8@0.3",
+          "low": "F3+Ab3+Eb4/2.@0.43;chordVel=0.37,0.37 Gb3+Bb3+Db4/2.@0.41;chordVel=0.35,0.35",
+          "bar": "Dbadd9 Gb/Db@4"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "Question and answer: tines and kora take turns",
+      "bars": [
+        {
+          "tines": "Ab4/4@0.58 F4/8@0.44 Bb4/4.@0.65 Ab4/8@0.51 Gb4/8@0.48 F4/8@0.44 Eb4/4.~@0.5",
+          "marimba": "Db3/4@0.47 Ab3/8~@0.34 Ab3/8@0.34 F3/8@0.38 Ab3/8~@0.29 Ab3/8@0.29 Db4/4@0.41 Bb3/4@0.36 F3/8@0.28",
+          "low": "F3+Ab3+Db4/2.@0.43;chordVel=0.37,0.37 F3+Bb3+Db4/4.~@0.35;chordVel=0.3,0.3 F3+Bb3+Db4/4@0.35;chordVel=0.3,0.3 r/8",
+          "bass": "Db2/2.@0.61 r/4. Ab1/4.@0.36",
+          "bar": "Db Db6@4"
+        },
+        {
+          "tines": "Eb4/4.@0.51 r/4. r/2.",
+          "kora": "r/4. r/8 Ab4/8@0.55 Bb4/8@0.71 Db5/4@0.46 Bb4/8@0.69 Ab4/4.@0.58",
+          "marimba": "Bb2/4@0.47 F3/8~@0.35 F3/8@0.35 Ab3/8@0.39 Db4/8~@0.32 Db4/8@0.32 F3/4@0.4 Ab3/4@0.38 r/8",
+          "low": "Db3+F3+Ab3/2.~@0.43;chordVel=0.37,0.37 Db3+F3+Ab3/4.@0.43;chordVel=0.37,0.37 r/4.",
+          "bass": "Bb1/2.@0.52 r/4. F2/4.@0.26",
+          "bar": "Bbm7"
+        },
+        {
+          "tines": "Bb4/4@0.6 Gb4/8@0.46 Db5/4.@0.66 C5/8@0.58 Bb4/8@0.53 Ab4/8@0.46 F4/4.~@0.54",
+          "marimba": "Gb3/4@0.48 Db4/8~@0.36 Db4/8@0.36 Gb3/8@0.38 Bb3/8~@0.3 Bb3/8@0.3 Ab3/4@0.42 C4/4@0.39 F3/8@0.32",
+          "low": "Gb3+Bb3+Db4/2.@0.45;chordVel=0.38,0.38 F3+Ab3+C4/4.~@0.41;chordVel=0.35,0.35 F3+Ab3+C4/4@0.41;chordVel=0.35,0.35 r/8",
+          "bass": "Gb1/2.@0.46 F1/4.~@0.44 F1/4@0.44 r/8",
+          "bar": "Gbmaj7 Fm7@4"
+        },
+        {
+          "tines": "F4/4.@0.51 r/4. r/2.",
+          "kora": "r/4. r/8 Bb4/8@0.69 Db5/8@0.42 Eb5/4@0.53 Db5/8@0.42 Bb4/4.@0.69",
+          "marimba": "Eb3/4@0.49 Bb3/8~@0.37 Bb3/8@0.37 Gb3/8@0.39 Bb3/8~@0.31 Bb3/8@0.31 Ab3/4@0.43 Db4/4@0.4 Gb3/8@0.31",
+          "low": "Gb3+Bb3+Db4/2.@0.43;chordVel=0.37,0.37 Gb3+Ab3+Db4/2.@0.4;chordVel=0.34,0.34",
+          "bass": "Eb2/2.@0.5 Ab1/4.~@0.47 Ab1/4@0.47 r/8",
+          "shaker": "r/8 r/8 r/8 r/8 r/8 r/8 C4/8@0.22 r/8 C4/8@0.2 C4/8@0.28 C4/8@0.16 C4/8@0.3",
+          "bar": "Ebm9 Ab7sus4@4"
+        },
+        {
+          "tines": "Ab4/4@0.61 F4/8@0.49 Eb5/4.@0.76 Db5/8@0.64 C5/8@0.57 Bb4/8@0.53 Ab4/4.@0.56",
+          "marimba": "F3/4@0.52 Ab3/8~@0.36 Ab3/8@0.36 Db4/8@0.41 Ab3/8~@0.33 Ab3/8@0.33 Bb2/4@0.44 F3/4@0.42 Ab3/8@0.34",
+          "low": "F3+Ab3+Db4/4.~@0.45;chordVel=0.39,0.39 F3+Ab3+Db4/4@0.45;chordVel=0.39,0.39 r/8 Db3+F3+Ab3/4.~@0.43;chordVel=0.36,0.36 Db3+F3+Ab3/4@0.43;chordVel=0.36,0.36 r/8",
+          "bass": "F1/4.~@0.52 F1/4@0.52 r/8 Bb1/4.~@0.55 Bb1/4@0.55 r/8",
+          "shaker": "C4/8@0.44 r/8 C4/8@0.26 C4/8@0.32 r/8 C4/8@0.3 C4/8@0.42 r/8 C4/8@0.24 C4/8@0.32 C4/8@0.16 C4/8@0.3",
+          "bar": "Db/F Bbm7@4"
+        },
+        {
+          "tines": "Gb4/4@0.51 Ab4/8@0.52 Bb4/4.@0.59 r/2.",
+          "kora": "r/2. Eb5/16@0.27;acciaccatura Db5/4@0.44 Eb5/8@0.49 F5/4.@0.73",
+          "marimba": "Gb3/4@0.52 Bb3/8~@0.36 Bb3/8@0.36 Db4/8@0.42 r/8 r/8 F3/4@0.46 Ab3/4@0.42 Db4/8@0.34",
+          "low": "Gb3+Bb3+Db4/4.~@0.42;chordVel=0.36,0.36 Gb3+Bb3+Db4/4@0.42;chordVel=0.36,0.36 F3+Ab3/8@0.32;chordVel=0.27 F3+Ab3+Db4/4.~@0.43;chordVel=0.37,0.37 F3+Ab3+Db4/4@0.43;chordVel=0.37,0.37 r/8",
+          "bass": "Gb1/4.~@0.5 Gb1/4@0.5 r/8 F1/4.~@0.45 F1/4@0.45 r/8",
+          "shaker": "C4/8@0.44 r/8 C4/8@0.26 C4/8@0.32 C4/8@0.15 C4/8@0.3 C4/8@0.42 r/8 C4/8@0.24 C4/8@0.34 r/8 r/8",
+          "bar": "Gbadd9 Db/F@4"
+        },
+        {
+          "tines": "Db5/4.@0.68 Bb4/4@0.61 Ab4/8@0.52 Gb4/8@0.51 F4/8@0.46 Eb4/8@0.42 C4/4.@0.48",
+          "kora": "r/2. r/4. Ab4/8@0.47 Gb4/8@0.48 Eb4/8@0.41",
+          "marimba": "Eb3/4@0.52 Gb3/8~@0.36 Gb3/8@0.36 Db4/8@0.41 Bb3/8~@0.33 Bb3/8@0.33 Ab3/4@0.46 Gb3/4@0.41 Eb3/8@0.33",
+          "low": "Gb3+Bb3+Db4/2.@0.47;chordVel=0.4,0.4 Gb3+Ab3+C4/2.@0.43;chordVel=0.37,0.37",
+          "bass": "Eb2/4.~@0.55 Eb2/4@0.55 r/8 Ab1/4.@0.55 C2/4.@0.46",
+          "shaker": "C4/8@0.44 r/8 C4/8@0.26 C4/8@0.32 r/8 C4/8@0.3 C4/8@0.42 r/8 C4/8@0.24 C4/8@0.32 C4/8@0.16 C4/8@0.3",
+          "bar": "Ebm7 Ab7@4"
+        },
+        {
+          "tines": "Db4/2.@0.53 r/4. Ab4/4.@0.41",
+          "kora": "r/4. r/8 Ab4/8@0.53 Bb4/8@0.69 Eb5/16@0.27;acciaccatura Db5/4.~@0.43 Db5/8@0.43 r/4",
+          "marimba": "Db3/4@0.49 Ab3/8~@0.36 Ab3/8@0.36 F3/8@0.37 r/8 r/8 Db4/4@0.41 r/4.",
+          "low": "F3+Ab3/2.~@0.43;chordVel=0.36 F3+Ab3/4.@0.43;chordVel=0.36 r/4.",
+          "bass": "Db2/2.@0.64 Ab1/4.@0.4 Db2/4.@0.44",
+          "shaker": "C4/8@0.36 r/8 C4/8@0.2 C4/8@0.26 r/8 r/8 r/8 r/8 r/8 r/8 r/8 r/8",
+          "bar": "Db"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "The window: one wide phrase in E major",
+      "mix": {"tines": {"gainDb": 1.5}, "kora": {"gainDb": -2.5}},
+      "bars": [
+        {
+          "tines": "G#4/2.@0.53 E5/2.@0.63",
+          "kora": "E3/8@0.51 B3/8@0.39 E4/8@0.52 F#4/8@0.57 B4/4@0.66 r/8 B3/8@0.37 E4/8@0.48 F#4/4.@0.53",
+          "low": "E3+G#3+B3/2.~@0.45;arp=up;chordVel=0.38,0.38 E3+G#3+B3/4.@0.45;chordVel=0.38,0.38 r/4.",
+          "clarinet": "r/2. B3/2.@0.41",
+          "bass": "E2/2.~@0.39 E2/4.@0.39 B1/4.@0.4",
+          "bar": "key={E major} Eadd9"
+        },
+        {
+          "tines": "D#5/4@0.56 C#5/8@0.49 B4/4.~@0.54 B4/4.@0.54 r/4.",
+          "kora": "C#3/8@0.43 G#3/8@0.42 E4/8@0.51 D#4/4.@0.51 r/8 G#3/8@0.4 C#4/8@0.38 E4/8@0.53 G#4/8@0.56 B4/8@0.71",
+          "low": "E3+G#3+B3/2.~@0.43;chordVel=0.37,0.37 E3+G#3+B3/4.@0.43;chordVel=0.37,0.37 r/4.",
+          "clarinet": "E4/4.@0.48 D#4/4.@0.47 C#4/4.@0.44 B3/4.@0.43",
+          "bass": "C#2/2.~@0.59 C#2/4.@0.59 G#1/4.@0.41",
+          "bar": "C#m9"
+        },
+        {
+          "tines": "C#5/2.@0.59 G#5/2.@0.69",
+          "kora": "A2/8@0.4 E3/8@0.43 B3/8@0.41 C#4/8@0.37 E4/4@0.52 r/8 E4/8@0.49 C#4/8@0.36 B3/4.@0.4",
+          "low": "E3+G#3+C#4/2.~@0.45;arp=up;chordVel=0.38,0.38 E3+G#3+C#4/4.@0.45;chordVel=0.38,0.38 r/4.",
+          "clarinet": "C#4/2.@0.47 B3/2.@0.44",
+          "bass": "A1/2.~@0.61 A1/4.@0.61 E2/4.@0.32",
+          "bar": "Amaj7"
+        },
+        {
+          "tines": "F#5/4@0.66 E5/8@0.58 C#5/4.~@0.6 C#5/4.@0.6 r/4.",
+          "kora": "F#2/8@0.35 C#3/8@0.37 A3/8@0.47 E4/4.@0.53 r/8 C#4/8@0.38 E4/8@0.54 G#4/8@0.61 A4/4@0.61",
+          "low": "E3+A3+C#4/2.~@0.44;chordVel=0.37,0.37 E3+A3+C#4/4.@0.44;chordVel=0.37,0.37 r/4.",
+          "clarinet": "A3/4.@0.45 B3/4.@0.52 C#4/4.@0.55 E4/4.@0.6",
+          "bass": "F#1/2.~@0.49 F#1/4.@0.49 C#2/4.@0.49",
+          "bar": "F#m9"
+        },
+        {
+          "tines": "B4/4.@0.61 D#5/4.@0.73 D#5+B5/2.@0.53;chordVel=0.88",
+          "kora": "G#2/8@0.42 D#3/8@0.46 B3/8@0.45 F#4/4.@0.67 B4/8@0.74 F#4/8@0.66 D#4/8@0.55 B3/8@0.43 D#4/8@0.53 F#4/8@0.62",
+          "low": "F#3+B3+D#4/2.@0.55;arp=up;chordVel=0.46,0.46 F#3+B3/2.@0.39;chordVel=0.33",
+          "clarinet": "D#4/2.@0.64 F#4/2.@0.68",
+          "bass": "G#1/2.@0.64 D#2/2.@0.51",
+          "shaker": "C4/8@0.32 r/8 r/8 C4/8@0.23 r/8 C4/8@0.2 C4/8@0.31 r/8 r/8 C4/8@0.23 r/8 r/8",
+          "bar": "G#m7"
+        },
+        {
+          "tines": "G#5/4@0.76 F#5/8@0.62 E5/4.@0.65 C#5/2.@0.59",
+          "kora": "C#3/8@0.44 G#3/8@0.44 E4/8@0.53 B3/4.@0.4 F#2/8@0.33 C#3/8@0.35 A3/8@0.45 E4/4.@0.5",
+          "low": "E3+G#3+B3/2.@0.46;chordVel=0.39,0.39 E3+A3+C#4/2.@0.42;chordVel=0.36,0.36",
+          "clarinet": "E4/2.@0.58 C#4/2.@0.5",
+          "bass": "C#2/2.@0.63 F#1/2.@0.45",
+          "shaker": "C4/8@0.32 r/8 C4/8@0.18 C4/8@0.23 r/8 r/8 r/8 r/8 r/8 r/8 r/8 r/8",
+          "bar": "C#m7 F#m7@4"
+        },
+        {
+          "tines": "r/4. B4/4.@0.45 C#5/2.@0.51",
+          "kora": "A2/8@0.35 E3/8@0.38 B3/8@0.38 E4/4.~@0.47 E4/2.@0.47",
+          "low": "E3+G#3+B3/1.@0.39;chordVel=0.33,0.33",
+          "clarinet": "E4/1.@0.43",
+          "bass": "A1/1.@0.51",
+          "bar": "Amaj9"
+        },
+        {
+          "tines": "Db5/2.@0.49 C5/4.@0.39 r/4.",
+          "kora": "r/2. r/4. Eb4/8@0.47 Gb4/8@0.62 Bb4/8@0.72",
+          "low": "Gb3+Ab3+Db4/2.@0.4;chordVel=0.34,0.34 Gb3+Ab3+C4/2.@0.36;chordVel=0.31,0.31",
+          "clarinet": "Eb4/2.~@0.39 Eb4/4.@0.39 r/4.",
+          "bass": "Ab1/2.~@0.43 Ab1/4.@0.43 r/4.",
+          "bar": "key={Db major} Ab7sus4 Ab7@4"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "Home: a round, then the two in thirds",
+      "bars": [
+        {
+          "tines": "Ab4/4@0.62 F4/8@0.46 Bb4/4.@0.67 Ab4/8@0.56 Gb4/8@0.52 F4/8@0.46 Eb4/4.~@0.54",
+          "kora": "r/2. Ab4/4@0.62 F4/8@0.53 Bb4/4.@0.72",
+          "marimba": "Db3/4@0.52 Ab3/8~@0.38 Ab3/8@0.38 Db4/8@0.43 Ab3/8~@0.33 Ab3/8@0.33 F3/4@0.44 Bb3/4@0.42 Db4/8@0.33",
+          "low": "F3+Ab3+Db4/4.~@0.47;chordVel=0.4,0.4 F3+Ab3+Db4/4@0.47;chordVel=0.4,0.4 F3+Ab3/8@0.33;chordVel=0.28 F3+Bb3+Db4/4.~@0.41;chordVel=0.35,0.35 F3+Bb3+Db4/4@0.41;chordVel=0.35,0.35 r/8",
+          "bass": "Db2/4.@0.67 r/4 Ab1/8@0.37 Db2/4.@0.6 F2/4@0.32 r/8",
+          "shaker": "C4/8@0.48 r/8 C4/8@0.29 C4/8@0.35 r/8 C4/8@0.33 C4/8@0.46 r/8 C4/8@0.26 C4/8@0.35 C4/8@0.18 C4/8@0.33",
+          "bar": "Db Db6@4"
+        },
+        {
+          "tines": "Eb4/4.@0.53 r/8 Ab4/8@0.51 Bb4/8@0.54 Ab4+Db5/4@0.42;chordVel=0.69 Bb4/8@0.54 Db4+Ab4/4.@0.34;chordVel=0.57",
+          "kora": "Ab4/8@0.56 Gb4/8@0.59 F4/8@0.53 Eb4/4.@0.54 r/2.",
+          "marimba": "Bb2/4@0.52 F3/8~@0.37 F3/8@0.37 Db4/8@0.42 Ab3/8~@0.32 Ab3/8@0.32 F3/4@0.45 Db4/4@0.42 Ab3/8@0.34",
+          "low": "Db3+F3+Ab3/2.@0.46;chordVel=0.39,0.39 F3+Ab3+Db4/4.~@0.41;chordVel=0.35,0.35 F3+Ab3+Db4/4@0.41;chordVel=0.35,0.35 r/8",
+          "bass": "Bb1/4.@0.6 r/4 F1/8@0.37 Bb1/4.@0.54 Ab1/4.@0.46",
+          "shaker": "C4/8@0.48 r/8 C4/8@0.29 C4/8@0.35 C4/8@0.17 C4/8@0.33 C4/8@0.46 r/8 C4/8@0.26 C4/8@0.37 r/8 r/8",
+          "bar": "Bbm7"
+        },
+        {
+          "tines": "Bb4/4@0.68 Gb4/8@0.5 Gb4+Db5/4.@0.46;chordVel=0.76 C5/4@0.64 Ab4/8@0.53 F4/4.~@0.59",
+          "kora": "r/4. Gb4/8@0.54 Ab4/8@0.52 Bb4/8@0.68 r/4. r/8 Ab4/8@0.51 C5/8@0.44",
+          "marimba": "Gb3/4@0.53 Db4/8~@0.4 Db4/8@0.4 Gb3/8@0.44 Bb3/8~@0.35 Bb3/8@0.35 Ab3/4@0.48 F3/4@0.44 C4/8@0.34",
+          "low": "Gb3+Bb3+Db4/4.~@0.5;chordVel=0.43,0.43 Gb3+Bb3+Db4/4@0.5;chordVel=0.43,0.43 Gb3+Bb3/8@0.36;chordVel=0.3 F3+Ab3+C4/4.~@0.45;chordVel=0.38,0.38 F3+Ab3+C4/4@0.45;chordVel=0.38,0.38 r/8",
+          "clarinet": "Db4/2.@0.43 C4/2.@0.42",
+          "bass": "Gb1/4.~@0.52 Gb1/4@0.52 Gb1/8@0.36 F1/4.@0.53 C2/4.@0.46",
+          "shaker": "C4/8@0.48 r/8 C4/8@0.29 C4/8@0.35 r/8 C4/8@0.33 C4/8@0.46 r/8 C4/8@0.26 C4/8@0.35 C4/8@0.18 C4/8@0.33",
+          "bar": "Gbmaj7 Fm7@4"
+        },
+        {
+          "tines": "F4/4.@0.55 r/4. r/4. Eb4/8@0.49 F4/8@0.54 Gb4/8@0.6",
+          "kora": "F5/16@0.41;acciaccatura Eb5/4@0.5 Db5/8@0.4 Bb4/4.@0.7 Ab4/4.@0.55 r/4.",
+          "marimba": "Eb3/4@0.56 Bb3/8~@0.39 Bb3/8@0.39 Db4/8@0.45 Bb3/8~@0.37 Bb3/8@0.37 Ab3/4@0.47 Gb3/4@0.44 Db4/8@0.35",
+          "low": "Gb3+Bb3+Db4/2.@0.47;chordVel=0.4,0.4 Gb3+Ab3+Db4/4.~@0.43;chordVel=0.37,0.37 Gb3+Ab3+Db4/4@0.43;chordVel=0.37,0.37 r/8",
+          "clarinet": "Bb3/2.@0.43 Ab3/2.@0.47",
+          "bass": "Eb2/4.@0.57 r/4 Bb1/8@0.44 Ab1/4.~@0.54 Ab1/4@0.54 r/8",
+          "shaker": "C4/8@0.48 r/8 C4/8@0.29 C4/8@0.35 C4/8@0.17 C4/8@0.33 C4/8@0.46 r/8 C4/8@0.26 C4/8@0.37 r/8 r/8",
+          "bar": "Ebm9 Ab7sus4@4"
+        },
+        {
+          "tines": "Ab4/4@0.68 F4/8@0.54 Ab4+F5/4.@0.52;chordVel=0.87 Eb5/8@0.76 Db5/8@0.69 C5/8@0.61 Gb4+Bb4/4.@0.42;chordVel=0.69",
+          "kora": "r/2. C5/8@0.52 Bb4/8@0.72 Ab4/8@0.57 Gb4/4.@0.65",
+          "marimba": "F3/4@0.6 Ab3/8~@0.43 Ab3/8@0.43 Db4/8@0.48 F4/8~@0.39 F4/8@0.39 Gb3/4@0.53 Bb3/4@0.48 Db4/8@0.37",
+          "low": "F3+Ab3+Db4/4.~@0.53;chordVel=0.45,0.45 F3+Ab3+Db4/4@0.53;chordVel=0.45,0.45 F3+Ab3/8@0.41;chordVel=0.35 Gb3+Bb3+Db4/2.@0.55;chordVel=0.47,0.47",
+          "clarinet": "Ab3/2.@0.51 Db4/2.@0.61",
+          "bass": "F1/4.@0.59 r/4 F1/8@0.45 Gb1/4.@0.58 Db2/4.@0.6",
+          "shaker": "C4/8@0.48 r/8 C4/8@0.29 C4/8@0.35 r/8 C4/8@0.33 C4/8@0.46 r/8 C4/8@0.26 C4/8@0.35 C4/8@0.18 C4/8@0.33",
+          "bar": "Db/F Gbmaj7@4"
+        },
+        {
+          "tines": "Eb5/4@0.72 Db5/8@0.6 A4/4.@0.63 Ab4/4@0.58 F4/8@0.46 Eb4/4.@0.5",
+          "kora": "r/4. Gb4/8@0.63 Eb4/8@0.51 Db4/8@0.36 C4/4.@0.35 r/4.",
+          "marimba": "Gb3/4@0.54 A3/8~@0.38 A3/8@0.38 Db4/8@0.42 Gb3/8~@0.35 Gb3/8@0.35 Ab3/4@0.45 Eb4/4@0.42 C4/8@0.34",
+          "low": "Gb3+A3+Db4/2.@0.49;chordVel=0.41,0.41 Gb3+Ab3+C4/2.@0.44;chordVel=0.37,0.37",
+          "clarinet": "Db4/2.@0.51 C4/2.@0.47",
+          "bass": "Gb1/2.@0.53 Ab1/4.@0.57 Ab1/4.@0.41",
+          "shaker": "C4/8@0.4 r/8 r/8 C4/8@0.29 r/8 C4/8@0.24 C4/8@0.37 r/8 r/8 C4/8@0.29 r/8 r/8",
+          "bar": "Gbm6 Ab7@4"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Settled: the question shortens, the kora has the last word",
+      "bars": [
+        {
+          "tines": "Db4/2.~@0.54 Db4/4.@0.54 r/4.",
+          "kora": "r/4. r/8 Ab4/8@0.55 Bb4/8@0.69 Db5/4@0.48 Bb4/8@0.68 Ab4/4.@0.56",
+          "marimba": "Db3/4@0.51 Ab3/8~@0.35 Ab3/8@0.35 F3/8@0.41 Ab3/8~@0.32 Ab3/8@0.32 Gb3/4@0.43 Bb3/4@0.4 Db4/8@0.31",
+          "low": "F3+Ab3+Db4/2.@0.43;chordVel=0.36,0.36 Gb3+Bb3+Db4/2.@0.37;chordVel=0.32,0.32",
+          "clarinet": "Ab3/2.~@0.43 Ab3/4.@0.43 r/4.",
+          "bass": "Db2/2.@0.61 Db2/4.@0.42 Ab1/4.@0.35",
+          "shaker": "C4/8@0.4 r/8 C4/8@0.22 C4/8@0.29 r/8 r/8 r/8 r/8 r/8 r/8 r/8 r/8",
+          "bar": "Db Gb/Db@4"
+        },
+        {
+          "tines": "Ab4/4@0.49 F4/8@0.39 Bb4/4.@0.5 r/2.",
+          "kora": "r/2. Ab4/4@0.51 F4/8@0.46 Bb4/4.@0.71",
+          "marimba": "Db3/4@0.44 Ab3/8~@0.33 Ab3/8@0.33 r/4 r/8 Gb3/4@0.39 r/4.",
+          "low": "F3+Ab3+Db4/2.@0.37;chordVel=0.31,0.31 Gb3+Bb3+Db4/2.@0.35;chordVel=0.29,0.29",
+          "bass": "Db2/2.~@0.48 Db2/4.~@0.48 Db2/4@0.48 r/8",
+          "bar": "Db Gb/Db@4"
+        },
+        {
+          "tines": "Ab4/8@0.45 Gb4/8@0.41 F4/8@0.37 Eb4/4.~@0.41 Eb4/2.@0.41",
+          "low": "Gb3+Bb3+Db4/1.@0.37;arp=up;chordVel=0.32,0.32",
+          "clarinet": "Bb3/1.@0.32",
+          "bass": "Ab1/2.~@0.41 Ab1/4.@0.41 r/4.",
+          "bar": "ramp=92:2 Ab9sus4"
+        },
+        {
+          "tines": "Db4/1.@0.45",
+          "kora": "r/4. r/8 Ab4/8@0.43 Bb4/8@0.65 Db5/2.@0.37",
+          "marimba": "Db3/1.@0.41",
+          "low": "F3+Ab3/1.@0.36;arp=up;chordVel=0.31",
+          "clarinet": "Ab3/2.~@0.31 Ab3/4.@0.31 r/4.",
+          "bass": "Db2/1.@0.46",
+          "bar": "Db"
+        }
+      ]
+    }
+  ]
+}

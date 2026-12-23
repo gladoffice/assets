@@ -1,0 +1,309 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Air in the Font",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 72, "key": "Bb minor", "timeSig": [3, 4]},
+  "seed": 721010,
+  "form": ["font", "rub", "light", "sink", "strings"],
+  "tracks": [
+    {"id": "cello", "name": "Main melody: cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"release": 0.22, "vibrato": 11, "vibratoRate": 4.8, "vibratoDelay": 0.35}}, "mix": {"gainDb": -0.042, "pan": -0.08, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "tenor"},
+    {"id": "open", "name": "Cello, the open string", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.45, "release": 0.3, "vibrato": 0}}, "mix": {"gainDb": -0.042, "pan": 0.02, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "tenor"},
+    {"id": "flute", "name": "Flute, low and breathy", "kind": "notes", "instrument": {"preset": "flute", "params": {"release": 0.25, "brightness": 0.35, "breath": 0.2, "vibratoDepth": 8, "vibratoRate": 4.6}}, "mix": {"gainDb": -5.042, "pan": 0.24, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vib", "name": "Vibraphone drops", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.4, "decay": 1.6, "release": 0.9, "noise": 0.03, "tremolo": 0.3, "tremoloRate": 3}}, "mix": {"gainDb": -0.042, "pan": 0.34, "reverbSend": 0.5, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "org", "name": "Low organ", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 0, "d513": 0, "d8": 8, "d4": 3, "d223": 0, "d2": 1, "d135": 0, "d113": 0, "d1": 0, "attack": 0.09, "release": 0.4}}, "mix": {"gainDb": -0.542, "pan": -0.2, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "ped", "name": "Organ pedals", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 4, "d513": 0, "d8": 8, "d4": 4, "d223": 0, "d2": 0, "d135": 0, "d113": 0, "d1": 0, "attack": 0.09, "release": 0.4}}, "mix": {"gainDb": 0.958, "pan": 0, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "toms", "name": "Distant toms", "kind": "notes", "instrument": {"preset": "toms", "params": {"decay": 1.3, "brightness": 0.22}}, "mix": {"gainDb": -1.042, "pan": -0.3, "reverbSend": 0.75, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 3.2, "preDelayMs": 34, "damping": 0.52, "wet": 0.42},
+    "driveDb": 1.5,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "font",
+      "name": "The font: one open string, and the note beside it",
+      "mix": {"org": {"gainDb": -2}, "ped": {"gainDb": -2}},
+      "bars": [
+        {
+          "vib": "r/4 F5/2@0.52",
+          "org": "F2+Db3/2.~@0.4",
+          "ped": "Bb1/2.~@0.5",
+          "toms": "Bb1/4@0.6 r/4 r/8 Bb1/8@0.28",
+          "bar": "Bbm"
+        },
+        {
+          "open": "A3/2@0.36;(1 A3/4@0.44",
+          "vib": "r/2 r/8 Db5/8@0.34",
+          "org": "F2+Db3/2.@0.4",
+          "ped": "Bb1/2.@0.5",
+          "bar": "Bbm"
+        },
+        {
+          "cello": "A3/4@0.36;(1 Bb3/4@0.48 Bb3/4@0.58",
+          "open": "A3/2.@0.48;1)",
+          "org": "Gb2+Db3/2.@0.42",
+          "ped": "Bb1/2.~@0.5",
+          "toms": "Eb2/4@0.46 r/8 Eb2/8@0.26 r/4",
+          "bar": "Gb/Bb"
+        },
+        {
+          "cello": "Bb3/2@0.48;1) r/4",
+          "vib": "r/4 F5/8@0.42 r/8 Gb4/4@0.4",
+          "org": "F2+C3/4@0.4 F2+Db3/2@0.4",
+          "ped": "Bb1/2.@0.48",
+          "toms": "r/2 Bb1/8@0.3 Bb1/8@0.4",
+          "bar": "Bbm"
+        }
+      ]
+    },
+    {
+      "id": "rub",
+      "name": "The rub: the tune sinks from the A string to the D string",
+      "bars": [
+        {
+          "cello": "A3/4@0.95;(1 Bb3/4@0.55 Bb3/4@0.63",
+          "open": "r/8 A3/4.@0.7 r/4",
+          "org": "F3/2.@0.42 v2: Db3/2@0.42 C3/4@0.38",
+          "ped": "Bb1/2.@0.54",
+          "toms": "Bb1/4@0.62 r/4 F2/8@0.3 r/8",
+          "bar": "Bbm"
+        },
+        {
+          "cello": "Db4/4.@0.76 C4/8@0.63 F3/8.@0.55;1) r/16",
+          "vib": "r/2 C6/4@0.44",
+          "org": "Db3/2@0.42 Eb3/4@0.39 v2: Bb2/2.@0.42",
+          "ped": "Gb2/2.@0.5",
+          "toms": "r/4. Bb1/8@0.34 r/4",
+          "bar": "Gbmaj7"
+        },
+        {
+          "cello": "D3/4@0.82;(1 Eb3/4@0.59 Eb3/4@0.67",
+          "open": "D3/2@0.62 r/4",
+          "org": "Bb2+Gb3/2.@0.38",
+          "ped": "Eb2/2.@0.52",
+          "toms": "Eb2/4@0.56 r/4 Eb2/8@0.28 r/8",
+          "bar": "Ebm"
+        },
+        {
+          "cello": "Gb3/4.@0.7 F3/8@0.58 Bb2/8.@0.52;1) r/16",
+          "vib": "r/2 F5/4@0.42",
+          "org": "Eb3/2@0.42 Db3/4@0.39 v2: Gb2/2.@0.4",
+          "ped": "B1/2.@0.5",
+          "toms": "r/2 Eb2/8@0.26 Eb2/8@0.34",
+          "bar": "Cbmaj7"
+        },
+        {
+          "cello": "r/8 Ab2/8@0.75;(1 Db3/8@0.6 F3/8@0.6 Ab3/8@0.66 C4/8@0.72",
+          "org": "r/4 Ab2+F3/2@0.42",
+          "ped": "Db2/2.@0.54",
+          "toms": "Bb1/4@0.48 r/2",
+          "bar": "Dbmaj7"
+        },
+        {
+          "cello": "Eb4/4.@0.84 Db4/8@0.71 Bb3/4@0.67",
+          "vib": "r/2 Db6/4@0.46",
+          "org": "Gb3/2.@0.46 v2: Db3/2@0.46 Eb3/4@0.42",
+          "ped": "Gb2/2.@0.56",
+          "toms": "Eb2/4@0.62 r/4. Eb2/8@0.34",
+          "bar": "Gb6"
+        },
+        {
+          "cello": "C4/4.@0.7 Bb3/8@0.6 Gb3/4@0.56",
+          "org": "Eb3+Gb3/2.@0.44",
+          "ped": "C2/2.@0.54",
+          "toms": "r/4. Bb1/8@0.32 r/4",
+          "bar": "Cm7b5"
+        },
+        {
+          "cello": "F3/2@0.5;1) r/4",
+          "vib": "r/4 r/8 A5/4.@0.44",
+          "org": "Bb3/4@0.48 A3/2@0.42 v2: C3+Eb3/2.@0.42",
+          "ped": "F2/2@0.52 F1/4@0.5",
+          "toms": "F2/4@0.44 r/2",
+          "bar": "F7sus4 F7@2"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "name": "Light through the water: the same tune in G flat major",
+      "mix": {"cello": {"gainDb": -0.5}},
+      "bars": [
+        {
+          "cello": "F4/4@0.8;(1 Gb4/4@0.5 Gb4/4@0.57",
+          "vib": "r/2 Db5/8@0.32 Bb5/8@0.4",
+          "org": "r/4 Db3+Bb3/4@0.4 Db3+Bb3/4@0.36 v2: Gb2/2.@0.46",
+          "bar": "Gb"
+        },
+        {
+          "cello": "Bb4/4.@0.73 Ab4/8@0.62 Db4/8.@0.54;1) r/16",
+          "org": "r/4 Db3+Ab3/4@0.4 Db3+F3/4@0.36 v2: F2/2.@0.44",
+          "bar": "Db/F"
+        },
+        {
+          "cello": "Eb4/4.@0.8;(1 F4/8@0.53 Gb4/8@0.56 Ab4/8@0.66",
+          "org": "r/4 Bb2+Gb3/4@0.4 Db3+Gb3/4@0.42 v2: Eb2/2.@0.46",
+          "bar": "Ebm7"
+        },
+        {
+          "cello": "Bb4/2@0.78 Gb4/8@0.52;1) r/8",
+          "vib": "r/4 Eb5/8@0.34 Gb5/8@0.38 Db6/4@0.47",
+          "org": "r/4 Eb3+Gb3/4@0.42 Eb3+Bb3/4@0.38 v2: B1/2.@0.48",
+          "bar": "Cbmaj7"
+        },
+        {
+          "cello": "F4/4@0.85;(1 Gb4/4@0.53 Gb4/4@0.6",
+          "flute": "r/4 r/8 Db5/8@0.46;(1 Eb5/8@0.5 F5/8@0.55",
+          "org": "r/4 Db3+Gb3/4@0.4 Gb3+Bb3/4@0.4",
+          "ped": "Bb1/2.@0.42",
+          "toms": "Bb1/4@0.34 r/2",
+          "bar": "Gb/Bb"
+        },
+        {
+          "cello": "B4/4.@0.8 Bb4/8@0.68 Eb4/4@0.58;1)",
+          "flute": "Gb5/2@0.62 Eb5/4@0.54",
+          "vib": "r/2 B5/4@0.4",
+          "org": "r/4 Eb3+Gb3/4@0.42 Eb3+Ab3/4@0.42",
+          "ped": "B1/2.@0.46",
+          "bar": "Abm7/Cb"
+        },
+        {
+          "cello": "Gb4/4.@0.86;(1 F4/8@0.56 Eb4/4@0.6",
+          "flute": "C5/2@0.52 Bb4/4@0.48",
+          "org": "r/4 Eb3+Gb3/4@0.46 Eb3+Bb3/4@0.5",
+          "ped": "C2/2.@0.52",
+          "toms": "Bb1/4@0.42 r/4. Bb1/8@0.34",
+          "bar": "Cm7b5"
+        },
+        {
+          "cello": "F4/4@0.64 Gb4/4@0.74 Gb4/4@0.86;1)",
+          "flute": "A4/2@0.52 A4/4@0.62;1)",
+          "vib": "r/4 C6/4@0.42 A5/4@0.5",
+          "org": "C3+Eb3+A3/4@0.48 C3+Eb3+A3/4@0.55 C3+Eb3+A3/4@0.64",
+          "ped": "F2/2@0.58 C2/4@0.62",
+          "toms": "F2/4@0.5 r/8 F2/8@0.42 F2/8@0.5 Bb1/8@0.6",
+          "bar": "F7b9"
+        }
+      ]
+    },
+    {
+      "id": "sink",
+      "name": "The waterline: the tune climbs over a sinking bass",
+      "mix": {"cello": {"gainDb": 1.5}, "open": {"gainDb": 2.5}},
+      "bars": [
+        {
+          "cello": "A3/4@1;(1 Bb3/4@0.72 Bb3/4@0.78",
+          "open": "A3/2@0.8 r/4",
+          "flute": "Bb4/2@0.6 r/4",
+          "vib": "F5/4@0.66 r/2",
+          "org": "F3/2.@0.64 v2: Db3/2@0.6 C3/4@0.56 v3: F2/2.@0.6",
+          "ped": "Bb1/4.@0.72 Bb1/8@0.56 Bb1/4@0.6",
+          "toms": "Bb1/4@0.9 r/8 Bb1/8@0.46 F2/4@0.55",
+          "bar": "Bbm"
+        },
+        {
+          "cello": "Db4/4.@0.96 C4/8@0.8 F3/8.@0.72;1) r/16",
+          "vib": "r/2 A5/8@0.52 Bb4/8@0.48",
+          "org": "F3/2.@0.58 v2: Db3/2@0.56 Eb3/4@0.52 v3: Bb2/2.@0.54",
+          "ped": "G1+G2/2.@0.62",
+          "toms": "Bb1/4@0.64 r/4 F2/8@0.42 F2/8@0.48",
+          "bar": "Gm7b5"
+        },
+        {
+          "cello": "D4/4@1;(1 Eb4/4@0.86 Eb4/4@0.95",
+          "open": "D4/2@0.8 r/4",
+          "flute": "r/2 Bb4/4@0.6;(1",
+          "vib": "Gb5/4@0.6 r/2",
+          "org": "Gb3/2.@0.64 v2: Eb3/2@0.6 Db3/4@0.56 v3: Bb2/2.@0.58",
+          "ped": "Gb1+Gb2/4.@0.7 Gb2/8@0.54 Gb2/4@0.58",
+          "toms": "Eb2/4@0.86 r/8 Eb2/8@0.46 Bb1/4@0.55",
+          "bar": "Ebm/Gb"
+        },
+        {
+          "cello": "Gb4/4.@0.98 F4/8@0.83 Bb3/8.@0.74;1) r/16",
+          "flute": "Db5/2@0.68 Eb5/4@0.72",
+          "vib": "r/2 Db6/8@0.54 F5/8@0.48",
+          "org": "F3/2.@0.6 v2: Db3/2.@0.56 v3: Bb2/2.@0.54",
+          "ped": "F1+F2/2.@0.64",
+          "toms": "F2/4@0.64 r/4 F2/8@0.4 Bb1/8@0.52",
+          "bar": "Bbm/F"
+        },
+        {
+          "cello": "r/8 Db3/8@0.9;(1 Gb3/8@0.72 Bb3/8@0.77 Db4/8@0.85 F4/8@0.93",
+          "flute": "F5/2.@0.8",
+          "org": "Bb2+Db3+Gb3/2@0.62 Bb2+Db3+Gb3/4@0.7",
+          "ped": "Gb1+Gb2/2@0.7 Gb2/4@0.7",
+          "toms": "Bb1/4@0.68 Eb2/8@0.4 Eb2/8@0.48 Bb1/8@0.6 Bb1/8@0.7",
+          "bar": "Gbmaj7"
+        },
+        {
+          "cello": "Bb4/4.@1 Ab4/8@0.86 Gb4/4@0.82",
+          "flute": "Gb5/2@0.92 Eb5/4@0.8",
+          "vib": "Bb5/2.@0.78",
+          "org": "Eb3+Gb3+Bb3/2.@0.76",
+          "ped": "B1/2@0.8 B1/4@0.7",
+          "toms": "Eb2/4@1 r/4 Eb2/4@0.5",
+          "bar": "Cbmaj7"
+        },
+        {
+          "cello": "Gb4/4.@0.84 Eb4/8@0.72 C4/4@0.68",
+          "flute": "C5/2@0.7 C5/4@0.62",
+          "vib": "r/2 Gb5/8@0.5 Eb5/8@0.44",
+          "org": "Eb3+Gb3+Bb3/2.@0.62",
+          "ped": "C2/2.@0.68",
+          "toms": "Eb2/4@0.64 r/4. Bb1/8@0.4",
+          "bar": "Cm7b5"
+        },
+        {
+          "cello": "Bb3/2@0.68 A3/4@0.5;1)",
+          "open": "r/4 A3/4@0.6;(1 A3/4@0.52;1)",
+          "flute": "C5/2@0.52;1) r/4",
+          "vib": "r/2 F5/4@0.4",
+          "org": "C3+Eb3/2.@0.48",
+          "ped": "F1+F2/2.@0.56",
+          "toms": "F2/4@0.56 r/2",
+          "bar": "F7sus4 F7@2"
+        }
+      ]
+    },
+    {
+      "id": "strings",
+      "name": "Down the strings: D, then G, and the drip again",
+      "mix": {"org": {"gainDb": -2}, "ped": {"gainDb": -2}},
+      "bars": [
+        {
+          "cello": "Bb3/4.@0.72;(1 Ab3/8@0.48 F3/4@0.45;1)",
+          "vib": "r/4 F5/2@0.42",
+          "org": "F2+Db3/2.@0.42",
+          "ped": "Bb1/2.~@0.52",
+          "toms": "Bb1/4@0.5 r/4 r/8 Bb1/8@0.26",
+          "bar": "Bbm"
+        },
+        {
+          "cello": "D3/4@0.7;(1 Eb3/4@0.52 Eb3/8.@0.45;1) r/16",
+          "open": "r/8 D3/4.@0.56 r/4",
+          "vib": "r/2 r/8 Bb4/8@0.36",
+          "org": "Bb2+Gb3/2.@0.36",
+          "ped": "Bb1/2.~@0.5",
+          "bar": "Ebm/Bb"
+        },
+        {
+          "cello": "G2/4@0.62;(1 Ab2/4@0.54 Ab2/8@0.46;1) r/8",
+          "open": "G2/2@0.52 r/4",
+          "vib": "r/4 C6/8@0.36 r/4.",
+          "org": "C3+F3/2.@0.36",
+          "ped": "Bb1/2.@0.48",
+          "toms": "F2/4@0.36 r/2",
+          "bar": "Fm/Bb"
+        }
+      ]
+    }
+  ]
+}

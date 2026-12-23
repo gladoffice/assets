@@ -1,0 +1,133 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Seed after Seed",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 80, "key": "G major", "timeSig": [4, 4]},
+  "seed": 330033,
+  "form": ["film"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody: koto, dry", "kind": "notes", "instrument": {"preset": "koto", "params": {"brightness": 0.55, "decay": 6, "release": 0.25}}, "mix": {"gainDb": 9.139, "pan": 0.08, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "flute", "name": "Flute, the answers", "kind": "notes", "instrument": {"preset": "flute", "params": {"breath": 0.12, "vibratoDepth": 8}}, "mix": {"gainDb": 7.939, "pan": -0.26, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "low", "name": "Bass koto", "kind": "notes", "instrument": {"preset": "koto", "params": {"brightness": 0.42, "decay": 3, "release": 0.16, "pluckPosition": 0.24}}, "mix": {"gainDb": 6.839, "pan": 0.34, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bass", "name": "Finger bass, round", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.1, "decay": 8, "pluckPosition": 0.42, "pickupPosition": 0.4, "cutoff": 800, "damping": 0.05}}, "mix": {"gainDb": 8.039, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "cello", "name": "Cello, soft", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.2}}, "mix": {"gainDb": 8.939, "pan": -0.4, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "wood", "name": "Woodblock, small and soft", "kind": "notes", "instrument": {"preset": "woodblock", "params": {}}, "mix": {"gainDb": 5.639, "pan": 0.44, "reverbSend": 0.3, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 0.43, "preDelayMs": 14, "damping": 0.7, "wet": 0.17},
+    "driveDb": 0,
+    "gainDb": -7,
+    "limiter": false,
+    "compression": 0
+  },
+  "sections": [
+    {
+      "id": "film",
+      "name": "Seed after seed",
+      "bars": [
+        {
+          "mel": "E5/8@0.554 D5/8@0.456 G5/4@0.752",
+          "bar": "timeSig=4/8 G"
+        },
+        {
+          "mel": "F#5/8@0.668 E5/8@0.487 A5/4@0.806",
+          "low": "r/4 D3+A3/4@0.424;arp=up",
+          "bar": "D/F#"
+        },
+        {
+          "mel": "G5/8@0.725 F#5/8@0.573 B5/4.@0.887 A5/8@0.612 G5/4@0.527",
+          "low": "G3+D4/4@0.502;arp=up r/4 B3/8@0.411 D4/8@0.494 r/4",
+          "bass": "G2/4.@0.697 r/8 G2/8@0.493 D3/8.@0.391 r/8.",
+          "bar": "timeSig=8/8 G"
+        },
+        {
+          "flute": "G5/8@0.569;(1 A5/8@0.626 E5/4.@0.696 F#5/8@0.544 G5/8.@0.469;1) r/16",
+          "low": "C3+G3/8@0.507;arp=up B3/8@0.382 E4/8@0.474 G3/8@0.391 B3/8@0.408 D4/8@0.466 r/4",
+          "bass": "C3/4.@0.597 r/8 C3/8@0.357 G2/8.@0.529 r/8.",
+          "wood": "r/4 C4/8@0.31 r/4 C4/8@0.348 r/4",
+          "bar": "Cmaj7"
+        },
+        {
+          "mel": "A5/8@0.706 G5/8@0.573 C6/8@0.955 B5/8@0.631 A5/8@0.547 D6/4@0.931 r/8",
+          "low": "A2+E3/4@0.482;arp=up r/8 B2+F#3/4@0.438;arp=up r/8 D4/8@0.408 r/8",
+          "bass": "A2/4~@0.699 A2/16@0.699 r/16 B2/4~@0.57 B2/16@0.57 r/4 r/16",
+          "bar": "Am7 Bm7@4"
+        },
+        {
+          "flute": "A5/8@0.61;(1 B5/8@0.713 F#5/8@0.599;1) G5/8@0.59;(1 A5/8@0.627 E5/4@0.549;1) r/8",
+          "low": "F#3+D4/8@0.48;arp=up A3/8@0.383 D4/8@0.452 E3+B3/8@0.448;arp=up D4/8@0.421 G3/8@0.368 r/4",
+          "bass": "F#2/4~@0.832 F#2/16@0.832 r/16 E2/4.~@0.774 E2/16@0.774 r/8.",
+          "wood": "r/4 C4/8@0.324 r/4 C4/16@0.283 C4/16@0.358 r/4",
+          "bar": "D/F# Em7@4"
+        },
+        {
+          "mel": "D#5+D#4/4@0.623;chordVel=0.36 D5+D4/4@0.442;chordVel=0.3 G5+G3/2@0.702;chordVel=0.42",
+          "low": "D#3+A#3/4.@0.492;arp=up r/4. D4/8@0.335 A#3/8@0.293",
+          "bass": "D#2/2.~@0.86 D#2/16@0.86 r/8.",
+          "cello": "A#3/1@0.433;(1",
+          "bar": "Ebmaj7"
+        },
+        {
+          "flute": "G5/8@0.535;(1 A5/8@0.611 D#5/4.@0.614 D5/8@0.426;1)",
+          "low": "C3+G3+D#4/2@0.437;arp=up D3+A3+C4/4@0.395;arp=up",
+          "bass": "C2/2@0.859 D2/4@0.761",
+          "cello": "A3/2@0.473 C4/4@0.407;1)",
+          "wood": "r/4 C4/8@0.304 r/4.",
+          "bar": "timeSig=6/8 tempo=80 tempoAt=48:76,96:69.7248 Cm6 D7@5"
+        },
+        {
+          "mel": "E5/16@0.375 D5/16@0.453",
+          "bar": "timeSig=1/8 tempo=50 D7"
+        },
+        {
+          "mel": "G5/8@0.717 F#5/8@0.489 B5/4.@0.907 A5/8@0.629 G5/4@0.561",
+          "flute": "G5/8@0.298;(1 A5/8@0.354 E5/4.@0.404 F#5/8@0.342 G5/8.@0.286;1) r/16",
+          "low": "G3+D4/8@0.469;arp=up E4/16@0.339 D4/16@0.366 B3/8@0.444 G3/8@0.413 D4/16@0.418 E4/16@0.452 D4/8@0.406 r/4",
+          "bass": "G2/4.@0.688 D3/8@0.388 G2/8@0.514 B2/8@0.398 r/4",
+          "cello": "B3/1@0.435;(1",
+          "wood": "C4/8@0.494 r/4 C4/8@0.314 r/8 C4/8@0.348 r/4",
+          "bar": "timeSig=8/8 tempo=80 G6"
+        },
+        {
+          "mel": "A5/8@0.704 G5/8@0.59 C6/8@0.97 B5/8@0.681 A5/8@0.587 D6/4@0.97 r/8",
+          "flute": "A5/8@0.338;(1 B5/8@0.38 F#5/4.@0.417 G5/8@0.388 A5/8@0.316;1) r/8",
+          "low": "D4/8@0.437 A3/16@0.38 D4/16@0.411 E4/8@0.444 A3/8@0.411 D4/16@0.405 E4/16@0.455 D4/8@0.411 r/4",
+          "bass": "F#2/4.@0.802 D3/8@0.397 F#2/8@0.55 A2/8@0.458 r/4",
+          "cello": "A3/2~@0.422 A3/8@0.422 C4/4@0.439;1) r/8",
+          "wood": "C4/8@0.489 r/4 C4/8@0.326 r/8 C4/16@0.291 C4/16@0.35 r/4",
+          "bar": "D7/F#"
+        },
+        {
+          "mel": "E5/8@0.624 D5/8@0.454 G5/8@0.717 F#5/8@0.562 E5/8@0.451 A5/8@0.765 G5/8@0.603 F#5/8@0.53",
+          "flute": "r/2 r/8 A5/4.@0.35;(1",
+          "low": "E3+B3/4@0.46;arp=up r/8 D4/8@0.419 D3+B3/8@0.411;arp=up r/8 D4/8@0.42 B3/8@0.402",
+          "bass": "E2/4.~@0.757 E2/16@0.757 r/16 D2/4.@0.736 r/8",
+          "cello": "B3/2@0.448;(1 A3/2@0.473",
+          "wood": "C4/8@0.496 r/8 C4/8@0.347 r/4 C4/8@0.368 r/4",
+          "bar": "Em7 Bm7/D@5"
+        },
+        {
+          "mel": "B5/4~@0.828 B5/16@0.828 D5/16@0.351 E5/16@0.372 F#5/16@0.486 G5/16@0.491 A5/16@0.604 B5/16@0.701 C6/16@0.881 D6/4@0.97",
+          "flute": "B5/4.@0.47 C6/4.@0.584 D6/4@0.668",
+          "low": "C3+G3/8@0.472;arp=up B3/8@0.409 D4/8@0.447 E4/8@0.448 A3/8@0.406 C4/8@0.435 D4/8@0.47 r/8",
+          "bass": "C2/4.@0.748 G2/8@0.507 D2/4.@0.645 A2/8@0.493",
+          "cello": "G3/2@0.522 F#3/2@0.536",
+          "wood": "C4/8@0.41 r/4 C4/8@0.413 r/4 C4/8@0.406 r/8",
+          "bar": "Cmaj7 D7@5"
+        },
+        {
+          "mel": "E5/8@0.468 D5/8@0.391 G5/2@0.556",
+          "flute": "D6/8@0.572 C6/8@0.489 B5/4.~@0.405 B5/16@0.405;1) r/16",
+          "low": "r/4 G2+D3+B3/2@0.344;arp=up",
+          "bass": "D2/8.@0.576 r/16 G1+G2/2@0.487;chordVel=0.48",
+          "cello": "F#3/4@0.471 G3/2@0.435;1)",
+          "bar": "timeSig=6/8 D9 G@3"
+        }
+      ]
+    }
+  ]
+}

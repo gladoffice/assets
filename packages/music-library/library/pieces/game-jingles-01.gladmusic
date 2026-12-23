@@ -1,0 +1,77 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Pennant in Sunlight",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 100, "key": "C major", "timeSig": [4, 4]},
+  "seed": 10100,
+  "form": ["call", "answer", "landing"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: bright pulse lead", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"width": 0.25, "cutoff": 5200, "attack": 0.006, "release": 0.07, "vibratoDepth": 9, "vibratoRate": 5.4}}, "mix": {"gainDb": -6.605, "pan": -0.06, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "second", "name": "Second pulse, echo and thirds", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"width": 0.75, "cutoff": 3200, "attack": 0.008, "release": 0.08, "vibratoDepth": 7, "vibratoRate": 5}}, "mix": {"gainDb": -9.405, "pan": 0.28, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "brass", "name": "Fanfare brass", "kind": "notes", "instrument": {"preset": "brassSection", "params": {"attack": 0.025, "release": 0.14, "brightness": 0.5}}, "mix": {"gainDb": -2.405, "pan": -0.24, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bells", "name": "Bells for the landing (glockenspiel)", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.2, "decay": 2, "release": 1}}, "mix": {"gainDb": 1.595, "pan": 0.14, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Synth bass", "kind": "notes", "instrument": {"preset": "fmBass", "params": {"index": 1.8, "damping": 0.2, "decay": 6, "release": 0.08}}, "mix": {"gainDb": -8.905, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "kick", "name": "Kick", "kind": "notes", "instrument": {"preset": "kick", "params": {"pitch": 52, "decay": 10}}, "mix": {"gainDb": -7.405, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}},
+    {"id": "snare", "name": "Arcade snare", "kind": "notes", "instrument": {"preset": "snare", "params": {"tone": 200, "noise": 0.55, "body": 0.45, "noiseDecay": 24, "toneDecay": 28}}, "mix": {"gainDb": -0.405, "pan": 0.08, "reverbSend": 0.18, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2, "preDelayMs": 14, "damping": 0.42, "wet": 0.26},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "call",
+      "name": "The call climbs G, C, D, G in a galloping rhythm; the second pulse echoes it",
+      "bars": [
+        {
+          "lead": "G4/16.@0.74 r/32 G4/16@0.54;staccato C5/16.@0.8 r/32 C5/16@0.6;staccato D5/16@0.72;staccato D5/16@0.8;staccato G5/4.@0.9 r/8",
+          "second": "r/2 G4/16.@0.6 r/32 G4/16@0.44;staccato C5/16.@0.66 r/32 C5/16@0.48;staccato D5/16@0.58;staccato D5/16@0.66;staccato",
+          "brass": "G3+C4+E4/8@0.8;staccato r/16 G3+C4+E4/8@0.58;staccato r/16 G3+C4+D4/8@0.66;staccato F3+A#3+D4/4@0.52 r/4",
+          "bass": "C2/8.@0.9 C3/8.@0.64 G2/8@0.6 A#1/8.@0.82 A#2/8.@0.58 F2/8@0.56",
+          "kick": "C4/8.@0.9 C4/8.@0.55 C4/8@0.6 C4/4.@0.8 C4/8@0.45",
+          "snare": "r/4 C4/4@0.6 r/4 C4/8.@0.55 C4/16@0.3",
+          "bar": "C Bb6/9@3"
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "name": "The answer falls by step in thirds; E slips to Eb, a cloud over A flat",
+      "bars": [
+        {
+          "lead": "A5/8.@0.86;(1 G5/16@0.6 F5/8@0.68 E5/8@0.6 D#5/8.@0.72 D5/16@0.5 C5/8@0.5;1) r/8",
+          "second": "F5/8.@0.7;(1 E5/16@0.48 D5/8@0.54 C5/8@0.48 C5/8.@0.58 A#4/16@0.4 G#4/8@0.42;1) r/8",
+          "brass": "r/8 C4+F4/8@0.54;staccato r/8 C4+F4/8@0.5;staccato r/8 C4+D#4/8@0.48;staccato G#3+C4+D#4/8@0.6;staccato r/8",
+          "bass": "A1/8@0.74 A2/8@0.46 A1/8@0.6 A2/8@0.44 G#1/8@0.7 G#2/8@0.44 G#1/8@0.66 r/8",
+          "kick": "C4/2@0.55 C4/4@0.55 C4/4@0.65",
+          "snare": "r/4 C4/2@0.34 r/8 C4/16@0.46 C4/16@0.62",
+          "bar": "F/A Ab@3"
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "name": "The call a fourth higher, home on the high C; the bells ring it once more",
+      "mix": {"lead": {"gainDb": 0.8}},
+      "bars": [
+        {
+          "lead": "C5/16.@0.86 r/32 C5/16@0.68;staccato F5/16.@0.92 r/32 F5/16@0.72;staccato G5/16@0.86;staccato G5/16@0.94;staccato C6/4.@1 r/8",
+          "second": "A4/16.@0.74 r/32 A4/16@0.58;staccato D5/16.@0.8 r/32 D5/16@0.62;staccato D5/16@0.74;staccato D5/16@0.82;staccato E5/4.@0.84 r/8",
+          "brass": "A3+C4+F4/8@0.84 r/16 A#3+D4+F4/8@0.88 r/16 B3+D4+G4/8@0.94 C4+E4+G4+C5/4.@0.74 r/8",
+          "bells": "r/2 C6+E6/16@0.9 G6/16@0.5 C7/16@0.56 D7/16@0.62 E7/4@0.86",
+          "bass": "A1/8.@0.84 A#1/8.@0.88 B1/8@0.92 C2/4.@1 r/8",
+          "kick": "C4/8.@0.85 C4/8.@0.85 C4/8@0.9 C4/2@1",
+          "snare": "C4/16@0.5 C4/16@0.24 C4/16@0.3 C4/16@0.58 C4/16@0.32 C4/16@0.4 C4/16@0.68 C4/16@0.6 C4/2@1",
+          "bar": "F/A Bb@2 C@3"
+        }
+      ]
+    }
+  ]
+}

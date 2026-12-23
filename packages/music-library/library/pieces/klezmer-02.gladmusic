@@ -1,0 +1,712 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Copper Thread Reprise",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 137, "key": "Db minor", "timeSig": [2, 4]},
+  "seed": 21222,
+  "form": ["intro", "tune", "steps", "light", "build", "again", "coda"],
+  "tracks": [
+    {"id": "cim", "name": "Main melody, cimbalom plucks", "kind": "notes", "instrument": {"preset": "mandolin", "params": {"brightness": 0.75, "decay": 2.2, "release": 0.2, "pluckPosition": 0.12, "detune": 1.5}}, "mix": {"gainDb": 5.699, "pan": 0.12, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "low", "name": "Cimbalom, left hand", "kind": "notes", "instrument": {"preset": "steelGuitar", "params": {"brightness": 0.55, "decay": 1.6, "release": 0.3}}, "mix": {"gainDb": -1.301, "pan": -0.2, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "cl", "name": "Clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.45, "release": 0.14, "vibrato": 0.35}}, "mix": {"gainDb": 3.699, "pan": -0.3, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "acc", "name": "Accordion", "kind": "notes", "instrument": {"preset": "accordion", "params": {"attack": 0.012, "release": 0.1, "detune": 6, "brightness": 0.5, "swell": 0.3}}, "mix": {"gainDb": 1.699, "pan": 0.34, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4}}, "mix": {"gainDb": -1.301, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}},
+    {"id": "drum", "name": "Low drum", "kind": "notes", "instrument": {"preset": "toms", "params": {"decay": 0.7, "brightness": 0.35}}, "mix": {"gainDb": -0.301, "pan": -0.08, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "sn", "name": "Small snare drum", "kind": "notes", "instrument": {"preset": "snareDrum", "params": {"decay": 0.6, "brightness": 0.4}}, "mix": {"gainDb": 1.699, "pan": 0.2, "reverbSend": 0.14, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.5, "preDelayMs": 16, "damping": 0.52, "wet": 0.22},
+    "driveDb": 1,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "The thread, one struck note",
+      "bars": [
+        {
+          "cim": "Db5/8@0.62 Db5/16@0.38 Db5/16@0.43 Db5/4@0.51",
+          "low": "Db3+Ab3/2@0.35;arp=up",
+          "bar": "Dbm"
+        },
+        {
+          "cim": "Db5/8@0.55 Db5/16@0.34 Db5/16@0.38 Db5/4@0.45",
+          "low": "Bbb2+Fb3/2@0.34;arp=up",
+          "bar": "Bbb"
+        },
+        {
+          "cim": "Db5/8@0.6 Db5/16@0.38 Db5/16@0.43 Db5/8@0.51 Eb5/8@0.57",
+          "low": "Gb2+Db3/2@0.38;arp=up",
+          "bar": "Gbm"
+        },
+        {
+          "cim": "C5/4.@0.51 r/8",
+          "low": "Ab2/8@0.25 Eb3/8@0.42 Gb3/8@0.35 C4/8@0.46",
+          "bar": "Ab7"
+        }
+      ]
+    },
+    {
+      "id": "tune",
+      "name": "The tune: the thread reaches higher each time",
+      "mix": {"cl": {"gainDb": 2}},
+      "bars": [
+        {
+          "cim": "Db5/8@0.75 Db5/16@0.47 Db5/16@0.51 Db5/8@0.6 Fb5/8@0.68",
+          "low": "Db3/8@0.57 Ab3/8@0.17 Fb3/8@0.44 Ab3/8@0.17",
+          "bar": "Dbm"
+        },
+        {
+          "cim": "Ab5/4.@0.8 G5/8@0.48",
+          "low": "Db3/8@0.55 Ab3/8@0.17 Db4/8@0.48 Ab3/8@0.18",
+          "bar": "Dbm"
+        },
+        {
+          "cim": "Ab5/8@0.66 G5/16@0.48 Fb5/16@0.51 Eb5/8@0.57 Db5/8@0.49",
+          "low": "Fb3/8@0.54 Ab3/8@0.17 Db3/8@0.5 Ab3/8@0.16",
+          "bar": "Dbm/Fb"
+        },
+        {
+          "cim": "Eb5/4.@0.57 r/8",
+          "low": "Ab2/8@0.26 Eb3/8@0.4 r/4",
+          "cl": "r/4 Bbb4/8@0.52;(1 Ab4/8@0.36;1)",
+          "bar": "Ab7"
+        },
+        {
+          "cim": "Eb5/8@0.74 Eb5/16@0.47 Eb5/16@0.51 Eb5/8@0.61 Gb5/8@0.7",
+          "low": "C3/8@0.55 Gb3/8@0.28 Eb3/8@0.44 Gb3/8@0.26",
+          "bass": "C2/4@0.5;pizz r/4",
+          "bar": "Ab7/C"
+        },
+        {
+          "cim": "Bbb5/4.@0.84 Ab5/8@0.54",
+          "low": "Bbb2/8@0.26 Gb3/8@0.28 Db3/8@0.47 Gb3/8@0.28",
+          "bass": "Bbb1/4@0.5 r/4",
+          "bar": "Gbm/Bbb"
+        },
+        {
+          "cim": "Gb5/8@0.71 Fb5/16@0.53 Eb5/16@0.51 Db5/8@0.55 C5/8@0.51",
+          "low": "Ab2/8@0.27 Gb3/8@0.28 Eb3/8@0.47 C3/8@0.41",
+          "bass": "Ab1/4@0.5 r/4",
+          "bar": "Ab7"
+        },
+        {
+          "cim": "Db5/4.@0.6 r/8",
+          "low": "Db3/8@0.57 Ab3/8@0.18 r/4",
+          "cl": "r/8 Fb5/8@0.58;(1 Eb5/16@0.48 Db5/16@0.44 Ab4/8@0.42;1)",
+          "bass": "Db2/4@0.5 Ab1/4@0.4",
+          "drum": "r/4 r/8 Ab2/8@0.2",
+          "bar": "Dbm"
+        },
+        {
+          "cim": "Db5/8@0.77 Db5/16@0.49 Db5/16@0.53 Db5/8@0.62 Gb5/8@0.71",
+          "low": "Gb2+Db3+Bbb3/4@0.35;arp=up r/4",
+          "acc": "r/8 Gb3+Bbb3+Db4/8@0.4;staccato r/8 Gb3+Bbb3+Db4/8@0.34;staccato",
+          "bass": "Gb1/4@0.56 Db2/4@0.44",
+          "drum": "Db2/8@0.4 r/8 Db2/8@0.2 r/8",
+          "bar": "Gbm"
+        },
+        {
+          "cim": "Bbb5/4.@0.86 Ab5/8@0.58",
+          "low": "r/8 Db4/16@0.38 Db4/16@0.43 Db4/8@0.53 Bbb3/8@0.2",
+          "acc": "r/8 Bbb3+Db4/8@0.36;staccato r/8 Bbb3+Db4/8@0.3;staccato",
+          "bass": "Gb1/4@0.52 Bbb1/4@0.46",
+          "drum": "Db2/8@0.4 r/8 Db2/8@0.2 Ab2/8@0.2",
+          "bar": "Gbm"
+        },
+        {
+          "cim": "Bbb5/8@0.7 Ab5/16@0.52 Gb5/16@0.52 Eb5/8@0.59 Gb5/8@0.62",
+          "low": "Cb3+Gb3+Bbb3/4@0.36;arp=up r/4",
+          "acc": "r/8 Gb3+Bbb3+Eb4/8@0.4;staccato r/8 Gb3+Bbb3+Eb4/8@0.34;staccato",
+          "bass": "Cb2/4@0.54 Eb2/4@0.46",
+          "drum": "Db2/8@0.4 r/8 Db2/8@0.2 r/8",
+          "bar": "Cb7"
+        },
+        {
+          "cim": "Ab5/4.@0.66 r/8",
+          "low": "Fb3/8@0.52 Cb4/8@0.22 r/4",
+          "cl": "r/8 Fb5/8@0.6;(1 Db5/16@0.5 Cb5/16@0.46 Ab4/8@0.44;1)",
+          "acc": "r/8 Ab3+Cb4+Fb4/8@0.36;staccato r/8 Ab3+Cb4+Fb4/8@0.3;staccato",
+          "bass": "Fb2/4@0.52 Cb2/4@0.44",
+          "drum": "Db2/8@0.4 r/8 Db2/8@0.2 Ab2/8@0.2",
+          "bar": "Fb"
+        },
+        {
+          "cim": "Fb5/8@0.81 Fb5/16@0.53 Fb5/16@0.58 Fb5/8@0.68 Bbb5/8@0.76",
+          "low": "Bbb2+Fb3+Db4/4@0.47;arp=up r/4",
+          "acc": "r/8 Bbb3+Db4+Fb4/8@0.44;staccato r/8 Bbb3+Db4+Fb4/8@0.37;staccato",
+          "bass": "Bbb1/4@0.6 Fb2/4@0.48",
+          "drum": "Db2/8@0.4 r/8 Db2/8@0.3 r/8",
+          "sn": "r/8 C4/8@0.2 r/8 C4/8@0.2",
+          "bar": "Bbb"
+        },
+        {
+          "cim": "Db6/4.@0.87 C6/8@0.58",
+          "low": "r/8 Db4/16@0.43 Db4/16@0.48 Db4/8@0.58 Bbb3/8@0.22",
+          "acc": "r/8 Bbb3+Db4+Gb4/8@0.44;staccato r/16 Bbb3+Db4+Gb4/16@0.31 Bbb3+Db4+Gb4/8@0.42;staccato",
+          "bass": "Gb1/4@0.58 Bbb1/4@0.5",
+          "drum": "Db2/8@0.4 r/8 Db2/8@0.3 Ab2/8@0.3",
+          "sn": "r/8 C4/8@0.2 r/8 C4/8@0.2",
+          "bar": "Gbm"
+        },
+        {
+          "cim": "Bbb5/8@0.78 Ab5/16@0.58 Gb5/16@0.58 Fb5/8@0.64 Eb5/8@0.59",
+          "low": "Ab2/8@0.29 Gb3/8@0.3 C4/8@0.4 Gb3/8@0.3",
+          "acc": "r/8 Ab3+C4+Gb4/8@0.42;staccato r/8 Ab3+C4+Gb4/8@0.35;staccato",
+          "bass": "Ab1/4@0.56 C2/4@0.48",
+          "drum": "Db2/8@0.4 r/8 Db2/8@0.3 r/8",
+          "sn": "r/8 C4/8@0.2 r/8 C4/8@0.2",
+          "bar": "Ab7"
+        },
+        {
+          "cim": "Db5/4.@0.64 r/8",
+          "low": "Db3/8@0.6 Ab3/8@0.19 Db4/4@0.48",
+          "acc": "r/8 Ab3+Db4+Fb4/8@0.38;staccato r/8 Db5/8@0.72;staccato",
+          "bass": "Db2/4@0.54 Cb2/8@0.44 Bbb1/8@0.46",
+          "drum": "Db2/8@0.4 r/8 r/8 Ab2/16@0.3 Ab2/16@0.4",
+          "sn": "r/8 C4/8@0.2 r/16 C4/16@0.1 C4/16@0.2 C4/16@0.3",
+          "bar": "Dbm"
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "name": "Accordion steps",
+      "mix": {"low": {"gainDb": -4}, "cl": {"gainDb": 1.5}, "acc": {"gainDb": 3.5}},
+      "bars": [
+        {
+          "low": "r/8 Eb3+Ab3+C4/8@0.35 r/8 Eb3+Ab3+C4/8@0.3",
+          "acc": "Eb5/16@0.66 Fb5/16@0.5 Eb5/8@0.56;staccato Db5/16@0.6 Eb5/16@0.46 Db5/8@0.52;staccato",
+          "bass": "Ab1/4@0.6 Eb2/4@0.48",
+          "drum": "Db2/8@0.5 r/8 Db2/8@0.3 Ab2/8@0.2",
+          "sn": "r/8 C4/8@0.3 r/8 C4/8@0.2",
+          "bar": "Ab"
+        },
+        {
+          "low": "r/8 Eb3+Ab3+C4/8@0.35 r/16 Eb3+Ab3+C4/16@0.25 Eb3+Ab3+C4/8@0.34",
+          "acc": "C5/16@0.58 Db5/16@0.46 C5/8@0.52;staccato Bbb4/8@0.54 Ab4/8@0.46;staccato",
+          "bass": "Ab1/4@0.56 C2/8@0.44 Eb2/8@0.48",
+          "drum": "Db2/8@0.4 r/8 Db2/8@0.3 r/8",
+          "sn": "r/8 C4/8@0.3 r/8 C4/16@0.1 C4/16@0.2",
+          "bar": "Ab"
+        },
+        {
+          "low": "r/8 Gb3+Bbb3+Db4/8@0.35 r/8 Gb3+Bbb3+Db4/8@0.3",
+          "acc": "Bbb4/8@0.56 Db5/8@0.64 Gb5/4@0.82",
+          "bass": "Gb1/4@0.6 Db2/4@0.48",
+          "drum": "Db2/8@0.5 r/8 Db2/8@0.3 Ab2/8@0.2",
+          "sn": "r/8 C4/8@0.3 r/8 C4/8@0.2",
+          "bar": "Gbm"
+        },
+        {
+          "cim": "r/4 Eb5/16@0.55 Eb5/16@0.59 Ab5/8@0.7",
+          "low": "r/8 Eb3+Ab3+C4/8@0.35 r/4",
+          "acc": "Fb5/8@0.68 Eb5/8@0.54;staccato r/4",
+          "bass": "Ab1/4@0.56 Eb2/4@0.48",
+          "drum": "Db2/8@0.4 r/8 r/8 Ab2/16@0.2 Ab2/16@0.3",
+          "sn": "r/8 C4/8@0.3 r/4",
+          "bar": "Ab"
+        },
+        {
+          "low": "r/8 Eb3+Ab3+C4/8@0.37 r/8 Eb3+Ab3+C4/8@0.32",
+          "acc": "C5+Eb5/16@0.7 Db5+Fb5/16@0.52 C5+Eb5/8@0.58;staccato Bbb4+Db5/16@0.64 C5+Eb5/16@0.48 Bbb4+Db5/8@0.54;staccato",
+          "bass": "Ab1/4@0.62 Eb2/4@0.5",
+          "drum": "Db2/8@0.5 r/8 Db2/8@0.3 Ab2/8@0.2",
+          "sn": "r/8 C4/8@0.3 r/8 C4/8@0.2",
+          "bar": "Ab"
+        },
+        {
+          "low": "r/8 Eb3+Ab3+C4/8@0.37 r/16 Eb3+Ab3+C4/16@0.26 Eb3+Ab3+C4/8@0.34",
+          "acc": "Ab4+C5/16@0.6 Bbb4+Db5/16@0.48 Ab4+C5/8@0.54;staccato Bbb4+Db5/8@0.6;staccato C5+Eb5/8@0.66;staccato",
+          "bass": "Ab1/4@0.58 Eb2/8@0.46 Fb2/8@0.5",
+          "drum": "Db2/8@0.4 r/8 Db2/8@0.3 r/8",
+          "sn": "r/8 C4/8@0.3 r/8 C4/16@0.1 C4/16@0.2",
+          "bar": "Ab"
+        },
+        {
+          "low": "r/8 Gb3+Bbb3+Db4/8@0.35 r/8 Gb3+Bbb3+Db4/8@0.3",
+          "acc": "Gb5/8@0.82 Fb5/16@0.6 Eb5/16@0.56 Db5/8@0.58 Bbb4/8@0.52",
+          "bass": "Gb1/4@0.6 Bbb1/4@0.5",
+          "drum": "Db2/8@0.5 r/8 Db2/8@0.3 Ab2/8@0.2",
+          "sn": "r/8 C4/8@0.3 r/8 C4/8@0.2",
+          "bar": "Gbm"
+        },
+        {
+          "cim": "r/4 Ab4/16@0.68 Ab4/16@0.73 Ab5/8@0.74",
+          "low": "r/8 Eb3+Ab3+C4/8@0.35 r/4",
+          "acc": "C5/16@0.58 Db5/16@0.46 C5/16@0.5 Bbb4/16@0.46 Ab4/8@0.5;staccato r/8",
+          "bass": "Ab1/4@0.58 Cb2/4@0.5",
+          "drum": "Db2/8@0.4 r/8 r/8 Ab2/16@0.3 Ab2/16@0.4",
+          "sn": "r/8 C4/8@0.3 r/16 C4/16@0.2 C4/16@0.3 C4/16@0.4",
+          "bar": "Ab"
+        },
+        {
+          "low": "Db3/8@0.57 Ab3/8@0.18 F3/8@0.41 Ab3/8@0.18",
+          "cl": "Ab5/16@0.7;(1 Bbb5/16@0.56 Ab5/8@0.62;1) Gb5/16@0.66;(1 Ab5/16@0.52 Gb5/8@0.58;1)",
+          "acc": "r/8 F4+Ab4+Cb5/8@0.26;staccato r/8 F4+Ab4+Cb5/8@0.22;staccato",
+          "bass": "Db2/4@0.6 Ab1/4@0.48",
+          "drum": "Db2/8@0.5 r/8 Db2/8@0.3 Ab2/8@0.2",
+          "sn": "r/8 C4/8@0.3 r/8 C4/8@0.2",
+          "bar": "Db7"
+        },
+        {
+          "low": "Db3/8@0.57 Cb4/8@0.24 Ab3/8@0.2 F3/8@0.36",
+          "cl": "F5/16@0.64;(1 Gb5/16@0.52 F5/8@0.58;1) D5/8@0.62;(1 Db5/8@0.52;1)",
+          "acc": "r/8 F4+Ab4+Cb5/8@0.25;staccato r/16 F4+Ab4+Cb5/16@0.18 F4+Ab4+Cb5/8@0.24;staccato",
+          "bass": "Db2/4@0.58 Ab1/8@0.46 Bb1/8@0.5",
+          "drum": "Db2/8@0.4 r/8 Db2/8@0.3 r/8",
+          "sn": "r/8 C4/8@0.3 r/8 C4/16@0.1 C4/16@0.2",
+          "bar": "Db7"
+        },
+        {
+          "low": "Cb3/8@0.53 Gb3/8@0.3 Cb4/8@0.28 Gb3/8@0.3",
+          "cl": "D5/8@0.64;(1 Gb5/8@0.72 Cb6/4@0.9",
+          "acc": "r/8 Gb4+Cb5+D5/8@0.28;staccato r/8 Gb4+Cb5+D5/8@0.24;staccato",
+          "bass": "Cb2/4@0.62 Gb1/4@0.5",
+          "drum": "Db2/8@0.5 r/8 Db2/8@0.3 Ab2/8@0.2",
+          "sn": "r/8 C4/8@0.3 r/8 C4/8@0.2",
+          "bar": "Cbm"
+        },
+        {
+          "cim": "r/4 Ab5/16@0.6 Ab5/16@0.64 Db6/8@0.75",
+          "low": "Db3/8@0.57 F3/8@0.36 r/4",
+          "cl": "Bbb5/8@0.76 Ab5/8@0.6;1) r/4",
+          "acc": "r/8 F4+Ab4+Cb5/8@0.26;staccato r/4",
+          "bass": "Db2/4@0.6 Ab1/4@0.5",
+          "drum": "Db2/8@0.4 r/8 r/8 Ab2/16@0.3 Ab2/16@0.3",
+          "sn": "r/8 C4/8@0.3 r/4",
+          "bar": "Db7"
+        },
+        {
+          "cim": "Db5/8@0.85 Db5/16@0.55 Db5/16@0.6 Db5/8@0.68 Gb5/8@0.77",
+          "low": "Gb2+Db3+Bbb3/4@0.38;arp=up r/4",
+          "acc": "Bbb4/8@0.5;staccato Ab4/8@0.44;staccato Gb4/8@0.46;staccato Bbb4/8@0.48;staccato",
+          "bass": "Gb1/4@0.62 Db2/4@0.5",
+          "drum": "Db2/8@0.5 r/8 Db2/8@0.3 Ab2/8@0.2",
+          "sn": "r/8 C4/8@0.3 r/8 C4/8@0.2",
+          "bar": "Gbm"
+        },
+        {
+          "cim": "Bbb5/4.@0.9 Ab5/8@0.6",
+          "low": "r/8 Db4/16@0.43 Db4/16@0.48 Db4/8@0.55 Bbb3/8@0.21",
+          "acc": "r/8 Gb4/8@0.44;staccato Ab4/8@0.46;staccato Bbb4/8@0.5;staccato",
+          "bass": "Gb1/4@0.58 Bbb1/4@0.5",
+          "drum": "Db2/8@0.4 r/8 Db2/8@0.3 r/8",
+          "sn": "r/8 C4/8@0.2 r/8 C4/8@0.2",
+          "bar": "Gbm"
+        },
+        {
+          "cim": "Bbb5/8@0.7 Ab5/16@0.52 Gb5/16@0.5 Eb5/8@0.55 Gb5/8@0.56",
+          "low": "Cb3/8@0.48 Gb3/8@0.28 Eb3/8@0.42 Gb3/8@0.26",
+          "acc": "Cb5/8@0.48;staccato Bbb4/8@0.42;staccato Gb4/8@0.4;staccato Eb4/8@0.38;staccato",
+          "bass": "Cb2/4@0.54 Bbb1/4@0.46",
+          "drum": "Db2/8@0.4 r/8 Db2/8@0.2 r/8",
+          "sn": "r/8 C4/8@0.2 r/4",
+          "bar": "Cb7"
+        },
+        {
+          "cim": "Fb5/4.@0.58 r/8",
+          "low": "r/8 Cb4/16@0.22 Cb4/16@0.25 Cb4/8@0.29 Ab3/8@0.19",
+          "acc": "Fb4+Ab4/8@0.36;staccato r/8 r/4",
+          "bass": "Fb2/4@0.5 r/4",
+          "drum": "Db2/8@0.3 r/8 r/4",
+          "bar": "Fb"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "name": "The tune at half speed, in the major",
+      "mix": {
+        "cim": {"gainDb": -3.5},
+        "low": {"gainDb": -5},
+        "cl": {"gainDb": -1.5},
+        "bass": {"gainDb": -2}
+      },
+      "bars": [
+        {
+          "cim": "r/8 Fb5/8@0.36 Ab5/8@0.38 Cb6/8@0.41",
+          "low": "Fb2+Cb3+Ab3/2@0.31;arp=up",
+          "cl": "Cb4/2@0.52;(1",
+          "bass": "Fb2/2@0.46",
+          "drum": "Db2/8@0.2 r/8 r/4",
+          "bar": "Fb"
+        },
+        {
+          "cim": "Ab5/4@0.38 r/4",
+          "low": "r/4 Cb4/8@0.22 Ab3/8@0.17",
+          "cl": "Fb4/4@0.58 Ab4/4@0.66",
+          "bass": "Ab1/2@0.44",
+          "bar": "Fb/Ab"
+        },
+        {
+          "cim": "r/8 Fb5/8@0.36 Bbb5/8@0.38 Db6/8@0.4",
+          "low": "Bbb2+Fb3+Db4/2@0.4;arp=up",
+          "cl": "Gb4/4.@0.68 Fb4/8@0.5",
+          "bass": "Bbb1/2@0.46",
+          "bar": "Bbb"
+        },
+        {
+          "cim": "r/8 Cb5/16@0.51 Cb5/16@0.56 Cb5/8@0.65 Fb5/8@0.55",
+          "low": "Cb3+Fb3+Ab3/4@0.33 r/4",
+          "cl": "Cb4/4.@0.44;1) r/8",
+          "bass": "Cb2/2@0.42",
+          "bar": "Fb/Cb"
+        },
+        {
+          "cim": "r/8 Gb5/8@0.4 Bbb5/8@0.42 Db6/8@0.42",
+          "low": "Gb2+Db3+Bbb3/2@0.32;arp=up",
+          "cl": "Db4/2@0.56;(1",
+          "bass": "Gb1/2@0.48",
+          "drum": "Db2/8@0.2 r/8 r/4",
+          "bar": "Gbm"
+        },
+        {
+          "cim": "Bbb5/4@0.42 r/4",
+          "low": "r/4 Db4/8@0.41 Bbb3/8@0.18",
+          "cl": "Gb4/4@0.64 Bbb4/4@0.74",
+          "bass": "Bbb1/2@0.46",
+          "bar": "Gbm/Bbb"
+        },
+        {
+          "cim": "r/8 Eb5/8@0.38 Gb5/8@0.42 Bbb5/8@0.44",
+          "low": "Cb3+Gb3+Bbb3/2@0.34;arp=up",
+          "cl": "Ab4/4.@0.74 Gb4/8@0.54",
+          "bass": "Cb2/2@0.46",
+          "bar": "Cb7"
+        },
+        {
+          "cim": "r/8 Fb5/16@0.43 Fb5/16@0.47 Fb5/8@0.53 Ab5/8@0.58",
+          "low": "Fb2+Cb3+Ab3/4@0.29 r/4",
+          "cl": "Ab4/4.@0.54;1) r/8",
+          "bass": "Fb2/4@0.46 Ab1/4@0.4",
+          "bar": "Fb"
+        },
+        {
+          "cim": "r/8 Db5/8@0.41 Fb5/8@0.45 Bbb5/8@0.46",
+          "low": "Bbb2+Fb3+Db4/2@0.42;arp=up",
+          "cl": "Fb4/4@0.62;(1 Bbb4/4@0.72",
+          "acc": "Db4+Fb4/2@0.3;(1",
+          "bass": "Bbb1/2@0.5",
+          "drum": "Db2/8@0.3 r/8 r/4",
+          "bar": "Bbb"
+        },
+        {
+          "cim": "r/8 Gb5/8@0.42 Bbb5/8@0.44 Db6/8@0.44",
+          "low": "Gb2+Db3+Bbb3/2@0.34;arp=up",
+          "cl": "Db5/4.@0.84 Cb5/8@0.62",
+          "acc": "Db4+Gb4/2@0.36;1)",
+          "bass": "Gb1/2@0.5",
+          "bar": "Gbm"
+        },
+        {
+          "cim": "r/8 Bbb5/8@0.42 Gb5/8@0.4 Eb5/8@0.38",
+          "low": "Eb3+Bbb3+Db4/2@0.37;arp=up",
+          "cl": "Bbb4/4@0.66 Gb4/4@0.54",
+          "acc": "Db4+Gb4/2@0.32;(1",
+          "bass": "Eb2/2@0.46",
+          "bar": "Ebm7b5"
+        },
+        {
+          "cim": "C5/4@0.37 r/4",
+          "low": "Ab2+Eb3+C4/2@0.33;arp=up",
+          "cl": "Ab4/4.@0.48;1) r/8",
+          "acc": "C4+Gb4/4.@0.26;1) r/8",
+          "bass": "Ab1/2@0.44",
+          "bar": "Ab7"
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "name": "From hand to hand, tighter",
+      "bars": [
+        {
+          "cim": "Eb5/8@0.59 Eb5/16@0.38 Eb5/16@0.42 Eb5/8@0.51 Gb5/8@0.58",
+          "low": "Ab2/2@0.24",
+          "bass": "Ab1/8@0.42 Ab1/8@0.36 Ab1/8@0.42 Ab1/8@0.36",
+          "bar": "Ab7"
+        },
+        {
+          "cim": "Bbb5/4@0.7 Ab5/4@0.46",
+          "cl": "Ab4/8@0.56 Ab4/16@0.42 Ab4/16@0.46 Ab4/8@0.52 C5/8@0.6",
+          "bass": "Ab1/8@0.44 Ab1/8@0.38 Ab1/8@0.44 Ab1/8@0.38",
+          "bar": "Ab7"
+        },
+        {
+          "cl": "Eb5/4@0.72;(1 Db5/8@0.56 C5/8@0.5;1)",
+          "acc": "Gb4/8@0.56 Gb4/16@0.42 Gb4/16@0.46 Gb4/8@0.52 Bbb4/8@0.6",
+          "bass": "Ab1/8@0.48 Ab1/8@0.41 Ab1/8@0.48 Ab1/8@0.41",
+          "sn": "C4/8@0.1 r/8 C4/8@0.1 C4/8@0.1",
+          "bar": "Ab7"
+        },
+        {
+          "cim": "Ab5/8@0.7 Ab5/16@0.46 Ab5/16@0.5 Ab5/8@0.6 C6/8@0.6",
+          "low": "r/8 Ab3/8@0.2 r/8 Ab3/8@0.2",
+          "acc": "C5/4@0.7 Bbb4/8@0.54 Ab4/8@0.5",
+          "bass": "Ab1/8@0.52 Ab1/8@0.45 Ab1/8@0.52 Ab1/8@0.45",
+          "drum": "Db2/8@0.3 r/8 r/4",
+          "sn": "C4/8@0.1 C4/16@0.1 C4/16@0.1 C4/8@0.1 C4/16@0.1 C4/16@0.1",
+          "bar": "Ab7"
+        },
+        {
+          "cim": "Db6/4@0.75 Ab5/16@0.52 Ab5/16@0.56 Db6/8@0.7",
+          "low": "Db3+Ab3/8@0.33 r/8 Db3+Ab3/8@0.33 r/8",
+          "cl": "Fb5/4@0.66;(1 Db5/4@0.58;1)",
+          "acc": "Ab3+Db4+Fb4/2@0.44;(1",
+          "bass": "Ab1/8@0.56 Ab1/8@0.48 Ab1/8@0.56 Ab1/8@0.48",
+          "drum": "Db2/8@0.4 r/8 Db2/8@0.3 r/8",
+          "sn": "C4/8@0.2 C4/16@0.1 C4/16@0.2 C4/8@0.2 C4/16@0.1 C4/16@0.2",
+          "bar": "Dbm/Ab"
+        },
+        {
+          "cim": "Bbb5/16@0.56 Bbb5/16@0.6 Db6/8@0.75 Bbb5/16@0.6 Bbb5/16@0.64 Eb6/8@0.67",
+          "low": "Gb3+Db4/8@0.45 r/8 Gb3+Db4/8@0.47 r/8",
+          "cl": "Gb5/2@0.76;(1",
+          "acc": "Bbb3+Db4+Gb4/2@0.54",
+          "bass": "Bbb1/8@0.6 Bbb1/8@0.53 Bbb1/8@0.64 Bbb1/8@0.57",
+          "drum": "Db2/8@0.4 r/8 Db2/8@0.4 Db2/8@0.4",
+          "sn": "C4/16@0.2 C4/16@0.1 C4/16@0.2 C4/16@0.2 C4/16@0.2 C4/16@0.2 C4/16@0.2 C4/16@0.3",
+          "bar": "Gbm/Bbb"
+        },
+        {
+          "cim": "Eb6/16@0.54 Db6/16@0.57 C6/16@0.55 Bbb5/16@0.66 Ab5/16@0.68 Gb5/16@0.75 Fb5/16@0.81 Eb5/16@0.87",
+          "low": "Ab2+Eb3+C4/8@0.45 r/8 Ab2+Eb3+C4/8@0.47 Ab2+Eb3+C4/8@0.49",
+          "cl": "Eb5/4@0.8 C5/8@0.76 Eb5/8@0.82",
+          "acc": "Ab3+C4+Gb4/2@0.64",
+          "bass": "Ab1/8@0.66 Ab1/8@0.6 Ab1/8@0.74 Ab1/8@0.67",
+          "drum": "Db2/8@0.5 Db2/8@0.4 Db2/8@0.5 Db2/16@0.5 Db2/16@0.6",
+          "sn": "C4/16@0.3 C4/16@0.2 C4/16@0.3 C4/16@0.3 C4/16@0.3 C4/16@0.4 C4/16@0.4 C4/16@0.5",
+          "bar": "Ab7"
+        },
+        {
+          "cim": "Ab4+Eb5+Ab5/8@0.55;staccato r/8 r/4",
+          "low": "Ab2+Eb3+C4/8@0.54;staccato r/8 r/4",
+          "cl": "Ab5/8@0.86;staccato;1) r/8 r/4",
+          "acc": "Ab3+C4+Gb4/8@0.6;staccato;1) r/8 r/4",
+          "bass": "Ab1/8@0.84;staccato r/8 r/4",
+          "drum": "Db2/8@0.7 r/8 Db2/16@0.4 Db2/16@0.4 Db2/8@0.6",
+          "sn": "C4/8@0.5 r/8 C4/16@0.3 C4/16@0.3 C4/8@0.5",
+          "bar": "Ab7"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "name": "The tune, with the steps under it",
+      "mix": {"low": {"gainDb": -2}, "bass": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "cim": "Db5/8@0.9 Db5/16@0.6 Db5/16@0.64 Db5/8@0.75 Fb5/8@0.83",
+          "low": "Db3/8@0.65 Ab3/8@0.2 Fb3/8@0.52 Ab3/8@0.2",
+          "cl": "Ab4/2@0.56;(1",
+          "acc": "r/8 Ab3+Db4+Fb4/8@0.48;staccato r/8 Ab3+Db4+Fb4/8@0.4;staccato",
+          "bass": "Db2/4@0.7 Ab1/4@0.54",
+          "drum": "Db2/8@0.6 r/8 Db2/8@0.4 Ab2/8@0.3",
+          "sn": "r/8 C4/8@0.3 r/8 C4/8@0.3",
+          "bar": "Dbm"
+        },
+        {
+          "cim": "Ab5/4@0.94 Ab5/16@0.58 Ab5/16@0.62 G5/8@0.62",
+          "low": "r/8 Db4/16@0.46 Db4/16@0.5 Db4/8@0.6 Ab3/8@0.22",
+          "cl": "Db5/4@0.62 Fb5/4@0.7",
+          "acc": "r/8 Ab3+Db4+Fb4/8@0.46;staccato r/16 Ab3+Db4+Fb4/16@0.32 Ab3+Db4+Fb4/8@0.44;staccato",
+          "bass": "Db2/4@0.66 Cb2/8@0.52 Eb2/8@0.54",
+          "drum": "Db2/8@0.5 r/8 Db2/8@0.4 r/8",
+          "sn": "r/8 C4/8@0.3 r/8 C4/16@0.2 C4/16@0.2",
+          "bar": "Dbm"
+        },
+        {
+          "cim": "Ab5/8@0.8 G5/16@0.6 Fb5/16@0.64 Eb5/8@0.7 Db5/8@0.62",
+          "low": "Fb3/8@0.62 Ab3/8@0.2 Db3/8@0.55 Ab3/8@0.19",
+          "cl": "Fb5/4@0.66 Ab4/4@0.52;1)",
+          "acc": "r/8 Ab3+Db4+Fb4/8@0.46;staccato r/8 Ab3+Db4+Fb4/8@0.39;staccato",
+          "bass": "Fb2/4@0.66 Db2/4@0.54",
+          "drum": "Db2/8@0.6 r/8 Db2/8@0.4 Ab2/8@0.3",
+          "sn": "r/8 C4/8@0.3 r/8 C4/8@0.3",
+          "bar": "Dbm/Fb"
+        },
+        {
+          "cim": "Eb5/8@0.74 Eb5/16@0.53;3:2/16 Eb5/16@0.43 Eb5/16@0.45 Eb5/16@0.36;3:2/16 Eb5/16@0.38 Eb5/16@0.3 r/8",
+          "low": "Ab2/8@0.3 Eb3/8@0.44 Gb3/8@0.37 C4/8@0.4",
+          "cl": "r/4 Cb5/16@0.4;acciaccatura Bbb4/8@0.7;(1 Ab4/8@0.5;1)",
+          "acc": "r/8 Ab3+C4+Gb4/8@0.46;staccato r/16 Ab3+C4+Gb4/16@0.32 Ab3+C4+Gb4/8@0.44;staccato",
+          "bass": "Ab1/4@0.66 Eb2/4@0.54",
+          "drum": "Db2/8@0.5 r/8 Db2/8@0.4 Ab2/16@0.2 Ab2/16@0.3",
+          "sn": "r/8 C4/8@0.3 C4/16@0.1 C4/16@0.2 C4/16@0.2 C4/16@0.3",
+          "bar": "Ab7"
+        },
+        {
+          "cim": "Eb5/8@0.89 Eb5/16@0.59 Eb5/16@0.63 Eb5/8@0.74 Gb5/8@0.83",
+          "low": "C3/8@0.63 Gb3/8@0.32 Eb3/8@0.52 Gb3/8@0.32",
+          "cl": "C5/2@0.6;(1",
+          "acc": "r/8 Ab3+C4+Gb4/8@0.48;staccato r/8 Ab3+C4+Gb4/8@0.4;staccato",
+          "bass": "C2/4@0.7 Ab1/4@0.54",
+          "drum": "Db2/8@0.6 r/8 Db2/8@0.4 Ab2/8@0.3",
+          "sn": "r/8 C4/8@0.3 r/8 C4/8@0.3",
+          "bar": "Ab7/C"
+        },
+        {
+          "cim": "Bbb5/4@0.98 Bbb5/16@0.6 Bbb5/16@0.64 Ab5/8@0.66",
+          "low": "r/8 Db4/16@0.48 Db4/16@0.53 Db4/8@0.63 Bbb3/8@0.23",
+          "cl": "Db5/4@0.68 Gb5/4@0.78",
+          "acc": "r/8 Bbb3+Db4+Gb4/8@0.48;staccato r/16 Bbb3+Db4+Gb4/16@0.34 Bbb3+Db4+Gb4/8@0.46;staccato",
+          "bass": "Bbb1/4@0.68 Gb1/8@0.54 Gb1/8@0.54",
+          "drum": "Db2/8@0.5 r/8 Db2/8@0.4 r/8",
+          "sn": "r/8 C4/8@0.3 r/8 C4/16@0.2 C4/16@0.2",
+          "bar": "Gbm/Bbb"
+        },
+        {
+          "cim": "Gb5/8@0.87 Fb5/16@0.68 Eb5/16@0.66 Db5/8@0.7 C5/8@0.63",
+          "low": "Ab2/8@0.31 Gb3/8@0.32 Eb3/8@0.54 C3/8@0.46",
+          "cl": "Bbb4/4@0.64 Ab4/4@0.56;1)",
+          "acc": "r/8 Gb3+C4+Eb4/8@0.46;staccato r/8 Gb3+C4+Eb4/8@0.39;staccato",
+          "bass": "Ab1/4@0.68 C2/4@0.56",
+          "drum": "Db2/8@0.6 r/8 Db2/8@0.4 Ab2/8@0.3",
+          "sn": "r/8 C4/8@0.3 r/8 C4/8@0.3",
+          "bar": "Ab7"
+        },
+        {
+          "cim": "Db5/4.@0.75 r/8",
+          "low": "Db3/8@0.62 Ab3/8@0.2 Db4/4@0.5",
+          "cl": "r/8 Fb5/8@0.72;(1 Eb5/16@0.6 Db5/16@0.56 Ab4/8@0.54;1)",
+          "acc": "r/8 Ab3+Db4+Fb4/8@0.46;staccato r/4",
+          "bass": "Db2/4@0.66 Ab1/4@0.56",
+          "drum": "Db2/8@0.5 r/8 r/8 Ab2/16@0.3 Ab2/16@0.4",
+          "sn": "r/8 C4/8@0.3 C4/16@0.1 C4/16@0.2 C4/16@0.3 C4/16@0.4",
+          "bar": "Dbm"
+        },
+        {
+          "cim": "Db5/8@0.94 Db5/16@0.62 Db5/16@0.66 Db5/8@0.79 Gb5/8@0.87",
+          "low": "Gb2+Db3+Bbb3/4@0.41;arp=up r/4",
+          "acc": "Bbb4/16@0.8 Cb5/16@0.6 Bbb4/8@0.68;staccato Gb4/16@0.76 Ab4/16@0.58 Gb4/8@0.66;staccato",
+          "bass": "Gb1/4@0.72 Db2/4@0.58",
+          "drum": "Db2/8@0.6 r/8 Db2/8@0.4 Ab2/8@0.3",
+          "sn": "r/8 C4/8@0.3 r/8 C4/8@0.3",
+          "bar": "Gbm"
+        },
+        {
+          "cim": "Bbb5/4@1 Bbb5/16@0.62 Bbb5/16@0.66 Ab5/8@0.7",
+          "low": "r/8 Db4/16@0.48 Db4/16@0.53 Db4/8@0.63 Bbb3/8@0.23",
+          "acc": "Db5/16@0.86 D5/16@0.66 Db5/8@0.74;staccato Bbb4/16@0.8 Cb5/16@0.62 Bbb4/8@0.7;staccato",
+          "bass": "Gb1/4@0.68 Db2/8@0.54 Db2/8@0.52",
+          "drum": "Db2/8@0.5 r/8 Db2/8@0.4 r/8",
+          "sn": "r/8 C4/8@0.3 r/8 C4/16@0.2 C4/16@0.2",
+          "bar": "Gbm"
+        },
+        {
+          "cim": "Bbb5/8@0.86 Ab5/16@0.66 Gb5/16@0.67 Eb5/8@0.74 Gb5/8@0.79",
+          "low": "Cb3+Gb3+Bbb3/4@0.42;arp=up r/4",
+          "acc": "Cb5/16@0.82 Db5/16@0.64 Cb5/8@0.72;staccato Bbb4/16@0.78 Cb5/16@0.6 Bbb4/8@0.68;staccato",
+          "bass": "Cb2/4@0.72 Gb1/4@0.58",
+          "drum": "Db2/8@0.6 r/8 Db2/8@0.4 Ab2/8@0.3",
+          "sn": "r/8 C4/8@0.3 r/8 C4/8@0.3",
+          "bar": "Cb7"
+        },
+        {
+          "cim": "Ab5/8@0.86 Ab5/16@0.44;3:2/16 Ab5/16@0.42 Ab5/16@0.52 Ab5/16@0.49;3:2/16 Ab5/16@0.59 Ab5/16@0.55 Ab5/16@0.67;3:2/16 Ab5/16@0.62 Ab5/16@0.74",
+          "low": "Fb3/8@0.62 Cb4/8@0.26 Ab3/8@0.24 Fb3/8@0.47",
+          "cl": "r/8 Fb4/8@0.6;(1 Ab4/8@0.66 Cb5/8@0.72",
+          "acc": "Ab4/16@0.84 Bbb4/16@0.62 Ab4/8@0.72;staccato Fb4/8@0.66;staccato r/8",
+          "bass": "Fb2/4@0.7 Cb2/8@0.56 Ab1/8@0.58",
+          "drum": "Db2/8@0.5 r/8 Db2/8@0.4 Ab2/16@0.2 Ab2/16@0.3",
+          "sn": "r/8 C4/8@0.3 C4/16@0.1 C4/16@0.2 C4/16@0.2 C4/16@0.3",
+          "bar": "Fb"
+        },
+        {
+          "cim": "Fb5/8@0.96 Fb5/16@0.66 Fb5/16@0.7 Fb5/8@0.83 Bbb5/8@0.9",
+          "low": "Bbb2+Fb3+Db4/4@0.53;arp=up Fb3/8@0.52 Db4/8@0.5",
+          "cl": "Db5/2@0.8",
+          "acc": "Db4+Fb4+Bbb4/2@0.54;(1",
+          "bass": "Bbb1/8@0.72 Bbb1/8@0.62 Bbb1/8@0.73 Bbb1/8@0.64",
+          "drum": "Db2/8@0.6 r/8 Db2/8@0.5 Ab2/8@0.3",
+          "sn": "C4/8@0.2 C4/16@0.3 C4/16@0.2 C4/8@0.2 C4/16@0.3 C4/16@0.2",
+          "bar": "Bbb"
+        },
+        {
+          "cim": "Db6/4@0.92 Db6/16@0.66 Eb6/16@0.6 Fb6/8@0.7",
+          "low": "Gb2+Db3+Bbb3/4@0.43;arp=up Bbb3/8@0.24 Db4/8@0.53",
+          "cl": "Bbb5/4.@0.9 Gb5/8@0.78",
+          "acc": "Db4+Gb4+Bbb4/2@0.62",
+          "bass": "Gb1/8@0.74 Gb1/8@0.65 Gb1/8@0.77 Gb1/8@0.67",
+          "drum": "Db2/8@0.6 r/8 Db2/8@0.5 Db2/8@0.5",
+          "sn": "C4/8@0.3 C4/16@0.3 C4/16@0.2 C4/8@0.3 C4/16@0.3 C4/16@0.3",
+          "bar": "Gbm"
+        },
+        {
+          "cim": "Eb6/8@0.75 Db6/16@0.73 C6/16@0.69 Bbb5/8@0.86 Ab5/8@0.8",
+          "low": "Ab2+Eb3+C4/4@0.51 Gb3/8@0.39 C4/8@0.44",
+          "cl": "Gb5/4@0.88 Eb5/4@0.78",
+          "acc": "C4+Gb4+Ab4/2@0.66",
+          "bass": "Ab1/8@0.78 Ab1/8@0.68 Ab1/8@0.79 Ab1/8@0.69",
+          "drum": "Db2/8@0.7 r/8 Db2/8@0.5 Ab2/8@0.3",
+          "sn": "C4/8@0.4 C4/16@0.3 C4/16@0.2 C4/8@0.3 C4/16@0.3 C4/16@0.2",
+          "bar": "Ab7"
+        },
+        {
+          "cim": "Gb5/8@0.94 Fb5/16@0.79 Eb5/16@0.78 Db5/8@0.85 C5/8@0.81",
+          "low": "Ab2/8@0.32 Eb3/8@0.52 Gb3/8@0.4 C4/8@0.48",
+          "cl": "C5/4@0.8 Gb4/8@0.74 Ab4/8@0.78;1)",
+          "acc": "C4+Eb4+Ab4/4@0.64 C4+Eb4+Ab4/8@0.6;staccato C4+Eb4+Ab4/8@0.62;staccato;1)",
+          "bass": "Ab1/8@0.8 C2/8@0.7 Eb2/8@0.74 Eb2/8@0.74",
+          "drum": "Db2/8@0.6 Ab2/8@0.3 Db2/8@0.5 Db2/16@0.5 Db2/16@0.6",
+          "sn": "C4/8@0.3 C4/16@0.3 C4/16@0.2 C4/16@0.2 C4/16@0.3 C4/16@0.4 C4/16@0.5",
+          "bar": "Ab7"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Unison, the sigh, home",
+      "mix": {"bass": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "cim": "Db5/8@1 Db5/16@0.81 Db5/16@0.85 Db5/8@0.94 Fb5/8@1",
+          "low": "Db3/8@0.77 Db3/16@0.57 Db3/16@0.62 Db3/8@0.7 Fb3/8@0.74",
+          "cl": "Db5/8@0.86 Db5/16@0.7 Db5/16@0.74 Db5/8@0.8 Fb5/8@0.88",
+          "acc": "Db4+Db5/8@0.72 Db4+Db5/16@0.56 Db4+Db5/16@0.6 Db4+Db5/8@0.66 Fb4+Fb5/8@0.74",
+          "bass": "Db2/8@0.86 Db2/16@0.66 Db2/16@0.7 Db2/8@0.78 Fb2/8@0.84",
+          "drum": "Db2/8@0.7 Db2/16@0.5 Db2/16@0.5 Db2/8@0.6 Db2/8@0.7",
+          "sn": "C4/8@0.4 C4/16@0.3 C4/16@0.3 C4/8@0.4 C4/8@0.5",
+          "bar": "Dbm"
+        },
+        {
+          "cim": "Ab5/8@1;staccato r/8 r/4",
+          "low": "Ab3+Db4/8@0.49;staccato r/8 r/4",
+          "cl": "Ab5/8@0.92;staccato r/8 Bbb4/8@0.54;(1 Ab4/8@0.36;1)",
+          "acc": "Ab4+Ab5/8@0.76;staccato r/8 r/4",
+          "bass": "Db2/8@0.86;staccato r/8 r/4",
+          "drum": "Db2/8@0.7 r/8 r/4",
+          "sn": "C4/8@0.5 r/8 r/4",
+          "bar": "Dbm"
+        },
+        {
+          "cim": "Ab5/16@0.86 G5/16@0.72 Fb5/16@0.79 Eb5/16@0.8 Db5/16@0.83 C5/16@0.83 Bbb4/16@0.9 Ab4/16@1",
+          "low": "Ab2+Eb3/2@0.43",
+          "cl": "Ab5/16@0.78;(1 G5/16@0.66 Fb5/16@0.66 Eb5/16@0.68 Db5/16@0.7 C5/16@0.74 Bbb4/16@0.78 Ab4/16@0.82;1)",
+          "acc": "Ab4/16@0.62 G4/16@0.54 Fb4/16@0.54 Eb4/16@0.56 Db4/16@0.58 C4/16@0.62 Bbb3/16@0.66 Ab3/16@0.7",
+          "bass": "Ab1/4@0.76 Ab1/8@0.7 C2/8@0.76",
+          "drum": "Db2/8@0.5 r/8 Db2/8@0.4 Db2/16@0.5 Db2/16@0.6",
+          "sn": "C4/16@0.2 C4/16@0.1 C4/16@0.2 C4/16@0.2 C4/16@0.2 C4/16@0.3 C4/16@0.4 C4/16@0.5",
+          "bar": "Ab"
+        },
+        {
+          "cim": "Db5/8@1;staccato r/8 Ab4+Db5+Fb5/4@0.56",
+          "low": "Db3+Ab3+Db4/8@0.45;staccato r/8 Db3+Ab3+Db4/4@0.47",
+          "cl": "Db5/8@0.84;staccato r/8 Db5/4@0.7",
+          "acc": "Ab3+Db4+Fb4/8@0.72;staccato r/8 Ab3+Db4+Fb4/4@0.56",
+          "bass": "Db2/8@0.86;staccato r/8 Db2/4@0.86",
+          "drum": "Db2/8@0.7 r/8 Db2/8@0.7 r/8",
+          "sn": "C4/8@0.5 r/8 C4/8@0.4 r/8",
+          "bar": "Dbm"
+        }
+      ]
+    }
+  ]
+}

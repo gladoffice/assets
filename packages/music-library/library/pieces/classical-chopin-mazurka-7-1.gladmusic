@@ -1,0 +1,378 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "minor": 1,
+  "synth": 1,
+  "meta": {
+    "title": "Mazurka in B-flat major, Op. 7 No. 1",
+    "description": "AI transcription — two independent readings agree; public-domain print: Mazurkas, ed. Rafael Joseffy, Schirmer's Library vol. 28 (New York: G. Schirmer, 1915), Op. 7 No. 1, PDF pp. 1–2; scan: Internet Archive imslp-op7-chopin-frdric.",
+    "authors": [{"name": "Frédéric Chopin", "role": "composer"}],
+    "licenseText": "Public domain",
+    "source": "https://archive.org/details/imslp-op7-chopin-frdric",
+    "transcription": {
+      "edition": "Chopin, Mazurkas, ed. Rafael Joseffy, Schirmer's Library vol. 28, G. Schirmer, New York, 1915 (plate 25503), Op. 7 No. 1; Internet Archive imslp-op7-chopin-frdric, public domain. Transcribed by AI from public-domain prints (two readings, differences settled against the print); single print, not cross-checked.",
+      "deviations": [
+        {"kind": "corrected", "part": "Piano", "measure": 29, "what": "bars 29, 33, 50 and 54: the reading's MusicXML wrote the triplet brackets' start and stop markers in pairs (start, stop, start) instead of one bracket per three notes; the markers are regrouped in threes so the importer reads each triplet whole", "explained": "only the <tuplet> start/stop markers change; every pitch, duration and time modification is as read (classb/fix_tuplets.py asserts the file is otherwise identical); without it the importer flattened the third triplet note and dropped a note"},
+        {"kind": "corrected", "part": "Piano", "measure": 24, "what": "bars 24, 25, 45, 46 and 66: the printed short bars (two beats before a repeat sign or the first ending, one-beat upbeats after it) were padded in the reading's MusicXML with voiceless forwards to a full 3/4 bar; the padding is removed so each bar lasts as printed (2, 1, 2, 1 and 2 beats)", "explained": "only the padding <forward> elements and the bar's <backup> change; every note is as read (classb/fix_short_bars.py asserts it); without it the importer played a silent beat or two in each of these bars"},
+        {"kind": "dropped", "part": "Piano", "what": "Joseffy's fingering is not encoded", "explained": "editorial fingering, left out on purpose as in every classical piece; no pitch, onset or duration changes"}
+      ],
+      "record": "https://github.com/gladoffice/gladoffice/blob/main/packages/music-library/classical/classical-chopin-mazurka-7-1.repairs.json"
+    }
+  },
+  "global": {"bpm": 150, "key": "Bb major", "timeSig": [3, 4]},
+  "seed": 1,
+  "form": ["score"],
+  "tracks": [
+    {"id": "track1", "name": "Right hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.5, "decay": 1, "release": 0.3, "stretch": 1}}, "mix": {"gainDb": 0, "pan": 0.1, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "track2", "name": "Left hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.5, "decay": 1, "release": 0.3, "stretch": 1}}, "mix": {"gainDb": 0, "pan": -0.1, "reverbSend": 0.3, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.66, "preDelayMs": 20, "damping": 0, "wet": 0.9},
+    "driveDb": 1.58,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "score",
+      "name": "Mazurka Op.7 No.1",
+      "bars": [
+        {
+          "track1": "F4/8;f;pedal=down;words=Vivace r/16 F4/16;(1 G4/4 A4/4;pedal=up",
+          "track2": "F2/4;pedal=down F3+C4+Eb4/4 F3+C4+Eb4/4;pedal=up",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/8;hairpin=cresc;pedal=down;1);hairpinText=cresc. r/16 C5/16;(1 D5/4 Eb5/8;pedal=up F5/8",
+          "track2": "Bb2/4;pedal=down F3+Bb3+D4/4 Bb2/4;pedal=up",
+          "bar": ""
+        },
+        {
+          "track1": "G5/8;ff;pedal=down;1) r/16 A5/16;(1 Bb5/4;orn=trill,upper=C6 A5/8;hairpin=dim;pedal=up G5/8",
+          "track2": "Eb2+Eb3/4;pedal=down G3+Bb3+Eb4+G4/4;fz;arp=up r/4;pedal=up",
+          "bar": ""
+        },
+        {
+          "track1": "F5/8;acciaccatura;p;hairpin=end;words=scherz. Bb5/8;staccatissimo;pedal=down;1) r/16 Bb5/16;(1 D5/2;hairpin=dim;1);pedalAt=48:up",
+          "track2": "Bb2/4;staccato;pedal=down F3+Bb3+D4/4 F3+Bb3+D4/4;pedal=up",
+          "bar": ""
+        },
+        {
+          "track1": "Eb5/8;acciaccatura;hairpin=end G5/8;pedal=down r/16 G5/16;(1 A4/2;hairpin=dim;1);pedalAt=48:up",
+          "track2": "F2/4;staccato;pedal=down F3+C4+Eb4/4 F3+C4+Eb4/4;pedal=up",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/8;acciaccatura;hairpin=end D5/8;staccatissimo;pedal=down r/16 D5/16;(1 E4/2;hairpin=dim;1);(1;pedalAt=48:up",
+          "track2": "Bb2/4;staccato;pedal=down F3+Bb3+D4/4 F3+Bb3+D4/4;pedal=up",
+          "bar": ""
+        },
+        {
+          "track1": "F4/8;hairpin=end;1) r/16 A4/16;(1 C5/8;hairpin=cresc Eb5/8 G5/8.;1) F5/16;hairpin=end",
+          "track2": "F2/4;staccato F3+Eb4/4 F3+A3+Eb4/4",
+          "bar": "jump=ds"
+        },
+        {
+          "track1": "F5/8;acciaccatura D6/8;staccato r/16 C6/16;(1 Bb5/8;hairpin=dim;orn=mordent,lower=A5 G5/8 F5/4;hairpin=end;1)",
+          "track2": "Bb2/4;staccato F3+Bb3+D4/4 F3+Bb3+D4/4",
+          "bar": ""
+        },
+        {
+          "track1": "G5/8;acciaccatura Bb5/8;staccatissimo r/16 Bb5/16;(1 A4/2;hairpin=dim;1)",
+          "track2": "Bb2/4;staccato F3+C4+Eb4/4 F3+C4+Eb4/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/16;appoggiatura;hairpin=end D5/16;appoggiatura F5/8;staccatissimo r/16 F5/16;(1 E4/2;hairpin=dim;1);(1",
+          "track2": "Bb2/4;staccato F3+Bb3+D4/4 F3+Bb3+D4/4",
+          "bar": ""
+        },
+        {
+          "track1": "F4/8;hairpin=end;1) r/16 A4/16 C5/8;(1 Eb5/8 D5/8;orn=mordent,lower=C5 C5/8;1)",
+          "track2": "F2/4;staccato F3+Eb4/4 F3+A3+Eb4/4",
+          "bar": ""
+        },
+        {
+          "track1": "D5/8;staccato;pedal=down r/16 F4/16;(1 Bb4/4 A4/8;pedal=up G4/8",
+          "track2": "Bb2/4;pedal=down F3+Bb3+D4/4 r/4;pedal=up",
+          "bar": ""
+        },
+        {
+          "track1": "F4/8;hairpin=cresc;pedal=down;1);hairpinText=cresc. r/16 F4/16;(1 G4/4 A4/4;pedal=up",
+          "track2": "F2/4;pedal=down F3+C4+Eb4/4 F3+C4+Eb4/4;pedal=up",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/8;tenuto;pedal=down;1) r/16 C5/16;(1 D5/4;tenuto Eb5/8;tenuto;pedal=up F5/8",
+          "track2": "Bb2/4;pedal=down F3+Bb3+D4/4 Bb2/4;pedal=up",
+          "bar": ""
+        },
+        {
+          "track1": "G5/8;pedal=down;1) r/16 A5/16;(1 Bb5/4;f;orn=trill,upper=C6 A5/8;pedal=up G5/8",
+          "track2": "Eb2+Eb3/4;pedal=down G3+Bb3+Eb4+G4/4;arp=up r/4;pedal=up",
+          "bar": ""
+        },
+        {
+          "track1": "F5/8;acciaccatura Bb5/8;staccatissimo;pedal=down;1) r/16 Bb5/16;(1 D5/2;hairpin=dim;1);pedalAt=48:up",
+          "track2": "Bb2/4;pedal=down F3+Bb3+D4/4 F3+Bb3+D4/4;pedal=up",
+          "bar": ""
+        },
+        {
+          "track1": "Eb5/8;acciaccatura;hairpin=end G5/8;staccatissimo r/16 G5/16;(1 A4/2;hairpin=dim;1)",
+          "track2": "F2/4 F3+C4+Eb4/4 F3+C4+Eb4/4",
+          "bar": "jump=ds"
+        },
+        {
+          "track1": "Bb4/8;acciaccatura;hairpin=end D5/8;staccatissimo r/16 D5/16;(1 E4/2;hairpin=dim;1);(1",
+          "track2": "Bb2/4 F3+Bb3+D4/4 F3+Bb3+D4/4",
+          "bar": ""
+        },
+        {
+          "track1": "F4/8;hairpin=end;1) r/16 A4/16;(1 C5/8;hairpin=cresc Eb5/8 G5/8.;1) F5/16;hairpin=end",
+          "track2": "F2/4 F3+Eb4/4 F3+A3+Eb4/4",
+          "bar": ""
+        },
+        {
+          "track1": "F5/8;acciaccatura D6/8 r/16 C6/16;(1 Bb5/8;hairpin=dim;orn=mordent,lower=A5 G5/8 F5/4;hairpin=end;1)",
+          "track2": "Bb2/4 F3+Bb3+D4/4 F3+Bb3+D4/4",
+          "bar": ""
+        },
+        {
+          "track1": "G5/8;acciaccatura Bb5/8;staccatissimo r/16 Bb5/16;(1 A4/2;hairpin=dim;1)",
+          "track2": "Bb2/4 F3+C4+Eb4/4 F3+C4+Eb4/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/16;appoggiatura;hairpin=end D5/16;appoggiatura F5/8;staccatissimo r/16 F5/16;(1 E4/2;hairpin=dim;1);(1",
+          "track2": "Bb2/4 F3+Bb3+D4/4 F3+Bb3+D4/4",
+          "bar": ""
+        },
+        {
+          "track1": "F4/8;hairpin=end;1) r/16 A4/16 C5/8;hairpin=cresc;(1 Eb5/8;hairpin=end D5/8;hairpin=dim;orn=mordent,lower=C5 C5/8;hairpin=end;1)",
+          "track2": "F2/4 F3+Eb4/4 F3+A3+Eb4/4",
+          "bar": ""
+        },
+        {
+          "track1": "D5/8 r/16 F4/16 Bb4/4",
+          "track2": "Bb2/4 F3+Bb3+D4/4",
+          "bar": "partial=96 xml[track1]@96={<barline location=\"right\"><bar-style>light-light</bar-style></barline>} xml[track2]@96={<barline location=\"right\"><bar-style>light-light</bar-style></barline>}"
+        },
+        {
+          "track1": "A4/8;(1 Bb4/8;1)",
+          "track2": "r/4",
+          "bar": "partial=48 repeatStart xml[track1]@0={<barline location=\"left\"><bar-style>heavy-light</bar-style></barline>} xml[track2]@0={<barline location=\"left\"><bar-style>heavy-light</bar-style></barline>}"
+        },
+        {
+          "track1": "C5/8.;p;pedal=down;(1;words=legato D5/16 C5/4;1) E5/8;hairpin=cresc;pedal=up;(1 F5/8",
+          "track2": "F2/4;pedal=down C3+A3/4 C3+A3/4;pedal=up",
+          "bar": ""
+        },
+        {
+          "track1": "G5/8.;pedal=down A5/16;hairpin=end G5/4;1) F5/8.;pedal=up;(1 D5/16",
+          "track2": "F2/4;pedal=down D3+Bb3/4 D3+Bb3/4;pedal=up",
+          "bar": ""
+        },
+        {
+          "track1": "C5/8;pedal=down D5/8 C5/4 E5/8;hairpin=cresc;pedal=up;1) r/16 F5/16;hairpin=end",
+          "track2": "F2/4;pedal=down C3+A3/4 C3+A3/4;pedal=up",
+          "bar": ""
+        },
+        {
+          "track1": "G5/8;3:2/8;pedal=down;(1 A5/8 G5/8 F5/4.;hairpin=dim D5/8;hairpin=end;1)",
+          "track2": "F2/4;pedal=down D3+Bb3/4 F2/4",
+          "bar": ""
+        },
+        {
+          "track1": "C5/8;pedal=change;(1;words=stretto D5/8 C5/4;1) E5/8;(1 F5/8",
+          "track2": "C3+A3/4;pedal=change F2/4 C3+A3/4;staccato",
+          "bar": ""
+        },
+        {
+          "track1": "G5/8;pedal=change A5/8 G5/4;orn=trill,upper=A5 F5/8 D5/8",
+          "track2": "F2/4;staccato;pedal=change D3+Bb3/4;staccato F2/4;staccato",
+          "bar": ""
+        },
+        {
+          "track1": "C5/8;pedal=change D5/8;1) C5/4 E5/8;hairpin=cresc;(1 F5/8;hairpin=end",
+          "track2": "C3+A3/4;staccato;pedal=change F2/4;staccato C3+A3/4;(1",
+          "bar": ""
+        },
+        {
+          "track1": "G5/8;3:2/8;hairpin=dim;pedal=change A5/8 G5/8 F5/8.;marcato;hairpin=end;1);words={poco rall.} G4/16;(1;words={a tempo} F5/8;3:2/8;hairpin=cresc;pedal=up;1) Gb4/8;(1 F5/8;hairpin=end;1)",
+          "track2": "C3+E3+Bb3/4;pedal=change;1);(1 F3+A3/4;1) r/4;pedal=up",
+          "bar": ""
+        },
+        {
+          "track1": "F5/8;acciaccatura;f F4/8 r/16 F4/16;(1 G4/4 A4/4",
+          "track2": "F2/4 F3+C4+Eb4/4 F3+C4+Eb4/4",
+          "bar": "jump=dc"
+        },
+        {
+          "track1": "Bb4/8;1) r/16 C5/16;(1 D5/4 Eb5/8 F5/8;1)",
+          "track2": "Bb2/4 F3+Bb3+D4/4 Bb2/4",
+          "bar": ""
+        },
+        {
+          "track1": "G5/8 r/16 A5/16;(1 Bb5/4;orn=trill,upper=C6 A5/8;hairpin=dim G5/8",
+          "track2": "Eb2+Eb3/4 G3+Bb3+Eb4+G4/4;arp=up r/4",
+          "bar": ""
+        },
+        {
+          "track1": "F5/8;acciaccatura;hairpin=end Bb5/8;staccatissimo;1) r/16 Bb5/16;(1 D5/2;hairpin=dim;1)",
+          "track2": "Bb2/4 F3+Bb3+D4/4 F3+Bb3+D4/4",
+          "bar": ""
+        },
+        {
+          "track1": "Eb5/8;acciaccatura;hairpin=end G5/8;staccatissimo r/16 G5/16;(1 A4/2;hairpin=dim;1)",
+          "track2": "F2/4 F3+C4+Eb4/4 F3+C4+Eb4/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/8;acciaccatura;hairpin=end D5/8;staccatissimo r/16 D5/16;(1 E4/2;hairpin=dim;1);(1",
+          "track2": "Bb2/4 F3+Bb3+D4/4 F3+Bb3+D4/4",
+          "bar": ""
+        },
+        {
+          "track1": "F4/8;hairpin=end;1) r/16 A4/16;(1 C5/8;hairpin=cresc Eb5/8;hairpin=end G5/8.;hairpin=dim;1) F5/16;hairpin=end",
+          "track2": "F2/4 F3+Eb4/4 F3+A3+Eb4/4",
+          "bar": ""
+        },
+        {
+          "track1": "F5/8;acciaccatura D6/8 r/16 C6/16;(1 Bb5/8;hairpin=dim;orn=mordent,lower=A5 G5/8 F5/4;hairpin=end;1)",
+          "track2": "Bb2/4 F3+Bb3+D4/4 F3+Bb3+D4/4",
+          "bar": ""
+        },
+        {
+          "track1": "G5/8;acciaccatura Bb5/8;staccatissimo r/16 Bb5/16;(1 A4/2;hairpin=dim;1)",
+          "track2": "Bb2/4 F3+C4+Eb4/4 F3+C4+Eb4/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/16;appoggiatura;hairpin=end D5/16;appoggiatura F5/8;staccatissimo r/16 F5/16;(1 E4/2;hairpin=dim;1);(1",
+          "track2": "Bb2/4 F3+Bb3+D4/4 F3+Bb3+D4/4",
+          "bar": ""
+        },
+        {
+          "track1": "F4/8;hairpin=end;1) r/16 A4/16 C5/8;hairpin=cresc;(1 Eb5/8 D5/8;orn=mordent,lower=C5 C5/8;hairpin=end;1)",
+          "track2": "F2/4 F3+Eb4/4 F3+A3+Eb4/4",
+          "bar": ""
+        },
+        {
+          "track1": "D5/8;staccato r/16 F4/16;hairpin=dim Bb4/4;hairpin=end",
+          "track2": "Bb2/4 F3+Bb3+D4/4",
+          "bar": "partial=96 repeatEnd=2 xml[track1]@96={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track2]@96={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>}"
+        },
+        {
+          "track1": "r/4",
+          "track2": "Bb2/4",
+          "bar": "partial=48 repeatStart xml[track1]@0={<barline location=\"left\"><bar-style>heavy-light</bar-style></barline>} xml[track2]@0={<barline location=\"left\"><bar-style>heavy-light</bar-style></barline>}"
+        },
+        {
+          "track1": "F5/8;staccato;pp;pedal=down;words={sotto voce} r/16 F5/16;(1 E5/4 Db5/8 C5/8",
+          "track2": "Gb2+Db3/4;staccato;pedal=down;(1 Gb2+Db3/4;staccato Gb2+Db3/4;staccato;1)",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/8;pedal=up;1) r/16 Db5/16;(1 C5/4;orn=mordent,lower=Bb4 Bb4/8;1) r/16 E4/16;hairpin=cresc",
+          "track2": "Gb2+Db3/4;pedal=up;words={Ped. ten.} Gb2+Db3/4 Gb2+Db3/4",
+          "bar": ""
+        },
+        {
+          "track1": "F5/8;staccato;hairpin=end r/16 F5/16;(1 E5/4 Db5/8 C5/8;1)",
+          "track2": "Gb2+Db3/4 Gb2+Db3/4 Gb2+Db3/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/8;3:2/8;(1 C5/8 Bb4/8;1) E4/2;hairpin=dim;(1",
+          "track2": "Gb2+Db3/4 Gb2+Db3/4 Gb2+Db3/4",
+          "bar": ""
+        },
+        {
+          "track1": "F5/8;staccatissimo;hairpin=end;1);words=rubato r/16 F5/16;(1 E5/4 Db5/8 C5/8",
+          "track2": "Gb2+Db3/4 Gb2+Db3/4 Gb2+Db3/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/8;1) r/16 Db5/16;(1 C5/4;orn=trill,upper=Db5 Bb4/8;1) r/16 E4/16;(1",
+          "track2": "Gb2+Db3/4 Gb2+Db3/4 Gb2+Db3/4",
+          "bar": ""
+        },
+        {
+          "track1": "F5/8;staccato;pedal=down;1) r/16 F5/16;(1 E5/4 Db5/8. C5/16",
+          "track2": "Gb2+Db3/4;pedal=down Gb2+Db3/4;accent Gb2+Db3/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/8;3:2/8;pedal=change;words={poco rall.} C5/8 Bb4/8 A4/4.;hairpin=dim;pedal=change G4/8;hairpin=end",
+          "track2": "Db3/4;pedal=change C3/2;accent;pedal=change v2: F2/2.",
+          "bar": ""
+        },
+        {
+          "track1": "F4/8;f;pedal=up;1);words={a tempo} r/16 F4/16;(1 G4/4 A4/4",
+          "track2": "F2/4;pedal=up F3+C4+Eb4/4 F3+C4+Eb4/4",
+          "bar": "jump=dc"
+        },
+        {
+          "track1": "Bb4/8;hairpin=cresc;1);hairpinText=cresc. r/16 C5/16;(1 D5/4 Eb5/8 F5/8;1)",
+          "track2": "Bb2/4 F3+Bb3+D4/4 Bb2/4",
+          "bar": ""
+        },
+        {
+          "track1": "G5/8 r/16 A5/16;(1 Bb5/4;f;orn=trill,upper=C6 A5/8 G5/8;1)",
+          "track2": "Eb2+Eb3/4 G3+Bb3+Eb4+G4/4;arp=up r/4",
+          "bar": ""
+        },
+        {
+          "track1": "F5/8;acciaccatura Bb5/8;staccatissimo r/16 Bb5/16;(1 D5/2;hairpin=dim;1)",
+          "track2": "Bb2/4 F3+Bb3+D4/4 F3+Bb3+D4/4",
+          "bar": ""
+        },
+        {
+          "track1": "Eb5/8;acciaccatura;hairpin=end G5/8;staccatissimo r/16 G5/16;(1 A4/2;hairpin=dim;1)",
+          "track2": "F2/4 F3+C4+Eb4/4 F3+C4+Eb4/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/8;acciaccatura;hairpin=end D5/8;staccatissimo r/16 D5/16;(1 E4/2;hairpin=dim;1);(1",
+          "track2": "Bb2/4 F3+Bb3+D4/4 F3+Bb3+D4/4",
+          "bar": ""
+        },
+        {
+          "track1": "F4/8;hairpin=end;1) r/16 A4/16;(1 C5/8;hairpin=cresc Eb5/8 G5/8.;hairpin=dim;1) F5/16;hairpin=end",
+          "track2": "F2/4 F3+Eb4/4 F3+A3+Eb4/4",
+          "bar": ""
+        },
+        {
+          "track1": "F5/8;acciaccatura D6/8 r/16 C6/16;(1 Bb5/8;hairpin=dim;orn=mordent,lower=A5 G5/8 F5/4;hairpin=end;1)",
+          "track2": "Bb2/4 F3+Bb3+D4/4 F3+Bb3+D4/4",
+          "bar": ""
+        },
+        {
+          "track1": "G5/8;acciaccatura Bb5/8;staccatissimo r/16 Bb5/16;(1 A4/2;hairpin=dim;1)",
+          "track2": "Bb2/4 F3+C4+Eb4/4 F3+C4+Eb4/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/16;appoggiatura;hairpin=end D5/16;appoggiatura F5/8;staccatissimo r/16 F5/16;(1 E4/2;hairpin=dim;1);(1",
+          "track2": "Bb2/4 F3+Bb3+D4/4 F3+Bb3+D4/4",
+          "bar": ""
+        },
+        {
+          "track1": "F4/8;hairpin=end;1) r/16 A4/16 C5/8;(1 Eb5/8;hairpin=cresc D5/8.;orn=mordent,lower=C5 C5/16;hairpin=end;1)",
+          "track2": "F2/4 F3+Eb4/4 F3+A3+Eb4/4",
+          "bar": ""
+        },
+        {
+          "track1": "D5/8;staccato;f r/16 F4/16 Bb4/4",
+          "track2": "Bb2/4 F3+Bb3+D4/4",
+          "bar": "partial=96 ending=1 repeatEnd=2 xml[track1]@96={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track2]@96={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>}"
+        },
+        {
+          "track1": "D5/8;f;pedal=down;(1 F4/8;1) Bb4+Bb5/2;fermata;fz",
+          "track2": "Bb2/4;pedal=down Bb2+F3+D4/2;fermata",
+          "bar": "ending=2 xml[track1]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track2]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>}"
+        }
+      ]
+    }
+  ]
+}

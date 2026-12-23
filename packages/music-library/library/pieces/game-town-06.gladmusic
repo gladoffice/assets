@@ -1,0 +1,367 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Millrace Mittens",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 137, "key": "Bb minor", "timeSig": [6, 8]},
+  "seed": 61222,
+  "form": ["vamp", "a", "a2", "b", "c", "a3"],
+  "tracks": [
+    {"id": "clarinet", "name": "Main melody (clarinet)", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"release": 0.12, "vibrato": 0.4}}, "mix": {"gainDb": 3.983, "pan": -0.12, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "accordion", "name": "Accordion", "kind": "notes", "instrument": {"preset": "accordion", "params": {"release": 0.12, "brightness": 0.62}}, "mix": {"gainDb": 1.983, "pan": 0.24, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "guitar", "name": "Skipping nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.55}}, "mix": {"gainDb": -4.017, "pan": 0.1, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Plucked double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -3.017, "pan": -0.04, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "cajon", "name": "Cajon", "kind": "notes", "instrument": {"preset": "cajon", "params": {}}, "mix": {"gainDb": -2.517, "pan": -0.2, "reverbSend": 0.1, "mute": false, "solo": false}},
+    {"id": "woodblock", "name": "Mill clapper (woodblock)", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"size": 8.5, "brightness": 0.4}}, "mix": {"gainDb": -4.517, "pan": 0.36, "reverbSend": 0.2, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.3, "preDelayMs": 14, "damping": 0.55, "wet": 0.2},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "vamp",
+      "name": "The wheel starts",
+      "bars": [
+        {
+          "guitar": "Bb2/4@0.5 F3+Bb3+Db4/8@0.498;staccato;chordVel=0.311,0.549 F2/4@0.564 F3+Bb3+C4/8@0.478;staccato;chordVel=0.299,0.451",
+          "woodblock": "r/4 C4/8@0.42 r/4 C4/8@0.34",
+          "bar": "Bbm"
+        },
+        {
+          "clarinet": "r/4. C5/8@0.52;(1 Db5/8@0.58 Eb5/8@0.65;1)",
+          "guitar": "Bb2/4@0.492 F3+Bb3+Db4/8@0.513;staccato;chordVel=0.321,0.566 F2/4@0.563 Eb3+A3+C4/8@0.556;staccato;chordVel=0.283,0.475",
+          "woodblock": "r/4 C4/8@0.42 r/4.",
+          "bar": "Bbm F7@4"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: clarinet over the guitar",
+      "bars": [
+        {
+          "clarinet": "F5/4.@0.8 Db5/8@0.64;(1 C5/8@0.6 Bb4/8@0.56;1)",
+          "guitar": "Bb2/4@0.47 F3+Bb3+Db4/8@0.481;staccato;chordVel=0.301,0.531 F2/4@0.536 F3+Bb3+Db4/8@0.461;staccato;chordVel=0.288,0.508",
+          "bar": "Bbm"
+        },
+        {
+          "clarinet": "C5/4@0.6 Gb5/8@0.84 F5/4.@0.7",
+          "guitar": "C3/4@0.718 F3+A3+Eb4/8@0.459;staccato;chordVel=0.258,0.454 F3/8@0.48 A3/8@0.234 Eb4/8@0.486",
+          "woodblock": "r/4. r/8 C4/8@0.3 C4/8@0.4",
+          "bar": "F7/C"
+        },
+        {
+          "clarinet": "Db5/4.@0.72 Bb4/8@0.58;(1 Ab4/8@0.55 Gb4/8@0.52;1)",
+          "guitar": "Gb2/4@0.51 Gb3+Bb3+Db4/8@0.424;staccato;chordVel=0.313,0.552 Db3/4@0.666 Gb3+Bb3+Db4/8@0.411;staccato;chordVel=0.304,0.536",
+          "bar": "Gb"
+        },
+        {
+          "clarinet": "Ab4/4@0.56 Eb5/8@0.76 Db5/4@0.62 r/8",
+          "guitar": "F2/4@0.525 F3+Ab3+Db4/8@0.431;staccato;chordVel=0.259,0.475 Ab3/8@0.265 Db4/8@0.528 F4/8@0.514",
+          "woodblock": "r/4. r/8 C4/8@0.3 C4/8@0.4",
+          "bar": "Db/F"
+        },
+        {
+          "clarinet": "Bb4/8@0.52;(1 C5/8@0.56 Db5/8@0.61 Eb5/8@0.67 F5/8@0.74 Gb5/8@0.8;1)",
+          "guitar": "Eb3/4@0.711 Gb3+Bb3+Db4/8@0.377;staccato;chordVel=0.278,0.491 r/4 Gb3+Bb3+Db4/8@0.452;staccato;chordVel=0.334,0.589",
+          "bass": "Eb2/4.@0.628;pizz Bb2/4.@0.523",
+          "bar": "Ebm7"
+        },
+        {
+          "clarinet": "Ab5/4.@0.9 F5/8@0.74;(1 Eb5/8@0.68 Db5/8@0.62;1)",
+          "guitar": "Db3/4@0.92 F3+Ab3+Db4/8@0.598;staccato;chordVel=0.36,0.66 Ab2/4@0.436 F3+Ab3+Db4/8@0.518;staccato;chordVel=0.312,0.572",
+          "bass": "Db2/4.@0.716 Ab2/4.@0.566",
+          "bar": "Db"
+        },
+        {
+          "clarinet": "Eb5/4@0.72 C5/8@0.56 Db5/4@0.66 Bb4/8@0.52",
+          "guitar": "C3/4@0.748 Gb3+Bb3+Eb4/8@0.417;staccato;chordVel=0.308,0.488 F2/4@0.543 F3+Bb3+Db4/8@0.464;staccato;chordVel=0.29,0.512",
+          "bass": "C2/4.@0.631 F2/4.@0.551",
+          "bar": "Cm7b5 Bbm/F@4"
+        },
+        {
+          "clarinet": "C5/4@0.62 r/8 C5/8@0.54;(1 Db5/8@0.62 Eb5/8@0.7;1)",
+          "guitar": "F2/4@0.502 Eb3+A3+C4/8@0.473;staccato;chordVel=0.241,0.404 C4/8@0.453 A3/8@0.23 F3/8@0.398",
+          "bass": "F2/4@0.502 r/8 r/4.",
+          "cajon": "r/4. G3/8@0.177 G3/8@0.227 G3/8@0.295",
+          "bar": "F7"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A: again, with the band",
+      "bars": [
+        {
+          "clarinet": "Gb5/8@0.5;acciaccatura F5/4.@0.84 Db5/8@0.66;(1 C5/8@0.62 Bb4/8@0.58;1)",
+          "guitar": "Bb2/4@0.43 F3+Bb3+Db4/8@0.486;staccato;chordVel=0.304,0.536 F2/4@0.481 F3+Bb3+Db4/8@0.493;staccato;chordVel=0.308,0.543",
+          "bass": "Bb1/4.@0.67 F2/4@0.538 F2/8@0.403",
+          "cajon": "C3/4@0.639 G3/8@0.154 G3/4@0.378 G3/8@0.173",
+          "bar": "Bbm"
+        },
+        {
+          "clarinet": "C5/8@0.64;staccato C5/8@0.56;staccato Gb5/8@0.88 F5/4.@0.74",
+          "accordion": "r/4. C4+Eb4/8@0.329;chordVel=0.465 Db4+F4/8@0.409;chordVel=0.543 C4+Eb4/8@0.329;chordVel=0.465",
+          "guitar": "C3/4@0.653 F3+A3+Eb4/8@0.486;staccato;chordVel=0.273,0.481 r/8 F3+A3+Eb4/8@0.389;staccato;chordVel=0.218,0.385 F3+A3+Eb4/8@0.451;staccato;chordVel=0.253,0.447",
+          "bass": "C2/4.@0.577 F2/4.@0.524",
+          "cajon": "C3/4@0.565 G3/8@0.149 G3/4@0.348 C3/8@0.337",
+          "bar": "F7/C"
+        },
+        {
+          "clarinet": "Db5/4.@0.76 Bb4/8@0.62;(1 Ab4/8@0.58 Gb4/8@0.54;1)",
+          "accordion": "Bb3+Db4/2.@0.323;chordVel=0.491",
+          "guitar": "Gb2/4@0.494 Gb3+Bb3+Db4/8@0.443;staccato;chordVel=0.327,0.577 Db3/4@0.665 Gb3+Bb3+Db4/8@0.429;staccato;chordVel=0.316,0.558",
+          "bass": "Gb2/4.@0.63 Db2/4@0.556 Gb2/8@0.418",
+          "cajon": "C3/4@0.649 G3/8@0.165 G3/4@0.383 G3/8@0.19",
+          "bar": "Gb"
+        },
+        {
+          "clarinet": "Ab4/8@0.58;staccato Ab4/8@0.52;staccato Eb5/8@0.8 Db5/4@0.66 r/8",
+          "accordion": "Ab3+Db4/4.@0.316;chordVel=0.468 F4/8@0.59;(1 Eb4/8@0.509 Db4/8@0.519;1)",
+          "guitar": "F2/4@0.496 F3+Ab3+Db4/8@0.453;staccato;chordVel=0.272,0.5 F4/8@0.49 Db4/8@0.466 Ab3/8@0.241",
+          "bass": "F2/4.@0.548 Ab2/4@0.474 F2/8@0.398",
+          "cajon": "C3/4@0.52 G3/8@0.149 G3/4@0.342 r/8",
+          "woodblock": "r/4. r/8 C4/8@0.32 C4/8@0.42",
+          "bar": "Db/F"
+        },
+        {
+          "clarinet": "Gb4/8@0.54;(1 Ab4/8@0.58 Bb4/8@0.63 Db5/8@0.7 Eb5/8@0.77 Gb5/8@0.84;1)",
+          "accordion": "Db4+Gb4/2.@0.37;chordVel=0.387",
+          "guitar": "Eb3/4@0.673 Gb3+Bb3+Db4/8@0.373;staccato;chordVel=0.276,0.486 Gb3+Bb3+Db4/8@0.405;staccato;chordVel=0.299,0.527 Gb3+Bb3+Db4/8@0.423;staccato;chordVel=0.312,0.551 Gb3+Bb3+Db4/8@0.5;staccato;chordVel=0.369,0.651",
+          "bass": "Eb2/4.@0.653 Bb2/4@0.576 Eb2/8@0.474",
+          "cajon": "C3/4@0.568 G3/8@0.176 G3/8@0.311 G3/8@0.242 G3/8@0.313",
+          "bar": "Ebm7"
+        },
+        {
+          "clarinet": "Ab5/4.@0.94 F5/8@0.78;(1 Eb5/8@0.72 Db5/8@0.66;1)",
+          "accordion": "Ab3+F4/2.@0.379;chordVel=0.45",
+          "guitar": "Db3/4@0.91 F3+Ab3+Db4/8@0.602;staccato;chordVel=0.362,0.664 Ab2/4@0.447 F3+Ab3+Db4/8@0.535;staccato;chordVel=0.322,0.59",
+          "bass": "Db2/4.@0.762 Ab2/4.@0.628",
+          "cajon": "C3/4@0.715 G3/8@0.173 G3/4@0.46 G3/8@0.203",
+          "bar": "Db"
+        },
+        {
+          "clarinet": "C5/4@0.68 Gb5/8@0.88 F5/8@0.76;(1 Eb5/8@0.68 C5/8@0.6;1)",
+          "accordion": "C4+Eb4/4.@0.32;chordVel=0.405 A3+Eb4/4.@0.288;chordVel=0.386",
+          "guitar": "C3/4@0.725 Gb3+Bb3+Eb4/8@0.444;staccato;chordVel=0.328,0.519 F2/4@0.539 Eb3+A3+C4/8@0.574;staccato;chordVel=0.292,0.491",
+          "bass": "C2/4.@0.614 F2/4.@0.611",
+          "cajon": "C3/4@0.639 G3/8@0.166 G3/4@0.376 G3/8@0.202",
+          "bar": "Cm7b5 F7@4"
+        },
+        {
+          "clarinet": "Bb4/4@0.64 r/8 r/4.",
+          "accordion": "Bb3+Db4/4@0.307;chordVel=0.468 r/8 Eb4/8@0.575;(1 F4/8@0.708 Gb4/8@0.732;1)",
+          "guitar": "Bb2/4@0.397 F3+Bb3+Db4/8@0.441;staccato;chordVel=0.276,0.486 Ab2/4@0.33 Gb3+C4+Eb4/8@0.35;staccato;chordVel=0.39,0.41",
+          "bass": "Bb1/4.@0.587 Ab2/4.@0.443",
+          "cajon": "C3/4@0.523 r/8 r/4.",
+          "woodblock": "r/8 C4/8@0.42 C4/8@0.32 r/4.",
+          "bar": "Bbm Ab7@4"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the accordion takes the tune",
+      "mix": {"accordion": {"gainDb": 0.8}},
+      "bars": [
+        {
+          "accordion": "Ab4/4.@0.668 Db5/8@0.839;(1 Eb5/8@0.994 F5/8@0.991;1)",
+          "guitar": "Db3/8@0.674 Ab3/8@0.264 Db4/8@0.516 F4/8@0.507 Db4/8@0.481 Ab3/8@0.239",
+          "bass": "Db2/2.@0.58",
+          "bar": "Db"
+        },
+        {
+          "accordion": "Eb5/4@0.776 Bb4/8@0.705 C5/4.@0.754",
+          "guitar": "C3/8@0.636 Ab3/8@0.254 C4/8@0.419 Eb4/8@0.493 C4/8@0.383 Ab3/8@0.225",
+          "bass": "C2/2.@0.506",
+          "bar": "Ab/C"
+        },
+        {
+          "accordion": "C5/4.@0.797 F5/8@0.889;(1 Gb5/8@0.931 Ab5/8@0.907;1)",
+          "guitar": "F2/8@0.508 C3/8@0.574 Ab3/8@0.265 C4/8@0.439 Eb4/8@0.523 C4/8@0.433",
+          "bass": "F2/4.@0.563 C2/4.@0.487",
+          "bar": "Fm7"
+        },
+        {
+          "clarinet": "r/4. Gb4/8@0.44;(1 Ab4/8@0.48 Bb4/8@0.52;1)",
+          "accordion": "Gb5/4@0.715 Db5/8@0.839 Eb5/4.@0.681",
+          "guitar": "Gb2/8@0.398 Db3/8@0.521 Bb3/8@0.264 Db4/4.@0.508",
+          "bass": "Gb2/4.@0.531 Db2/4.@0.443",
+          "bar": "Gb"
+        },
+        {
+          "clarinet": "Ab4/2.@0.48",
+          "accordion": "Db5+F5/4@0.563;chordVel=0.632 F5+Ab5/8@0.64;staccato;chordVel=0.775 Db5+F5/4@0.533;chordVel=0.599 Ab4+Db5/8@0.534;staccato;chordVel=0.762",
+          "guitar": "F2/4@0.552 F3+Ab3+Db4/8@0.494;staccato;chordVel=0.297,0.544 Ab2/4@0.379 F3+Ab3+Db4/8@0.484;staccato;chordVel=0.291,0.533",
+          "bass": "F2/4@0.599 r/8 Ab2/4@0.51 r/8",
+          "cajon": "C3/4@0.49 G3/8@0.144 G3/4@0.297 G3/8@0.144",
+          "bar": "Db/F"
+        },
+        {
+          "clarinet": "Bb4/2.@0.5",
+          "accordion": "Bb4+Eb5/4@0.481;chordVel=0.7 Eb5+Gb5/8@0.676;staccato;chordVel=0.833 Bb4+Eb5/4@0.442;chordVel=0.643 Gb4+Bb4/8@0.434;staccato;chordVel=0.637",
+          "guitar": "Gb2/4@0.541 Gb3+Bb3+Db4/8@0.459;staccato;chordVel=0.339,0.598 Db3/4@0.753 Gb3+Bb3+Db4/8@0.449;staccato;chordVel=0.331,0.584",
+          "bass": "Gb2/4@0.688 r/8 Db2/4@0.559 r/8",
+          "cajon": "C3/4@0.534 G3/8@0.158 G3/4@0.319 G3/8@0.159",
+          "bar": "Gb"
+        },
+        {
+          "clarinet": "Bb4/4.@0.5 Gb4/4.@0.46",
+          "accordion": "Bb4+Db5/8@0.541;(1;chordVel=0.839 Ab4+C5/8@0.552;chordVel=0.725 Gb4+Bb4/8@0.465;1);chordVel=0.683 Gb4+C5/4@0.43;chordVel=0.732 C5+Eb5/8@0.539;chordVel=0.883",
+          "guitar": "Eb3/4@0.685 Gb3+Bb3+Db4/8@0.409;staccato;chordVel=0.302,0.532 Ab2/4@0.376 Gb3+C4+Eb4/8@0.423;staccato;chordVel=0.471,0.494",
+          "bass": "Eb2/4.@0.599 Ab2/4.@0.525",
+          "cajon": "C3/4@0.476 G3/8@0.143 G3/4@0.259 r/8",
+          "bar": "Ebm7 Ab7@4"
+        },
+        {
+          "clarinet": "F4/4@0.44 r/8 F4/8@0.44;(1 Gb4/8@0.49 Ab4/8@0.55;1)",
+          "accordion": "F4+Db5/4@0.446;chordVel=0.678 r/8 r/4.",
+          "guitar": "Db3/4@0.615 F3+Ab3+Db4/8@0.421;staccato;chordVel=0.253,0.464 D3/4@0.602 F3+Ab3+Bb3/8@0.391;staccato;chordVel=0.235,0.245",
+          "bass": "Db2/4.@0.526 D2/4.@0.466",
+          "bar": "Db Bb7/D@4"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C: low clarinet and accordion in answer",
+      "bars": [
+        {
+          "clarinet": "Bb4/4.@0.64 Gb4/8@0.54;(1 F4/8@0.5 Eb4/8@0.47;1)",
+          "guitar": "Eb3+Bb3+Gb4/4.@0.644;arp=up;chordVel=0.365,0.524 r/4.",
+          "bass": "Eb2/4.@0.493 r/4.",
+          "bar": "Ebm"
+        },
+        {
+          "clarinet": "F4/4@0.5 B4/8@0.7 Bb4/4@0.58 r/8",
+          "guitar": "F3+Ab3+D4/4.@0.507;arp=up;chordVel=0.305,0.554 r/8 Ab3/8@0.222 D4/8@0.485",
+          "woodblock": "r/4. r/4 C4/8@0.3",
+          "bar": "Bb7/F"
+        },
+        {
+          "accordion": "Gb5/4.@0.549 Eb5/8@0.773;(1 Db5/8@0.673 B4/8@0.569;1)",
+          "guitar": "B2+Gb3+Eb4/4.@0.546;arp=up;chordVel=0.458,0.536 r/4.",
+          "bar": "Cb"
+        },
+        {
+          "clarinet": "r/4. Bb4/8@0.48;(1 B4/8@0.54 Db5/8@0.6;1)",
+          "accordion": "Db5/4@0.555 Ab5/8@0.797 Gb5/4@0.499 r/8",
+          "guitar": "Bb2+Gb3+Db4/4.@0.359;arp=up;chordVel=0.42,0.547 r/4.",
+          "woodblock": "r/4. r/4 C4/8@0.3",
+          "bar": "Gb/Bb"
+        },
+        {
+          "clarinet": "Eb5/4@0.7 Gb5/8@0.78 Eb5/4@0.68 B4/8@0.58",
+          "accordion": "Eb4+Gb4/2.@0.291;chordVel=0.369",
+          "guitar": "Ab2/4@0.4 Gb3+B3+Eb4/8@0.397;staccato;chordVel=0.32,0.464 Eb3/4@0.562 Gb3+B3+Eb4/8@0.399;staccato;chordVel=0.322,0.467",
+          "bass": "Ab2/2.@0.577",
+          "bar": "Abm7"
+        },
+        {
+          "clarinet": "Bb4/2.@0.5",
+          "accordion": "Db5/4@0.761 E5/8@0.998 Db5/4@0.74 Bb4/8@0.705",
+          "guitar": "Gb2/4@0.521 E3+Bb3+Db4/8@0.596;staccato;chordVel=0.331,0.584 Db3/4@0.748 E3+Bb3+Db4/8@0.648;staccato;chordVel=0.36,0.635",
+          "bass": "Gb2/2.@0.682",
+          "bar": "Gb7"
+        },
+        {
+          "clarinet": "C5/4@0.78 Eb5/8@0.86 C5/4@0.78 A4/8@0.68",
+          "accordion": "Eb4+A4/2.@0.375;chordVel=0.445",
+          "guitar": "F2/4@0.591 Eb3+A3+C4/8@0.566;staccato;chordVel=0.288,0.484 Eb3+A3+C4/8@0.58;staccato;chordVel=0.295,0.496 Eb3+A3+C4/8@0.615;staccato;chordVel=0.313,0.526 Eb3+A3+C4/8@0.666;staccato;chordVel=0.339,0.569",
+          "bass": "F2/4@0.651 F2/8@0.494 F2/4@0.652 F2/8@0.54",
+          "cajon": "C3/4@0.445 G3/8@0.203 C3/4@0.537 G3/8@0.297",
+          "bar": "F7"
+        },
+        {
+          "clarinet": "C5/8@0.82;staccato r/4 C5/8@0.64;(1 Db5/8@0.72 Eb5/8@0.8;1)",
+          "accordion": "Eb4+A4/8@0.574;staccato;chordVel=0.782 r/4 A4/8@0.565;(1 Bb4/8@0.66 C5/8@0.748;1)",
+          "guitar": "F2+Eb3+A3+C4/8@0.529;staccato;chordVel=0.65,0.331,0.556 r/4 r/4.",
+          "bass": "F2/8@0.648;staccato r/4 r/4.",
+          "cajon": "C3/8@0.596 r/4 G3/8@0.208 G3/8@0.295 G3/8@0.388",
+          "woodblock": "r/8 C4/8@0.46 C4/8@0.36 r/4.",
+          "bar": "F7"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A: both together",
+      "bars": [
+        {
+          "clarinet": "F5/4.@0.92 Db5/8@0.76;(1 C5/8@0.72 Bb4/8@0.68;1)",
+          "accordion": "Db5/4.@0.72 Bb4/8@0.66;(1 Ab4/8@0.68 F4/8@0.614;1)",
+          "guitar": "Bb2/4@0.48 F3+Bb3+Db4/8@0.521;staccato;chordVel=0.326,0.574 F3+Bb3+Db4/4@0.576;staccato;chordVel=0.36,0.635 F3+Bb3+Db4/8@0.473;staccato;chordVel=0.296,0.522",
+          "bass": "Bb1/4@0.759 Bb1/8@0.486 F2/4@0.636 Bb1/8@0.494",
+          "cajon": "C3/4@0.704 G3/8@0.174 G3/4@0.474 C3/8@0.392",
+          "bar": "Bbm"
+        },
+        {
+          "clarinet": "C5/4@0.72 Gb5/8@0.94 F5/4.@0.8;orn=invertedMordent,upper=Gb5",
+          "accordion": "A4/4@0.462 Eb5/8@0.966 C5/4.@0.646",
+          "guitar": "C3/4@0.682 F3+A3+Eb4/8@0.508;staccato;chordVel=0.285,0.503 F3+A3+Eb4/8@0.498;staccato;chordVel=0.28,0.493 A3/8@0.272 Eb4/8@0.526",
+          "bass": "C2/4@0.641 C2/8@0.47 F2/4@0.559 F2/8@0.472",
+          "cajon": "C3/4@0.641 G3/8@0.168 G3/4@0.424 G3/8@0.205",
+          "woodblock": "r/4. r/8 C4/8@0.32 C4/8@0.42",
+          "bar": "F7/C"
+        },
+        {
+          "clarinet": "Db5/4.@0.82 Bb4/8@0.68;(1 Ab4/8@0.65 Gb4/8@0.62;1)",
+          "accordion": "Bb4/4.@0.56 Gb4/8@0.56;(1 F4/8@0.59 Eb4/8@0.531;1)",
+          "guitar": "Gb2/4@0.53 Gb3+Bb3+Db4/8@0.458;staccato;chordVel=0.338,0.597 Gb3+Bb3+Db4/4@0.476;staccato;chordVel=0.352,0.62 Gb3+Bb3+Db4/8@0.412;staccato;chordVel=0.304,0.537",
+          "bass": "Gb2/4@0.691 Gb2/8@0.499 Db2/4@0.594 Gb2/8@0.52",
+          "cajon": "C3/4@0.697 G3/8@0.177 G3/4@0.479 C3/8@0.408",
+          "bar": "Gb"
+        },
+        {
+          "clarinet": "Ab4/4@0.66 Eb5/8@0.86 Db5/4@0.72 r/8",
+          "accordion": "F4/4@0.469 Gb4/8@0.646 Ab4/4@0.475 r/8",
+          "guitar": "F2/4@0.556 F3+Ab3+Db4/8@0.472;staccato;chordVel=0.284,0.521 Ab3/8@0.254 Db4/8@0.557 F4/8@0.557",
+          "bass": "F2/4@0.612 F2/8@0.439 Ab2/4@0.543 F2/8@0.456",
+          "cajon": "C3/4@0.62 G3/8@0.162 G3/4@0.381 r/8",
+          "woodblock": "r/4. r/8 C4/8@0.32 C4/8@0.42",
+          "bar": "Db/F"
+        },
+        {
+          "clarinet": "C5/8@0.64;(1 Db5/8@0.69 Eb5/8@0.75 F5/8@0.81 Gb5/8@0.88 Ab5/8@0.94;1)",
+          "accordion": "Ab4/8@0.618;(1 Bb4/8@0.614 C5/8@0.69 Db5/8@0.813 Eb5/8@0.952 F5/8@0.94;1)",
+          "guitar": "Eb3/4@0.726 Gb3+C4+Eb4/8@0.42;staccato;chordVel=0.468,0.491 Gb3+C4+Eb4/8@0.429;staccato;chordVel=0.478,0.502 Gb3+C4+Eb4/8@0.487;staccato;chordVel=0.542,0.569 Gb3+C4+Eb4/8@0.545;staccato;chordVel=0.607,0.637",
+          "bass": "Eb2/4@0.674 Eb2/8@0.49 Ab2/4@0.652 Eb2/8@0.546",
+          "cajon": "C3/4@0.616 G3/8@0.196 G3/8@0.326 G3/8@0.363 G3/8@0.436",
+          "bar": "Ab7/Eb"
+        },
+        {
+          "clarinet": "Bb5/4.@1 Gb5/8@0.88;(1 F5/8@0.8 Eb5/8@0.74;1)",
+          "accordion": "Db5/4.@0.802 Bb4/8@0.728;(1 Ab4/8@0.742 Gb4/8@0.603;1)",
+          "guitar": "Db3/4@0.951 Gb3+Bb3+Eb4/8@0.543;staccato;chordVel=0.401,0.635 Gb3+Bb3+Eb4/4@0.556;staccato;chordVel=0.411,0.65 Gb3+Bb3+Eb4/8@0.454;staccato;chordVel=0.335,0.531",
+          "bass": "Db2/4@0.862 Db2/8@0.549 Bb2/4@0.695 Db2/8@0.571",
+          "cajon": "C3/4@0.868 G3/8@0.207 G3/4@0.505 C3/8@0.464",
+          "bar": "Ebm7/Db"
+        },
+        {
+          "clarinet": "C5/4@0.74 Gb5/8@0.92 F5/8@0.82;(1 Eb5/8@0.74 A4/8@0.68;1)",
+          "accordion": "Gb4/4@0.492 Eb5/8@0.966 C5/8@0.725;(1 A4/8@0.608 Eb4/8@0.575;1)",
+          "guitar": "C3/4@0.745 Gb3+Bb3+Eb4/8@0.442;staccato;chordVel=0.326,0.517 F2/4@0.564 Eb3+A3+C4/8@0.599;staccato;chordVel=0.305,0.512",
+          "bass": "C2/4.@0.678 F2/4@0.662 A2/8@0.53",
+          "cajon": "C3/4@0.659 G3/8@0.186 G3/4@0.433 G3/8@0.239",
+          "bar": "Cm7b5 F7@4"
+        },
+        {
+          "clarinet": "Bb4/4@0.72 r/8 r/4.",
+          "accordion": "Db4+F4/4@0.455;chordVel=0.506 r/8 r/4.",
+          "guitar": "Bb2/4@0.43 F3+Bb3+Db4/8@0.482;staccato;chordVel=0.302,0.532 F2/4@0.489 F3+Bb3+C4/8@0.41;staccato;chordVel=0.257,0.387",
+          "bass": "Bb1/4@0.644 r/8 r/4.",
+          "cajon": "C3/4@0.576 r/8 r/4.",
+          "woodblock": "r/4. r/8 C4/8@0.36 C4/8@0.46",
+          "bar": "Bbm"
+        }
+      ]
+    }
+  ]
+}

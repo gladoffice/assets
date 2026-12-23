@@ -1,0 +1,298 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Moonlit Alcove",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 104, "key": "D minor", "timeSig": [3, 4]},
+  "seed": 160104,
+  "form": ["in", "a", "b", "a2", "end"],
+  "tracks": [
+    {"id": "vib", "name": "Main melody: vibraphone, soft mallets", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.34, "decay": 1.5, "release": 0.55, "noise": 0.02, "tremolo": 0.22, "tremoloRate": 4.2}}, "mix": {"gainDb": 3.128, "pan": 0.05, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "fl", "name": "Flute, the second voice", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.07, "release": 0.22, "brightness": 0.34, "breath": 0.1, "vibratoDepth": 8, "vibratoRate": 4.6}}, "mix": {"gainDb": 0.628, "pan": -0.25, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "mar", "name": "Marimba, soft mallets", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.24, "decay": 1.6, "release": 0.35, "noise": 0.02}}, "mix": {"gainDb": 1.128, "pan": 0.32, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "pno", "name": "Piano, soft chords", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.22, "decay": 1.2, "release": 0.4}}, "mix": {"gainDb": -1.872, "pan": -0.32, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Upright bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": 0.128, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "br", "name": "Snare, brushes", "kind": "notes", "instrument": {"preset": "snare", "params": {"tone": 170, "noise": 0.86, "body": 0.06, "noiseDecay": 13, "toneDecay": 45}}, "mix": {"gainDb": -4.872, "pan": -0.1, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "ride", "name": "Ride cymbal", "kind": "notes", "instrument": {"preset": "ride", "params": {"decay": 0.7, "brightness": 0.3}}, "mix": {"gainDb": -0.872, "pan": 0.22, "reverbSend": 0.14, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.5, "preDelayMs": 20, "damping": 0.6, "wet": 0.21},
+    "driveDb": 2,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.12
+  },
+  "sections": [
+    {
+      "id": "in",
+      "name": "Introduction: marimba alone",
+      "bars": [
+        {
+          "mar": "D3/4@0.45;3:2/8 A3/8@0.33 E4/4@0.46 C4/4@0.37;3:2/8 A3/8@0.3",
+          "bar": "Dm9"
+        },
+        {
+          "mar": "Bb2/4@0.45;3:2/8 F3/8@0.31 D4/4@0.44 C4/4@0.35;3:2/8 A3/8@0.29",
+          "bass": "r/2 A2/4@0.42",
+          "bar": "Bbmaj9"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "Tune: the leap and the sinking tail",
+      "bars": [
+        {
+          "vib": "A4/4@0.46 E5/2@0.66",
+          "mar": "D3/4@0.4;3:2/8 A3/8@0.29 C4/4@0.37 A3/4@0.33;3:2/8 F3/8@0.28",
+          "bass": "D2/2.@0.62",
+          "bar": "Dm9"
+        },
+        {
+          "vib": "D5/4@0.52;3:2/8 E5/8@0.46 C5/2@0.55",
+          "mar": "E3/4@0.36 G3/4@0.31;3:2/8 C4/8@0.34 D4/4@0.36;3:2/8 E4/8@0.38",
+          "bass": "A2/2@0.53 E2/4@0.45",
+          "bar": "Am7"
+        },
+        {
+          "vib": "A4/4@0.46 E5/2@0.7",
+          "mar": "D3/4@0.37;3:2/8 A3/8@0.27 C4/4@0.35 A3/4@0.3;3:2/8 F3/8@0.26",
+          "bass": "G2/2.@0.56",
+          "bar": "G9sus4"
+        },
+        {
+          "vib": "D5/4@0.54;3:2/8 E5/8@0.47 B4/2@0.54",
+          "mar": "D3/4@0.34 F3/4@0.3;3:2/8 A3/8@0.32 B3/4@0.35;3:2/8 E4/8@0.41",
+          "bass": "G2/2@0.51 D2/4@0.47",
+          "bar": "G13"
+        },
+        {
+          "vib": "Bb4/4@0.54 F5/2@0.76",
+          "mar": "D3/4@0.4;3:2/8 G3/8@0.29 D4/4@0.41 Bb3/4@0.32;3:2/8 G3/8@0.27",
+          "pno": "r/4 F3+Bb3+D4/2@0.35",
+          "bass": "G2/2@0.59 Bb2/4@0.47",
+          "br": "C4/4@0.29 C4/4@0.23;3:2/8 C4/8@0.15 C4/4@0.23",
+          "bar": "Gm9"
+        },
+        {
+          "vib": "D5/4@0.62;3:2/8 E5/8@0.6 A5/2@0.92",
+          "mar": "E3/4@0.41 G3/4@0.37;3:2/8 Bb3/8@0.41 D4/4@0.43;3:2/8 E4/8@0.41",
+          "pno": "r/4 E3+Bb3+D4/2@0.37",
+          "bass": "C3/2@0.62 G2/4@0.5",
+          "br": "C4/4@0.31 C4/4@0.23;3:2/8 C4/8@0.14 C4/4@0.25;3:2/8 C4/8@0.17",
+          "bar": "C13"
+        },
+        {
+          "vib": "G5/4@0.76;3:2/8 F5/8@0.62 E5/4@0.64 C5/4@0.55",
+          "mar": "F3+C4/2@0.34 r/4",
+          "pno": "r/4 A3+E4/4@0.33 r/4",
+          "bass": "F2/2@0.58 C3/4@0.44",
+          "br": "C4/4@0.28 C4/4@0.2;3:2/8 C4/8@0.13 C4/4@0.2",
+          "bar": "Fmaj9"
+        },
+        {
+          "vib": "D5/4@0.56 C#5/2@0.48",
+          "pno": "G3+Bb3+D4/4@0.33 G3+Bb3+C#4/2@0.28",
+          "bass": "E2/4@0.49 A2/2@0.47",
+          "br": "C4/4@0.23 C4/4@0.14 r/4",
+          "bar": "Em7b5 A7b9@2"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Middle: the flute in D major, then the shadow",
+      "bars": [
+        {
+          "vib": "r/4 E5/4@0.36;3:2/8 Gb5/8@0.36 A5/4@0.46",
+          "fl": "C#5/2.@0.52;(1",
+          "pno": "Gb3+C#4+E4/2@0.42;arp=up A4/4@0.27",
+          "bass": "D2/2.@0.57",
+          "ride": "C4/2.@0.34",
+          "bar": "Dmaj9"
+        },
+        {
+          "fl": "D5/4@0.56;3:2/8 E5/8@0.58 Ab5/2@0.7",
+          "pno": "Ab3+D4+Gb4/2@0.41;arp=up B4/4@0.28",
+          "bass": "D2/2@0.49 A2/4@0.44",
+          "bar": "E9/D"
+        },
+        {
+          "vib": "r/4 C#6/4@0.44;3:2/8 B5/8@0.36 A5/4@0.38",
+          "fl": "Gb5/2.@0.62",
+          "pno": "E3+A3+C#4/2@0.4;arp=up E4/4@0.26",
+          "bass": "Gb2/2@0.56 C#3/4@0.44",
+          "bar": "F#m7"
+        },
+        {
+          "fl": "E5/2@0.54 C#5/4@0.46",
+          "pno": "D3+A3+C#4/2@0.36;arp=up Gb4/4@0.25",
+          "bass": "B2/2@0.53 Gb2/4@0.43",
+          "bar": "Bm9"
+        },
+        {
+          "vib": "F4+C5/2.@0.36;chordVel=0.66",
+          "fl": "A4/2.@0.42;1)",
+          "mar": "Bb2+F3/4@0.4 r/4 F3/4@0.28",
+          "pno": "D3+A3/2.@0.32",
+          "bass": "Bb2/2.@0.56",
+          "br": "r/4 C4/4@0.18 C4/4@0.21",
+          "bar": "Bbmaj9"
+        },
+        {
+          "vib": "D5/4@0.56;3:2/8 Eb5/8@0.56 Bb4+G5/2@0.44;chordVel=0.8",
+          "mar": "Eb3+Bb3/4@0.39 r/4 G3/4@0.29",
+          "pno": "G3+D4/2.@0.33",
+          "bass": "Eb2/2@0.57 Bb2/4@0.44",
+          "br": "r/4 C4/4@0.2 C4/4@0.23;3:2/8 C4/8@0.14",
+          "bar": "Ebmaj7"
+        },
+        {
+          "vib": "Bb4+F5/2.@0.4;chordVel=0.72",
+          "fl": "r/4 G4/4@0.4;3:2/8;(1 A4/8@0.44 D5/4@0.5;1)",
+          "mar": "D3+F3/4@0.37 r/4 Bb3/4@0.32",
+          "pno": "F3+D4/2.@0.32",
+          "bass": "G2/2@0.57 D3/4@0.45",
+          "br": "r/4 C4/4@0.19 C4/4@0.22",
+          "bar": "Gm9"
+        },
+        {
+          "vib": "E5/2@0.64 C#5/4@0.54",
+          "mar": "r/4 G3/4@0.3;3:2/8 Bb3/8@0.34 C#4/4@0.38;3:2/8 E4/8@0.43",
+          "pno": "G3+D4/2@0.3 G3+C#4/4@0.29",
+          "bass": "A2/2@0.55 A2/4@0.45;3:2/8 C#3/8@0.46",
+          "br": "C4/4@0.19 C4/4@0.17;3:2/8 C4/8@0.15 C4/4@0.27;3:2/8 C4/8@0.31",
+          "bar": "A7sus4 A7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "Return: the full band, the tail flies highest",
+      "mix": {
+        "vib": {"gainDb": 1.5},
+        "fl": {"gainDb": -0.5},
+        "mar": {"gainDb": 1.5},
+        "pno": {"gainDb": 1.5},
+        "bass": {"gainDb": 1.5},
+        "br": {"gainDb": 1}
+      },
+      "bars": [
+        {
+          "vib": "A4/4@0.52 C5+E5/2@0.41;chordVel=0.74",
+          "mar": "D3/4@0.45;3:2/8 A3/8@0.32 C4/4@0.39;3:2/8 E4/8@0.36 C4/4@0.35;3:2/8 A3/8@0.27",
+          "pno": "r/4 F3+C4+E4/2@0.34",
+          "bass": "D2/2@0.65 D3/4@0.49;3:2/8 A2/8@0.41",
+          "br": "C4/4@0.32 C4/4@0.24;3:2/8 C4/8@0.17 C4/4@0.26",
+          "ride": "C4/4@0.31 C4/4@0.35;3:2/8 C4/8@0.17 C4/4@0.27",
+          "bar": "Dm9"
+        },
+        {
+          "vib": "D5/4@0.58;3:2/8 E5/8@0.5 G4+C5/2@0.34;chordVel=0.62",
+          "fl": "r/2 E4/4@0.44;3:2/8;(1 F4/8@0.46",
+          "mar": "E3/4@0.39;3:2/8 G3/8@0.31 C4/4@0.35;3:2/8 D4/8@0.33 C4/4@0.37",
+          "pno": "r/4 E3+G3+C4/4@0.32 r/4",
+          "bass": "A2/2@0.57 E2/4@0.51",
+          "br": "C4/4@0.29 C4/4@0.24;3:2/8 C4/8@0.15 C4/4@0.28;3:2/8 C4/8@0.17",
+          "ride": "C4/4@0.29 C4/4@0.32;3:2/8 C4/8@0.18 C4/4@0.28;3:2/8 C4/8@0.17",
+          "bar": "Am7"
+        },
+        {
+          "vib": "A4/4@0.54 C5+E5/4@0.43;chordVel=0.78 G5/4@0.72;3:2/8 F5/8@0.58",
+          "fl": "G4/2.@0.56",
+          "mar": "D3/4@0.41;3:2/8 A3/8@0.29 C4/4@0.35;3:2/8 D4/8@0.33 C4/4@0.32;3:2/8 A3/8@0.27",
+          "pno": "r/4 F3+A3+C4/2@0.35",
+          "bass": "G2/2@0.63 D3/4@0.47;3:2/8 A2/8@0.41",
+          "br": "C4/4@0.33 C4/4@0.28;3:2/8 C4/8@0.15 C4/4@0.29",
+          "ride": "C4/4@0.31 C4/4@0.36;3:2/8 C4/8@0.2 C4/4@0.3",
+          "bar": "G9sus4"
+        },
+        {
+          "vib": "D5/4@0.6;3:2/8 E5/8@0.52 B4/2@0.62",
+          "fl": "F4/2.@0.52;1)",
+          "mar": "D3/4@0.4;3:2/8 F3/8@0.3 A3/4@0.35;3:2/8 B3/8@0.35 D4/4@0.42",
+          "pno": "r/4 F3+A3+B3/4@0.34 r/4",
+          "bass": "G2/4@0.58 B2/4@0.51 D3/4@0.53",
+          "br": "C4/4@0.33 C4/4@0.26;3:2/8 C4/8@0.17 C4/4@0.3;3:2/8 C4/8@0.19",
+          "ride": "C4/4@0.29 C4/4@0.36;3:2/8 C4/8@0.18 C4/4@0.3;3:2/8 C4/8@0.17",
+          "bar": "G13"
+        },
+        {
+          "vib": "Bb4/4@0.62 D5+F5/2@0.46;chordVel=0.84",
+          "fl": "G4/4@0.56;(1 A4/2@0.62",
+          "mar": "D3/4@0.44;3:2/8 G3/8@0.33 Bb3/4@0.41;3:2/8 D4/8@0.41 Bb3/4@0.37;3:2/8 G3/8@0.33",
+          "pno": "F3+Bb3+D4/2.@0.37",
+          "bass": "G2/2@0.65 Bb2/4@0.51;3:2/8 G2/8@0.43",
+          "br": "C4/4@0.35 C4/4@0.27;3:2/8 C4/8@0.17 C4/4@0.3",
+          "ride": "C4/4@0.34 C4/4@0.39;3:2/8 C4/8@0.22 C4/4@0.31",
+          "bar": "Gm9"
+        },
+        {
+          "vib": "D5/4@0.7;3:2/8 E5/8@0.7 G5+Bb5/2@0.6;chordVel=1",
+          "fl": "Bb4/4@0.64 E5/2@0.72",
+          "mar": "E3/4@0.44 G3+Bb3/2@0.45",
+          "pno": "G3+Bb3+D4/2.@0.43",
+          "bass": "E2/2@0.7 Bb2/4@0.54",
+          "br": "C4/4@0.39 C4/4@0.29;3:2/8 C4/8@0.2 C4/4@0.35;3:2/8 C4/8@0.22",
+          "ride": "C4/4@0.39 C4/4@0.43;3:2/8 C4/8@0.24 C4/4@0.37",
+          "bar": "Em7b5"
+        },
+        {
+          "vib": "A5/4@0.86;3:2/8 G5/8@0.7 E5/4@0.68 C#5/4@0.58",
+          "fl": "C#5/2@0.6 Bb4/4@0.52",
+          "pno": "r/4 G3+Bb3+C#4/2@0.34",
+          "bass": "A2/4@0.61 G2/4@0.52 E2/4@0.51",
+          "br": "C4/4@0.28 C4/4@0.21;3:2/8 C4/8@0.15 C4/4@0.24",
+          "ride": "C4/4@0.27 r/2",
+          "bar": "A7b9"
+        },
+        {
+          "vib": "F4+D5/2.@0.33;chordVel=0.6",
+          "fl": "A4/2.@0.46;1)",
+          "mar": "r/4 F3/4@0.32 C4/4@0.36;3:2/8 A3/8@0.27",
+          "pno": "D3+A3+C4/2.@0.35;arp=up",
+          "bass": "Bb2/2.@0.56",
+          "br": "C4/4@0.17 r/2",
+          "bar": "Bbmaj9"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Ending: the tail comes to rest on F sharp",
+      "mix": {"fl": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "mar": "Eb3/4@0.43;3:2/8 Bb3/8@0.31 D4/4@0.42 Bb3/4@0.34;3:2/8 G3/8@0.25",
+          "bass": "Eb2/2.@0.51",
+          "bar": "ramp=92:4 Ebmaj7"
+        },
+        {
+          "vib": "A4/4@0.44 E5/2@0.58",
+          "fl": "r/4 Bb4/2~@0.38;(1",
+          "mar": "G3/4@0.37;3:2/8 D4/8@0.26 r/2",
+          "pno": "r/4 E3+Bb3+D4/2@0.26",
+          "bass": "G2/2.@0.47",
+          "bar": "Gm6"
+        },
+        {
+          "vib": "D5/4@0.46;3:2/8 E5/8@0.48 Gb5/2~@0.62",
+          "fl": "Bb4/4@0.38 A4/2~@0.42",
+          "mar": "r/4 Gb3+B3+E4/2@0.43;arp=up",
+          "bass": "r/4 D2/2~@0.54",
+          "bar": "Gm6 D6/9@2"
+        },
+        {
+          "vib": "Gb5/2.@0.62 v2: r/4 A5+E6/2@0.3;chordVel=0.36",
+          "fl": "A4/2@0.4;1) r/4",
+          "mar": "D3+A3/2.@0.3",
+          "bass": "D2/2@0.54 r/4",
+          "bar": "D6/9"
+        }
+      ]
+    }
+  ]
+}

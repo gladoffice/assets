@@ -1,0 +1,491 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Aprons on Pegs",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 107, "key": "Db major", "timeSig": [3, 4]},
+  "seed": 1070303,
+  "form": ["vamp", "a", "a2", "b", "c", "a3", "tag"],
+  "tracks": [
+    {"id": "flute", "name": "Main melody (flute)", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.03, "release": 0.12, "breath": 0.1}}, "mix": {"gainDb": 4.114, "pan": -0.16, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "accordion", "name": "Accordion", "kind": "notes", "instrument": {"preset": "accordion", "params": {"release": 0.1, "brightness": 0.62}}, "mix": {"gainDb": 4.114, "pan": 0.22, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "banjo", "name": "Picked banjo", "kind": "notes", "instrument": {"preset": "banjo", "params": {"brightness": 0.45, "decay": 1.4}}, "mix": {"gainDb": 4.114, "pan": -0.3, "reverbSend": 0.12, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "horn", "name": "French horn, inner voice", "kind": "notes", "instrument": {"preset": "frenchHorn", "params": {}}, "mix": {"gainDb": 0.114, "pan": 0.1, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "tuba", "name": "Tuba", "kind": "notes", "instrument": {"preset": "tuba", "params": {"attack": 0.04, "release": 0.14}}, "mix": {"gainDb": 7.614, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "woodblock", "name": "Woodblock across the forge", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"size": 8, "brightness": 0.4}}, "mix": {"gainDb": 0.114, "pan": 0.55, "reverbSend": 0.42, "mute": false, "solo": false}},
+    {"id": "tambourine", "name": "Soft tambourine", "kind": "notes", "instrument": {"preset": "tambourine", "params": {"decay": 0.7, "brightness": 0.4}}, "mix": {"gainDb": -4.386, "pan": 0.36, "reverbSend": 0.14, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.3, "preDelayMs": 16, "damping": 0.55, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "vamp",
+      "name": "The forge wakes",
+      "mix": {
+        "flute": {"gainDb": -1},
+        "accordion": {"gainDb": -1},
+        "banjo": {"gainDb": -1},
+        "horn": {"gainDb": -1},
+        "tuba": {"gainDb": -1},
+        "woodblock": {"gainDb": -1},
+        "tambourine": {"gainDb": -1}
+      },
+      "bars": [
+        {
+          "banjo": "Db3/8@0.55 Ab3/16@0.259 Db4/16@0.372 F4/8@0.349 Ab3/16@0.251 Db4/16@0.362 F4/8@0.326 Db4/8@0.352",
+          "woodblock": "r/2 C4/8@0.42 C4/8@0.32",
+          "bar": "Db"
+        },
+        {
+          "banjo": "Db3/8@0.53 F4/8@0.313 Ab3/16@0.261 Db4/16@0.38 F4/8@0.346 C4/8@0.416 Eb4/8@0.377",
+          "tuba": "r/2 Ab1/4@0.42;staccato",
+          "bar": "Db Ab7@3"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the flute tries the pegs",
+      "mix": {
+        "flute": {"gainDb": -1},
+        "accordion": {"gainDb": -1},
+        "banjo": {"gainDb": -1},
+        "horn": {"gainDb": -1},
+        "tuba": {"gainDb": -1},
+        "woodblock": {"gainDb": -1},
+        "tambourine": {"gainDb": -1}
+      },
+      "bars": [
+        {
+          "flute": "F5/4@0.56;staccato Gb5/4@0.6;staccato Ab5/4@0.68;staccato",
+          "banjo": "Db3/8@0.562 Ab3/16@0.265 Db4/16@0.38 F4/8@0.356 Ab3/16@0.256 Db4/16@0.37 F4/8@0.334 Db4/8@0.36",
+          "tuba": "Db2/4@0.5;staccato r/2",
+          "bar": "Db"
+        },
+        {
+          "flute": "Db5/2@0.75;tenuto r/4",
+          "banjo": "F3/8@0.493 Bb3/16@0.245 Db4/16@0.355 Ab4/8@0.589 Bb3/16@0.237 Db4/16@0.346 Ab4/8@0.551 Db4/8@0.336",
+          "tuba": "Bb1/2@0.48 r/4",
+          "woodblock": "r/2 C4/8@0.42 C4/8@0.32",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "Gb5/4@0.6;staccato Ab5/4@0.65;staccato Bb5/4@0.73;staccato",
+          "banjo": "Eb3/8@0.608 Gb4/8@0.364 Bb3/16@0.279 Db4/16@0.403 Gb4/8@0.433 Db4/8@0.382 Bb3/8@0.279",
+          "tuba": "Eb2/4@0.52;staccato r/2",
+          "bar": "Ebm7"
+        },
+        {
+          "flute": "F5/8@0.5;acciaccatura Eb5/4.@0.78 Db5/8@0.56;(1 Eb5/8@0.61 Gb5/8@0.67;1)",
+          "banjo": "Ab3/8@0.47 C4/16@0.294 Eb4/16@0.349 Gb4/8@0.386 C4/16@0.285 Eb4/16@0.339 Gb4/8@0.361 Eb4/8@0.33",
+          "tuba": "Ab1/2@0.5 r/4",
+          "bar": "Ab7"
+        },
+        {
+          "flute": "Ab5/4@0.7;staccato Bb5/4@0.76;staccato C6/4@0.84;staccato",
+          "banjo": "F3/8@0.573 Ab3/16@0.287 C4/16@0.367 Eb4/8@0.492 Ab3/16@0.279 C4/16@0.357 Eb4/8@0.461 C4/8@0.347",
+          "tuba": "F2/4@0.56;staccato r/4 C2/4@0.46;staccato",
+          "bar": "Fm7"
+        },
+        {
+          "flute": "Db6/4.@0.93;(1 C6/8@0.79 Bb5/8@0.73 Ab5/8@0.68;1)",
+          "banjo": "Gb3/8@0.5 Gb4/8@0.399 Bb3/16@0.305 Db4/16@0.441 Gb4/8@0.474 Db4/8@0.418 Bb3/8@0.305",
+          "tuba": "Gb2/4@0.6;staccato r/4 Db2/4@0.48;staccato",
+          "bar": "Gb"
+        },
+        {
+          "flute": "Gb5/4.@0.74;(1 F5/8@0.64 Eb5/8@0.6 C5/8@0.56;1)",
+          "banjo": "Eb3/8@0.576 Bb3/16@0.276 Db4/16@0.391 Gb4/8@0.383 Db4/8@0.38 C4/8@0.436 Gb4/8@0.328",
+          "tuba": "Eb2/4@0.56;staccato r/4 Ab1/4@0.5;staccato",
+          "bar": "Ebm7 Ab7@3"
+        },
+        {
+          "flute": "Db5/2@0.62 r/4",
+          "banjo": "Db3/8@0.55 Ab3/16@0.279 Db4/16@0.391 F4/8@0.33 Ab4/8@0.525 r/4",
+          "tuba": "Db2/4@0.54;staccato r/2",
+          "woodblock": "r/2 C4/8@0.44 C4/8@0.34",
+          "bar": "Db"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A: the accordion takes the tune",
+      "bars": [
+        {
+          "accordion": "Db4+F4/4@0.425;staccato;chordVel=0.68 Eb4+Gb4/4@0.387;staccato;chordVel=0.672 F4+Ab4/4@0.446;staccato;chordVel=0.754",
+          "banjo": "Db3/8@0.611 Ab3/16@0.287 Db4/16@0.413 F4/8@0.387 Ab3/16@0.279 Db4/16@0.402 F4/8@0.363 Db4/8@0.391",
+          "tuba": "Db2/4@0.6;staccato r/4 Ab1/4@0.46;staccato",
+          "tambourine": "r/4 C4/4@0.36 C4/8@0.4 C4/8@0.22",
+          "bar": "Db"
+        },
+        {
+          "flute": "r/4 Ab5/8@0.5;(1 Bb5/8@0.56 Db6/4@0.66;1)",
+          "accordion": "Bb3+Db4/2@0.437;tenuto;chordVel=0.973 r/4",
+          "banjo": "F3/8@0.527 Bb3/16@0.262 Db4/16@0.38 F4/8@0.356 Bb3/16@0.254 Db4/16@0.37 F4/8@0.334 Db4/8@0.36",
+          "tuba": "Bb1/4@0.58;staccato r/4 F2/4@0.46;staccato",
+          "tambourine": "r/4 C4/4@0.34 C4/4@0.36",
+          "bar": "Bbm7"
+        },
+        {
+          "accordion": "Eb4+Gb4/4@0.381;staccato;chordVel=0.662 F4+Ab4/4@0.422;staccato;chordVel=0.713 Gb4+Bb4/4@0.437;staccato;chordVel=0.78",
+          "banjo": "Eb3/8@0.64 Gb4/8@0.383 Bb3/16@0.293 Db4/16@0.424 Gb4/8@0.456 Db4/8@0.402 Bb3/8@0.293",
+          "tuba": "Eb2/4@0.6;staccato r/4 Bb1/4@0.48;staccato",
+          "tambourine": "r/4 C4/4@0.36 C4/8@0.4 C4/8@0.22",
+          "bar": "Ebm7"
+        },
+        {
+          "flute": "r/4 Eb6/8@0.62;(1 C6/8@0.56 A5/4@0.6;1)",
+          "accordion": "C4+Eb4/2@0.523;tenuto;chordVel=0.875 r/4",
+          "banjo": "A3/8@0.53 C4/16@0.314 Eb4/16@0.372 F4/8@0.372 C4/16@0.304 Eb4/16@0.362 F4/8@0.348 Eb4/8@0.352",
+          "tuba": "A1/4@0.62;staccato r/4 C2/4@0.5;staccato",
+          "woodblock": "r/2 r/8 C4/8@0.36",
+          "tambourine": "r/4 C4/4@0.34 C4/4@0.36",
+          "bar": "F7/A"
+        },
+        {
+          "accordion": "F4+Ab4/4@0.446;staccato;chordVel=0.754 F4+Bb4/4@0.482;staccato;chordVel=0.8 Ab4+C5/4@0.493;staccato;chordVel=0.983",
+          "banjo": "Bb3/8@0.528 Db4/16@0.376 F4/16@0.311 Ab4/8@0.699 Db4/16@0.364 F4/16@0.302 Ab4/8@0.655 F4/8@0.294",
+          "tuba": "Bb1/4@0.64;staccato Bb1/8@0.42;staccato r/8 Ab2/4@0.52;staccato",
+          "tambourine": "r/4 C4/4@0.4 C4/8@0.44 C4/8@0.24",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "Bb5/2@0.54;(1 A5/4@0.58;1)",
+          "accordion": "Bb4+Db5/4.@0.522;(1;chordVel=1 C5/8@0.902 A4/8@0.795 Gb4/8@0.649;1)",
+          "banjo": "Gb3/8@0.497 Bb3/16@0.302 Db4/16@0.424 Gb4/8@0.42 Db4/8@0.402 A3/8@0.442 Eb4/8@0.398",
+          "tuba": "Gb2/4@0.66;staccato r/4 Gb2/4@0.52;staccato",
+          "tambourine": "r/4 C4/4@0.38 C4/4@0.36",
+          "bar": "Gb Gbm6@3"
+        },
+        {
+          "flute": "Ab5/2@0.52;(1 Gb5/4@0.48;1)",
+          "accordion": "F4/4.@0.811;(1 Ab4/8@0.795 Gb4/8@0.611 Eb4/8@0.611;1)",
+          "banjo": "Ab3/8@0.47 Db4/16@0.369 F4/16@0.297 Ab4/8@0.613 F4/8@0.28 C4/8@0.416 Eb4/8@0.366",
+          "tuba": "Ab2/4@0.58;staccato r/4 Ab1/4@0.52;staccato",
+          "tambourine": "r/4 C4/4@0.32 C4/8@0.34 C4/8@0.2",
+          "bar": "Db/Ab Ab7@3"
+        },
+        {
+          "flute": "F5/2.@0.48",
+          "accordion": "Ab3+Db4/2@0.428;chordVel=0.823 r/4",
+          "banjo": "Db3/8@0.53 Ab3/8@0.296 Db4/8@0.413 F4/8@0.33 Ab4/4@0.52",
+          "tuba": "Db2/2@0.52 r/4",
+          "woodblock": "r/2 C4/8@0.4 C4/8@0.3",
+          "bar": "Db"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: long steps in A major",
+      "mix": {
+        "flute": {"gainDb": -1},
+        "accordion": {"gainDb": -1},
+        "banjo": {"gainDb": -1},
+        "horn": {"gainDb": -1},
+        "tuba": {"gainDb": -1},
+        "woodblock": {"gainDb": -1},
+        "tambourine": {"gainDb": -1}
+      },
+      "bars": [
+        {
+          "accordion": "C#5/2@0.646;(1 D5/4~@0.674",
+          "banjo": "A3/8@0.455 C#4/8@0.361 E4/8@0.351 A4/8@0.493 E4/8@0.537 A3/8@0.297",
+          "horn": "E4/2.@0.42",
+          "tuba": "A2/2.@0.46",
+          "bar": "key={A major} A"
+        },
+        {
+          "accordion": "D5/4@0.674 E5/2@0.651;1)",
+          "banjo": "G#3/8@0.281 D4/8@0.345 E3/8@0.463 B3/8@0.345 D4/8@0.345 G#4/8@0.471",
+          "horn": "D4/2.@0.44",
+          "tuba": "G#2/2.@0.48",
+          "bar": "E7/G#"
+        },
+        {
+          "flute": "r/2 A5/8@0.44;(1 B5/8@0.49",
+          "accordion": "A4/2.@0.694",
+          "banjo": "F#3/8@0.375 C#4/8@0.342 E4/8@0.332 A4/8@0.467 E4/8@0.508 C#4/8@0.342",
+          "horn": "C#4/2.@0.44",
+          "tuba": "F#2/2.@0.46",
+          "bar": "F#m7"
+        },
+        {
+          "flute": "C#6/4.@0.58 B5/8@0.5 G#5/4@0.48;1)",
+          "accordion": "G#4/2.@0.611",
+          "banjo": "E3/8@0.28 B3/8@0.319 G#3/8@0.399 C#4/8@0.334 E4/8@0.325 G#4/8@0.436",
+          "horn": "B3/2.@0.42",
+          "tuba": "E2/2@0.46 r/4",
+          "bar": "C#m7/E"
+        },
+        {
+          "flute": "F#5/2@0.62;(1 G#5/4~@0.69",
+          "accordion": "D4+F#4/2.@0.258;chordVel=0.469",
+          "banjo": "B3/8@0.527 D4/8@0.345 F#4/8@0.295 A4/8@0.493 F#4/8@0.451 D4/8@0.345",
+          "horn": "B3/2.@0.44",
+          "tuba": "B1/2.@0.5",
+          "bar": "Bm7"
+        },
+        {
+          "flute": "G#5/4@0.69 A5/2@0.81;1)",
+          "accordion": "C#4+E4/2.@0.343;chordVel=0.509",
+          "banjo": "C#3/8@0.346 A3/8@0.313 C#4/8@0.581 E4/8@0.369 A4/8@0.519 E4/8@0.369",
+          "horn": "C#4/2.@0.48",
+          "tuba": "C#2/2.@0.54",
+          "bar": "A/C#"
+        },
+        {
+          "flute": "E6/2.@0.93;(1",
+          "accordion": "F#4/4@0.57;(1 A4/4@0.572 C#5/4@0.71;1)",
+          "banjo": "D3/8@0.578 A3/8@0.338 C#4/8@0.41 F#4/8@0.513 A4/8@0.561 F#4/8@0.335",
+          "horn": "D4/4@0.5;(1 E4/4@0.55 F#4/4@0.6;1)",
+          "tuba": "D2/2.@0.6",
+          "bar": "Dmaj9"
+        },
+        {
+          "flute": "Eb6/2@0.86 C6/8@0.74 A5/8@0.69;1)",
+          "accordion": "A4+C5/2@0.32;chordVel=0.692 r/4",
+          "banjo": "F3/8@0.535 C4/8@0.357 Eb4/8@0.419 A4/8@0.672 F4/8@0.297 r/8",
+          "horn": "F4/2@0.56 r/4",
+          "tuba": "F2/2@0.58 r/4",
+          "woodblock": "r/2 C4/8@0.4 C4/8@0.32",
+          "bar": "key={Db major} F7"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C: hand to hand",
+      "bars": [
+        {
+          "flute": "Bb5/8@0.68;(1 C6/8@0.73 Db6/8@0.8;1) F5/4.@0.82",
+          "banjo": "r/4 Bb3+Db4/8@0.337;staccato;chordVel=0.514 r/8 Db4+F4/8@0.38;staccato;chordVel=0.33 r/8",
+          "tuba": "Bb1/4@0.64;staccato r/2",
+          "woodblock": "r/2 C4/8@0.36 r/8",
+          "bar": "Bbm"
+        },
+        {
+          "accordion": "A4/8@0.693;(1 Bb4/8@0.793 C5/8@0.902;1) Eb4/4.@0.875",
+          "banjo": "r/4 A3+C4/8@0.36;staccato;chordVel=0.456 r/8 C4+Eb4/8@0.337;staccato;chordVel=0.419 r/8",
+          "tuba": "A1/4@0.62;staccato r/2",
+          "woodblock": "r/2 C4/8@0.36 C4/8@0.28",
+          "bar": "F7/A"
+        },
+        {
+          "flute": "F5/8@0.62;(1 Gb5/8@0.67 Ab5/8@0.74;1) Db5/4.@0.76",
+          "banjo": "r/4 Ab3+Db4/8@0.32;staccato;chordVel=0.482 r/8 Db4+F4/8@0.357;staccato;chordVel=0.31 r/8",
+          "tuba": "Ab1/4@0.58;staccato r/2",
+          "woodblock": "r/2 C4/8@0.34 r/8",
+          "bar": "Db/Ab"
+        },
+        {
+          "accordion": "G4/8@0.712;(1 Ab4/8@0.784 Bb4/8@0.804;1) Db4/4.@0.948",
+          "banjo": "r/4 G3+Db4/8@0.441;staccato;chordVel=0.482 r/8 Bb3+F4/8@0.276;staccato;chordVel=0.31 r/8",
+          "tuba": "G1/4@0.58;staccato r/4 Db2/4@0.44;staccato",
+          "woodblock": "r/2 C4/8@0.34 C4/8@0.28",
+          "bar": "Gm7b5"
+        },
+        {
+          "flute": "r/4. Db5/8@0.6;(1 Eb5/8@0.64 F5/8@0.69;1)",
+          "accordion": "Gb4/8@0.554;(1 Ab4/8@0.725 Bb4/2@0.68;1)",
+          "banjo": "Gb3/8@0.443 Bb3/16@0.262 Db4/16@0.38 F4/8@0.356 Bb3/16@0.254 Db4/16@0.37 F4/8@0.334 Db4/8@0.36",
+          "tuba": "Gb2/4@0.58;staccato r/8 Db2/4.@0.5",
+          "tambourine": "r/4. C4/8@0.28 C4/8@0.22 C4/8@0.26",
+          "bar": "Gbmaj7"
+        },
+        {
+          "flute": "r/4. F5/8@0.68;(1 Gb5/8@0.73 Ab5/8@0.78;1)",
+          "accordion": "Ab4/8@0.772;(1 Bb4/8@0.76 C5/2@0.849;1)",
+          "banjo": "F3/8@0.573 Ab3/16@0.287 C4/16@0.367 Eb4/8@0.492 Ab3/16@0.279 C4/16@0.357 Eb4/8@0.461 C4/8@0.347",
+          "tuba": "F2/4@0.62;staccato r/8 Ab2/4.@0.54",
+          "tambourine": "r/4. C4/8@0.34 C4/8@0.26 C4/8@0.3",
+          "bar": "Fm7"
+        },
+        {
+          "flute": "r/4. Gb5/8@0.79;(1 Ab5/8@0.85 Bb5/8@0.91;1)",
+          "accordion": "Bb4/8@0.826;(1 C5/8@0.902 Db5/2@0.926;1)",
+          "banjo": "Eb3/16@0.643 Bb3/16@0.287 Db4/16@0.418 Gb4/16@0.474 Bb3/16@0.287 Db4/16@0.418 Gb4/16@0.455 Bb3/16@0.287 Db4/16@0.441 Gb4/16@0.493 Db4/16@0.395 Bb3/16@0.341",
+          "tuba": "Eb2/4@0.68;staccato r/8 Bb2/4.@0.6",
+          "tambourine": "C4/8@0.3 C4/8@0.24 C4/8@0.28 C4/8@0.42 C4/8@0.34 C4/8@0.4",
+          "bar": "Ebm7"
+        },
+        {
+          "flute": "C6/8@0.96;staccato r/8 r/2",
+          "accordion": "Gb4+C5/8@0.483;staccato;chordVel=1 r/8 r/2",
+          "banjo": "Ab3+Eb4+Gb4/8@0.444;arp=up;chordVel=0.534,0.547 r/8 r/2",
+          "tuba": "Ab1/8@0.74;staccato r/8 r/2",
+          "woodblock": "r/4 C4/8@0.38 C4/8@0.44 C4/8@0.52 r/8",
+          "bar": "Ab7"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A: both on the steps",
+      "mix": {
+        "flute": {"gainDb": 1},
+        "accordion": {"gainDb": 1},
+        "banjo": {"gainDb": 1},
+        "horn": {"gainDb": 1},
+        "tuba": {"gainDb": 1},
+        "woodblock": {"gainDb": 1},
+        "tambourine": {"gainDb": 1}
+      },
+      "bars": [
+        {
+          "flute": "F5/4@0.74;staccato Gb5/4@0.79;staccato Ab5/4@0.87;staccato",
+          "accordion": "F4/4@0.724;staccato Gb4/4@0.713;staccato Ab4/4@0.784;staccato",
+          "banjo": "Db3/16@0.591 Db4/16@0.357 F4/16@0.297 Ab3/16@0.435 Db4/16@0.357 F4/16@0.297 Ab3/16@0.418 Db4/16@0.357 Ab4/16@0.554 Ab3/16@0.453 Db4/16@0.38 F4/16@0.313",
+          "horn": "Ab3/2.@0.46",
+          "tuba": "Db2/4@0.7;staccato r/8 Db2/8@0.46;staccato Ab1/4@0.56;staccato",
+          "tambourine": "C4/8@0.28 r/8 C4/4@0.42 C4/8@0.46 C4/8@0.26",
+          "bar": "Db"
+        },
+        {
+          "flute": "Db5/2@0.9;orn=invertedMordent,upper=Eb5 r/4",
+          "accordion": "Db5/4@0.797;staccato Eb5/4@0.72;staccato F5/4@0.77;staccato",
+          "banjo": "F3/8@0.584 Bb3/16@0.291 Db4/16@0.421 Ab4/8@0.699 Bb3/16@0.281 Db4/16@0.41 Ab4/8@0.655 Db4/8@0.399",
+          "horn": "Ab3/2.@0.46",
+          "tuba": "Bb1/4@0.68;staccato r/4 F2/4@0.54;staccato",
+          "tambourine": "r/4 C4/4@0.4 C4/4@0.4",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "Gb5/4@0.78;staccato Ab5/4@0.83;staccato Bb5/4@0.91;staccato",
+          "accordion": "Bb4/2@0.84;tenuto r/4",
+          "banjo": "Eb3/16@0.619 Db4/16@0.357 Gb4/16@0.328 Bb3/16@0.431 Db4/16@0.357 Gb4/16@0.328 Bb3/16@0.414 Db4/16@0.357 Gb4/16@0.347 Bb3/16@0.449 Eb4/16@0.356 Gb4/16@0.347",
+          "horn": "Bb3/2.@0.5",
+          "tuba": "Eb2/4@0.7;staccato r/8 Eb2/8@0.46;staccato Bb1/4@0.56;staccato",
+          "tambourine": "C4/8@0.28 r/8 C4/4@0.42 C4/8@0.46 C4/8@0.26",
+          "bar": "Ebm7"
+        },
+        {
+          "flute": "Eb5/2@0.92;tenuto r/4",
+          "accordion": "Eb5/4@0.702;staccato F5/4@0.734;staccato Gb5/4@0.833;staccato",
+          "banjo": "A3/8@0.574 C4/16@0.34 Eb4/16@0.403 F4/8@0.403 C4/16@0.33 Eb4/16@0.392 F4/8@0.377 Eb4/8@0.381",
+          "horn": "A3/2.@0.52",
+          "tuba": "A1/4@0.72;staccato r/4 C2/4@0.58;staccato",
+          "tambourine": "r/4 C4/4@0.4 C4/4@0.42",
+          "bar": "F7/A"
+        },
+        {
+          "flute": "Ab5/4@0.84;staccato Bb5/4@0.89;staccato C6/4@0.96;staccato",
+          "accordion": "Db5/2@0.926;(1 Eb5/4@0.693;1)",
+          "banjo": "Bb3/16@0.531 Db4/16@0.379 F4/16@0.315 Ab4/16@0.773 Db4/16@0.379 F4/16@0.315 Ab4/16@0.743 Db4/16@0.379 F4/16@0.332 Ab4/16@0.804 F4/16@0.297 Db4/16@0.45",
+          "horn": "Ab3/2.@0.54",
+          "tuba": "Bb1/4@0.76;staccato Bb1/8@0.5;staccato C2/8@0.54;staccato Db2/4@0.62;staccato",
+          "tambourine": "C4/8@0.32 r/8 C4/8@0.44 C4/8@0.26 C4/8@0.5 C4/8@0.34",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "F6/4.@1;(1 Eb6/8@0.9 Db6/8@0.85 Bb5/8@0.8;1)",
+          "accordion": "Bb4+Db5/2.@0.44;chordVel=0.861",
+          "banjo": "Gb3/8@0.539 Bb3/16@0.319 Db4/16@0.462 F4/8@0.433 Bb3/16@0.309 Db4/16@0.45 F4/8@0.406 Db4/8@0.438",
+          "horn": "Bb3/2.@0.6",
+          "tuba": "Gb2/4@0.8;staccato r/4 Db2/4@0.62;staccato",
+          "tambourine": "C4/8@0.36 r/8 C4/4@0.46 C4/8@0.44 C4/8@0.26",
+          "bar": "Gbmaj7"
+        },
+        {
+          "flute": "Ab5/4.@0.84;(1 F5/8@0.75 Eb5/8@0.7 C5/8@0.66;1)",
+          "accordion": "F4+Db5/2@0.41;chordVel=0.732 Gb4+C5/4@0.359;chordVel=0.715",
+          "banjo": "Ab3/8@0.505 Db4/16@0.391 F4/16@0.313 Ab4/8@0.642 F4/8@0.297 C4/8@0.446 Gb4/8@0.337",
+          "horn": "Ab3/2@0.52;(1 Gb3/4@0.48;1)",
+          "tuba": "Ab2/4@0.7;staccato r/4 Ab1/4@0.6;staccato",
+          "tambourine": "r/4 C4/4@0.36 C4/8@0.36 C4/8@0.2",
+          "bar": "Db/Ab Ab7@3"
+        },
+        {
+          "flute": "Db5/2@0.74 r/4",
+          "accordion": "r/4 Ab4/8@0.655;(1 Bb4/8@0.663 Db5/4@0.732;1)",
+          "banjo": "Db3/8@0.574 Ab3/16@0.27 Db4/16@0.389 F4/8@0.364 Ab3/16@0.262 Db4/16@0.377 F4/8@0.341 Db4/8@0.367",
+          "horn": "F3/2@0.46 r/4",
+          "tuba": "Db2/4@0.66;staccato r/4 Ab1/4@0.48;staccato",
+          "tambourine": "r/4 C4/4@0.32 r/4",
+          "bar": "Db"
+        }
+      ]
+    },
+    {
+      "id": "tag",
+      "name": "Hanging up for the day",
+      "mix": {
+        "flute": {"gainDb": -1.5},
+        "accordion": {"gainDb": -1.5},
+        "banjo": {"gainDb": -1.5},
+        "horn": {"gainDb": -1.5},
+        "tuba": {"gainDb": -1.5},
+        "woodblock": {"gainDb": -1.5},
+        "tambourine": {"gainDb": -1.5}
+      },
+      "bars": [
+        {
+          "accordion": "Gb4/4@0.611;staccato Ab4/4@0.642;staccato Bb4/4@0.69;staccato",
+          "banjo": "Db3/8@0.562 Gb4/8@0.352 Bb3/16@0.27 Db4/16@0.391 Gb4/8@0.42 Db4/8@0.37 Bb3/8@0.27",
+          "horn": "Bb3/2.@0.42",
+          "tuba": "Db2/4@0.56;staccato r/2",
+          "bar": "Gb/Db"
+        },
+        {
+          "flute": "r/4 F5/8@0.52;(1 Ab5/8@0.58 Db6/4@0.66;1)",
+          "accordion": "Db4/2@0.848;tenuto r/4",
+          "banjo": "Db3/8@0.526 Ab3/16@0.247 Db4/16@0.355 F4/8@0.333 Ab3/16@0.24 Db4/16@0.346 F4/8@0.312 Db4/8@0.336",
+          "horn": "Ab3/2.@0.4",
+          "tuba": "Db2/4@0.52;staccato r/2",
+          "bar": "Db"
+        },
+        {
+          "accordion": "Gb4/4@0.57;staccato Ab4/4@0.611;staccato A4/4@0.628;staccato",
+          "banjo": "Db3/8@0.526 Gb4/8@0.329 A3/16@0.269 Db4/16@0.365 Gb4/8@0.392 Db4/8@0.346 A3/8@0.269",
+          "horn": "Gb3/2.@0.42",
+          "tuba": "Db2/4@0.5;staccato r/2",
+          "bar": "Gbm6/Db"
+        },
+        {
+          "flute": "r/4 Db6/8@0.56;(1 Ab5/8@0.5 F5/4@0.5;1)",
+          "accordion": "Db4/2@0.773;tenuto r/4",
+          "banjo": "Db3/8@0.489 Ab3/16@0.23 Db4/16@0.331 F4/8@0.31 Ab3/16@0.223 Db4/16@0.322 F4/8@0.29 Db4/8@0.313",
+          "horn": "F3/2@0.4 r/4",
+          "tuba": "Db2/4@0.48;staccato r/2",
+          "woodblock": "r/2 r/8 C4/8@0.34",
+          "bar": "Db"
+        },
+        {
+          "flute": "Ab5/4@0.5;staccato Bb5/4@0.54;staccato C6/4@0.6;staccato",
+          "banjo": "Ab3/8@0.401 C4/8@0.297 Eb4/8@0.346 Gb4/8@0.328 Eb4/8@0.314 C4/8@0.297",
+          "tuba": "Ab1/4@0.5;staccato r/2",
+          "bar": "Ab7"
+        },
+        {
+          "flute": "Db6/2.@0.7",
+          "accordion": "F4+Ab4/2@0.265;chordVel=0.448 r/4",
+          "banjo": "Db3/8@0.489 Ab3/16@0.261 Db4/16@0.369 F4/8@0.305 Ab4/8@0.496 r/4",
+          "tuba": "Db2/4@0.52;staccato r/2",
+          "woodblock": "r/2 C4/8@0.42 C4/8@0.32",
+          "bar": "Db"
+        },
+        {
+          "accordion": "Gb4/4@0.57;staccato F4/4@0.581;staccato Eb4/4@0.555;staccato",
+          "banjo": "Eb3/8@0.538 Gb4/8@0.322 Bb3/16@0.247 Db4/16@0.356 Gb4/8@0.383 Db4/8@0.337 Bb3/8@0.247",
+          "tuba": "Eb2/4@0.5;staccato r/2",
+          "bar": "Ebm7"
+        },
+        {
+          "accordion": "C4/2@0.695;tenuto r/4",
+          "banjo": "Ab3/8@0.46 C4/16@0.287 Eb4/16@0.341 Gb4/8@0.378 C4/16@0.279 Eb4/16@0.332 Gb4/8@0.353 Eb4/8@0.323",
+          "tuba": "Ab1/4@0.52;staccato r/4 Ab1/8@0.4;staccato C2/8@0.42;staccato",
+          "bar": "Ab7"
+        }
+      ]
+    }
+  ]
+}

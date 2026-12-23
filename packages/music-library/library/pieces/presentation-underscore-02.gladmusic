@@ -1,0 +1,416 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Two Green Dots",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 114, "key": "F# major", "timeSig": [4, 4]},
+  "seed": 220226,
+  "form": ["intro", "a", "a2", "mid", "hold", "ret"],
+  "tracks": [
+    {"id": "ep", "name": "Main melody, electric piano", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.5, "indexDecay": 4, "decay": 0.85, "release": 0.3, "tine": 0.05}}, "mix": {"gainDb": -0.495, "pan": 0.04, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "marimba", "name": "Marimba", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.3, "decay": 0.9, "release": 0.16, "noise": 0.015}}, "mix": {"gainDb": 4.505, "pan": 0.34, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "pluck", "name": "Muted pluck", "kind": "notes", "instrument": {"preset": "pluck", "params": {"harmonics": 9, "baseDecay": 7, "decaySlope": 3.5, "release": 0.07}}, "mix": {"gainDb": -7.495, "pan": -0.28, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "pad", "name": "Soft pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 8, "harmonics": 5, "rolloff": 1.7, "attack": 0.45, "release": 0.9}}, "mix": {"gainDb": -23.995, "pan": 0, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Soft bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.2, "release": 0.14, "cutoff": 1200, "damping": 0.36}}, "mix": {"gainDb": -0.995, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}},
+    {"id": "kick", "name": "Soft kick", "kind": "auto", "role": "drums", "pattern": "drums steps=0.6,0,0,0,0,0,0,0,0.46,0,0,0,0,0,0,0", "instrument": {"preset": "kick", "params": {"pitch": 50, "sweep": 60, "sweepDecay": 30, "decay": 12}}, "mix": {"gainDb": -4.495, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}},
+    {"id": "shaker", "name": "Soft shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0.34,0,0.16,0.08,0.28,0,0.18,0,0.32,0,0.16,0.08,0.28,0,0.2,0.1", "instrument": {"preset": "shaker", "params": {"decay": 0.7, "brightness": 0.35}}, "mix": {"gainDb": -4.495, "pan": 0.2, "reverbSend": 0.1, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.5, "preDelayMs": 14, "damping": 0.6, "wet": 0.2},
+    "driveDb": 1.5,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: two dots, no reply yet",
+      "bars": [
+        {
+          "ep": "C#5/8@0.54;staccato C#5/8@0.44;staccato r/2.",
+          "pluck": "F#3/8@0.57 r/8 G#4/8@0.43 C#4/8@0.46 A#4/8@0.52 r/8 C#4/8@0.47 G#4/8@0.4",
+          "bass": "F#2/2.@0.58 r/4",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "F#add9"
+        },
+        {
+          "pluck": "F#3/8@0.53 r/8 C#4/8@0.4 D#4/8@0.42 A#4/8@0.48 r/8 r/8 D#4/8@0.37",
+          "bass": "r/2. C#2/4@0.4",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Bmaj7/F#"
+        },
+        {
+          "ep": "C#5/8@0.56;staccato C#5/8@0.46;staccato r/2.",
+          "pluck": "F#3/8@0.57 r/8 G#4/8@0.43 C#4/8@0.46 A#4/8@0.52 r/8 C#4/8@0.47 G#4/8@0.4",
+          "bass": "F#2/2.@0.58 C#2/4@0.42",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "F#add9"
+        },
+        {
+          "pluck": "G#3/8@0.57 C#4/8@0.35 F#4/8@0.43 C#4/8@0.46 G#4/8@0.52 F#4/8@0.37 C#4/8@0.47 F#4/8@0.4",
+          "bass": "C#2/4.@0.54 C#2/8@0.38 r/8 C#2/8@0.42 D#2/8@0.46 E#2/8@0.5",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "C#sus4"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the replies",
+      "bars": [
+        {
+          "ep": "C#5/8@0.62;staccato C#5/8@0.5;staccato r/4 r/8 D#5/8@0.5 F#5/4@0.6",
+          "pluck": "F#3/8@0.6 r/8 G#4/8@0.45 C#4/8@0.48 A#4/8@0.54 r/8 r/8 G#4/8@0.42",
+          "bass": "F#2/4.@0.64 F#2/8@0.42 r/8 C#2/8@0.44 F#2/4@0.52",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "F#add9"
+        },
+        {
+          "ep": "G#5/2.@0.7 r/4",
+          "pluck": "G#3/8@0.6 C#4/8@0.36 E#4/8@0.45 C#4/8@0.48 G#4/8@0.54 C#4/8@0.38 E#4/8@0.49 C#4/8@0.42",
+          "bass": "E#2/2@0.6 r/8 E#2/8@0.42 C#2/4@0.48",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "C#/E#"
+        },
+        {
+          "ep": "C#5/8@0.6;staccato C#5/8@0.48;staccato r/4 r/8 F#5/8@0.54 A#5/4@0.72",
+          "pluck": "F#3/8@0.6 r/8 F#4/8@0.45 C#4/8@0.48 A#4/8@0.54 r/8 r/8 C#4/8@0.42",
+          "bass": "D#2/4.@0.62 D#2/8@0.42 r/4 A#2/4@0.5",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "D#m7"
+        },
+        {
+          "ep": "G#5/4.@0.64 F#5/8@0.52 D#5/4@0.5 r/4",
+          "pluck": "F#3/8@0.62 r/8 D#4/8@0.46 r/8 B3/8@0.56 D#4/8@0.4 A#4/8@0.51 D#4/8@0.43",
+          "bass": "B1/2@0.62 r/4 F#2/8@0.48 B1/8@0.46",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Bmaj7"
+        },
+        {
+          "ep": "C#5/8@0.62;staccato C#5/8@0.5;staccato r/8 D#5/8@0.52 F#5/8@0.58 G#5/8@0.64 A#5/4@0.72",
+          "pluck": "F#3/8@0.62 r/8 F#4/8@0.46 C#4/8@0.5 A#4/8@0.56 r/8 C#4/8@0.51 F#4/8@0.43",
+          "bass": "A#1/4.@0.64 A#1/8@0.44 r/4 C#2/8@0.48 A#1/8@0.46",
+          "kick": "silent",
+          "shaker": "drums steps=0.3,0,0.16,0,0.24,0,0.16,0,0.28,0,0.16,0,0.24,0,0.18,0",
+          "bar": "F#/A#"
+        },
+        {
+          "ep": "B5/4.@0.8 A#5/8@0.66 F#5/4@0.6 D#5/4@0.52",
+          "pluck": "G#3/8@0.64 D#4/8@0.39 F#4/8@0.48 D#4/8@0.52 B4/8@0.58 F#4/16@0.41 D#4/16@0.34 B4/8@0.53 F#4/8@0.45",
+          "bass": "G#1/4.@0.66 G#1/8@0.44 r/4 D#2/4@0.54",
+          "kick": "silent",
+          "shaker": "drums steps=0.3,0,0.16,0,0.24,0,0.16,0,0.28,0,0.16,0,0.24,0,0.18,0",
+          "bar": "G#m7"
+        },
+        {
+          "ep": "G#5/4.@0.66 A#5/8@0.58 F#5/2@0.6",
+          "pluck": "G#3/8@0.62 r/8 F#4/8@0.46 C#4/8@0.5 G#4/8@0.56 C#4/8@0.4 F#4/8@0.51 C#4/8@0.43",
+          "bass": "C#2/2@0.64 r/8 G#1/8@0.44 C#2/4@0.52",
+          "kick": "silent",
+          "shaker": "drums steps=0.3,0,0.16,0,0.24,0,0.16,0,0.28,0,0.16,0,0.24,0,0.18,0",
+          "bar": "C#sus4"
+        },
+        {
+          "ep": "E#5/2@0.52 r/2",
+          "pluck": "G#3/8@0.62 C#4/8@0.38 r/8 E#4/8@0.5 C#4/8@0.56 E#4/8@0.4 G#4/8@0.51 E#4/8@0.43",
+          "bass": "C#2/4.@0.62 C#2/8@0.42 D#2/4@0.52 E#2/4@0.56",
+          "kick": "silent",
+          "shaker": "drums steps=0.34,0,0.16,0.08,0.28,0,0.18,0,0.32,0,0.16,0.08,0.28,0,0.2,0.1",
+          "bar": "C#"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': pad and pulse, a deceptive close",
+      "bars": [
+        {
+          "ep": "C#5/8@0.62;staccato C#5/8@0.5;staccato r/4 r/8 D#5/8@0.52 F#5+A#4/4@0.64;chordVel=0.38",
+          "pluck": "F#3/8@0.62 G#4/8@0.38 r/8 C#4/8@0.5 A#4/8@0.56 G#4/8@0.4 r/8 C#4/8@0.43",
+          "pad": "A#3+C#4+G#4/1@0.4",
+          "bass": "F#2/4.@0.68 F#2/8@0.46 r/8 F#2/8@0.46 C#3/4@0.54",
+          "kick": "drums steps=0.6,0,0,0,0,0,0,0,0.46,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.34,0,0.16,0.08,0.28,0,0.18,0,0.32,0,0.16,0.08,0.28,0,0.2,0.1",
+          "bar": "F#add9"
+        },
+        {
+          "ep": "G#5+C#5/4.@0.74;chordVel=0.42 A#5/8@0.6 G#5/4@0.62 r/4",
+          "pluck": "G#3/8@0.64 C#4/8@0.39 E#4/8@0.48 C#4/8@0.52 G#4/8@0.58 E#4/16@0.41 C#4/16@0.34 G#4/8@0.53 C#4/8@0.45",
+          "pad": "G#3+C#4+G#4/1@0.4",
+          "bass": "E#2/4.@0.64 E#2/8@0.44 r/4 G#2/8@0.5 E#2/8@0.48",
+          "kick": "drums steps=0.6,0,0,0,0,0,0.34,0,0.46,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.34,0,0.16,0.08,0.28,0,0.18,0,0.32,0,0.16,0.08,0.28,0,0.2,0.1",
+          "bar": "C#/E#"
+        },
+        {
+          "ep": "C#5/8@0.6;staccato C#5/8@0.5;staccato r/4 r/8 F#5/8@0.56 A#5+F#5/4@0.76;chordVel=0.44",
+          "pluck": "F#3/8@0.62 F#4/8@0.38 r/8 C#4/8@0.5 A#4/8@0.56 F#4/8@0.4 r/8 C#4/8@0.43",
+          "pad": "F#3+C#4+F#4/1@0.42",
+          "bass": "D#2/4.@0.66 D#2/8@0.46 r/8 D#2/8@0.46 A#2/4@0.54",
+          "kick": "drums steps=0.6,0,0,0,0,0,0,0,0.46,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.34,0,0.16,0.08,0.28,0,0.18,0,0.32,0,0.16,0.08,0.28,0,0.2,0.1",
+          "bar": "D#m7"
+        },
+        {
+          "ep": "G#5/4@0.7 F#5/8@0.58 G#5/8@0.62 D#5+A#4/4@0.56;chordVel=0.38 r/4",
+          "pluck": "F#3/8@0.64 r/8 D#4/8@0.48 B3/8@0.52 A#4/8@0.58 B3/8@0.41 D#4/8@0.53 A#4/8@0.45",
+          "pad": "F#3+B3+D#4/1@0.42",
+          "bass": "B1/4.@0.66 B1/8@0.44 r/4 D#2/8@0.5 B1/8@0.48",
+          "kick": "drums steps=0.6,0,0,0,0,0,0.34,0,0.46,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.34,0,0.16,0.08,0.28,0,0.18,0,0.32,0,0.2,0.12,0.3,0.12,0.24,0.16",
+          "bar": "Bmaj7"
+        },
+        {
+          "ep": "C#5/8@0.62;staccato C#5/8@0.5;staccato r/8 F#5/8@0.56 A#5/8@0.68 G#5/8@0.62 F#5/4@0.58",
+          "pluck": "F#3/8@0.62 F#4/8@0.38 r/8 C#4/8@0.5 A#4/8@0.56 r/8 F#4/8@0.51 C#4/8@0.43",
+          "pad": "F#3+A#3+C#4/1@0.42",
+          "bass": "A#1/4.@0.66 A#1/8@0.46 r/8 A#1/8@0.46 F#2/4@0.54",
+          "kick": "drums steps=0.6,0,0,0,0,0,0,0,0.46,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.34,0,0.16,0.08,0.28,0,0.18,0,0.32,0,0.16,0.08,0.28,0,0.2,0.1",
+          "bar": "F#/A#"
+        },
+        {
+          "ep": "D#5/4.@0.6 F#5/8@0.52 B4/2@0.52",
+          "pluck": "G#3/8@0.62 D#4/8@0.38 F#4/8@0.46 D#4/8@0.5 B4/8@0.56 D#4/8@0.4 F#4/8@0.51 D#4/8@0.43",
+          "pad": "F#3+B3+D#4/1@0.42",
+          "bass": "G#1/4.@0.66 G#1/8@0.44 r/4 B1/4@0.52",
+          "kick": "drums steps=0.6,0,0,0,0,0,0.34,0,0.46,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.34,0,0.16,0.08,0.28,0,0.18,0,0.32,0,0.16,0.08,0.28,0,0.2,0.1",
+          "bar": "G#m7"
+        },
+        {
+          "ep": "C#5/4.@0.54 D#5/8@0.54 F#5/4@0.64 G#5/4@0.7",
+          "pluck": "G#3/8@0.62 C#4/8@0.38 F#4/8@0.46 C#4/8@0.5 G#4/8@0.56 F#4/16@0.4 C#4/16@0.32 G#4/8@0.51 F#4/8@0.43",
+          "pad": "G#3+C#4+F#4/1@0.44",
+          "bass": "C#2/4.@0.64 C#2/8@0.44 r/8 G#2/8@0.5 C#2/4@0.52",
+          "kick": "drums steps=0.6,0,0,0,0,0,0,0,0.46,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.34,0,0.16,0.08,0.28,0,0.18,0,0.32,0,0.2,0.12,0.3,0.12,0.24,0.16",
+          "bar": "C#sus4"
+        },
+        {
+          "ep": "F#5+C#5+A#4/2.@0.64;chordVel=0.38,0.34 r/4",
+          "pluck": "F#3/8@0.53 r/8 F#4/8@0.4 r/8 A#4/8@0.48 r/8 r/4",
+          "pad": "F#3+C#4+F#4/1@0.46",
+          "bass": "D#2/2.@0.58 r/4",
+          "kick": "drums steps=0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.3,0,0.16,0,0.24,0,0.16,0,0.28,0,0.16,0,0.24,0,0.18,0",
+          "bar": "D#m7"
+        }
+      ]
+    },
+    {
+      "id": "mid",
+      "name": "Middle: the same two dots over D and A major",
+      "bars": [
+        {
+          "ep": "C#5/8@0.52;staccato C#5/8@0.42;staccato r/4 A5/2@0.64",
+          "marimba": "r/8 A3/8@0.34 C#4/8@0.38 F#4/8@0.42 A4/4@0.48 F#4/8@0.36 C#4/8@0.32",
+          "pad": "F#3+A3+C#4/1@0.52",
+          "bass": "D2/2.@0.54 r/4",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "key={A major} Dmaj7"
+        },
+        {
+          "ep": "G#5/4.@0.58 F#5/8@0.48 E5/2@0.5",
+          "marimba": "r/8 B3/8@0.34 E4/8@0.38 G#4/8@0.44 r/8 G#4/8@0.38 E4/4@0.34",
+          "pad": "G#3+B3+E4/1@0.52",
+          "bass": "E2/2.@0.54 r/8 E2/8@0.38",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "E6"
+        },
+        {
+          "ep": "C#5/8@0.52;staccato C#5/8@0.42;staccato r/4 F#5/2@0.6",
+          "marimba": "r/8 A3/8@0.34 C#4/8@0.38 E4/8@0.42 A4/4@0.48 E4/8@0.36 C#4/8@0.32",
+          "pad": "A3+C#4+E4/1@0.54",
+          "bass": "F#2/2.@0.55 r/4",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "F#m7"
+        },
+        {
+          "ep": "G#5/4.@0.62 E5/8@0.5 C#5/2@0.48",
+          "marimba": "r/8 C#4/8@0.34 E4/8@0.4 G#4/8@0.44 r/8 B4/8@0.42 E4/4@0.36",
+          "pad": "A3+C#4+G#4/1@0.54",
+          "bass": "A2/2.@0.55 r/8 A2/8@0.38",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Amaj7"
+        },
+        {
+          "ep": "D5/8@0.56;staccato D5/8@0.46;staccato r/4 F#5+D5/2@0.66;chordVel=0.4",
+          "marimba": "r/8 B3/8@0.36 D4/8@0.4 F#4/8@0.44 B4/4@0.5 F#4/8@0.4 D4/8@0.36",
+          "pluck": "r/4 D4/8@0.34 r/8 r/8 F#4/8@0.3 r/4",
+          "pad": "B3+D4+F#4/1@0.56",
+          "bass": "B2/2.@0.58 F#2/4@0.42",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Bm7"
+        },
+        {
+          "ep": "E5/8@0.62;staccato E5/8@0.52;staccato r/4 A5+E5/2@0.74;chordVel=0.44",
+          "marimba": "r/8 C#4/8@0.38 E4/8@0.42 A4/8@0.46 r/8 A4/8@0.44 E4/4@0.4",
+          "pluck": "r/4 E4/8@0.36 r/8 r/8 A4/8@0.31 r/8 E4/8@0.34",
+          "pad": "C#4+E4+A4/1@0.6",
+          "bass": "C#3/2.@0.6 A2/4@0.44",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "A/C#"
+        },
+        {
+          "ep": "B5/4.@0.82 A5/8@0.7 F#5/2@0.64",
+          "marimba": "r/8 D4/8@0.4 F#4/8@0.44 A4/8@0.5 F#4/4@0.44 A4/8@0.44 F#4/8@0.38",
+          "pluck": "r/8 A3/8@0.31 r/8 E4/8@0.4 r/8 F#4/8@0.33 r/8 E4/8@0.35",
+          "pad": "D4+F#4+A4/1@0.62",
+          "bass": "D3/2.@0.62 A2/4@0.44",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Dmaj7"
+        },
+        {
+          "ep": "E5+C#5+A4/2@0.54;chordVel=0.34,0.32 r/2",
+          "marimba": "r/4 E4/8@0.36 F#4/8@0.4 A4/4@0.42 r/4",
+          "pluck": "r/8 A3/8@0.28 r/8 E4/8@0.37 F#4/8@0.42 r/8 r/4",
+          "pad": "C#4+F#4+A4/1@0.52",
+          "bass": "D3/2@0.52 r/4 D2/4@0.44",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "Dmaj7"
+        }
+      ]
+    },
+    {
+      "id": "hold",
+      "name": "Hold: the marimba sends the dots back",
+      "bars": [
+        {
+          "ep": "C#5/8@0.5;staccato C#5/8@0.4;staccato r/2.",
+          "marimba": "r/2. C#6/8@0.4;staccato C#6/8@0.34;staccato",
+          "pad": "C#4+F#4+G#4/1@0.44",
+          "bass": "C#2/2.@0.54 r/4",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "key={F# major} C#sus4"
+        },
+        {
+          "ep": "D#5/8@0.54;staccato D#5/8@0.44;staccato r/2.",
+          "marimba": "r/2 C#6/8@0.42;staccato C#6/8@0.36;staccato r/4",
+          "pad": "B3+D#4+F#4/1@0.38",
+          "bass": "C#2/2.@0.5 r/4",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "B/C#"
+        },
+        {
+          "ep": "F#5/8@0.58;staccato F#5/8@0.48;staccato r/2.",
+          "marimba": "r/4 r/8 C#6/8@0.44;staccato C#6/8@0.38;staccato r/8 r/4",
+          "pluck": "G#3/8@0.51 r/8 C#4/8@0.38 r/8 F#4/8@0.46 r/8 C#4/8@0.41 r/8",
+          "bass": "C#2/4.@0.54 C#2/8@0.4 r/4 C#2/4@0.46",
+          "kick": "silent",
+          "shaker": "drums steps=0.3,0,0.16,0,0.24,0,0.16,0,0.28,0,0.16,0,0.24,0,0.18,0",
+          "bar": "C#sus4"
+        },
+        {
+          "ep": "G#5/4.@0.68 F#5/8@0.58 E#5/4@0.56 D#5/4@0.54",
+          "pluck": "G#3/8@0.62 C#4/8@0.38 E#4/8@0.46 C#4/8@0.5 G#3/8@0.56 C#4/8@0.4 E#4/8@0.51 B4/8@0.43",
+          "bass": "C#2/4.@0.6 C#2/8@0.44 D#2/4@0.52 E#2/4@0.58",
+          "kick": "drums steps=0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.34,0,0.16,0.08,0.28,0,0.18,0,0.32,0,0.2,0.12,0.3,0.12,0.24,0.16",
+          "bar": "C#7"
+        }
+      ]
+    },
+    {
+      "id": "ret",
+      "name": "Return: both pairs, and home",
+      "bars": [
+        {
+          "ep": "C#5/8@0.68;staccato C#5/8@0.56;staccato r/4 r/8 D#5/8@0.56 F#5+C#5/4@0.68;chordVel=0.42",
+          "marimba": "r/4 C#6/8@0.5;staccato C#6/8@0.42;staccato r/2",
+          "pluck": "F#3/8@0.67 r/8 G#4/8@0.5 C#4/8@0.53 A#4/8@0.6 r/8 r/8 G#4/8@0.46",
+          "pad": "A#3+C#4+F#4/1@0.44",
+          "bass": "F#2/4.@0.7 F#2/8@0.48 r/8 C#3/8@0.5 F#2/4@0.56",
+          "kick": "drums steps=0.6,0,0,0,0,0,0,0,0.46,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.34,0,0.16,0.08,0.28,0,0.18,0,0.32,0,0.16,0.08,0.28,0,0.2,0.1",
+          "bar": "F#add9"
+        },
+        {
+          "ep": "G#5+E#5+C#5/2.@0.78;chordVel=0.44,0.42 r/4",
+          "pluck": "G#3/8@0.67 C#4/8@0.41 E#4/8@0.5 C#4/8@0.53 G#4/8@0.6 E#4/16@0.43 C#4/16@0.35 G#4/8@0.55 C#4/8@0.46",
+          "pad": "G#3+C#4+E#4/1@0.46",
+          "bass": "E#2/4.@0.66 E#2/8@0.46 r/8 G#2/8@0.48 E#2/4@0.54",
+          "kick": "drums steps=0.6,0,0,0,0,0,0.34,0,0.46,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.34,0,0.16,0.08,0.28,0,0.18,0,0.32,0,0.16,0.08,0.28,0,0.2,0.1",
+          "bar": "C#/E#"
+        },
+        {
+          "ep": "C#5/8@0.66;staccato C#5/8@0.54;staccato r/4 r/8 F#5/8@0.6 A#5+F#5/4@0.8;chordVel=0.46",
+          "marimba": "r/4 C#6/8@0.5;staccato C#6/8@0.42;staccato r/2",
+          "pluck": "F#3/8@0.67 F#4/8@0.41 r/8 C#4/8@0.53 A#4/8@0.6 F#4/8@0.43 r/8 C#4/8@0.46",
+          "pad": "F#3+C#4+F#4/1@0.46",
+          "bass": "D#2/4.@0.68 D#2/8@0.46 r/8 A#2/8@0.5 D#2/4@0.56",
+          "kick": "drums steps=0.6,0,0,0,0,0,0,0,0.46,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.34,0,0.16,0.08,0.28,0,0.18,0,0.32,0,0.16,0.08,0.28,0,0.2,0.1",
+          "bar": "D#m7"
+        },
+        {
+          "ep": "G#5/4.@0.72 F#5/8@0.58 D#5+A#4/4@0.56;chordVel=0.4 r/4",
+          "marimba": "r/2. C#6/8@0.46;staccato C#6/8@0.38;staccato",
+          "pluck": "F#3/8@0.67 r/8 D#4/8@0.5 B3/8@0.53 A#4/8@0.6 B3/8@0.43 D#4/8@0.55 A#4/8@0.46",
+          "pad": "F#3+B3+D#4/2@0.46 F#3+C#4+D#4/2@0.44",
+          "bass": "B1/4.@0.68 B1/8@0.46 r/4 F#2/8@0.52 B1/8@0.5",
+          "kick": "drums steps=0.6,0,0,0,0,0,0.34,0,0.46,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.34,0,0.16,0.08,0.28,0,0.18,0,0.32,0,0.2,0.12,0.3,0.12,0.24,0.16",
+          "bar": "Bmaj7"
+        },
+        {
+          "ep": "C#5/8@0.66;staccato C#5/8@0.56;staccato r/8 D#5/8@0.58 F#5/8@0.64 G#5/8@0.7 A#5/8@0.76 B5/8@0.8",
+          "pluck": "F#3/8@0.67 C#4/8@0.41 F#4/8@0.5 C#4/8@0.53 F#3/8@0.67 B3/8@0.41 D#4/8@0.5 B3/8@0.53",
+          "pad": "F#3+A#3+C#4/2@0.48 F#3+B3+D#4/2@0.5",
+          "bass": "A#1/4.@0.68 A#1/8@0.48 B1/4.@0.66 B1/8@0.5",
+          "kick": "drums steps=0.6,0,0,0,0,0,0.34,0,0.46,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.34,0,0.16,0.08,0.28,0,0.18,0,0.32,0,0.16,0.08,0.28,0,0.2,0.1",
+          "bar": "F#/A# Bmaj7@3"
+        },
+        {
+          "ep": "C#6+F#5/4.@0.88;chordVel=0.48 B5/8@0.76 A#5+E#5/4@0.72;chordVel=0.44 G#5/4@0.66",
+          "pluck": "G#3/8@0.69 C#4/8@0.42 F#4/8@0.52 C#4/8@0.55 B4/8@0.69 E#4/8@0.42 C#4/8@0.52 E#4/8@0.55",
+          "pad": "G#3+C#4+F#4/2@0.54 G#3+B3+E#4/2@0.5",
+          "bass": "C#2/4.@0.7 C#2/8@0.48 G#1/4@0.56 C#2/4@0.6",
+          "kick": "drums steps=0.6,0,0,0,0,0,0,0,0.46,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.34,0,0.16,0.08,0.28,0,0.18,0,0.32,0,0.16,0.08,0.28,0,0.2,0.1",
+          "bar": "C#sus4 C#7@3"
+        },
+        {
+          "ep": "F#5+C#5+A#4/8@0.72;staccato;chordVel=0.46,0.46 F#5+C#5+A#4/8@0.6;staccato;chordVel=0.4,0.4 r/2.",
+          "marimba": "C#6/8@0.52;staccato C#6/8@0.44;staccato r/2.",
+          "pluck": "F#3/8@0.6 r/8 F#4/8@0.45 C#4/8@0.48 A#4/8@0.54 r/8 r/4",
+          "pad": "F#3+A#3+C#4/2.@0.44 r/4",
+          "bass": "F#2/2@0.66 r/2",
+          "kick": "drums steps=0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "shaker": "drums steps=0.3,0,0.16,0,0.24,0,0.16,0,0.28,0,0.16,0,0.24,0,0.18,0",
+          "bar": "F#"
+        },
+        {
+          "pluck": "F#3/8@0.55 r/8 B3/8@0.41 D#4/8@0.44 B3/8@0.5 r/8 D#4/8@0.45 F#4/8@0.38",
+          "bass": "C#2/4.@0.54 C#2/8@0.4 r/8 C#2/8@0.44 D#2/8@0.48 E#2/8@0.52",
+          "kick": "silent",
+          "shaker": "silent",
+          "bar": "B/C#"
+        }
+      ]
+    }
+  ]
+}

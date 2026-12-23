@@ -1,0 +1,172 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Unsent Window",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 60, "key": "B minor", "timeSig": [4, 4]},
+  "seed": 600101,
+  "form": ["intro", "a", "b", "r"],
+  "tracks": [
+    {"id": "sax", "name": "Main melody (alto saxophone)", "kind": "notes", "instrument": {"preset": "saxophone", "params": {"brightness": 0.4, "release": 0.22, "vibrato": 0.7}}, "mix": {"gainDb": 9.336, "pan": 0, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "guitarra", "name": "Guitarra portuguesa (the answer)", "kind": "notes", "instrument": {"preset": "mandolin", "params": {"brightness": 0.5, "decay": 2.2, "release": 0.18, "detune": 2}}, "mix": {"gainDb": 6.836, "pan": 0.34, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "viola", "name": "First nylon guitar (thumb and rolled chords)", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.45, "decay": 1.6, "release": 0.35}}, "mix": {"gainDb": 6.836, "pan": -0.3, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "segunda", "name": "Second nylon guitar (the running figure)", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.45, "decay": 1.6, "release": 0.35}}, "mix": {"gainDb": 6.836, "pan": 0.16, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.18, "decay": 6, "release": 0.2, "cutoff": 1100}}, "mix": {"gainDb": 6.836, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2, "preDelayMs": 22, "damping": 0.55, "wet": 0.22},
+    "driveDb": 0,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: the guitar's words",
+      "bars": [
+        {
+          "guitarra": "F#5/16@0.31 G5/16@0.34 F#5/8@0.32 D5/8@0.34 C#5/8@0.35 B4/2@0.38",
+          "viola": "r/2 r/8. F#3/16@0.19 B3+D4/8@0.13;chordVel=0.24 F#3/8@0.19 v2: B2/2@0.28 F#2/2@0.19",
+          "bar": "Bm"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the reed climbs, holds and falls a fourth; the guitar completes each line",
+      "bars": [
+        {
+          "sax": "r/8 F#4/8@0.43;(1 B4/8.@0.47 C#5/16@0.45 D5/2~@0.59",
+          "viola": "r/8. F#3/16@0.21 B3+D4/8@0.15;chordVel=0.28 F#3/8@0.21 r/8. B3/16@0.13 D4+F#4/8@0.25;chordVel=0.27 B3/8@0.13 v2: B2/2@0.31 F#2/2@0.2",
+          "bar": "Bm"
+        },
+        {
+          "sax": "D5/8@0.58 A#4/4.@0.48;1) r/2",
+          "guitarra": "r/2 F#5/16@0.32 G5/16@0.34 F#5/8@0.33 E5/8@0.33 C#5/8@0.34",
+          "viola": "r/8. F#3/16@0.21 C#4+E4/8@0.23;chordVel=0.22 F#3/8@0.2 r/4 A#3+E4/4@0.11;chordVel=0.17 v2: A#2/2.@0.24 C#3/4@0.37",
+          "bar": "F#7/A#"
+        },
+        {
+          "sax": "r/8 F#4/16@0.46;(1 G4/16@0.49 A#4/8.@0.52 C#5/16@0.49 E5/2~@0.63",
+          "guitarra": "A#4/4@0.3 r/2.",
+          "viola": "r/8. F#3/16@0.23 A#3+E4/8@0.15;chordVel=0.24 F#3/8@0.2 r/8 A#3/8@0.13 C#4+F#4/8@0.26;chordVel=0.31 A#3/8@0.14 v2: C#3/2@0.44 F#2/2@0.24",
+          "bass": "C#2/2.@0.35 F#1/4@0.31",
+          "bar": "F#7/C#"
+        },
+        {
+          "sax": "E5/8@0.63 B4/4.@0.52;1) r/2",
+          "guitarra": "r/2 F#5/16@0.34 G5/16@0.37 F#5/8@0.35 D5/8@0.43 C#5/8@0.4",
+          "viola": "r/8. F#3/16@0.22 B3+D4/8@0.16;chordVel=0.3 F#3/8@0.22 r/4 F#3+B3/4@0.21;chordVel=0.16 v2: B2/2@0.34 A2/4.@0.13 F#2/8@0.2",
+          "bass": "B1/2@0.38 A1/2@0.36",
+          "bar": "Bm Bm/A@3"
+        },
+        {
+          "sax": "r/8 B4/8@0.58;(1 E5/8.@0.59 F#5/16@0.61 G5/4.@0.81 F#5/16@0.69 G5/16~@0.78",
+          "guitarra": "B4/4@0.41 r/2.",
+          "viola": "r/16 B3/16@0.15 E4/16@0.24 G4/16@0.33 E4/8@0.25 B3/8@0.17 r/16 G3/16@0.18 C#4/16@0.27 E4/16@0.29 C#4/8@0.29 G3/8@0.17 v2: G2/2@0.23 A2/2@0.17",
+          "bass": "G1/2@0.45 A1/4.@0.47 A1/8@0.35",
+          "bar": "Em/G A7@3"
+        },
+        {
+          "sax": "G5/8@0.82 D5/4.@0.63;1) r/2",
+          "guitarra": "r/2 D5+F#5/16@0.3;chordVel=0.3 E5+G5/16@0.33;chordVel=0.35 D5+F#5/8@0.31;chordVel=0.31 A4+D5/8@0.32;chordVel=0.34 A4/8@0.39",
+          "viola": "r/16 A3/16@0.14 D4/16@0.3 F#4/16@0.32 D4/8@0.32 A3/8@0.14 r/4 A3+D4/4@0.14;chordVel=0.3 v2: D3/2@0.52 D3/8@0.44 r/8 E3/8@0.33 F#3/8@0.29",
+          "bass": "D2/2.@0.46 F#2/4@0.23",
+          "bar": "D"
+        },
+        {
+          "sax": "F#5/4.@0.78;(1 E5/16@0.61 D5/16@0.57 E5/8.@0.69 D5/16@0.55 B4/4@0.56",
+          "viola": "r/8 B3+D4+F#4/4.@0.14;arp=up;chordVel=0.24,0.27 r/8 G3+B3+E4/4.@0.16;arp=up;chordVel=0.14,0.2 v2: G2/2@0.23 C#3/2@0.45",
+          "bass": "G1/2@0.43 C#2/2@0.4",
+          "bar": "Gmaj7 C#m7b5@3"
+        },
+        {
+          "sax": "C#5/2.@0.5;1) r/4",
+          "guitarra": "r/2 F#5/16@0.28 G5/16@0.32 F#5/8@0.28 r/4",
+          "viola": "F#2+C#3+F#3+A#3+E4/2@0.17;arp=up;chordVel=0.35,0.2,0.12,0.19 A#3+E4/4@0.11;chordVel=0.17 r/4",
+          "bass": "F#1/2.@0.33 r/4",
+          "bar": "tempoAt=120:54 F#7"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: roles exchanged, in the major; the reed's one high note",
+      "bars": [
+        {
+          "sax": "B4/4.@0.5;(1 C5/16@0.54 B4/16@0.47 G4/8@0.45 F#4/8@0.42 E4/4@0.42",
+          "segunda": "D3/16@0.34 G3/16@0.1 B3/16@0.1 D4/16@0.18 B3/16@0.09 G3/16@0.1 D4/16@0.18 B3/16@0.1 E3/16@0.24 B3/16@0.09 D4/16@0.18 B3/16@0.09 G3/16@0.11 B3/16@0.09 D4/16@0.16 B3/16@0.09",
+          "bass": "G1/2@0.31 E2/2@0.2",
+          "bar": "tempo=63 G Em7@3"
+        },
+        {
+          "sax": "F#4/2.@0.47;1) r/4",
+          "guitarra": "r/8 A4/8@0.48 D5/8.@0.47 E5/16@0.44 F#5/4.@0.48 C#5/8@0.45",
+          "segunda": "D3/16@0.36 A3/16@0.08 D4/16@0.2 E4/16@0.15 D4/16@0.18 A3/16@0.08 E4/16@0.14 D4/16@0.17 A3/16@0.1 D4/16@0.16 E4/16@0.14 D4/16@0.17 A3/8@0.09 F#3/8@0.15",
+          "bass": "F#2/2.@0.21 D2/4@0.23",
+          "bar": "D/F#"
+        },
+        {
+          "sax": "C#5/4.@0.58;(1 D5/16@0.63 C#5/16@0.56 A4/8@0.6 G4/8@0.55 F#4/4@0.59;1)",
+          "segunda": "E3/16@0.35 G3/16@0.16 C#4/16@0.23 E4/16@0.24 C#4/16@0.24 G3/16@0.15 E4/16@0.24 C#4/16@0.23 A2/16@0.14 E3/16@0.29 G3/16@0.17 C#4/16@0.28 F#3/16@0.26 A3/16@0.12 D4/16@0.3 A3/16@0.13",
+          "bass": "A1/2.@0.43 F#2/4@0.25",
+          "bar": "tempo=64 A7 D/F#@4"
+        },
+        {
+          "sax": "r/8 A4/8@0.61;(1 D5/8@0.62 F#5/8@0.73 A5/4@0.86 G5/16@0.83 F#5/16@0.76 C#5/8@0.59;1)",
+          "guitarra": "r/2 F#5+D6/4@0.29;arp=up;chordVel=0.31 r/4",
+          "viola": "D3+A3+D4+F#4/2.@0.38;arp=up;chordVel=0.12,0.24,0.26 A#2+F#3+C#4+E4/4@0.15;arp=up;chordVel=0.19,0.19,0.19",
+          "segunda": "r/16 A3/16@0.13 D4/16@0.28 F#4/16@0.29 D4/16@0.26 A3/16@0.12 D4/16@0.27 F#4/16@0.3 A3/16@0.14 D4/16@0.29 F#4/16@0.28 D4/16@0.24 r/4",
+          "bass": "D2/2@0.42 A1/4@0.4 A#1/4@0.42",
+          "bar": "tempoAt=144:58 D F#7/A#@4"
+        }
+      ]
+    },
+    {
+      "id": "r",
+      "name": "Return: the two together, then the unfinished note, then the reed alone",
+      "bars": [
+        {
+          "sax": "r/8 F#4/8@0.43;(1 B4/8.@0.48 C#5/16@0.46 D5/4@0.59 E5/16@0.54 D5/16@0.48 C#5/16@0.47 D5/16~@0.51",
+          "guitarra": "r/8 F#5/8@0.31 B5/8.@0.29 C#6/16@0.27 D6/2~@0.34",
+          "viola": "r/8. F#3/16@0.2 B3+D4/8@0.14;chordVel=0.26 F#3/8@0.18 r/8. B3/16@0.12 D4+F#4/8@0.22;chordVel=0.25 B3/8@0.14 v2: B2/2@0.3 F#2/2@0.19",
+          "bass": "B1/2.@0.34 F#1/4@0.31",
+          "bar": "tempo=60 Bm"
+        },
+        {
+          "sax": "D5/8@0.56 A#4/4.@0.54;1) r/2",
+          "guitarra": "D6/8@0.36 A#5/4.@0.3 r/2",
+          "viola": "r/8. F#3/16@0.24 C#4+E4/8@0.25;chordVel=0.24 F#3/8@0.21 r/2 v2: A#2/2@0.23 F#2/2@0.19",
+          "segunda": "r/2 F#4/16@0.39 G4/16@0.38 F#4/8@0.39 E4/8@0.3 C#4/8@0.33",
+          "bass": "A#1/2@0.38 r/4 C#2/4@0.3",
+          "bar": "F#7/A#"
+        },
+        {
+          "sax": "r/8 B4/8@0.61;(1 E5/8.@0.64 F#5/16@0.69 G5/2~@0.88",
+          "guitarra": "r/2 r/8 B4/16@0.39 E5/16@0.39 G5/8@0.34 B5/8@0.33",
+          "viola": "r/16 G3/16@0.17 B3/16@0.18 E4/16@0.24 B3/8@0.17 G3/8@0.16 r/16 G3/16@0.15 B3/16@0.17 E4/16@0.24 G4/8@0.3 E4/8@0.23 v2: E2/2@0.25 D3/2@0.48",
+          "bass": "E2/2@0.33 D2/2@0.41",
+          "bar": "Em Em/D@3"
+        },
+        {
+          "sax": "G5/4@0.87 E5/8@0.72 C5/8@0.68 A#4/4.@0.65;1) r/8",
+          "guitarra": "C6/4@0.34 G5/4@0.32 r/2",
+          "viola": "C3+G3+C4+E4/2@0.39;arp=up;chordVel=0.22,0.27,0.29 F#2+C#3+F#3+A#3+E4/4.@0.16;arp=up;chordVel=0.34,0.19,0.12,0.19 r/8",
+          "bass": "C2/2@0.44 F#1/4.@0.38 r/8",
+          "bar": "tempoAt=48:57,96:50,144:46 C F#7@3"
+        },
+        {
+          "sax": "F#4/16@0.5;(1 G4/16@0.55 F#4/8@0.49 D4/8@0.47 C#4/8@0.46 B3/4.@0.5;1) r/8",
+          "guitarra": "r/2 r/4 F#5/16@0.27 G5/16@0.3 F#5/8@0.27",
+          "viola": "r/2 B2+F#3+B3+D4/2@0.15;arp=up;chordVel=0.14,0.1,0.17",
+          "bass": "r/2 B1/2@0.16",
+          "bar": "tempo=50 tempoAt=96:54,144:38 Bm"
+        }
+      ]
+    }
+  ]
+}

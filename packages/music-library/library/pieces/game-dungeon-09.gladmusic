@@ -1,0 +1,238 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Missing Ratchet",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 86, "key": "Eb minor", "timeSig": [4, 4]},
+  "seed": 860909,
+  "form": ["wheel", "open", "whole", "shed"],
+  "tracks": [
+    {"id": "mar", "name": "Main melody: marimba", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.5, "decay": 2, "release": 0.3, "noise": 0.04}}, "mix": {"gainDb": 0.652, "pan": -0.05, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "flute", "name": "Flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"release": 0.18, "brightness": 0.45, "breath": 0.1}}, "mix": {"gainDb": -1.348, "pan": 0.18, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "pizz", "name": "Plucked strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.45}}, "mix": {"gainDb": -5.348, "pan": 0.34, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "org", "name": "Low organ", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 2, "d8": 8, "d4": 4, "d223": 0, "d2": 1, "attack": 0.04, "release": 0.25}}, "mix": {"gainDb": -0.348, "pan": -0.12, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "pad", "name": "Hollow pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 8, "harmonics": 5, "rolloff": 1.5, "attack": 0.35, "release": 0.9}}, "mix": {"gainDb": -24.848, "pan": -0.35, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "wood", "name": "Woodblock", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"size": 9, "decay": 1.6, "brightness": 0.2}}, "mix": {"gainDb": 1.652, "pan": 0.42, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "timp", "name": "Timpani", "kind": "notes", "instrument": {"preset": "timpani", "params": {"brightness": 0.35}}, "mix": {"gainDb": -3.848, "pan": 0.05, "reverbSend": 0.35, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.4, "preDelayMs": 24, "damping": 0.45, "wet": 0.45},
+    "driveDb": 1.5,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "wheel",
+      "name": "The wheel: three teeth up, a hole, a slip",
+      "bars": [
+        {
+          "mar": "Eb5/8@0.6 F5/8@0.55 Gb5/4@0.74 r/8 Bb4/8@0.54 Bb4/16@0.4 Cb5/16@0.44 Db5/8@0.5",
+          "org": "Eb2+Bb2/1@0.42",
+          "wood": "C4/8@0.42 C4/8@0.24 C4/8@0.34 C4/8@0.22 C4/8@0.66 r/8 C4/8@0.32 r/8",
+          "bar": "Ebm"
+        },
+        {
+          "mar": "F5/8@0.63 Gb5/8@0.58 Ab5/4@0.78 r/8 Cb5/8@0.56 Cb5/16@0.42 Db5/16@0.46 Eb5/8@0.53",
+          "org": "Eb2+Cb3/1@0.44",
+          "wood": "C4/8@0.38 r/8 C4/8@0.34 C4/8@0.22 C4/8@0.66 r/8 C4/8@0.32 C4/8@0.22",
+          "bar": "Abm6/Eb"
+        },
+        {
+          "mar": "Gb5/8@0.67 Ab5/8@0.62 Bb5/4@0.84 r/8 Db5/8@0.6 Db5/16@0.46 Eb5/16@0.51 F5/8@0.6",
+          "pizz": "Gb2/8@0.6;pizz r/8 r/8 Bb3+Db4/8@0.42 Db3/8@0.58 r/8 Bb3+Db4/8@0.44 r/8",
+          "org": "Gb2+Db3/1@0.47",
+          "wood": "C4/8@0.42 C4/8@0.24 C4/8@0.34 C4/8@0.22 C4/8@0.68 r/8 C4/8@0.34 r/8",
+          "bar": "Gb"
+        },
+        {
+          "mar": "Cb6/4.@0.92 Bb5/8@0.74 Ab5/8@0.7 F5/8@0.62 D5/4@0.58",
+          "pizz": "Cb3/8@0.62 r/8 Gb3+Bb3+Eb4/8@0.46 r/8 Bb2/8@0.56 r/8 F3+Ab3/8@0.42 Bb2/8@0.4",
+          "org": "Cb2+Gb2/2@0.5 Bb1+F2/2@0.46",
+          "wood": "C4/8@0.44 r/8 C4/8@0.32 r/8 C4/8@0.4 C4/8@0.24 C4/16@0.3 C4/16@0.22 C4/8@0.36",
+          "bar": "Cbmaj7 Bb7@3"
+        },
+        {
+          "mar": "Eb5/8@0.66 F5/8@0.61 Bb4+Gb5/4@0.7 r/8 Bb4/8@0.58 Bb4/16@0.44 Cb5/16@0.48 Db5/8@0.54",
+          "pizz": "Eb2/8@0.62 r/8 r/8 Gb3+Bb3/8@0.44 Bb2/8@0.6 r/8 Gb3+Bb3/8@0.46 Bb2/8@0.38",
+          "org": "Eb2+Bb2/1@0.46",
+          "pad": "Gb3+Bb3+Eb4/1@0.4",
+          "wood": "C4/8@0.42 C4/8@0.24 C4/8@0.34 C4/8@0.22 C4/8@0.68 r/8 C4/8@0.34 r/8",
+          "bar": "Ebm"
+        },
+        {
+          "mar": "E5/8@0.7 Gb5/8@0.64 Cb5+Ab5/4@0.74 r/8 Cb5/8@0.6 Cb5/16@0.46 Db5/16@0.5 Eb5/8@0.57",
+          "pizz": "E2/8@0.64 r/8 Ab3+Cb4/8@0.42 r/8 Cb3/8@0.62 r/8 Ab3+Cb4/8@0.46 r/8",
+          "org": "E2+Cb3/1@0.48",
+          "pad": "Ab3+Cb4+Eb4/1@0.45",
+          "wood": "C4/8@0.38 r/8 C4/8@0.34 C4/8@0.22 C4/8@0.7 r/8 C4/8@0.34 C4/8@0.22",
+          "bar": "Fbmaj7"
+        },
+        {
+          "mar": "Gb5/8@0.74 Ab5/8@0.69 Db5+Bb5/4@0.8 r/8 D5/8@0.67 D5/16@0.52 Eb5/16@0.57 F5/8@0.66",
+          "pizz": "Bb2/8@0.66 r/8 Gb3+Bb3/8@0.46 r/8 D3/8@0.66 r/8 F3+Ab3/8@0.5 D3/8@0.44",
+          "org": "Bb1+Gb2/2@0.5 D2+F2/2@0.5",
+          "pad": "Gb3+Bb3+Eb4/2@0.48 F3+Ab3+D4/2@0.46",
+          "wood": "C4/8@0.44 C4/8@0.26 C4/8@0.36 C4/8@0.24 C4/8@0.72 r/8 C4/16@0.34 C4/16@0.26 C4/8@0.4",
+          "bar": "Ebm/Bb Bb7/D@3"
+        },
+        {
+          "mar": "Cb6/8@0.95 Bb5/8@0.82 Ab5/8@0.76 F5/8@0.68 Eb5/2@0.64",
+          "pizz": "Bb2/8@0.64 r/8 Ab3+D4/8@0.46 r/8 Eb3/8@0.56 Gb3/8@0.46 Bb3/8@0.5 Eb4/8@0.54",
+          "org": "Bb1+F2/2@0.5 Eb2+Bb2/2@0.44",
+          "pad": "Ab3+Cb4+D4/2@0.46 Gb3+Bb3+Eb4/2@0.4",
+          "wood": "C4/8@0.42 r/4. C4/8@0.5 r/4.",
+          "bar": "Bb7b9 Ebm@3"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "name": "The case open: the flute turns the figure over",
+      "mix": {
+        "mar": {"gainDb": -2},
+        "flute": {"gainDb": -0.5},
+        "org": {"gainDb": -1.5},
+        "pad": {"gainDb": 0.5}
+      },
+      "bars": [
+        {
+          "mar": "Cb3/8@0.5 Gb3/8@0.36 Bb3/16@0.36 Eb4/16@0.38 Gb4/8@0.46 r/8 Eb4/8@0.38 Bb3/8@0.36 Gb3/8@0.34",
+          "flute": "Db5/4.@0.62;(1 Cb5/8@0.55 Bb4/4@0.55;1) r/8 Gb5/8~@0.66;(1",
+          "org": "Cb2+Gb2/1@0.42",
+          "pad": "Gb3+Bb3+Eb4/1@0.46",
+          "bar": "Cbmaj7"
+        },
+        {
+          "mar": "Bb2/8@0.48 Gb3/8@0.34 Bb3/16@0.34 Db4/16@0.36 Gb4/8@0.42 r/8 Bb3/16@0.38 Db4/16@0.42 F4/8@0.46 Gb4/8@0.5",
+          "flute": "Gb5/4@0.68 F5/8@0.6 Eb5/8@0.57 Db5/4.@0.58;1) r/8",
+          "org": "Bb1+Gb2/1@0.42",
+          "pad": "Gb3+Bb3+Db4/1@0.46",
+          "wood": "r/2 C4/8@0.4 r/4.",
+          "bar": "Gb/Bb"
+        },
+        {
+          "mar": "Ab2/8@0.52 Eb3/8@0.38 Gb3/16@0.38 Cb4/16@0.4 Eb4/8@0.48 r/8 Gb4/8@0.44 Eb4/8@0.4 Cb4/8@0.36",
+          "flute": "Eb5/4.@0.68;(1 Db5/8@0.6 Cb5/4@0.6;1) r/8 Ab5/8~@0.73;(1",
+          "org": "Ab1+Eb2/1@0.45",
+          "pad": "Gb3+Cb4+Eb4/1@0.5",
+          "bar": "Abm7"
+        },
+        {
+          "mar": "Db3/8@0.5 Ab3/8@0.38 Cb4/16@0.38 F4/16@0.4 Ab4/8@0.46 r/8 Cb4/16@0.42 F4/16@0.46 Ab4/8@0.5 Cb5/8@0.54",
+          "flute": "Ab5/4@0.75 Gb5/8@0.66 F5/8@0.62 Eb5/4.@0.64;1) r/8",
+          "org": "Db2+Ab2/1@0.46",
+          "pad": "Ab3+Cb4+F4/1@0.5",
+          "wood": "r/2 C4/8@0.42 r/4 C4/8@0.26",
+          "bar": "Db7"
+        },
+        {
+          "mar": "E3/8@0.56 Cb4/8@0.42 Eb4/16@0.42 Gb4/16@0.45 Ab4/8@0.52 r/8 Eb4/8@0.46 Gb4/16@0.46 Ab4/16@0.5 Cb5/8@0.56",
+          "flute": "Gb5/4.@0.74;(1 E5/8@0.66 Eb5/4@0.66;1) r/8 Cb6/8~@0.82;(1",
+          "pizz": "E2/8@0.52 r/4. Cb3/8@0.5 r/4 Cb3/8@0.42",
+          "org": "E2+Cb3/1@0.5",
+          "pad": "Ab3+Cb4+Eb4/1@0.54",
+          "wood": "C4/8@0.36 r/4. C4/8@0.46 r/8 C4/8@0.3 r/8",
+          "bar": "Fbmaj7"
+        },
+        {
+          "mar": "Bb3/8@0.54 Eb4/8@0.5 F4/8@0.53 Ab4/8@0.56 D4/8@0.56 F4/8@0.6 Ab4/16@0.62 Bb4/16@0.65 Cb5/16@0.68 D5/16@0.71",
+          "flute": "Cb6/4@0.84 Bb5/8@0.72 Ab5/8@0.68 F5/4.@0.64;1) r/8",
+          "pizz": "Bb2/8@0.56 r/4. Bb2/8@0.56 r/8 Bb2/8@0.6 Bb2/8@0.66",
+          "org": "Bb1+F2/1@0.52",
+          "pad": "Ab3+Bb3+Eb4/2@0.52 Ab3+Bb3+D4/2@0.56",
+          "wood": "C4/8@0.38 r/8 C4/8@0.32 C4/8@0.26 C4/8@0.44 C4/8@0.36 C4/16@0.36 C4/16@0.42 C4/16@0.5 C4/16@0.58",
+          "timp": "r/4 Bb2/4@0.18;trem=3 Bb2/4@0.27;trem=3 Bb2/4@0.39;trem=3",
+          "bar": "Bb7sus4 Bb7@3"
+        }
+      ]
+    },
+    {
+      "id": "whole",
+      "name": "The tooth in place: the climb goes on, and the spring breaks",
+      "mix": {"flute": {"gainDb": -1}},
+      "bars": [
+        {
+          "mar": "Eb4+Eb5/8@0.84 F4+F5/8@0.78 Gb4+Gb5/4@0.92 Ab4+Ab5/8@0.84 Bb4+Bb5/4@0.94 Gb4+Gb5/8@0.72",
+          "flute": "r/2 Ab5/8@0.76;(1 Bb5/4.@0.82;1)",
+          "pizz": "Eb2+Eb3/8@0.84 r/8 Gb3+Bb3/8@0.58 Bb2/8@0.52 Eb3/8@0.74 r/8 Gb3+Bb3/8@0.6 Eb3/8@0.52",
+          "org": "Eb2+Bb2+Eb3/1@0.62",
+          "pad": "Gb3+Bb3+Eb4/1@0.58",
+          "wood": "C4/8@0.5 C4/16@0.3 C4/16@0.26 C4/8@0.42 C4/8@0.28 C4/8@0.8 C4/16@0.32 C4/16@0.28 C4/8@0.44 C4/8@0.3",
+          "timp": "Eb3/4@0.92 r/4 Bb2/4@0.66 r/4",
+          "bar": "Ebm"
+        },
+        {
+          "mar": "F4+F5/8@0.86 Gb4+Gb5/8@0.8 Ab4+Ab5/4@0.94 Bb4+Bb5/8@0.86 Cb5+Cb6/4@0.96 Ab4+Ab5/8@0.74",
+          "flute": "r/2 Bb5/8@0.8;(1 Cb6/4.@0.86;1)",
+          "pizz": "F2+F3/8@0.86 r/8 Ab3+Cb4/8@0.6 Cb3/8@0.54 F3/8@0.76 r/8 Ab3+Cb4/8@0.62 F3/8@0.54",
+          "org": "F2+Cb3+Eb3/1@0.64",
+          "pad": "Ab3+Cb4+Eb4/1@0.6",
+          "wood": "C4/8@0.5 C4/16@0.3 C4/16@0.26 C4/8@0.42 C4/8@0.28 C4/8@0.82 C4/8@0.32 C4/8@0.44 C4/16@0.34 C4/16@0.3",
+          "timp": "F2/4@0.86 r/2 F2/8@0.52 F2/8@0.62",
+          "bar": "Fm7b5"
+        },
+        {
+          "mar": "Gb4+Gb5/8@0.89 Ab4+Ab5/8@0.84 Bb4+Bb5/4@0.97 Cb5+Cb6/8@0.89 Db5+Db6/4@1 Bb4+Bb5/8@0.8",
+          "flute": "r/2 Cb6/8@0.84;(1 Db6/4.@0.92",
+          "pizz": "Gb2+Gb3/8@0.88 r/8 Bb3+Db4/8@0.62 Db3/8@0.56 Gb3/8@0.78 r/8 Bb3+Db4/8@0.64 Db3/8@0.58",
+          "org": "Gb2+Db3+Gb3/1@0.67",
+          "pad": "Bb3+Db4+Gb4/1@0.62",
+          "wood": "C4/8@0.52 C4/16@0.32 C4/16@0.28 C4/8@0.44 C4/8@0.3 C4/8@0.84 C4/16@0.34 C4/16@0.3 C4/8@0.46 C4/8@0.36",
+          "timp": "Gb2/4@0.9 r/4 Gb2/4@0.68 r/4",
+          "bar": "Gb"
+        },
+        {
+          "mar": "Eb5+Eb6/4.@1 Cb5+Cb6/8@0.9 Bb5/16@0.9 Ab5/16@0.84 F5/16@0.8 D5/16@0.74 Cb5/16@0.7 Bb4/16@0.64 Ab4/16@0.58 F4/16@0.52",
+          "flute": "Eb6/2@0.96 D6/4@0.8;1) r/4",
+          "pizz": "E2+E3/8@0.9 r/8 Ab3+Cb4/8@0.6 r/8 Bb2/8@0.82 r/4.",
+          "org": "E2+Cb3+E3/2@0.68 Bb1+F2+D3/4@0.6 r/4",
+          "pad": "Ab3+Cb4+Eb4/2@0.62 Ab3+Cb4+D4/2@0.56",
+          "wood": "C4/8@0.54 r/8 C4/8@0.42 r/8 C4/16@0.78 r/16 C4/16@0.5 C4/16@0.42 r/16 C4/16@0.36 r/8",
+          "timp": "E2/4@0.95 r/4 Bb2/4@0.88 r/4",
+          "bar": "Fbmaj7 Bb7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "shed",
+      "name": "Six teeth, four, two, one",
+      "mix": {"pad": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "mar": "Eb4/8@0.6 F4/8@0.54 Gb4/4@0.68 r/8 Bb3/8@0.52 Bb3/16@0.38 Cb4/16@0.4 r/8",
+          "org": "Eb2+Bb2/1@0.46",
+          "pad": "Gb3+Bb3+Eb4/1@0.46",
+          "wood": "C4/8@0.46 r/8 r/16 C4/16@0.34 r/8 C4/8@0.62 r/16 C4/16@0.3 r/4",
+          "timp": "Eb3/4@0.46 r/2.",
+          "bar": "Ebm"
+        },
+        {
+          "mar": "F4/8@0.54 Gb4/8@0.48 Ab4/4@0.62 r/8 Cb4/8@0.48 r/4",
+          "org": "Eb2+Cb3/1@0.42",
+          "pad": "Ab3+Cb4+Eb4/1@0.42",
+          "wood": "r/8 r/16 C4/16@0.42 r/4 r/8 r/16 C4/16@0.56 C4/16@0.34 r/16 r/8",
+          "bar": "Abm/Eb"
+        },
+        {
+          "mar": "Eb4/8@0.5 r/8 Gb4/4@0.58 r/2",
+          "org": "Eb2+Bb2/1@0.38",
+          "pad": "Bb3+Eb4/1@0.38",
+          "wood": "r/4 r/8 C4/16@0.3 C4/16@0.44 r/4 r/16 C4/16@0.52 r/8",
+          "bar": "Ebm"
+        },
+        {
+          "mar": "r/2 r/8 Bb3/4.@0.54",
+          "org": "Bb1+F2/1@0.36",
+          "pad": "F3+Bb3/2.@0.34 r/4",
+          "wood": "r/16 C4/16@0.36 r/8 r/4 C4/8@0.5 r/8 r/16 C4/16@0.4 r/8",
+          "bar": "Bbsus4"
+        }
+      ]
+    }
+  ]
+}

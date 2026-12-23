@@ -1,0 +1,264 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Steam at the Window",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 96, "key": "Eb major", "timeSig": [3, 4]},
+  "seed": 960308,
+  "form": ["intro", "a", "b", "r", "coda"],
+  "tracks": [
+    {"id": "clarinet", "name": "Main melody (clarinet)", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.42, "release": 0.2, "vibrato": 0.25}}, "mix": {"gainDb": 8.522, "pan": 0.02, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "guitarra", "name": "Guitarra portuguesa (drops and high curls)", "kind": "notes", "instrument": {"preset": "mandolin", "params": {"decay": 2, "release": 0.18, "detune": 4}}, "mix": {"gainDb": 9.022, "pan": 0.42, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "close", "name": "Second nylon guitar (close thirds)", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.48, "decay": 1.2, "release": 0.25}}, "mix": {"gainDb": 7.522, "pan": 0.26, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "thumb", "name": "First nylon guitar (thumb and open strings)", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.35, "decay": 1.4, "release": 0.3}}, "mix": {"gainDb": 8.522, "pan": -0.32, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "accordion", "name": "Soft accordion", "kind": "notes", "instrument": {"preset": "accordion", "params": {"attack": 0.12, "release": 0.4, "detune": 3, "brightness": 0.35}}, "mix": {"gainDb": 8.522, "pan": -0.12, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Double bass (pizzicato)", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"release": 0.3}}, "mix": {"gainDb": 8.522, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 1.9, "preDelayMs": 20, "damping": 0.55, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: the curl, on two guitars",
+      "bars": [
+        {
+          "close": "r/4 G3+Bb3/8@0.13;chordVel=0.14 F3+Ab3/8@0.2;chordVel=0.12 G3+Bb3/4@0.14;chordVel=0.15",
+          "thumb": "Eb3/2.@0.35",
+          "bar": "Eb"
+        },
+        {
+          "clarinet": "r/2 Eb4/8@0.34;(1 F4/8@0.42",
+          "close": "r/4 Ab3+C4/8@0.12;chordVel=0.23 G3+Bb3/8@0.12;chordVel=0.13 F3+Ab3/4@0.2;chordVel=0.12",
+          "thumb": "Eb3/2@0.33 Bb2/4@0.16",
+          "bar": "Ab/Eb Bb7@3"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: long note, curl, a step higher each time; the guitars answer in the rests",
+      "bars": [
+        {
+          "clarinet": "G4/2@0.57 F4/8@0.38 G4/8@0.48",
+          "close": "r/4 G3+Bb3/8@0.14;chordVel=0.15 F3+Ab3/8@0.17;chordVel=0.11 G3+Bb3/4@0.13;chordVel=0.14",
+          "thumb": "Eb3/8@0.36 Bb3/8@0.09 Eb4/2@0.19",
+          "bar": "Eb"
+        },
+        {
+          "clarinet": "Bb4/2@0.59;1) r/4",
+          "close": "r/4 Eb4+G4/8@0.23;chordVel=0.31 D4+F4/8@0.2;chordVel=0.23 Eb4+G4/4@0.23;chordVel=0.31",
+          "thumb": "C3/8@0.35 G3/8@0.12 Bb3/2@0.11",
+          "bar": "Cm7"
+        },
+        {
+          "clarinet": "Ab4/2@0.61;(1 G4/8@0.42 Ab4/8@0.52",
+          "close": "r/4 Ab3+C4/8@0.12;chordVel=0.24 G3+Bb3/8@0.12;chordVel=0.13 Ab3+C4/4@0.12;chordVel=0.23",
+          "thumb": "Ab2/8@0.17 Eb3/8@0.26 Eb4/2@0.23",
+          "bass": "Ab1/2@0.26;pizz Eb2/4@0.18",
+          "bar": "Ab"
+        },
+        {
+          "clarinet": "C5/2@0.64;1) r/4",
+          "close": "r/4 F4+Ab4/8@0.25;chordVel=0.28 Eb4+G4/8@0.2;chordVel=0.28 F4+Ab4/4@0.23;chordVel=0.26",
+          "thumb": "F2/8@0.25 C3/8@0.25 Eb3/8@0.25 Ab3/4.@0.12",
+          "bass": "F2/2@0.23 r/4",
+          "bar": "Fm7"
+        },
+        {
+          "clarinet": "Bb4/2@0.62;(1 Ab4/8@0.49 Bb4/8@0.6",
+          "close": "r/8 G3+Bb3/8@0.13;chordVel=0.13 Ab3+C4/8@0.11;chordVel=0.21 Bb3+D4/8@0.12;chordVel=0.27 Bb3+Eb4/4@0.14;chordVel=0.27",
+          "thumb": "G2/4@0.17 Eb3/2@0.31",
+          "bass": "G1/2@0.28 Bb1/4@0.24",
+          "bar": "Eb/G"
+        },
+        {
+          "clarinet": "Eb5/2.@0.86",
+          "close": "r/4 Eb4+G4/8@0.28;chordVel=0.36 D4+F4/8@0.27;chordVel=0.3 Eb4+G4/8@0.26;chordVel=0.34 F4+Ab4/8@0.29;chordVel=0.33",
+          "thumb": "C3/8@0.42 G3/8@0.16 Eb4/8@0.24 G3/8@0.14 Bb3/4@0.13",
+          "bass": "C2/2@0.32 Bb1/4@0.27",
+          "bar": "Cm7"
+        },
+        {
+          "clarinet": "D5/4@0.7 C5/8@0.61 Bb4/8@0.58 A4/8@0.55 G4/8@0.5",
+          "close": "r/2 C4+Eb4/4@0.17;chordVel=0.23",
+          "thumb": "A2/4@0.13 F3/8@0.22 C4/8@0.22 A3/4@0.11",
+          "bass": "A1/2.@0.28",
+          "bar": "F7/A"
+        },
+        {
+          "clarinet": "F4/4.@0.49;1) r/8 Eb4/8@0.4;(1 F4/8@0.48",
+          "guitarra": "r/8 Bb4+D5/8@0.16;chordVel=0.31 Ab4+C5/8@0.33;chordVel=0.28 Bb4+D5/8@0.15;chordVel=0.3 r/4",
+          "thumb": "Bb2/8@0.21 F3/8@0.2 Ab3/8@0.11 D4/8@0.23 r/4",
+          "bass": "Bb1/2@0.23 r/4",
+          "bar": "tempoAt=96:90 Bb7"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the same tune with G clouded to G flat, then the climb",
+      "bars": [
+        {
+          "clarinet": "Gb4/2@0.46 F4/8@0.32 Gb4/8@0.4",
+          "thumb": "Gb2+Db3+Bb3/2.@0.1;arp=up;chordVel=0.24,0.09",
+          "accordion": "Bb3+Db4/2.@0.14;(1;chordVel=0.19",
+          "bar": "tempo=94 Gb"
+        },
+        {
+          "clarinet": "Bb4/2@0.51;1) r/4",
+          "guitarra": "r/4 Bb5/8@0.24 Gb5/8@0.23 Db5/4@0.23",
+          "thumb": "Bb2+Gb3+Db4/2.@0.09;arp=up;chordVel=0.11,0.14",
+          "accordion": "Db4+Gb4/2.@0.18;1);chordVel=0.14",
+          "bar": "Gb/Bb"
+        },
+        {
+          "clarinet": "r/8 Bb4/8@0.42;(1 B4/8@0.44 Db5/8@0.51 Eb5/4@0.58",
+          "thumb": "B2+Gb3+Eb4/2.@0.16;arp=up;chordVel=0.14,0.17",
+          "accordion": "Eb4+Gb4/2.@0.17;(1;chordVel=0.17",
+          "bar": "tempo=96 Cbmaj7"
+        },
+        {
+          "clarinet": "Db5/4.@0.57 B4/8@0.49 Ab4/4@0.46;1)",
+          "thumb": "Db3/8@0.43 Ab3/8@0.1 B3/8@0.13 F4/8@0.2 B3/4@0.12",
+          "accordion": "B3+F4/2.@0.14;1);chordVel=0.21",
+          "bar": "Db7"
+        },
+        {
+          "clarinet": "r/8 Db5/8@0.54;(1 Eb5/8@0.65 F5/8@0.75 Gb5/4~@0.81",
+          "close": "r/4 Gb3+Bb3/8@0.24;chordVel=0.2 F3+Ab3/8@0.24;chordVel=0.15 Gb3+Bb3/4@0.23;chordVel=0.19",
+          "thumb": "Eb3/8@0.43 Bb3/8@0.13 Eb4/4@0.24 Db4/4@0.24",
+          "accordion": "Bb3+Eb4/2.@0.22;(1;chordVel=0.24",
+          "bass": "Eb2/2@0.3 Bb1/4@0.25",
+          "bar": "Ebm7"
+        },
+        {
+          "clarinet": "Gb5/4@0.88 F5/4@0.8 Eb5/4@0.72",
+          "close": "r/4 B3+Eb4/8@0.2;chordVel=0.35 Bb3+Db4/8@0.16;chordVel=0.31 B3+Eb4/4@0.21;chordVel=0.36",
+          "thumb": "Ab2/8@0.21 Eb3/8@0.33 Ab3/4@0.14 Eb3/4@0.34",
+          "accordion": "Ab3+Eb4/2.@0.28;1);chordVel=0.27",
+          "bass": "Ab1/2@0.32 Eb2/4@0.27",
+          "bar": "Abm7"
+        },
+        {
+          "clarinet": "B4/2@0.6 Bb4/8@0.52 Ab4/8@0.49",
+          "thumb": "F2/8@0.24 B2/8@0.24 Ab3/8@0.13 Eb4/4.@0.22",
+          "accordion": "Ab3+Eb4/2.@0.21;(1;chordVel=0.2",
+          "bass": "F2/2.@0.23",
+          "bar": "Fm7b5"
+        },
+        {
+          "clarinet": "F4/4.@0.43;1) r/8 Eb4/8@0.34;(1 F4/8@0.41",
+          "thumb": "Bb2+F3+Ab3/2.@0.1;arp=up;chordVel=0.14,0.09",
+          "accordion": "Ab3+D4/2@0.15;1);chordVel=0.14 r/4",
+          "bass": "Bb1/2@0.19 r/4",
+          "bar": "tempo=90 tempoAt=96:84 Bb7"
+        }
+      ]
+    },
+    {
+      "id": "r",
+      "name": "Return: G natural, all the guitars curl, the leap of a sixth",
+      "bars": [
+        {
+          "clarinet": "G4/4.@0.71 Ab4/16@0.56 G4/16@0.53 F4/8@0.49 G4/8@0.59",
+          "guitarra": "r/4 Eb5/8@0.3 D5/8@0.24 Eb5/4@0.27",
+          "close": "r/4 G3+Bb3/8@0.18;chordVel=0.2 F3+Ab3/8@0.22;chordVel=0.14 G3+Bb3/4@0.16;chordVel=0.18",
+          "thumb": "Eb3/8@0.44 Bb3/8@0.12 Eb4/4@0.24 Bb3/8@0.12 Eb3/8@0.3",
+          "bass": "Eb2/2@0.3 Bb1/4@0.23",
+          "bar": "tempo=96 Eb"
+        },
+        {
+          "clarinet": "Bb4/2@0.72;1) r/4",
+          "guitarra": "r/2 G5/8@0.32 Eb5/8@0.34",
+          "close": "r/4 Eb4+G4/8@0.27;chordVel=0.34 D4+F4/8@0.26;chordVel=0.28 Eb4+G4/4@0.25;chordVel=0.33",
+          "thumb": "C3/8@0.38 G3/8@0.15 Bb3/4@0.14 G3/4@0.16",
+          "bass": "C2/2@0.3 G1/4@0.23",
+          "bar": "Cm7"
+        },
+        {
+          "clarinet": "Ab4/2@0.71;(1 G4/8@0.55 Ab4/8@0.62",
+          "close": "r/4 Ab3+C4/8@0.14;chordVel=0.27 G3+Bb3/8@0.16;chordVel=0.17 Ab3+C4/4@0.14;chordVel=0.28",
+          "thumb": "Ab2/8@0.2 Eb3/4.@0.32 C3/8@0.3 Eb3/8@0.36",
+          "bass": "Ab1/2@0.3 C2/4@0.26",
+          "bar": "Abmaj7"
+        },
+        {
+          "clarinet": "C5/2@0.79;1) r/4",
+          "guitarra": "r/2 C6/8@0.26 Ab5/8@0.31",
+          "close": "r/4 F4+Ab4/8@0.31;chordVel=0.34 Eb4+G4/8@0.25;chordVel=0.33 F4+Ab4/4@0.27;chordVel=0.3",
+          "thumb": "F2/8@0.27 C3/8@0.33 Ab3/8@0.15 Eb4/8@0.27 C4/4@0.22",
+          "bass": "F2/2@0.3 Ab1/4@0.27",
+          "bar": "Fm7"
+        },
+        {
+          "clarinet": "Bb4/4.@0.78;(1 C5/16@0.66 Bb4/16@0.63 Ab4/8@0.6 Bb4/8@0.74",
+          "close": "r/8 G3+Bb3/8@0.18;chordVel=0.19 Ab3+C4/8@0.15;chordVel=0.29 Bb3+D4/8@0.15;chordVel=0.33 Bb3+Eb4/4@0.2;chordVel=0.37",
+          "thumb": "G2/8@0.22 Eb3/4.@0.4 G3/8@0.2 Eb3/8@0.39",
+          "bass": "G1/2@0.32 Bb1/4@0.3",
+          "bar": "Eb/G"
+        },
+        {
+          "clarinet": "G5/2.@0.87",
+          "guitarra": "r/4 Eb5/8@0.38 D5/8@0.33 Eb5/8@0.34 C5/8@0.33",
+          "close": "r/4 C4+Eb4/8@0.28;chordVel=0.38 Bb3+D4/8@0.14;chordVel=0.31 C4+Eb4/4@0.28;chordVel=0.37",
+          "thumb": "Ab2/8@0.24 Eb3/8@0.38 C4/8@0.26 G4/8@0.36 Eb4/8@0.27 C4/8@0.25",
+          "accordion": "Ab3+G4/2.@0.29;(1;chordVel=0.29",
+          "bass": "Ab1/2@0.36 Eb2/4@0.3",
+          "bar": "Abmaj7"
+        },
+        {
+          "clarinet": "F5/8@0.75 Eb5/8@0.71 D5/8@0.64 C5/8@0.62 Bb4/8@0.58 Ab4/8@0.57",
+          "close": "r/2 Ab3+D4/4@0.12;chordVel=0.29",
+          "thumb": "F2/4@0.26 C3+Ab3/4@0.27;chordVel=0.13 Bb2+Ab3/4@0.16;chordVel=0.15",
+          "accordion": "Ab3+C4/2@0.22;chordVel=0.24 Ab3+D4/4@0.21;chordVel=0.19",
+          "bass": "F2/2@0.28 Bb1/4@0.29",
+          "bar": "Fm7 Bb7@3"
+        },
+        {
+          "clarinet": "G4/2@0.57 F4/4@0.51",
+          "close": "r/2 F3+Ab3/4@0.21;chordVel=0.13",
+          "thumb": "Bb2/8@0.2 G3/8@0.12 Eb4/4@0.21 D4/4@0.24",
+          "accordion": "G3+Eb4/2@0.13;chordVel=0.14 Ab3+D4/4@0.14;1);chordVel=0.13",
+          "bass": "Bb1/2.@0.25",
+          "bar": "tempoAt=96:90 Eb/Bb Bb7@3"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: one last cloud, the pickup in the low reed",
+      "bars": [
+        {
+          "clarinet": "Eb4/2@0.43;1) r/4",
+          "guitarra": "r/2 G5/8@0.24 Eb5/8@0.26",
+          "close": "G3+Bb3/4@0.12;chordVel=0.12 G3+Bb3/8@0.13;chordVel=0.14 F3+Ab3/8@0.18;chordVel=0.11 G3+Bb3/4@0.12;chordVel=0.13",
+          "thumb": "Eb3/2.@0.31",
+          "bass": "Eb2/2.@0.2",
+          "bar": "tempo=94 Eb"
+        },
+        {
+          "clarinet": "r/2 Eb3/8@0.37;(1 F3/8@0.46",
+          "close": "r/4 Ab3+B3/8@0.09;chordVel=0.13 Gb3+Bb3/8@0.13;chordVel=0.1 Ab3+B3/4@0.09;chordVel=0.14",
+          "thumb": "Eb3/2.@0.25",
+          "bar": "ramp=70:2 Abm6/Eb"
+        },
+        {
+          "clarinet": "G3/2.@0.45;1)",
+          "guitarra": "r/2 Bb5/4@0.11",
+          "close": "r/4 Bb3+G4/2@0.09;chordVel=0.21",
+          "thumb": "Eb3+Bb3+Eb4/2.@0.19;arp=up;chordVel=0.08,0.14",
+          "bass": "Eb2/2.@0.16",
+          "bar": "Eb"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Roller Rink Comet",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 87, "key": "F minor", "timeSig": [4, 4]},
+  "seed": 871436,
+  "form": ["intro", "a1", "b", "drift", "a2", "coda"],
+  "tracks": [
+    {"id": "org", "name": "Main melody: rink organ", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 2, "d8": 8, "d4": 3, "d223": 2, "d2": 2, "d135": 0, "d113": 0, "d1": 1, "attack": 0.004, "release": 0.06}}, "mix": {"gainDb": 9.28, "pan": -0.06, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "str", "name": "String machine", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 5, "detune": 11, "cutoff": 3800, "attack": 0.09, "release": 0.4}}, "mix": {"gainDb": -10.22, "pan": 0.12, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "pul", "name": "Sparkling pulses", "kind": "notes", "instrument": {"preset": "pluck", "params": {"harmonics": 7, "baseDecay": 4, "decaySlope": 2, "release": 0.3}}, "mix": {"gainDb": -25.22, "pan": 0.34, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Octave synth bass", "kind": "notes", "instrument": {"preset": "fmBass", "params": {"ratio": 1, "index": 1.9, "damping": 0.16, "decay": 2, "release": 0.06}}, "mix": {"gainDb": -12.22, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "kick", "name": "Kick", "kind": "auto", "role": "drums", "pattern": "drums steps=0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "kick", "params": {"pitch": 46, "sweep": 105, "sweepDecay": 36, "decay": 9}}, "mix": {"gainDb": -9.72, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}},
+    {"id": "snare", "name": "Snare, big room", "kind": "auto", "role": "drums", "pattern": "drums steps=0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "snare", "params": {"tone": 180, "noise": 0.68, "body": 0.4, "noiseDecay": 17, "toneDecay": 24}}, "mix": {"gainDb": -13.72, "pan": 0, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "hat", "name": "Hi-hat", "kind": "auto", "role": "drums", "pattern": "drums steps=0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "hat", "params": {"decay": 60, "level": 0.22}}, "mix": {"gainDb": -16.22, "pan": -0.25, "reverbSend": 0.06, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.7, "preDelayMs": 22, "damping": 0.45, "wet": 0.32},
+    "driveDb": 4,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Lights on: the hook alone",
+      "mix": {"org": {"gainDb": -2.5}},
+      "bars": [
+        {
+          "org": "r/8 Ab4/8@0.56;staccato r/8 C5/8@0.71;staccato r/8 F5/4.@0.66 v2: r/8 C4+F4/8@0.08;staccato;chordVel=0.28 r/8 Eb4+Ab4/8@0.09;staccato;chordVel=0.42 r/8 Ab4+C5/4.@0.45;chordVel=0.47",
+          "kick": "drums steps=0.7,0,0,0,0,0,0,0,0.58,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "drums steps=0.5,0,0,0,0.66,0,0,0,0.5,0,0,0,0.66,0,0,0",
+          "bar": "Fm7"
+        },
+        {
+          "org": "r/8 G5/16@0.59 F5/16@0.53 D5/8@0.79 Bb4/8@0.56;staccato r/8 D5/4.@0.74 v2: r/2 r/8 F4+Ab4/4.@0.26;chordVel=0.38",
+          "kick": "drums steps=0.7,0,0,0,0,0,0,0,0.58,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "drums steps=0.5,0,0,0,0.66,0,0,0,0.5,0,0.3,0,0.66,0,0.4,0",
+          "bar": "Bb7"
+        },
+        {
+          "org": "r/8 Ab4/8@0.61;staccato r/8 C5/8@0.78;staccato r/8 Ab5/4.@0.76 v2: r/8 Db4+F4/8@0.07;staccato;chordVel=0.29 r/8 F4+Ab4/8@0.32;staccato;chordVel=0.46 r/8 C5+F5/4.@0.51;chordVel=0.38",
+          "kick": "drums steps=0.74,0,0,0,0.6,0,0,0,0.7,0,0,0,0.62,0,0,0",
+          "snare": "silent",
+          "hat": "drums steps=0.5,0,0.36,0,0.64,0,0.38,0,0.5,0,0.38,0,0.64,0,0.44,0",
+          "bar": "Dbmaj7"
+        },
+        {
+          "org": "r/8 Bb5/16@0.71 Ab5/16@0.64 G5/8@0.68 C5/8@0.65;staccato r/8 E5/4.@0.53 v2: r/2 r/8 G4+Bb4/4.@0.41;chordVel=0.44",
+          "bass": "r/2 r/8 C2/8@0.6 Bb1/8@0.68 G1/8@0.76",
+          "kick": "drums steps=0.78,0,0,0,0.64,0,0,0,0.74,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0.5,0,0.62,0.74",
+          "hat": "drums steps=0.5,0,0.36,0,0.64,0,0.4,0,0.5,0,0,0,0,0,0,0",
+          "bar": "C7"
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "name": "A: hook, octave bass, then strings",
+      "mix": {"str": {"gainDb": -5}},
+      "bars": [
+        {
+          "org": "r/8 Ab4/8@0.63;staccato r/8 C5/8@0.8;staccato r/8 F5/4.@0.74 v2: r/8 C4+F4/8@0.09;staccato;chordVel=0.31 r/8 Eb4+Ab4/8@0.11;staccato;chordVel=0.48 r/8 Ab4+C5/4.@0.49;chordVel=0.52",
+          "bass": "F1/8@0.88 F2/16@0.64 r/16 r/16 F1/16@0.57 F2/8@0.66;staccato F1/8@0.79 F2/16@0.63 F1/16@0.47 r/8 F2/16@0.63 F1/16@0.54",
+          "kick": "drums steps=0.94,0,0,0,0,0.52,0,0,0.86,0,0,0.48,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0,0,0.88,0,0,0",
+          "hat": "drums steps=0.46,0,0.7,0.24,0.44,0,0.72,0.28,0.46,0,0.7,0.24,0.44,0,0.74,0.32",
+          "bar": "Fm7"
+        },
+        {
+          "org": "r/8 G5/16@0.65 F5/16@0.58 D5/8@0.87 Bb4/8@0.62;staccato r/8 D5/4.@0.83 v2: r/2 r/8 F4+Ab4/4.@0.3;chordVel=0.42",
+          "bass": "Bb1/8@0.87 Bb2/16@0.6 r/16 Bb1/8@0.71 Bb2/8@0.65;staccato Bb1/8@0.78 Bb2/16@0.59 r/16 Bb1/8@0.71 C2/8@0.76",
+          "kick": "drums steps=0.94,0,0,0,0,0,0,0,0.84,0,0.6,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0.2,0,0,0,0,0.88,0,0,0.24",
+          "hat": "drums steps=0.46,0,0.7,0,0.44,0.24,0.72,0,0.46,0.26,0.7,0,0.44,0.3,0.74,0",
+          "bar": "Bb7"
+        },
+        {
+          "org": "r/8 Ab4/8@0.67;staccato r/8 C5/8@0.86;staccato r/8 Ab5/4.@0.82 v2: r/8 Db4+F4/8@0.08;staccato;chordVel=0.31 r/8 F4+Ab4/8@0.35;staccato;chordVel=0.51 r/8 C5+F5/4.@0.55;chordVel=0.41",
+          "bass": "Db2/8@0.85 Db3/16@0.66 r/16 r/16 Db2/16@0.56 Db3/8@0.66;staccato Db2/8@0.81 Db3/16@0.65 Db2/16@0.5 r/8 Db3/16@0.63 Db2/16@0.57",
+          "kick": "drums steps=0.94,0,0,0,0,0.52,0,0,0.86,0,0,0.48,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0,0,0.88,0,0,0",
+          "hat": "drums steps=0.46,0,0.7,0.24,0.44,0,0.72,0.28,0.46,0,0.7,0.24,0.44,0,0.74,0.32",
+          "bar": "Dbmaj7"
+        },
+        {
+          "org": "r/8 Bb5/16@0.75 Ab5/16@0.67 G5/8@0.72 C5/8@0.67;staccato r/8 E5/4.@0.56 v2: r/2 r/8 G4+Bb4/4.@0.44;chordVel=0.46",
+          "bass": "C2/8@0.84 C3/16@0.63 r/16 C2/8@0.68 C3/8@0.65;staccato C2/8@0.81 C3/16@0.58 r/16 Bb1/8@0.68 G1/8@0.74",
+          "kick": "drums steps=0.94,0,0,0,0,0,0,0,0.84,0,0.6,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0.36,0,0.8,0,0.6,0.72",
+          "hat": "drums steps=0.46,0,0.7,0,0.44,0.24,0.72,0,0.46,0.26,0.7,0,0.44,0.3,0.74,0",
+          "bar": "C7"
+        },
+        {
+          "org": "r/8 Ab4/8@0.66;staccato r/8 C5/8@0.81;staccato r/8 F5/8.@0.77 Eb5/16@0.6 F5/8@0.67 v2: r/8 C4+F4/8@0.09;staccato;chordVel=0.3 r/8 Eb4+Ab4/8@0.1;staccato;chordVel=0.47 r/8 Ab4+C5/8.@0.49;chordVel=0.52 r/16 Ab4+C5/8@0.43;chordVel=0.46",
+          "str": "Eb4/1@0.5 v2: Ab3+C4/1@0.5",
+          "bass": "F1/8@0.86 F2/8@0.64;staccato r/8 F2/16@0.65 F1/16@0.55 F1/8@0.78 F2/8@0.67;staccato r/16 F1/16@0.5 F2/8@0.63;staccato",
+          "kick": "drums steps=0.94,0,0,0,0,0,0,0.54,0.84,0,0,0,0,0.46,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0,0,0.88,0,0,0",
+          "hat": "drums steps=0.46,0,0.7,0.24,0.44,0,0.72,0.28,0.46,0,0.7,0.24,0.44,0,0.74,0.32",
+          "bar": "Fm7"
+        },
+        {
+          "org": "r/8 G5/16@0.68 F5/16@0.61 D5/8@0.89 F5/8@0.68;staccato r/8 Ab5/4.@0.79 v2: r/2 r/8 D5+F5/4.@0.52;chordVel=0.38",
+          "str": "D4/1@0.56 v2: F3+Ab3/1@0.54",
+          "bass": "Bb1/8@0.88 Bb2/16@0.59 r/16 Bb1/8@0.7 Bb2/8@0.61;staccato Bb1/8@0.82 Bb2/16@0.62 r/16 Ab1/8@0.67 C2/8@0.73",
+          "kick": "drums steps=0.94,0,0,0,0,0,0,0,0.84,0,0.6,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0.2,0,0,0,0,0.88,0,0,0.24",
+          "hat": "drums steps=0.46,0,0.7,0,0.44,0.24,0.72,0,0.46,0.26,0.7,0,0.44,0.3,0.74,0",
+          "bar": "Bb7"
+        },
+        {
+          "org": "r/8 Ab5/16@0.71 Bb5/16@0.76 C6/8@0.85 Ab5/8@0.67;staccato r/8 G5/16@0.67 Ab5/16@0.69 Bb5/8@0.78 G5/8@0.64;staccato v2: r/4 r/8 F4+Ab4/8@0.34;staccato;chordVel=0.48 r/4 r/8 G4+Bb4/8@0.47;staccato;chordVel=0.5",
+          "str": "Db4/2@0.6 Eb4/2@0.66 v2: F3+Ab3/2@0.58 G3+Bb3/2@0.62",
+          "bass": "Db2/8@0.77 Db3/8@0.58;staccato Db2/8@0.65 Db3/8@0.58;staccato Eb2/8@0.8 Eb3/8@0.54;staccato Eb2/8@0.68 G1/8@0.58;staccato",
+          "kick": "drums steps=0.98,0,0,0,0.82,0,0,0,0.94,0,0,0,0.82,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0,0,0.88,0,0,0",
+          "hat": "drums steps=0.46,0,0.7,0.24,0.44,0,0.72,0.28,0.46,0,0.7,0.24,0.44,0,0.74,0.32",
+          "bar": "Dbmaj7 Eb7@3"
+        },
+        {
+          "org": "F5/4@0.84;accent r/8 C5/8@0.77;staccato r/8 Ab4/8@0.63;staccato r/8 F4/8@0.39;staccato v2: Ab4+C5/4@0.55;chordVel=0.58 r/8 Ab4/8@0.38;staccato r/8 F4/8@0.24;staccato r/8 C4/8@0.06;staccato",
+          "str": "F4/2@0.6 Eb4/8@0.5 F4/8@0.6 Ab4/8@0.7 Bb4/8@0.8 v2: Ab3+C4/2@0.56 r/2",
+          "bass": "F1/4@0.92 r/8 F2/8@0.66;staccato r/8 F1/8@0.7 F1/8@0.6 G1/8@0.7",
+          "kick": "drums steps=0.98,0,0,0,0,0,0,0,0,0,0.7,0,0,0,0.5,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0.36,0,0.8,0,0.6,0.72",
+          "hat": "drums steps=0.46,0,0.7,0,0.44,0.24,0.72,0,0.46,0.26,0.7,0,0.44,0.3,0.74,0",
+          "bar": "Fm7"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: strings sweep, pulses sparkle",
+      "mix": {"str": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "org": "r/4 r/8 C4+Eb4+G4/8@0.1;staccato;chordVel=0.11,0.48 r/4 r/8 C4+Eb4+G4/8@0.12;staccato;chordVel=0.12,0.55",
+          "str": "C5/4.@0.7 Eb5/8@0.76 G5/2~@0.88 v2: Ab3+Eb4/1@0.46",
+          "pul": "C6/16@0.64 Eb6/16@0.35 G6/16@0.34 C6/16@0.65 Eb6/16@0.37 G6/16@0.38 C6/16@0.67 Eb6/16@0.34 G6/16@0.37 C7/16@0.65 G6/16@0.38 Eb6/16@0.39 G6/16@0.59 Eb6/16@0.34 C6/16@0.58 Eb6/16@0.39",
+          "bass": "Ab1/8@0.75 Ab2/8@0.54;staccato Ab1/8@0.7 Ab2/8@0.56;staccato Ab1/8@0.77 Ab2/8@0.59;staccato Ab1/8@0.66 Ab2/8@0.59;staccato",
+          "kick": "drums steps=0.88,0,0,0,0,0,0,0,0.76,0,0.5,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0,0,0.88,0,0,0",
+          "hat": "drums steps=0.52,0.2,0.36,0.24,0.56,0.2,0.38,0.26,0.5,0.2,0.36,0.24,0.56,0.22,0.42,0.3",
+          "bar": "Abmaj7"
+        },
+        {
+          "org": "r/4 r/8 Bb3+Eb4+G4/8@0.1;staccato;chordVel=0.11,0.48 r/8 Eb5/8@0.52;staccato r/8 G5/8@0.57;staccato",
+          "str": "G5/4@0.84 F5/8@0.74 Eb5/8@0.7 Bb4/2@0.66 v2: Bb3+Eb4/1@0.44",
+          "pul": "Bb6/16@0.65 r/16 G6/16@0.33 r/16 Eb6/16@0.34 r/16 Bb5/16@0.65 r/16 Bb6/16@0.34 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "bass": "G1/8@0.8 G2/8@0.54;staccato G1/8@0.7 G2/8@0.57;staccato G1/8@0.81 Eb2/8@0.54;staccato G1/8@0.67 G2/8@0.58;staccato",
+          "kick": "drums steps=0.88,0,0,0,0,0,0,0.46,0.76,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0.2,0,0,0,0,0.88,0,0,0.24",
+          "hat": "drums steps=0.52,0,0.38,0.24,0.56,0,0.38,0.26,0.5,0,0.38,0,0.56,0,0.44,0.3",
+          "bar": "Eb/G"
+        },
+        {
+          "org": "r/4 r/8 C4+Eb4+Ab4/8@0.1;staccato;chordVel=0.11,0.49 r/4 r/8 C4+Eb4+Ab4/8@0.12;staccato;chordVel=0.12,0.56",
+          "str": "C5/4.@0.72 F5/8@0.8 Ab5/2@0.92 v2: Ab3+Eb4/1@0.46",
+          "pul": "C6/16@0.65 Eb6/16@0.35 Ab6/16@0.39 C6/16@0.65 Eb6/16@0.35 Ab6/16@0.38 C6/16@0.71 Eb6/16@0.38 Ab6/16@0.35 C7/16@0.69 Ab6/16@0.37 Eb6/16@0.37 Ab6/16@0.55 Eb6/16@0.39 C6/16@0.57 Eb6/16@0.37",
+          "bass": "F1/8@0.81 F2/8@0.59;staccato F1/8@0.69 F2/8@0.57;staccato F1/8@0.8 F2/8@0.56;staccato Eb2/8@0.7 D2/8@0.56;staccato",
+          "kick": "drums steps=0.88,0,0,0,0,0,0,0,0.76,0,0.5,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0,0,0.88,0,0,0",
+          "hat": "drums steps=0.52,0.2,0.36,0.24,0.56,0.2,0.38,0.26,0.5,0.2,0.36,0.24,0.56,0.22,0.42,0.3",
+          "bar": "Fm7"
+        },
+        {
+          "org": "r/4 r/8 Bb3+Eb4+G4/8@0.1;staccato;chordVel=0.11,0.48 r/8 C5/8@0.62;staccato r/8 G5/8@0.57;staccato",
+          "str": "G5/4.@0.84 F5/8@0.74 Eb5/2@0.74 v2: Bb3+Eb4/1@0.44",
+          "pul": "G6/16@0.68 r/16 Eb6/16@0.38 r/16 Bb5/16@0.38 r/16 r/16 r/16 Bb6/16@0.34 r/16 G6/16@0.36 r/16 r/16 r/16 r/16 r/16",
+          "bass": "C2/8@0.8 C3/8@0.57;staccato C2/8@0.66 C3/8@0.58;staccato C2/8@0.78 G1/8@0.58;staccato C2/8@0.68 C3/8@0.56;staccato",
+          "kick": "drums steps=0.88,0,0,0,0,0,0,0.46,0.76,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0.2,0,0,0,0,0.88,0,0,0.24",
+          "hat": "drums steps=0.52,0,0.38,0.24,0.56,0,0.38,0.26,0.5,0,0.38,0,0.56,0,0.44,0.3",
+          "bar": "Cm7"
+        },
+        {
+          "org": "r/8 C4+F4+Ab4/8@0.09;staccato;chordVel=0.31,0.45 r/8 C4+F4+Ab4/8@0.11;staccato;chordVel=0.37,0.53 r/4 r/8 C4+F4+Ab4/8@0.12;staccato;chordVel=0.42,0.6",
+          "str": "F5/4.@0.78 Ab5/8@0.86 C6/2~@1 v2: Ab3+F4/1@0.5",
+          "pul": "C6/16@0.71 F6/16@0.38 Ab6/16@0.39 C6/16@0.74 F6/16@0.42 Ab6/16@0.4 C6/16@0.7 F6/16@0.41 Ab6/16@0.41 C7/16@0.68 Ab6/16@0.39 F6/16@0.4 Ab6/16@0.62 C7/16@0.38 Ab6/16@0.63 F6/16@0.38",
+          "bass": "Db2/8@0.79 Db3/8@0.53;staccato Db2/8@0.69 Db3/8@0.56;staccato Db2/8@0.8 Db3/8@0.56;staccato Db2/8@0.7 Db3/8@0.57;staccato",
+          "kick": "drums steps=0.88,0,0,0,0,0,0,0,0.76,0,0.5,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0,0,0.88,0,0,0",
+          "hat": "drums steps=0.52,0.2,0.36,0.24,0.56,0.2,0.38,0.26,0.5,0.2,0.36,0.24,0.56,0.22,0.42,0.3",
+          "bar": "Dbmaj7"
+        },
+        {
+          "org": "r/4 r/8 C4+Eb4+Ab4/8@0.1;staccato;chordVel=0.11,0.49 r/8 C5/8@0.62;staccato r/8 Ab5/8@0.57;staccato",
+          "str": "C6/4@0.92 Bb5/8@0.84 Ab5/8@0.8 Eb5/2@0.76 v2: Ab3+Eb4/1@0.48",
+          "pul": "C7/16@0.71 r/16 Ab6/16@0.36 r/16 Eb6/16@0.37 r/16 C6/16@0.7 r/16 C7/16@0.41 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "bass": "C2/8@0.78 C3/8@0.58;staccato C2/8@0.66 C3/8@0.54;staccato Ab1/8@0.76 Ab2/8@0.58;staccato C2/8@0.7 Ab1/8@0.58;staccato",
+          "kick": "drums steps=0.88,0,0,0,0,0,0,0.46,0.76,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0.2,0,0,0,0,0.88,0,0,0.24",
+          "hat": "drums steps=0.52,0,0.38,0.24,0.56,0,0.38,0.26,0.5,0,0.38,0,0.56,0,0.44,0.3",
+          "bar": "Ab/C"
+        },
+        {
+          "org": "r/8 Db4+F4+Ab4/8@0.08;staccato;chordVel=0.33,0.47 r/8 Db4+F4+Ab4/8@0.1;staccato;chordVel=0.38,0.54 r/4 r/8 Db4+F4+Ab4/8@0.11;staccato;chordVel=0.44,0.62",
+          "str": "Db5/4.@0.76 F5/8@0.8 Ab5/4.@0.9 G5/8@0.8 v2: Bb3+F4/1@0.48",
+          "pul": "Bb5/16@0.71 Db6/16@0.37 F6/16@0.35 Bb5/16@0.71 Db6/16@0.39 F6/16@0.38 Bb5/16@0.68 Db6/16@0.4 F6/16@0.41 Ab6/16@0.7 F6/16@0.35 Db6/16@0.4 F6/16@0.61 Db6/16@0.37 F6/16@0.59 Ab6/16@0.41",
+          "bass": "Bb1/8@0.8 Bb2/8@0.58;staccato Bb1/8@0.71 Bb2/8@0.57;staccato Bb1/8@0.8 F2/8@0.55;staccato Bb1/8@0.69 Bb2/8@0.57;staccato",
+          "kick": "drums steps=0.88,0,0,0,0,0,0,0,0.76,0,0.5,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0,0,0.88,0,0,0",
+          "hat": "drums steps=0.52,0.2,0.36,0.24,0.56,0.2,0.38,0.26,0.5,0.2,0.36,0.24,0.56,0.22,0.42,0.3",
+          "bar": "Bbm7"
+        },
+        {
+          "org": "r/4 r/8 Bb3+F4+G4/8@0.12;staccato;chordVel=0.39,0.54 r/4 r/8 Bb3+E4+G4/8@0.13;staccato;chordVel=0.21,0.62",
+          "str": "F5/2@0.84 E5/2@0.96 v2: Bb3+G4/1@0.52",
+          "pul": "Bb5/16@0.69 F6/16@0.38 G6/16@0.37 Bb5/16@0.69 F6/16@0.39 G6/16@0.4 Bb5/16@0.74 F6/16@0.39 Bb5/16@0.79 E6/16@0.41 G6/16@0.42 C7/16@0.79 Bb5/16@0.4 E6/16@0.43 G6/16@0.81 C7/16@0.42",
+          "bass": "C2/8@0.77 C3/8@0.57;staccato C2/8@0.67 C3/8@0.57;staccato C2/16@0.86 C2/16@0.53 C3/16@0.73 C2/16@0.53 C2/16@0.9 C2/16@0.54 C3/16@0.7 C2/16@0.52",
+          "kick": "drums steps=0.74,0,0,0,0.6,0,0,0,0.7,0,0,0,0.62,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.7,0,0,0,0.4,0,0.48,0,0.56,0.62,0.72,0.84",
+          "hat": "drums steps=0.52,0.2,0.36,0.24,0.56,0.2,0.38,0.26,0.5,0.2,0.36,0.24,0.56,0.22,0.42,0.3",
+          "bar": "C7sus4 C7@3"
+        }
+      ]
+    },
+    {
+      "id": "drift",
+      "name": "Drift: hook and pulses trade the call",
+      "mix": {"org": {"gainDb": -2}, "pul": {"gainDb": 8}},
+      "bars": [
+        {
+          "org": "r/8 Ab4/8@0.59;staccato r/8 C5/8@0.72;staccato r/8 F5/4.@0.65",
+          "bass": "Db2/2.@0.8 r/4",
+          "kick": "drums steps=0.6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "drums steps=0.5,0,0,0,0.66,0,0,0,0.5,0,0,0,0.66,0,0,0",
+          "bar": "Dbmaj7"
+        },
+        {
+          "pul": "r/8 Bb5/16@0.66 Bb5/16@0.3 r/8 Db6/16@0.74 Db6/16@0.34 r/8 F6/16@0.86 F6/16@0.52 F6/16@0.36 F6/16@0.24 F6/16@0.16 r/16",
+          "bass": "Gb1/2.@0.8 r/4",
+          "kick": "drums steps=0.6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "drums steps=0.5,0,0,0,0.66,0,0,0,0.5,0,0,0,0.66,0,0,0",
+          "bar": "Gbmaj7"
+        },
+        {
+          "org": "r/8 Bb4/8@0.68;staccato r/8 Db5/8@0.83;staccato r/8 G5/4.@0.74",
+          "bass": "G1/2.@0.84 r/8 G1/8@0.7",
+          "kick": "drums steps=0.6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "drums steps=0.5,0,0,0,0.66,0,0,0,0.5,0,0.3,0,0.66,0,0.4,0",
+          "bar": "Gm7b5"
+        },
+        {
+          "org": "r/8 Bb5/16@0.74 Ab5/16@0.67 G5/8@0.74 C5/8@0.75;staccato r/8 E5/8@0.77;accent r/4 v2: r/2 r/8 G4+Bb4/8@0.8;chordVel=0.85 r/4",
+          "str": "r/2. G5/16@0.6 Bb5/16@0.7 C6/16@0.8 D6/16@0.9",
+          "bass": "C2/4.@0.86 r/8 r/8 C2/8@0.92 r/4",
+          "kick": "drums steps=0.8,0,0,0,0,0,0,0,0,0,0.9,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0,0,0,0,0,0,0.86,0,0.42,0.54,0.7,0.88",
+          "hat": "drums steps=0.5,0,0.36,0,0.64,0,0.4,0,0.5,0,0,0,0,0,0,0",
+          "bar": "C7"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A: everyone, falling string line",
+      "mix": {"str": {"gainDb": -4}, "pul": {"gainDb": 2}},
+      "bars": [
+        {
+          "org": "r/8 Ab4/8@0.7;staccato r/8 C5/8@0.88;staccato r/8 E5/16@0.43;acciaccatura F5/4.@0.82 v2: r/8 C4+F4/8@0.1;staccato;chordVel=0.35 r/8 Eb4+Ab4/8@0.12;staccato;chordVel=0.53 r/8 Ab4+C5/4.@0.55;chordVel=0.58",
+          "str": "Eb6/1@0.92 v2: C4+Eb4/1@0.46",
+          "pul": "r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 C6/16@0.4 Eb6/16@0.37 Ab6/16@0.62 C7/16@0.37 Ab6/16@0.63 Eb6/16@0.39",
+          "bass": "F1/16@0.86 F1/16@0.49 F2/16@0.72 F1/16@0.52 r/16 F1/16@0.52 F2/16@0.69 F1/16@0.49 F1/16@0.87 F1/16@0.5 F2/16@0.72 F1/16@0.5 r/16 F1/16@0.52 F2/16@0.75 F1/16@0.54",
+          "kick": "drums steps=0.98,0,0,0,0.82,0,0,0,0.94,0,0,0,0.82,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0,0,0.88,0,0,0",
+          "hat": "drums steps=0.44,0.22,0.84,0.26,0.42,0.22,0.86,0.28,0.44,0.22,0.84,0.26,0.42,0.24,0.88,0.34",
+          "bar": "Fm7"
+        },
+        {
+          "org": "r/8 G5/16@0.72 F5/16@0.64 D5/8@0.96 Bb4/8@0.69;staccato r/8 D5/8.@0.93 F5/16@0.56 D5/8@0.8 v2: r/2 r/8 F4+Ab4/4.@0.33;chordVel=0.47",
+          "str": "D6/1@0.86 v2: Bb3+D4/1@0.46",
+          "pul": "Ab6/16@0.67 r/16 r/16 r/16 r/16 r/16 r/16 r/16 F6/16@0.41 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "bass": "Bb1/16@0.88 Bb1/16@0.53 Bb2/16@0.7 Bb1/16@0.54 r/16 Bb1/16@0.49 Bb2/16@0.74 Bb1/16@0.51 Bb1/16@0.85 Bb1/16@0.51 Bb2/16@0.7 Bb1/16@0.54 Bb1/16@0.87 Bb1/16@0.49 C2/16@0.72 C2/16@0.54",
+          "kick": "drums steps=0.98,0,0,0,0.82,0,0,0,0.94,0,0,0,0.82,0,0,0.5",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0.2,0,0,0,0,0.88,0,0,0.24",
+          "hat": "drums steps=0.44,0,0.84,0.26,0.42,0,0.86,0,0.44,0,0.84,0.26,0.42,0,0.88,0",
+          "bar": "Bb7"
+        },
+        {
+          "org": "r/8 Ab4/8@0.73;staccato r/8 C5/8@0.93;staccato r/8 G5/16@0.53;acciaccatura Ab5/4.@0.9 v2: r/8 Db4+F4/8@0.09;staccato;chordVel=0.35 r/8 F4+Ab4/8@0.39;staccato;chordVel=0.55 r/8 C5+F5/4.@0.61;chordVel=0.45",
+          "str": "Db6/1@0.88 v2: Ab3+F4/1@0.48",
+          "pul": "r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 C6/16@0.42 F6/16@0.44 Ab6/16@0.63 C7/16@0.42 Ab6/16@0.61 F6/16@0.44",
+          "bass": "Db2/16@0.86 Db2/16@0.49 Db3/16@0.71 Db2/16@0.5 r/16 Db2/16@0.53 Db3/16@0.74 Db2/16@0.55 Db2/16@0.89 Db2/16@0.51 Db3/16@0.7 Db2/16@0.54 r/16 Db2/16@0.52 Db3/16@0.72 Db2/16@0.54",
+          "kick": "drums steps=0.98,0,0,0,0.82,0,0,0,0.94,0,0,0,0.82,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0,0,0.88,0,0,0",
+          "hat": "drums steps=0.44,0.22,0.84,0.26,0.42,0.22,0.86,0.28,0.44,0.22,0.84,0.26,0.42,0.24,0.88,0.34",
+          "bar": "Dbmaj7"
+        },
+        {
+          "org": "r/8 Bb5/16@0.8 Ab5/16@0.71 G5/8@0.76 C5/8@0.72;staccato r/8 E5/4.@0.59 v2: r/2 r/8 G4+Bb4/4.@0.46;chordVel=0.49",
+          "str": "C6/2@0.86 Bb5/4@0.72 G5/4@0.66 v2: Bb3+E4/1@0.48",
+          "pul": "C7/16@0.7 r/16 r/16 r/16 r/16 r/16 r/16 r/16 G6/16@0.4 r/16 E6/16@0.38 r/16 r/16 r/16 r/16 r/16",
+          "bass": "C2/16@0.9 C2/16@0.52 C3/16@0.74 C2/16@0.5 r/16 C2/16@0.51 C3/16@0.73 C2/16@0.51 C2/16@0.89 C2/16@0.52 C3/16@0.7 C2/16@0.53 Bb1/16@0.86 Bb1/16@0.53 G1/16@0.74 G1/16@0.5",
+          "kick": "drums steps=0.98,0,0,0,0.82,0,0,0,0.94,0,0,0,0.82,0,0,0.5",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0.36,0,0.8,0,0.6,0.72",
+          "hat": "drums steps=0.44,0,0.84,0.26,0.42,0,0.86,0,0.44,0,0.84,0.26,0.42,0,0.88,0",
+          "bar": "C7"
+        },
+        {
+          "org": "r/8 Ab4/8@0.7;staccato r/8 C5/8@0.88;staccato r/8 F5/8.@0.82 Eb5/16@0.64 F5/8@0.73 v2: r/8 C4+F4/8@0.1;staccato;chordVel=0.34 r/8 Eb4+Ab4/8@0.11;staccato;chordVel=0.52 r/8 Ab4+C5/8.@0.53;chordVel=0.56 r/16 Ab4+C5/8@0.48;chordVel=0.51",
+          "str": "Ab5/2.@0.7 Bb5/8@0.76 C6/8@0.82 v2: C4+Eb4/1@0.48",
+          "pul": "C6/16@0.69 r/16 Eb6/16@0.4 r/16 Ab6/16@0.39 r/16 r/16 r/16 C6/16@0.41 r/16 C6/16@0.35 Eb6/16@0.36 Ab6/16@0.6 C7/16@0.35 Ab6/16@0.61 Eb6/16@0.35",
+          "bass": "F1/8@0.86 F2/8@0.64;staccato r/8 F2/16@0.66 F1/16@0.54 F1/8@0.79 F2/8@0.67;staccato r/16 F1/16@0.53 F2/8@0.66;staccato",
+          "kick": "drums steps=0.98,0,0,0,0.82,0,0,0,0.94,0,0,0,0.82,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0,0,0.88,0,0,0",
+          "hat": "drums steps=0.44,0.22,0.84,0.26,0.42,0.22,0.86,0.28,0.44,0.22,0.84,0.26,0.42,0.24,0.88,0.34",
+          "bar": "Fm7"
+        },
+        {
+          "org": "r/8 G5/16@0.72 F5/16@0.65 D5/8@0.94 F5/8@0.72;staccato r/8 Ab5/4.@0.85 v2: r/2 r/8 D5+F5/4.@0.55;chordVel=0.4",
+          "str": "D6/2.@0.9 Eb6/8@0.84 E6/8@0.88 v2: Bb3+D4/1@0.5",
+          "pul": "Ab6/16@0.74 r/16 r/16 r/16 r/16 r/16 r/16 r/16 Bb5/16@0.38 r/16 Bb5/16@0.38 D6/16@0.38 F6/16@0.6 Ab6/16@0.39 F6/16@0.59 Ab6/16@0.37",
+          "bass": "Bb1/16@0.9 Bb1/16@0.54 Bb2/16@0.7 Bb1/16@0.55 r/16 Bb1/16@0.5 Bb2/16@0.72 Bb1/16@0.5 Bb1/16@0.87 Bb1/16@0.49 Bb2/16@0.69 Bb1/16@0.49 Bb1/16@0.87 Bb1/16@0.54 C2/16@0.74 C2/16@0.53",
+          "kick": "drums steps=0.98,0,0,0,0.82,0,0,0,0.94,0,0,0,0.82,0,0,0.5",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0.2,0,0,0,0,0.88,0,0,0.24",
+          "hat": "drums steps=0.44,0,0.84,0.26,0.42,0,0.86,0,0.44,0,0.84,0.26,0.42,0,0.88,0",
+          "bar": "Bb7"
+        },
+        {
+          "org": "r/8 Ab5/16@0.75 Bb5/16@0.79 C6/8@0.88 Ab5/8@0.71;staccato r/8 G5/16@0.69 Ab5/16@0.73 Bb5/8@0.81 G5/8@0.66;staccato v2: r/4 r/8 F4+Ab4/8@0.35;staccato;chordVel=0.51 r/4 r/8 G4+Bb4/8@0.49;staccato;chordVel=0.52",
+          "str": "F6/2@0.98 Eb6/2@0.9 v2: Ab3+F4/2@0.52 Bb3+G4/2@0.52",
+          "pul": "C6/16@0.75 F6/16@0.39 Ab6/16@0.39 C7/16@0.76 r/16 r/16 r/16 r/16 Bb5/16@0.74 Eb6/16@0.42 G6/16@0.41 Bb6/16@0.72 r/16 r/16 r/16 r/16",
+          "bass": "Db2/16@0.89 Db2/16@0.54 Db3/16@0.72 Db2/16@0.53 Db2/16@0.9 Db2/16@0.49 Db3/16@0.75 Db2/16@0.52 Eb2/16@0.85 Eb2/16@0.51 Eb3/16@0.74 Eb2/16@0.5 Eb2/16@0.87 Eb2/16@0.51 Eb3/16@0.75 G2/16@0.54",
+          "kick": "drums steps=0.98,0,0,0,0.82,0,0,0,0.94,0,0,0,0.82,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0,0,0.88,0,0,0",
+          "hat": "drums steps=0.44,0.22,0.84,0.26,0.42,0.22,0.86,0.28,0.44,0.22,0.84,0.26,0.42,0.24,0.88,0.34",
+          "bar": "Dbmaj7 Eb7@3"
+        },
+        {
+          "org": "F5/4@0.89;accent r/8 C5/8@0.81;staccato r/8 Ab4/8@0.67;staccato r/8 F4/8@0.42;staccato v2: Ab4+C5/4@0.58;chordVel=0.61 r/8 Ab4/8@0.39;staccato r/8 F4/8@0.25;staccato r/8 C4/8@0.07;staccato",
+          "str": "C6/2@0.86 r/4 Ab5/16@0.66 Bb5/16@0.74 C6/16@0.82 Eb6/16@0.9 v2: Ab3+F4/1@0.5",
+          "bass": "Db2/4@0.94 r/8 Db3/8@0.66;staccato r/8 Db2/8@0.72 Db2/8@0.62 C2/8@0.72",
+          "kick": "drums steps=0.98,0,0,0,0,0,0,0,0,0,0.7,0,0,0,0.5,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0.36,0,0.8,0,0.6,0.72",
+          "hat": "drums steps=0.46,0,0.7,0,0.44,0.24,0.72,0,0.46,0.26,0.7,0,0.44,0.3,0.74,0",
+          "bar": "Dbmaj7"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: home on the one",
+      "mix": {"str": {"gainDb": -3}, "pul": {"gainDb": 3}},
+      "bars": [
+        {
+          "org": "r/8 Ab5/16@0.77 Bb5/16@0.81 Db6/8@0.87 Ab5/8@0.73;staccato r/8 Bb5/16@0.79 Ab5/16@0.73 G5/8@0.77 E5/8@0.64 v2: r/4 r/8 Db5+F5/8@0.55;staccato;chordVel=0.41 r/4 r/8 G4+Bb4/8@0.52;chordVel=0.55",
+          "str": "F6/2@0.98 E6/2@0.96 v2: Ab3+Db4/2@0.54 Bb3+G4/2@0.56",
+          "pul": "Db6/16@0.74 F6/16@0.42 Ab6/16@0.37 Db7/16@0.74 r/16 r/16 r/16 r/16 Bb5/16@0.79 E6/16@0.42 G6/16@0.39 C7/16@0.73 r/16 r/16 r/16 r/16",
+          "bass": "Bb1/16@0.89 Bb1/16@0.5 Bb2/16@0.7 Bb1/16@0.52 Bb1/16@0.89 Bb1/16@0.49 Bb2/16@0.72 Bb1/16@0.52 C2/16@0.87 C2/16@0.51 C3/16@0.73 C2/16@0.51 C2/16@0.87 C2/16@0.54 C3/16@0.74 C2/16@0.5",
+          "kick": "drums steps=0.98,0,0,0,0.82,0,0,0,0.94,0,0,0,0.82,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.84,0,0,0,0,0,0,0,0.88,0.5,0.66,0",
+          "hat": "drums steps=0.44,0.22,0.84,0.26,0.42,0.22,0.86,0.28,0.44,0.22,0.84,0.26,0.42,0.24,0.88,0.34",
+          "bar": "Bbm7 C7@3"
+        },
+        {
+          "org": "F5/4@0.92;accent r/8 C5/8@0.85;staccato r/8 Ab4/8@0.69;staccato r/8 F4/8@0.44;staccato v2: Ab4+C5/4@0.6;chordVel=0.63 r/8 Ab4/8@0.41;staccato r/8 F4/8@0.25;staccato r/8 C4/8@0.07;staccato",
+          "str": "F6/2.@0.92 r/4 v2: C4+F4/2.@0.5 r/4",
+          "bass": "F1/4@0.98 r/8 F2/8@0.68;staccato r/8 F1/8@0.72 r/8 C2/8@0.66",
+          "kick": "drums steps=0.98,0,0,0,0,0,0,0,0,0,0.7,0,0,0,0.5,0",
+          "snare": "drums steps=0,0,0,0,0.8,0,0,0,0,0,0,0,0.7,0,0,0",
+          "hat": "drums steps=0.46,0,0.7,0,0.44,0.24,0.72,0,0.46,0.26,0.7,0,0.44,0.3,0.74,0",
+          "bar": "Fm7"
+        },
+        {
+          "org": "r/8 Ab4/8@0.61;staccato r/8 C5/8@0.76;staccato r/8 F5/8@0.68;staccato r/8 E5/8@0.65 v2: r/8 Db4+F4/8@0.08;staccato;chordVel=0.3 r/8 F4+Ab4/8@0.32;staccato;chordVel=0.46 r/8 Ab4+C5/8@0.49;staccato;chordVel=0.52 r/8 G4+Bb4/8@0.49;chordVel=0.52",
+          "pul": "r/4 F6/16@0.5 r/16 r/8 Ab6/16@0.56 r/16 r/8 G6/16@0.62 r/16 r/8",
+          "bass": "Db2/2.@0.78 C2/4@0.84",
+          "kick": "drums steps=0.6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "silent",
+          "hat": "drums steps=0.5,0,0,0,0.66,0,0,0,0.5,0,0,0,0.66,0,0,0",
+          "bar": "Dbmaj7 C7@4"
+        },
+        {
+          "org": "F5/2@0.83;accent r/2 v2: F4+Ab4+C5/2@0.38;chordVel=0.54,0.57 r/2",
+          "str": "F5/2@0.8 r/2 v2: C4+Ab4/2@0.6 r/2",
+          "pul": "F6/16@0.6 r/16 r/8 Ab5/16@0.5 C6/16@0.46 F6/16@0.4 Ab6/16@0.34 C7/4@0.28 r/4",
+          "bass": "F1/2@1 r/2",
+          "kick": "drums steps=1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "drums steps=0.86,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "hat": "drums steps=0.8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "bar": "Fm"
+        }
+      ]
+    }
+  ]
+}

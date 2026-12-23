@@ -1,0 +1,358 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Apricot Banners",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 96, "key": "Eb major", "timeSig": [3, 4]},
+  "seed": 220505,
+  "form": ["intro", "a1", "a2", "b", "a3"],
+  "tracks": [
+    {"id": "bells", "name": "Main melody: bright bells (glockenspiel)", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.34, "decay": 1.8, "release": 0.8}}, "mix": {"gainDb": -4.495193, "pan": 0.12, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "upper", "name": "Gospel organ, upper manual, singing", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 0, "d513": 0, "d8": 8, "d4": 4, "d223": 2, "attack": 0.012, "release": 0.1}}, "mix": {"gainDb": 4.172, "pan": -0.2, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "lower", "name": "Gospel organ, lower manual, chords", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 3, "d513": 0, "d8": 8, "d4": 4, "d223": 3, "attack": 0.006, "release": 0.08}}, "mix": {"gainDb": -7.795059, "pan": -0.3, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bass", "name": "Finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.36, "release": 0.1, "cutoff": 1900}}, "mix": {"gainDb": -8.924, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "kick", "name": "Kick drum", "kind": "notes", "instrument": {"preset": "kickDrum", "params": {"decay": 0.9, "brightness": 0.42}}, "mix": {"gainDb": -4.079061, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}},
+    {"id": "clap", "name": "Handclaps", "kind": "notes", "instrument": {"preset": "clap", "params": {"decay": 1.1, "brightness": 0.5}}, "mix": {"gainDb": -3.563204, "pan": 0.24, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "tamb", "name": "Tambourine", "kind": "notes", "instrument": {"preset": "tambourine", "params": {"decay": 0.75, "brightness": 0.46}}, "mix": {"gainDb": -4.828, "pan": 0.38, "reverbSend": 0.12, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.9, "preDelayMs": 18, "damping": 0.45, "wet": 0.24},
+    "driveDb": 1.5,
+    "gainDb": 3,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Pickup: the organ walks up",
+      "mix": {"lower": {"gainDb": -1.5}, "bass": {"gainDb": -1}},
+      "bars": [
+        {
+          "upper": "F5+C5/4@0.484;chordVel=0.651 Gb5+C5/4@0.54;chordVel=0.735 Ab5+C5/4@0.591;chordVel=0.84",
+          "lower": "F3+Ab3+C4+Eb4/4@0.496;chordVel=0.523,0.593,0.633 Gb3+A3+C4+Eb4/4@0.549;chordVel=0.637,0.665,0.709 Ab3+C4+Eb4/4@0.649;chordVel=0.736,0.785",
+          "bass": "Ab2/4@0.551 A2/4@0.595 Bb2/4@0.706;3:2/8 Bb2/8@0.534",
+          "kick": "r/2 C4/4@0.5",
+          "tamb": "r/2 C4/8@0.3;3:2/8 C4/8@0.38 C4/8@0.5",
+          "bar": "Ab6 Adim7@2 Bb9sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "name": "Bells call, organ answers",
+      "mix": {"upper": {"gainDb": 2.5}, "lower": {"gainDb": -1}},
+      "bars": [
+        {
+          "bells": "G5/4@0.46;3:2/8 Bb5/8@0.45 Eb6/4@0.76;3:2/8 D6/8@0.48 Bb5/4@0.52",
+          "lower": "G3+Bb3+Eb4/2@0.426;chordVel=0.546,0.557 r/4",
+          "bass": "Eb3/2.@0.558",
+          "kick": "C4/4@0.45 r/2",
+          "tamb": "r/4 C4/4@0.3 C4/4@0.24",
+          "bar": "Eb"
+        },
+        {
+          "bells": "C6/4@0.5;3:2/8 D6/8@0.52 F6/2@0.7",
+          "upper": "r/4 Bb4+F4/4@0.432;chordVel=0.309 D5+F4/4@0.575;chordVel=0.397",
+          "lower": "F3+Bb3+D4/2.@0.397;chordVel=0.497,0.376",
+          "bass": "D3/2@0.524 Bb2/4@0.477",
+          "tamb": "r/4 C4/4@0.32 C4/4@0.256",
+          "bar": "Bb/D"
+        },
+        {
+          "bells": "G5/4@0.48;3:2/8 Bb5/8@0.46 G6/4@0.84;3:2/8 F6/8@0.5 Eb6/4@0.74",
+          "upper": "Eb5+G4/4@0.405;chordVel=0.446 r/2",
+          "lower": "G3+Bb3+C4+Eb4/2@0.407;chordVel=0.522,0.498,0.532 r/4",
+          "bass": "C3/2.@0.562",
+          "tamb": "r/4 C4/4@0.3 C4/4@0.24",
+          "bar": "Cm7"
+        },
+        {
+          "bells": "C6/4@0.54;3:2/8 Bb5/8@0.46 Db6/2@0.54",
+          "upper": "r/4 Db5+Ab4/4@0.529;3:2/8;chordVel=0.496 Eb5+Bb4/8@0.476;chordVel=0.555 F5+Db5/4@0.499;chordVel=0.677",
+          "lower": "F3+Ab3+Db4/2@0.417;chordVel=0.44,0.441 G3+Bb3+Db4/4@0.445;chordVel=0.571,0.482",
+          "bass": "Bb2/2@0.572 Eb3/4@0.54",
+          "tamb": "r/4 C4/4@0.32 C4/8@0.26;3:2/8 C4/8@0.2 C4/8@0.34",
+          "bar": "Bbm7 Eb9@3"
+        },
+        {
+          "bells": "C6/4@0.58;3:2/8 Eb6/8@0.66 Ab6/4@0.8;3:2/8 G6/8@0.54 Eb6/4@0.76",
+          "upper": "Eb5+C5/4@0.458;chordVel=0.546 r/2",
+          "lower": "r/4 G3+C4+Eb4/8@0.445;staccato;chordVel=0.546,0.582 r/8 G3+C4+Eb4/8@0.383;staccato;chordVel=0.47,0.501 r/8",
+          "bass": "Ab2/2@0.606 Eb3/4@0.486",
+          "kick": "C4/4@0.5 r/2",
+          "tamb": "r/4 C4/4@0.36 C4/4@0.288",
+          "bar": "Abmaj7"
+        },
+        {
+          "bells": "F6/4@0.5;3:2/8 G6/8@0.76 Bb6/2@0.8",
+          "upper": "r/4 G5+Eb5/4@0.424;3:2/8;chordVel=0.493 F5+D5/8@0.39;chordVel=0.532 E5+Db5/4@0.429;chordVel=0.635",
+          "lower": "r/4 Bb3+Eb4/8@0.571;staccato;chordVel=0.582 r/8 G3+Bb3+E4/4@0.523;chordVel=0.671,1",
+          "bass": "G2/4@0.678 Bb2/4@0.496 C3/4@0.6",
+          "kick": "C4/4@0.5 r/4 C4/4@0.36",
+          "tamb": "r/4 C4/4@0.38 C4/4@0.304",
+          "bar": "Eb/G C7b9@3"
+        },
+        {
+          "bells": "Ab6/4@0.58;3:2/8 G6/8@0.52 F6/4@0.5;3:2/8 Eb6/8@0.66 C6/4@0.56;3:2/8 Ab5/8@0.46",
+          "upper": "F5+C5/4@0.437;chordVel=0.588 r/2",
+          "lower": "r/4 Ab3+C4+Eb4/8@0.44;staccato;chordVel=0.498,0.532 r/8 Ab3+C4+Eb4/8@0.378;staccato;chordVel=0.429,0.457 r/8",
+          "bass": "F2/4@0.641 Ab2/4@0.478 C3/4@0.525",
+          "kick": "C4/4@0.46 r/2",
+          "tamb": "r/4 C4/4@0.34 C4/4@0.272",
+          "bar": "Fm9"
+        },
+        {
+          "bells": "Bb5/4@0.48;3:2/8 C6/8@0.5 D6/2@0.6",
+          "upper": "r/4 Ab4+F4/4@0.436;chordVel=0.324 Bb4+F4/4@0.534;3:2/8;chordVel=0.383 D5+Ab4/8@0.66;chordVel=0.615",
+          "lower": "Ab3+C4+Eb4/4@0.419;chordVel=0.475,0.506 Ab3+C4+D4/2@0.44;chordVel=0.498,0.394",
+          "bass": "Bb2/2@0.591 Bb2/4@0.477;3:2/8 D3/8@0.524",
+          "kick": "C4/4@0.44 r/4 r/4;3:2/8 C4/8@0.42",
+          "clap": "r/2 r/8;3:2/8 C4/8@0.36 C4/8@0.5",
+          "tamb": "r/4 C4/4@0.32 C4/8@0.28;3:2/8 C4/8@0.34 C4/8@0.46",
+          "bar": "Bb9sus4 Bb13@2"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "The band joins: claps and a springing organ",
+      "mix": {"upper": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "bells": "G5/4@0.56;3:2/8 Bb5/8@0.52 Eb6/4@0.88;3:2/8 D6/8@0.6 Bb5/4@0.6",
+          "upper": "Eb5+Bb4/4@0.546;chordVel=0.637 r/2",
+          "lower": "r/4 G3+Bb3+Eb4/8@0.542;staccato;chordVel=0.695,0.709 r/8 G3+Bb3+Eb4/8@0.466;staccato;chordVel=0.598,0.61 r/8",
+          "bass": "Eb3/4@0.684 r/4 Bb2/4@0.572;3:2/8 Eb3/8@0.504",
+          "kick": "C4/4@0.68 r/2",
+          "clap": "r/4 C4/4@0.52 C4/4@0.4576",
+          "tamb": "C4/4@0.242;3:2/8 C4/8@0.176 C4/4@0.44;3:2/8 C4/8@0.198 C4/4@0.374;3:2/8 C4/8@0.242",
+          "bar": "Eb"
+        },
+        {
+          "bells": "C6/4@0.6;3:2/8 D6/8@0.62 F6/2@0.8",
+          "upper": "r/4 Bb4+F4/4@0.596;3:2/8;chordVel=0.427 C5+F4/8@0.63;chordVel=0.442 D5+Bb4/4@0.766;chordVel=0.74",
+          "lower": "F3+Bb3+D4/8@0.5;staccato;chordVel=0.626,0.473 r/8 r/4;3:2/8 F3+Bb3+D4/8~@0.556;chordVel=0.695,0.526 F3+Bb3+D4/4@0.556;chordVel=0.695,0.526",
+          "bass": "D3/4@0.65 r/4 F3/4@0.621;3:2/8 D3/8@0.488",
+          "kick": "C4/4@0.62 r/4;3:2/8 C4/8@0.42 r/4",
+          "clap": "r/4 C4/4@0.52 C4/4@0.364;3:2/8 C4/8@0.468",
+          "tamb": "C4/4@0.231;3:2/8 C4/8@0.168 C4/4@0.42;3:2/8 C4/8@0.189 C4/4@0.357;3:2/8 C4/8@0.231",
+          "bar": "Bb/D"
+        },
+        {
+          "bells": "G5/8@0.56;3:2/8 Bb5/8@0.54 D6/8@0.6 G6/4@0.84;3:2/8 F6/8@0.5 Eb6/4@0.82",
+          "upper": "Eb5+C5/4@0.546;chordVel=0.651 r/2",
+          "lower": "r/4 G3+Bb3+C4+Eb4/8@0.523;staccato;chordVel=0.671,0.641,0.684 r/8 G3+Bb3+C4+Eb4/8@0.45;staccato;chordVel=0.577,0.551,0.588 r/8",
+          "bass": "C3/4@0.694 r/4 G2/4@0.637;3:2/8 C3/8@0.525",
+          "kick": "C4/4@0.66 r/2",
+          "clap": "r/4 C4/4@0.5 C4/4@0.44",
+          "tamb": "C4/4@0.231;3:2/8 C4/8@0.168 C4/4@0.42;3:2/8 C4/8@0.189 C4/4@0.357;3:2/8 C4/8@0.231",
+          "bar": "Cm7"
+        },
+        {
+          "bells": "C6/4@0.62;3:2/8 Bb5/8@0.52 Db6/2@0.86",
+          "upper": "r/4 F5+Db5/8@0.515;3:2/8;chordVel=0.698 Eb5+Bb4/8@0.511;chordVel=0.596 Db5+G4/8@0.592;chordVel=0.542 Eb5+Bb4/4@0.564;3:2/8;chordVel=0.658 F5+Db5/8@0.562;chordVel=0.762",
+          "lower": "F3+Ab3+Db4/8@0.483;staccato;chordVel=0.509,0.51 r/8 r/4;3:2/8 G3+Bb3+Db4/8~@0.523;chordVel=0.671,0.566 G3+Bb3+Db4/4@0.523;chordVel=0.671,0.566",
+          "bass": "Bb2/4@0.687 F2/4@0.563 Eb3/4@0.63;3:2/8 Bb2/8@0.534",
+          "kick": "C4/4@0.62 r/4 C4/4@0.44",
+          "clap": "r/4 C4/4@0.52 C4/4@0.364;3:2/8 C4/8@0.468",
+          "tamb": "C4/4@0.242;3:2/8 C4/8@0.176 C4/4@0.44;3:2/8 C4/8@0.198 C4/4@0.374;3:2/8 C4/8@0.242",
+          "bar": "Bbm7 Eb9@3"
+        },
+        {
+          "bells": "C6/4@0.66;3:2/8 Eb6/8@0.76 Ab6/4@0.8;3:2/8 G6/8@0.62 Eb6/4@0.84",
+          "upper": "G5+Eb5/4@0.53;chordVel=0.617 r/2",
+          "lower": "r/4 G3+C4+Eb4/8@0.561;staccato;chordVel=0.688,0.734 r/8 G3+C4+Eb4/8@0.483;staccato;chordVel=0.592,0.632 r/8",
+          "bass": "Ab2/4@0.717 r/4 Eb3/4@0.558;3:2/8 Ab2/8@0.514",
+          "kick": "C4/4@0.7 r/2",
+          "clap": "r/4 C4/4@0.54 C4/4@0.4752",
+          "tamb": "C4/4@0.253;3:2/8 C4/8@0.184 C4/4@0.46;3:2/8 C4/8@0.207 C4/4@0.391;3:2/8 C4/8@0.253",
+          "bar": "Abmaj7"
+        },
+        {
+          "bells": "F6/4@0.7;3:2/8 G6/8@0.64 Bb6/2@0.92",
+          "upper": "r/4 G5+Eb5/4@0.53;3:2/8;chordVel=0.617 F5+D5/8@0.484;chordVel=0.66 E5+Db5/4@0.514;3:2/8;chordVel=0.762 G5+Bb4/8@0.545;chordVel=0.74",
+          "lower": "r/4 Bb3+Eb4/8@0.745;staccato;chordVel=0.76 r/8 G3+Bb3+E4/8@0.499;staccato;chordVel=0.641,0.965 r/8",
+          "bass": "G2/4@0.781 Bb2/4@0.572 C3/4@0.694;3:2/8 E3/8@0.583",
+          "kick": "C4/4@0.66 r/4;3:2/8 C4/8@0.46 r/4",
+          "clap": "r/4 C4/4@0.56 C4/4@0.392;3:2/8 C4/8@0.504",
+          "tamb": "C4/8@0.322;3:2/8 C4/8@0.161 C4/8@0.23 C4/8@0.46;3:2/8 C4/8@0.184 C4/8@0.253 C4/8@0.391;3:2/8 C4/8@0.207 C4/8@0.299",
+          "bar": "Eb/G C7b9@3"
+        },
+        {
+          "bells": "Ab6/4@0.8;3:2/8 G6/8@0.6 F6/4@0.72;3:2/8 Eb6/8@0.76 D6/4@0.62;3:2/8 C6/8@0.56",
+          "upper": "Ab5+F5/4@0.517;chordVel=0.546 r/4 F5+Ab4/4@0.468;chordVel=0.595",
+          "lower": "r/4 Ab3+C4+Eb4/8@0.565;staccato;chordVel=0.641,0.684 r/8 Ab3+C4+D4/4@0.565;chordVel=0.641,0.507",
+          "bass": "F3/4@0.765 C3/4@0.562 Bb2/4@0.649",
+          "kick": "C4/4@0.64 r/2",
+          "clap": "r/4 C4/4@0.5 C4/4@0.44",
+          "tamb": "C4/4@0.231;3:2/8 C4/8@0.168 C4/4@0.42;3:2/8 C4/8@0.189 C4/4@0.357;3:2/8 C4/8@0.231",
+          "bar": "Fm9 Bb13@3"
+        },
+        {
+          "bells": "Eb6/2@0.86 r/4",
+          "upper": "G4+Eb4/4@0.542;chordVel=0.128 Ab4+F4/4@0.535;chordVel=0.397 B4+Ab4/4@0.624;chordVel=0.595",
+          "lower": "G3+Bb3/4@0.484;chordVel=0.621 Ab3+B3/2@0.481;chordVel=0.627",
+          "bass": "Eb3/2@0.63 Eb3/4@0.45",
+          "kick": "C4/4@0.6 r/2",
+          "clap": "r/4 C4/4@0.4 r/4",
+          "tamb": "C4/4@0.3 C4/4@0.36 r/4",
+          "bar": "Eb Abm6/Eb@2"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "The organ sings the call in long notes, bells answer",
+      "bars": [
+        {
+          "upper": "Eb4/4@0.159 Gb4+Eb4/4@0.609;chordVel=0.164 B4+Gb4/4@0.874;chordVel=0.711",
+          "lower": "Gb3+B3/2.@0.314;chordVel=0.436",
+          "bass": "B2/2.@0.565",
+          "bar": "Cb"
+        },
+        {
+          "bells": "r/4 Db6/4@0.36;3:2/8 Gb6/8@0.46 Bb6/4@0.48",
+          "upper": "Bb4+Gb4/2@0.801;chordVel=0.66 Gb4+Db4/4@0.541;chordVel=0.121",
+          "lower": "Gb3+Bb3/2.@0.294;chordVel=0.373",
+          "bass": "Bb2/2.@0.553",
+          "tamb": "r/2 C4/4@0.24",
+          "bar": "Gb/Bb"
+        },
+        {
+          "upper": "Ab4+Eb4/4@0.674;chordVel=0.155 Bb4+Gb4/4@0.781;chordVel=0.643 Db5+F4/4@0.91;chordVel=0.633",
+          "lower": "Gb3+B3/2@0.314;chordVel=0.436 F3+B3/4@0.347;chordVel=0.477",
+          "bass": "Ab2/2@0.551 Db3/4@0.531",
+          "bar": "Abm7 Db9@3"
+        },
+        {
+          "bells": "r/4 Gb6/4@0.46;3:2/8 Eb6/8@0.36 Db6/4@0.44",
+          "upper": "Eb5+Bb4/2@0.811;chordVel=0.945 Db5+G4/4@0.804;chordVel=0.736",
+          "lower": "Gb3+Bb3+Eb4/2@0.353;chordVel=0.447,0.456 G3+Bb3+Db4/4@0.407;chordVel=0.522,0.441",
+          "bass": "Gb2/2@0.613 G2/4@0.678",
+          "tamb": "r/4 C4/4@0.24 C4/4@0.3",
+          "bar": "Gb6 Eb7/G@3"
+        },
+        {
+          "bells": "Ab5/8@0.46;3:2/8 C6/8@0.48 Eb6/8@0.54 Eb6/8@0.66;3:2/8 F6/8@0.5 Ab6/8@0.56 Eb6/8@0.74;3:2/8 Gb6/8@0.52 A6/8@0.7",
+          "upper": "C5+Ab4/4@0.798;chordVel=0.753 Eb5+C5/4@0.74;chordVel=0.882 Gb5+Eb5/4@0.71;chordVel=0.811",
+          "lower": "F3+Ab3+C4+Eb4/4@0.417;chordVel=0.44,0.498,0.532 F3+Ab3+C4+Eb4/4@0.457;chordVel=0.481,0.546,0.582 Gb3+A3+C4+Eb4/4@0.51;chordVel=0.591,0.617,0.658",
+          "bass": "Ab2/4@0.625 Ab2/4@0.606 A2/4@0.668",
+          "kick": "C4/4@0.42 C4/4@0.46 C4/4@0.54",
+          "clap": "r/4 C4/4@0.34 C4/4@0.42",
+          "tamb": "C4/4@0.26;3:2/8 C4/8@0.22 C4/4@0.34;3:2/8 C4/8@0.28 C4/8@0.4;3:2/8 C4/8@0.34 C4/8@0.46",
+          "bar": "Ab6 Adim7@3"
+        },
+        {
+          "bells": "Bb6/2@0.72 r/4",
+          "upper": "Ab5+F5/2@0.739;chordVel=0.78 r/4",
+          "lower": "Ab3+C4+Eb4/4.@0.607;chordVel=0.688,0.734 r/8 r/4",
+          "bass": "Bb2/4.@0.744 r/8 r/4",
+          "kick": "C4/4@0.6 r/2",
+          "clap": "r/2 C4/8@0.5;3:2/8 C4/8@0.56 C4/8@0.7",
+          "tamb": "C4/4@0.4 r/4 r/8;3:2/8 C4/8@0.4 C4/8@0.56",
+          "bar": "Bb9sus4"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "Home: bells in pairs, the organ sings along",
+      "bars": [
+        {
+          "bells": "G5+Eb5/4@0.64;3:2/8;chordVel=0.499 Bb5/8@0.62 Eb6+G5/4@0.94;3:2/8;chordVel=0.493 D6/8@0.62 Bb5+G5/4@0.72;chordVel=0.439",
+          "upper": "Bb4+G4/2.@0.822;chordVel=0.775",
+          "lower": "G3+Bb3+Eb4/8@0.592;staccato;chordVel=0.76,0.775 r/8 r/4;3:2/8 G3+Bb3+Eb4/8~@0.658;chordVel=0.844,0.861 G3+Bb3+Eb4/4@0.658;chordVel=0.844,0.861",
+          "bass": "Eb2/4@1 Eb3/4@0.63 Bb2/4@0.668;3:2/8 Eb3/8@0.576",
+          "kick": "C4/4@0.84 r/4 r/4;3:2/8 C4/8@0.5",
+          "clap": "r/4 C4/4@0.66 C4/4@0.5808",
+          "tamb": "C4/8@0.392;3:2/8 C4/8@0.196 C4/8@0.28 C4/8@0.56;3:2/8 C4/8@0.224 C4/8@0.308 C4/8@0.476;3:2/8 C4/8@0.252 C4/8@0.364",
+          "bar": "Eb"
+        },
+        {
+          "bells": "C6/4@0.68;3:2/8 D6/8@0.62 F6+D6/2@0.9;chordVel=0.598",
+          "upper": "r/4 Bb4+F4/4@0.822;3:2/8;chordVel=0.589 C5+F4/8@0.84;chordVel=0.589 D5+Bb4/4@1;chordVel=0.966",
+          "lower": "r/4 F3+Bb3+D4/8@0.655;staccato;chordVel=0.82,0.62 r/8 F3+Bb3+D4/8@0.564;staccato;chordVel=0.705,0.533 r/8",
+          "bass": "D3/4@0.741 F3/4@0.703 D3/4@0.614;3:2/8 Bb2/8@0.591",
+          "kick": "C4/4@0.76 r/4;3:2/8 C4/8@0.5 r/4",
+          "clap": "r/4 C4/4@0.66 C4/4@0.462;3:2/8 C4/8@0.594",
+          "tamb": "C4/8@0.378;3:2/8 C4/8@0.189 C4/8@0.27 C4/8@0.54;3:2/8 C4/8@0.216 C4/8@0.297 C4/8@0.459;3:2/8 C4/8@0.243 C4/8@0.351",
+          "bar": "Bb/D"
+        },
+        {
+          "bells": "G5/4@0.64;3:2/8 Bb5/8@0.62 G6+Eb6/4@0.84;3:2/8;chordVel=0.69 F6/8@0.74 Eb6+C6/4@0.92;chordVel=0.484",
+          "upper": "Eb5+C5/4@0.74;chordVel=0.882 r/4 Eb5+G4/4@0.617;chordVel=0.678",
+          "lower": "G3+Bb3+C4+Eb4/8@0.575;staccato;chordVel=0.738,0.705,0.752 r/8 r/4;3:2/8 G3+Bb3+C4+Eb4/8~@0.639;chordVel=0.82,0.783,0.836 G3+Bb3+C4+Eb4/4@0.639;chordVel=0.82,0.783,0.836",
+          "bass": "C3/4@0.787 G2/4@0.699 C3/4@0.656;3:2/8 Bb2/8@0.572",
+          "kick": "C4/4@0.8 r/4 r/4;3:2/8 C4/8@0.5",
+          "clap": "r/4 C4/4@0.64 C4/4@0.5632",
+          "tamb": "C4/8@0.378;3:2/8 C4/8@0.189 C4/8@0.27 C4/8@0.54;3:2/8 C4/8@0.216 C4/8@0.297 C4/8@0.459;3:2/8 C4/8@0.243 C4/8@0.351",
+          "bar": "Cm7"
+        },
+        {
+          "bells": "C6+Ab5/4@0.7;3:2/8;chordVel=0.434 Bb5/8@0.6 Db6+Bb5/2@0.86;chordVel=0.501",
+          "upper": "r/4 F5+Db5/8@0.687;3:2/8;chordVel=0.931 Eb5+Bb4/8@0.67;chordVel=0.781 Db5+Ab4/8@0.783;chordVel=0.733 Eb5+Bb4/4@0.74;3:2/8;chordVel=0.863 F5+Db5/8@0.734;chordVel=0.994",
+          "lower": "r/4 F3+Ab3+Db4/8@0.655;staccato;chordVel=0.691,0.692 r/8 G3+Bb3+Db4/8@0.549;staccato;chordVel=0.705,0.595 r/8",
+          "bass": "Bb2/4@0.782 Db3/4@0.623 Eb3/4@0.72;3:2/8 Bb2/8@0.591",
+          "kick": "C4/4@0.76 r/4 C4/4@0.52",
+          "clap": "r/4 C4/4@0.68 C4/4@0.476;3:2/8 C4/8@0.612",
+          "tamb": "C4/8@0.392;3:2/8 C4/8@0.196 C4/8@0.28 C4/8@0.56;3:2/8 C4/8@0.224 C4/8@0.308 C4/8@0.476;3:2/8 C4/8@0.252 C4/8@0.364",
+          "bar": "Bbm7 Eb9@3"
+        },
+        {
+          "bells": "C6+Ab5/4@0.76;3:2/8;chordVel=0.471 Eb6+C6/8@0.86;chordVel=0.446 Ab6+Eb6/4@0.82;3:2/8;chordVel=0.723 G6+Eb6/8@0.84;chordVel=0.444 Eb6+C6/4@0.94;chordVel=0.496",
+          "upper": "C5+Ab4/4@0.903;3:2/8;chordVel=0.852 Eb5+C5/8@0.74;chordVel=0.882 Ab5+Eb5/4@0.739;3:2/8;chordVel=0.881 G5+Eb5/8@0.666;chordVel=0.775 Eb5+C5/4@0.775;chordVel=0.924",
+          "lower": "F3+Ab3+C4+Eb4/8@0.625;staccato;chordVel=0.659,0.748,0.798 r/8 r/4;3:2/8 F3+Ab3+C4+Eb4/8~@0.695;chordVel=0.733,0.831,0.886 F3+Ab3+C4+Eb4/4@0.695;chordVel=0.733,0.831,0.886",
+          "bass": "Ab2/4@0.808 C3/4@0.656 Eb3/4@0.666;3:2/8 Ab2/8@0.606",
+          "kick": "C4/4@0.86 r/4 r/4;3:2/8 C4/8@0.54",
+          "clap": "r/4 C4/4@0.7 C4/4@0.616",
+          "tamb": "C4/8@0.42;3:2/8 C4/8@0.21 C4/8@0.3 C4/8@0.6;3:2/8 C4/8@0.24 C4/8@0.33 C4/8@0.51;3:2/8 C4/8@0.27 C4/8@0.39",
+          "bar": "Ab6"
+        },
+        {
+          "bells": "F6+Bb5/4@0.78;3:2/8;chordVel=0.464 G6+Eb6/8@0.84;chordVel=0.496 Bb6+G6/2@0.94;chordVel=0.515",
+          "upper": "F5+Bb4/4@0.687;3:2/8;chordVel=0.904 G5+Eb5/8@0.682;chordVel=0.793 Bb5+G5/4@0.698;chordVel=0.757 Bb5+E5/4@0.684;chordVel=0.7",
+          "lower": "Bb3+Eb4/8@0.782;staccato;chordVel=0.798 r/8 r/4;3:2/8 G3+Bb3+E4/8~@0.678;chordVel=0.869,1 G3+Bb3+E4/4@0.678;chordVel=0.869,1",
+          "bass": "G2/4@0.884 Bb2/4@0.668 C3/4@0.769;3:2/8 E3/8@0.677",
+          "kick": "C4/4@0.82 r/4;3:2/8 C4/8@0.54 r/4",
+          "clap": "r/4 C4/4@0.72 C4/4@0.504;3:2/8 C4/8@0.648",
+          "tamb": "C4/8@0.42;3:2/8 C4/8@0.21 C4/8@0.3 C4/8@0.6;3:2/8 C4/8@0.24 C4/8@0.33 C4/8@0.51;3:2/8 C4/8@0.27 C4/8@0.39",
+          "bar": "Eb/G C7b9@3"
+        },
+        {
+          "bells": "F6+C6/4@0.8;3:2/8;chordVel=0.496 G6+Eb6/8@0.84;chordVel=0.496 Ab6+F6/4@0.8;3:2/8;chordVel=0.486 Bb6+G6/8@0.88;chordVel=0.466 C7+Ab6/4@0.9;chordVel=0.54",
+          "upper": "F5+C5/4@0.702;3:2/8;chordVel=0.945 G5+Eb5/8@0.682;chordVel=0.793 Ab5+F5/4@0.709;3:2/8;chordVel=0.749 G5+Eb5/8@0.697;chordVel=0.811 Ab5+C5/4@0.739;chordVel=1",
+          "lower": "Ab3+C4+Eb4/4@0.733;tenuto;chordVel=0.831,0.886 Ab3+C4+Eb4/4@0.753;tenuto;chordVel=0.855,0.912 Ab3+C4+Eb4/4@0.795;tenuto;chordVel=0.902,0.962",
+          "bass": "F3/4@0.889 Eb3/4@0.702 C3/4@0.769",
+          "kick": "C4/4@0.8 C4/4@0.62 C4/4@0.72",
+          "clap": "r/4 C4/4@0.68 C4/8@0.6;3:2/8 C4/8@0.5 C4/8@0.66",
+          "tamb": "C4/8@0.434;3:2/8 C4/8@0.217 C4/8@0.31 C4/8@0.62;3:2/8 C4/8@0.248 C4/8@0.341 C4/8@0.527;3:2/8 C4/8@0.279 C4/8@0.403",
+          "bar": "Fm9"
+        },
+        {
+          "bells": "C7+Ab6/4@0.8;chordVel=0.49 Bb6+G6/4@0.88;3:2/8;chordVel=0.466 Ab6+F6/8@0.8;chordVel=0.496 F6+D6/4@0.8;3:2/8;chordVel=0.476 D6/8@0.62",
+          "upper": "Ab5+C5/4@0.724;chordVel=1 G5+D5/4@0.712;3:2/8;chordVel=1 F5+D5/8@0.671;chordVel=0.915 D5+Ab4/4@0.915;chordVel=0.852",
+          "lower": "Ab3+C4+Eb4/4@0.753;chordVel=0.855,0.912 Ab3+C4+D4/2@0.712;chordVel=0.807,0.638",
+          "bass": "Bb2/4@0.839 Bb2/4@0.687 Bb2/4@0.725;3:2/8 D3/8@0.669",
+          "kick": "C4/4@0.84 r/4 r/4;3:2/8 C4/8@0.6",
+          "clap": "r/4 C4/4@0.66 r/8;3:2/8 C4/8@0.6 C4/8@0.74",
+          "tamb": "C4/8@0.406;3:2/8 C4/8@0.203 C4/8@0.29 C4/8@0.58;3:2/8 C4/8@0.232 C4/8@0.319 C4/8@0.493;3:2/8 C4/8@0.261 C4/8@0.377",
+          "bar": "tempo=90 Ab/Bb Bb13@2"
+        },
+        {
+          "bells": "Eb6+G5/2@0.94;chordVel=0.543 Eb7+Bb6/4@0.54;chordVel=0.444",
+          "upper": "Eb5+Bb4+G4/2.@0.828;chordVel=0.966,0.91",
+          "lower": "G3+Bb3+Eb4/2.@0.658;chordVel=0.844,0.861",
+          "bass": "Eb2/2.@1",
+          "kick": "C4/4@0.88 r/2",
+          "clap": "C4/4@0.6 r/2",
+          "tamb": "C4/4@0.6 C4/8@0.3;3:2/8 C4/8@0.24 C4/8@0.2 r/4",
+          "bar": "tempo=80 Eb"
+        }
+      ]
+    }
+  ]
+}

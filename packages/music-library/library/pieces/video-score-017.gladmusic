@@ -1,0 +1,132 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Between the Pages",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 105, "key": "C major", "timeSig": [4, 4]},
+  "seed": 17,
+  "form": ["a"],
+  "tracks": [
+    {"id": "melody", "name": "Main melody: music box", "kind": "notes", "instrument": {"preset": "musicBox", "params": {"brightness": 0.45, "decay": 2, "release": 0.5, "noise": 0.02}}, "mix": {"gainDb": 7.465, "pan": 0.05, "reverbSend": 0.45, "mute": false, "solo": false}},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"decay": 1.7, "release": 0.5}}, "mix": {"gainDb": 1.565, "pan": -0.28, "reverbSend": 0.35, "mute": false, "solo": false}},
+    {"id": "piano", "name": "Soft low piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.32, "decay": 1.4, "release": 0.5}}, "mix": {"gainDb": 4.865, "pan": 0.1, "reverbSend": 0.25, "mute": false, "solo": false}},
+    {"id": "strings", "name": "Quiet strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.35, "release": 0.5, "players": 4}}, "mix": {"gainDb": 3.265, "pan": 0.25, "reverbSend": 0.45, "mute": false, "solo": false}},
+    {"id": "glock", "name": "Glockenspiel sparkle", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.18, "decay": 1.6, "release": 0.5}}, "mix": {"gainDb": 4.565, "pan": 0.38, "reverbSend": 0.5, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 0.62, "preDelayMs": 15, "damping": 0.72, "wet": 0.121},
+    "driveDb": 0,
+    "gainDb": -1.6,
+    "limiter": true,
+    "compression": 0.18
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "Between the pages",
+      "bars": [
+        {
+          "melody": "C5/8@0.5 G5/4@0.74 E5/8@0.58 D5/4.@0.64",
+          "piano": "C2+C3/4.@0.5;pedal=down G3/8@0.34 E3/4.@0.36",
+          "bar": "timeSig=7/8 Cadd9"
+        },
+        {
+          "melody": "B4/8@0.56 D5/4@0.56 r/4",
+          "harp": "r/4. G3/16@0.3 B3/16@0.34 D4/16@0.38 G4/16@0.42",
+          "piano": "B1+B2/4.@0.46;pedal=change G3/8@0.32 D3/8@0.3",
+          "bar": "timeSig=5/8 G/B"
+        },
+        {
+          "harp": "D4+D5/8@0.62 A4+A5/4@0.84 F4+F5/8@0.66 E4+E5/4@0.7",
+          "piano": "A1+A2/4@0.72;pedal=change F3/8@0.42 C4/4.@0.44",
+          "glock": "C6/8@0.36 r/8 r/2",
+          "bar": "timeSig=6/8 Fmaj7/A"
+        },
+        {
+          "melody": "r/4. D6/16@0.46 E6/16@0.52 C6/4@0.46",
+          "harp": "D4+D5/8@0.6 C4+C5/4@0.62 r/8 G4/4@0.36",
+          "piano": "G1+G2/4@0.5;pedal=change E3/8@0.38 C4/4@0.4 r/8;pedal=up",
+          "bar": "C/G"
+        },
+        {
+          "melody": "E5/8@0.62 C6/4@0.84 A5/8@0.68 F#5/4@0.6",
+          "harp": "r/8 D4/16@0.44 F#4/16@0.48 A4/8@0.52 C5/16@0.48 A4/16@0.42 F#4/8@0.4 D4/8@0.36",
+          "piano": "F#1+F#2/8@0.74;pedal=down C3/8@0.42 D3/8@0.42 A3/4@0.46 D3/8@0.36",
+          "strings": "A3+F#4/2.@0.42",
+          "glock": "r/2 A6/8@0.3 F#6/8@0.26",
+          "bar": "tempo=100 tempoAt=24:98.03922,48:94.33962,72:90.90909,96:87.46356,120:86.74105 D7/F#"
+        },
+        {
+          "melody": "A5/8@0.6 F5/4@0.5",
+          "harp": "D4/16@0.4 F4/16@0.42 A4/4@0.46",
+          "piano": "F1+F2/8@0.5;pedal=change C3+A3/4@0.38",
+          "strings": "A3+F4/4.@0.46",
+          "bar": "timeSig=3/8 tempo=92.30769 tempoAt=24:99.33775,48:104.42556 Dm7/F"
+        },
+        {
+          "melody": "G5/8@0.52 B5/8@0.62 C6/4.@0.92 G#5/8@0.68 G5/4@0.58",
+          "harp": "r/4 G#3/16@0.7 C4/16@0.62 D#4/16@0.6 G4/16@0.62 C5/16@0.64 D#5/16@0.66 C5/8@0.46 r/4",
+          "piano": "G2/8@0.38;pedal=change r/8;pedal=up G#1+G#2+D#3/4.@0.8;pedal=down C4/8@0.4 D#3/4@0.38",
+          "strings": "B3+F4/8@0.4 r/8 C4+D#4+G4/2@0.62 r/4",
+          "glock": "r/4 G6/4.@0.5 r/4.",
+          "bar": "timeSig=8/8 tempo=105 G7 Abmaj7@3"
+        },
+        {
+          "melody": "F5/4@0.62",
+          "harp": "G3+C4+D4+G4/4@0.72;arp=up",
+          "piano": "G1+G2+D3+C4/4@0.76;pedal=change",
+          "strings": "C4+F4/4@0.5",
+          "bar": "timeSig=2/8 tempo=85.71429 tempoAt=24:82.35288 G7sus4"
+        },
+        {
+          "melody": "E5/8@0.48 D5/4@0.42",
+          "harp": "r/4.",
+          "piano": "r/8 F3+B3/4@0.36",
+          "strings": "B3+D4/4@0.34 r/8",
+          "bar": "timeSig=3/8 tempo=92.30769 tempoAt=24:90.90909,48:86.95652 G7"
+        },
+        {
+          "melody": "C5/8@0.68 C6/4@0.96 A5/8@0.8 G5/8@0.7",
+          "harp": "C4/8@0.72 C5/4@0.86 A4/8@0.72 G4/8@0.62",
+          "piano": "C2+C3/8@0.82;pedal=change G3/8@0.46 E4/8@0.5 C4/8@0.44 G3/8@0.42",
+          "strings": "C4+E4+G4/2@0.56 E4+G4/8@0.5",
+          "glock": "C6/8@0.42 C7/4@0.52 A6/8@0.42 G6/8@0.36",
+          "bar": "timeSig=5/8 tempo=86.95652 tempoAt=24:88.23529,48:88.7574,72:90.90909,96:92.96157 C"
+        },
+        {
+          "melody": "E5/8@0.64 A5/4@0.84 G5/16@0.66 F5/16@0.62 E5/4@0.6",
+          "harp": "r/8 C4/16@0.46 E4/16@0.5 G4/8@0.54 r/8 C4/16@0.44 F4/16@0.48 A4/8@0.5",
+          "piano": "A1+A2/8@0.6;pedal=change E3/8@0.42 G3/8@0.44 F1+F2/8@0.56;pedal=change C3/8@0.4 A3/8@0.4",
+          "strings": "C4+E4/4.@0.52 C4+F4/4@0.5 r/8",
+          "bar": "timeSig=6/8 tempo=98.03922 tempoAt=24:101.0101,48:103.44828,72:104.52962,96:104.8951,120:104.58173 Am7 Fmaj7@4"
+        },
+        {
+          "melody": "D5/8@0.6 F5/4.@0.72",
+          "harp": "A3+D4+A4/8@0.7;arp=up r/8 C5/16@0.54 A4/16@0.5 F4/16@0.46 D4/16@0.42",
+          "piano": "D2+D3/8@0.84;pedal=change A3/8@0.42 C4/4@0.44",
+          "strings": "A3+F4/2@0.5",
+          "glock": "D6/8@0.36 r/4.",
+          "bar": "timeSig=4/8 tempo=104.16667 tempoAt=24:103.44828,48:102.04082,72:100.18601 Dm7"
+        },
+        {
+          "melody": "C5/8@0.48 G5/4@0.72 E5/8@0.54 D5/4.@0.48",
+          "harp": "r/8 C4+E4/4@0.46;arp=up r/8 F4+B4/4.@0.42;arp=up",
+          "piano": "G2/8@0.46;pedal=change C3+E3/4@0.38 G1+G2/8@0.44;pedal=change D3+F3/4.@0.36",
+          "strings": "G3+E4/4.@0.34 G3+F4/4.@0.32 r/8",
+          "bar": "timeSig=7/8 tempo=100 tempoAt=24:98.03922,48:96.15385,72:94.33962,96:92.02454,120:88.23529,144:84.47635 C/G G7@4"
+        },
+        {
+          "melody": "C5/2.@0.5",
+          "harp": "C3/16@0.6 G3/16@0.54 C4/16@0.52 D4/16@0.5 E4/16@0.5 G4/16@0.5 C5/4.@0.44",
+          "piano": "C2+C3+G3/2.@0.52;pedal=change",
+          "strings": "G3+E4/2@0.32 r/4",
+          "glock": "r/4. C6/8@0.34 G6/4@0.4",
+          "bar": "timeSig=6/8 tempo=105 Cadd9"
+        }
+      ]
+    }
+  ]
+}

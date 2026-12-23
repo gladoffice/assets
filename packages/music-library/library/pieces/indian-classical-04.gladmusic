@@ -1,0 +1,179 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Paper Swallow",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 67, "key": "C major", "timeSig": [8, 8]},
+  "seed": 670404,
+  "form": ["r1", "air", "r2", "play", "r3"],
+  "tracks": [
+    {"id": "mar", "name": "Main melody, kashtha tarang (marimba)", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.46, "decay": 2, "release": 0.5, "noise": 0.03}}, "mix": {"gainDb": 2.4, "pan": -0.1, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "bow", "name": "Jal tarang bowls, ring of the melody (vibraphone)", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.3, "decay": 1.6, "release": 0.9, "noise": 0.01, "tremolo": 0}}, "mix": {"gainDb": -2.6, "pan": 0.14, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "sit", "name": "Sitar, answers", "kind": "notes", "instrument": {"preset": "sitar", "params": {"brightness": 0.56, "decay": 5, "release": 0.3, "pluckPosition": 0.16, "buzz": 0.5, "sympathetic": 0.4}}, "mix": {"gainDb": -3.1, "pan": 0.26, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "har", "name": "Swarmandal, accompaniment (harp)", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.42, "decay": 1.2, "release": 0.4}}, "mix": {"gainDb": -2.1, "pan": -0.3, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "flu", "name": "Bansuri (flute)", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.06, "release": 0.3, "brightness": 0.36, "breath": 0.2, "vibratoDepth": 12, "vibratoRate": 4.8}}, "mix": {"gainDb": -0.6, "pan": 0.06, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "bas", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -1.6, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}},
+    {"id": "tab", "name": "Tabla, soft fingertips", "kind": "notes", "instrument": {"preset": "tabla", "params": {"pitch": 262, "decay": 2, "brightness": 0.42, "noise": 0.28, "bend": 220}}, "mix": {"gainDb": 3.9, "pan": 0.08, "reverbSend": 0.16, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.5, "preDelayMs": 18, "damping": 0.55, "wet": 0.24},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "r1",
+      "name": "Refrain: thrown, thrown higher, three loops, landed",
+      "bars": [
+        {
+          "mar": "C5/16@0.43 E5/16@0.58 G5/4@0.78 B5/8.@1 G5/16@0.54 E5/8@0.5 D5/4@0.6",
+          "bow": "r/8 G5/4@0.42 B5/4.@0.46 D5/4@0.34",
+          "har": "C3+G3/8@0.44 E4/8@0.3 G4/8@0.36 B3+E4/8@0.4 r/8 G4/8@0.34 B2+G3/8@0.42 D4/8@0.32",
+          "tab": "r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 D4/16@0.28 r/16 C4/16@0.2 C4/16@0.3",
+          "bar": "Cmaj7 G/B@7"
+        },
+        {
+          "mar": "C5/16@0.46 E5/16@0.62 G5/4@0.8 D6/8.@0.92 B5/16@0.8 G5/8@0.56 E5/4@0.62",
+          "bow": "r/8 G5/4@0.42 D6/4.@0.5 E5/4@0.36",
+          "har": "A2+G3/8@0.44 C4/8@0.32 E4/8@0.36 G2+D4/8@0.42 B3/8@0.32 E4/8@0.34 G3+B3/8@0.38 D4/8@0.3",
+          "bas": "r/2. G2/8@0.42;pizz E2/8@0.44",
+          "tab": "E4/16@0.42 r/16 r/16 r/16 C4/16@0.3 r/16 E4/16@0.32 r/16 r/16 r/16 C4/16@0.28 r/16 D4/16@0.28 r/16 C4/16@0.19 r/16",
+          "bar": "Am7 Em7/G@4"
+        },
+        {
+          "mar": "E5/16@0.52 G5/16@0.58 B5/8@0.98 D5/16@0.48 E5/16@0.54 G5/8@0.68 C5/16@0.38 D5/16@0.5 E5/8@0.6 D5/8@0.5 B4/8@0.46",
+          "bow": "r/8 B5/8@0.4 r/8 G5/8@0.36 r/8 E5/8@0.32 D5/4@0.3",
+          "har": "F3+C4/8@0.44 E4+A4/8@0.34 F3/8@0.32 A4/8@0.34 D3+F4/8@0.42 A4/8@0.32 G3+D4/8@0.42 F4/8@0.32",
+          "bas": "F2/4.@0.58 C2/8@0.4 D2/4@0.54 G2/4@0.54",
+          "tab": "F#4/16@0.5 r/16 C4/16@0.31 r/16 D4/16@0.29 r/16 C4/16@0.29 F4/16@0.12 E4/16@0.38 r/16 C4/16@0.3 r/16 D4/16@0.42 r/16 C4/16@0.3 C4/16@0.18",
+          "bar": "Fmaj7 Dm7@5 G@7"
+        },
+        {
+          "mar": "G4/16@0.57 B4/16@0.56 C5/4@0.6 r/8 r/2",
+          "bow": "r/8 C5/4@0.4 r/8 r/2",
+          "sit": "r/4. G4/16@0.65 B4/16@0.48 D5/8@0.53 C5/16@0.39 B4/16@0.41 G4/4@0.79",
+          "har": "G3+D4/8@0.34 C3+G3+E4/4.@0.46;arp=up r/2",
+          "flu": "r/2. E5/8@0.5;(1 G5/8@0.58",
+          "bas": "G2/8@0.44 C2/4.@0.62 r/2",
+          "tab": "F4/16@0.21 r/16 F#4/16@0.49 r/16 r/16 r/16 C4/16@0.32 F4/16@0.22 D4/16@0.29 r/16 C4/16@0.19 r/16 r/16 r/16 r/16 r/16",
+          "bar": "G7 C@2"
+        }
+      ]
+    },
+    {
+      "id": "air",
+      "name": "Airy: the flute stretches the throw",
+      "bars": [
+        {
+          "bow": "G4+D5/2@0.34 F#4+A4/2@0.3",
+          "har": "E3/16@0.44 B3/16@0.36 D4/16@0.34 G4/16@0.42 B4/16@0.36 D5/16@0.32 G4/16@0.3 r/16 F#3/16@0.42 A3/16@0.36 D4/16@0.34 A4/16@0.38 F#4/16@0.3 r/16 r/8",
+          "flu": "B5/2@0.74 A5/16@0.56 G5/16@0.52 F#5/8@0.54;1) D5/8@0.5;(1 F#5/8@0.56",
+          "bar": "Em7 D/F#@5"
+        },
+        {
+          "bow": "F#4+B4/2@0.34 F4+C5/2@0.32",
+          "har": "G3/16@0.42 B3/16@0.36 D4/16@0.34 F#4/16@0.38 B4/16@0.36 D5/16@0.34 B4/16@0.28 r/16 G3/16@0.4 C4/16@0.36 D4/16@0.38 F4/16@0.42 G4/16@0.48 C5/16@0.5 D5/16@0.54 F5/16@0.58",
+          "flu": "A5/2@0.7 G5/16@0.52 E5/16@0.48 D5/8@0.48;1) r/4",
+          "bas": "r/2. G2/8@0.44 D2/8@0.42",
+          "tab": "r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 r/16 C4/16@0.19 r/16 C4/16@0.31 C4/16@0.31",
+          "bar": "Gmaj9 G7sus4@5"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "name": "Refrain, with sitar in its holes",
+      "bars": [
+        {
+          "mar": "C5/16@0.46 E5/16@0.64 G5/4@0.84 B5/8.@1 G5/16@0.58 E5/8@0.54 D5/8@0.64 E5/16@0.44 D5/16@0.4",
+          "bow": "r/8 G5/4@0.44 B5/4.@0.48 D5/4@0.36",
+          "sit": "r/4 E4/16@0.44 G4/16@0.68 A4/8@0.63 r/4. G4/16@0.59 A4/16@0.54",
+          "har": "r/8 G3+C4/8@0.42 E4/8@0.34 r/8 A3+E4/8@0.42 C4/8@0.34 r/8 B3+G4/8@0.44",
+          "bas": "E2/4@0.62 E2/8@0.38 F2/4@0.6 C2/8@0.4 G2/8@0.58 B1/8@0.42",
+          "tab": "F#4/16@0.51 r/16 C4/16@0.3 F4/16@0.22 C4/16@0.42 r/16 E4/16@0.41 r/16 F4/16@0.21 C4/16@0.18 D4/16@0.39 r/16 F#4/16@0.38 r/16 C4/16@0.29 F4/16@0.22",
+          "bar": "C/E Fmaj7@4 G@7"
+        },
+        {
+          "mar": "C5/16@0.48 E5/16@0.66 G5/4@0.84 E6/16@0.45;acciaccatura D6/8.@0.96 B5/16@0.82 G5/8@0.58 E5/4@0.6",
+          "bow": "r/8 G5/4@0.44 D6/4.@0.52 E5/4@0.36",
+          "sit": "C5/8@0.39 r/8 E4/16@0.46 G4/16@0.71 B4/8@0.52 r/4. E4/16@0.5 F4/16@0.56",
+          "har": "r/8 G3+C4/8@0.42 E4/8@0.36 r/8 G3+D4/8@0.42 B3/8@0.36 r/8 G3+C4/8@0.42",
+          "bas": "A1/4@0.62 E2/8@0.4 G2/4@0.6 D2/8@0.4 C2/8@0.56 E2/8@0.44",
+          "tab": "F#4/16@0.49 r/16 F4/16@0.19 C4/16@0.29 C4/16@0.39 r/16 E4/16@0.38 F4/16@0.22 C4/16@0.32 r/16 D4/16@0.38 r/16 F#4/16@0.38 C4/16@0.19 C4/16@0.29 C4/16@0.38",
+          "bar": "Am7 Em7/G@4 C@7"
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "name": "Playful: sitar and mallet trade, then a dive",
+      "bars": [
+        {
+          "mar": "r/2 C6/16@0.74 A5/16@0.6 F5/8@0.7 r/16 F5/16@0.54 A5/8@0.68",
+          "sit": "G4/16@0.88 A4/16@0.74 A#4/8@0.86;staccato A4/16@0.7 G4/16@0.82 E4/8@0.66;staccato r/2",
+          "har": "r/8 A#3+E4/8@0.48;staccato r/8 A#3+E4/8@0.42;staccato r/8 A3+F4/8@0.5;staccato r/8 A3+F4/8@0.42;staccato",
+          "bas": "C2/8@0.66;staccato r/8 E2/8@0.5;staccato r/8 F2/8@0.66;staccato r/8 C2/8@0.48;staccato r/8",
+          "tab": "F#4/16@0.6 F4/16@0.21 C4/16@0.29 C4/16@0.38 E4/16@0.42 F4/16@0.21 D4/16@0.39 F4/16@0.22 F#4/16@0.48 r/16 C4/16@0.39 F4/16@0.18 E4/16@0.4 C4/16@0.32 D4/16@0.41 C4/16@0.2",
+          "bar": "C7 F@5"
+        },
+        {
+          "mar": "r/2 D6/16@0.8 B5/16@0.84 G5/8@0.74 r/16 G5/16@0.58 B5/8@0.95",
+          "sit": "A4/16@0.74 B4/16@0.62 C5/8@0.71;staccato B4/16@0.59 A4/16@0.7 F#4/8@0.99;staccato r/2",
+          "har": "r/8 C4+F#4/8@0.5;staccato r/8 C4+F#4/8@0.44;staccato r/8 B3+G4/8@0.54;staccato r/8 B3+G4/8@0.46;staccato",
+          "bas": "D2/8@0.68;staccato r/8 F#2/8@0.52;staccato r/8 G2/8@0.68;staccato r/8 D2/8@0.5;staccato r/8",
+          "tab": "F#4/16@0.6 F4/16@0.21 C4/16@0.3 C4/16@0.4 E4/16@0.42 F4/16@0.19 D4/16@0.4 C4/16@0.28 F#4/16@0.52 F4/16@0.22 C4/16@0.38 C4/16@0.32 E4/16@0.4 C4/16@0.29 C4/16@0.41 C4/16@0.5",
+          "bar": "D7 G@5"
+        },
+        {
+          "mar": "r/4 C#6/16@0.78 A5/16@0.64 G5/8@0.72 r/4 B5/16@1 G5/16@0.7 F5/16@0.64 D5/16@0.6",
+          "sit": "G4/16@0.96 B4/16@0.64 D5/8@0.68;staccato r/4 F4/16@0.66 A4/16@0.79 C5/8@0.67;staccato r/4",
+          "har": "r/8 G3+D4/8@0.5;staccato r/8 G3+C#4/8@0.5;staccato r/8 F3+C4/8@0.52;staccato F3+B3/8@0.58;staccato r/8",
+          "bas": "E2/8@0.68;staccato r/8 A1/8@0.64;staccato r/8 D2/8@0.68;staccato r/8 G2/8@0.72;staccato r/8",
+          "tab": "F#4/16@0.61 r/16 C4/16@0.42 F4/16@0.2 F#4/16@0.51 r/16 C4/16@0.42 F4/16@0.19 F#4/16@0.59 r/16 C4/16@0.38 C4/16@0.29 F#4/16@0.68 r/16 r/16 r/16",
+          "bar": "Em7 A7@3 Dm7@5 G7@7"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "name": "Refrain, everybody; landed, and one last throw",
+      "bars": [
+        {
+          "mar": "C5/16@0.52 E5/16@0.7 G5/4@0.9 B5/8.@1 G5/16@0.62 E5/8@0.58 D5/4@0.7",
+          "bow": "r/8 E5+G5/4@0.46 G5+B5/4.@0.5 D5/4@0.4",
+          "sit": "C4+G4/8@0.46;arp=up r/8 E4/16@0.5 G4/16@0.76 B4/8@0.53 r/4. D4/16@0.46 F4/16@0.52",
+          "har": "C3+G3/8@0.54 C4/16@0.38 E4/16@0.4 G4/8@0.46 B2+G3/8@0.5 B3/16@0.38 E4/16@0.4 G4/8@0.44 A#2+G3/8@0.5 D4/16@0.38 F4/16@0.42",
+          "flu": "r/4. B4/4.@0.52;(1 A#4/4@0.5",
+          "bas": "C2/4@0.72 G2/8@0.46 B1/4@0.66 E2/8@0.44 A#1/4@0.64",
+          "tab": "F#4/16@0.68 r/16 C4/16@0.41 F4/16@0.2 C4/16@0.49 r/16 F#4/16@0.6 F4/16@0.2 C4/16@0.3 r/16 D4/16@0.51 r/16 F#4/16@0.5 r/16 C4/16@0.38 F4/16@0.2",
+          "bar": "C Em7/B@4 Gm7/Bb@7"
+        },
+        {
+          "mar": "C5/16@0.53 E5/16@0.72 G5/4@0.9 E6/8.@0.89 D6/16@0.76 B5/8@0.9 E5/16@0.58 G5/16@0.64 B5/8@1",
+          "bow": "r/8 E5+G5/4@0.48 A5+E6/4.@0.54 B5/4@0.44",
+          "sit": "A4/8@0.65 r/8 E4/16@0.52 G4/16@0.79 C5/8@0.51 r/4 G4/8@0.73 B4/8@0.5",
+          "har": "A2+G3/8@0.54 C4/16@0.4 E4/16@0.42 G4/8@0.48 F3+C4/8@0.54 E4/16@0.42 A4/16@0.44 C5/8@0.46 G3+B3/8@0.52 D4/16@0.4 G4/16@0.44",
+          "flu": "A4/4.@0.54 C5/4.@0.62 D5/4@0.64;1)",
+          "bas": "A1/4@0.68 E2/8@0.46 F2/4@0.72 C2/8@0.48 G2/4@0.66",
+          "tab": "F#4/16@0.58 F4/16@0.19 C4/16@0.29 C4/16@0.28 C4/16@0.49 r/16 F#4/16@0.71 F4/16@0.2 C4/16@0.41 F4/16@0.18 D4/16@0.48 r/16 F#4/16@0.51 C4/16@0.29 C4/16@0.42 C4/16@0.52",
+          "bar": "Am7 Fmaj7@4 G6@7"
+        },
+        {
+          "mar": "D5/16@0.52 E5/16@0.58 G5/8@0.7 C5/16@0.41 D5/16@0.52 E5/16@0.56 D5/16@0.5 C5/4@0.62 C6/16@0.4 E6/16@0.41 G6/8@0.52",
+          "bow": "r/8 G5/8@0.4 r/4 G4+C5+E5/4.@0.42 r/8",
+          "sit": "A4/4@0.56 G4/8@0.65 r/8 C4+G4+C5/4.@0.4;arp=up r/8",
+          "har": "D3+A3/8@0.46 C4/16@0.34 F4/16@0.36 G3+B3/8@0.44 F4/8@0.36 C3+G3+C4+E4/2@0.5;arp=up",
+          "flu": "C5/4@0.56;(1 D5/4@0.56 E5/2@0.62;1)",
+          "bas": "D2/4@0.6 G1/4@0.6 C2/2@0.66",
+          "tab": "F#4/16@0.52 r/16 C4/16@0.3 r/16 E4/16@0.38 r/16 C4/16@0.3 r/16 F#4/16@0.62 r/16 r/16 r/16 r/16 r/16 r/16 r/16",
+          "bar": "tempoAt=48:64,72:60,96:58 Dm7 G7@3 C@5"
+        }
+      ]
+    }
+  ]
+}

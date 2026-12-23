@@ -1,0 +1,291 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Carbon Copy",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 98, "key": "B minor", "timeSig": [4, 4]},
+  "seed": 980130,
+  "form": ["original", "copy", "middle", "return"],
+  "tracks": [
+    {"id": "gtr", "name": "Main melody: muted nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.42, "decay": 0.8, "release": 0.1, "pluckPosition": 0.12}}, "mix": {"gainDb": 3.968, "pan": -0.22, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "copy", "name": "Second nylon guitar: the copy", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.3, "decay": 0.7, "release": 0.09, "pluckPosition": 0.2}}, "mix": {"gainDb": 3.268, "pan": 0.34, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.35, "vibrato": 12}}, "mix": {"gainDb": 1.368, "pan": 0.12, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "pad", "name": "Warm pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 6, "harmonics": 4, "rolloff": 2, "attack": 0.45, "release": 0.9}}, "mix": {"gainDb": -20.232, "pan": 0, "reverbSend": 0.25, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Walking bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.26, "decay": 4.5, "release": 0.1, "pluckPosition": 0.36, "cutoff": 1300}}, "mix": {"gainDb": -1.732, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "hat", "name": "Pedal hi-hat", "kind": "notes", "instrument": {"preset": "hiHat", "params": {"decay": 0.3, "brightness": 0.3}}, "mix": {"gainDb": -0.432, "pan": -0.12, "reverbSend": 0.1, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.6, "preDelayMs": 18, "damping": 0.58, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": 1,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "original",
+      "name": "Original: the pairs and their copy",
+      "bars": [
+        {
+          "gtr": "D5/8@0.56 F#4/8@0.42;staccato r/2.",
+          "copy": "r/4. D5/8@0.36 F#4/8@0.27;staccato r/8 r/4",
+          "pad": "B2+F#3+B3+D4/1@0.6",
+          "bass": "B2/2.@0.46 r/4",
+          "bar": "Bm"
+        },
+        {
+          "gtr": "C#5/8@0.52 F#4/8@0.4;staccato r/2.",
+          "copy": "r/4. C#5/8@0.33 F#4/8@0.25;staccato r/8 r/4",
+          "pad": "A2+F#3+C#4+E4/1@0.57",
+          "bar": "F#m7/A"
+        },
+        {
+          "gtr": "B4/8@0.48 C#5/8@0.53;staccato r/8 D5/8@0.58 F#5/8@0.68;staccato r/8 r/4",
+          "copy": "r/2. D5/8@0.32 F#5/8@0.36;staccato",
+          "pad": "G2+F#3+B3+D4/1@0.63",
+          "bar": "Gmaj7"
+        },
+        {
+          "gtr": "E5/2@0.62;tenuto r/2",
+          "copy": "r/2 r/8 G4/8@0.36 B4/8@0.32;staccato r/8",
+          "pad": "E3+G3+B3+D4/2@0.62 A2+G3+C#4+E4/2@0.55",
+          "bass": "r/2 A2/4@0.4 F#2/4@0.44",
+          "bar": "Em7 A9@3"
+        },
+        {
+          "gtr": "D5/8@0.58 F#4/8@0.44;staccato r/2.",
+          "copy": "r/4. D5/8@0.38 F#4/8@0.28;staccato r/8 r/4",
+          "pad": "D3+F#3+B3/1@0.58",
+          "bass": "G2/2@0.54 D3/4@0.42 G2/4@0.46",
+          "bar": "Gmaj7"
+        },
+        {
+          "gtr": "C#5/8@0.54 E4/8@0.42;staccato r/2.",
+          "copy": "r/4. C#5/8@0.35 E4/8@0.27;staccato r/8 r/4",
+          "pad": "C#3+E3+A3/1@0.56",
+          "bass": "F#2/2@0.52 r/4 F2/4@0.4",
+          "bar": "F#m7"
+        },
+        {
+          "gtr": "E5/8@0.66 D5/8@0.6;staccato r/8 C#5/8@0.55 A4/8@0.47;staccato r/8 r/4",
+          "copy": "r/2. C#5/8@0.32 A4/8@0.27;staccato",
+          "pad": "D3+G3+B3+F#4/2@0.6 C#3+G3+B3+F#4/2@0.55",
+          "bass": "E2/2@0.55 A2/4@0.47 C#3/4@0.5",
+          "bar": "Em9 A13@3"
+        },
+        {
+          "gtr": "B4/2.@0.54;tenuto r/4",
+          "copy": "r/4. B4/8@0.34 F#4/8@0.28;staccato r/8 r/4",
+          "pad": "D3+F#3+A3+C#4/2@0.55 C#3+E3+B3/4@0.45 r/4",
+          "bass": "B2/2@0.54 F#2/4@0.48 A#2/4@0.55",
+          "bar": "Bm9 F#7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "copy",
+      "name": "Copy: the bass begins to walk",
+      "bars": [
+        {
+          "gtr": "D5+B4/8@0.68;chordVel=0.46 F#4/8@0.5;staccato r/2 A4/8@0.44 B4/8@0.5",
+          "copy": "r/4. D4/8@0.44 F#3/8@0.35;staccato r/8 r/4",
+          "pad": "D3+F#3+A3+C#4/1@0.6",
+          "bass": "B2/4@0.64 F#2/4@0.5 B2/4@0.57 A#2/4@0.48",
+          "hat": "r/2. F#2/8@0.47;staccato r/8",
+          "bar": "Bm9"
+        },
+        {
+          "gtr": "C#5+A4/8@0.64;chordVel=0.44 F#4/8@0.48;staccato r/2.",
+          "copy": "r/4. C#4/8@0.42 F#3/8@0.33;staccato r/8 r/4",
+          "pad": "E3+F#3+A3+C#4/1@0.58",
+          "bass": "A2/4@0.61 E2/4@0.5 F#2/4@0.55 G#2/4@0.5",
+          "hat": "r/4 F#2/8@0.42;staccato r/8 r/4 F#2/8@0.47;staccato r/8",
+          "bar": "F#m7/A"
+        },
+        {
+          "gtr": "D5/8@0.56 E5/8@0.62;staccato r/8 F#5/8@0.7 A5/8@0.8;staccato r/8 r/4",
+          "copy": "r/2. F#4/8@0.4 A4/8@0.46;staccato",
+          "pad": "D3+F#3+A3+B3/1@0.66",
+          "bass": "G2/4@0.62 B2/4@0.55 D3/4@0.62 F#2/4@0.52",
+          "hat": "r/4 F#2/8@0.42;staccato r/8 r/4 F#2/8@0.47;staccato F#2/8@0.231;staccato",
+          "bar": "Gmaj9"
+        },
+        {
+          "gtr": "G5/4.@0.78;tenuto F#5/8@0.66 E5/2@0.62;tenuto",
+          "copy": "r/2 r/8 B4/8@0.4 C#5/8@0.36;staccato r/8",
+          "pad": "D3+G3+B3+E4/2@0.66 C#3+G3+B3+E4/2@0.58",
+          "bass": "E2/4@0.64 B2/4@0.54 A2/4@0.58 C#3/8@0.55 A2/8@0.46",
+          "hat": "r/4 F#2/8@0.42;staccato r/8 r/4 F#2/8@0.47;staccato r/8",
+          "bar": "Em7 A9@3"
+        },
+        {
+          "gtr": "D5+B4/8@0.66;chordVel=0.45 F#4/8@0.5;staccato r/2 F#4/8@0.42 A4/8@0.48",
+          "copy": "r/4. D4/8@0.42 F#3/8@0.34;staccato r/8 r/4",
+          "pad": "D3+F#3+B3+D4/1@0.6",
+          "bass": "G2/4@0.62 D3/4@0.52 B2/4@0.56 G2/4@0.5",
+          "hat": "r/4 F#2/8@0.42;staccato F#2/8@0.21;staccato r/4 F#2/8@0.47;staccato r/8",
+          "bar": "Gmaj7"
+        },
+        {
+          "gtr": "C#5+A4/8@0.62;chordVel=0.44 E4/8@0.47;staccato r/4 B4/8@0.56 D#5/8@0.64;staccato r/4",
+          "copy": "r/4 C#4/8@0.38 E3/8@0.31;staccato r/4 B3/8@0.38 D#4/8@0.42;staccato",
+          "pad": "C#3+E3+A3+C#4/2@0.6 D#3+F#3+A3+B3/2@0.64",
+          "bass": "F#2/4@0.6 A2/4@0.52 B2/4@0.6 D#3/4@0.62",
+          "hat": "r/4 F#2/8@0.42;staccato r/8 r/4 F#2/8@0.47;staccato r/8",
+          "bar": "F#m7 B7@3"
+        },
+        {
+          "gtr": "E5/8@0.76 D5/8@0.68;staccato r/8 C#5/8@0.62 A#4/8@0.55;staccato r/8 r/4",
+          "copy": "r/2. C#4/8@0.38 A#3/8@0.33;staccato",
+          "pad": "E3+G3+B3+D4/2@0.64 E3+F#3+A#3+C#4/2@0.58",
+          "bass": "E3/4@0.64 B2/4@0.54 F#2/4@0.6 A#2/4@0.6",
+          "hat": "r/4 F#2/8@0.42;staccato r/8 r/4 F#2/8@0.47;staccato r/8",
+          "bar": "Em7 F#7@3"
+        },
+        {
+          "gtr": "B4/2.@0.6;tenuto r/4",
+          "copy": "r/4. B3/8@0.38 F#3/8@0.32;staccato r/8 r/4",
+          "pad": "D3+F#3+B3+C#4/2@0.56 E3+G3+B3+D4/4@0.5 r/4",
+          "bass": "B2/4@0.62 F#2/4@0.5 A2/4@0.56 C#3/8@0.54 A2/8@0.46",
+          "hat": "r/4 F#2/8@0.42;staccato r/8 r/2",
+          "bar": "Bm9 A9sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle: the cello sings the pairs slowly",
+      "bars": [
+        {
+          "gtr": "r/4 D5/8@0.46 F#4/8@0.38;staccato r/2",
+          "copy": "r/2 r/8 A4/8@0.34 D4/8@0.3;staccato r/8",
+          "cello": "F#4/2.@0.66;(1 A3/4@0.54;1)",
+          "pad": "F#3+A3+C#4+E4/1@0.62",
+          "bass": "D3/4@0.64 A2/4@0.52 B2/4@0.56 D3/4@0.54",
+          "hat": "r/2. F#2/8@0.493;staccato r/8",
+          "bar": "Dmaj9"
+        },
+        {
+          "gtr": "r/4 C#5/8@0.44 E4/8@0.36;staccato r/2",
+          "copy": "r/2 r/8 A4/8@0.32 C#4/8@0.28;staccato r/8",
+          "cello": "E4/2.@0.62;(1 A3/4@0.52;1)",
+          "pad": "E3+A3+C#4+E4/1@0.58",
+          "bass": "C#3/4@0.6 E3/4@0.52 A2/4@0.54 A#2/4@0.52",
+          "hat": "r/4 F#2/8@0.44;staccato r/8 r/4 F#2/8@0.493;staccato r/8",
+          "bar": "A/C#"
+        },
+        {
+          "gtr": "r/4 D5/8@0.44 F#4/8@0.36;staccato r/2",
+          "cello": "B3/4@0.56;(1 C#4/4@0.62 D4/4@0.68 F#4/4@0.78;1)",
+          "pad": "F#3+A3+C#4/1@0.62",
+          "bass": "B2/4@0.62 A2/4@0.55 F#2/4@0.58 D2/4@0.55",
+          "hat": "r/4 F#2/8@0.44;staccato r/8 r/4 F#2/8@0.493;staccato r/8",
+          "bar": "Bm9"
+        },
+        {
+          "gtr": "r/4 B4/8@0.42 D5/8@0.46;staccato r/2",
+          "copy": "r/2 r/8 C#5/8@0.42 E5/8@0.46;staccato r/8",
+          "cello": "E4/1@0.72;tenuto",
+          "pad": "G3+B3+D4+F#4/2@0.62 G3+C#4+F#4/2@0.55",
+          "bass": "E2/4@0.62 B2/4@0.52 A2/4@0.58 F#2/4@0.52",
+          "hat": "r/4 F#2/8@0.44;staccato F#2/8@0.22;staccato r/4 F#2/8@0.493;staccato r/8",
+          "bar": "Em9 A13@3"
+        },
+        {
+          "gtr": "r/4 D5/8@0.48 G4/8@0.4;staccato r/2",
+          "copy": "r/2 r/8 B4/8@0.38 D4/8@0.32;staccato r/8",
+          "cello": "G4/2.@0.76;(1 B3/4@0.6;1)",
+          "pad": "G3+B3+D4+E4/1@0.66",
+          "bass": "G2/4@0.64 B2/4@0.56 D3/4@0.62 G2/4@0.52",
+          "hat": "r/4 F#2/8@0.44;staccato r/8 r/4 F#2/8@0.493;staccato r/8",
+          "bar": "G6"
+        },
+        {
+          "gtr": "r/4 C#5/8@0.46 A4/8@0.4;staccato r/2",
+          "copy": "r/2 r/8 E4/8@0.36 A4/8@0.4;staccato r/8",
+          "cello": "F#4/2.@0.72;(1 C#4/4@0.6;1)",
+          "pad": "F#3+A3+C#4+E4/1@0.62",
+          "bass": "F#2/4@0.62 A2/4@0.55 C#3/4@0.6 D#3/4@0.6",
+          "hat": "r/4 F#2/8@0.44;staccato r/8 r/4 F#2/8@0.493;staccato F#2/8@0.242;staccato",
+          "bar": "F#m7"
+        },
+        {
+          "cello": "E4/4@0.68;(1 F#4/4@0.74 G4/4@0.8 B4/4@0.88;1)",
+          "pad": "E3+G3+B3+D4/1@0.7",
+          "bass": "E3/4@0.66 D3/4@0.6 B2/4@0.62 G2/4@0.64",
+          "hat": "r/4 F#2/8@0.44;staccato r/8 r/4 F#2/8@0.493;staccato r/8",
+          "bar": "Em7"
+        },
+        {
+          "gtr": "r/2 r/8 F#4/8@0.46 A#4/8@0.54 C#5/8@0.62",
+          "cello": "B4/2@0.86;(1 A#4/2@0.72;1)",
+          "pad": "F#3+B3+C#4+E4/2@0.68 F#3+A#3+C#4+E4/2@0.6",
+          "bass": "F#2/4@0.68 C#3/4@0.56 F#2/4@0.6 A#2/4@0.64",
+          "hat": "r/4 F#2/8@0.44;staccato r/8 r/2",
+          "bar": "F#7sus4 F#7@3"
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "name": "Return: a copy of the copy",
+      "bars": [
+        {
+          "gtr": "D5+B4/8@0.72;chordVel=0.48 F#4/8@0.54;staccato r/2.",
+          "copy": "r/4 D4/8@0.5 F#3/8@0.4;staccato r/2",
+          "cello": "B4/2@0.62;(1 F#4/2@0.48;1)",
+          "pad": "F#3+B3+D4/1@0.6",
+          "bass": "B2/4@0.64 D3/4@0.55 C#3/4@0.56 B2/4@0.5",
+          "hat": "r/4 F#2/8@0.42;staccato r/8 r/4 F#2/8@0.47;staccato r/8",
+          "bar": "Bm"
+        },
+        {
+          "gtr": "C#5+A4/8@0.68;chordVel=0.46 F#4/8@0.5;staccato r/2.",
+          "copy": "r/4 C#4/8@0.47 F#3/8@0.38;staccato r/2",
+          "cello": "E4/1@0.5;(1",
+          "pad": "F#3+A3+C#4+E4/1@0.58",
+          "bass": "A2/4@0.6 F#2/4@0.5 A2/4@0.54 G#2/4@0.48",
+          "hat": "r/4 F#2/8@0.42;staccato r/8 r/4 F#2/8@0.47;staccato r/8",
+          "bar": "F#m7/A"
+        },
+        {
+          "gtr": "B4/8@0.54 C#5/8@0.6;staccato r/8 D5/8@0.66 F#5/8@0.76;staccato r/8 r/4",
+          "copy": "r/2. D4/8@0.42 F#4/8@0.46;staccato",
+          "cello": "D4/1@0.54;1)",
+          "pad": "F#3+B3+D4/1@0.62",
+          "bass": "G2/4@0.6 B2/4@0.52 A2/4@0.54 F#2/4@0.5",
+          "hat": "r/4 F#2/8@0.42;staccato r/8 r/4 F#2/8@0.47;staccato F#2/8@0.231;staccato",
+          "bar": "Gmaj7"
+        },
+        {
+          "gtr": "E5/2.@0.68;tenuto r/4",
+          "copy": "r/2 r/8 G4/8@0.36 B4/8@0.32;staccato r/8",
+          "cello": "D4/2@0.52;(1 C#4/2@0.46;1)",
+          "pad": "G3+B3+D4/2@0.58 G3+B3+C#4+E4/2@0.52",
+          "bass": "E2/4@0.58 G2/4@0.48 A2/4@0.52 F#2/4@0.46",
+          "hat": "r/4 F#2/8@0.42;staccato r/8 r/2",
+          "bar": "Em7 A9@3"
+        },
+        {
+          "gtr": "D5/8@0.56 F#4/8@0.42;staccato r/2 D5/8@0.27 F#4/8@0.21;staccato",
+          "copy": "r/4. D5/8@0.38 F#4/8@0.29;staccato r/8 r/4",
+          "cello": "B3/1@0.44",
+          "pad": "D3+F#3+B3/1@0.55",
+          "bass": "G2/2@0.54 r/4 G2/4@0.42",
+          "bar": "Gmaj7"
+        },
+        {
+          "gtr": "C#5/8@0.5 F#4/8@0.38;staccato r/2.",
+          "copy": "r/4. C#5/8@0.33 F#4/8@0.25;staccato r/8 r/4",
+          "cello": "B3/2@0.42;(1 A#3/2@0.36;1)",
+          "pad": "C#3+E3+B3/2@0.52 C#3+E3+A#3/2@0.47",
+          "bass": "F#2/2@0.5 C#3/4@0.4 A#2/4@0.44",
+          "bar": "F#7sus4 F#7@3"
+        }
+      ]
+    }
+  ]
+}

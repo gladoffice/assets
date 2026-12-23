@@ -1,0 +1,239 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Dust on Glass",
+    "authors": [{"name": "Claude Fable 5.2 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 88, "key": "G minor", "timeSig": [4, 4]},
+  "seed": 30317,
+  "form": ["s1", "s2", "s3", "s4", "s5", "s6"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: electric piano", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 0.8, "indexDecay": 5, "decay": 1.2, "release": 0.35, "tine": 0.04}}, "mix": {"gainDb": 1.15, "pan": -0.06, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "bell", "name": "Remote bell answer", "kind": "notes", "instrument": {"preset": "bell", "params": {"ratio": 3.5, "index": 0.7, "indexDecay": 12, "decay": 1.2, "release": 0.5}}, "mix": {"gainDb": -6.187, "pan": 0.36, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "pad", "name": "Dust strings, held", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"detune": 7, "cutoff": 1100, "attack": 0.5, "release": 0.45}}, "mix": {"gainDb": -3.85, "pan": -0.18, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Pulse bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.22, "release": 0.14}}, "mix": {"gainDb": 3.15, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}},
+    {"id": "timp", "name": "Hushed timpani", "kind": "notes", "instrument": {"preset": "timpani", "params": {"decay": 1.8, "brightness": 0.22, "level": 0.45}}, "mix": {"gainDb": -3.85, "pan": 0.08, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "tick", "name": "Faded tick", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0.26,0,0,0,0,0,0,0.13,0,0,0.19,0", "instrument": {"preset": "hat", "params": {"decay": 90, "level": 0.18}}, "mix": {"gainDb": -7.85, "pan": 0.28, "reverbSend": 0.14, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.7, "preDelayMs": 12, "damping": 0.56, "wet": 0.2},
+    "driveDb": 0.7,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "name": "Fingerprint",
+      "patterns": {"tick": "drums steps=0,0,0,0,0.26,0,0,0,0,0,0,0.13,0,0,0.19,0"},
+      "bars": [
+        {
+          "lead": "r/8 G4/8@0.497 Bb4/8@0.476 A4/8@0.481 D5/4.@0.484 Bb4/8@0.475",
+          "pad": "G3+A3+D4/1@0.309",
+          "bass": "G1/4.@0.447 G1/8@0.35 r/4 D2/4@0.377",
+          "bar": "Gmadd9"
+        },
+        {
+          "lead": "C5/4@0.486 Bb4/8@0.468 G4/8@0.495 D5/2@0.486",
+          "bell": "r/2 r/8 G4/8@0.312 D4/4@0.299",
+          "pad": "G3+Bb3+D4/1@0.325",
+          "bass": "Eb2/4.@0.43 Eb2/8@0.359 r/4 Bb1/4@0.366",
+          "bar": "Ebmaj7"
+        },
+        {
+          "lead": "r/8 Eb4/8@0.471 G4/8@0.482 F4/8@0.5 Bb4/4.@0.489 D4/8@0.481",
+          "pad": "Eb3+Bb3+D4/1@0.32",
+          "bass": "C2/4.@0.426 C2/8@0.353 r/4 G2/4@0.364",
+          "bar": "Cm9"
+        },
+        {
+          "lead": "C4/4@0.489 D4/8@0.48 G4/8@0.486 A4/2@0.496",
+          "bell": "r/2 r/8 D4/8@0.297 C4/4@0.302",
+          "pad": "G3+A3+C4/1@0.312",
+          "bass": "D2/4.@0.421 D2/8@0.353 r/4 A1/4@0.37",
+          "timp": "r/2. D3/16@0.151 D3/16@0.164 D3/16@0.201 D3/16@0.249",
+          "bar": "D7sus4"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Memory",
+      "patterns": {"tick": "drums steps=0,0,0,0,0.28,0,0,0,0,0,0.15,0,0,0,0.2,0"},
+      "bars": [
+        {
+          "lead": "D5/4.@0.575 F5/8@0.589 Eb5/4@0.61 C5/8@0.577 D5/8@0.601",
+          "pad": "F3+A3+D4/1@0.42",
+          "bass": "Bb1/2@0.523 F2/4@0.475 Bb1/4@0.491",
+          "timp": "G2/4@0.319 r/2.",
+          "bar": "Bbmaj7"
+        },
+        {
+          "lead": "A4/4@0.615 C5/8@0.591 F5/8@0.589 G5/4.@0.588 F5/8@0.594",
+          "pad": "A3+C4+D4/1@0.386",
+          "bass": "F2/2@0.537 C2/4@0.463 F2/4@0.467",
+          "bar": "F6"
+        },
+        {
+          "lead": "A5/4@0.604 G5/8@0.588 D5/8@0.577 Bb4/4@0.577 A4/8@0.592 G4/8@0.61",
+          "bell": "r/2. G4/8@0.393 A4/8@0.396",
+          "pad": "Eb3+A3+D4/1@0.401",
+          "bass": "Eb2/2@0.546 Bb1/4@0.452 Eb2/4@0.492",
+          "bar": "Ebmaj7#11"
+        },
+        {
+          "lead": "Eb4/4@0.605 C4/8@0.591 A3/8@0.604 F#4/4.@0.586 Eb4/8@0.591",
+          "pad": "G3+C4+Eb4/2@0.403 F#3+C4+Eb4/2@0.384",
+          "bass": "A1/4.@0.53 A1/8@0.445 D2/4@0.522 D2/4@0.469",
+          "timp": "r/2. D3/16@0.193 D3/16@0.228 D3/16@0.273 D3/16@0.298",
+          "bar": "Am7b5 D7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Print returns",
+      "patterns": {"tick": "drums steps=0,0,0,0,0.26,0,0,0,0,0,0,0.13,0,0,0.19,0"},
+      "bars": [
+        {
+          "lead": "G4/8@0.568 Bb4/8@0.573 A4/8@0.556 D5/8@0.556 F5/4@0.585 D5/8@0.583 Bb4/8@0.587",
+          "pad": "F3+A3+Bb3/1@0.367",
+          "bass": "G1/4.@0.531 G1/8@0.402 r/8 G1/8@0.352 D2/4@0.426",
+          "timp": "G2/4@0.267 r/2.",
+          "bar": "Gm9"
+        },
+        {
+          "lead": "C5/4.@0.59 A4/8@0.569 Bb4/8@0.553 G4/8@0.55 D5/4@0.577",
+          "bell": "r/2. D4/8@0.361 G4/8@0.37",
+          "pad": "D3+G3+Bb3/1@0.404",
+          "bass": "F2/4.@0.504 F2/8@0.408 r/8 F2/8@0.344 D2/4@0.428",
+          "bar": "Gm/F"
+        },
+        {
+          "lead": "E4/8@0.587 G4/8@0.573 Bb4/4@0.58 D5/8@0.564 E5/8@0.566 Bb4/4@0.58",
+          "pad": "E3+G3+Bb3+D4/1@0.376",
+          "bass": "E2/4.@0.518 E2/8@0.423 r/8 E2/8@0.369 Bb1/4@0.436",
+          "bar": "Em7b5"
+        },
+        {
+          "lead": "C5/4@0.574 Bb4/8@0.585 G4/8@0.582 A4/4.@0.582 F4/8@0.554",
+          "bell": "r/4 r/8 Eb4/8@0.388 r/4 r/8 D4/8@0.381",
+          "pad": "G3+Bb3+C4/2@0.401 F3+A3+C4/2@0.4",
+          "bass": "Eb2/4.@0.52 Eb2/8@0.43 D2/4@0.504 A1/4@0.456",
+          "timp": "r/2 r/4 G2/16@0.187 G2/16@0.213 G2/16@0.258 G2/16@0.32",
+          "bar": "Eb6 Dm7@3"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "Wipe the pane",
+      "patterns": {"tick": "drums steps=0,0,0.14,0,0.3,0,0,0,0,0,0,0.16,0.28,0,0.2,0"},
+      "bars": [
+        {
+          "lead": "Eb4/8@0.743 F4/8@0.766 G4/8@0.764 Bb4/8@0.751 C5/8@0.764 Eb5/8@0.76 F5/4@0.775",
+          "pad": "F3+Bb3+Eb4/1@0.504",
+          "bass": "C2/4@0.694 C2/8@0.509 C2/8@0.492 G2/4@0.587 C2/8@0.558 Eb2/8@0.52",
+          "timp": "C3/4@0.413 r/2.",
+          "bar": "Cm11"
+        },
+        {
+          "lead": "G5/4.@0.752 Eb5/8@0.748 C5/4@0.754 Bb4/8@0.75 C5/8@0.77",
+          "bell": "r/2 r/8 F4/8@0.499 Bb4/4@0.492",
+          "pad": "Eb3+Bb3+C4/1@0.517",
+          "bass": "F2/4@0.683 F2/8@0.498 F2/8@0.468 C2/4@0.584 F2/8@0.547 A1/8@0.514",
+          "bar": "F7sus4"
+        },
+        {
+          "lead": "D5/8@0.745 F5/8@0.762 G5/8@0.774 Bb5/8@0.767 A5/4@0.752 F5/4@0.765",
+          "pad": "F3+G3+D4/1@0.525",
+          "bass": "Bb1/4@0.673 Bb1/8@0.517 Bb1/8@0.463 F2/4@0.571 Bb1/8@0.55 A1/8@0.503",
+          "timp": "r/2 Bb2/4@0.369 r/4",
+          "bar": "Bb6"
+        },
+        {
+          "lead": "Eb5/4@0.759 C5/8@0.749 Ab4/8@0.753 G4/4@0.76 Eb5/8@0.753 C5/8@0.765",
+          "bell": "r/2 r/8 G4/8@0.487 Eb4/4@0.478",
+          "pad": "G3+C4+Eb4/1@0.561",
+          "bass": "Ab1/4@0.689 Ab1/8@0.521 Ab1/8@0.467 Eb2/4@0.574 Ab1/8@0.531 Ab1/8@0.515",
+          "timp": "r/2. Ab2/16@0.234 Ab2/16@0.31 Ab2/16@0.366 Ab2/16@0.393",
+          "bar": "Abmaj7"
+        },
+        {
+          "lead": "A4/8@0.743 C5/8@0.766 Eb5/8@0.742 G5/8@0.746 Eb5/4@0.755 C5/4@0.753",
+          "pad": "Eb3+A3+C4+G4/1@0.568",
+          "bass": "A1/4@0.681 A1/8@0.525 A1/8@0.493 Eb2/4@0.561 A1/8@0.549 C2/8@0.53",
+          "timp": "A2/4@0.399 r/2.",
+          "bar": "Am7b5"
+        },
+        {
+          "lead": "D5/4@0.765 F#5/8@0.766 D5/8@0.747 C5/4.@0.74 A4/8@0.774",
+          "bell": "r/2. F#4/8@0.504 A4/8@0.491",
+          "pad": "F#3+C4+D4/1@0.547",
+          "bass": "D2/4@0.672 D2/8@0.529 D2/8@0.461 A1/4@0.595 D2/4@0.548",
+          "timp": "r/2 D3/16@0.196 D3/16@0.238 D3/16@0.292 D3/16@0.344 D3/4@0.397",
+          "bar": "D7"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "name": "Fingerprint again",
+      "patterns": {"tick": "drums steps=0,0,0,0,0.2,0,0,0,0,0,0,0,0,0,0.12,0"},
+      "bars": [
+        {
+          "lead": "r/8 G4/8@0.382 Bb4/8@0.403 A4/8@0.396 E5/4.@0.376 D5/8@0.403",
+          "pad": "E3+Bb3+D4/1@0.266",
+          "bass": "G1/2.@0.359 D2/4@0.301",
+          "bar": "Gm6"
+        },
+        {
+          "lead": "Bb4/4@0.401 G4/8@0.399 Eb4/8@0.385 D4/2@0.396",
+          "bell": "r/2 r/8 Bb4/8@0.257 G4/4@0.233",
+          "pad": "Bb3+Eb4/1@0.25",
+          "bass": "G2/2.@0.327 Eb2/4@0.285",
+          "bar": "Eb/G"
+        },
+        {
+          "lead": "r/8 Eb4/8@0.375 G4/8@0.382 F4/8@0.389 C5/4@0.403 Bb3/4@0.368",
+          "pad": "Eb3+G3+Bb3/1@0.266",
+          "bass": "C2/2@0.347 Bb1/2@0.32",
+          "bar": "Cm7 Cm/Bb@3"
+        },
+        {
+          "lead": "C4/4@0.399 F4/8@0.378 G4/8@0.372 C5/4.@0.374 A4/8@0.379",
+          "bell": "r/2. r/8 C4/8@0.244",
+          "pad": "F3+G3+C4/1@0.247",
+          "bass": "F2/2.@0.353 C2/4@0.315",
+          "timp": "r/2. D3/16@0.097 D3/16@0.12 D3/16@0.139 D3/16@0.15",
+          "bar": "Fsus2"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "name": "Clear glass",
+      "patterns": {"tick": "drums steps=0,0,0,0,0.2,0,0,0,0,0,0,0,0,0,0.12,0"},
+      "bars": [
+        {
+          "lead": "G4/4@0.489 E4/8@0.501 D4/8@0.502 F#4/4@0.516 A4/8@0.482 C5/8@0.503",
+          "pad": "E3+G3+C4/2@0.356 F#3+A3+C4/2@0.343",
+          "bass": "D2/2@0.44 D2/4.@0.44 r/8",
+          "timp": "D3/4@0.242 r/2.",
+          "bar": "D9sus4 D7@3"
+        },
+        {
+          "lead": "D5/8@0.516 B4/8@0.486 A4/8@0.505 B4/8@0.515 G4/2@0.49",
+          "bell": "r/2 D4/4@0.306 r/4",
+          "pad": "G3+B3+D4/2.@0.323 r/4",
+          "bass": "G1/2.@0.452 r/4",
+          "timp": "G2/4@0.218 r/2.",
+          "tick": "silent",
+          "bar": "Gadd9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "The Clockwork Wren",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 120, "key": "G minor", "timeSig": [3, 4]},
+  "seed": 1812036,
+  "form": ["wind", "chime", "garden", "home", "rundown"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody (mandolin)", "kind": "notes", "instrument": {"preset": "mandolin", "params": {"brightness": 0.6, "decay": 1.2, "release": 0.12}}, "mix": {"gainDb": 3.137, "pan": -0.12, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "flue", "name": "Flute 8', upper manual (flute pipes)", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.02, "release": 0.12, "brightness": 0.3, "embouchure": 1, "breath": 0.16, "chiff": 0.3, "vibratoDepth": 0}}, "mix": {"gainDb": 0.137, "pan": 0.24, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "org", "name": "Chamber organ, 8', 4' and 2' stops", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 0, "d513": 0, "d8": 8, "d4": 3, "d223": 0, "d2": 3, "d135": 0, "d113": 0, "d1": 0, "attack": 0.03, "release": 0.14}}, "mix": {"gainDb": 9.637, "pan": 0.24, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "hpsd", "name": "Harpsichord continuo, lute stop", "kind": "notes", "instrument": {"preset": "harpsichord", "params": {"brightness": 0.4, "decay": 0.7, "release": 0.06, "coupler": 0}}, "mix": {"gainDb": 3.137, "pan": -0.3, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "vn", "name": "Violin", "kind": "notes", "instrument": {"preset": "violin", "params": {"brightness": 0.42, "release": 0.18, "vibrato": 7}}, "mix": {"gainDb": 0.137, "pan": 0.36, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "vc", "name": "Cello continuo, plucked and bowed", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.2, "vibrato": 4}}, "mix": {"gainDb": 1.137, "pan": 0.04, "reverbSend": 0.12, "mute": false, "solo": false}},
+    {"id": "gl", "name": "The clock's bells (glockenspiel)", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.18, "decay": 1, "release": 0.4}}, "mix": {"gainDb": 2.137, "pan": -0.36, "reverbSend": 0.3, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.5, "preDelayMs": 16, "damping": 0.5, "wet": 0.2},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.35
+  },
+  "sections": [
+    {
+      "id": "wind",
+      "name": "Wound up: the mandolin calls, the organ answers",
+      "bars": [
+        {
+          "mel": "G5/16@0.705 A5/16@0.391 G5/16@0.437 F#5/16@0.382 G5/8@0.573 D5/8@0.495 Bb5/4@0.641",
+          "hpsd": "r/8 Bb3+D4/8@0.165;chordVel=0.293 r/8 Bb3+D4/8@0.168;chordVel=0.299 r/4",
+          "vc": "G2/4@0.354;pizz D3/4@0.265 r/4",
+          "bar": "Gm"
+        },
+        {
+          "mel": "A5/16@0.743 Bb5/16@0.407 A5/16@0.457 G5/16@0.457 A5/8@0.596 D5/8@0.537 C6/4@0.647",
+          "hpsd": "r/8 A3+D4/8@0.209;chordVel=0.312 r/8 A3+D4/8@0.213;chordVel=0.319 r/8 C4+D4/8@0.161;chordVel=0.254",
+          "vc": "F#2/4@0.374 D3/4@0.275 r/4",
+          "bar": "D7/F#"
+        },
+        {
+          "flue": "Bb5/4.@0.592;(1 A5/8@0.51 G5/4@0.49;1)",
+          "org": "G5+Bb5/4.@0.771;chordVel=0.929 F5+A5/8@0.644;chordVel=0.803 Eb5+G5/4@0.579;chordVel=0.756",
+          "vc": "G2/4@0.374 r/4 Eb3/4@0.34",
+          "bar": "Gm Eb@3"
+        },
+        {
+          "mel": "r/2 F#5/16@0.447 G5/16@0.472 A5/8@0.563",
+          "flue": "A5/2@0.469 r/4",
+          "org": "A5/2@0.743 r/4 v2: G5/4@0.726 F#5/4@0.651 r/4",
+          "hpsd": "r/4 F#3+A3+D4/4@0.208;arp=up;chordVel=0.235,0.351 r/4",
+          "vc": "D3/4@0.354 r/2",
+          "bar": "D"
+        },
+        {
+          "mel": "Bb5/16@0.793 C6/16@0.432 Bb5/16@0.49 A5/16@0.494 Bb5/8@0.641 D5/8@0.613 D6/4@0.711",
+          "hpsd": "r/8 D4+G4/8@0.241;chordVel=0.408 r/8 D4+G4/8@0.25;chordVel=0.423 r/8 Bb3+D4/8@0.158;chordVel=0.281",
+          "vc": "Bb2/4@0.395 G2/4@0.296 r/4",
+          "bar": "Gm/Bb"
+        },
+        {
+          "mel": "C6/8@0.673 Bb5/8@0.581 A5/8@0.653 G5/8@0.585 F#5/8@0.567 A5/8@0.502",
+          "hpsd": "r/8 Eb4+G4/8@0.234;chordVel=0.439 r/8 Eb4+G4/8@0.226;chordVel=0.423 r/8 C4+F#4/8@0.213;chordVel=0.253",
+          "vc": "C3/4@0.416 Eb3/4@0.301 D3/4@0.379",
+          "bar": "Cm D7@3"
+        },
+        {
+          "flue": "Bb5/4.@0.612;(1 C6/8@0.519 A5/4@0.497;1)",
+          "org": "G5+Bb5/4.@0.771;chordVel=0.929 G5+C6/8@0.667;chordVel=0.794 F#5+A5/4@0.635;chordVel=0.773",
+          "hpsd": "r/2 F#3+C4+D4/4@0.169;chordVel=0.181,0.285",
+          "vc": "Eb3/4@0.395 C3/4@0.28 D3/4@0.346",
+          "bar": "Eb D7@3"
+        },
+        {
+          "mel": "r/4 G4/16@1 A4/16@0.421 G4/16@0.638 F#4/16@0.453 G4/4@0.81",
+          "flue": "G5/2@0.469 r/4",
+          "org": "Bb4+G5/2@0.786;chordVel=0.726 r/4",
+          "hpsd": "G3+Bb3+D4/4@0.234;arp=up;chordVel=0.218,0.388 r/2",
+          "vc": "G2/4@0.354 r/2",
+          "bar": "Gm"
+        }
+      ]
+    },
+    {
+      "id": "chime",
+      "name": "The clock joins in: bells on the hops, up into B flat",
+      "bars": [
+        {
+          "mel": "G5/16@0.755 A5/16@0.418 G5/16@0.467 F#5/16@0.409 G5/8@0.613 D5/8@0.529 Bb5/4@0.683",
+          "hpsd": "G3/8@0.345 D4/8@0.274 Bb3/8@0.24 D4/8@0.279 G3/8@0.337 D4/8@0.284",
+          "vc": "G2/4@0.395 Bb2/4@0.296 D3/4@0.385",
+          "gl": "r/2 D6/4@0.366",
+          "bar": "Gm"
+        },
+        {
+          "mel": "A5/16@0.791 Bb5/16@0.432 A5/16@0.484 G5/16@0.483 A5/8@0.628 D5/8@0.563 C6/4@0.674",
+          "hpsd": "F#3/8@0.356 D4/8@0.289 A3/8@0.302 D4/8@0.294 C4/8@0.374 D4/8@0.299",
+          "vc": "F#2/4@0.416 A2/4@0.306 D3/4@0.392",
+          "gl": "r/2 F#6/4@0.385",
+          "bar": "D7/F#"
+        },
+        {
+          "flue": "Bb5/4.@0.53;(1 C6/8@0.559 D6/4@0.575;1)",
+          "org": "G5+Bb5/4.@0.694;chordVel=0.836 A5+C6/8@0.746;chordVel=0.867 Bb5+D6/4@0.767;chordVel=0.862",
+          "hpsd": "G3+Bb3+D4/4@0.276;arp=up;chordVel=0.256,0.457 r/4 Bb3+F4/4@0.176;chordVel=0.26",
+          "vc": "G2/4@0.416 r/4 Bb2/4@0.379",
+          "bar": "Gm Bb@3"
+        },
+        {
+          "mel": "r/2 F5/16@0.581 G5/16@0.501 A5/8@0.597",
+          "flue": "C6/2@0.632 r/4",
+          "org": "A5+C6/2@0.842;chordVel=0.979 r/4",
+          "hpsd": "r/8 F3/8@0.373 A3/8@0.38 C4/8@0.333 F4/4@0.279",
+          "vc": "A2/4@0.395 F2/4@0.301 r/4",
+          "bar": "F/A"
+        },
+        {
+          "mel": "Bb5/16@0.838 C6/16@0.458 Bb5/16@0.52 A5/16@0.526 Bb5/8@0.682 F5/8@0.604 D6/4@0.763",
+          "hpsd": "Bb3/8@0.374 F4/8@0.267 D4/8@0.364 F4/8@0.275 Bb3/8@0.375 F4/8@0.283",
+          "vc": "Bb2/4@0.437 D3/4@0.329 F3/4@0.431",
+          "gl": "r/2 F6/4@0.438",
+          "bar": "Bb"
+        },
+        {
+          "mel": "C6/16@0.871 D6/16@0.486 C6/16@0.537 Bb5/16@0.546 C6/8@0.701 F5/8@0.658 Eb6/4@0.834",
+          "hpsd": "A3/8@0.488 F4/8@0.294 C4/8@0.356 F4/8@0.306 Eb4/8@0.485 F4/8@0.319",
+          "vc": "A2/4@0.468 C3/4@0.357 F3/4@0.474",
+          "gl": "r/2 A6/4@0.451",
+          "bar": "F7/A"
+        },
+        {
+          "mel": "D6/4@0.898 Bb5/8@0.759 G5/8@0.745 C6/4@0.827",
+          "org": "G4+D5/2@0.755;chordVel=1 G4+C5/4~@0.706;chordVel=0.932",
+          "hpsd": "G3+Bb3+D4/2@0.43;arp=up;chordVel=0.4,0.712 Eb3+G3+C4/4@0.375;arp=up;chordVel=0.395,0.578",
+          "vc": "G2/4@0.624 G3/4@0.377 Eb3/4@0.572",
+          "bar": "Gm Cm/Eb@3"
+        },
+        {
+          "mel": "G5/8@0.839 Eb5/8@0.83 A5/16@0.896 Bb5/16@0.517 A5/16@0.577 G5/16@0.572 A5/4@0.74",
+          "org": "G4+C5/4@0.725;chordVel=0.957 A4+Eb5/2@0.726;chordVel=0.611",
+          "hpsd": "r/4 F3+A3+Eb4/2@0.471;arp=up;chordVel=0.421,0.566",
+          "vc": "C3/4@0.389 F3/4@0.549 F2/4@0.444",
+          "bar": "Cm/Eb F7@2"
+        }
+      ]
+    },
+    {
+      "id": "garden",
+      "name": "Out of the clock: the organ sings over a drone, then falls through A flat",
+      "bars": [
+        {
+          "mel": "Bb5/4@0.861 r/4 F5/16@0.708 G5/16@0.367 F5/16@0.409 E5/16@0.367",
+          "flue": "F5/4@0.367;(1 D6/2@0.359;1)",
+          "org": "F5/4@0.497 D6/2@0.492 v2: D5/4@0.694 F5/2@0.487",
+          "hpsd": "Bb2+F3+Bb3+D4/2.@0.447;arp=up;chordVel=0.36,0.269,0.479",
+          "vn": "r/4 F4/2~@0.235",
+          "vc": "Bb2/2.~@0.312;arco",
+          "gl": "D6/4@0.374 r/2",
+          "bar": "Bb"
+        },
+        {
+          "mel": "F5/8@0.493 r/8 r/2",
+          "flue": "C6/8@0.388;(1 D6/8@0.372 C6/8@0.372 Bb5/8@0.372 C6/4@0.372;1)",
+          "org": "C6/8@0.551 D6/8@0.511 C6/8@0.529 Bb5/8@0.535 C6/4@0.529 v2: A5/4@0.557 F5/4@0.505 A5/4@0.535",
+          "vn": "F4/2.@0.245",
+          "vc": "Bb2/2.@0.291",
+          "bar": "F7"
+        },
+        {
+          "mel": "r/2 Bb5/16@0.448 C6/16@0.257 Bb5/16@0.29 A5/16@0.29",
+          "flue": "G5/4@0.388;(1 Eb6/2@0.392;1)",
+          "org": "G5/4@0.544 Eb6/2@0.533 v2: Eb5/4@0.491 G5/2@0.552",
+          "vn": "G4/2.@0.265",
+          "vc": "Bb2/2.~@0.312",
+          "bar": "Eb/Bb"
+        },
+        {
+          "mel": "Bb5/8@0.397 r/8 r/2",
+          "flue": "D6/8@0.449;(1 Eb6/8@0.428 D6/8@0.425 C6/8@0.421 D6/4@0.418;1)",
+          "org": "D6/8@0.621 Eb6/8@0.585 D6/8@0.587 C6/8@0.603 D6/4@0.578 v2: F5/2.@0.614",
+          "vn": "F4/2.@0.286",
+          "vc": "Bb2/2@0.312;(1 A2/4@0.32;1)",
+          "bar": "Bb"
+        },
+        {
+          "flue": "D6/4.@0.428;(1 C6/8@0.431 Bb5/4@0.438;1)",
+          "org": "Bb5+D6/4.@0.526;chordVel=0.591 A5+C6/8@0.531;chordVel=0.617 G5+Bb5/4@0.527;chordVel=0.634",
+          "hpsd": "G3/8@0.306 Bb3/8@0.244 D4/4@0.351 r/4",
+          "vn": "G4/2@0.326;(1 Bb4/4@0.353;1)",
+          "vc": "G2/2.@0.354",
+          "bar": "Gm"
+        },
+        {
+          "mel": "r/2 Eb6/16@0.401 F6/16@0.258 Eb6/16@0.261 D6/16@0.246",
+          "flue": "C6/4.@0.469;(1 Bb5/8@0.49 Ab5/4@0.503;1)",
+          "org": "Ab5+C6/4.@0.572;chordVel=0.673 G5+Bb5/8@0.593;chordVel=0.714 Eb5+Ab5/4@0.549;chordVel=0.725",
+          "hpsd": "Ab3/8@0.306 C4/8@0.296 Eb4/4@0.343 r/4",
+          "vn": "Eb5/2.@0.388",
+          "vc": "C3/2.@0.395",
+          "bar": "Ab/C"
+        },
+        {
+          "mel": "D6/8@0.357 r/8 r/2",
+          "flue": "Bb5/4.@0.551;(1 A5/8@0.48 G5/4@0.464;1)",
+          "org": "G5+Bb5/4.@0.669;chordVel=0.805 F5+A5/8@0.561;chordVel=0.699 D5+G5/4@0.755;chordVel=0.659",
+          "hpsd": "G3/8@0.364 Bb3/8@0.281 D4/4@0.394 r/4",
+          "vn": "D5/2.@0.469",
+          "vc": "Bb2/2.@0.437",
+          "bar": "Gm/Bb"
+        },
+        {
+          "mel": "r/2 F#5/16@0.514 G5/16@0.348 F#5/16@0.341 E5/16@0.404",
+          "flue": "A5/4.@0.449;(1 G5/8@0.382 F#5/4@0.366;1)",
+          "org": "F#5+A5/4.@0.534;chordVel=0.65 E5+G5/8@0.306;chordVel=0.545 D5+F#5/4@0.6;chordVel=0.517",
+          "hpsd": "F#3/8@0.319 A3/8@0.305 C4/4@0.323 r/4",
+          "vn": "C5/2.@0.388",
+          "vc": "A2/2.@0.374",
+          "bar": "D7/A"
+        },
+        {
+          "mel": "A5/16@0.599 Bb5/16@0.35 A5/16@0.416 G5/16@0.439 C6/16@0.641 D6/16@0.397 C6/16@0.459 Bb5/16@0.487 Eb6/16@0.756 D6/16@0.48 C6/16@0.55 A5/16@0.612",
+          "hpsd": "D3/8@0.332 D4/8@0.281 D3/8@0.375 D4/8@0.332 D3/8@0.436 D4/8@0.382",
+          "vc": "D3/4@0.291;pizz D3/4@0.327 D2/4@0.379",
+          "gl": "D6/4@0.354 D6/4@0.385 D6/4@0.438",
+          "bar": "D7"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home: call and answer together, the last hop a ninth",
+      "bars": [
+        {
+          "mel": "G5/16@0.881 A5/16@0.488 G5/16@0.544 F#5/16@0.475 G5/8@0.711 D5/8@0.613 D5+Bb5/4@0.766;chordVel=0.79",
+          "flue": "D5/4.@0.326;(1 C5/8@0.323 Bb4/4@0.327;1)",
+          "org": "Bb4+D5/4.@0.524;chordVel=0.653 A4+C5/8@0.513;chordVel=0.632 G4+Bb4/4@0.484;chordVel=0.617",
+          "hpsd": "G3/8@0.402 D4/8@0.319 G4/8@0.559 D4/8@0.324 Bb3/8@0.364 D4/8@0.329",
+          "vc": "G2/4@0.395 D3/4@0.296 G3/4@0.385",
+          "gl": "r/2 D6/4@0.412",
+          "bar": "Gm"
+        },
+        {
+          "mel": "A5/16@0.911 Bb5/16@0.496 A5/16@0.552 G5/16@0.548 A5/8@0.709 D5/8@0.63 F#5+C6/4@0.583;chordVel=0.747",
+          "flue": "C5/4.@0.347;(1 Bb4/8@0.441 A4/4@0.477;1)",
+          "org": "A4+C5/4.@0.55;chordVel=0.678 G4+Bb4/8@0.668;chordVel=0.851 A4/4@0.915",
+          "hpsd": "F#3/8@0.413 C4/8@0.293 A4/8@0.576 C4/8@0.293 A3/8@0.44 C4/8@0.293",
+          "vc": "F#2/4@0.416 A2/4@0.301 D3/4@0.379",
+          "gl": "r/2 F#6/4@0.412",
+          "bar": "D7/F#"
+        },
+        {
+          "flue": "Bb5/4.@0.571;(1 A5/8@0.549 G5/4@0.549;1)",
+          "org": "G5+Bb5/4.@0.746;chordVel=0.898 F5+A5/8@0.68;chordVel=0.848 Eb5+G5/4@0.631;chordVel=0.823",
+          "hpsd": "G3+Bb3+D4/4@0.303;arp=up;chordVel=0.282,0.502 r/4 Eb3+G3+Bb3/4@0.255;chordVel=0.268,0.347",
+          "vn": "D5/4.@0.469;(1 C5/8@0.47 Bb4/4@0.477;1)",
+          "vc": "G2/4@0.395 r/4 Eb3/4@0.359",
+          "bar": "Gm Eb@3"
+        },
+        {
+          "mel": "r/2 F#5/16@0.536 G5/16@0.566 A5/8@0.676",
+          "flue": "A5/2@0.571 r/4",
+          "org": "A5/2@0.867 r/4 v2: G5/4@0.847 F#5/4@0.709 r/4",
+          "hpsd": "r/8 D3/8@0.342 F#3/8@0.377 A3/8@0.395 D4/4@0.38",
+          "vn": "A4/4@0.51;(1 D5/2@0.464;1)",
+          "vc": "D3/4@0.374 D2/4@0.29 r/4",
+          "bar": "D"
+        },
+        {
+          "mel": "Bb5/16@0.952 C6/16@0.52 Bb5/16@0.592 A5/16@0.6 Bb5/8@0.78 D5/8@0.751 G5+D6/4@0.78;chordVel=0.878",
+          "org": "G4+D5/2.@0.544;chordVel=0.735",
+          "hpsd": "Bb3/8@0.427 D4/8@0.367 G4/8@0.646 D4/8@0.377 Bb3/8@0.425 G3/8@0.324",
+          "vn": "G4/4@0.428;(1 Bb4/4@0.425 D5/4@0.438;1)",
+          "vc": "Bb2/4@0.437 G2/4@0.326 Bb2/4@0.425",
+          "gl": "r/2 G6/4@0.477",
+          "bar": "Gm/Bb"
+        },
+        {
+          "mel": "C6/16@1 D6/16@0.559 C6/16@0.615 Bb5/16@0.621 C6/8@0.792 D5/8@0.798 F#5+Eb6/4@0.742;chordVel=0.921",
+          "org": "F#4+C5/2.@0.52;chordVel=0.798",
+          "hpsd": "A3/8@0.552 C4/8@0.348 F#4/8@0.428 C4/8@0.353 Eb4/8@0.517 F#4/8@0.306",
+          "vn": "F#5/4@0.469;(1 C5/2@0.464;1)",
+          "vc": "A2/4@0.458 F#2/4@0.341 A2/4@0.444",
+          "gl": "r/2 A6/4@0.49",
+          "bar": "D7b9/A"
+        },
+        {
+          "mel": "D6/4@0.969 Bb5/8@0.824 G5/8@0.812 C6/4@0.904",
+          "org": "G4+D5/2@0.665;chordVel=0.898 G4+Eb5/4~@0.639;chordVel=0.576",
+          "hpsd": "G3+Bb3+D4/2@0.447;arp=up;chordVel=0.415,0.74 Eb3+G3+C4/4@0.39;arp=up;chordVel=0.41,0.6",
+          "vn": "Bb4/4@0.51 D5/4@0.483 Eb5/4~@0.477",
+          "vc": "Bb2/4@0.574 Bb3/4@0.352 C3/4@0.541",
+          "bar": "Gm/Bb Cm@3"
+        },
+        {
+          "mel": "G5/8@0.923 Eb5/8@0.91 F#5/16@0.94 G5/16@0.627 F#5/16@0.603 E5/16@0.702 F#5/4@0.772",
+          "org": "G4+Eb5/4@0.665;chordVel=0.6 A4+D5/4@0.674;chordVel=0.849 A4+C5/4@0.663;chordVel=0.817",
+          "hpsd": "r/4 F#3+A3+C4+D4/2@0.397;arp=up;chordVel=0.45,0.427,0.671",
+          "vn": "Eb5/4@0.49 D5/4@0.464;(1 C5/4@0.457;1)",
+          "vc": "C3/4@0.373 D3/4@0.533 D2/4@0.438",
+          "bar": "Cm D7@2"
+        }
+      ]
+    },
+    {
+      "id": "rundown",
+      "name": "The clock runs down; the bird hops off in G major",
+      "bars": [
+        {
+          "mel": "G5/4@1 r/2",
+          "flue": "r/4 G5/16@0.483;(1 A5/16@0.482 G5/16@0.48 F#5/16@0.479 G5/4@0.477;1)",
+          "org": "r/4 D5+G5/2@0.822;chordVel=0.717",
+          "hpsd": "G2+D3+G3+Bb3/4@0.495;arp=up;chordVel=0.456,0.447,0.577 r/2",
+          "vn": "Bb4/4@0.51 r/2",
+          "vc": "G2/4@0.624 r/2",
+          "gl": "D6/4@0.478 r/2",
+          "bar": "Gm"
+        },
+        {
+          "mel": "A4/16@0.827 Bb4/16@0.322 A4/16@0.497 G4/16@0.677 A4/8@0.631 D4/8@1 C5/4@0.673",
+          "hpsd": "r/4 F#3+A3/4@0.165;chordVel=0.26 r/4",
+          "vc": "D3/4@0.354 r/2",
+          "bar": "tempo=104 tempoAt=48:88,96:74 D7"
+        },
+        {
+          "mel": "B4/8@0.56 D5/8@0.52 G5/4@0.624 r/4",
+          "flue": "r/4 B5/4@0.372 r/4",
+          "org": "r/4 D5+G5+B5/4@0.7;chordVel=0.519,0.625 r/4",
+          "hpsd": "G2+D3+G3+B3/2@0.275;arp=up;chordVel=0.253,0.248,0.327 r/4",
+          "vc": "G2/4@0.416 r/4 G2/4@0.353",
+          "gl": "r/2 G6/4@0.418",
+          "bar": "tempo=112 G"
+        }
+      ]
+    }
+  ]
+}

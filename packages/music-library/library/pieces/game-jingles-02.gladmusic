@@ -1,0 +1,93 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Velvet Latch",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 147, "key": "C# minor", "timeSig": [3, 4]},
+  "seed": 20147,
+  "form": ["latch", "tumblers", "open"],
+  "tracks": [
+    {"id": "bells", "name": "Main melody: syncopated bells (glockenspiel)", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.2, "decay": 1.8, "release": 0.6}}, "mix": {"gainDb": 3.381, "pan": 0.04, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "celesta", "name": "Celesta, the velvet under the bells", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.4, "decay": 1.7, "release": 0.8}}, "mix": {"gainDb": -2.119, "pan": -0.22, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "clar", "name": "Clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.42, "release": 0.12}}, "mix": {"gainDb": 0.381, "pan": 0.26, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "pizz", "name": "Pizzicato strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.55}}, "mix": {"gainDb": -10.119, "pan": -0.3, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Plucked double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.62, "release": 0.12}}, "mix": {"gainDb": -3.619, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "cajon", "name": "Cajon", "kind": "notes", "instrument": {"preset": "cajon", "params": {"decay": 0.6, "brightness": 0.6, "buzz": 0.5}}, "mix": {"gainDb": -0.119, "pan": 0.08, "reverbSend": 0.12, "mute": false, "solo": false}},
+    {"id": "latch", "name": "Woodblock, the latch", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"decay": 0.8, "brightness": 0.45}}, "mix": {"gainDb": -3.119, "pan": 0.36, "reverbSend": 0.2, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2, "preDelayMs": 14, "damping": 0.45, "wet": 0.27},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "latch",
+      "name": "Locked: the bells leave the downbeat to the bass, then the motif a third higher",
+      "bars": [
+        {
+          "bells": "r/4;3:2/8 E6/8~@0.76 E6/4;3:2/8 D#6/8@0.54 B5/4@0.48;3:2/8 G#5/8~@0.58",
+          "celesta": "r/4;3:2/8 E5/8~@0.42 E5/4;3:2/8 D#5/8@0.32 B4/4@0.3;3:2/8 G#4/8@0.36",
+          "bass": "C#2/4@0.72;3:2/8;pizz r/8 C#3/4@0.56;3:2/8 B2/8@0.46 G#2/4@0.54;3:2/8 B1/8@0.54",
+          "cajon": "B#3/4@0.55 r/4 G4/4@0.42;3:2/8 r/8",
+          "latch": "r/4 B#3/8@0.5;3:2/8 B#3/8@0.7 r/8 r/4",
+          "bar": "C#m9"
+        },
+        {
+          "bells": "G#5/4;3:2/8 G#6/8~@0.86 G#6/4;3:2/8 F#6/8@0.62 D#6/4@0.56;3:2/8 B5/8~@0.66",
+          "celesta": "r/4;3:2/8 B5/8~@0.62 B5/4;3:2/8 A5/8@0.48 F#5/4@0.46;3:2/8 D#5/8@0.52",
+          "clar": "r/4;3:2/8 C#4/8~@0.46 C#4/4 E4/4@0.52;3:2/8 F#4/8@0.58",
+          "pizz": "r/4;pizz C#4+G#4+B4/8@0.6;3:2/8 r/4 r/4;3:2/8 C#4+E4+B4/8@0.5",
+          "bass": "A1/4@0.84;3:2/8 r/8 A2/4@0.62;3:2/8 G#2/8@0.52 E2/4@0.66;3:2/8 C#2/8@0.62",
+          "cajon": "B#3/4@0.66;3:2/8 G4/8@0.24 G4/4@0.5;3:2/8 B#3/8@0.38 G4/4@0.5;3:2/8 G4/8@0.32",
+          "bar": "Amaj9"
+        }
+      ]
+    },
+    {
+      "id": "tumblers",
+      "name": "The tumblers turn: a climb over D9 and G#7, a stop, and only the latch",
+      "bars": [
+        {
+          "bells": "B5/8;3:2/8 G#5/8@0.54 B#5/8@0.64 D#6/8@0.74;3:2/8 F#6/8@0.84 A6/8@1;staccato r/4",
+          "clar": "G#4/4@0.62;3:2/8 F#4/8@0.62 D#4/4@0.72;3:2/8 B#3/8@0.86;staccato r/4",
+          "pizz": "E4+G#4/4@0.5 B#3+F#4/4@0.6;3:2/8 B#3+F#4+A4+D#5/8@0.9;staccato r/4",
+          "bass": "D2/4@0.8;3:2/8 A1/8@0.6 G#1/4@0.82;3:2/8 G#2/8@0.92;staccato r/4",
+          "cajon": "B#3/8@0.6;3:2/8 G4/8@0.26 G4/8@0.36 G4/8@0.46;3:2/8 G4/8@0.6 B#3/8@0.95 r/4",
+          "latch": "r/2 r/8;3:2/8 B#3/8@0.7 B#3/8@1",
+          "bar": "D9#11 G#7b9@2"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Open: the missing downbeat falls into place and E turns to E#",
+      "bars": [
+        {
+          "bells": "C#6/4@0.92;3:2/8 F6/8~@1 F6/4;3:2/8 D#6/8@0.76 B5/4@0.7;3:2/8 G#5/8~@0.76",
+          "celesta": "C#5+G#5/4@0.8;3:2/8 F5+G#5/8~@0.76 F5+G#5/4;3:2/8 D#5/8@0.6 D#5+A5/4@0.6;3:2/8 F5/8@0.62",
+          "clar": "F4/4@0.68 G#4/4@0.72 F#4/4@0.64;3:2/8 F4/8@0.66",
+          "pizz": "F4+G#4+C#5/8@0.95;3:2/8 r/4 r/4;3:2/8 F4+B4/8@0.6 D#4+A4+C#5/8@0.8;3:2/8 r/8 F4+G#4+C#5/8@0.66",
+          "bass": "C#2/4@0.96;3:2/8 r/8 C#3/4@0.7;3:2/8 G#2/8@0.56 B1/4@0.84;3:2/8 B#1/8@0.7",
+          "cajon": "B#3/4@1;3:2/8 G4/8@0.36 G4/4@0.76;3:2/8 B#3/8@0.5 G4/4@0.76;3:2/8 B#3/8@0.5",
+          "bar": "C#9 B13@3"
+        },
+        {
+          "bells": "G#5/4 G#6/4@0.84;3:2/8 C#7/8~@1 C#7/4",
+          "celesta": "r/4 G#5/4@0.7;3:2/8 G#5+C#6+F6/8~@0.84 G#5+C#6+F6/4",
+          "clar": "F4/8@0.54;3:2/8 G#4/8@0.6 A#4/8@0.66 C#5/4@0.74;3:2/8 F5/8~@0.8 F5/4",
+          "pizz": "r/4 r/4;3:2/8 F4+A#4+D#5+G#5/8@0.78 r/4",
+          "bass": "C#2/4@0.9;3:2/8 r/8 G#2/4@0.76;3:2/8 C#2/8~@0.98 C#2/4",
+          "cajon": "B#3/4@0.8;3:2/8 r/8 G4/4@0.76;3:2/8 B#3/8@1 r/4",
+          "latch": "r/2 r/8;3:2/8 B#3/8@0.45 B#3/8@0.66",
+          "bar": "C#6/9"
+        }
+      ]
+    }
+  ]
+}

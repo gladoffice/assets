@@ -1,0 +1,208 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Linen Keepsake",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 54, "key": "D major", "timeSig": [3, 4]},
+  "seed": 4,
+  "form": ["refrain", "answer", "turn", "home"],
+  "tracks": [
+    {"id": "organ", "name": "Main melody: organ, chimney flute stop", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 0, "d513": 0, "d8": 8, "d4": 1, "d223": 1, "d2": 0, "d135": 0, "d113": 0, "d1": 0, "attack": 0.06, "release": 0.25}}, "mix": {"gainDb": 8.435, "pan": 0.04, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bells", "name": "Tiny bells: celesta", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.6, "decay": 2, "release": 1, "noise": 0.015}}, "mix": {"gainDb": -11.065, "pan": 0.3, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "box", "name": "Tiny bells: music box", "kind": "notes", "instrument": {"preset": "musicBox", "params": {"brightness": 0.9, "decay": 2, "release": 1, "noise": 0.02}}, "mix": {"gainDb": -9.065, "pan": -0.38, "reverbSend": 0.5, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "viola", "name": "Upper drone, then second voice: viola", "kind": "notes", "instrument": {"preset": "viola", "params": {"brightness": 0.3, "release": 0.6, "vibrato": 7}}, "mix": {"gainDb": -9.565, "pan": -0.2, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "alto"},
+    {"id": "warp", "name": "Linen drone: soft strings", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 5, "detune": 7, "cutoff": 900, "attack": 0.8, "release": 1.4}}, "mix": {"gainDb": -15.065, "pan": 0, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.32, "release": 0.7, "vibrato": 7}}, "mix": {"gainDb": -11.565, "pan": 0.14, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.4, "preDelayMs": 24, "damping": 0.55, "wet": 0.24},
+    "driveDb": 12,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.15
+  },
+  "sections": [
+    {
+      "id": "refrain",
+      "name": "Refrain: the organ over one drone",
+      "bars": [
+        {
+          "organ": "A4/8@0.44;(1 B4/8@0.5 D5/4.@0.876 B4/8@0.46",
+          "box": "r/2 F#6/4@0.24",
+          "warp": "D3+A3/2.~@0.4",
+          "bar": "D"
+        },
+        {
+          "organ": "A4/4@0.735 F#4/4.@0.374;1) r/8",
+          "box": "r/2 D6/8@0.32 B5/8@0.26",
+          "warp": "D3+A3/2.~@0.4",
+          "bar": "D6"
+        },
+        {
+          "organ": "A4/8@0.5;(1 B4/8@0.58 F#5/4.@0.463 E5/8@0.477",
+          "bells": "G4/4@0.3 B4/4@0.34 D5/4@0.28",
+          "viola": "D4/2.@0.339",
+          "warp": "D3+A3/2.~@0.4",
+          "cello": "G2/2.@0.357",
+          "bar": "Gmaj7"
+        },
+        {
+          "organ": "D5/4@0.876 B4/4.@0.678;1) r/8",
+          "bells": "r/4 r/8 G4/8@0.3 B4/8@0.34 D5/8@0.38",
+          "viola": "D4/2.@0.367",
+          "warp": "D3+A3/2.@0.4",
+          "cello": "E2/2.@0.318",
+          "bar": "Em7"
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "name": "Refrain, second half: the mirror and the way home",
+      "bars": [
+        {
+          "organ": "D5/8@0.636;(1 B4/8@0.56 A4/4@0.876 F#4/8@0.368 A4/8@0.52",
+          "bells": "r/4 D5/8@0.28 F#5/8@0.32 A5/4@0.34",
+          "viola": "D4/2.@0.396",
+          "warp": "D3+A3/2.~@0.4",
+          "cello": "F#2/2@0.315;(1 A2/4@0.374;1)",
+          "bar": "D/F#"
+        },
+        {
+          "organ": "B4/2@0.848;1) r/4",
+          "bells": "G4/4@0.3 r/2",
+          "box": "r/4 A5/8@0.32 B5/8@0.36 D6/4@0.42",
+          "viola": "D4/2.@0.41",
+          "warp": "D3+A3/2.~@0.4",
+          "cello": "G2/2@0.392;(1 B2/4@0.466;1)",
+          "bar": "Gadd9"
+        },
+        {
+          "organ": "A4/8@0.56;(1 B4/8@0.64 E5/4.@0.625 F#5/8@0.555",
+          "bells": "r/4 G4/8@0.3 A4/8@0.34 D5/4@0.34",
+          "viola": "D4/2.@0.424",
+          "warp": "D3+A3/2.~@0.4",
+          "cello": "A2/2.@0.41",
+          "bar": "A7sus4"
+        },
+        {
+          "organ": "E5/4@0.51 D5/4.@0.706;1) r/8",
+          "bells": "r/4 F#4/8@0.32 A4/8@0.34 D5/4@0.3",
+          "box": "r/2 r/8 F#6/8@0.28",
+          "viola": "D4/2.@0.339",
+          "warp": "D3+A3/2.@0.4",
+          "cello": "D3/4@0.46;(1 A2/4@0.357 D2/4@0.302;1)",
+          "bar": "tempo=52 D"
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "name": "Middle: the viola leaves the drone and sings",
+      "bars": [
+        {
+          "bells": "r/4 A4/8@0.28 C5/8@0.32 F5/8@0.34 A5/8@0.36",
+          "viola": "C4/8@0.583;(1 D4/8@0.735 F4/4.@0.524 D4/8@0.65",
+          "warp": "D3+A3/2.~@0.36",
+          "cello": "F2/2.@0.378",
+          "bar": "tempo=54 F6"
+        },
+        {
+          "organ": "r/2 A4/8@0.5;(1 C5/8@0.58",
+          "bells": "G5/8@0.36 E5/8@0.32 C5/8@0.3 A4/8@0.26 r/4",
+          "viola": "C4/4@0.606 A3/2@0.214;1)",
+          "warp": "D3+A3/2.~@0.36",
+          "cello": "E2/2@0.35 G2/4@0.392",
+          "bar": "C6/E"
+        },
+        {
+          "organ": "D5/2@0.961 C5/4@0.791;1)",
+          "bells": "r/8 F4/8@0.3 A4/8@0.32 C5/8@0.32 D5/8@0.34 F5/8@0.36",
+          "viola": "r/4 A3/4@0.191;(1 C4/4@0.381;1)",
+          "warp": "D3+A3/2.~@0.36",
+          "cello": "D2/2.@0.365",
+          "bar": "Dm7"
+        },
+        {
+          "organ": "F5/2@0.429 r/4",
+          "bells": "A5/8@0.38 F5/8@0.34 D5/8@0.3 A#4/8@0.28 r/4",
+          "viola": "r/4 D4/8@0.565;(1 F4/8@0.318 A4/4@0.713",
+          "warp": "D3+A3/2.@0.36",
+          "cello": "A#2/2@0.428;(1 F2/4@0.378",
+          "bar": "Bbmaj7"
+        },
+        {
+          "organ": "F5/8@0.582;(1 G5/8@0.656 A5/4.@0.58 G5/8@0.639",
+          "bells": "G4/8@0.34 A#4/8@0.36 D5/8@0.38 F5/8@0.38 r/4",
+          "box": "r/4 D6/2@0.4",
+          "viola": "A#4/2@0.535 A4/4@0.428",
+          "cello": "G2/2@0.463 A#2/4@0.463;1)",
+          "bar": "Gm9"
+        },
+        {
+          "organ": "F5/4@0.405 E5/4.@0.444;1) r/8",
+          "box": "r/2 E6/8@0.32 D6/8@0.26",
+          "viola": "G4/2.@0.205;1)",
+          "cello": "A2/2.@0.41",
+          "bar": "tempo=50 A7sus4"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Return: organ and viola in sixths",
+      "bars": [
+        {
+          "organ": "A4/8@0.44;(1 B4/8@0.5 D5/4.@0.876 B4/8@0.46",
+          "viola": "r/4 F#4/4.@0.214;(1 D4/8@0.396",
+          "warp": "D3+A3/2.~@0.4",
+          "cello": "F#2/2@0.3 A2/4@0.357",
+          "bar": "tempo=54 D/F#"
+        },
+        {
+          "organ": "A4/4@0.735 F#4/4.@0.392;1) r/8",
+          "box": "r/2 D6/8@0.34 B5/8@0.28",
+          "viola": "C#4/4@0.471 A3/4.@0.143;1) r/8",
+          "warp": "D3+A3/2.~@0.4",
+          "cello": "B2/2@0.445 F#2/4@0.3",
+          "bar": "Bm9"
+        },
+        {
+          "organ": "A4/8@0.52;(1 B4/8@0.62 F#5/4.@0.512 E5/8@0.54",
+          "bells": "G4/4@0.32 B4/4@0.36 D5/8@0.32 B4/8@0.26",
+          "viola": "r/4 A4/4.@0.677;(1 G4/8@0.255",
+          "warp": "D3+A3/2.~@0.4",
+          "cello": "G2/2.@0.428",
+          "bar": "Gmaj9"
+        },
+        {
+          "organ": "D5/4.@0.932 B4/4@0.706;1) r/8",
+          "bells": "r/4 r/8 B4/8@0.32 D5/8@0.34 G5/8@0.38",
+          "viola": "F#4/4.@0.157 D4/4@0.438;1) r/8",
+          "warp": "D3+A3/2.~@0.4",
+          "cello": "E2/2@0.35 B2/4@0.445",
+          "bar": "Em9"
+        },
+        {
+          "organ": "A4/8@0.5;(1 B4/8@0.58 E5/2@0.576",
+          "box": "r/4 D6/2@0.3",
+          "viola": "r/4 G4/4.@0.297;(1 A4/8@0.321",
+          "warp": "D3+A3/2.~@0.4",
+          "cello": "A2/2@0.41 E2/4@0.334",
+          "bar": "A9sus4"
+        },
+        {
+          "organ": "E5/4@0.46 D5/4.@0.664;1) r/8",
+          "box": "r/2 D6/8@0.32 B5/8@0.26",
+          "viola": "G4/4@0.219 F#4/4.@0.135;1) r/8",
+          "warp": "D3+A3/2.@0.4",
+          "cello": "D3/4@0.42;(1 D2/2@0.302;1)",
+          "bar": "tempo=52 D"
+        }
+      ]
+    }
+  ]
+}

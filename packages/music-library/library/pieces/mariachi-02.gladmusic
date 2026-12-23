@@ -1,0 +1,874 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Paper Kites at Noon",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 161, "key": "Eb major", "timeSig": [6, 8]},
+  "seed": 20216,
+  "form": ["intro", "a1", "a2", "b1", "b2", "a3", "c1", "c2", "brk", "d1", "d2", "coda"],
+  "tracks": [
+    {"id": "violin1", "name": "Main melody: first violins", "kind": "notes", "instrument": {"preset": "violin", "params": {"brightness": 0.62, "release": 0.12, "vibrato": 13}}, "mix": {"gainDb": 3.684, "pan": -0.2, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "violin2", "name": "Second violins", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.55, "release": 0.13, "vibrato": 12, "players": 4, "spread": 7, "timing": 0.012}}, "mix": {"gainDb": 0.184, "pan": -0.42, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "trumpet1", "name": "First trumpet", "kind": "notes", "instrument": {"preset": "trumpet", "params": {"attack": 0.015, "release": 0.08, "brightness": 0.6, "vibratoDepth": 5}}, "mix": {"gainDb": 0.684, "pan": 0.22, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "trumpet2", "name": "Second trumpet", "kind": "notes", "instrument": {"preset": "trumpet", "params": {"attack": 0.017, "release": 0.08, "brightness": 0.54, "vibratoDepth": 5}}, "mix": {"gainDb": -1.316, "pan": 0.4, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.35, "decay": 2.2, "release": 0.2}}, "mix": {"gainDb": -7.316, "pan": -0.08, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vihuela", "name": "Vihuela strums", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.78, "decay": 0.42, "release": 0.05}}, "mix": {"gainDb": -7.816, "pan": 0.3, "reverbSend": 0.1, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "guitarron", "name": "Guitarron in octaves", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.24, "decay": 7.5, "release": 0.08, "cutoff": 1300, "damping": 0.3}}, "mix": {"gainDb": -7.316, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 1.3, "preDelayMs": 14, "damping": 0.5, "wet": 0.17},
+    "driveDb": 1,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: vihuela, guitarron, trumpet call",
+      "bars": [
+        {
+          "vihuela": "G3+Bb3+Eb4+G4/8@0.639 Bb3+Eb4+G4/8@0.342 G3+Bb3+Eb4+G4/8@0.411 G3+Bb3+Eb4+G4/8@0.645 Bb3+Eb4+G4/8@0.332 G3+Bb3+Eb4+G4/8@0.409",
+          "bar": "Eb"
+        },
+        {
+          "vihuela": "G3+Bb3+Eb4+G4/8@0.649 Bb3+Eb4+G4/8@0.347 G3+Bb3+Eb4+G4/8@0.686 Bb3+Eb4+G4/8@0.334 G3+Bb3+Eb4+G4/8@0.668 Bb3+Eb4+G4/8@0.333",
+          "guitarron": "r/4 Eb2+Eb3/4@0.623;chordVel=0.43 Bb1+Bb2/4@0.659;chordVel=0.46",
+          "bar": "Eb"
+        },
+        {
+          "vihuela": "r/8 Ab3+C4+Eb4+Ab4/8@0.707 C4+Eb4+Ab4/8@0.324 Ab3+C4+Eb4+Ab4/8@0.436 Ab3+C4+Eb4+Ab4/8@0.685 C4+Eb4+Ab4/8@0.333",
+          "guitarron": "Ab1+Ab2/4@0.806;chordVel=0.56 r/8 Eb2+Eb3/4@0.641;chordVel=0.45 r/8",
+          "bar": "Ab"
+        },
+        {
+          "vihuela": "Ab3+Bb3+D4+F4/4@0.765 Ab3+Bb3+D4+F4/4@0.768 Ab3+Bb3+D4+F4/4@0.76",
+          "guitarron": "Bb1+Bb2/4@0.807;chordVel=0.57 D2+D3/4@0.75;chordVel=0.52 F2+F3/4@0.813;chordVel=0.56",
+          "bar": "Bb7"
+        },
+        {
+          "trumpet1": "G5/4@0.787;accent Ab5/8@0.557;staccato Bb5/4@0.832;accent G5/8@0.58;staccato",
+          "trumpet2": "Eb5/4@0.709;accent F5/8@0.508;staccato G5/4@0.757;accent Eb5/8@0.51;staccato",
+          "vihuela": "G3+Bb3+Eb4+G4/4@0.712 Bb3+Eb4+G4/8@0.351 G3+Bb3+Eb4+G4/4@0.465 Bb3+Eb4+G4/8@0.324",
+          "guitarron": "Eb2+Eb3/4@0.85;chordVel=0.59 r/8 Bb1+Bb2/4@0.669;chordVel=0.46 r/8",
+          "bar": "Eb"
+        },
+        {
+          "trumpet1": "Ab5/4@0.755;accent F5/8@0.535;staccato D5/4.@0.627",
+          "trumpet2": "F5/4@0.673;accent D5/8@0.472;staccato Bb4/4.@0.569",
+          "harp": "r/4. Ab4/16@0.356 Bb4/16@0.36 C5/16@0.4 D5/16@0.458 Eb5/16@0.486 F5/16@0.531",
+          "vihuela": "Ab3+Bb3+D4+F4/4@0.757 Ab3+Bb3+D4+F4/4@0.764 r/8 r/8",
+          "guitarron": "Bb1+Bb2/4@0.804;chordVel=0.56 r/8 r/4.",
+          "bar": "Bb7"
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "name": "Tune 1: violin alone, trumpets skip in reply",
+      "mix": {
+        "violin2": {"gainDb": -1},
+        "vihuela": {"gainDb": -0.5},
+        "guitarron": {"gainDb": -1.5}
+      },
+      "bars": [
+        {
+          "violin1": "G5/8@0.66 Ab5/8@0.496 G5/8@0.563 Eb5/4@0.537;staccato Bb5/8@0.862;accent;(1",
+          "vihuela": "G3+Bb3+Eb4+G4/4@0.498 Bb3+Eb4+G4/8@0.272 G3+Bb3+Eb4+G4/4@0.33 Bb3+Eb4+G4/8@0.282",
+          "guitarron": "Eb2+Eb3/4@0.749;chordVel=0.52 r/8 Bb1+Bb2/4@0.554;chordVel=0.39 r/8",
+          "bar": "Eb"
+        },
+        {
+          "violin1": "Bb5/4@0.804;1) Ab5/8@0.57 G5/4@0.664;staccato Eb5/8@0.506",
+          "vihuela": "G3+Bb3+Eb4+G4/4@0.506 Bb3+Eb4+G4/8@0.28 G3+Bb3+Eb4+G4/4@0.323 r/8",
+          "guitarron": "G1+G2/4@0.733;chordVel=0.5 r/8 Bb1+Bb2/4@0.547;chordVel=0.39 r/8",
+          "bar": "Eb/G"
+        },
+        {
+          "violin1": "F5/8@0.62;(1 F5/4@0.618;1) r/4.",
+          "trumpet1": "r/4. r/4 F5/8@0.541;staccato",
+          "trumpet2": "r/4. r/4 D5/8@0.486;staccato",
+          "vihuela": "r/8 Ab3+C4+Eb4+F4/8@0.546 C4+Eb4+F4/8@0.252 Ab3+C4+Eb4+F4/8@0.33 Ab3+C4+Eb4+F4/8@0.548 C4+Eb4+F4/8@0.244",
+          "guitarron": "F1+F2/4@0.734;chordVel=0.5 r/8 C2+C3/4@0.592;chordVel=0.41 r/8",
+          "bar": "Fm7"
+        },
+        {
+          "trumpet1": "Ab5/4@0.808;accent F5/8@0.569;staccato D5/4@0.698 Eb5/8@0.531;staccato",
+          "trumpet2": "F5/4@0.715;accent D5/8@0.503;staccato Bb4/4@0.615 C5/8@0.473;staccato",
+          "vihuela": "Ab3+Bb3+D4+F4/8@0.604 Bb3+D4+F4/8@0.31 Ab3+Bb3+D4+F4/8@0.601 Bb3+D4+F4/8@0.317 Ab3+Bb3+D4+F4/8@0.616 Bb3+D4+F4/8@0.313",
+          "guitarron": "Bb1+Bb2/4@0.728;chordVel=0.52 F1+F2/4@0.58;chordVel=0.41 Ab1+Ab2/4@0.617;chordVel=0.43",
+          "bar": "Bb7"
+        },
+        {
+          "violin1": "Ab5/8@0.69 Bb5/8@0.539 Ab5/8@0.603 F5/4@0.556;staccato C6/8@0.914;accent;(1",
+          "violin2": "F5/8@0.506 G5/8@0.401 F5/8@0.449 C5/4@0.41;staccato Ab5/8@0.679;(1",
+          "trumpet1": "F5/8@0.657;staccato r/8 r/4 r/4",
+          "trumpet2": "Ab4/8@0.58;staccato r/8 r/4 r/4",
+          "vihuela": "Ab3+C4+Eb4+F4/4@0.561 C4+Eb4+F4/8@0.283 Ab3+C4+Eb4+F4/4@0.372 C4+Eb4+F4/8@0.299",
+          "guitarron": "F1+F2/4@0.751;chordVel=0.53 r/8 C2+C3/4@0.588;chordVel=0.41 r/8",
+          "bar": "Fm7"
+        },
+        {
+          "violin1": "C6/4@0.795;1) Bb5/8@0.611 Ab5/4@0.704;staccato F5/8@0.526",
+          "violin2": "Ab5/4@0.805;1) G5/8@0.451 F5/4@0.514;staccato D5/8@0.408",
+          "vihuela": "Ab3+Bb3+D4+F4/4@0.535 Bb3+D4+F4/8@0.26 Ab3+Bb3+D4+F4/4@0.347 Bb3+D4+F4/8@0.304",
+          "guitarron": "Bb1+Bb2/4@0.746;chordVel=0.52 r/8 D2+D3/4@0.606;chordVel=0.42 r/8",
+          "bar": "Bb7"
+        },
+        {
+          "violin1": "G5/8@0.654;(1 G5/4@0.652;1) r/4.",
+          "violin2": "Eb5/8@0.502;(1 Eb5/4@0.497;1) r/4.",
+          "trumpet1": "r/4. r/4 Eb5/8@0.553;staccato",
+          "trumpet2": "r/4. r/4 G4/8@0.499;staccato",
+          "vihuela": "r/8 G3+Bb3+Eb4+G4/8@0.571 Bb3+Eb4+G4/8@0.295 G3+Bb3+Eb4+G4/8@0.401 G3+Bb3+Eb4+G4/8@0.607 Bb3+Eb4+G4/8@0.269",
+          "guitarron": "Eb2+Eb3/4@0.765;chordVel=0.53 r/8 Bb1+Bb2/4@0.576;chordVel=0.41 r/8",
+          "bar": "Eb"
+        },
+        {
+          "trumpet1": "G5/4@0.796;accent Ab5/8@0.606;staccato Bb5/4@0.871;accent G5/8@0.641;staccato",
+          "trumpet2": "Eb5/4@0.718;accent F5/8@0.538;staccato G5/4@0.786;accent Db5/8@0.581;staccato",
+          "vihuela": "G3+Bb3+Db4+G4/8@0.638 Bb3+Db4+G4/8@0.309 G3+Bb3+Db4+G4/8@0.651 Bb3+Db4+G4/8@0.31 G3+Bb3+Db4+G4/8@0.671 Bb3+Db4+G4/8@0.323",
+          "guitarron": "Eb2+Eb3/4@0.76;chordVel=0.53 Db2+Db3/4@0.65;chordVel=0.45 Bb1+Bb2/4@0.662;chordVel=0.46",
+          "bar": "Eb7"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "Tune 1, second half: flutters climb, harp enters",
+      "bars": [
+        {
+          "violin1": "Ab5/8@0.683 Bb5/8@0.545 Ab5/8@0.591 C6/8@0.784;(1 C6/4@0.786;1)",
+          "violin2": "C5/8@0.512 Db5/8@0.419 C5/8@0.458 Eb5/8@0.588;(1 Eb5/4@0.573;1)",
+          "trumpet1": "Ab5/8@0.785;staccato r/8 r/4 r/4",
+          "trumpet2": "C5/8@0.682;staccato r/8 r/4 r/4",
+          "harp": "Ab3/8@0.547 C4/8@0.356 Eb4/8@0.368 Ab4/8@0.42 C5/8@0.401 Eb5/8@0.428",
+          "vihuela": "Ab3+C4+Eb4+Ab4/8@0.618 C4+Eb4+Ab4/8@0.287 Ab3+C4+Eb4+Ab4/8@0.379 Ab3+C4+Eb4+Ab4/8@0.626 C4+Eb4+Ab4/8@0.279 Ab3+C4+Eb4+Ab4/8@0.417",
+          "guitarron": "Ab1+Ab2/4@0.797;chordVel=0.56 r/8 Eb2+Eb3/4@0.635;chordVel=0.43 r/8",
+          "bar": "Ab"
+        },
+        {
+          "violin1": "A5/8@0.724 Bb5/8@0.581 A5/8@0.659 C6/4@0.701;staccato Eb6/8@0.954;accent;(1",
+          "violin2": "C5/8@0.534 Db5/8@0.435 C5/8@0.489 Eb5/4@0.516;staccato Gb5/8@0.69",
+          "harp": "A3/8@0.532 C4/8@0.366 Eb4/8@0.376 Gb4/8@0.428 C5/8@0.421 Eb5/8@0.458",
+          "vihuela": "A3+C4+Eb4+Gb4/8@0.607 C4+Eb4+Gb4/8@0.313 A3+C4+Eb4+Gb4/8@0.437 A3+C4+Eb4+Gb4/8@0.63 C4+Eb4+Gb4/8@0.323 A3+C4+Eb4+Gb4/8@0.421",
+          "guitarron": "A1+A2/4@0.799;chordVel=0.56 r/8 Eb2+Eb3/4@0.623;chordVel=0.43 r/8",
+          "bar": "Adim7"
+        },
+        {
+          "violin1": "Eb6/4@0.795;1) D6/8@0.72 C6/4@0.755;staccato Bb5/8@0.622",
+          "violin2": "G5/4@0.647;staccato F5/8@0.504 Eb5/4@0.539;staccato D5/8@0.464",
+          "harp": "G5/8@0.496 Eb5/8@0.415 Bb4/8@0.407 G4/8@0.404 Eb4/8@0.385 Bb3/8@0.378",
+          "vihuela": "r/8 G3+Bb3+Eb4+G4/8@0.664 Bb3+Eb4+G4/8@0.317 G3+Bb3+Eb4+G4/8@0.412 G3+Bb3+Eb4+G4/8@0.657 Bb3+Eb4+G4/8@0.342",
+          "guitarron": "Bb1+Bb2/4@0.803;chordVel=0.56 r/8 G1+G2/4@0.613;chordVel=0.43 r/8",
+          "bar": "Eb/Bb"
+        },
+        {
+          "violin1": "G5/4@0.663;staccato E5/8@0.538 G5/4@0.626;staccato Bb5/8@0.656",
+          "violin2": "E5/4@0.519;staccato C5/8@0.416 E5/4@0.486;staccato G5/8@0.503",
+          "harp": "C4/8@0.495 E4/8@0.345 G4/8@0.383 Bb4/8@0.445 G4/8@0.367 E4/8@0.35",
+          "vihuela": "r/8 G3+Bb3+C4+E4/8@0.613 Bb3+C4+E4/8@0.289 G3+Bb3+C4+E4/8@0.402 G3+Bb3+C4+E4/8@0.643 Bb3+C4+E4/8@0.308",
+          "guitarron": "C2+C3/4@0.806;chordVel=0.56 r/8 G1+G2/8@0.569;chordVel=0.41 A1+A2/8@0.588;chordVel=0.42 C2+C3/8@0.639;chordVel=0.45",
+          "bar": "C7"
+        },
+        {
+          "violin1": "Ab5/8@0.749 Bb5/8@0.583 Ab5/8@0.636 F5/4@0.589;staccato C6/8@0.914;accent;(1",
+          "violin2": "F5/8@0.531 G5/8@0.448 F5/8@0.483 C5/4@0.44;staccato Ab5/8@0.684;(1",
+          "harp": "F3+C4+Ab4/4.@0.493;arp=up r/4.",
+          "vihuela": "Ab3+C4+Eb4+F4/8@0.667 C4+Eb4+F4/8@0.312 Ab3+C4+Eb4+F4/8@0.423 Ab3+C4+Eb4+F4/8@0.637 C4+Eb4+F4/8@0.322 Ab3+C4+Eb4+F4/8@0.447",
+          "guitarron": "F1+F2/4@0.822;chordVel=0.57 r/8 C2+C3/4@0.641;chordVel=0.45 r/8",
+          "bar": "Fm7"
+        },
+        {
+          "violin1": "C6/4@0.799;1) Bb5/8@0.78;(1 Bb5/8@0.774;1) Ab5/8@0.734;(1 Ab5/8@0.739;1)",
+          "violin2": "Ab5/4@0.798;1) G5/8@0.572;(1 G5/8@0.58;1) F5/8@0.56;(1 F5/8@0.558;1)",
+          "vihuela": "Ab3+Bb3+D4+F4/4@0.737 Ab3+Bb3+D4+F4/4@0.779 Ab3+Bb3+D4+F4/4@0.747",
+          "guitarron": "Bb1+Bb2/4@0.843;chordVel=0.59 F2+F3/4@0.711;chordVel=0.5 D2+D3/4@0.713;chordVel=0.5",
+          "bar": "Bb7"
+        },
+        {
+          "violin1": "G5/4@0.767;staccato;accent Ab5/8@0.604 F5/4@0.65;staccato D5/8@0.549",
+          "violin2": "Eb5/4@0.567;staccato;accent F5/8@0.452 D5/4@0.495;staccato Bb4/8@0.429",
+          "vihuela": "G3+Bb3+Eb4+G4/4@0.693 Bb3+Eb4+G4/8@0.368 Ab3+Bb3+D4+F4/4@0.671 Bb3+D4+F4/8@0.338",
+          "guitarron": "Bb1+Bb2/4@0.79;chordVel=0.56 r/8 Bb1+Bb2/4@0.732;chordVel=0.52 r/8",
+          "bar": "Eb/Bb Bb7@4"
+        },
+        {
+          "violin1": "Eb5/8@0.695;(1 Eb5/4@0.692;1) r/4.",
+          "violin2": "G4/8@0.513;(1 G4/4@0.515;1) r/4.",
+          "trumpet1": "r/4 Bb4/8@0.549;staccato Eb5/4@0.654 G5/8@0.621;staccato",
+          "trumpet2": "r/4 G4/8@0.481;staccato Bb4/4@0.578 Eb5/8@0.533;staccato",
+          "harp": "Eb4/8@0.444 G4/8@0.397 Bb4/8@0.413 Eb5/8@0.494 G5/8@0.499 Bb5/8@0.538",
+          "vihuela": "G3+Bb3+Eb4+G4/8@0.667 r/8 r/8 G3+Bb3+Eb4+G4/8@0.444 Bb3+Eb4+G4/8@0.36 r/8",
+          "guitarron": "Eb2+Eb3/4@0.811;chordVel=0.57 r/8 Bb1+Bb2/8@0.65;chordVel=0.45 C2+C3/8@0.631;chordVel=0.45 D2+D3/8@0.672;chordVel=0.48",
+          "bar": "Eb"
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "name": "Runs 1: gusts up, three glides down",
+      "bars": [
+        {
+          "violin1": "D5/8@0.599 Eb5/8@0.573 F5/8@0.625 G5/8@0.659 Ab5/8@0.718 Bb5/8@0.799",
+          "trumpet1": "Ab5/8@0.713;staccato r/8 r/4 r/4",
+          "trumpet2": "D5/8@0.612;staccato r/8 r/4 r/4",
+          "harp": "Bb3/16@0.399 C4/16@0.354 D4/16@0.36 Eb4/16@0.382 F4/16@0.396 G4/16@0.394 Ab4/16@0.437 Bb4/16@0.438 C5/16@0.453 D5/16@0.515 Eb5/16@0.551 F5/16@0.578",
+          "vihuela": "Ab3+Bb3+D4+F4/8@0.716 r/8 r/8 r/8 r/8 r/8",
+          "guitarron": "Bb1+Bb2/4@0.84;chordVel=0.59 r/8 r/4.",
+          "bar": "Bb7"
+        },
+        {
+          "violin1": "C6/8@0.893;accent;(1 C6/8@0.897;1) Ab5/8@0.743;(1 Ab5/8@0.742;1) F5/8@0.66;(1 F5/8@0.666;1)",
+          "violin2": "Ab5/8@0.665;accent;(1 Ab5/8@0.656;1) F5/8@0.569;(1 F5/8@0.562;1) D5/8@0.492;(1 D5/8@0.505;1)",
+          "harp": "Ab4+D5+F5/4@0.573 r/4 r/4",
+          "vihuela": "Ab3+Bb3+D4+F4/4@0.746 Ab3+Bb3+D4+F4/4@0.755 Ab3+Bb3+D4+F4/4@0.733",
+          "guitarron": "Bb1+Bb2/4@0.77;chordVel=0.55 D2+D3/4@0.701;chordVel=0.49 F2+F3/4@0.742;chordVel=0.52",
+          "bar": "Bb7"
+        },
+        {
+          "violin1": "G5/8@0.758;(1 G5/4~@0.765 G5/4;1) r/8",
+          "violin2": "Eb5/8@0.556;(1 Eb5/4~@0.551 Eb5/4;1) r/8",
+          "trumpet1": "r/4. r/4 Bb4/8@0.558;staccato",
+          "trumpet2": "r/4. r/4 G4/8@0.483;staccato",
+          "harp": "Eb4+G4+Bb4/4.@0.462;arp=up r/4.",
+          "vihuela": "G3+Bb3+Eb4+G4/4@0.644 Bb3+Eb4+G4/8@0.348 G3+Bb3+Eb4+G4/4@0.435 Bb3+Eb4+G4/8@0.336",
+          "guitarron": "Eb2+Eb3/4@0.809;chordVel=0.57 r/8 Bb1+Bb2/4@0.632;chordVel=0.45 r/8",
+          "bar": "Eb"
+        },
+        {
+          "trumpet1": "Eb5/4@0.746;accent G5/8@0.618;staccato Bb5/4@0.852;accent G5/8@0.61;staccato",
+          "trumpet2": "Bb4/4@0.666;accent Eb5/8@0.547;staccato G5/4@0.769;accent Eb5/8@0.55;staccato",
+          "vihuela": "r/8 G3+Bb3+Eb4+G4/8@0.704 Bb3+Eb4+G4/8@0.331 G3+Bb3+Eb4+G4/8@0.447 G3+Bb3+Eb4+G4/8@0.693 Bb3+Eb4+G4/8@0.339",
+          "guitarron": "Eb2+Eb3/4@0.765;chordVel=0.53 G1+G2/4@0.636;chordVel=0.45 Bb1+Bb2/4@0.652;chordVel=0.46",
+          "bar": "Eb"
+        },
+        {
+          "violin1": "E5/8@0.644 F5/8@0.63 G5/8@0.667 Ab5/8@0.708 Bb5/8@0.753 C6/8@0.839",
+          "trumpet1": "Bb5/8@0.784;staccato r/8 r/4 r/4",
+          "trumpet2": "E5/8@0.676;staccato r/8 r/4 r/4",
+          "harp": "C4/16@0.4 D4/16@0.379 E4/16@0.369 F4/16@0.386 G4/16@0.39 Ab4/16@0.439 Bb4/16@0.424 C5/16@0.472 Db5/16@0.498 E5/16@0.533 F5/16@0.567 G5/16@0.606",
+          "vihuela": "G3+Bb3+C4+E4/8@0.692 r/8 r/8 r/8 r/8 r/8",
+          "guitarron": "C2+C3/4@0.831;chordVel=0.59 r/8 r/4.",
+          "bar": "C7"
+        },
+        {
+          "violin1": "Db6/8@0.931;accent;(1 Db6/8@0.948;1) Bb5/8@0.786;(1 Bb5/8@0.781;1) G5/8@0.698;(1 G5/8@0.705;1)",
+          "violin2": "Bb5/8@0.708;accent;(1 Bb5/8@0.693;1) G5/8@0.6;(1 G5/8@0.597;1) E5/8@0.542;(1 E5/8@0.543;1)",
+          "harp": "Bb4+E5+G5/4@0.561 r/4 r/4",
+          "vihuela": "G3+Bb3+C4+E4/4@0.766 G3+Bb3+C4+E4/4@0.747 G3+Bb3+C4+E4/4@0.744",
+          "guitarron": "C2+C3/4@0.793;chordVel=0.56 E2+E3/4@0.709;chordVel=0.5 G2+G3/4@0.765;chordVel=0.53",
+          "bar": "C7"
+        },
+        {
+          "violin1": "Ab5/8@0.781;(1 Ab5/4~@0.771 Ab5/4;1) r/8",
+          "violin2": "F5/8@0.602;(1 F5/4~@0.592 F5/4;1) r/8",
+          "trumpet1": "r/4. r/4 C5/8@0.586;staccato",
+          "trumpet2": "r/4. r/4 Ab4/8@0.503;staccato",
+          "harp": "F4+Ab4+C5/4.@0.498;arp=up r/4.",
+          "vihuela": "Ab3+C4+F4+Ab4/4@0.652 C4+F4+Ab4/8@0.335 Ab3+C4+F4+Ab4/4@0.455 C4+F4+Ab4/8@0.333",
+          "guitarron": "F2+F3/4@0.84;chordVel=0.59 r/8 C2+C3/4@0.648;chordVel=0.46 r/8",
+          "bar": "Fm"
+        },
+        {
+          "trumpet1": "F5/4@0.763;accent Ab5/8@0.638;staccato C6/4@0.879;accent Ab5/8@0.645;staccato",
+          "trumpet2": "C5/4@0.689;accent F5/8@0.56;staccato Ab5/4@0.776;accent F5/8@0.568;staccato",
+          "vihuela": "r/8 Ab3+C4+F4+Ab4/8@0.693 C4+F4+Ab4/8@0.368 Ab3+C4+F4+Ab4/8@0.466 Ab3+C4+F4+Ab4/8@0.706 C4+F4+Ab4/8@0.343",
+          "guitarron": "F2+F3/4@0.782;chordVel=0.55 C2+C3/4@0.671;chordVel=0.46 F1+F2/4@0.71;chordVel=0.49",
+          "bar": "Fm"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "name": "Runs 2: a minor shade, then up to the dominant",
+      "bars": [
+        {
+          "violin1": "C6/4@0.836;staccato;accent Bb5/8@0.648 Ab5/4@0.715;staccato Bb5/8@0.662",
+          "violin2": "Eb5/4@0.628;staccato;accent Db5/8@0.478 C5/4@0.548;staccato Db5/8@0.491",
+          "trumpet1": "Ab5/8@0.786;staccato r/8 r/4 r/4",
+          "trumpet2": "Eb5/8@0.679;staccato r/8 r/4 r/4",
+          "harp": "Ab3/8@0.498 Eb4/8@0.352 Ab4/8@0.412 C5/8@0.456 Ab4/8@0.373 Eb4/8@0.364",
+          "vihuela": "Ab3+C4+Eb4+Ab4/8@0.679 C4+Eb4+Ab4/8@0.354 Ab3+C4+Eb4+Ab4/8@0.458 Ab3+C4+Eb4+Ab4/8@0.697 C4+Eb4+Ab4/8@0.324 Ab3+C4+Eb4+Ab4/8@0.45",
+          "guitarron": "Ab1+Ab2/4@0.834;chordVel=0.59 r/8 Eb2+Eb3/4@0.67;chordVel=0.46 r/8",
+          "bar": "Ab"
+        },
+        {
+          "violin1": "B5/4@0.855;staccato;accent Bb5/8@0.634 Ab5/4@0.701;staccato F5/8@0.546",
+          "violin2": "Eb5/4@0.647;staccato;accent Db5/8@0.483 B4/4@0.527;staccato B4/8@0.433",
+          "harp": "Ab3/8@0.512 Eb4/8@0.344 F4/8@0.387 B4/8@0.452 F4/8@0.345 Eb4/8@0.363",
+          "vihuela": "Ab3+B3+Eb4+F4/8@0.69 B3+Eb4+F4/8@0.367 Ab3+B3+Eb4+F4/8@0.464 Ab3+B3+Eb4+F4/8@0.68 B3+Eb4+F4/8@0.365 Ab3+B3+Eb4+F4/8@0.448",
+          "guitarron": "Ab1+Ab2/4@0.832;chordVel=0.57 r/8 B1+B2/4@0.665;chordVel=0.46 r/8",
+          "bar": "Abm6"
+        },
+        {
+          "violin1": "G5/8@0.707;(1 G5/4~@0.705 G5/4;1) r/8",
+          "violin2": "Eb5/8@0.51;(1 Eb5/4~@0.528 Eb5/4;1) r/8",
+          "trumpet1": "r/4. Eb5/4@0.55 F5/8@0.505;staccato",
+          "trumpet2": "r/4. G4/4@0.476 Ab4/8@0.433;staccato",
+          "harp": "G3/8@0.446 Eb4/8@0.348 Bb4/8@0.394 r/4.",
+          "vihuela": "G3+Bb3+Eb4+G4/4@0.647 Bb3+Eb4+G4/8@0.306 G3+Bb3+Eb4+G4/4@0.425 r/8",
+          "guitarron": "G1+G2/4@0.772;chordVel=0.55 r/8 Bb1+Bb2/4@0.613;chordVel=0.43 r/8",
+          "bar": "Eb/G"
+        },
+        {
+          "violin1": "Eb5/8@0.643 F5/8@0.622 G5/8@0.658 Ab5/8@0.719 Bb5/8@0.778 C6/8@0.855",
+          "trumpet1": "G5/8@0.615;staccato r/8 r/4 r/4",
+          "trumpet2": "Bb4/8@0.549;staccato r/8 r/4 r/4",
+          "harp": "C4/16@0.429 D4/16@0.353 Eb4/16@0.365 F4/16@0.387 G4/16@0.413 Ab4/16@0.42 Bb4/16@0.469 C5/16@0.46 D5/16@0.512 Eb5/16@0.56 F5/16@0.6 G5/16@0.636",
+          "vihuela": "G3+Bb3+C4+Eb4/8@0.733 r/8 r/8 r/8 r/8 r/8",
+          "guitarron": "C2+C3/4@0.81;chordVel=0.57 r/8 r/4.",
+          "bar": "Cm7"
+        },
+        {
+          "violin1": "Eb6/8@0.983;accent;(1 Eb6/8@0.979;1) C6/8@0.82;(1 C6/8@0.83;1) A5/8@0.749;(1 A5/8@0.748;1)",
+          "violin2": "C6/8@0.71;accent;(1 C6/8@0.729;1) A5/8@0.612;(1 A5/8@0.623;1) F5/8@0.566;(1 F5/8@0.568;1)",
+          "harp": "A4+Eb5+F5/4@0.626 r/4 r/4",
+          "vihuela": "A3+C4+Eb4+F4/4@0.777 A3+C4+Eb4+F4/4@0.774 A3+C4+Eb4+F4/4@0.807",
+          "guitarron": "F2+F3/4@0.864;chordVel=0.6 C2+C3/4@0.746;chordVel=0.52 A1+A2/4@0.767;chordVel=0.53",
+          "bar": "F7"
+        },
+        {
+          "violin1": "G5/4@0.694;staccato A5/8@0.617 C6/4@0.804;staccato A5/8@0.669",
+          "violin2": "Eb5/4@0.543;staccato F5/8@0.458 A5/4@0.599;staccato F5/8@0.508",
+          "trumpet1": "Eb5/2.@0.448",
+          "trumpet2": "A4/2.@0.405",
+          "vihuela": "r/8 A3+C4+Eb4+F4/8@0.673 C4+Eb4+F4/8@0.319 A3+C4+Eb4+F4/8@0.468 A3+C4+Eb4+F4/8@0.679 C4+Eb4+F4/8@0.334",
+          "guitarron": "F1+F2/4@0.8;chordVel=0.56 r/8 A1+A2/4@0.649;chordVel=0.46 r/8",
+          "bar": "F7"
+        },
+        {
+          "violin1": "Bb5/8@0.863;(1 Bb5/4~@0.868 Bb5/4.~",
+          "violin2": "D5+F5/8@0.628;(1 D5+F5/4~@0.615 D5+F5/4.~",
+          "trumpet1": "D5/2@0.586 F5/4@0.665",
+          "trumpet2": "Ab4/2@0.511 D5/4@0.575",
+          "harp": "Bb3/8@0.523 D4/8@0.384 F4/8@0.397 Ab4/8@0.424 D5/8@0.481 F5/8@0.518",
+          "vihuela": "Ab3+Bb3+D4+F4/8@0.732 Bb3+D4+F4/8@0.355 Ab3+Bb3+D4+F4/8@0.49 Ab3+Bb3+D4+F4/8@0.76 Bb3+D4+F4/8@0.347 Ab3+Bb3+D4+F4/8@0.498",
+          "guitarron": "Bb1+Bb2/4@0.87;chordVel=0.6 r/8 F2+F3/4@0.688;chordVel=0.49 r/8",
+          "bar": "Bb7"
+        },
+        {
+          "violin1": "Bb5/4;1) r/8 r/4.",
+          "violin2": "D5+F5/4;1) r/8 r/4.",
+          "trumpet1": "Ab5/4@0.803;accent r/8 r/4.",
+          "trumpet2": "F5/4@0.709;accent r/8 r/4.",
+          "harp": "Ab5/8@0.591 F5/8@0.511 D5/8@0.473 Bb4/8@0.434 Ab4/8@0.416 F4/8@0.394",
+          "vihuela": "Ab3+Bb3+D4+F4/4@0.87 Ab3+Bb3+D4+F4/4@0.891 Ab3+Bb3+D4+F4/4@0.854",
+          "guitarron": "Bb1+Bb2/4@0.893;chordVel=0.62 D2+D3/4@0.792;chordVel=0.56 F2+F3/4@0.852;chordVel=0.59",
+          "bar": "Bb7"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "Tune 2: trumpets lead, violins skip in reply",
+      "bars": [
+        {
+          "trumpet1": "G5/8@0.765 Ab5/8@0.581 G5/8@0.645 Eb5/4@0.621 Bb5/8~@0.929;accent",
+          "trumpet2": "Eb5/8@0.668 F5/8@0.497 Eb5/8@0.555 Bb4/4@0.532 G5/8~@0.792;accent",
+          "harp": "r/8 Bb4+Eb5/8@0.445 G4+Bb4/8@0.412 r/8 Bb4+Eb5/8@0.452 G4+Bb4/8@0.409",
+          "vihuela": "G3+Bb3+Eb4+G4/8@0.71 Bb3+Eb4+G4/8@0.366 G3+Bb3+Eb4+G4/8@0.462 G3+Bb3+Eb4+G4/8@0.729 Bb3+Eb4+G4/8@0.363 G3+Bb3+Eb4+G4/8@0.496",
+          "guitarron": "Eb2+Eb3/4@0.852;chordVel=0.6 r/8 Bb1+Bb2/4@0.684;chordVel=0.48 r/8",
+          "bar": "Eb"
+        },
+        {
+          "trumpet1": "Bb5/4 Ab5/8@0.64;staccato G5/4@0.734 Eb5/8@0.551;staccato",
+          "trumpet2": "G5/4 F5/8@0.549;staccato Eb5/4@0.624 Bb4/8@0.486;staccato",
+          "harp": "r/8 Bb4+Eb5/8@0.457 G4+Bb4/8@0.417 r/8 Bb4+Eb5/8@0.454 r/8",
+          "vihuela": "G3+Bb3+Eb4+G4/4@0.691 Bb3+Eb4+G4/8@0.347 G3+Bb3+Eb4+G4/4@0.445 Bb3+Eb4+G4/8@0.355",
+          "guitarron": "G1+G2/4@0.845;chordVel=0.59 r/8 Eb2+Eb3/4@0.668;chordVel=0.46 r/8",
+          "bar": "Eb/G"
+        },
+        {
+          "violin1": "r/4. r/4 Bb5/8@0.668",
+          "violin2": "r/4. r/4 D5/8@0.51",
+          "trumpet1": "F5/4.@0.69 r/4.",
+          "trumpet2": "Ab4/4.@0.579 r/4.",
+          "vihuela": "r/8 Ab3+C4+Eb4+F4/8@0.694 C4+Eb4+F4/8@0.324 Ab3+C4+Eb4+F4/8@0.461 Ab3+C4+Eb4+F4/8@0.681 C4+Eb4+F4/8@0.328",
+          "guitarron": "F1+F2/4@0.829;chordVel=0.57 r/8 C2+C3/4@0.653;chordVel=0.46 r/8",
+          "bar": "Fm7"
+        },
+        {
+          "violin1": "D6/4@0.887;staccato;accent C6/8@0.652 Bb5/4@0.761;staccato Ab5/8@0.618",
+          "violin2": "F5/4@0.673;staccato;accent Eb5/8@0.498 D5/4@0.584;staccato C5/8@0.471",
+          "vihuela": "Ab3+Bb3+D4+F4/8@0.725 Bb3+D4+F4/8@0.369 Ab3+Bb3+D4+F4/8@0.727 Bb3+D4+F4/8@0.37 Ab3+Bb3+D4+F4/8@0.748 Bb3+D4+F4/8@0.372",
+          "guitarron": "Bb1+Bb2/4@0.83;chordVel=0.59 F2+F3/4@0.713;chordVel=0.5 D2+D3/4@0.723;chordVel=0.5",
+          "bar": "Bb7"
+        },
+        {
+          "violin1": "Ab5/8@0.762 Bb5/8@0.6 Ab5/8@0.656 F5/4@0.595;staccato C6/8@0.936;accent;(1",
+          "violin2": "F5/8@0.582 G5/8@0.468 F5/8@0.493 C5/4@0.462;staccato Ab5/8@0.729;(1",
+          "trumpet1": "C5/2.~@0.441",
+          "trumpet2": "Ab4/2.~@0.401",
+          "harp": "r/8 C5+F5/8@0.444 Ab4+C5/8@0.401 r/8 C5+F5/8@0.441 Ab4+C5/8@0.417",
+          "vihuela": "Ab3+C4+Eb4+F4/8@0.696 C4+Eb4+F4/8@0.347 Ab3+C4+Eb4+F4/8@0.452 Ab3+C4+Eb4+F4/8@0.736 C4+Eb4+F4/8@0.334 Ab3+C4+Eb4+F4/8@0.465",
+          "guitarron": "F1+F2/4@0.865;chordVel=0.6 r/8 C2+C3/4@0.667;chordVel=0.48 r/8",
+          "bar": "Fm7"
+        },
+        {
+          "violin1": "C6/4@0.802;1) Bb5/8@0.806;(1 Bb5/8@0.793;1) D6/8@0.904;(1 D6/8@0.908;1)",
+          "violin2": "Ab5/4@0.792;1) G5/8@0.599;(1 G5/8@0.602;1) Ab5/8@0.671;(1 Ab5/8@0.682;1)",
+          "trumpet1": "C5/4 D5/4@0.52 F5/4@0.587",
+          "trumpet2": "Ab4/4 Bb4/4@0.465 D5/4@0.513",
+          "harp": "r/4 D5+F5/4@0.482 F5+Bb5/4@0.554",
+          "vihuela": "Ab3+Bb3+D4+F4/4@0.846 Ab3+Bb3+D4+F4/4@0.813 Ab3+Bb3+D4+F4/4@0.832",
+          "guitarron": "Bb1+Bb2/4@0.887;chordVel=0.62 D2+D3/4@0.805;chordVel=0.56 F2+F3/4@0.845;chordVel=0.59",
+          "bar": "Bb7"
+        },
+        {
+          "violin1": "Eb6/8@0.925;(1 Eb6/4~@0.928 Eb6/4.~",
+          "violin2": "G5/8@0.7;(1 G5/4~@0.691 G5/4.~",
+          "trumpet1": "G5/8@0.761;staccato r/8 Bb5/8@0.732;staccato G5/4@0.77 Eb5/8@0.552;staccato",
+          "trumpet2": "Eb5/8@0.659;staccato r/8 G5/8@0.634;staccato Eb5/4@0.685 Bb4/8@0.49;staccato",
+          "harp": "Eb5+G5+Bb5/4@0.58;arp=up r/8 r/4.",
+          "vihuela": "G3+Bb3+Eb4+G4/4@0.717 Bb3+Eb4+G4/8@0.349 G3+Bb3+Eb4+G4/4@0.743 Bb3+Eb4+G4/8@0.366",
+          "guitarron": "Eb2+Eb3/4@0.887;chordVel=0.62 r/8 Bb1+Bb2/4@0.691;chordVel=0.48 r/8",
+          "bar": "Eb"
+        },
+        {
+          "violin1": "Eb6/4;1) r/8 r/4.",
+          "violin2": "G5/4;1) r/8 r/4.",
+          "trumpet1": "Db5/2.@0.5",
+          "trumpet2": "G4/2.@0.444",
+          "harp": "G5/8@0.39 Eb5/8@0.343 Db5/8@0.349 Bb4/8@0.307 G4/8@0.292 Eb4/8@0.264",
+          "vihuela": "G3+Bb3+Db4+G4/8@0.34 r/8 r/8 r/8 r/8 r/8",
+          "guitarron": "Eb2+Eb3/4@0.612;chordVel=0.42 r/8 r/4.",
+          "bar": "Eb7"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "name": "Middle 1: noon stillness, the motif three times slower in a soft trumpet",
+      "mix": {
+        "violin1": {"gainDb": -4},
+        "violin2": {"gainDb": -3},
+        "trumpet1": {"gainDb": 0.5},
+        "guitarron": {"gainDb": -1}
+      },
+      "bars": [
+        {
+          "trumpet1": "C5/4.@0.435;(1 Db5/4.@0.471",
+          "harp": "Ab2/8@0.481 Eb3/8@0.352 C4/8@0.396 Eb4/8@0.399 Ab4/8@0.428 Eb4/8@0.377",
+          "guitarron": "Ab1+Ab2/4.@0.544;chordVel=0.38 r/4.",
+          "bar": "Ab"
+        },
+        {
+          "trumpet1": "C5/4@0.467 Ab4/8@0.398 Eb5/4.~@0.609",
+          "harp": "C3/8@0.476 Ab3/8@0.362 Eb4/8@0.371 Ab4/8@0.406 C5/8@0.397 r/8",
+          "guitarron": "C2+C3/4.@0.519;chordVel=0.36 r/4.",
+          "bar": "Ab/C"
+        },
+        {
+          "trumpet1": "Eb5/4 Db5/8@0.491 C5/4@0.483 Db5/8@0.468;1)",
+          "harp": "Db3/8@0.49 Ab3/8@0.362 F4/8@0.419 C5/8@0.436 F4/8@0.372 Ab3/8@0.35",
+          "guitarron": "Db2+Db3/4.@0.531;chordVel=0.38 Ab1+Ab2/4.@0.443;chordVel=0.31",
+          "bar": "Dbmaj7"
+        },
+        {
+          "violin1": "r/8 Ab5/8@0.558;pizz Bb5/8@0.503 Ab5/8@0.514 E5/4@0.503",
+          "violin2": "r/8 E5/8@0.447;pizz r/8 E5/8@0.414 Db5/4@0.413",
+          "trumpet1": "Bb4/2@0.411 r/4",
+          "harp": "Db3/8@0.478 Ab3/8@0.352 E4/8@0.397 Bb4/4.@0.452",
+          "guitarron": "Db2+Db3/4.@0.513;chordVel=0.35 r/4.",
+          "bar": "Dbm6"
+        },
+        {
+          "trumpet1": "Eb5/4.@0.497;(1 F5/4.@0.554",
+          "harp": "C3/8@0.486 G3/8@0.371 Eb4/8@0.398 Bb4/8@0.454 Eb4/8@0.386 G3/8@0.349",
+          "guitarron": "C2+C3/4.@0.545;chordVel=0.38 G1+G2/4.@0.439;chordVel=0.31",
+          "bar": "Cm7"
+        },
+        {
+          "trumpet1": "Eb5/4@0.525 C5/8@0.464 Ab5/4.~@0.69",
+          "harp": "F3/8@0.504 C4/8@0.372 Eb4/8@0.403 Ab4/8@0.437 C5/8@0.437 r/8",
+          "guitarron": "F1+F2/4.@0.534;chordVel=0.38 r/4.",
+          "bar": "Fm7"
+        },
+        {
+          "trumpet1": "Ab5/4 G5/8@0.576 F5/4@0.533 Db5/8@0.451;1)",
+          "harp": "Bb2/8@0.511 F3/8@0.365 Db4/8@0.41 Ab4/8@0.466 Db4/8@0.397 F3/8@0.364",
+          "guitarron": "Bb1+Bb2/4.@0.557;chordVel=0.39 F2+F3/4.@0.446;chordVel=0.32",
+          "bar": "Bbm7"
+        },
+        {
+          "violin1": "r/8 Bb5/8@0.592 C6/8@0.534 Bb5/8@0.554 G5/4@0.532",
+          "violin2": "r/8 G5/8@0.481 r/8 G5/8@0.458 Db5/4@0.437",
+          "trumpet1": "Eb5/2@0.485 r/4",
+          "harp": "Eb3/8@0.471 Bb3/8@0.366 Db4/8@0.384 G4/4.@0.427",
+          "guitarron": "Eb2+Eb3/4.@0.507;chordVel=0.36 Bb1+Bb2/4.@0.453;chordVel=0.32",
+          "bar": "Eb7"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "name": "Middle 2: violins a fourth higher, the motif gathers speed",
+      "mix": {"guitarron": {"gainDb": -1}},
+      "bars": [
+        {
+          "violin1": "F5/8@0.54;(1;arco F5/4@0.532 Gb5/4.@0.588",
+          "violin2": "Db5/8@0.415;(1;arco Db5/4@0.427 Eb5/4.@0.45",
+          "harp": "Db3/8@0.482 Ab3/8@0.376 F4/8@0.406 Ab4/8@0.437 Db5/8@0.41 Ab4/8@0.38",
+          "vihuela": "Ab3+Db4+F4+Ab4/2.@0.314;arp=down",
+          "guitarron": "Db2+Db3/4.@0.574;chordVel=0.39 Ab1+Ab2/4.@0.494;chordVel=0.34",
+          "bar": "Db"
+        },
+        {
+          "violin1": "F5/4@0.562 Db5/8@0.488 Ab5/4.~@0.685",
+          "violin2": "Db5/4@0.446 Ab4/8@0.406 F5/4.~@0.531",
+          "harp": "F3/8@0.48 Db4/8@0.351 Ab4/8@0.404 Db5/8@0.423 F5/8@0.423 r/8",
+          "vihuela": "Ab3+Db4+F4+Ab4/2.@0.309;arp=down",
+          "guitarron": "F2+F3/4.@0.573;chordVel=0.39 Db2+Db3/4.@0.469;chordVel=0.34",
+          "bar": "Db/F"
+        },
+        {
+          "violin1": "Ab5/4 Gb5/8@0.601 F5/4@0.582 Gb5/8@0.564;1)",
+          "violin2": "F5/4 Eb5/8@0.489 Db5/4@0.468 Eb5/8@0.436;1)",
+          "harp": "Gb3/8@0.498 Db4/8@0.355 F4/8@0.405 Bb4/8@0.443 F5/8@0.459 Bb4/8@0.372",
+          "vihuela": "Gb3+Bb3+Db4+F4/2.@0.336;arp=down",
+          "guitarron": "Gb1+Gb2/4.@0.571;chordVel=0.41 Db2+Db3/4.@0.477;chordVel=0.34",
+          "bar": "Gbmaj7"
+        },
+        {
+          "violin1": "Eb5/8@0.543;(1 Eb5/4~@0.531 Eb5/4.;1)",
+          "violin2": "Gb4/8@0.445;(1 Gb4/4~@0.434 Gb4/4.;1)",
+          "harp": "Eb3/8@0.519 Bb3/8@0.378 Gb4/8@0.405 Db5/8@0.423 Bb4/8@0.392 Gb4/8@0.378",
+          "vihuela": "Gb3+Bb3+Db4+Eb4/2.@0.32;arp=down",
+          "guitarron": "Eb2+Eb3/4.@0.581;chordVel=0.41 Bb1+Bb2/4.@0.504;chordVel=0.35",
+          "bar": "Ebm7"
+        },
+        {
+          "violin1": "Ab5/8@0.642;(1 Ab5/8@0.637;1) Bb5/8@0.699;(1 Bb5/8@0.7;1) Ab5/8@0.672;(1 Ab5/8@0.671;1)",
+          "violin2": "B4/8@0.494;(1 B4/8@0.509;1) Db5/8@0.534;(1 Db5/8@0.543;1) B4/8@0.52;(1 B4/8@0.523;1)",
+          "harp": "F3+B3/4@0.505 Ab4+Eb5/4@0.459 F4+B4/4@0.469",
+          "vihuela": "Ab3+B3+Eb4+F4/4@0.289 Ab3+B3+Eb4+F4/4@0.259 Ab3+B3+Eb4+F4/4@0.288",
+          "guitarron": "F1+F2/4@0.625;chordVel=0.43 F1+F2/4@0.538;chordVel=0.38 F1+F2/4@0.557;chordVel=0.39",
+          "bar": "Fm7b5"
+        },
+        {
+          "violin1": "Ab5/8@0.728 Bb5/8@0.583 Ab5/8@0.659 F5/4@0.623;staccato B5/8@0.911;accent;(1",
+          "violin2": "B4/8@0.554 Db5/8@0.457 B4/8@0.526 Ab4/4@0.479;staccato Ab5/8@0.691;(1",
+          "harp": "F3/8@0.524 B3/8@0.38 Eb4/8@0.422 Ab4/8@0.477 B4/8@0.474 Eb5/8@0.5",
+          "vihuela": "Ab3+B3+Eb4+F4/8@0.298 B3+Eb4+F4/8@0.226 Ab3+B3+Eb4+F4/8@0.329 Ab3+B3+Eb4+F4/8@0.319 B3+Eb4+F4/8@0.237 Ab3+B3+Eb4+F4/8@0.312",
+          "guitarron": "F1+F2/4@0.657;chordVel=0.46 r/8 B1+B2/4@0.564;chordVel=0.39 r/8",
+          "bar": "Fm7b5"
+        },
+        {
+          "violin1": "B5/4@0.805;1) Bb5/8@0.762;(1 Bb5/4.~@0.801",
+          "violin2": "Ab5/2.~@0.799",
+          "trumpet1": "Eb5/2.@0.432",
+          "trumpet2": "Bb4/2.@0.408",
+          "harp": "Bb3/8@0.514 Eb4/8@0.408 F4/8@0.458 Ab4/8@0.463 Bb4/8@0.468 Eb5/8@0.515",
+          "vihuela": "r/8 Ab3+Bb3+Eb4+F4/8@0.597 Bb3+Eb4+F4/8@0.294 Ab3+Bb3+Eb4+F4/8@0.388 Ab3+Bb3+Eb4+F4/8@0.574 Bb3+Eb4+F4/8@0.292",
+          "guitarron": "Bb1+Bb2/4@0.71;chordVel=0.49 r/8 F2+F3/4@0.603;chordVel=0.42 r/8",
+          "bar": "Bb7sus4"
+        },
+        {
+          "violin1": "Bb5/4;1) r/8 r/4.",
+          "violin2": "Ab5/4;1) r/8 r/4.",
+          "trumpet1": "D5/2@0.586 F5/4@0.699",
+          "trumpet2": "Ab4/2@0.522 D5/4@0.626",
+          "harp": "Bb3/16@0.45 C4/16@0.412 D4/16@0.424 F4/16@0.455 Ab4/16@0.496 Bb4/16@0.5 C5/16@0.509 D5/16@0.52 F5/16@0.577 Ab5/16@0.573 Bb5/16@0.581 D6/16@0.634",
+          "vihuela": "Ab3+Bb3+D4+F4/8@0.701 Bb3+D4+F4/8@0.363 Ab3+Bb3+D4+F4/8@0.715 Bb3+D4+F4/8@0.344 Ab3+Bb3+D4+F4/8@0.675 Bb3+D4+F4/8@0.349",
+          "guitarron": "Bb1+Bb2/4@0.772;chordVel=0.53 Bb1+Bb2/4@0.743;chordVel=0.52 Bb1+Bb2/4@0.806;chordVel=0.56",
+          "bar": "Bb7"
+        }
+      ]
+    },
+    {
+      "id": "brk",
+      "name": "Break: flutters tossed about",
+      "bars": [
+        {
+          "violin1": "Bb5/8@0.798;staccato;accent r/8 r/4 r/4",
+          "violin2": "F5/8@0.654;staccato;accent r/8 r/4 r/4",
+          "trumpet1": "r/4. F5/8@0.667;staccato G5/8@0.559;staccato F5/8@0.623;staccato",
+          "trumpet2": "r/4. D5/8@0.583;staccato Eb5/8@0.475;staccato D5/8@0.532;staccato",
+          "harp": "Bb3+F4+D5/4@0.544 r/4 r/4",
+          "vihuela": "Ab3+Bb3+D4+F4/8@0.816 r/8 r/8 r/8 r/8 r/8",
+          "guitarron": "Bb1+Bb2/8@0.91;chordVel=0.63 r/8 r/4 r/4",
+          "bar": "Bb7"
+        },
+        {
+          "violin1": "r/4. F5/8@0.658;pizz G5/8@0.587 F5/8@0.611",
+          "violin2": "r/4. D5/8@0.549;pizz Eb5/8@0.459 D5/8@0.498",
+          "trumpet1": "D5/4@0.61 Bb5/8@0.84;staccato r/4.",
+          "trumpet2": "Bb4/4@0.532 F5/8@0.737;staccato r/4.",
+          "bar": "Bb7"
+        },
+        {
+          "violin1": "D5/4@0.591 Bb5/8@0.793 r/4.",
+          "violin2": "Bb4/4@0.482 F5/8@0.649 r/4.",
+          "vihuela": "r/8 r/8 r/8 Ab3+Bb3+D4+F4/8@0.751 Bb3+D4+F4/8@0.359 Ab3+Bb3+D4+F4/8@0.748",
+          "guitarron": "r/4. Bb1+Bb2/8@0.647;chordVel=0.46 C2+C3/8@0.661;chordVel=0.46 D2+D3/8@0.711;chordVel=0.49",
+          "bar": "Bb7"
+        },
+        {
+          "violin1": "Bb4/8@0.656;arco C5/8@0.666 D5/8@0.704 Eb5/8@0.751 F5/8@0.82 Gb5/8@0.894",
+          "violin2": "D4/8@0.515;arco Eb4/8@0.514 F4/8@0.557 G4/8@0.602 Ab4/8@0.669 D5/8@0.716",
+          "trumpet1": "F5/4@0.669 Ab5/4@0.769 Bb5/4@0.868",
+          "trumpet2": "D5/4@0.579 F5/4@0.676 Ab5/4@0.765",
+          "harp": "Bb3/16@0.438 C4/16@0.402 D4/16@0.435 Eb4/16@0.44 F4/16@0.471 G4/16@0.475 Ab4/16@0.487 Bb4/16@0.505 C5/16@0.538 D5/16@0.569 Eb5/16@0.572 F5/16@0.629",
+          "vihuela": "Ab3+Bb3+D4+F4/4@0.915 Ab3+Bb3+D4+F4/4@0.873 Ab3+Bb3+D4+F4/4@0.901",
+          "guitarron": "Bb1+Bb2/4@0.839;chordVel=0.59 D2+D3/4@0.809;chordVel=0.56 F2+F3/4@0.871;chordVel=0.6",
+          "bar": "Bb7"
+        }
+      ]
+    },
+    {
+      "id": "d1",
+      "name": "Tune 3: everybody, violins in thirds",
+      "bars": [
+        {
+          "violin1": "G5/8@0.861 Ab5/8@0.652 G5/8@0.738 Eb5/4@0.674;staccato Bb5/8@0.979;accent;(1",
+          "violin2": "Eb5/8@0.663 F5/8@0.529 Eb5/8@0.582 Bb4/4@0.537;staccato G5/8@0.776;(1",
+          "trumpet1": "r/4 r/8 G4/8@0.52;staccato Bb4/8@0.558;staccato Eb5/8@0.609;staccato",
+          "trumpet2": "r/4 r/8 Eb4/8@0.466;staccato G4/8@0.498;staccato Bb4/8@0.519;staccato",
+          "harp": "Eb4/8@0.487 G4/8@0.418 Bb4/8@0.426 Eb5/8@0.515 Bb4/8@0.437 G4/8@0.383",
+          "vihuela": "G3+Bb3+Eb4+G4/8@0.81 Bb3+Eb4+G4/8@0.423 G3+Bb3+Eb4+G4/8@0.554 G3+Bb3+Eb4+G4/8@0.796 Bb3+Eb4+G4/8@0.424 G3+Bb3+Eb4+G4/8@0.548",
+          "guitarron": "Eb2+Eb3/4@0.925;chordVel=0.64 r/8 Bb1+Bb2/4@0.715;chordVel=0.5 r/8",
+          "bar": "Eb"
+        },
+        {
+          "violin1": "Bb5/4@0.792;1) Ab5/8@0.716 G5/4@0.829;staccato Eb5/8@0.635",
+          "violin2": "G5/4@0.792;1) F5/8@0.561 Eb5/4@0.633;staccato Bb4/8@0.496",
+          "trumpet1": "G5/4@0.668 r/8 r/4.",
+          "trumpet2": "Eb5/4@0.58 r/8 r/4.",
+          "harp": "G4/8@0.513 Bb4/8@0.414 Eb5/8@0.441 G5/8@0.501 Eb5/8@0.43 Bb4/8@0.418",
+          "vihuela": "G3+Bb3+Eb4+G4/8@0.806 Bb3+Eb4+G4/8@0.404 G3+Bb3+Eb4+G4/8@0.52 G3+Bb3+Eb4+G4/8@0.763 Bb3+Eb4+G4/8@0.37 G3+Bb3+Eb4+G4/8@0.496",
+          "guitarron": "G1+G2/4@0.887;chordVel=0.63 r/8 Bb1+Bb2/4@0.689;chordVel=0.49 r/8",
+          "bar": "Eb/G"
+        },
+        {
+          "violin1": "F5/8@0.778;(1 F5/4@0.785;1) r/4.",
+          "violin2": "Ab4/8@0.593;(1 Ab4/4@0.603;1) r/4.",
+          "trumpet1": "r/4. r/4 F5/8@0.63;staccato",
+          "trumpet2": "r/4. r/4 D5/8@0.582;staccato",
+          "harp": "C5/8@0.517 Ab4/8@0.452 F4/8@0.425 Eb4/8@0.4 C4/8@0.39 Ab3/8@0.397",
+          "vihuela": "r/8 Ab3+C4+Eb4+F4/8@0.829 C4+Eb4+F4/8@0.413 Ab3+C4+Eb4+F4/8@0.545 Ab3+C4+Eb4+F4/8@0.796 C4+Eb4+F4/8@0.394",
+          "guitarron": "F1+F2/4@0.866;chordVel=0.62 r/8 C2+C3/4@0.701;chordVel=0.49 r/8",
+          "bar": "Fm7"
+        },
+        {
+          "violin1": "r/4. r/4 F5/8@0.662",
+          "violin2": "r/4. r/4 D5/8@0.516",
+          "trumpet1": "Ab5/4@0.908;accent F5/8@0.654;staccato D5/4@0.795 Eb5/8@0.64;staccato",
+          "trumpet2": "F5/4@0.819;accent D5/8@0.584;staccato Bb4/4@0.712 C5/8@0.553;staccato",
+          "vihuela": "Ab3+Bb3+D4+F4/8@0.855 Bb3+D4+F4/8@0.427 Ab3+Bb3+D4+F4/8@0.859 Bb3+D4+F4/8@0.404 Ab3+Bb3+D4+F4/8@0.872 Bb3+D4+F4/8@0.441",
+          "guitarron": "Bb1+Bb2/4@0.894;chordVel=0.63 F1+F2/4@0.764;chordVel=0.53 Ab1+Ab2/4@0.785;chordVel=0.56",
+          "bar": "Bb7"
+        },
+        {
+          "violin1": "Ab5/8@0.86 Bb5/8@0.675 Ab5/8@0.768 F5/4@0.69;staccato C6/8@1;accent;(1",
+          "violin2": "F5/8@0.669 G5/8@0.535 F5/8@0.599 C5/4@0.562;staccato Ab5/8@0.791;(1",
+          "trumpet1": "F5/8@0.789;staccato r/8 r/4 r/4",
+          "trumpet2": "Ab4/8@0.675;staccato r/8 r/4 r/4",
+          "harp": "Ab3/8@0.509 C4/8@0.426 F4/8@0.453 Ab4/8@0.518 C5/8@0.447 F5/8@0.497",
+          "vihuela": "Ab3+C4+Eb4+F4/8@0.829 C4+Eb4+F4/8@0.425 Ab3+C4+Eb4+F4/8@0.538 Ab3+C4+Eb4+F4/8@0.842 C4+Eb4+F4/8@0.421 Ab3+C4+Eb4+F4/8@0.56",
+          "guitarron": "F1+F2/4@0.92;chordVel=0.64 r/8 C2+C3/4@0.711;chordVel=0.5 r/8",
+          "bar": "Fm7"
+        },
+        {
+          "violin1": "C6/4@0.799;1) Bb5/8@0.751 Ab5/4@0.847;staccato F5/8@0.668",
+          "violin2": "Ab5/4@0.803;1) G5/8@0.575 F5/4@0.647;staccato D5/8@0.513",
+          "trumpet1": "r/4. D5/4@0.614 F5/8@0.581;staccato",
+          "trumpet2": "r/4. Bb4/4@0.568 D5/8@0.525;staccato",
+          "harp": "F5/8@0.533 D5/8@0.456 Bb4/8@0.451 Ab4/8@0.427 F4/8@0.402 D4/8@0.382",
+          "vihuela": "Ab3+Bb3+D4+F4/8@0.783 Bb3+D4+F4/8@0.417 Ab3+Bb3+D4+F4/8@0.516 Ab3+Bb3+D4+F4/8@0.809 Bb3+D4+F4/8@0.387 Ab3+Bb3+D4+F4/8@0.509",
+          "guitarron": "D2+D3/4@0.886;chordVel=0.63 r/8 Bb1+Bb2/4@0.727;chordVel=0.5 r/8",
+          "bar": "Bb7/D"
+        },
+        {
+          "violin1": "G5/8@0.807;(1 G5/4@0.794;1) r/4.",
+          "violin2": "Eb5/8@0.628;(1 Eb5/4@0.626;1) r/4.",
+          "trumpet1": "r/4. r/4 Eb5/8@0.651;staccato",
+          "trumpet2": "r/4. r/4 G4/8@0.586;staccato",
+          "harp": "Eb4+G4+Bb4/4.@0.486;arp=up r/4.",
+          "vihuela": "r/8 G3+Bb3+Eb4+G4/8@0.805 Bb3+Eb4+G4/8@0.421 G3+Bb3+Eb4+G4/8@0.523 G3+Bb3+Eb4+G4/8@0.836 Bb3+Eb4+G4/8@0.407",
+          "guitarron": "Eb2+Eb3/4@0.907;chordVel=0.64 r/8 Bb1+Bb2/8@0.713;chordVel=0.49 C2+C3/8@0.686;chordVel=0.49 Eb2+Eb3/8@0.759;chordVel=0.53",
+          "bar": "Eb"
+        },
+        {
+          "violin1": "Eb5/8@0.654 F5/8@0.651 G5/8@0.709 Bb5/8@0.787 Db6/8@0.844 Eb6/8@0.921",
+          "trumpet1": "G5/4@0.898;accent Ab5/8@0.699;staccato Bb5/4@0.959;accent G5/8@0.741;staccato",
+          "trumpet2": "Eb5/4@0.81;accent F5/8@0.614;staccato G5/4@0.859;accent Db5/8@0.657;staccato",
+          "vihuela": "G3+Bb3+Db4+G4/8@0.877 Bb3+Db4+G4/8@0.433 G3+Bb3+Db4+G4/8@0.89 Bb3+Db4+G4/8@0.447 G3+Bb3+Db4+G4/8@0.881 Bb3+Db4+G4/8@0.447",
+          "guitarron": "G1+G2/4@0.904;chordVel=0.63 Bb1+Bb2/4@0.789;chordVel=0.56 G1+G2/4@0.85;chordVel=0.59",
+          "bar": "Eb7/G"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "name": "Tune 3, second half: the motif three times, stepping home",
+      "mix": {"violin1": {"gainDb": 0.5}, "violin2": {"gainDb": 0.5}},
+      "bars": [
+        {
+          "violin1": "C6/8@0.891 Db6/8@0.727 C6/8@0.81 Ab5/4@0.735;staccato Eb6/8@1;accent;(1",
+          "violin2": "Eb5/8@0.676 F5/8@0.566 Eb5/8@0.613 C5/4@0.571;staccato Ab5/8@0.785",
+          "trumpet1": "Ab5/4@0.869;accent r/8 r/4.",
+          "trumpet2": "C5/4@0.761;accent r/8 r/4.",
+          "harp": "Ab3/8@0.536 C4/8@0.453 Eb4/8@0.457 Ab4/8@0.508 C5/8@0.486 Eb5/8@0.537",
+          "vihuela": "Ab3+C4+Eb4+Ab4/8@0.891 C4+Eb4+Ab4/8@0.448 Ab3+C4+Eb4+Ab4/8@0.556 Ab3+C4+Eb4+Ab4/8@0.898 C4+Eb4+Ab4/8@0.431 Ab3+C4+Eb4+Ab4/8@0.566",
+          "guitarron": "Ab1+Ab2/4@0.955;chordVel=0.66 r/8 Eb2+Eb3/4@0.754;chordVel=0.52 r/8",
+          "bar": "Ab"
+        },
+        {
+          "violin1": "Eb6/4@0.805;1) Db6/8@0.789 C6/4@0.845;staccato A5/8@0.684",
+          "violin2": "Gb5/4@0.737;staccato F5/8@0.576 Eb5/4@0.649;staccato C5/8@0.512",
+          "trumpet1": "C5/4@0.641 Eb5/4@0.673 C5/4@0.619",
+          "trumpet2": "A4/4@0.559 C5/4@0.596 A4/4@0.543",
+          "harp": "Gb5/8@0.524 Eb5/8@0.488 C5/8@0.453 A4/8@0.444 Gb4/8@0.417 Eb4/8@0.404",
+          "vihuela": "A3+C4+Eb4+Gb4/4@0.88 A3+C4+Eb4+Gb4/4@0.869 A3+C4+Eb4+Gb4/4@0.877",
+          "guitarron": "A1+A2/4@0.917;chordVel=0.64 C2+C3/4@0.768;chordVel=0.55 A1+A2/4@0.777;chordVel=0.55",
+          "bar": "Adim7"
+        },
+        {
+          "violin1": "Bb5/8@0.856 C6/8@0.703 Bb5/8@0.789 G5/4@0.714;staccato E6/8@0.993;accent;(1",
+          "violin2": "G5/8@0.663 Ab5/8@0.54 G5/8@0.61 Eb5/4@0.557;staccato G5/8@0.772;(1",
+          "trumpet1": "Eb5/4.@0.627 r/4.",
+          "trumpet2": "Bb4/4.@0.532 r/4.",
+          "harp": "Bb3/8@0.508 Eb4/8@0.458 G4/8@0.447 Bb4/8@0.497 Eb5/8@0.496 G5/8@0.529",
+          "vihuela": "G3+Bb3+Eb4+G4/8@0.829 Bb3+Eb4+G4/8@0.442 G3+Bb3+Eb4+G4/8@0.541 G3+Bb3+Eb4+G4/8@0.832 Bb3+Eb4+G4/8@0.431 G3+Bb3+Eb4+G4/8@0.572",
+          "guitarron": "Bb1+Bb2/4@0.916;chordVel=0.64 r/8 G1+G2/4@0.738;chordVel=0.52 r/8",
+          "bar": "Eb/Bb"
+        },
+        {
+          "violin1": "E6/4@0.794;1) Db6/8@0.81 C6/4@0.853;staccato Bb5/8@0.726",
+          "violin2": "G5/4@0.804;1) F5/8@0.607 E5/4@0.657;staccato G5/8@0.58",
+          "trumpet1": "E5/4@0.69 G5/4@0.745 E5/4@0.655",
+          "trumpet2": "Bb4/4@0.626 E5/4@0.651 C5/4@0.584",
+          "harp": "Bb5/8@0.566 G5/8@0.514 E5/8@0.476 C5/8@0.459 Bb4/8@0.443 G4/8@0.433",
+          "vihuela": "G3+Bb3+C4+E4/4@0.915 G3+Bb3+C4+E4/4@0.907 G3+Bb3+C4+E4/4@0.908",
+          "guitarron": "C2+C3/4@0.916;chordVel=0.64 E2+E3/4@0.8;chordVel=0.56 G1+G2/4@0.806;chordVel=0.56",
+          "bar": "C7"
+        },
+        {
+          "violin1": "Ab5/8@0.87 Bb5/8@0.693 Ab5/8@0.784 F5/4@0.725;staccato C6/8@1;accent;(1",
+          "violin2": "F5/8@0.684 G5/8@0.563 F5/8@0.62 C5/4@0.579;staccato Ab5/8@0.797;(1",
+          "trumpet1": "F5/2.~@0.568",
+          "trumpet2": "Ab4/2.~@0.506",
+          "harp": "F4+Ab4+C5/4.@0.551;arp=up r/4.",
+          "vihuela": "r/8 Ab3+C4+Eb4+F4/8@0.865 C4+Eb4+F4/8@0.416 Ab3+C4+Eb4+F4/8@0.577 Ab3+C4+Eb4+F4/8@0.863 C4+Eb4+F4/8@0.442",
+          "guitarron": "F1+F2/4@0.938;chordVel=0.66 r/8 C2+C3/4@0.732;chordVel=0.52 r/8",
+          "bar": "Fm7"
+        },
+        {
+          "violin1": "C6/4@0.794;1) Bb5/8@0.908;(1 Bb5/8@0.894;1) Ab5/8@0.87;(1 Ab5/8@0.861;1)",
+          "violin2": "Ab5/4@0.805;1) G5/8@0.69;(1 G5/8@0.703;1) F5/8@0.686;(1 F5/8@0.677;1)",
+          "trumpet1": "F5/4 D5/4@0.747 F5/4@0.771",
+          "trumpet2": "Ab4/4 Bb4/4@0.656 D5/4@0.709",
+          "vihuela": "Ab3+Bb3+D4+F4/4@0.975 Ab3+Bb3+D4+F4/4@0.956 Ab3+Bb3+D4+F4/4@0.976",
+          "guitarron": "Bb1+Bb2/4@0.959;chordVel=0.67 F2+F3/4@0.833;chordVel=0.59 D2+D3/4@0.826;chordVel=0.59",
+          "bar": "Bb7"
+        },
+        {
+          "violin1": "G5/4@0.876;staccato;accent Ab5/8@0.692 F5/4@0.779;staccato D5/8@0.635",
+          "violin2": "Eb5/4@0.675;staccato;accent F5/8@0.544 D5/4@0.606;staccato Bb4/8@0.506",
+          "trumpet1": "Eb5/4@0.766;accent F5/8@0.592;staccato D5/4@0.7 r/8",
+          "trumpet2": "Bb4/4@0.69;accent D5/8@0.517;staccato Bb4/4@0.599 r/8",
+          "vihuela": "G3+Bb3+Eb4+G4/4@0.852 Bb3+Eb4+G4/8@0.446 Ab3+Bb3+D4+F4/4@0.881 Bb3+D4+F4/8@0.442",
+          "guitarron": "Bb1+Bb2/4@0.916;chordVel=0.64 r/8 Bb1+Bb2/4@0.85;chordVel=0.59 r/8",
+          "bar": "Eb/Bb Bb7@4"
+        },
+        {
+          "violin1": "Eb5/8@0.828;(1 Eb5/4@0.83;1) r/4.",
+          "violin2": "C5/8@0.626;(1 C5/4@0.624;1) r/4.",
+          "trumpet1": "r/8 G5/8@0.764;staccato Bb5/8@0.821;staccato C6/4@0.938;accent G5/8@0.741;staccato",
+          "trumpet2": "r/8 Eb5/8@0.679;staccato G5/8@0.722;staccato Eb5/4@0.815;accent Eb5/8@0.661;staccato",
+          "harp": "C4/8@0.527 Eb4/8@0.463 G4/8@0.476 C5/8@0.512 Eb5/8@0.515 G5/8@0.535",
+          "vihuela": "G3+C4+Eb4+G4/8@0.871 r/8 C4+Eb4+G4/8@0.44 G3+C4+Eb4+G4/8@0.866 C4+Eb4+G4/8@0.436 r/8",
+          "guitarron": "C2+C3/4@0.915;chordVel=0.64 r/8 G1+G2/8@0.725;chordVel=0.52 A1+A2/8@0.726;chordVel=0.52 C2+C3/8@0.77;chordVel=0.55",
+          "bar": "Cm"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: up to the top, one last flutter, two trumpet notes",
+      "mix": {"violin1": {"gainDb": 0.5}, "violin2": {"gainDb": 0.5}},
+      "bars": [
+        {
+          "violin1": "Ab5/8@0.876 Bb5/8@0.696 Ab5/8@0.784 F5/4@0.717;staccato C6/8@0.973;accent",
+          "violin2": "F5/8@0.685 G5/8@0.562 F5/8@0.619 C5/4@0.575;staccato Ab5/8@0.777",
+          "trumpet1": "C5/2.@0.548",
+          "trumpet2": "Ab4/2.@0.475",
+          "harp": "Ab3/8@0.525 C4/8@0.441 F4/8@0.453 Ab4/8@0.532 C5/8@0.495 F5/8@0.559",
+          "vihuela": "Ab3+C4+Eb4+F4/8@0.871 C4+Eb4+F4/8@0.461 Ab3+C4+Eb4+F4/8@0.585 Ab3+C4+Eb4+F4/8@0.904 C4+Eb4+F4/8@0.427 Ab3+C4+Eb4+F4/8@0.599",
+          "guitarron": "F1+F2/4@0.937;chordVel=0.66 r/8 C2+C3/4@0.753;chordVel=0.53 r/8",
+          "bar": "Fm7"
+        },
+        {
+          "violin1": "B5/4@0.914;staccato;accent Bb5/8@0.753 Ab5/4@0.825;staccato B5/8@0.836",
+          "violin2": "Eb5/4@0.741;staccato;accent Db5/8@0.589 B4/4@0.617;staccato Eb5/8@0.669",
+          "trumpet1": "Eb5/2@0.597 F5/4@0.658",
+          "trumpet2": "B4/2@0.543 B4/4@0.574",
+          "harp": "F5/8@0.553 Eb5/8@0.477 B4/8@0.464 Ab4/8@0.446 F4/8@0.425 Eb4/8@0.416",
+          "vihuela": "r/8 Ab3+B3+Eb4+F4/8@0.914 B3+Eb4+F4/8@0.433 Ab3+B3+Eb4+F4/8@0.589 Ab3+B3+Eb4+F4/8@0.915 B3+Eb4+F4/8@0.439",
+          "guitarron": "Ab1+Ab2/4@0.928;chordVel=0.66 r/8 B1+B2/4@0.745;chordVel=0.53 r/8",
+          "bar": "Abm6"
+        },
+        {
+          "violin1": "Bb5/4@0.888;staccato G5/8@0.716 Eb6/8@0.99;(1 Eb6/4@0.987;1)",
+          "violin2": "G5/4@0.696;staccato Eb5/8@0.566 G5/8@0.773;(1 G5/4@0.785;1)",
+          "trumpet1": "G5/4.@0.739 r/4.",
+          "trumpet2": "Eb5/4.@0.657 r/4.",
+          "harp": "Bb3/8@0.513 Eb4/8@0.47 G4/8@0.465 Bb4/8@0.504 Eb5/8@0.51 G5/8@0.542",
+          "vihuela": "G3+Bb3+Eb4+G4/8@0.9 Bb3+Eb4+G4/8@0.476 G3+Bb3+Eb4+G4/8@0.619 G3+Bb3+Eb4+G4/8@0.914 Bb3+Eb4+G4/8@0.453 G3+Bb3+Eb4+G4/8@0.588",
+          "guitarron": "Bb1+Bb2/4@0.952;chordVel=0.66 r/8 G1+G2/4@0.776;chordVel=0.55 r/8",
+          "bar": "Eb/Bb"
+        },
+        {
+          "violin1": "F6/8@0.993;accent;(1 F6/8@1;1) Eb6/8@0.932;(1 Eb6/8@0.947;1) D6/8@0.956;(1 D6/8@0.955;1)",
+          "violin2": "Ab5/8@0.825;accent;(1 Ab5/8@0.817;1) G5/8@0.751;(1 G5/8@0.765;1) F5/8@0.788;(1 F5/8@0.771;1)",
+          "trumpet1": "Ab5/4@0.962;accent G5/4@0.875 Ab5/4@0.921",
+          "trumpet2": "D5/4@0.858;accent Eb5/4@0.788 D5/4@0.819",
+          "vihuela": "Ab3+Bb3+D4+F4/4@1 G3+Bb3+Eb4+G4/4@1 Ab3+Bb3+D4+F4/4@1",
+          "guitarron": "Bb1+Bb2/4@1;chordVel=0.7 Eb2+Eb3/4@0.933;chordVel=0.64 F2+F3/4@0.947;chordVel=0.67",
+          "bar": "Bb7 Eb/Bb@3 Bb7@5"
+        },
+        {
+          "violin1": "Eb6/8@0.973;(1 Eb6/4~@0.973 Eb6/4.~",
+          "violin2": "G5/8@0.793;(1 G5/4~@0.793 G5/4.~",
+          "trumpet1": "G5/4@0.896;accent Ab5/8@0.689;staccato Bb5/4@0.984;accent G5/8@0.711;staccato",
+          "trumpet2": "Eb5/4@0.793;accent F5/8@0.604;staccato G5/4@0.883;accent Eb5/8@0.648;staccato",
+          "harp": "Eb4/16@0.571 F4/16@0.481 G4/16@0.513 Ab4/16@0.54 Bb4/16@0.517 C5/16@0.551 D5/16@0.569 Eb5/16@0.598 F5/16@0.606 G5/16@0.605 Ab5/16@0.612 Bb5/16@0.631",
+          "vihuela": "G3+Bb3+Eb4+G4/8@0.96 Bb3+Eb4+G4/8@0.467 G3+Bb3+Eb4+G4/8@0.924 Bb3+Eb4+G4/8@0.495 G3+Bb3+Eb4+G4/8@0.947 Bb3+Eb4+G4/8@0.469",
+          "guitarron": "Eb2+Eb3/4@0.994;chordVel=0.7 G1+G2/4@0.839;chordVel=0.59 Bb1+Bb2/4@0.89;chordVel=0.62",
+          "bar": "Eb"
+        },
+        {
+          "violin1": "Eb6/8;1) r/8 r/4 r/4",
+          "violin2": "G5/8;1) r/8 r/4 r/4",
+          "trumpet1": "Eb5/8@0.803;staccato r/8 r/4 r/4",
+          "trumpet2": "G4/8@0.703;staccato r/8 r/4 r/4",
+          "harp": "Eb6/8@0.627 r/8 r/4 r/4",
+          "vihuela": "G3+Bb3+Eb4+G4/8@0.904 r/8 r/8 r/8 r/8 r/8",
+          "guitarron": "Eb2+Eb3/8@0.908;chordVel=0.64 r/8 r/4 r/4",
+          "bar": "Eb"
+        },
+        {
+          "violin1": "G5/8@0.475 Ab5/8@0.372 G5/8@0.427 Eb5/4@0.409;staccato Bb5/8@0.625;(1",
+          "trumpet1": "r/4. r/4 Bb4/8@0.609;staccato",
+          "trumpet2": "r/4. r/4 Ab4/8@0.517;staccato",
+          "guitarron": "r/4. r/4 Bb1+Bb2/8@0.598;chordVel=0.42",
+          "bar": "Eb Bb7@6"
+        },
+        {
+          "violin1": "Bb5/4@0.797;1) Eb6/8@0.59;staccato r/4.",
+          "violin2": "G4+Eb5/4@0.509;staccato r/8 r/4.",
+          "trumpet1": "Eb5/4@0.766;staccato;accent r/8 r/4.",
+          "trumpet2": "G4/4@0.651;staccato;accent r/8 r/4.",
+          "harp": "Eb3+Bb3+G4+Eb5+Bb5/2.@0.548;arp=up",
+          "vihuela": "G3+Bb3+Eb4+G4/4@0.611 r/8 r/8 r/8 r/8",
+          "guitarron": "Eb2+Eb3/4@0.803;chordVel=0.56 r/8 r/4.",
+          "bar": "Eb"
+        }
+      ]
+    }
+  ]
+}

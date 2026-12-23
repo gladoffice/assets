@@ -1,0 +1,446 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Blackberry Mill",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 104, "key": "Bb major", "timeSig": [3, 4]},
+  "seed": 8104,
+  "form": ["wheel", "theme", "theme2", "light", "return", "dusk"],
+  "tracks": [
+    {"id": "cla", "name": "Main melody: clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.46, "release": 0.14}}, "mix": {"gainDb": 3.691, "pan": -0.06, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "ban", "name": "Bandoneon", "kind": "notes", "instrument": {"preset": "bandoneon", "params": {}}, "mix": {"gainDb": -1.309, "pan": 0.24, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "mar", "name": "Marimba, the mill wheel", "kind": "notes", "instrument": {"preset": "marimba", "params": {"decay": 1.1}}, "mix": {"gainDb": -0.309, "pan": -0.28, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "xyl", "name": "Xylophone", "kind": "notes", "instrument": {"preset": "xylophone", "params": {"brightness": 0.4}}, "mix": {"gainDb": -4.309, "pan": 0.36, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.6}}, "mix": {"gainDb": -5.809, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "caj", "name": "Cajon", "kind": "notes", "instrument": {"preset": "cajon", "params": {"brightness": 0.6}}, "mix": {"gainDb": 0.191, "pan": 0.08, "reverbSend": 0.1, "mute": false, "solo": false}},
+    {"id": "wood", "name": "Woodblock, the mill clapper", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"size": 9}}, "mix": {"gainDb": 6.691, "pan": 0.3, "reverbSend": 0.18, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.4, "preDelayMs": 14, "damping": 0.55, "wet": 0.2},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "wheel",
+      "name": "The wheel starts to turn",
+      "bars": [
+        {
+          "mar": "Bb2/8@0.65 F3/8@0.43 Bb3/8@0.46 F3/8@0.42 Bb2/8@0.63 F3/8@0.41",
+          "wood": "C4/2@0.38 C4/4@0.22",
+          "bar": "Bb"
+        },
+        {
+          "mar": "Bb3/8@0.45 Gb3/8@0.45 Bb2/8@0.7 Gb3/8@0.46 Bb3/8@0.49 Eb4/8@0.35",
+          "xyl": "r/2 Gb5/8@0.4 Bb5/8@0.46",
+          "wood": "r/4 C4/4.@0.46 C4/8@0.24",
+          "bar": "Ebm/Bb"
+        },
+        {
+          "mar": "F3/8@0.77 Bb3/8@0.49 D4/8@0.47 Bb3/8@0.46 F3/8@0.72 D4/8@0.49",
+          "bass": "Bb1/2@0.62;pizz F2/4@0.5;pizz",
+          "wood": "C4/2@0.46 C4/4@0.46",
+          "bar": "Bb"
+        },
+        {
+          "ban": "r/4 A3+Eb4/2@0.24",
+          "mar": "Eb4/8@0.39 C4/8@0.53 A3/8@0.79 C4/8@0.49 Eb4/8@0.41 A4/8@0.54",
+          "bass": "F1/2@0.64;pizz A1/4@0.56;pizz",
+          "wood": "r/4 C4/4@0.49 C4/8@0.28 C4/8@0.28",
+          "bar": "F7"
+        }
+      ]
+    },
+    {
+      "id": "theme",
+      "name": "Theme: the clarinet winds up and sighs, low",
+      "bars": [
+        {
+          "cla": "r/8 F3/8@0.7;staccato Bb3/8@0.67;staccato C4/8@0.68;staccato D4/4@0.75",
+          "mar": "F4/8@0.5 Bb4/8@0.34 D5/8@0.33 Bb4/8@0.35 F4/8@0.53 Bb4/8@0.34",
+          "bass": "Bb1/2@0.66;pizz F2/4@0.5;pizz",
+          "wood": "C4/2@0.41 C4/4@0.41",
+          "bar": "Bb"
+        },
+        {
+          "cla": "Gb4/4.@0.86;(1 F4/8@0.7 Eb4/4@0.6;1)",
+          "mar": "Eb5/8@0.33 Bb4/8@0.33 Gb4/8@0.54 Bb4/8@0.35 Eb5/8@0.35 Bb4/8@0.32",
+          "bass": "Bb1/2@0.62;pizz r/8 Bb1/8@0.44;pizz",
+          "wood": "r/4 C4/2@0.4",
+          "bar": "Ebm/Bb"
+        },
+        {
+          "cla": "r/8 G3/8@0.72;staccato Bb3/8@0.69;staccato C4/8@0.71;staccato D4/4@0.79",
+          "mar": "G4/8@0.53 Bb4/8@0.36 D5/8@0.36 Bb4/8@0.38 G4/8@0.52 D5/8@0.36",
+          "bass": "G1/2@0.68;pizz D2/4@0.52;pizz",
+          "wood": "C4/2@0.4 C4/4@0.41",
+          "bar": "Gm"
+        },
+        {
+          "cla": "Bb4/4.@0.94;(1 A4/8@0.8 G4/4@0.7;1)",
+          "mar": "E5/8@0.4 C5/8@0.39 G4/8@0.61 C5/8@0.38 E5/8@0.38 r/8",
+          "bass": "E2/2@0.7;pizz E2/4@0.5;pizz",
+          "wood": "r/4 C4/4.@0.46 C4/8@0.24",
+          "bar": "C7/E"
+        },
+        {
+          "cla": "Gb4/2@0.8;(1 F4/8@0.68 Eb4/8@0.64",
+          "mar": "Gb4/8@0.5 Bb4/8@0.33 Eb5/8@0.34 Gb5/8@0.35 Eb5/8@0.55 Bb4/8@0.34",
+          "bass": "Eb2/2@0.66;pizz Bb1/4@0.5;pizz",
+          "wood": "C4/2@0.42 C4/4@0.39",
+          "bar": "Ebm"
+        },
+        {
+          "cla": "D4/4.@0.7 C4/8@0.6 Bb3/4@0.56;1)",
+          "mar": "D5/8@0.31 Bb4/8@0.34 F4/8@0.52 Bb4/8@0.34 r/8 Bb4/8@0.32",
+          "bass": "D2/2@0.62;pizz Bb1/4@0.48;pizz",
+          "wood": "r/4 C4/2@0.38",
+          "bar": "Bb/D"
+        },
+        {
+          "cla": "G3/8@0.6;(1 Bb3/8@0.6 C4/8@0.62 D4/8@0.66 Eb4/4@0.73",
+          "mar": "Eb4/8@0.4 G4/8@0.32 Bb4/8@0.33 G4/8@0.34 Eb4/8@0.36 G4/8@0.34",
+          "bass": "C2/2@0.62;pizz G1/4@0.5;pizz",
+          "wood": "C4/2@0.37 C4/4@0.39",
+          "bar": "Cm7"
+        },
+        {
+          "cla": "C4/2@0.64;1) r/4",
+          "ban": "r/4 A3+Eb4/2@0.27",
+          "mar": "A4/8@0.4 r/8 F4/8@0.58 A4/8@0.38 C5/8@0.4 Eb5/8@0.38",
+          "xyl": "r/2 C5/8@0.4 Eb5/8@0.48",
+          "bass": "F2/4.@0.66;pizz C2/8@0.5;pizz A1/4@0.58;pizz",
+          "wood": "r/4 C4/4@0.49 C4/8@0.26 C4/8@0.48",
+          "bar": "F7"
+        }
+      ]
+    },
+    {
+      "id": "theme2",
+      "name": "Theme again: the bandoneon waltzes, the leap grows",
+      "bars": [
+        {
+          "cla": "r/8 F3/8@0.78;staccato Bb3/8@0.74;staccato C4/8@0.72;staccato D4/4@0.8",
+          "ban": "r/4 D4+F4/8@0.4 r/8 D4+F4/8@0.34 r/8",
+          "mar": "D5/8@0.58 Bb4/8@0.39 F4/8@0.37 Bb4/8@0.38 D5/8@0.55 F5/8@0.37",
+          "bass": "Bb1/4@0.74;pizz r/8 F2/8@0.5;pizz D2/4@0.58;pizz",
+          "caj": "C2/4.@0.59 Gb2/8@0.14 Gb2/4@0.3",
+          "wood": "r/4 C4/4.@0.24 C4/8@0.25",
+          "bar": "Bb"
+        },
+        {
+          "cla": "Gb4/4@0.92;(1 F4/16@0.72 Gb4/16@0.76 F4/8@0.74 Eb4/4@0.66;1)",
+          "ban": "r/4 Eb4+Gb4/8@0.42 r/8 Eb4+Gb4/8@0.34 r/8",
+          "mar": "Eb5/8@0.36 Bb4/8@0.36 Gb5/8@0.55 Eb5/8@0.39 Bb4/8@0.39 r/8",
+          "bass": "Bb1/4@0.7;pizz r/8 Gb2/8@0.5;pizz Eb2/4@0.56;pizz",
+          "caj": "C2/4@0.57 Gb2/4@0.31 Gb2/8@0.29 Gb2/8@0.15",
+          "wood": "C4/4.@0.43 C4/4.@0.26",
+          "bar": "Ebm/Bb"
+        },
+        {
+          "cla": "r/8 Bb3/8@0.68;staccato D4/8@0.73;staccato Eb4/8@0.78;staccato F4/4@0.86",
+          "ban": "r/4 D4+Ab4/8@0.44 r/8 D4+Ab4/8@0.38 r/8",
+          "mar": "Ab4/8@0.57 D5/8@0.41 F5/8@0.4 D5/8@0.38 Ab4/8@0.62 D5/8@0.4",
+          "bass": "Ab1/4@0.74;pizz r/8 F2/8@0.52;pizz D2/4@0.6;pizz",
+          "caj": "C2/4.@0.65 Gb2/8@0.15 Gb2/4@0.32",
+          "wood": "r/4 C4/4.@0.26 C4/8@0.27",
+          "bar": "Bb7/Ab"
+        },
+        {
+          "cla": "C5/4.@1;(1 Bb4/8@0.86 G4/4@0.76;1)",
+          "ban": "r/4 E4+G4/8@0.48 r/8 E4+Bb4/4@0.3",
+          "mar": "E5/8@0.42 C5/8@0.43 G4/8@0.64 C5/8@0.43 E5/8@0.43 G5/8@0.44",
+          "bass": "G1/4@0.76;pizz r/8 E2/8@0.56;pizz C2/4@0.62;pizz",
+          "caj": "C2/4@0.69 Gb2/8@0.37 Gb2/8@0.17 Gb2/8@0.37 Gb2/8@0.16",
+          "wood": "C4/4@0.51 C4/4.@0.27 C4/8@0.47",
+          "bar": "C7/G"
+        },
+        {
+          "cla": "Bb4/2@0.92;(1 Ab4/8@0.8 Gb4/8@0.74",
+          "ban": "Bb3+Eb4/2@0.31 r/4",
+          "mar": "Gb4+Eb5/8@0.57 r/8 Bb4/8@0.36 r/8 Gb4+Eb5/8@0.6 r/8",
+          "bass": "Gb1/4@0.76;pizz r/8 Eb2/8@0.54;pizz Bb1/4@0.6;pizz",
+          "caj": "C2/2@0.64 C2/4@0.37",
+          "wood": "r/2 C4/4@0.45",
+          "bar": "Ebm/Gb"
+        },
+        {
+          "cla": "F4/4.@0.8 D4/8@0.68 Bb3/4@0.64;1)",
+          "ban": "Bb3+D4/2@0.29 r/4",
+          "mar": "r/8 r/8 F4+D5/8@0.59 r/8 Bb4/8@0.37 D5/8@0.37",
+          "bass": "F1/4@0.72;pizz r/8 D2/8@0.5;pizz Bb1/4@0.56;pizz",
+          "caj": "C2/4@0.56 Gb2/4@0.3 Gb2/4@0.29",
+          "wood": "r/4 C4/2@0.45",
+          "bar": "Bb/F"
+        },
+        {
+          "cla": "C4/8@0.66;(1 D4/8@0.72 Eb4/8@0.78 F4/8@0.84 Gb4/4@0.94",
+          "ban": "A3+Eb4/2.@0.31",
+          "mar": "Eb5/8@0.67 C5/8@0.45 A4/8@0.44 C5/8@0.42 Eb5/8@0.63 C5/8@0.42",
+          "bass": "F1/2@0.76;pizz C2/4@0.62;pizz",
+          "caj": "C2/4.@0.67 C2/8@0.39 Gb2/8@0.34 Gb2/8@0.16",
+          "wood": "C4/4@0.49 C4/4@0.25 C4/4@0.5",
+          "bar": "F7b9"
+        },
+        {
+          "cla": "F4/4@0.86 Eb4/8@0.74 D4/8@0.68 C4/4@0.68",
+          "ban": "A3+Eb4/4@0.33 r/2",
+          "mar": "A4+Eb5/8@0.67 r/8 r/8 A4/8@0.42 C5/8@0.42 r/8",
+          "bass": "F1/4@0.8;pizz r/2",
+          "caj": "C2/2.@0.68",
+          "bar": "F7"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "name": "Light: the bandoneon sings the theme slowly in G flat",
+      "mix": {"ban": {"gainDb": -2}},
+      "bars": [
+        {
+          "cla": "Bb3/2@0.6;1) r/4",
+          "ban": "r/4 Db4/4@0.84;(1 Gb4/4@0.74",
+          "mar": "Gb3/8@0.5 Bb3/8@0.36 Db4/8@0.33 Gb4/8@0.5 Db4/8@0.34 Bb3/8@0.36",
+          "bass": "Gb1/2.@0.66;pizz",
+          "bar": "key={Gb major} Gb"
+        },
+        {
+          "ban": "Ab4/4@0.74 Bb4/2@0.78",
+          "mar": "Bb3/8@0.5 Db4/8@0.33 Gb4/8@0.32 Bb4/8@0.32 Gb4/8@0.33 Db4/8@0.31",
+          "bass": "Bb1/2.@0.58;pizz",
+          "bar": "Gb/Bb"
+        },
+        {
+          "ban": "Eb5/2@0.9 Db5/4@0.8",
+          "mar": "Gb3/8@0.55 Bb3/8@0.36 Eb4/8@0.28 Gb4/8@0.54 Eb4/8@0.26 Bb3/8@0.36",
+          "bass": "Cb2/2.@0.62;pizz",
+          "bar": "Cbmaj7"
+        },
+        {
+          "ban": "Cb5/2@0.78 Ab4/4@0.68;1)",
+          "mar": "F3/8@0.52 Ab3/8@0.32 Cb4/8@0.34 F4/8@0.5 Cb4/8@0.34 r/8",
+          "bass": "Db2/2@0.58;pizz Ab1/4@0.48;pizz",
+          "bar": "Db7"
+        },
+        {
+          "cla": "Bb3/2.@0.44;(1",
+          "ban": "r/4 Eb4/4@0.86;(1 Gb4/4@0.78",
+          "mar": "Gb3/8@0.53 Bb3/8@0.36 Db4/8@0.36 Gb4/8@0.56 Db4/8@0.35 Bb3/8@0.36",
+          "bass": "Eb2/2.@0.62;pizz",
+          "bar": "Ebm7"
+        },
+        {
+          "cla": "Ab3/2.@0.45",
+          "ban": "Bb4/4@0.8 Db5/2@0.86",
+          "mar": "F3/8@0.53 Ab3/8@0.36 Db4/8@0.37 F4/8@0.53 Db4/8@0.37 Ab3/8@0.38",
+          "xyl": "r/2 Ab5/8@0.34 Db6/8@0.38",
+          "bass": "Bb1/2@0.6;pizz Bb1/4@0.48;pizz",
+          "bar": "Bbm7"
+        },
+        {
+          "cla": "Gb3/4.@0.52 Bb3/8@0.56 Eb4/4@0.62",
+          "ban": "F5/2@0.98 Eb5/4@0.88",
+          "mar": "Gb3/8@0.61 Bb3/8@0.41 Eb4/8@0.31 F4/8@0.64 Eb4/8@0.31 Bb3/8@0.4",
+          "bass": "Cb2/2.@0.68;pizz",
+          "bar": "Cbmaj7"
+        },
+        {
+          "cla": "Eb4/2.@0.56;1)",
+          "ban": "C5/4.@0.82 Bb4/8@0.72 Gb4/4@0.7",
+          "mar": "Gb3/8@0.56 Bb3/8@0.36 C4/8@0.36 r/8 r/8 r/8",
+          "bass": "C2/2.@0.64;pizz",
+          "bar": "Cm7b5"
+        },
+        {
+          "ban": "F4/2.@0.62;1)",
+          "mar": "F3/8@0.45 C4/8@0.32 Eb4/8@0.25 C4/8@0.3 F3/8@0.48 C4/8@0.3",
+          "bass": "F1/2.@0.6;pizz",
+          "wood": "C4/2@0.34 C4/4@0.2",
+          "bar": "key={Bb major} F7sus4"
+        },
+        {
+          "cla": "r/8 F3/8@0.68;staccato A3/8@0.65;staccato Bb3/8@0.67;staccato C4/4@0.74",
+          "mar": "Eb4/8@0.29 C4/8@0.36 F3/8@0.55 C4/8@0.36 Eb4/8@0.26 C4/8@0.35",
+          "bass": "F1/2@0.64;pizz F1/4@0.52;pizz",
+          "wood": "r/4 C4/4.@0.41 C4/8@0.21",
+          "bar": "F7"
+        },
+        {
+          "cla": "r/8 A3/8@0.66;staccato C4/8@0.71;staccato D4/8@0.76;staccato Eb4/4@0.84",
+          "ban": "r/4 C4+Gb4/2@0.3",
+          "mar": "F3/8@0.69 A3/8@0.45 Eb4/8@0.32 A3/8@0.44 F3/8@0.7 A3/8@0.41",
+          "bass": "F1/4@0.7;pizz F1/4@0.64;pizz F1/4@0.7;pizz",
+          "caj": "C2/2@0.36 C2/4@0.35",
+          "wood": "C4/4@0.49 C4/4@0.26 C4/8@0.5 C4/8@0.27",
+          "bar": "F7b9"
+        },
+        {
+          "cla": "Gb4/4@0.9;(1 A4/2@0.98;1)",
+          "ban": "C4+Eb4+Gb4/2@0.38 r/4",
+          "mar": "A3/8@0.77 C4/8@0.51 Eb4/8@0.58 Gb4/8@0.51 A4/8@0.76 C5/8@0.47",
+          "xyl": "r/2 Eb5/8@0.6 Gb5/8@0.68",
+          "bass": "F1/4@0.76;pizz F1/4@0.78;pizz A1/4@0.82;pizz",
+          "caj": "C2/4@0.48 Gb2/4@0.4 Gb2/8@0.67 Gb2/8@0.65",
+          "wood": "C4/4@0.54 C4/4@0.54 C4/8@0.54 C4/8@0.53",
+          "bar": "F7b9"
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "name": "Return: the theme an octave up, the whole mill",
+      "mix": {"cla": {"gainDb": 1}},
+      "bars": [
+        {
+          "cla": "r/8 F4/8@0.82 Bb4/8@0.85 C5/8@0.88 D5/4@0.93",
+          "ban": "r/4 D4+F4/8@0.58 r/8 D4+F4/8@0.5 r/8",
+          "mar": "Bb2+F3/8@0.76 Bb3/8@0.52 D4/8@0.53 Bb3/8@0.48 Bb2+F3/8@0.76 Bb3/8@0.49",
+          "xyl": "r/8 F5/8@0.56 Bb5/8@0.58 C6/8@0.6 D6/4@0.64",
+          "bass": "Bb1/4@0.88;pizz F2/4@0.7;pizz D2/4@0.72;pizz",
+          "caj": "C2/4@0.76 Gb2/8@0.64 Gb2/8@0.19 Gb2/8@0.64 Gb2/8@0.2",
+          "wood": "r/4 C4/4@0.52 C4/8@0.47 C4/8@0.28",
+          "bar": "Bb"
+        },
+        {
+          "cla": "Gb5/4.@1;(1 F5/8@0.88 Eb5/4@0.82;1)",
+          "ban": "Eb4+Gb4/2@0.37 r/4",
+          "mar": "Eb4/8@0.39 Bb3/8@0.49 Bb2+Gb3/8@0.79 Bb3/8@0.51 Eb4/8@0.41 Bb3/8@0.53",
+          "bass": "Bb1/4@0.84;pizz Gb2/4@0.7;pizz Eb2/4@0.72;pizz",
+          "caj": "C2/4.@0.73 C2/8@0.46 Gb2/4@0.7",
+          "wood": "C4/4@0.47 C4/4.@0.52 C4/8@0.52",
+          "bar": "Ebm/Bb"
+        },
+        {
+          "cla": "r/8 G4/8@0.84 Bb4/8@0.87 C5/8@0.9 D5/4@0.95",
+          "ban": "r/4 D4+G4/8@0.62 r/8 D4+G4/8@0.54 r/8",
+          "mar": "Bb2+G3/8@0.8 Bb3/8@0.53 D4/8@0.54 Bb3/8@0.53 Bb2+G3/8@0.79 D4/8@0.55",
+          "xyl": "r/8 G5/8@0.58 Bb5/8@0.6 C6/8@0.62 D6/4@0.66",
+          "bass": "G1/4@0.88;pizz D2/4@0.72;pizz F2/4@0.76;pizz",
+          "caj": "C2/4@0.81 Gb2/8@0.67 Gb2/8@0.21 Gb2/8@0.67 Gb2/8@0.19",
+          "wood": "r/4 C4/4@0.51 C4/8@0.49 C4/8@0.27",
+          "bar": "Gm"
+        },
+        {
+          "cla": "Bb5/4.@1;(1 A5/8@0.92 G5/4@0.88;1)",
+          "ban": "E4+G4+C5/2.@0.39",
+          "mar": "E4/8@0.54 C4/8@0.55 G3+Bb3/8@0.84 C4/8@0.59 E4/8@0.6 G4/8@0.57",
+          "xyl": "r/4. E6/8@0.5 C6/8@0.46 G5/8@0.44",
+          "bass": "E2/4@0.9;pizz G2/4@0.76;pizz E2/4@0.78;pizz",
+          "caj": "C2/4@0.8 Gb2/8@0.41 C2/8@0.49 Gb2/8@0.7 Gb2/8@0.73",
+          "wood": "C4/4@0.54 C4/4@0.5 C4/8@0.53 C4/8@0.53",
+          "bar": "C7/E"
+        },
+        {
+          "cla": "Gb5/2@0.98;(1 F5/8@0.88 Eb5/8@0.84",
+          "ban": "Eb4+Gb4/2.@0.37",
+          "mar": "Bb2+Gb3/8@0.83 Bb3/8@0.5 Eb4/8@0.37 Bb3/8@0.51 Bb2+Gb3/8@0.76 Bb3/8@0.49",
+          "bass": "Eb2/4@0.86;pizz Gb2/4@0.72;pizz Eb2/4@0.72;pizz",
+          "caj": "C2/4@0.8 Gb2/8@0.68 Gb2/8@0.18 Gb2/4@0.66",
+          "wood": "r/4 C4/4@0.48 C4/4@0.52",
+          "bar": "Ebm"
+        },
+        {
+          "cla": "D5/4.@0.88 C5/8@0.8 Bb4/4@0.76;1)",
+          "ban": "r/4 D4+F4/8@0.54 r/8 D4+F4/8@0.48 r/8",
+          "mar": "D4/8@0.5 Bb3/8@0.47 Bb2+F3/8@0.71 Bb3/8@0.5 D4/8@0.46 F4/8@0.46",
+          "xyl": "r/2 F5/8@0.42 Bb5/8@0.46",
+          "bass": "D2/4@0.8;pizz F2/4@0.68;pizz D2/4@0.68;pizz",
+          "caj": "C2/4.@0.74 C2/8@0.42 Gb2/8@0.63 Gb2/8@0.18",
+          "wood": "C4/4@0.45 C4/2@0.46",
+          "bar": "Bb/D"
+        },
+        {
+          "cla": "C5/8@0.78;(1 D5/8@0.82 Eb5/8@0.86 F5/8@0.91 Gb5/4@0.98",
+          "ban": "Eb4+Gb4/4@0.34 Eb4+Bb4/2@0.38",
+          "mar": "C3+Gb3/8@0.84 Bb3/8@0.52 Eb4/8@0.39 Bb3/8@0.55 C3+Gb3/8@0.84 Bb3/8@0.52",
+          "bass": "C2/4@0.84;pizz Gb2/4@0.74;pizz C2/4@0.74;pizz",
+          "caj": "C2/4@0.77 Gb2/4@0.63 Gb2/8@0.67 Gb2/8@0.18",
+          "wood": "r/4 C4/4@0.51 C4/8@0.49 C4/8@0.29",
+          "bar": "Cm7b5"
+        },
+        {
+          "cla": "F5/4@0.94 Eb5/8@0.84 D5/8@0.8 C5/4@0.8",
+          "ban": "C4+Eb4+A4/2@0.38 r/4",
+          "mar": "Eb4/8@0.42 C4/8@0.55 C3+A3/8@0.84 C4/8@0.51 Eb4/8@0.38 r/8",
+          "bass": "F2/4@0.86;pizz C2/4@0.74;pizz A1/4@0.8;pizz",
+          "caj": "C2/4.@0.75 C2/8@0.48 Gb2/8@0.67 Gb2/8@0.7",
+          "wood": "C4/4@0.5 C4/2@0.52",
+          "bar": "F7"
+        },
+        {
+          "cla": "Bb4/2@0.76;1) r/4",
+          "ban": "r/4 Db4/4@0.95;(1 Gb4/4@0.84",
+          "mar": "Db3+Bb3/8@0.73 r/8 r/8 Db4/8@0.46 Gb4/8@0.45 Bb4/8@0.45",
+          "bass": "Gb1/2@0.84;pizz Db2/4@0.62;pizz",
+          "caj": "C2/2.@0.64",
+          "bar": "Gb"
+        },
+        {
+          "cla": "r/8 A4/8@0.74;(1 C5/8@0.79 Eb5/8@0.84 Gb5/4@0.94",
+          "ban": "A4/4@0.8 C5/2@0.76;1)",
+          "mar": "C4/8@0.5 A3/8@0.5 F3/8@0.78 A3/8@0.46 C4/8@0.5 Eb4/8@0.35",
+          "bass": "F1/4@0.8;pizz C2/4@0.68;pizz A1/4@0.72;pizz",
+          "caj": "C2/4@0.43 Gb2/4@0.36 Gb2/8@0.57 Gb2/8@0.17",
+          "wood": "r/4 C4/4@0.49 C4/8@0.48 C4/8@0.45",
+          "bar": "F7b9"
+        },
+        {
+          "cla": "F5/4.@0.9 D5/8@0.78 Bb4/4@0.72;1)",
+          "ban": "D4+Bb4/2@0.31 r/4",
+          "mar": "Bb2+F3/8@0.67 Bb3/8@0.47 D4/8@0.46 Bb3/8@0.48 F3/8@0.75 Bb3/8@0.45",
+          "bass": "Bb1/4@0.82;pizz F2/4@0.64;pizz D2/4@0.6;pizz",
+          "caj": "C2/4@0.68 Gb2/4@0.35 Gb2/4@0.35",
+          "wood": "C4/2@0.4 C4/4@0.42",
+          "bar": "Bb"
+        },
+        {
+          "cla": "Gb4/4.@0.7;(1 F4/8@0.6 Eb4/4@0.54",
+          "mar": "Eb4/8@0.3 Bb3/8@0.38 Gb3/8@0.64 Bb3/8@0.38 r/8 r/8",
+          "bass": "Bb1/2.@0.66;pizz",
+          "caj": "C2/2.@0.34",
+          "wood": "r/4 C4/2@0.39",
+          "bar": "Ebm/Bb"
+        }
+      ]
+    },
+    {
+      "id": "dusk",
+      "name": "Dusk: the question again, round to the wheel",
+      "bars": [
+        {
+          "cla": "D4/2@0.54;1) r/4",
+          "mar": "Bb2/8@0.64 F3/8@0.42 Bb3/8@0.42 F3/8@0.43 Bb2/8@0.66 F3/8@0.44",
+          "bass": "Bb1/2@0.6;pizz F1/4@0.46;pizz",
+          "wood": "C4/2@0.39 C4/4@0.21",
+          "bar": "Bb"
+        },
+        {
+          "mar": "Bb3/8@0.38 Gb3/8@0.39 Bb2/8@0.59 Gb3/8@0.38 r/8 Eb4/8@0.31",
+          "xyl": "Gb5/4.@0.44 F5/8@0.36 Eb5/4@0.34",
+          "bass": "Bb1/2.@0.54;pizz",
+          "wood": "r/4 C4/2@0.38",
+          "bar": "Ebm/Bb"
+        },
+        {
+          "cla": "r/8 F3/8@0.6;(1 Bb3/8@0.58 C4/8@0.6 D4/4@0.64;1)",
+          "mar": "Bb2/8@0.57 F3/8@0.38 r/8 F3/8@0.42 Bb2/8@0.61 r/8",
+          "bass": "Bb1/2@0.56;pizz r/4",
+          "wood": "C4/2@0.36 C4/4@0.37",
+          "bar": "Bb"
+        },
+        {
+          "cla": "Gb4/2@0.7 r/4",
+          "mar": "r/8 A3/8@0.42 F3/8@0.65 A3/8@0.41 Eb4/8@0.32 A3/8@0.39",
+          "bass": "F1/2@0.56;pizz A1/4@0.5;pizz",
+          "wood": "r/4 C4/4@0.45 C4/8@0.25 C4/8@0.23",
+          "bar": "F7b9"
+        }
+      ]
+    }
+  ]
+}

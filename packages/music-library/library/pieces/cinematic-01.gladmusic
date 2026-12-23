@@ -1,0 +1,187 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Kites Above Glass",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 64, "key": "G major", "timeSig": [4, 4]},
+  "seed": 640114,
+  "form": ["reveal", "theme", "lift", "home"],
+  "tracks": [
+    {"id": "horn", "name": "Main melody: French horn", "kind": "notes", "instrument": {"preset": "frenchHorn", "params": {"attack": 0.05, "release": 0.3, "brightness": 0.56, "vibratoDepth": 5}}, "mix": {"gainDb": 3.507, "pan": -0.06, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "violins", "name": "Violins", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.5, "release": 0.6, "players": 8}}, "mix": {"gainDb": -4.493, "pan": -0.3, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "violas", "name": "Violas", "kind": "notes", "instrument": {"preset": "viola", "params": {"brightness": 0.5, "release": 0.15}}, "mix": {"gainDb": 2.507, "pan": 0.2, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "alto"},
+    {"id": "lowstrings", "name": "Cellos and basses", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.45, "release": 0.5, "players": 8}}, "mix": {"gainDb": 0.507, "pan": 0.3, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.55, "decay": 1.4, "release": 0.6}}, "mix": {"gainDb": -6.493, "pan": -0.45, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "glock", "name": "Glockenspiel", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.3, "decay": 1.4, "release": 0.6}}, "mix": {"gainDb": -5.493, "pan": 0.42, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "timpani", "name": "Timpani", "kind": "notes", "instrument": {"preset": "timpani", "params": {"decay": 8, "release": 0.5}}, "mix": {"gainDb": 1.507, "pan": 0.08, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.4, "preDelayMs": 26, "damping": 0.5, "wet": 0.24},
+    "driveDb": 0.4,
+    "gainDb": -0.5,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "reveal",
+      "name": "Reveal",
+      "mix": {"horn": {"gainDb": -3}, "harp": {"gainDb": 2}},
+      "bars": [
+        {
+          "horn": "r/2 G4/8.@0.6;(1 F#4/16@0.54 B4/4~@0.74",
+          "violins": "D5+G5/2@0.26;(1 D5+G5/4@0.34 D5+G5/4@0.42;1)",
+          "lowstrings": "G2+D3/2@0.34;(1 G2+D3/4@0.42 G2+D3/4@0.5;1)",
+          "harp": "G2/16@0.42 D3/16@0.444 G3/16@0.468 A3/16@0.492 B3/16@0.516 D4/16@0.54 G4/16@0.564 A4/16@0.588 B4/16@0.612 D5/16@0.636 G5/16@0.66 B5/16@0.6 r/4",
+          "glock": "r/4 D6/8@0.42 G6/8@0.36 r/2",
+          "bar": "G"
+        },
+        {
+          "horn": "B4/4.@0.74 C#5/8@0.66;1) A4/8.@0.64;(1 G4/16@0.58 D5/4~@0.82",
+          "violins": "C#5+E5+A5/4@0.42;(1 C#5+E5+A5/4@0.5;1) C5+E5+G5/4@0.44;(1 C5+E5+G5/4@0.52;1)",
+          "lowstrings": "G2+E3/2@0.46;(1 G2+E3/2@0.5;1)",
+          "harp": "G2/16@0.5 E3/16@0.501 A3/16@0.503 C#4/16@0.504 E4/16@0.506 A4/16@0.507 C#5/16@0.509 E5/16@0.51 E5/16@0.511 C5/16@0.513 G4/16@0.514 E4/16@0.516 C4/16@0.517 G3/16@0.519 E3/16@0.52 r/16",
+          "glock": "r/4. C#7/8@0.4 r/2",
+          "bar": "A/G C/G@3"
+        },
+        {
+          "horn": "D5/2@0.82;1) r/2",
+          "violins": "D5+G5+A5/4@0.54;(1 D5+F#5+A5/4@0.62;1) C5/16@0.5;(1 D5/16@0.537 E5/16@0.574 F#5/16@0.611 G5/16@0.649 A5/16@0.686 B5/16@0.723 C6/16@0.76;1)",
+          "violas": "r/2 A3/16@0.34;staccato A3/16@0.377;staccato D4/16@0.414;staccato D4/16@0.451;staccato A3/16@0.489;staccato A3/16@0.526;staccato D4/16@0.563;staccato D4/16@0.6;staccato",
+          "lowstrings": "D2+A2/2@0.54;(1 D2+A2/4@0.62 D2+A2/4@0.7;1)",
+          "harp": "D3/16@0.54 A3/16@0.563 D4/16@0.586 G4/16@0.609 A4/16@0.631 D5/16@0.654 F#5/16@0.677 A5/16@0.7 D3+A3+D4+F#4/4@0.6;arp=up r/4",
+          "timpani": "r/2 D3/32@0.12 D3/32@0.152 D3/32@0.184 D3/32@0.216 D3/32@0.248 D3/32@0.28 D3/32@0.312 D3/32@0.344 D3/32@0.376 D3/32@0.408 D3/32@0.44 D3/32@0.472 D3/32@0.504 D3/32@0.536 D3/32@0.568 D3/32@0.6",
+          "bar": "Dsus4 D@3"
+        }
+      ]
+    },
+    {
+      "id": "theme",
+      "name": "Theme",
+      "mix": {"horn": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "horn": "G4/8.@0.7;(1 F#4/16@0.62 B4/4.@0.84 C5/8@0.74 D5/4@0.8;1)",
+          "violins": "G5+D6/4@0.5;(1 G5+D6/4@0.6 G5+B5/4@0.5 G5+B5/4@0.38;1)",
+          "violas": "D4/16@0.614;staccato B3/16@0.447;staccato G3/16@0.447;staccato D4/16@0.614;staccato B3/16@0.447;staccato G3/16@0.447;staccato B3/16@0.614;staccato D4/16@0.447;staccato E4/16@0.614;staccato B3/16@0.447;staccato G3/16@0.447;staccato E4/16@0.614;staccato B3/16@0.447;staccato G3/16@0.447;staccato B3/16@0.614;staccato D4/16@0.447;staccato",
+          "lowstrings": "G2/4.@0.7 D3/8@0.6 E3/4.@0.66 D3/8@0.6",
+          "harp": "G2+D3+B3+G4/4@0.62;arp=up r/4 E3+B3+E4+G4/4@0.56;arp=up r/4",
+          "glock": "G6+D7/4@0.44 r/2.",
+          "timpani": "G2/4@0.66 r/2.",
+          "bar": "G Em7@3"
+        },
+        {
+          "horn": "C5/8.@0.72;(1 B4/16@0.64 E5/2@0.92 D5/8@0.78 B4/8@0.66;1)",
+          "violins": "G5+C6/4@0.4;(1 G5+C6/4@0.5 G5+D6/4@0.58 G5+D6/4@0.5;1)",
+          "violas": "G3/16@0.59;staccato C4/16@0.433;staccato E4/16@0.437;staccato G3/16@0.604;staccato C4/16@0.444;staccato E4/16@0.447;staccato D4/16@0.618;staccato C4/16@0.454;staccato G3/16@0.628;staccato B3/16@0.461;staccato D4/16@0.464;staccato G3/16@0.642;staccato B3/16@0.471;staccato D4/16@0.475;staccato E4/16@0.656;staccato D4/16@0.482;staccato",
+          "lowstrings": "C3/4.@0.68 G2/8@0.6 B2/4.@0.66 G2/8@0.6",
+          "harp": "C3+G3+C4+E4/4@0.6;arp=up r/4 B3/16@0.42 D4/16@0.44 G4/16@0.46 B4/16@0.48 D5/16@0.5 G5/16@0.52 D5/16@0.54 B4/16@0.56",
+          "timpani": "r/2. G2/8@0.34 B2/8@0.38",
+          "bar": "C G/B@3"
+        },
+        {
+          "horn": "A4/8.@0.7;(1 G4/16@0.62 D5/4@0.86 C5/8@0.78 B4/8@0.72 A4/4@0.64;1)",
+          "violins": "C6+E6/4@0.56;(1 C6+E6/4@0.72 A5+D6/4@0.6 F#5+C6/4@0.46;1)",
+          "violas": "C4/16@0.661;staccato E4/16@0.477;staccato G4/16@0.472;staccato C4/16@0.642;staccato E4/16@0.463;staccato G4/16@0.459;staccato E4/16@0.623;staccato C4/16@0.449;staccato D4/16@0.61;staccato A3/16@0.44;staccato F#3/16@0.436;staccato D4/16@0.592;staccato A3/16@0.427;staccato F#3/16@0.422;staccato A3/16@0.573;staccato C4/16@0.413;staccato",
+          "lowstrings": "A2/4.@0.64 C3/8@0.54 D3/4@0.64 D2/4@0.58",
+          "harp": "A2+E3+C4+G4/4@0.6;arp=up r/4 D3+A3+F#4/4@0.54;arp=up r/4",
+          "glock": "r/4 E7/4@0.4 r/2",
+          "timpani": "A2/4@0.44 r/4 D3/8.@0.5 D3/16@0.36 D3/4@0.46",
+          "bar": "Am7 D7@3"
+        },
+        {
+          "horn": "G4/4.@0.6 r/8 r/2",
+          "violins": "E5+G5+B5/4@0.44;(1 E5+G5+B5/4@0.54 D5+F#5+A5/4@0.4 D5+F#5+A5/4@0.32;1)",
+          "violas": "E4/16@0.519;staccato C4/16@0.365;staccato G3/16@0.351;staccato E4/16@0.463;staccato C4/16@0.323;staccato G3/16@0.31;staccato r/8 r/2",
+          "lowstrings": "C3/2@0.52;(1 D3/2@0.44;1)",
+          "harp": "C3+G3/4@0.5 E4/16@0.44 G4/16@0.48 B4/16@0.52 D5/16@0.56 A5/16@0.6 F#5/16@0.56 D5/16@0.52 A4/16@0.48 F#4/16@0.48 A4/16@0.507 D5/16@0.533 F#5/16@0.56",
+          "glock": "r/4. G6/16@0.34 B6/16@0.38 A6/8@0.42 D7/4.@0.46",
+          "bar": "Cmaj7 D@3"
+        }
+      ]
+    },
+    {
+      "id": "lift",
+      "name": "Lift",
+      "mix": {"horn": {"gainDb": -0.5}, "violins": {"gainDb": 2.5}, "harp": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "violins": "G5/8.@0.52;(1 F5/16@0.46 A#5/4.@0.66 A5/8@0.56 G5/4@0.5;1) v2: A#4+D#5/2@0.3 A#4+D5/2@0.3",
+          "lowstrings": "D#3+A#3/2@0.34;(1 D#3+A#3/2@0.38;1)",
+          "harp": "D#3/16@0.5;6:4/16 A#3/16@0.501 D4/16@0.502 G4/16@0.503 A#4/16@0.503 D5/16@0.504 G5/16@0.505;6:4/16 D5/16@0.506 A#4/16@0.507 G4/16@0.508 D4/16@0.509 A#3/16@0.51 D#3/16@0.51;6:4/16 A#3/16@0.511 D4/16@0.512 G4/16@0.513 A4/16@0.514 D5/16@0.515 A5/16@0.516;6:4/16 D5/16@0.517 A4/16@0.517 G4/16@0.518 D4/16@0.519 A#3/16@0.52",
+          "glock": "r/4 A#6/4@0.46 r/4 D7/8@0.42 A6/8@0.36",
+          "bar": "Ebmaj7"
+        },
+        {
+          "horn": "r/2 F4/8.@0.62;(1 E4/16@0.55 A4/4@0.74;1)",
+          "violins": "A5/8.@0.58;(1 G5/16@0.5 C6/4.@0.74 D6/8@0.66 C6/4@0.6;1) v2: C5+F5/2@0.34 C5+F5/2@0.36",
+          "violas": "r/2 C4/16@0.401;staccato A3/16@0.307;staccato F3/16@0.322;staccato C4/16@0.462;staccato A3/16@0.351;staccato F3/16@0.366;staccato A3/16@0.523;staccato C4/16@0.396;staccato",
+          "lowstrings": "F3+C4/2@0.42;(1 F3+C4/2@0.5;1)",
+          "harp": "F3/16@0.54;6:4/16 C4/16@0.543 F4/16@0.545 A4/16@0.548 C5/16@0.55 F5/16@0.553 A5/16@0.556;6:4/16 F5/16@0.558 C5/16@0.561 A4/16@0.563 F4/16@0.566 C4/16@0.569 F3/16@0.571;6:4/16 C4/16@0.574 G4/16@0.577 A4/16@0.579 C5/16@0.582 F5/16@0.584 G5/16@0.587;6:4/16 A5/16@0.59 C6/16@0.592 A5/16@0.595 F5/16@0.597 C5/16@0.6",
+          "glock": "r/4 C7/4@0.5 r/4 A6/8@0.4 C7/8@0.44",
+          "bar": "F"
+        },
+        {
+          "horn": "B4/8.@0.76;(1 A4/16@0.68 E5/4.@0.92 D5/8@0.82 A4/8@0.72;1) r/8",
+          "violins": "D5+G5+B5/16@0.36 D5+G5+B5/16@0.388 D5+G5+B5/16@0.416 D5+G5+B5/16@0.444 D5+G5+B5/16@0.472 D5+G5+B5/16@0.5 D5+G5+B5/16@0.528 D5+G5+B5/16@0.556 D5+F#5+A5/16@0.584 D5+F#5+A5/16@0.612 D5+F#5+A5/16@0.64 D5+F#5+A5/16@0.668 F#5+A5+C6/16@0.696 F#5+A5+C6/16@0.724 F#5+A5+C6/16@0.752 r/16",
+          "violas": "D4/16@0.543;staccato B3/16@0.413;staccato G3/16@0.43;staccato D4/16@0.614;staccato B3/16@0.464;staccato G3/16@0.482;staccato B3/16@0.684;staccato D4/16@0.516;staccato F#4/16@0.732;staccato D4/16@0.55;staccato A3/16@0.568;staccato F#4/16@0.802;staccato D4/16@0.602;staccato A3/16@0.619;staccato D4/16@0.873;staccato F#4/16@0.654;staccato",
+          "lowstrings": "D2+D3/8@0.5 D2+D3/8@0.551 D2+D3/8@0.603 D2+D3/8@0.654 D2+D3/8@0.706 D2+D3/8@0.757 D2+D3/8@0.809 D2/8@0.86",
+          "harp": "D3/16@0.54 G3/16@0.557 B3/16@0.574 D4/16@0.591 G4/16@0.609 B4/16@0.626 D5/16@0.643 G5/16@0.66 D4/32@0.4 E4/32@0.423 F#4/32@0.445 G4/32@0.468 A4/32@0.491 B4/32@0.513 C5/32@0.536 D5/32@0.559 E5/32@0.581 F#5/32@0.604 G5/32@0.627 A5/32@0.649 B5/32@0.672 C6/32@0.695 D6/32@0.717 E6/32@0.74",
+          "glock": "r/2 D6/8@0.42 F#6/8@0.48 A6/8@0.54 C7/8@0.58",
+          "timpani": "D3/4@0.36 r/4 D3/32@0.18 D3/32@0.216 D3/32@0.252 D3/32@0.288 D3/32@0.324 D3/32@0.36 D3/32@0.396 D3/32@0.432 D3/32@0.468 D3/32@0.504 D3/32@0.54 D3/32@0.576 D3/32@0.612 D3/32@0.648 D3/32@0.684 D3/32@0.72",
+          "bar": "G/D D7@3"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Return",
+      "mix": {"horn": {"gainDb": 1}, "violins": {"gainDb": 1}},
+      "bars": [
+        {
+          "horn": "G4/8.@0.84;(1 F#4/16@0.74 B4/4.@0.95 C5/8@0.84 D5/4@0.9;1)",
+          "violins": "G5/8.@0.86;(1 F#5/16@0.68 B5/4.@0.88 C6/8@0.76 D6/4@0.82;1) v2: B4+D5/2@0.62 B4+E5/2@0.5",
+          "violas": "G4/16@0.802;staccato D4/16@0.583;staccato B3/16@0.58;staccato D4/16@0.793;staccato B3/16@0.576;staccato G3/16@0.573;staccato B3/16@0.784;staccato D4/16@0.569;staccato E4/16@0.777;staccato B3/16@0.564;staccato G3/16@0.562;staccato E4/16@0.768;staccato B3/16@0.557;staccato G3/16@0.555;staccato B3/16@0.758;staccato D4/16@0.55;staccato",
+          "lowstrings": "G1+G2/4.@0.88 D2+D3/8@0.8 E2+E3/4.@0.84 D2/8@0.84",
+          "harp": "G2+D3+G3+B3+D4/4@0.9;arp=up r/4 E3/16@0.6 B3/16@0.62 E4/16@0.64 G4/16@0.66 B4/16@0.68 E5/16@0.7 G5/16@0.72 B5/16@0.74",
+          "glock": "G6/8.@0.6 F#6/16@0.48 B6/4@0.62 r/2",
+          "timpani": "G2/4.@0.95 D3/8@0.6 E2/4@0.8 r/4",
+          "bar": "G Em7@3"
+        },
+        {
+          "horn": "C5/8.@0.84;(1 B4/16@0.74 E5/4.@0.98 D5/8@0.86 C#5/4@0.8;1)",
+          "violins": "C6/8.@0.7;(1 B5/16@0.62 E6/4@0.84 E6/2@0.78;1) v2: E5+G5/2@0.54 E5+A5/2@0.54",
+          "violas": "G4/16@0.779;staccato E4/16@0.571;staccato C4/16@0.574;staccato G4/16@0.793;staccato E4/16@0.581;staccato C4/16@0.585;staccato E4/16@0.807;staccato G4/16@0.592;staccato A4/16@0.817;staccato E4/16@0.599;staccato C#4/16@0.602;staccato A4/16@0.831;staccato E4/16@0.609;staccato C#4/16@0.612;staccato E4/16@0.845;staccato A4/16@0.619;staccato",
+          "lowstrings": "C2+C3/4.@0.84 C2+G2/8@0.8 C#2+C#3/4.@0.84 A2/8@0.84",
+          "harp": "C3/16@0.64 G3/16@0.648 C4/16@0.656 E4/16@0.664 G4/16@0.672 C5/16@0.68 E5/16@0.688 G5/16@0.696 C#3/16@0.704 A3/16@0.712 C#4/16@0.72 E4/16@0.728 A4/16@0.736 C#5/16@0.744 E5/16@0.752 A5/16@0.76",
+          "glock": "C7/8.@0.58 B6/16@0.48 E7/4@0.64 r/2",
+          "timpani": "C3/4.@0.86 C3/8@0.56 C#3/4@0.86 r/4",
+          "bar": "C A/C#@3"
+        },
+        {
+          "horn": "A4/8.@0.84;(1 G4/16@0.74 E5/2@1 D5/8.@0.84;1) r/16",
+          "violins": "A5/8.@0.74;(1 G5/16@0.66 E6/2@0.9 F#6/4@0.86;1) v2: C5+E5/2@0.56 C5+F#5/2@0.56",
+          "violas": "A3/16@0.802;staccato C4/16@0.589;staccato E4/16@0.594;staccato A3/16@0.821;staccato C4/16@0.603;staccato E4/16@0.608;staccato G4/16@0.84;staccato E4/16@0.617;staccato F#4/16@0.853;staccato D4/16@0.626;staccato C4/16@0.631;staccato F#4/16@0.872;staccato D4/16@0.64;staccato C4/16@0.644;staccato D4/16@0.891;staccato F#4/16@0.654;staccato",
+          "lowstrings": "D2+D3/4.@0.88 D2+D3/8@0.8 D2+D3/4@0.86 D2+D3/8@0.86 r/8",
+          "harp": "D3/16@0.68 A3/16@0.691 C4/16@0.703 E4/16@0.714 G4/16@0.726 C5/16@0.737 E5/16@0.749 G5/16@0.76 D3+A3+C4+F#4/4@0.74;arp=up D5/32@0.56 E5/32@0.6 F#5/32@0.64 G5/32@0.68 A5/32@0.72 B5/32@0.76 C6/32@0.8 D6/32@0.84",
+          "glock": "r/4 E7/4@0.62 r/4 D7/8@0.5 F#7/8@0.56",
+          "timpani": "D3/4@0.86 r/4 D3/8.@0.8 D3/16@0.6 D3/32@0.4 D3/32@0.466 D3/32@0.531 D3/32@0.597 D3/32@0.663 D3/32@0.729 D3/32@0.794 D3/32@0.86",
+          "bar": "Am7/D D7@3"
+        },
+        {
+          "horn": "G4/8.@0.84;(1 F#4/16@0.74 B4/2.@0.94;1)",
+          "violins": "G5+B5+D6+G6/8.@0.8 r/16 G5+B5+D6+G6/4@0.88;(1 G5+B5+D6+G6/4@0.66 G5+B5+D6+G6/4@0.46;1)",
+          "violas": "D4/8.@0.74 r/16 D4/2.@0.72",
+          "lowstrings": "G1+G2+D3/8.@0.86 r/16 G1+G2+D3/2.@0.84",
+          "harp": "G2+D3+G3+B3/4@0.8 G2+D3+G3+B3+D4/4@0.8;arp=up G4/16@0.56 B4/16@0.58 D5/16@0.6 G5/16@0.62 B5/16@0.6 D6/16@0.56 G6/8@0.5",
+          "glock": "G7/4@0.6 D7+B6/4@0.6 r/4 D7/8@0.44 G7/8@0.38",
+          "timpani": "G2/8.@0.95 D3/16@0.7 G2/2.@1",
+          "bar": "ramp=60:1 G"
+        }
+      ]
+    }
+  ]
+}

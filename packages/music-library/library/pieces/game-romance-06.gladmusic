@@ -1,0 +1,221 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Where the Foam Goes",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 75, "key": "G major", "timeSig": [4, 4]},
+  "seed": 60606,
+  "form": ["walk", "swell", "middle", "walk2", "top", "home"],
+  "tracks": [
+    {"id": "vn", "name": "Main melody (violin)", "kind": "notes", "instrument": {"preset": "violin", "params": {"brightness": 0.4, "release": 0.22, "vibrato": 12, "vibratoDelay": 0.25}}, "mix": {"gainDb": 5.718, "pan": 0.12, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "cl", "name": "Low clarinet, the second walker", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.36, "release": 0.2, "vibrato": 0.2}}, "mix": {"gainDb": 3.218, "pan": -0.22, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "pno", "name": "Pedalled piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.34, "release": 0.5}}, "mix": {"gainDb": 5.718, "pan": -0.04, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "hp", "name": "Harp, light on the water", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.45, "decay": 1.6, "release": 0.6}}, "mix": {"gainDb": -4.282, "pan": 0.36, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vc", "name": "Cello, bowed and plucked", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.4, "release": 0.3, "vibrato": 9, "vibratoDelay": 0.3}}, "mix": {"gainDb": 2.718, "pan": -0.1, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "str", "name": "Strings, far back", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.28, "release": 0.9, "players": 6}}, "mix": {"gainDb": -4.282, "pan": 0.2, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.2, "preDelayMs": 24, "damping": 0.55, "wet": 0.24},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.15
+  },
+  "sections": [
+    {
+      "id": "walk",
+      "name": "First walk: violin and piano alone",
+      "mix": {"vn": {"gainDb": -1}, "pno": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "vn": "r/4 B4/8@0.724;(1 D5/8@0.267 F#5/4@0.364 E5/4~@0.4",
+          "pno": "D5/4@0.44 A3/8@0.3 B3/8@0.34 D4/4@0.4 A3/8@0.28 D3/8@0.24 v2: G2/1@0.46;pedal=down",
+          "bar": "tempo=75 Gmaj9"
+        },
+        {
+          "vn": "E5/2@0.4 G4/4.@0.316;1) r/8",
+          "pno": "r/8 E3/8@0.27 G3/8@0.3 C4/8@0.34 B3/4@0.36 E4/16@0.3 G4/16@0.34 B4/16@0.38 D5/16@0.42 v2: G2/1@0.38;pedal=change",
+          "bar": "Cmaj7/G"
+        },
+        {
+          "vn": "r/4 A4/8@0.71;(1 C5/8@0.241 E5/4@0.436 D5/4~@0.28",
+          "pno": "E5/4@0.46 C4/8@0.3 G3/8@0.28 E3/4@0.28 G3/8@0.27 C4/8@0.31 v2: A2/1@0.43;pedal=change",
+          "bar": "Am9"
+        },
+        {
+          "vn": "D5/2@0.28;1) F#4/4@0.388;(1 G4/8@0.304 A4/8@0.328;1)",
+          "pno": "r/8 A3/8@0.29 D4/8@0.33 E4/8@0.36 r/4 A3/8@0.33 D4/8@0.38 v2: F#2/2@0.42;pedal=change D3/2@0.34",
+          "bar": "D/F#"
+        }
+      ]
+    },
+    {
+      "id": "swell",
+      "name": "The third wave runs all the way up",
+      "bars": [
+        {
+          "vn": "B4/4@0.592;(1 D5/8@0.352 F#5/8@0.388 A5/4@0.796 G5/4~@0.568",
+          "pno": "r/16 E3/16@0.34 B3/16@0.37 D4/16@0.41 G4/8@0.45 D4/8@0.39 r/16 E3/16@0.38 B3/16@0.41 D4/16@0.45 B4/8@0.5 G4/8@0.43 v2: E2/2@0.5;pedal=change B2/2@0.44",
+          "vc": "E2/2.@0.532;(1 B2/4@0.568;1)",
+          "bar": "Em9"
+        },
+        {
+          "vn": "G5/4@0.568;1) B4/4.@0.46;(1 C5/8@0.267 D5/4@0.328",
+          "pno": "r/16 G3/16@0.38 B3/16@0.4 D4/16@0.44 E4/8@0.48 B3/8@0.4 r/8 D4/8@0.38 G4/4@0.42 v2: C3/2@0.48;pedal=change B2/2@0.42;pedal=change",
+          "vc": "C3/2@0.532;(1 B2/2@0.556;1)",
+          "bar": "Cmaj9 G/B@3"
+        },
+        {
+          "vn": "E5/4.@0.496 D5/8@0.267 C5/4.@0.28 B4/8@0.254",
+          "pno": "r/8 E3/8@0.32 C4/8@0.35 G3/8@0.32 r/4 G3/8@0.28 C4/8@0.31 v2: A2/1@0.42;pedal=change",
+          "vc": "A2/2.@0.508;(1 E3/4@0.496;1)",
+          "bar": "Am9"
+        },
+        {
+          "vn": "A4/2.@0.34;1) r/4",
+          "pno": "r/8 C4/8@0.29 E4/8@0.32 G4/8@0.35 r/8 A3/8@0.27 G4/16@0.29 A4/16@0.32 C5/16@0.36 E5/16@0.4 v2: D2/2@0.42;pedal=change A2/2@0.31",
+          "vc": "D3/2.@0.484 r/4",
+          "bar": "D9sus4"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Cloud over the water",
+      "mix": {
+        "vn": {"gainDb": -1},
+        "pno": {"gainDb": -1},
+        "hp": {"gainDb": -1},
+        "vc": {"gainDb": -1.5},
+        "str": {"gainDb": -1}
+      },
+      "bars": [
+        {
+          "vn": "A#4/2.@0.316;(1 C5/8@0.202 D5/8@0.241",
+          "pno": "r/4 G5/4.@0.62 F5/8@0.36 D5/4@0.4 v2: D#3+A#3/1@0.32;pedal=change",
+          "hp": "G4/16@0.52 D4/16@0.38 A#3/16@0.36 G3/16@0.36 A#3/16@0.38 D4/16@0.42 F4/16@0.46 G4/16@0.5 r/8 A#3/16@0.36 D4/16@0.4 F4/8@0.46 r/8",
+          "vc": "D#3/1@0.436",
+          "str": "G3+D4/1@0.28",
+          "bar": "Ebmaj9"
+        },
+        {
+          "vn": "F5/4.@0.34 D5/8@0.241 A#4/4@0.241;1) r/4",
+          "pno": "r/2 r/8 D5/8@0.33 F5/8@0.37 A5/8@0.42 v2: D3+A#3/1@0.31;pedal=change",
+          "hp": "F4/16@0.5 D4/16@0.38 A3/16@0.36 F3/16@0.36 A3/16@0.38 D4/16@0.42 F4/16@0.46 A4/16@0.5 r/2",
+          "vc": "D3/1@0.412",
+          "str": "F3+D4/1@0.26",
+          "bar": "Bbmaj7/D"
+        },
+        {
+          "vn": "r/4 G4/8@0.766;(1 A#4/8@0.304 D#5/4@0.58 D5/4~@0.364",
+          "pno": "A#5/4@0.48 r/2. v2: C3+G3/1@0.36;pedal=change",
+          "hp": "r/8 D#4/16@0.42 G4/16@0.46 A#4/8@0.5 G4/8@0.42 D#4/16@0.4 G3/16@0.36 A#3/16@0.4 D#4/16@0.44 G4/8@0.5 A#4/8@0.44",
+          "vc": "C3/2.@0.4;(1 G2/4@0.46;1)",
+          "str": "G3+D#4/1@0.42",
+          "bar": "Cm9"
+        },
+        {
+          "vn": "D5/2@0.364 F#4/4@0.34;1) r/4",
+          "cl": "r/2 r/8 D3/8@0.484;(1 F#3/8@0.46 A3/8@0.508",
+          "pno": "r/8 G4/8@0.32 C5/4@0.36 r/8 D#4/8@0.28 C5/4@0.31 v2: D3+A3/2@0.34;pedal=change D3+F#3/2@0.3;pedal=change",
+          "hp": "G4/8@0.44 D4/8@0.38 C4/4@0.38 r/2",
+          "vc": "D3/2.@0.484 r/4",
+          "str": "G3+C4/2@0.36 F#3+C4/2@0.28",
+          "bar": "ramp=70:1 D7sus4 D7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "walk2",
+      "name": "Second walk: the low clarinet comes along",
+      "mix": {"vn": {"gainDb": -0.5}, "pno": {"gainDb": -0.5}, "hp": {"gainDb": 3}},
+      "bars": [
+        {
+          "vn": "r/4 B4/8@0.724;(1 D5/8@0.267 F#5/4@0.352 E5/4~@0.388",
+          "cl": "B3/2@0.532 A3/4@0.496 G3/4@0.484;1)",
+          "pno": "D5/4@0.42 D4+G4/4@0.31 r/8 D4/8@0.26 A4/4@0.32 v2: G2+D3/1@0.38;pedal=change",
+          "vc": "G2/4@0.364;pizz r/4 D3/4@0.304 r/4",
+          "bar": "tempo=75 Gmaj9"
+        },
+        {
+          "vn": "E5/4@0.388 F#5/8@0.267 E5/8@0.304 G4/4.@0.316;1) r/8",
+          "cl": "E3/4@0.484;(1 G3/4@0.496 B3/4@0.508 D4/4@0.508",
+          "pno": "r/4 D4+B4/4@0.3 r/4 G4/16@0.29 B4/16@0.33 D5/16@0.37 F#5/16@0.41 v2: E2/2@0.4;pedal=change B2/2@0.31",
+          "vc": "E2/4@0.388 r/4 B2/4@0.292 r/4",
+          "bar": "Em9"
+        },
+        {
+          "vn": "r/4 A4/8@0.752;(1 C5/8@0.254 E5/4@0.472 D5/4~@0.304",
+          "cl": "C4/2@0.52 G3/4@0.508 F#3/4~@0.508",
+          "pno": "G5/4@0.45 r/8 E4/8@0.29 B4/4@0.34 r/4 v2: A2/2@0.41;pedal=change E3/2@0.31",
+          "vc": "A2/4@0.388 r/4 E3/4@0.328 r/4",
+          "bar": "Am9"
+        },
+        {
+          "vn": "D5/2@0.304;1) F#4/4@0.424;(1 G4/8@0.34 A4/8@0.364;1)",
+          "cl": "F#3/2@0.508 A3/4@0.52;1) B3/8@0.568;(1 C4/8@0.616",
+          "pno": "r/4 D4+A4/4@0.33 r/4 D4+A4/4@0.38 v2: B2/2@0.42;pedal=change F#2/2@0.4;pedal=change",
+          "hp": "r/2 B3/16@0.36 D4/16@0.38 F#4/16@0.42 A4/16@0.46 B4/16@0.5 D5/16@0.54 F#5/16@0.58 A5/16@0.62",
+          "vc": "B2/4@0.388 r/4 F#2/4@0.34 A2/4@0.364",
+          "bar": "Bm7"
+        }
+      ]
+    },
+    {
+      "id": "top",
+      "name": "The highest wave",
+      "mix": {
+        "vn": {"gainDb": 1.5},
+        "cl": {"gainDb": 1},
+        "hp": {"gainDb": 3},
+        "vc": {"gainDb": 1.5},
+        "str": {"gainDb": 1}
+      },
+      "bars": [
+        {
+          "vn": "B4/4@0.654;(1 D5/8@0.412 G5/8@0.364 B5/4@0.52 A5/4~@0.556",
+          "cl": "D4/4@0.628 E4/4@0.654 D4/4@0.71 C4/4~@0.654",
+          "pno": "r/16 G3/16@0.32 D4/16@0.34 E4/16@0.36 G4/16@0.38 B4/16@0.4 D5/16@0.42 E5/16@0.44 G5/8@0.45 D5/8@0.38 B4/8@0.35 G4/8@0.33 v2: C2+G2/1@0.48;pedal=change",
+          "vc": "C3/2.@0.616;(1;arco G2/4@0.592;1)",
+          "str": "E3+G3+D4/1@0.56",
+          "bar": "Cmaj9"
+        },
+        {
+          "vn": "A5/4@0.556;1) C5/4.@0.58;(1 D5/8@0.34 D#5/4@0.532",
+          "cl": "C4/4@0.654 D#4/4.@0.654 D4/8@0.616 C4/4@0.556;1)",
+          "pno": "r/16 D#4/16@0.34 G4/16@0.36 A4/16@0.38 C5/8@0.41 A4/8@0.35 r/8 G4/8@0.32 D#4/4@0.34 v2: C3/2@0.42;pedal=change G2/2@0.38",
+          "hp": "r/2 r/8 C5/8@0.44 A4/8@0.4 G4/8@0.38",
+          "vc": "C3/2@0.544;(1 D#3/2@0.556",
+          "str": "D#3+A3/1@0.44",
+          "bar": "Cm6"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home in sixths, the clarinet keeps the last word",
+      "mix": {"pno": {"gainDb": -1.5}, "hp": {"gainDb": 1}, "vc": {"gainDb": -0.5}},
+      "bars": [
+        {
+          "vn": "D5/4.@0.34 C5/8@0.254 B4/4.@0.304 A4/8@0.316",
+          "cl": "B3/4.@0.556;(1 A3/8@0.508 D4/4.@0.496 C4/8@0.496",
+          "pno": "r/4 D4+G4/4@0.34 r/4 C4+F#4/4@0.3 v2: D3/2@0.38;pedal=change D2/2@0.36;pedal=change",
+          "vc": "D3/2@0.58;1) D2/2@0.484",
+          "str": "G3+D4/2@0.34 F#3+C4/2@0.28",
+          "bar": "ramp=70:1 G/D D13@3"
+        },
+        {
+          "vn": "G4/2@0.352;1) r/2",
+          "cl": "B3/4.@0.484;1) D4/8@0.508;(1 F#4/4@0.556 E4/4@0.46;1)",
+          "pno": "r/8 D4/8@0.28 E4/8@0.31 B4/8@0.35 r/4 A3/16@0.26 C4/16@0.29 E4/16@0.33 A4/16@0.37 v2: G2/2@0.4;pedal=change D3/2@0.32;pedal=change",
+          "hp": "r/4 r/8 D5/8@0.44 E5/4@0.48 r/4",
+          "vc": "G2/2@0.448;(1 D2/2@0.376;1)",
+          "bar": "ramp=75:1 G6 D9@3"
+        }
+      ]
+    }
+  ]
+}

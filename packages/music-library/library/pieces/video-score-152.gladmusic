@@ -1,0 +1,162 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Leaf Across the Millpond",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 112, "key": "A major", "timeSig": [4, 4]},
+  "seed": 152112,
+  "form": ["a"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody (piano)", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.4, "decay": 3, "release": 0.5}}, "mix": {"gainDb": 3.95, "pan": 0.08, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "plh", "name": "Piano, left hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.28, "decay": 3, "release": 0.4}}, "mix": {"gainDb": 3.55, "pan": -0.16, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "gtr", "name": "Nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.48, "release": 1}}, "mix": {"gainDb": 0.45, "pan": 0.4, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Double bass (plucked)", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -2.55, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {}}, "mix": {"gainDb": 5.95, "pan": 0.24, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "vln", "name": "Violin", "kind": "notes", "instrument": {"preset": "violin", "params": {}}, "mix": {"gainDb": 3.95, "pan": -0.3, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 0.71, "preDelayMs": 18, "damping": 0.69, "wet": 0.15},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": false
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "Leaf Across the Millpond",
+      "bars": [
+        {
+          "mel": "r/2. E4/8@0.46 F#4/8@0.62",
+          "plh": "A2/8@0.6;pedal=down E3/8@0.48 A3/8@0.5 B3/8@0.54 C#4/2@0.6",
+          "bass": "A1/4@0.62;pizz r/8 A2/8@0.52 r/2",
+          "bar": "timeSig=8/8 Aadd9"
+        },
+        {
+          "mel": "C#5/4.@0.71 B4/4@0.8",
+          "plh": "C#3/8@0.55;pedal=change G#3/8@0.44 B3/8@0.46 E4/4@0.42",
+          "gtr": "r/4. G#4/4@0.44",
+          "bass": "C#2/4@0.6 r/4.",
+          "bar": "timeSig=5/8 C#m7"
+        },
+        {
+          "mel": "A4/4.@0.74 E4/4@0.32 G#4/8@0.76 A4/8@0.78",
+          "plh": "D3/8@0.55;pedal=change A3/8@0.43 C#4/8@0.45;pedalAt=24:up r/4 E3+B3/8@0.62;pedal=down D4/8@0.5",
+          "gtr": "r/2 r/8 B3+E4/4@0.62;arp=up",
+          "bass": "D2/4@0.62 r/4. E2/4@0.74",
+          "bar": "timeSig=7/8 Dmaj9 E7@6"
+        },
+        {
+          "mel": "E5/4.@0.83 D5/4@0.6 C#5/4@0.56",
+          "plh": "A2/8@0.57;pedal=change E3/8@0.44 C#4/8@0.5 B3/4@0.5 A3/8@0.48 E3/8@0.43",
+          "gtr": "r/4. F#4/4@0.5 E4/4@0.48",
+          "bass": "A1/4@0.68 r/4. A2/8@0.5 r/8",
+          "cello": "E3/2.~@0.46;(1 E3/8@0.46",
+          "bar": "timeSig=7/8 A"
+        },
+        {
+          "mel": "G#4/2~@0.7 G#4/8@0.7 A4/8@0.5 B4/8@0.58",
+          "plh": "E3/8@0.54;pedal=change B3/8@0.44 D4/4.@0.48;pedalAt=72:up r/4",
+          "gtr": "r/8 E4/8@0.62 D4/8@0.58 B3/4@0.5 r/4",
+          "bass": "E2/4@0.66 r/8 E2/8@0.54 r/4.",
+          "cello": "D3/2~@0.56 D3/8@0.56;1) r/4",
+          "bar": "timeSig=7/8 E7"
+        },
+        {
+          "mel": "F#5/4.@0.71 E5/4@0.75 C#5/4@0.58",
+          "plh": "F#2+C#3+A3/4.@0.62;pedal=down;arp=up C#4/2@0.5",
+          "gtr": "C#4+E4/2~@0.4;arp=up C#4+E4/8@0.4 r/4",
+          "bass": "F#2/4.@0.78 r/2",
+          "cello": "A3/2.~@0.56;(1 A3/8@0.56",
+          "bar": "timeSig=7/8 F#m7"
+        },
+        {
+          "mel": "G#4/4.@0.66 B4/4@0.58 A#4/4.@0.89",
+          "plh": "C#3+G#3+E4/4.@0.5;pedal=change;arp=up;pedalAt=72:up r/4 F#2+C#3+E3/4.@0.62;pedal=down;arp=up",
+          "gtr": "r/2 r/8 A#3+E4/4.@0.46;arp=up",
+          "bass": "C#2/4@0.6 r/4. F#2/4@0.78 r/8",
+          "cello": "G#3/4.@0.54;1) r/4 E3/4.@0.62;(1",
+          "bar": "timeSig=8/8 C#m7 F#7@6"
+        },
+        {
+          "mel": "B4/4.@0.76 F#4/8@0.52 G#4/8@0.61 A4/8@0.66",
+          "plh": "B2/8@0.54;pedal=change F#3/8@0.43 A3/8@0.45 D4/8@0.49 A3/8@0.45 F#3/8@0.45",
+          "bass": "B1/4@0.64 r/4 B1/8@0.46 r/8",
+          "cello": "D3/2.@0.6;1)",
+          "bar": "timeSig=6/8 Bm7"
+        },
+        {
+          "mel": "B4/8@0.58 C#5/8@0.32 D5/8@0.33 E5/4@0.82 F#5/8@0.48 G#5/8@0.59",
+          "plh": "B2/8@0.48;pedal=change;pedalAt=24:up r/4 E3+B3/4@0.64;pedal=down;arp=up;pedalAt=48:up r/4",
+          "gtr": "r/4. D4+G#4/4@0.44;arp=up r/4",
+          "bass": "B1/8@0.46 r/4 E2/4@0.78 r/4",
+          "cello": "r/4. G#3/4@0.6 r/4",
+          "bar": "timeSig=7/8 Bm7 E7@4"
+        },
+        {
+          "mel": "A5+A4/4.@0.67;chordVel=0.42 r/8 F5/4@0.73 D5/8@0.44",
+          "plh": "D2+A2+D3/4@0.57;pedal=down;arp=up;pedalAt=48:up r/4 F3+B3/4.@0.48;pedal=down;arp=up",
+          "gtr": "D4+F#4/4@0.44;arp=up r/4 A3+D4/4.@0.38;arp=up",
+          "bass": "D2/4@0.66 r/4 D2/4@0.6 r/8",
+          "cello": "A3/4.@0.4 r/8 F3/4.@0.6;(1",
+          "vln": "r/2 F5/4.@0.72;(1",
+          "bar": "timeSig=7/8 tempo=112 tempoAt=96:96.737,120:93.919,144:89.571 D Dm6@5"
+        },
+        {
+          "mel": "C#5/4.@0.56 B4/4@0.68",
+          "plh": "E3/8@0.48;pedal=change A3/8@0.4 C#4/8@0.43 G#3+D4/4@0.42;pedal=change",
+          "bass": "E2/4@0.56 r/4.",
+          "cello": "E3/2~@0.42 E3/8@0.42;1)",
+          "vln": "E5/4.@0.4 D5/4@0.38;1)",
+          "bar": "timeSig=5/8 tempo=102.157 tempoAt=48:100.154,72:95.474,96:91.211 A/E E7@4"
+        },
+        {
+          "mel": "r/8 E4/8@0.34 F#4/8@0.46 C#5+A4/4@0.76;chordVel=0.5",
+          "plh": "A2/8@0.44;pedal=change;pedalAt=24:up r/4 A2+E3+C#4/8@0.66;pedal=down;arp=up A3/8@0.48",
+          "gtr": "r/4. A3+E4/4@0.4;arp=up",
+          "bass": "A1/8@0.46 r/4 A2/4@0.8",
+          "cello": "r/4. E3/4@0.64;(1",
+          "bar": "timeSig=5/8 tempo=120.968 tempoAt=72:99.322,96:102.301 A"
+        },
+        {
+          "mel": "B4/4@0.82 A4/4@0.72 G#4/8@0.64 A4/8@0.7",
+          "plh": "D3/8@0.53;pedal=change A3/8@0.43 D4/8@0.46 F#4/8@0.48 D4/8@0.44 A3/8@0.42",
+          "gtr": "r/4. F#4/4.@0.54",
+          "bass": "D2/4@0.74 r/4 D2/8@0.5 r/8",
+          "cello": "F#3/2.@0.5",
+          "vln": "r/2 G#4/8@0.52;(1 A4/8@0.54;1)",
+          "bar": "timeSig=6/8 tempo=112 Dmaj7"
+        },
+        {
+          "mel": "E5+A4/4.@0.73;chordVel=0.42 C#5/8@0.54 A4/8@0.7 B4/8@0.8",
+          "plh": "F#2/8@0.54;pedal=change C#3/8@0.44 A3/8@0.46 C#4/4@0.51 A3/8@0.45",
+          "gtr": "r/8 C#4/4@0.5 E4/4.@0.54",
+          "bass": "F#2/4@0.74 r/8 F#2/8@0.54 r/4",
+          "cello": "E3/2.@0.58",
+          "vln": "E5/4.@0.41;(1 C#5/8@0.34 A4/8@0.44 B4/8@0.46",
+          "bar": "timeSig=6/8 F#m7"
+        },
+        {
+          "mel": "F#5+A4/4.@0.58;chordVel=0.4 G#5+B4/4@0.65;chordVel=0.38",
+          "plh": "B2/8@0.46;pedal=change F#3/8@0.44 A3/8@0.46 E3/8@0.49;pedal=change D4/8@0.45",
+          "gtr": "r/4. E4/4@0.46",
+          "bass": "B1/4@0.46 r/8 E2/4@0.56",
+          "cello": "D3/2~@0.52 D3/8@0.52",
+          "vln": "F#5/4.@0.6 G#5/4@0.64",
+          "bar": "timeSig=5/8 tempo=106.144 tempoAt=24:104.063,48:101.09,72:94.772,96:88.453 Bm7 E7@4"
+        },
+        {
+          "mel": "A5+A4/2.@0.47;chordVel=0.38",
+          "plh": "A2+E3+C#4/2.@0.48;pedal=change;arp=up",
+          "gtr": "r/8 E4/8@0.54 F#4/8@0.58 C#5/4.@0.7",
+          "bass": "A1/4.@0.44 r/4.",
+          "cello": "C#3/2~@0.5 C#3/8@0.5;1) r/8",
+          "vln": "A5/2@0.54;1) r/4",
+          "bar": "timeSig=6/8 tempo=124.24 tempoAt=24:121.539,48:111.816,72:106.492,96:105.487 Aadd9"
+        }
+      ]
+    }
+  ]
+}

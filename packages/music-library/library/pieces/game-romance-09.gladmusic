@@ -1,0 +1,261 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Still on the Line",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 84, "key": "E minor", "timeSig": [4, 4]},
+  "seed": 90909,
+  "form": ["talk", "closer", "pause", "back", "both"],
+  "tracks": [
+    {"id": "call", "name": "Main melody (piano, the one who calls)", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.36, "release": 0.45}}, "mix": {"gainDb": 10.238, "pan": 0.24, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "reply", "name": "Piano, the one who answers", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.32, "release": 0.45}}, "mix": {"gainDb": 10.238, "pan": -0.26, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "lh", "name": "Piano, soft accompaniment", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.24, "release": 0.4}}, "mix": {"gainDb": 5.238, "pan": -0.02, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "str", "name": "Strings, the quiet bed", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.3, "release": 0.8, "players": 6}}, "mix": {"gainDb": 3.738, "pan": 0.1, "reverbSend": 0.38, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vn", "name": "Violin, pizzicato, then the high line", "kind": "notes", "instrument": {"preset": "violin", "params": {"brightness": 0.4, "release": 0.5, "vibrato": 8, "vibratoDelay": 0.4}}, "mix": {"gainDb": 7.238, "pan": 0.34, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vc", "name": "Cello, bowed and plucked", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.38, "release": 0.35, "vibrato": 9, "vibratoDelay": 0.3}}, "mix": {"gainDb": 6.738, "pan": -0.3, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "db", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4, "release": 0.5}}, "mix": {"gainDb": 3.238, "pan": 0.02, "reverbSend": 0.08, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.2, "preDelayMs": 24, "damping": 0.55, "wet": 0.23},
+    "driveDb": 1,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "talk",
+      "name": "The call and the answer",
+      "bars": [
+        {
+          "call": "r/8 B4/8@0.432 B4/8@0.52 A4/8@0.468 F#5/4.@0.57 E5/8@0.36",
+          "lh": "E3/8@0.44;pedal=down B3/8@0.32 G4/8@0.35 B3/8@0.3 D4/4@0.33 G4/8@0.3 B3/8@0.27",
+          "str": "D4+G4/1@0.144",
+          "bar": "tempo=84 Em9"
+        },
+        {
+          "call": "B4/2.@0.745 r/4",
+          "lh": "D3/8@0.41;pedal=change B3/8@0.31 F#4/8@0.34 B3/8@0.29 r/8 B3/8@0.28 E4/8@0.31 F#4/8@0.34",
+          "str": "D4+F#4/1@0.156",
+          "bar": "Em9/D"
+        },
+        {
+          "reply": "r/8 E4/8@0.216 E4/8@0.228 F#4/8@0.384 B3/4.@0.591 C4/8@0.408",
+          "lh": "C3/8@0.42;pedal=change G3/8@0.31 r/4 r/8 E3/8@0.27 G3/4@0.3",
+          "str": "B4+D5/1@0.204",
+          "bar": "Cmaj9"
+        },
+        {
+          "reply": "D4/2.@0.602 r/4",
+          "lh": "B2/8@0.4;pedal=change G3/8@0.3 B3/8@0.32 G3/8@0.28 r/8 D3/8@0.27 G3/8@0.31 B3/8@0.34",
+          "str": "B4+D5/2.@0.216 r/4",
+          "bar": "G/B"
+        },
+        {
+          "call": "r/8 B4/8@0.54 B4/8@0.624 A4/8@0.52 G5+C5/4.@0.8;chordVel=0.5 F#5/8@0.348",
+          "lh": "A2/8@0.47;pedal=change E3/8@0.35 C4/8@0.38 E4/8@0.39 C4/4@0.36 G3/8@0.31 C4/8@0.33",
+          "str": "E4+G4/1@0.18",
+          "vc": "A2/1@0.42;(1",
+          "bar": "Am9"
+        },
+        {
+          "call": "E5/4.@0.701 D5/8@0.312 B4/4@0.723 r/4",
+          "lh": "G2/8@0.43;pedal=change E3/8@0.32 B3/8@0.35 D4/8@0.36 r/4 B3/8@0.32 D4/8@0.36",
+          "str": "D4+G4/1@0.144",
+          "vc": "G2/2.@0.408;1) r/4",
+          "bar": "Em7/G"
+        },
+        {
+          "reply": "r/8 E4/8@0.24 E4/8@0.252 F#4/8@0.456 A4/4.@0.8 G4/8@0.55",
+          "lh": "F#2/8@0.43;pedal=change C3/8@0.33 A3/8@0.36 C3/8@0.3 A3/4@0.34 C3/8@0.29 A3/8@0.31",
+          "str": "A4+E5/1@0.192",
+          "vc": "F#2/1@0.324;(1",
+          "bar": "F#m7b5"
+        },
+        {
+          "call": "r/2. A4/8@0.456 B4/8@0.53",
+          "reply": "F#4/4@0.602 E4/4@0.348 D#4/4.@0.55 r/8",
+          "lh": "B2/8@0.42;pedal=change F#3/8@0.32 A3/8@0.34 F#3/8@0.3 B2/4@0.36;pedal=change F#3/8@0.31 A3/8@0.35",
+          "str": "A4+E5/2@0.18 A4+D#5/2@0.192",
+          "vc": "B2/2.@0.468;1) r/4",
+          "bar": "B7sus4 B7@3"
+        }
+      ]
+    },
+    {
+      "id": "closer",
+      "name": "Closer, until the sentence breaks off",
+      "mix": {"lh": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "call": "E5/4.@0.734 D5/8@0.324 E5/4@0.668 G5/4@0.8",
+          "lh": "C3/16@0.44;pedal=change G3/16@0.32 B3/16@0.34 E4/16@0.37 G4/16@0.4 E4/16@0.35 B3/16@0.32 G3/16@0.3 E3/16@0.36 G3/16@0.31 B3/16@0.34 E4/16@0.37 G4/8@0.4 B3/8@0.32",
+          "str": "G4+B4/1@0.18",
+          "vc": "G3/2@0.396;(1 E3/2@0.384",
+          "db": "C2/4.@0.6;pizz C2/8@0.4 G2/4@0.46 r/4",
+          "bar": "Cmaj7"
+        },
+        {
+          "call": "F#5/2.@0.602 r/4",
+          "reply": "r/2 r/8 E4/8@0.252 E4/8@0.264 F#4/8@0.48",
+          "lh": "C3/16@0.42;pedal=change F#3/16@0.32 A3/16@0.35 D4/16@0.38 F#4/16@0.41 D4/16@0.35 A3/16@0.32 F#3/16@0.3 C3/8@0.36 A3/8@0.32 F#3/4@0.31",
+          "str": "F#4+A4/1@0.216",
+          "vc": "A3/2.@0.432 F#3/4@0.36;1)",
+          "db": "C2/4.@0.56 C2/8@0.38 D2/4@0.44 r/4",
+          "bar": "D/C"
+        },
+        {
+          "reply": "A4/4.@0.8 G4/8@0.56 F#4/4@0.602 D4/4@0.602",
+          "lh": "B2/16@0.42;pedal=change F#3/16@0.32 A3/16@0.35 B3/16@0.37 A3/16@0.34 F#3/16@0.31 D3/8@0.33 B2/16@0.38 F#3/16@0.31 A3/16@0.34 B3/16@0.37 A3/8@0.34 F#3/8@0.31",
+          "str": "B4+D5/1@0.228",
+          "vc": "D3/2@0.408;(1 F#3/2@0.408;1)",
+          "db": "B1/4.@0.58 B1/8@0.4 F#2/4@0.48 r/4",
+          "bar": "Bm7"
+        },
+        {
+          "call": "r/8 B4/8@0.69 B4/8@0.756 A4/8@0.679 G#5/4.@0.8 F#5/8@0.49",
+          "reply": "E4/2@0.336 r/2",
+          "lh": "E2/16@0.44;pedal=change B2/16@0.34 E3/16@0.37 G3/16@0.4 B3/16@0.43 G3/16@0.38 E3/16@0.36 B2/16@0.35 E2/16@0.45;pedal=change B2/16@0.36 E3/16@0.39 G#3/16@0.42 B3/16@0.45 D4/16@0.48 B3/8@0.42",
+          "str": "B4+D5/1@0.264",
+          "vc": "G3/2@0.42;(1 G#3/2@0.52",
+          "db": "E2/4.@0.58 E2/8@0.4 E2/4@0.58 B1/4@0.48",
+          "bar": "Em7 E7@3"
+        },
+        {
+          "call": "E5/4.@0.8 D5/8@0.348 C5/4@0.712 B4/4@0.723",
+          "lh": "A2/16@0.48;pedal=change E3/16@0.38 G3/16@0.4 C4/16@0.43 E4/16@0.45 C4/16@0.39 G3/16@0.36 E3/16@0.33 A2/8@0.37 E3/8@0.31 G3/4@0.31",
+          "str": "E4+G4/1@0.18",
+          "vc": "A3/2.@0.456 C4/4@0.396",
+          "db": "A1/4.@0.6 E2/8@0.42 A2/4@0.46 r/4",
+          "bar": "Am9"
+        },
+        {
+          "reply": "r/8 E4/8@0.228 E4/8@0.228 F#4/8@0.372 r/2",
+          "lh": "D3/8@0.38;pedal=change A3/8@0.3 C4/4@0.3 r/2;pedal=up",
+          "str": "F#4+C5/4.@0.204 r/8 B4/2@0.228;(1",
+          "vc": "C4/4.@0.396;1) r/8 r/2",
+          "db": "D2/4@0.52 r/2 D2/4@0.4",
+          "bar": "D9"
+        }
+      ]
+    },
+    {
+      "id": "pause",
+      "name": "Pizzicato: nobody speaks, the line stays open",
+      "mix": {"vn": {"gainDb": -2}, "vc": {"gainDb": 0.5}, "db": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "str": "B4/1@0.144",
+          "vn": "r/8 B4/8@0.288;pizz B4/8@0.324 A4/8@0.3 F#5/4@0.8 r/4",
+          "vc": "r/4 G3/4@0.264;pizz r/4 E3/4@0.228",
+          "db": "C2/4@0.54 r/4 G2/4@0.44 r/4",
+          "bar": "Cmaj7#11"
+        },
+        {
+          "str": "B4/1@0.132",
+          "vn": "r/8 E4/8@0.24 E4/8@0.252 F#4/8@0.24 r/2",
+          "vc": "r/4 A3/4@0.276 r/4 E3/4@0.216",
+          "db": "C2/4@0.5 r/2.",
+          "bar": "F#m7b5/C"
+        },
+        {
+          "str": "B4/1@0.18;1)",
+          "vn": "r/2 r/4 D#4/8@0.228 A4/8@0.276",
+          "vc": "r/4 F#3/4@0.264 A3/4@0.3 r/4",
+          "db": "B1/4@0.5 r/2.",
+          "bar": "ramp=76:1 B7sus4 B7@3"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "The low piano asks, the high one answers",
+      "mix": {"lh": {"gainDb": 1}},
+      "bars": [
+        {
+          "call": "r/2 r/8 D5/8@0.192 F#5/8@0.24 B5/8@0.216",
+          "reply": "r/8 B3/8@0.456 B3/8@0.5 A3/8@0.5 F#4/4.@0.723 E4/8@0.3",
+          "lh": "E2/8@0.56;pedal=down B2/8@0.42 E3/8@0.44 G3/8@0.43 B2/4@0.4 E3/8@0.36 G3/8@0.38",
+          "str": "B4+D5/1@0.264",
+          "vc": "B2/1@0.42;(1;arco",
+          "db": "E2/4.@0.58 E2/8@0.38 B1/4@0.46 r/4",
+          "bar": "tempo=84 Em9"
+        },
+        {
+          "call": "r/4 r/8 B4/8@0.312 D5/8@0.204 E5/8@0.264 F#5/4@0.372",
+          "reply": "B3/2.@0.591 r/4",
+          "lh": "D2/8@0.52;pedal=change B2/8@0.39 F#3/8@0.41 G3/8@0.41 F#3/4@0.37 B2/8@0.33 G3/8@0.35",
+          "str": "F#4+D5/1@0.24",
+          "vc": "B2/2.@0.5;1) r/4",
+          "db": "D2/4.@0.56 D2/8@0.38 B1/4@0.44 r/4",
+          "bar": "Em9/D"
+        },
+        {
+          "call": "r/8 E5/8@0.384 E5/8@0.456 F#5/8@0.42 B4+E4/4.@0.8;chordVel=0.28 C5/8@0.52",
+          "lh": "C2/8@0.52;pedal=change G2/8@0.41 E3/8@0.44 G3/8@0.43 D4/8@0.46 G3/8@0.39 E3/8@0.36 G3/8@0.38",
+          "str": "E4+G4/1@0.192",
+          "vc": "E3/2.@0.468;(1 G3/4@0.456",
+          "db": "C2/4.@0.58 C2/8@0.4 G2/4@0.46 r/4",
+          "bar": "Cmaj9"
+        },
+        {
+          "call": "D5/2.@0.57 r/4",
+          "reply": "r/2 r/8 G3/8@0.396 A3/8@0.432 B3/8@0.444",
+          "lh": "B1/8@0.5;pedal=change G2/8@0.4 D3/8@0.43 G3/8@0.44 B3/8@0.45 G3/8@0.39 D3/4@0.38",
+          "str": "D4+G4/1@0.18",
+          "vc": "G3/2@0.444 D3/2@0.468;1)",
+          "db": "B1/4.@0.58 B1/8@0.4 D2/4@0.48 r/4",
+          "bar": "G/B"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "name": "Both at once, then the last word",
+      "mix": {"vn": {"gainDb": -3}},
+      "bars": [
+        {
+          "call": "r/8 B4/8@0.734 B4/8@0.789 A4/8@0.712 A5/4.@0.712 G5/8@0.8",
+          "reply": "r/8 G4/8@0.53 G4/8@0.58 E4/8@0.288 F#4/4.@0.668 E4/8@0.288",
+          "lh": "A1/16@0.47;pedal=change E2/16@0.36 A2/16@0.38 C3/16@0.4 E3/16@0.42 G3/16@0.43 C4/16@0.45 G3/16@0.39 D2/16@0.45;pedal=change A2/16@0.37 C3/16@0.39 F#3/16@0.41 A3/16@0.43 C4/16@0.44 A3/16@0.39 F#3/16@0.35",
+          "str": "E4+G4/2@0.204 A4+C5/2@0.24",
+          "vn": "r/2 D5/2@0.432;(1;arco",
+          "vc": "C3/2@0.444;(1 C3/2@0.54",
+          "db": "A1/4.@0.56 E2/8@0.4 D2/4@0.49 A1/4@0.44",
+          "bar": "Am9 D9@3"
+        },
+        {
+          "call": "F#5/4.@0.657 E5/8@0.52 D5/2@0.52",
+          "reply": "D4/4.@0.734 C4/8@0.444 B3/2@0.54",
+          "lh": "G1/16@0.41;pedal=change D2/16@0.36 G2/16@0.38 B2/16@0.4 D3/16@0.42 G3/16@0.42 D3/16@0.38 B2/16@0.35 G2/8@0.42 D3/8@0.37 F#3/8@0.38 G3/8@0.36",
+          "str": "F#4+B4/1@0.264",
+          "vn": "B5/1@0.192",
+          "vc": "B2/2.@0.54 D3/4@0.48;1)",
+          "db": "G2/4.@0.5 D2/8@0.4 G2/4@0.44 r/4",
+          "bar": "Gmaj7"
+        },
+        {
+          "reply": "r/4 E4/4@0.348 F#4/4@0.591 A4/4@0.8",
+          "lh": "C2/8@0.46;pedal=change G2/8@0.36 E3/8@0.38 G3/8@0.37 F#2/8@0.42;pedal=change C3/8@0.34 E3/8@0.36 A3/8@0.35",
+          "str": "E4+B4/2@0.216 E4+C5/2@0.252",
+          "vn": "B5/1@0.18",
+          "vc": "E3/2@0.42;(1 C3/2@0.48",
+          "db": "C2/4@0.52 r/4 F#2/4@0.5 r/4",
+          "bar": "Cmaj7 F#m7b5@3"
+        },
+        {
+          "reply": "G4/8@0.56 F#4/8@0.42 E4/4@0.348 D#4/4.@0.48 r/8",
+          "lh": "B2/8@0.41;pedal=change F#3/8@0.32 A3/8@0.34 F#3/8@0.29 B2/4@0.33;pedal=change A3/4@0.3",
+          "str": "E4+A4/2@0.192 D#4+A4/2@0.168",
+          "vn": "B5/2.@0.168;1) r/4",
+          "vc": "B2/2.@0.468;1) r/4",
+          "db": "B1/2@0.46 r/2",
+          "bar": "ramp=78:1 B7sus4 B7@3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Folded Paper Bird",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 76, "key": "Ab major", "timeSig": [4, 4]},
+  "seed": 30376,
+  "form": ["a", "a2", "b", "a3"],
+  "tracks": [
+    {"id": "yq", "name": "Main melody (Yangqin, as a mandolin)", "kind": "notes", "instrument": {"preset": "mandolin", "params": {"brightness": 0.35, "decay": 2.5, "release": 0.2, "pluckPosition": 0.35, "detune": 1}}, "mix": {"gainDb": 1.595, "pan": -0.06, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "y2", "name": "Yangqin, left hammer", "kind": "notes", "instrument": {"preset": "pipa", "params": {"brightness": 0.6, "decay": 4, "release": 0.5, "pluckPosition": 0.24, "body": 0.1}}, "mix": {"gainDb": -1.405, "pan": -0.14, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "fl", "name": "Bamboo flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.05, "release": 0.22, "brightness": 0.4, "breath": 0.18, "vibratoDepth": 11, "vibratoRate": 4.7}}, "mix": {"gainDb": 1.095, "pan": 0.24, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "eh", "name": "Erhu", "kind": "notes", "instrument": {"preset": "erhu", "params": {"attack": 0.09, "release": 0.24, "brightness": 0.42, "glide": 0.09, "noise": 0.05, "vibratoDepth": 22}}, "mix": {"gainDb": -0.405, "pan": -0.3, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "gz", "name": "Guzheng", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.55, "decay": 6, "release": 0.7, "detune": 1}}, "mix": {"gainDb": -2.405, "pan": 0.3, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "vc", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.38, "vibrato": 8}}, "mix": {"gainDb": 0.595, "pan": 0.06, "reverbSend": 0.18, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.8, "preDelayMs": 20, "damping": 0.55, "wet": 0.21},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.35
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: the fold; the flute turns it over, the zither runs",
+      "bars": [
+        {
+          "yq": "Bb4/8@0.65 C5/8@0.6 Eb5/4.@0.76 C5/8@0.56 Bb4/8@0.65 F4/8~@0.64",
+          "y2": "Ab3/4@0.36 Eb4+Eb5/4.@0.42;chordVel=0.38 r/4 F4/8~@0.42",
+          "gz": "Ab2+Eb3/2@0.4;pedal=down;arp=up;chordVel=0.34 r/2",
+          "bar": "Abadd9"
+        },
+        {
+          "yq": "F4/2 r/2",
+          "y2": "F4/4 r/2.",
+          "fl": "r/4 Eb6/8@0.54;(1 C6/8@0.52 Bb5/4@0.66 C6/8@0.54 Eb6/8@0.58",
+          "gz": "Db3/4@0.42;pedal=change Ab3/4@0.34 C4/4@0.32 r/4",
+          "bar": "Dbmaj7"
+        },
+        {
+          "yq": "C5/8@0.56 Eb5/8@0.64 F5/4.@0.8 Eb5/8@0.62 C5/8@0.56 Ab4/8~@0.66",
+          "y2": "r/4 F4+F5/4.@0.42;chordVel=0.42 r/4 Ab4/8~@0.42",
+          "fl": "C6/4@0.44;1) r/2.",
+          "gz": "C3/4@0.42;pedal=change G3/8@0.32 Bb3/8@0.34 r/2",
+          "bar": "Cm7"
+        },
+        {
+          "yq": "Ab4/2 r/2",
+          "y2": "Ab4/4 r/2.",
+          "gz": "r/4;pedal=change Eb5/16@0.72 C5/16@0.6 Bb4/16@0.57 Ab4/16@0.56 F4/8@0.62 Ab4/8@0.68 Bb4+Bb3/4@0.76;chordVel=0.44 v2: F2/4@0.44 C3/4@0.34 F3/2@0.32",
+          "bar": "Fm7"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': the fold opens and climbs to the crest",
+      "bars": [
+        {
+          "yq": "Bb4/8@0.75 C5/8@0.68 F5/16@0.42;acciaccatura Eb5/4.@0.82 C5/8@0.62 Eb5/8@0.7 F5/8~@0.8",
+          "y2": "r/4 Eb4+Eb5/4.@0.44;chordVel=0.42 r/4 F4+F5/8~@0.4;chordVel=0.42",
+          "gz": "Bb2/8@0.46;pedal=change F3/8@0.34 Ab3/8@0.36 C4/8@0.38 Db4/8@0.38 C4/8@0.32 Ab3/8@0.33 F3/8@0.31",
+          "vc": "Bb2/1@0.5;(1",
+          "bar": "Bbm9"
+        },
+        {
+          "yq": "F5/4 Eb5/8@0.66 C5/8@0.58 Ab4/8@0.64 Bb4/8@0.88 C5/4@0.78",
+          "y2": "F4+F5/4 r/4 r/4 C4+C5/4@0.42;chordVel=0.38",
+          "gz": "C3/8@0.46;pedal=change G3/8@0.34 Bb3/8@0.36 Eb4/8@0.36 F3/8@0.44;pedal=change C4/8@0.36 Eb4/8@0.4 Ab4/8@0.44",
+          "vc": "C3/2@0.56 F2/2@0.6",
+          "bar": "Cm7 Fm7@3"
+        },
+        {
+          "yq": "Eb5/8@0.8 F5/8@0.88 Ab5/4.@1 F5/8@0.76 Eb5/8@0.68 C5/8~@0.72",
+          "y2": "Eb4/8@0.5 F4/8@0.54 Ab4+Ab5/4.@0.62;chordVel=0.52 F4/8@0.46 Eb4/8@0.42 C4/8~@0.42",
+          "gz": "Db3+Ab3+F4/4.@0.54;pedal=change;arp=up;chordVel=0.46,0.46 Ab3/8@0.36 C4/8@0.38 F4/8@0.4 C4/8@0.34 Ab3/8@0.32",
+          "vc": "Db3/1@0.72",
+          "bar": "Dbmaj9"
+        },
+        {
+          "yq": "C5/4 Bb4/8@0.75 Bb4/32@0.3 Bb4/32@0.28 Bb4/32@0.34 Bb4/32@0.31 Bb4/32@0.38 Bb4/32@0.33 Bb4/32@0.34 Bb4/32@0.28 r/8 r/4",
+          "y2": "C4/4 Bb3/2@0.38 r/4",
+          "gz": "Eb3/8@0.44;pedal=change Bb3/8@0.34 Db4/8@0.36 Ab3/8@0.32 Bb3/16@0.36;pedal=change C4/16@0.38 Eb4/16@0.41 F4/16@0.44 G4/16@0.48 Bb4/16@0.52 C5/16@0.56 Eb5/16@0.6",
+          "vc": "Eb3/2.@0.56;1) r/4",
+          "bar": "Eb7sus4 Eb7@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the flute stretches the fold; G flat, then F flat",
+      "mix": {"fl": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "yq": "r/4 C5/8@0.32;3:2/8 Ab4/8@0.3 F4/8@0.3 r/4 F4/8@0.3;3:2/8 Ab4/8@0.32 C5/8@0.32",
+          "fl": "Eb5/4@0.6;(1 F5/4@0.68 Ab5/4.@0.8 Bb5/8@0.68",
+          "eh": "r/2 Ab4/2@0.46;(1",
+          "vc": "F2/1@0.6;(1",
+          "bar": "Fm7"
+        },
+        {
+          "yq": "Db5/8@0.33;3:2/8 Bb4/8@0.33 Gb4/8@0.3 r/4 r/4 Gb4/8@0.31;3:2/8 Ab4/8@0.32 C5/8@0.32",
+          "fl": "Eb6/16@0.6;acciaccatura Db6/4.@0.88 Bb5/8@0.7 Ab5/4@0.74 Gb5/4@0.64;1)",
+          "eh": "Gb4/4.@0.56 Ab4/8@0.46 Gb4/2@0.54",
+          "gz": "r/2 Ab2+Gb3+C4/2@0.42;pedal=change;arp=up;chordVel=0.36,0.36",
+          "vc": "Eb3/2@0.58 Ab2/2@0.58",
+          "bar": "Ebm7 Ab7@3"
+        },
+        {
+          "yq": "C5/8@0.33;3:2/8 Ab4/8@0.31 F4/8@0.31 r/4 Bb4/8@0.63 C5/8@0.54 Eb5/4@0.64",
+          "y2": "r/2 r/4 Eb4+Eb5/4@0.36;chordVel=0.36",
+          "fl": "F5/4@0.62;(1 Ab5/4@0.74 C6/2@0.92",
+          "eh": "F4/4.@0.56 Eb4/8@0.46 F4/2@0.52",
+          "gz": "Db3+Ab3+F4/2@0.44;pedal=change;arp=up;chordVel=0.36,0.36 r/2",
+          "vc": "Db3/1@0.6",
+          "bar": "Dbmaj7"
+        },
+        {
+          "yq": "r/4 Bb4/8@0.35;3:2/8 Ab4/8@0.31 E4/8@0.31 r/2",
+          "fl": "Bb5/4.@0.74 Ab5/8@0.6 Eb5/2@0.54;1)",
+          "eh": "E4/2@0.58 Eb4/2@0.46;1)",
+          "gz": "Db3+Ab3+E4/2@0.42;pedal=change;arp=up;chordVel=0.36,0.38 Eb3/8@0.4;pedal=change Bb3/8@0.38 Db4/8@0.42 Ab4/8@0.48",
+          "vc": "Db3/2@0.54 Eb3/4@0.5;1) r/4",
+          "bar": "tempoAt=96:73,144:69 Dbm6 Eb7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A: both wings at once; the last fold stays open",
+      "mix": {"fl": {"gainDb": 1}},
+      "bars": [
+        {
+          "yq": "Bb4/8@0.9 C5/8@0.8 F5/16@0.5;acciaccatura Eb5/4.@0.96 C5/16@0.68 Eb5/16@0.72 Bb4/8@0.83 F4/8~@0.76",
+          "y2": "Bb3/8@0.46 C4/8@0.5 Eb4+Eb5/4.@0.56;chordVel=0.5 C4/8@0.44 Bb3/8@0.42 F3/8~@0.46",
+          "fl": "Eb6/8@0.6;(1 C6/8@0.58 Bb5/4.@0.7 C6/8@0.6 Eb6/8@0.66 C6/8~@0.64",
+          "gz": "Ab2/8@0.52;pedal=change Eb3/8@0.38 Ab3/8@0.4 C4/8@0.42 Eb4/8@0.42 C4/8@0.37 Ab3/8@0.36 Eb3/8@0.34",
+          "vc": "Ab2/2.@0.7;(1 Eb3/4@0.58",
+          "bar": "tempo=76 Abadd9"
+        },
+        {
+          "yq": "F4/2 r/2",
+          "y2": "F3/4 r/2.",
+          "fl": "C6/4.;1) r/8 r/2",
+          "eh": "r/2 F4/4.@0.4;(1 Eb4/8@0.36",
+          "gz": "r/4;pedal=change F5/16@0.7 Eb5/16@0.64 C5/16@0.58 Bb4/16@0.55 Ab4/8@0.62 Bb4/8@0.64 C5+C4/4@0.68;chordVel=0.44 v2: Db3/4@0.46 Ab3/4@0.34 F3/2@0.32",
+          "vc": "Db3/1@0.62",
+          "bar": "Dbmaj7"
+        },
+        {
+          "yq": "Bb4/8@0.68 C5/8@0.6 Eb5/4.@0.7 C5/8@0.5 Eb5/8@0.54 F5/8~@0.6",
+          "y2": "r/4 Eb4+Eb5/4.@0.38;chordVel=0.36 r/4 F4+F5/8~@0.36;chordVel=0.34",
+          "eh": "Db4/1@0.42",
+          "gz": "Bb2+F3+Ab3/2@0.42;pedal=change;arp=up;chordVel=0.34,0.34 Eb3+Bb3+Ab4/2@0.4;pedal=change;arp=up;chordVel=0.34,0.34",
+          "vc": "Bb2/2@0.54 Eb3/2@0.5",
+          "bar": "tempoAt=96:72,144:68 Bbm9 Eb7sus4@3"
+        },
+        {
+          "yq": "F5/4 Ab5/2@0.54",
+          "y2": "F4+F5/4 Ab4+Ab5/2@0.38;chordVel=0.36",
+          "fl": "r/4 C6/2@0.38",
+          "eh": "C4/2@0.36;1) r/4",
+          "gz": "Ab2+Eb3/4@0.42;pedal=change;arp=up;chordVel=0.34 C4/8@0.34 Eb4/8@0.36 Bb4/4@0.38",
+          "vc": "Ab2/2.@0.5;1)",
+          "bar": "partial=144 tempo=64 Abadd9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "minor": 1,
+  "synth": 1,
+  "meta": {
+    "title": "Grandfather's Clock",
+    "description": "AI transcription — two independent readings agree; public-domain print: Grandfather's Clock (New York: C. M. Cady, 1876), pp. 3–5; scan: Library of Congress, American Sheet Music 2023825170.",
+    "authors": [{"name": "Henry Clay Work", "role": "composer"}],
+    "licenseText": "Public domain",
+    "source": "https://www.loc.gov/item/2023825170/",
+    "transcription": {
+      "edition": "Grandfather's Clock, song and chorus, words and music by Henry C. Work, C. M. Cady, New York, 1876, pp. 3-5; Library of Congress, American Sheet Music 2023825170, public domain. Transcribed by AI from public-domain prints (two readings, differences settled against the print); single print, not cross-checked.",
+      "deviations": [
+        {"kind": "approximated", "part": "Tenor", "measure": 0, "what": "transposing instrument converted to sounding MIDI pitches", "explained": "harmless by rule: written pitches stored at the pitch they sound (owner-delegated rule, 2026-10-24)"},
+        {"kind": "approximated", "part": "Voice (solo; Soprano in the chorus)", "measure": 0, "what": "event timing rounded or clipped to notation grid", "explained": "the voices' whole-bar rest in the one-beat pickup bar 0 is written with a full 4/4 duration and is clipped to the pickup's length; the voices rest throughout the pickup; no pitch, onset or duration changes"},
+        {"kind": "approximated", "part": "Alto", "measure": 0, "what": "event timing rounded or clipped to notation grid", "explained": "the voices' whole-bar rest in the one-beat pickup bar 0 is written with a full 4/4 duration and is clipped to the pickup's length; the voices rest throughout the pickup; no pitch, onset or duration changes"},
+        {"kind": "approximated", "part": "Tenor", "measure": 0, "what": "event timing rounded or clipped to notation grid", "explained": "the voices' whole-bar rest in the one-beat pickup bar 0 is written with a full 4/4 duration and is clipped to the pickup's length; the voices rest throughout the pickup; no pitch, onset or duration changes"},
+        {"kind": "approximated", "part": "Bass", "measure": 0, "what": "event timing rounded or clipped to notation grid", "explained": "the voices' whole-bar rest in the one-beat pickup bar 0 is written with a full 4/4 duration and is clipped to the pickup's length; the voices rest throughout the pickup; no pitch, onset or duration changes"},
+        {"kind": "approximated", "part": "Voice, Alto, Tenor, Bass", "what": "the voices are sung by the choir preset; 'In exact time' is played at 100 quarter-note BPM", "explained": "the print gives no metronome mark; the library's usual voice preset, as for Happy Birthday to You; no note changes"},
+        {"kind": "corrected", "part": "Voice, Alto, Tenor, Bass", "measure": 4, "what": "bars 4, 5 and 21: the printed short bars (3, 1 and 3 beats, at the double bars before the verse and the chorus) had the resting voices' whole-bar rests written with a full 4/4 duration; those rests are set to the bar's printed length", "explained": "only the whole-bar rests' durations change (classb/fix_measure_rests.py asserts the file is otherwise identical); without it the importer read these bars as full 4/4 bars and played a silent beat, or three, in each"}
+      ],
+      "record": "https://github.com/gladoffice/gladoffice/blob/main/packages/music-library/classical/classical-work-clock.repairs.json"
+    }
+  },
+  "global": {"bpm": 100, "key": "Bb major", "timeSig": [4, 4]},
+  "lyrics": {"default": "en", "versions": {"en": {"lang": "en"}}},
+  "seed": 1,
+  "form": ["score"],
+  "tracks": [
+    {"id": "track1", "name": "Voice", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.22, "release": 0.45, "detune": 6, "vibratoDepth": 7, "vibratoRate": 5.2, "breath": 0.025, "tone": 1}}, "mix": {"gainDb": 0, "pan": -0.4, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "track2", "name": "Alto", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.22, "release": 0.45, "detune": 6, "vibratoDepth": 7, "vibratoRate": 5.2, "breath": 0.025, "tone": 1}}, "mix": {"gainDb": -1.5, "pan": -0.2, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "track3", "name": "Tenor", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.22, "release": 0.45, "detune": 6, "vibratoDepth": 7, "vibratoRate": 5.2, "breath": 0.025, "tone": 1}}, "mix": {"gainDb": -1.5, "pan": 0, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "track4", "name": "Bass", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.22, "release": 0.45, "detune": 6, "vibratoDepth": 7, "vibratoRate": 5.2, "breath": 0.025, "tone": 1}}, "mix": {"gainDb": -1.5, "pan": 0.2, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "track5", "name": "Right hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.5, "decay": 1, "release": 0.3, "stretch": 1}}, "mix": {"gainDb": -1, "pan": 0.5, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "track6", "name": "Left hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.5, "decay": 1, "release": 0.3, "stretch": 1}}, "mix": {"gainDb": -1, "pan": 0.3, "reverbSend": 0.3, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.66, "preDelayMs": 20, "damping": 0, "wet": 0.9},
+    "driveDb": 1.58,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "score",
+      "name": "Grandfather's Clock",
+      "bars": [
+        {
+          "track1": "r/4",
+          "track2": "r/4",
+          "track3": "r/4",
+          "track4": "r/4",
+          "track5": "F4/4",
+          "track6": "r/4",
+          "bar": "partial=48"
+        },
+        {
+          "track1": "r/1",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "Bb4/4 A4/8 Bb4/8 C5/4 Bb4/8 C5/8",
+          "track6": "Bb2/8 D3/8 F3/8 Bb3/8 A2/8 C3/8 F3/8 A3/8",
+          "bar": ""
+        },
+        {
+          "track1": "r/1",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "D5/4 Eb5/8. D5/16 G4/4 C5/4",
+          "track6": "Bb2/8 D3/8 F3/8 Bb3/8 Eb2/8 Bb2/8 Eb3/8 G3/8",
+          "bar": ""
+        },
+        {
+          "track1": "r/1",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "Bb4/8 D4/16 F4/16 Bb4/8 D5/8 A4/8 C4/16 F4/16 A4/8 C5/8",
+          "track6": "F2+F3/2 F2+F3/2",
+          "bar": ""
+        },
+        {
+          "track1": "r/2.",
+          "track2": "r/2.",
+          "track3": "r/2.",
+          "track4": "r/2.",
+          "track5": "Bb4/8 D4/16 F4/16 Bb4/8 D5/8 Bb4/4",
+          "track6": "Bb1+Bb2/2.",
+          "bar": "partial=144 xml[track1]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track2]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track3]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track4]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track5]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track6]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>}"
+        },
+        {
+          "track1": "F4/4;lyric[en]=My;lyric[en]2=In;lyric[en]3=My;lyric[en]4=It",
+          "track2": "r/4",
+          "track3": "r/4",
+          "track4": "r/4",
+          "track5": "r/4",
+          "track6": "r/4",
+          "bar": "partial=48"
+        },
+        {
+          "track1": "Bb4/4;lyric[en]=grand-;lyric[en]2=watch-;lyric[en]3=grand-;lyric[en]4=rang A4/8;lyric[en]=-fa-;lyric[en]2=-ing;lyric[en]3=-fath-;lyric[en]4=an Bb4/8;lyric[en]=-ther's;lyric[en]2=its;lyric[en]3=-er;lyric[en]4=a- C5/4;lyric[en]=clock;lyric[en]2=pen-;lyric[en]3=said;lyric[en]4=-larm Bb4/8;lyric[en]=was;lyric[en]2=-du-;lyric[en]3=that;lyric[en]4=in C5/8;lyric[en]=too;lyric[en]2=-lum;lyric[en]3=of;lyric[en]4=the",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "r/8 F3+Bb3+F4/8 r/8 F3+Bb3+F4/8 r/8 A3+C4+F4/8 r/8 A3+C4+F4/8",
+          "track6": "D2+D3/4 D2+D3/4 F2+F3/4 F2+F3/4",
+          "bar": ""
+        },
+        {
+          "track1": "D5/4;lyric[en]=large;lyric[en]2=swing;lyric[en]3=those;lyric[en]4=dead Eb5/8.;lyric[en]=for;lyric[en]2=to;lyric[en]3=he;lyric[en]4=of D5/16;lyric[en]=the;lyric[en]2=and;lyric[en]3=could;lyric[en]4=the G4/4;lyric[en]=shelf.—;lyric[en]2={fro,};lyric[en]3=hire.;lyric[en]4=night— C5/8;lyric[en]=So;lyric[en]2=Ma-;lyric[en]3=Not;lyric[en]4=An C5/8;lyric[en]=it;lyric[en]2=-ny;lyric[en]3=a;lyric[en]4=a-",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "r/8 Bb3+D4+F4/8 r/8 Bb3+D4+F4/8 r/8 Bb3+Eb4+G4/8 r/8 Eb4+G4/8",
+          "track6": "Bb1+Bb2/4 Bb1+Bb2/4 Eb2+Eb3/4 C2+C3/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/4;lyric[en]=stood;lyric[en]2=hours;lyric[en]3=ser-;lyric[en]4=-larm Bb4/8;lyric[en]=nine-;lyric[en]2=had;lyric[en]3=-vant;lyric[en]4=that Bb4/8;lyric[en]=-ty;lyric[en]2=he;lyric[en]3=so;lyric[en]4=for A4/4;lyric[en]=years;lyric[en]2=spent;lyric[en]3=faith-;lyric[en]4=years A4/8;lyric[en]=on;lyric[en]2=while;lyric[en]3=-ful;lyric[en]4=had A4/8;lyric[en]=the;lyric[en]2=a;lyric[en]3=he;lyric[en]4=been",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "r/8 Bb3+D4+F4/8 Bb3+D4+F4/8 Bb3+D4+F4/8 r/8 A3+C4+Eb4+F4/8 A3+C4+Eb4+F4/8 A3+C4+Eb4+F4/8",
+          "track6": "F2+F3/2 F2+F3/2",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/2.;lyric[en]={floor;};lyric[en]2={boy;};lyric[en]3={found;};lyric[en]4={dumb;} F4/8;lyric[en]=It;lyric[en]2=And;lyric[en]3=For;lyric[en]4=And F4/8;lyric[en]=was;lyric[en]2=in;lyric[en]3=it;lyric[en]4=we",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "r/8 Bb3+D4+F4/8 Bb3+D4+F4/8 Bb3+D4+F4/8 Bb3+D4+F4/4 r/4",
+          "track6": "Bb1+Bb2/2. r/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/4;lyric[en]=tall-;lyric[en]2=child-;lyric[en]3=wast-;lyric[en]4=knew A4/8;lyric[en]=-er;lyric[en]2=-hood;lyric[en]3=-ed;lyric[en]4=that Bb4/8;lyric[en]=by;lyric[en]2=and;lyric[en]3=no;lyric[en]4=his C5/4;lyric[en]=half;lyric[en]2=man-;lyric[en]3={time,};lyric[en]4=spir- Bb4/8;lyric[en]=than;lyric[en]2=-hood;lyric[en]3=and;lyric[en]4=-it C5/8;lyric[en]=the;lyric[en]2=the;lyric[en]3=had;lyric[en]4=was",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "r/8 F3+Bb3+F4/8 r/8 F3+Bb3+F4/8 r/8 A3+C4+F4/8 r/8 A3+C4+F4/8",
+          "track6": "D2+D3/4 D2+D3/4 F2+F3/4 F2+F3/4",
+          "bar": ""
+        },
+        {
+          "track1": "D5/4;lyric[en]=old;lyric[en]2=clock;lyric[en]3=but;lyric[en]4=plum- Eb5/8.;lyric[en]=man;lyric[en]2=seemed;lyric[en]3=one;lyric[en]4=-ing D5/16;lyric[en]=him-;lyric[en]2=to;lyric[en]3=de-;lyric[en]4=for G4/4;lyric[en]=-{self,};lyric[en]2=know;lyric[en]3=-sire—;lyric[en]4=flight— C5/8;lyric[en]=Though;lyric[en]2=And;lyric[en]3=At;lyric[en]4=That C5/8;lyric[en]=it;lyric[en]2=to;lyric[en]3=the;lyric[en]4=his",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "r/8 Bb3+D4+F4/8 r/8 Bb3+D4+F4/8 r/8 Bb3+Eb4+G4/8 r/8 Eb4+G4/8",
+          "track6": "Bb1+Bb2/4 Bb1+Bb2/4 Eb2+Eb3/4 C2+C3/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/4;lyric[en]=weighed;lyric[en]2=share;lyric[en]3=close;lyric[en]4=hour Bb4/8;lyric[en]=not;lyric[en]2=both;lyric[en]3=of;lyric[en]4=of Bb4/8;lyric[en]=a;lyric[en]2=his;lyric[en]3=each;lyric[en]4=de- A4/8;lyric[en]=pen-;lyric[en]2=grief;lyric[en]3=week;lyric[en]4=-par- A4/8;lyric[en]=-ny-;lyric[en]2=and;lyric[en]3=to;lyric[en]4=-ture A4/4;lyric[en]=-weight;lyric[en]2=his;lyric[en]3=be;lyric[en]4=had",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "r/8 Bb3+D4+F4/8 Bb3+D4+F4/8 Bb3+D4+F4/8 r/8 A3+C4+Eb4+F4/8 A3+C4+Eb4+F4/8 A3+C4+Eb4+F4/8",
+          "track6": "F2+F3/2 F2+F3/2",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/2.;lyric[en]=more.;lyric[en]2=joy.;lyric[en]3=wound.;lyric[en]4=come. Bb4/8;lyric[en]=It;lyric[en]2=For;lyric[en]3=And;lyric[en]4=Still D5/8;lyric[en]=was;lyric[en]2=it;lyric[en]3=it;lyric[en]4=the",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "r/8 Bb3+D4+F4/8 Bb3+D4+F4/8 Bb3+D4+F4/8 Bb3+D4+F4/4 r/4",
+          "track6": "Bb1+Bb2/2. r/4",
+          "bar": ""
+        },
+        {
+          "track1": "F5/4;lyric[en]=bought;lyric[en]2=struck;lyric[en]3=kept;lyric[en]4=clock D5/8.;lyric[en]=on;lyric[en]2=twen-;lyric[en]3=in;lyric[en]4=kept C5/16;lyric[en]=the;lyric[en]2=-ty-;lyric[en]3=its;lyric[en]4=the Bb4/4;lyric[en]=morn;lyric[en]2=-four;lyric[en]3=place—;lyric[en]4={time,} A4/8;lyric[en]=of;lyric[en]2=when;lyric[en]3=not;lyric[en]4=with Bb4/8;lyric[en]=the;lyric[en]2=he;lyric[en]3=a;lyric[en]4=a",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "r/8 Bb3/8 D4/8 F4/8 r/8 D4/8 F4/8 Bb4/8",
+          "track6": "Bb1+Bb2/2 Bb1+Bb2/2",
+          "bar": ""
+        },
+        {
+          "track1": "C5/8;lyric[en]=day;lyric[en]2=en-;lyric[en]3=frown;lyric[en]4=soft Bb4/8;lyric[en]=that;lyric[en]2=-tered;lyric[en]3=up-;lyric[en]4=and A4/8;lyric[en]=he;lyric[en]2=at;lyric[en]3=-on;lyric[en]4=muf- G4/8;lyric[en]=was;lyric[en]2=the;lyric[en]3=its;lyric[en]4=-fled F4/4;lyric[en]=born.;lyric[en]2=door.;lyric[en]3={face,};lyric[en]4={chime,} Bb4/8;lyric[en]=And;lyric[en]2=With;lyric[en]3=And;lyric[en]4=As D5/8;lyric[en]=was;lyric[en]2=a;lyric[en]3=its;lyric[en]4=we",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "r/8 F4/8 A4/8 C5/8 A4/8 F4/8 r/4",
+          "track6": "F2+F3/2. r/4",
+          "bar": ""
+        },
+        {
+          "track1": "F5/4;lyric[en]=al-;lyric[en]2=bloom-;lyric[en]3=hands;lyric[en]4=si- D5/8.;lyric[en]=-ways;lyric[en]2=-ing;lyric[en]3=nev-;lyric[en]4=-lent- C5/16;lyric[en]=his;lyric[en]2=and;lyric[en]3=-er;lyric[en]4=-ly Bb4/4;lyric[en]=treas-;lyric[en]2=beau-;lyric[en]3=hung;lyric[en]4=stood A4/8;lyric[en]=-ure;lyric[en]2=-ti-;lyric[en]3=by;lyric[en]4=by Bb4/8;lyric[en]=and;lyric[en]2=-ful;lyric[en]3=its;lyric[en]4=his",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "r/8 Bb3/8 D4/8 F4/8 r/8 D4/8 F4/8 Bb4/8",
+          "track6": "Bb1+Bb2/2 Bb1+Bb2/2",
+          "bar": ""
+        },
+        {
+          "track1": "C5/2.;lyric[en]={pride;};lyric[en]2={bride;};lyric[en]3={side;};lyric[en]4={side;} F4/8;lyric[en]=But;lyric[en]2=But;lyric[en]3=But;lyric[en]4=But F4/8;lyric[en]=it;lyric[en]2=it;lyric[en]3=it;lyric[en]4=it",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "r/8 F4/8 A4/8 C5/8 A4/8 F4/8 r/4",
+          "track6": "F2+F3/2. r/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/8;staccatissimo;lyric[en]=stopp'd;lyric[en]2=stopp'd;lyric[en]3=stopp'd;lyric[en]4=stopp'd r/8 r/4 C5/8;staccatissimo;lyric[en]=short—;lyric[en]2=short—;lyric[en]3=short—;lyric[en]4=short— r/8 r/4",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "F3+Bb3+F4/8;staccatissimo r/8 r/4 A3+C4+F4/8;staccatissimo r/8 r/4",
+          "track6": "D2+D3/8;staccatissimo r/8 r/4 F2+F3/8;staccatissimo r/8 r/4",
+          "bar": ""
+        },
+        {
+          "track1": "D5/16;lyric[en]=nev-;lyric[en]2=nev-;lyric[en]3=nev-;lyric[en]4=nev- D5/16;lyric[en]=-er;lyric[en]2=-er;lyric[en]3=-er;lyric[en]4=-er D5/8;lyric[en]=to;lyric[en]2=to;lyric[en]3=to;lyric[en]4=to Eb5/8.;lyric[en]=go;lyric[en]2=go;lyric[en]3=go;lyric[en]4=go D5/16;lyric[en]=a-;lyric[en]2=a-;lyric[en]3=a-;lyric[en]4=a- G4/4;lyric[en]=-gain—;lyric[en]2=-gain—;lyric[en]3=-gain—;lyric[en]4=-gain— C5/8;lyric[en]=When;lyric[en]2=When;lyric[en]3=When;lyric[en]4=When C5/8;lyric[en]=the;lyric[en]2=the;lyric[en]3=the;lyric[en]4=the",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "r/8 Bb3+D4+F4/8 r/8 Bb3+D4+F4/8 r/8 Bb3+Eb4+G4/8 r/8 Eb4+G4/8",
+          "track6": "Bb1+Bb2/4 Bb1+Bb2/4 Eb2+Eb3/4 C2+C3/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/2;lyric[en]=old;lyric[en]2=old;lyric[en]3=old;lyric[en]4=old A4/2;lyric[en]=man;lyric[en]2=man;lyric[en]3=man;lyric[en]4=man",
+          "track2": "r/1",
+          "track3": "r/1",
+          "track4": "r/1",
+          "track5": "r/8 Bb3+D4+F4/8 Bb3+D4+F4/8 Bb3+D4+F4/8 r/8 A3+C4+Eb4+F4/8 A3+C4+Eb4+F4/8 A3+C4+Eb4+F4/8",
+          "track6": "F2+F3/2 F2+F3/2",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/2.;lyric[en]=died.;lyric[en]2=died.;lyric[en]3=died.;lyric[en]4=died.",
+          "track2": "r/2.",
+          "track3": "r/2.",
+          "track4": "r/2.",
+          "track5": "r/8 Bb3+D4+F4/8 Bb3+D4+F4/8 Bb3+D4+F4/8 Bb3+D4+F4/4",
+          "track6": "Bb1+Bb2/2.",
+          "bar": "partial=144 xml[track1]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track2]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track3]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track4]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track5]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track6]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>}"
+        },
+        {
+          "track1": "F4/8;words={In exact time.};lyric[en]=Nine- F4/8;lyric[en]=-ty",
+          "track2": "F4/8;words={In exact time.};lyric[en]=Nine- F4/8;lyric[en]=-ty",
+          "track3": "F4/8;words={In exact time.};lyric[en]=Nine- F4/8;lyric[en]=-ty",
+          "track4": "F3/8;words={In exact time.};lyric[en]=Nine- F3/8;lyric[en]=-ty",
+          "track5": "r/4;words={In exact time.}",
+          "track6": "r/4",
+          "bar": "partial=48"
+        },
+        {
+          "track1": "Bb4/4;lyric[en]={years,} F4/8;lyric[en]=with- F4/8;lyric[en]=-out G4/8;lyric[en]=slum- F4/8;lyric[en]=-ber- F4/4;lyric[en]=-ing",
+          "track2": "D4/4;lyric[en]={years,} D4/8;lyric[en]=with- D4/8;lyric[en]=-out Eb4/8;lyric[en]=slum- D4/8;lyric[en]=-ber- D4/4;lyric[en]=-ing",
+          "track3": "F4/4;lyric[en]={years,} Bb4/8;lyric[en]=with- Bb4/8;lyric[en]=-out Bb4/8;lyric[en]=slum- Bb4/8;lyric[en]=-ber- Bb4/4;lyric[en]=-ing",
+          "track4": "Bb2/4;lyric[en]={years,} Bb2/8;lyric[en]=with- Bb2/8;lyric[en]=-out Bb2/8;lyric[en]=slum- Bb2/8;lyric[en]=-ber- Bb2/4;lyric[en]=-ing",
+          "track5": "r/4 Bb3+D4+F4/4 r/4 Bb3+D4+F4/4",
+          "track6": "Bb1+Bb2/4 r/4 Bb1+Bb2/4 r/4",
+          "bar": ""
+        },
+        {
+          "track1": "D4/4;lyric[en]={(tick,} F4/4;lyric[en]={tick,} D4/4;lyric[en]={tick,} F4/8;lyric[en]=tick). F4/8;lyric[en]=His",
+          "track2": "Bb3/4;lyric[en]={(tick,} D4/4;lyric[en]={tick,} Bb3/4;lyric[en]={tick,} D4/8;lyric[en]=tick). F4/8;lyric[en]=His",
+          "track3": "Bb4/4;lyric[en]={(tick,} Bb4/4;lyric[en]={tick,} Bb4/4;lyric[en]={tick,} Bb4/8;lyric[en]=tick). F4/8;lyric[en]=His",
+          "track4": "r/2 r/4 r/8 F3/8;lyric[en]=His",
+          "track5": "r/4 Bb3+D4+F4/4 r/4 Bb3+D4+F4/4",
+          "track6": "Bb1+Bb2/4 r/4 Bb1+Bb2/4 r/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/4;lyric[en]=life- F4/8;lyric[en]=-sec- F4/8;lyric[en]=-onds G4/8;lyric[en]=num- F4/8;lyric[en]=-ber- F4/4;lyric[en]=-ing",
+          "track2": "D4/4;lyric[en]=life- D4/8;lyric[en]=-sec- D4/8;lyric[en]=-onds Eb4/8;lyric[en]=num- D4/8;lyric[en]=-ber- D4/4;lyric[en]=-ing",
+          "track3": "F4/4;lyric[en]=life- Bb4/8;lyric[en]=-sec- Bb4/8;lyric[en]=-onds Bb4/8;lyric[en]=num- Bb4/8;lyric[en]=-ber- Bb4/4;lyric[en]=-ing",
+          "track4": "Bb2/4;lyric[en]=life- Bb2/8;lyric[en]=-sec- Bb2/8;lyric[en]=-onds Bb2/8;lyric[en]=num- Bb2/8;lyric[en]=-ber- Bb2/4;lyric[en]=-ing",
+          "track5": "r/4 Bb3+D4+F4/4 r/4 Bb3+D4+F4/4",
+          "track6": "Bb1+Bb2/4 r/4 Bb1+Bb2/4 r/4",
+          "bar": ""
+        },
+        {
+          "track1": "D4/4;lyric[en]={(tick,} F4/4;lyric[en]={tick,} D4/4;lyric[en]={tick,} F4/8;lyric[en]={tick),} F4/8;lyric[en]=It",
+          "track2": "Bb3/4;lyric[en]={(tick,} D4/4;lyric[en]={tick,} Bb3/4;lyric[en]={tick,} D4/8;lyric[en]={tick),} F4/8;lyric[en]=It",
+          "track3": "Bb4/4;lyric[en]={(tick,} Bb4/4;lyric[en]={tick,} Bb4/4;lyric[en]={tick,} Bb4/8;lyric[en]={tick),} F4/8;lyric[en]=It",
+          "track4": "r/2 r/4 r/8 F3/8;lyric[en]=It",
+          "track5": "r/4 Bb3+D4+F4/4 r/4 Bb3+D4+F4/4",
+          "track6": "Bb1+Bb2/4 r/4 Bb1+Bb2/4 r/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/8;staccatissimo;lyric[en]=stopp'd r/8 r/4 C5/8;staccatissimo;lyric[en]=short— r/8 r/4",
+          "track2": "F4/8;staccatissimo;lyric[en]=stopp'd r/8 r/4 F4/8;staccatissimo;lyric[en]=short— r/8 r/4",
+          "track3": "Bb4/8;staccatissimo;lyric[en]=stopp'd r/8 r/4 A4/8;staccatissimo;lyric[en]=short— r/8 r/4",
+          "track4": "D3/8;staccatissimo;lyric[en]=stopp'd r/8 r/4 F3/8;staccatissimo;lyric[en]=short— r/8 r/4",
+          "track5": "F3+Bb3+F4/8;staccatissimo r/8 r/4 A3+C4+F4/8;staccatissimo r/8 r/4",
+          "track6": "D2+D3/8;staccatissimo r/8 r/4 F2+F3/8;staccatissimo r/8 r/4",
+          "bar": ""
+        },
+        {
+          "track1": "D5/16;lyric[en]=nev- D5/16;lyric[en]=-er D5/8;lyric[en]=to Eb5/8.;lyric[en]=go D5/16;lyric[en]=a- G4/4;lyric[en]=-gain— C5/8;lyric[en]=When C5/8;lyric[en]=the",
+          "track2": "F4/16;lyric[en]=nev- F4/16;lyric[en]=-er F4/8;lyric[en]=to G4/8.;lyric[en]=go F4/16;lyric[en]=a- Eb4/4;lyric[en]=-gain— G4/8;lyric[en]=When G4/8;lyric[en]=the",
+          "track3": "Bb4/16;lyric[en]=nev- Bb4/16;lyric[en]=-er Bb4/8;lyric[en]=to Bb4/8.;lyric[en]=go Bb4/16;lyric[en]=a- Bb4/4;lyric[en]=-gain— Eb5/8;lyric[en]=When Eb5/8;lyric[en]=the",
+          "track4": "Bb2/16;lyric[en]=nev- Bb2/16;lyric[en]=-er Bb2/8;lyric[en]=to Bb2/8.;lyric[en]=go Bb2/16;lyric[en]=a- Eb3/4;lyric[en]=-gain— C3/8;lyric[en]=When C3/8;lyric[en]=the",
+          "track5": "r/8 Bb3+D4+F4/8 r/8 Bb3+D4+F4/8 r/8 Bb3+Eb4+G4/8 r/8 Eb4+G4/8",
+          "track6": "Bb1+Bb2/4 Bb1+Bb2/4 Eb2+Eb3/4 C2+C3/4",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/2;lyric[en]=old A4/2;lyric[en]=man",
+          "track2": "F4/2;lyric[en]=old F4/2;lyric[en]=man",
+          "track3": "D5/2;lyric[en]=old C5/2;lyric[en]=man",
+          "track4": "F3/2;lyric[en]=old F3/2;lyric[en]=man",
+          "track5": "r/8 Bb3+D4+F4/8 Bb3+D4+F4/8 Bb3+D4+F4/8 r/8 A3+C4+Eb4+F4/8 A3+C4+Eb4+F4/8 A3+C4+Eb4+F4/8",
+          "track6": "F2+F3/2 F2+F3/2",
+          "bar": ""
+        },
+        {
+          "track1": "Bb4/2.;lyric[en]=died.",
+          "track2": "F4/2.;lyric[en]=died.",
+          "track3": "D5/2.;lyric[en]=died.",
+          "track4": "Bb2/2.;lyric[en]=died.",
+          "track5": "r/8 Bb3+D4+F4/8 Bb3+D4+F4/8 Bb3+D4+F4/8 Bb3+D4+F4/4",
+          "track6": "Bb1+Bb2/2.",
+          "bar": "partial=144 xml[track1]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track2]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track3]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track4]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track5]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>} xml[track6]@144={<barline location=\"right\"><bar-style>light-heavy</bar-style></barline>}"
+        }
+      ]
+    }
+  ]
+}

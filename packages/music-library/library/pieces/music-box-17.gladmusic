@@ -1,0 +1,186 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Kite in a Teacup",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 67, "key": "Bb major", "timeSig": [3, 4]},
+  "seed": 171067,
+  "form": ["a", "b", "a2"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody, celesta", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.62, "decay": 1.8, "release": 0.7, "noise": 0.02}}, "mix": {"gainDb": 5.759, "pan": -0.08, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bells", "name": "Airy bells (glockenspiel, soft mallets)", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.3, "decay": 1.6, "release": 1, "noise": 0.01}}, "mix": {"gainDb": 2.759, "pan": 0.34, "reverbSend": 0.5, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "fl", "name": "Flute, softly", "kind": "notes", "instrument": {"preset": "flute", "params": {"release": 0.25, "brightness": 0.4, "breath": 0.2}}, "mix": {"gainDb": -3.241, "pan": 0.18, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "uke", "name": "Ukulele, fingertips", "kind": "notes", "instrument": {"preset": "ukulele", "params": {"brightness": 0.35, "decay": 1.6, "release": 0.45}}, "mix": {"gainDb": 0.759, "pan": -0.28, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "str", "name": "Small strings, plucked and bowed", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.32, "release": 0.7, "players": 4}}, "mix": {"gainDb": -2.241, "pan": 0.22, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.38, "release": 0.5}}, "mix": {"gainDb": -0.241, "pan": 0, "reverbSend": 0.12, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.2, "preDelayMs": 24, "damping": 0.5, "wet": 0.24},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: the kite lifts and circles, bells answer",
+      "bars": [
+        {
+          "mel": "F5/4@0.5 D6/8.@0.67 Eb6/16@0.54 D6/8@0.58 C6/8@0.51",
+          "uke": "r/4 D4+F4+Bb4/4@0.286;arp=up;chordVel=0.227,0.509 F4+Bb4/4@0.177;chordVel=0.396",
+          "bass": "Bb1/4@0.5;pizz r/2",
+          "bar": "tempo=67 Bb"
+        },
+        {
+          "mel": "D6/2@0.61 r/4",
+          "bells": "r/4. Bb6/16@0.4 C7/16@0.45 Bb6/8@0.42 A6/8@0.37",
+          "uke": "r/8 F4/8@0.196 Bb4/8@0.494 D5/8@0.452 Bb4/8@0.452 F4/8@0.177",
+          "bass": "D2/4@0.45 r/2",
+          "bar": "Bb/D"
+        },
+        {
+          "mel": "G5/4@0.54 Eb6/8.@0.72 F6/16@0.58 Eb6/8@0.62 D6/8@0.55",
+          "bells": "G6/4@0.33 r/2",
+          "uke": "r/4 D4+G4+Bb4/4@0.302;arp=up;chordVel=0.339,0.537 G4+Bb4/4@0.267;chordVel=0.424",
+          "bass": "Eb2/4@0.5 r/2",
+          "bar": "Ebmaj7"
+        },
+        {
+          "mel": "C6/2@0.65 r/4",
+          "bells": "r/4 E6/8@0.38 G6/8@0.43 C7/4@0.48",
+          "uke": "r/8 G4/8@0.294 Bb4/8@0.509 C5/8@0.449 Bb4/8@0.48 E4/8@0.337",
+          "bass": "E2/4@0.5 r/2",
+          "bar": "C7/E"
+        },
+        {
+          "mel": "F5/4@0.59 F6/8.@0.82 Eb6/16@0.63 D6/8@0.67 C6/8@0.59",
+          "uke": "r/8 D4/8@0.27 F4/8@0.233 Bb4/8@0.579 F4/8@0.221 D4/8@0.246",
+          "str": "r/4 Bb3+F4/8@0.392;pizz;chordVel=0.44 r/8 Bb3+D4/8@0.321;chordVel=0.321 r/8",
+          "bass": "F2/4@0.56 r/2",
+          "bar": "Bb/F"
+        },
+        {
+          "mel": "A5/4.@0.62 C6/8@0.59 Bb5/4@0.65",
+          "uke": "r/8 D4/8@0.262 Gb4/8@0.255 C5/8@0.449 Bb4/8@0.509 G4/8@0.285",
+          "str": "r/4 C4+Gb4/8@0.42;chordVel=0.471 r/8 Bb3+G4/8@0.357;chordVel=0.504 r/8",
+          "bass": "Gb2/4.@0.54 r/8 G2/4@0.5",
+          "bar": "D7/F# Gm@3"
+        },
+        {
+          "mel": "Eb6/8.@0.76 D6/16@0.6 C6/8@0.62 G5/8@0.53 A5/4@0.59",
+          "uke": "r/8 Eb4/8@0.33 G4/8@0.33 Bb4/8@0.551 A4/8@0.441 Eb4/8@0.3",
+          "str": "r/4 C4+Eb4/8@0.42;chordVel=0.445 r/8 A3+Eb4/8@0.302;chordVel=0.403 r/8",
+          "bass": "C2/4.@0.52 r/8 F2/4@0.48",
+          "bar": "Cm7 F7@3"
+        },
+        {
+          "mel": "Bb5/2@0.56 r/4",
+          "bells": "r/4. C7/16@0.39 D7/16@0.622 C7/8@0.41 Bb6/8@0.35",
+          "uke": "D4+F4+Bb4/2@0.262;arp=up;chordVel=0.208,0.466 r/4",
+          "bass": "Bb1/4@0.46 r/4 C2/4@0.38",
+          "bar": "tempoAt=96:65 Bb"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: adrift in D flat, flute and bowed strings",
+      "bars": [
+        {
+          "mel": "F6/4.@0.58 Eb6/8@0.49 C6/4@0.51",
+          "bells": "Ab6/2@0.36 r/4",
+          "fl": "r/4 Ab4/2@0.44;(1",
+          "uke": "r/4 C5/8@0.37 Ab4/8@0.345 F4/4@0.164",
+          "str": "Ab3+C4/2.@0.34;arco;chordVel=0.34",
+          "bass": "Db2/4.@0.48 r/4.",
+          "bar": "key={Db major} tempo=67 Dbmaj7"
+        },
+        {
+          "mel": "Eb6/2@0.55 Ab5/4@0.46",
+          "fl": "Ab4/4@0.44;1) C5/8.@0.58;(1 Db5/16@0.5 C5/4@0.47;1)",
+          "uke": "r/4 Eb5/8@0.392 C5/8@0.325 Ab4/4@0.309",
+          "str": "Ab3+Eb4/2.@0.27;chordVel=0.27",
+          "bass": "C2/4.@0.46 r/4.",
+          "bar": "Ab/C"
+        },
+        {
+          "mel": "Db6/8@0.55 Eb6/8@0.6 Db6/8@0.56 C6/8@0.51 Ab5/8@0.49 Bb5/8@0.55",
+          "fl": "Bb4/2.~@0.46;(1",
+          "uke": "r/4 Db5/8@0.381 Ab4/8@0.357 F4/4@0.17",
+          "str": "Ab3+Db4/2.@0.4;chordVel=0.4",
+          "bass": "Bb1/4.@0.48 r/4.",
+          "bar": "Bbm7"
+        },
+        {
+          "mel": "C6/2@0.64 r/4",
+          "bells": "r/2 F6/16@0.32 A6/16@0.36 C7/16@0.4 Eb7/16@0.45",
+          "fl": "Bb4/4@0.46 F5/4@0.6 Eb5/4@0.54",
+          "uke": "r/4 Bb4/8@0.466 F4/8@0.189 Eb4+A4/4@0.32;arp=up;chordVel=0.403",
+          "str": "Bb3+F4/2@0.44;chordVel=0.44 A3+F4/4@0.4;chordVel=0.4",
+          "bass": "Gb2/4.@0.5 r/8 F2/4@0.48",
+          "bar": "tempoAt=96:64 Gbmaj7 F7@3"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': home, the lift grows to an eleventh",
+      "bars": [
+        {
+          "mel": "F5/4@0.56 D6/8.@0.74 Eb6/16@0.59 D6/8@0.63 C6/8@0.56",
+          "fl": "D5/2@0.5;1) r/4",
+          "uke": "r/8 D4/8@0.27 F4/8@0.233 Bb4/8@0.565 F4/8@0.215 D4/8@0.238",
+          "str": "r/4 Bb3+F4/8@0.374;pizz;chordVel=0.42 r/8 Bb3+D4/8@0.321;chordVel=0.321 r/8",
+          "bass": "Bb1/4@0.54 r/2",
+          "bar": "key={Bb major} tempo=67 Bb"
+        },
+        {
+          "mel": "D6/2@0.65 r/4",
+          "bells": "D6/4@0.38 Bb6/8.@0.56 C7/16@0.46 Bb6/8@0.49 A6/8@0.42",
+          "uke": "r/8 D4/8@0.27 G4/8@0.339 Bb4/8@0.579 F4/8@0.221 D4/8@0.246",
+          "str": "r/4 Bb3+F4/8@0.374;chordVel=0.42 r/8 Bb3+D4/8@0.321;chordVel=0.321 r/8",
+          "bass": "G2/4@0.54 r/2",
+          "bar": "Gm7"
+        },
+        {
+          "mel": "G5/4@0.62 G6/8.@0.87 F6/16@0.68 Eb6/8@0.72 D6/8@0.64",
+          "bells": "G6/4@0.38 r/2",
+          "fl": "r/4 Bb4/4.@0.54;(1 C5/8@0.56",
+          "uke": "r/8 Eb4/8@0.36 G4/8@0.357 Bb4/8@0.622 G4/8@0.348 D4/8@0.286",
+          "str": "Bb3+G4/2.@0.38;arco;chordVel=0.38",
+          "bass": "Eb2/4.@0.58 r/8 Eb2/4@0.46",
+          "bar": "Ebmaj7"
+        },
+        {
+          "mel": "F5/4@0.7 Bb6/8.@0.97 A6/16@0.78 G6/8@0.82 F6/8@0.73",
+          "bells": "r/4 D7/2@0.735",
+          "fl": "D5/2@0.58 F5/4@0.6",
+          "uke": "r/8 D4/8@0.318 F4/8@0.278 Bb4/8@0.678 G4/8@0.392 D4/8@0.31",
+          "str": "D4+F4/2.@0.62;chordVel=0.62",
+          "bass": "F2/2@0.64 B1/4@0.58",
+          "bar": "Bb/F G7/B@3"
+        },
+        {
+          "mel": "Eb6/8.@0.79 D6/16@0.62 C6/8@0.63 G5/8@0.53 A5/4@0.57",
+          "fl": "Eb5/2.@0.54",
+          "uke": "r/4 Eb4+G4+Bb4/4@0.38;arp=up;chordVel=0.339,0.537 Eb4+A4/4@0.32;chordVel=0.403",
+          "str": "C4+Eb4/2@0.46;chordVel=0.46 A3+C4/4@0.38;chordVel=0.38",
+          "bass": "C2/2@0.54 F2/4@0.48",
+          "bar": "tempoAt=96:65 Cm7 F7@3"
+        },
+        {
+          "mel": "Bb5/2@0.53 r/4",
+          "bells": "r/8 D6/8@0.34 F6/8@0.38 Bb6/4.@0.44",
+          "fl": "D5/4.@0.42;1) r/4.",
+          "uke": "D4+F4/2@0.246;arp=up;chordVel=0.196 C4/16@0.352 F4/16@0.196 Bb4/16@0.48 C5/16@0.415",
+          "bass": "Bb1/4@0.46 r/4 F2/4@0.42",
+          "bar": "tempo=67 Bb F7sus4@3"
+        }
+      ]
+    }
+  ]
+}

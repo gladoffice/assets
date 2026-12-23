@@ -1,0 +1,333 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Reed Courtyard",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 82, "key": "E minor", "timeSig": [2, 4]},
+  "seed": 60606,
+  "form": ["call", "skip", "overlap", "still", "together"],
+  "tracks": [
+    {"id": "gz", "name": "Main melody: guzheng", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.55, "release": 0.6, "pluckPosition": 0.18, "body": 0.4, "detune": 0}}, "mix": {"gainDb": 7.724, "pan": -0.05, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "bowl", "name": "Porcelain bowls: celesta", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.4, "decay": 1.2, "release": 0.9, "noise": 0.03}}, "mix": {"gainDb": 7.724, "pan": 0.34, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "low", "name": "Guzheng, low strings", "kind": "notes", "instrument": {"preset": "guzheng", "params": {"brightness": 0.4, "release": 0.6, "pluckPosition": 0.24, "body": 0.3, "detune": 0}}, "mix": {"gainDb": 2.224, "pan": -0.32, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.45, "vibrato": 12}}, "mix": {"gainDb": 6.224, "pan": 0.16, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4, "release": 0.5}}, "mix": {"gainDb": 0.724, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}},
+    {"id": "big", "name": "Taiko, large and soft", "kind": "notes", "instrument": {"preset": "taiko", "params": {"pitch": 130, "decay": 2.8, "brightness": 0.28, "noise": 0.1}}, "mix": {"gainDb": 9.224, "pan": -0.08, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "small", "name": "Taiko, small and soft", "kind": "notes", "instrument": {"preset": "taiko", "params": {"pitch": 270, "decay": 2.2, "brightness": 0.3, "noise": 0.14}}, "mix": {"gainDb": 6.724, "pan": 0.22, "reverbSend": 0.16, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.8, "preDelayMs": 18, "damping": 0.5, "wet": 0.23},
+    "driveDb": 0,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "call",
+      "name": "A: the call and its porcelain echo",
+      "bars": [
+        {
+          "gz": "E5/8.@0.77 D5/16@0.52 B4/4~@0.52",
+          "low": "E3/8@0.49 B3/8@0.35 F#4/4@0.39",
+          "bar": "Em9"
+        },
+        {
+          "gz": "B4/4@0.52 r/4",
+          "bowl": "E6/8.@0.56 D6/16@0.39 B5/4@0.47",
+          "low": "r/8 G3/8@0.33 B3/8@0.33 D4/8@0.4",
+          "bass": "D3/4.@0.52;pizz r/8",
+          "bar": "Em7/D"
+        },
+        {
+          "gz": "D5/8.@0.69 B4/16@0.39 G4/4~@0.53",
+          "low": "r/8 G3/8@0.38 E4/4@0.41",
+          "bass": "C3/4.@0.55 G2/8@0.39",
+          "bar": "Cmaj9"
+        },
+        {
+          "gz": "G4/4@0.53 r/4",
+          "bowl": "D6/8.@0.49 B5/16@0.36 G5/4@0.43",
+          "low": "r/8 D4/8@0.34 B3/8@0.31 D4/8@0.4",
+          "bass": "B2/4@0.55 r/4",
+          "bar": "G/B"
+        },
+        {
+          "gz": "A4/8@0.46 B4/8@0.48 D5/8@0.68 E5/8@0.76",
+          "low": "A3/8@0.46 E4/8@0.36 C4/8@0.35 E4/8@0.42",
+          "bass": "A2/4@0.57 r/8 E3/8@0.4",
+          "big": "C3/4.@0.34 C3/8@0.23",
+          "bar": "Am9"
+        },
+        {
+          "gz": "E5/16@0.5;acciaccatura G5/4.@0.96 E5/8@0.68",
+          "low": "C3+G3+E4/4@0.5;arp=up B3/8@0.35 G3/8@0.35",
+          "bass": "C3/4.@0.61 G2/8@0.43",
+          "big": "C3/4@0.41 C3/8.@0.22 C3/16@0.25",
+          "bar": "Cmaj7"
+        },
+        {
+          "gz": "D5/8.@0.77 B4/16@0.44 A4/4@0.53",
+          "low": "F#3/8@0.43 A3/8@0.33 D4/4@0.37",
+          "bass": "D3/4@0.58 r/8 D3/8@0.42",
+          "big": "C3/4.@0.34 C3/8@0.27",
+          "bar": "D6"
+        },
+        {
+          "gz": "G4/8@0.51 E4/4.@0.71",
+          "bowl": "r/4 G5/8@0.42 E5/8@0.48",
+          "low": "E3/8@0.42 G3/8@0.32 B3/4@0.37",
+          "bass": "E2/4.@0.59 B2/8@0.41",
+          "big": "C3/2@0.37",
+          "small": "r/4 C3/8@0.23 C3/16@0.3 C3/16@0.36",
+          "bar": "Em"
+        }
+      ]
+    },
+    {
+      "id": "skip",
+      "name": "B: skipping in G major",
+      "bars": [
+        {
+          "gz": "G4/8@0.57 A4/16@0.46 B4/16@0.5 D5/8@0.8 B4/8@0.47",
+          "low": "r/8 B3+D4/8@0.41 r/8 B3+D4/8@0.33",
+          "bass": "G2/4@0.64 r/8 D3/8@0.47",
+          "big": "C3/4.@0.47 C3/8@0.29",
+          "small": "r/8. C3/16@0.26 C3/8.@0.38 C3/16@0.23",
+          "bar": "G"
+        },
+        {
+          "gz": "A4/4.@0.59 r/8",
+          "bowl": "r/4 A5/16@0.41 B5/16@0.48 D6/8@0.6",
+          "low": "r/8 A3+D4/8@0.39 r/8 D4/8@0.32",
+          "bass": "F#2/4@0.58 r/8 A2/8@0.45",
+          "big": "C3/2@0.4",
+          "small": "r/8. C3/16@0.23 C3/8@0.35 C3/16@0.27 C3/16@0.3",
+          "bar": "D/F#"
+        },
+        {
+          "gz": "G4/8@0.59 A4/16@0.48 B4/16@0.52 D5/8@0.77 E5/8@0.87",
+          "low": "r/8 G3+D4/8@0.39 r/8 B3+D4/8@0.36",
+          "bass": "E2/4@0.62 r/8 B2/8@0.47",
+          "big": "C3/4.@0.47 C3/8@0.29",
+          "small": "r/8. C3/16@0.25 C3/8.@0.36 C3/16@0.23",
+          "bar": "Em7"
+        },
+        {
+          "gz": "D5/8@0.75 B4/4@0.54 r/8",
+          "bowl": "r/4 B5/16@0.43 D6/16@0.47 E6/8@0.62",
+          "low": "r/8 G3+E4/8@0.37 r/8 G3/8@0.33",
+          "bass": "C3/4@0.62 r/8 G2/8@0.41",
+          "big": "C3/2@0.4",
+          "small": "r/8. C3/16@0.24 C3/8@0.34 C3/8@0.25",
+          "bar": "Cmaj7"
+        },
+        {
+          "gz": "C5/8@0.7 B4/16@0.5 A4/16@0.5 G4/8@0.55 A4/8@0.55",
+          "low": "r/8 C4+E4/8@0.41 r/8 E4/8@0.34",
+          "bass": "A2/4@0.61 B2/8@0.47 C3/8@0.51",
+          "big": "C3/4.@0.42 C3/8@0.29",
+          "small": "r/8. C3/16@0.25 C3/4@0.35",
+          "bar": "Am9"
+        },
+        {
+          "gz": "B4/4.@0.57 r/8",
+          "bowl": "r/8 F#5/8@0.39 A5/8@0.48 D#6/8@0.53",
+          "low": "r/8 A3+D#4/8@0.42 F#4/4@0.4",
+          "bass": "B2/4@0.64 F#2/8@0.44 B2/8@0.47",
+          "big": "C3/2@0.39",
+          "small": "r/4 C3/8@0.24 C3/16@0.33 C3/16@0.37",
+          "bar": "B7"
+        }
+      ]
+    },
+    {
+      "id": "overlap",
+      "name": "A: the echo overlaps the call",
+      "bars": [
+        {
+          "gz": "E5/8.@0.85 D5/16@0.59 B4/4@0.56",
+          "bowl": "r/4 E6/8.@0.59 D6/16@0.4",
+          "low": "E3/8@0.5 B3/8@0.34 F#4/8@0.41 B3/8@0.35",
+          "bass": "E2/4.@0.63 B2/8@0.41",
+          "big": "C3/4.@0.45 C3/8@0.26",
+          "bar": "Em9"
+        },
+        {
+          "gz": "D5/8.@0.77 B4/16@0.44 G4/4@0.59",
+          "bowl": "B5/4@0.5 D6/8.@0.54 B5/16@0.37",
+          "low": "C3/8@0.49 G3/8@0.33 E4/8@0.4 G3/8@0.33",
+          "bass": "C3/4.@0.6 G2/8@0.44",
+          "big": "C3/2@0.38",
+          "small": "r/4 C3/8.@0.26 C3/16@0.22",
+          "bar": "Cmaj9"
+        },
+        {
+          "gz": "A4/8@0.5 B4/8@0.52 B4/16@0.39;acciaccatura D5/4@0.8",
+          "bowl": "G5/4@0.46 r/4",
+          "low": "A3/8@0.43 E4/8@0.36 C4/4@0.38",
+          "bass": "A2/4@0.57 r/4",
+          "big": "C3/4.@0.32 C3/8@0.19",
+          "bar": "Am9"
+        },
+        {
+          "gz": "E5/8@0.66 D5/4.@0.61",
+          "low": "G3/8@0.41 C4/8@0.33 F4/4@0.4",
+          "bass": "G2/2@0.55",
+          "big": "C3/2@0.26",
+          "bar": "G7sus4"
+        }
+      ]
+    },
+    {
+      "id": "still",
+      "name": "C: cello turns the call upward, zither echoes",
+      "mix": {
+        "gz": {"gainDb": -1.5},
+        "bowl": {"gainDb": -1},
+        "low": {"gainDb": -2.5},
+        "cello": {"gainDb": -3},
+        "bass": {"gainDb": -2.5}
+      },
+      "bars": [
+        {
+          "bowl": "r/4 E6/4@0.36",
+          "low": "C3+G3+E4/2@0.44;arp=up",
+          "cello": "G3/4.@0.54;(1 A3/8@0.46",
+          "bass": "C3/2@0.49",
+          "bar": "Cmaj9"
+        },
+        {
+          "gz": "r/4 G4/16@0.38 A4/16@0.39 C5/8@0.48",
+          "low": "F3/8@0.4 C4/8@0.32 r/4",
+          "cello": "C4/2@0.66;1)",
+          "bass": "F2/2@0.46",
+          "bar": "Fmaj7"
+        },
+        {
+          "bowl": "r/4 G6/4@0.36",
+          "low": "E3+C4+G4/2@0.41;arp=up",
+          "cello": "A3/4.@0.59;(1 C4/8@0.55",
+          "bass": "A2/2@0.51",
+          "bar": "Am7"
+        },
+        {
+          "gz": "r/4 A4/16@0.37 C5/16@0.43 E5/8@0.62",
+          "low": "G3/8@0.36 B3/8@0.35 r/4",
+          "cello": "E4/2@0.73;1)",
+          "bass": "E2/2@0.49",
+          "bar": "Cmaj7/E"
+        },
+        {
+          "gz": "r/8 A4/8@0.43 D5/8@0.57 F5/8@0.64",
+          "low": "A3+C4/2@0.41;arp=up",
+          "cello": "F4/4@0.74;(1 E4/8@0.65 D4/8@0.59",
+          "bass": "D3/4@0.53 A2/4@0.45",
+          "big": "C3/2@0.21",
+          "bar": "Dm9"
+        },
+        {
+          "gz": "F#5/8.@0.85 D#5/16@0.57 B4/4@0.54",
+          "low": "r/4 A3/32@0.26 B3/32@0.29 D#4/32@0.33 F#4/32@0.36 A4/32@0.37 B4/32@0.43 D#5/32@0.45 F#5/32@0.54",
+          "cello": "B3/2@0.58;1)",
+          "bass": "B2/4@0.56 r/8 B2/8@0.49",
+          "big": "C3/4.@0.26 C3/8@0.28",
+          "small": "r/4 C3/16@0.23 C3/16@0.24 C3/16@0.33 C3/16@0.39",
+          "bar": "B7"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "name": "A: zither and porcelain call together, cello answers",
+      "bars": [
+        {
+          "gz": "E4+E5/8.@0.47;chordVel=0.93 D5/16@0.65 B4/4~@0.62",
+          "bowl": "E6/8.@0.66 D6/16@0.47 B5/4@0.56",
+          "low": "E3/8@0.54 B3/16@0.36 E4/16@0.36 F#4/8@0.43 E4/16@0.33 B3/16@0.33",
+          "bass": "E2/8.@0.7 E2/16@0.43 B2/4@0.5",
+          "big": "C3/4.@0.59 C3/8@0.32",
+          "small": "r/8. C3/16@0.25 C3/8.@0.38 C3/16@0.22",
+          "bar": "Em9"
+        },
+        {
+          "gz": "B4/4@0.62 r/4",
+          "low": "r/8 B3/16@0.36 D4/16@0.39 G4/8@0.45 D4/16@0.37 B3/16@0.31",
+          "cello": "G3/8.@0.68;(1 A3/16@0.6 B3/4@0.71;1)",
+          "bass": "D3/4@0.62 r/8 D3/8@0.47",
+          "big": "C3/4.@0.45 C3/8@0.31",
+          "small": "r/8. C3/16@0.21 C3/4@0.36",
+          "bar": "Em7/D"
+        },
+        {
+          "gz": "D4+D5/8.@0.43;chordVel=0.86 B4/16@0.49 G4/4~@0.64",
+          "bowl": "D6/8.@0.6 B5/16@0.44 G5/4@0.54",
+          "low": "C3/8@0.5 G3/16@0.36 B3/16@0.36 E4/8@0.43 B3/16@0.33 G3/16@0.34",
+          "bass": "C3/8.@0.69 C3/16@0.43 G2/4@0.5",
+          "big": "C3/4.@0.54 C3/8@0.34",
+          "small": "r/8. C3/16@0.24 C3/8.@0.38 C3/16@0.25",
+          "bar": "Cmaj9"
+        },
+        {
+          "gz": "G4/4@0.64 r/4",
+          "low": "r/8 B3/16@0.36 D4/16@0.37 G4/8@0.43 D4/8@0.34",
+          "cello": "B3/8.@0.69;(1 D4/16@0.65 E4/4@0.78;1)",
+          "bass": "B2/4@0.6 r/8 B2/8@0.48",
+          "big": "C3/4.@0.46 C3/8@0.33",
+          "small": "r/8. C3/16@0.22 C3/8.@0.37 C3/16@0.25",
+          "bar": "G/B"
+        },
+        {
+          "gz": "A4/8@0.57 B4/8@0.6 D5/8@0.83 E5/8@0.9",
+          "bowl": "A5/8@0.46 B5/8@0.5 D6/8@0.59 E6/8@0.65",
+          "low": "A3/8@0.49 C4/16@0.37 E4/16@0.4 G4/8@0.46 E4/8@0.4",
+          "cello": "A3/4@0.66;(1 C4/4@0.7",
+          "bass": "A2/8.@0.67 A2/16@0.48 E2/8@0.54 G2/8@0.59",
+          "big": "C3/4@0.49 C3/8@0.35 C3/8@0.42",
+          "small": "r/8. C3/8@0.26 C3/16@0.32 C3/16@0.37 C3/16@0.45",
+          "bar": "Am9"
+        },
+        {
+          "gz": "G4+G5/8.@0.49;chordVel=0.98 A5/16@0.83 B4+B5/4@0.49;chordVel=0.98",
+          "bowl": "G6/8.@0.66 A6/16@0.54 B6/4@0.72",
+          "low": "C3+G3+E4/4@0.61;arp=up r/8 G3/8@0.41",
+          "cello": "E4/2@0.82",
+          "bass": "C3/4@0.76 G2/4@0.59",
+          "big": "C3/8.@0.61 C3/8.@0.3 C3/8@0.35",
+          "small": "r/4 C3/16@0.36 C3/8@0.28 C3/16@0.31",
+          "bar": "Cmaj7"
+        },
+        {
+          "gz": "A5/8.@0.98 G5/16@0.71 E5/4@0.79",
+          "bowl": "A6/8.@0.6 G6/16@0.43 E6/4@0.53",
+          "low": "A3/8@0.47 D4/16@0.36 G4/16@0.38 A3/8@0.38 D4/8@0.35",
+          "cello": "D4/2@0.76",
+          "bass": "D3/4@0.66 A2/4@0.5",
+          "big": "C3/4.@0.47 C3/8@0.29",
+          "small": "r/4 C3/4@0.3",
+          "bar": "ramp=62:3 D7sus4"
+        },
+        {
+          "gz": "D5/8.@0.75 B4/16@0.45 A4/8@0.52 G4/8@0.49",
+          "low": "B3+D4+F#4/4@0.4;arp=up r/4",
+          "cello": "B3/2@0.62",
+          "bass": "B2/4@0.57 D3/4@0.46",
+          "big": "C3/2@0.3",
+          "bar": "Bm7"
+        },
+        {
+          "gz": "E4/2@0.86",
+          "bowl": "E6/8.@0.51 D6/16@0.35 B5/4@0.44",
+          "low": "E3+B3/2@0.41;arp=up",
+          "cello": "G3/2@0.51;1)",
+          "bass": "E2/2@0.58",
+          "big": "C3/2@0.27",
+          "bar": "Em"
+        }
+      ]
+    }
+  ]
+}

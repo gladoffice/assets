@@ -1,0 +1,184 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "The Shade We Leave",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 88, "key": "G major", "timeSig": [4, 4]},
+  "seed": 158088,
+  "form": ["a"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody (nylon guitar)", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.36, "decay": 2.2, "release": 0.3}}, "mix": {"gainDb": 5.266, "pan": -0.06, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "flute", "name": "Flute, the answer", "kind": "notes", "instrument": {"preset": "flute", "params": {"breath": 0.2, "chiff": 0.12}}, "mix": {"gainDb": 0.266, "pan": 0.3, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "gtr", "name": "Steel guitar, picked softly", "kind": "notes", "instrument": {"preset": "steelGuitar", "params": {"brightness": 0.3, "decay": 1.6, "release": 0.3}}, "mix": {"gainDb": 2.266, "pan": 0.38, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "cello", "name": "Cello, held notes", "kind": "notes", "instrument": {"preset": "cello", "params": {}}, "mix": {"gainDb": 1.766, "pan": -0.32, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bass", "name": "Double bass (plucked)", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": 0.766, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "shk", "name": "Shaker, at the return", "kind": "notes", "instrument": {"preset": "shaker", "params": {"decay": 0.8}}, "mix": {"gainDb": 1.266, "pan": -0.36, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 0.62, "preDelayMs": 15, "damping": 0.81, "wet": 0.111},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "The Shade We Leave",
+      "bars": [
+        {
+          "mel": "D4/4.@0.429 C4/8@0.286 B3/4@0.213 v2: G3/4@0.199 D3/4@0.428 G3/4@0.174",
+          "bar": "timeSig=6/8 G"
+        },
+        {
+          "mel": "D4/8@0.305 E4/8@0.241 v2: F#3/4@0.201",
+          "bar": "timeSig=2/8 D/F#"
+        },
+        {
+          "mel": "G4/4.@0.494 F#4/8@0.422",
+          "gtr": "C3+G3/4@0.809;arp=up;chordVel=0.348 B3/8@0.204 C4/8@0.29",
+          "cello": "E3/2~@0.52;(1",
+          "bass": "C2/2@0.74;pizz",
+          "bar": "timeSig=4/8 Cmaj7"
+        },
+        {
+          "mel": "E4/4@0.324 G4/8@0.364 A4/8@0.635",
+          "gtr": "G3/8.@0.22 r/4 r/16",
+          "cello": "E3/4@0.52 E3/4@0.4",
+          "bass": "r/8 G2/8@0.4 r/4",
+          "bar": "timeSig=4/8 Cmaj7"
+        },
+        {
+          "mel": "B4/4.@0.85 A4/8@0.508 v2: r/4. A4/8@0.508",
+          "gtr": "B2+G3/4@0.674;arp=up;chordVel=0.348 D4/8@0.323 G3/8@0.242",
+          "cello": "D3/2~@0.54",
+          "bass": "B1/4.@0.76 r/8",
+          "bar": "timeSig=4/8 G/B"
+        },
+        {
+          "mel": "G4/8@0.421 A4/8@0.697 B4/8@0.321 C5/8@0.325",
+          "gtr": "E3+G3/8@0.543;arp=up;chordVel=0.22 B3/8@0.166 r/4",
+          "cello": "D3/4@0.54 D3/4@0.38",
+          "bass": "E2/4@0.54 r/4",
+          "bar": "timeSig=4/8 Em7"
+        },
+        {
+          "mel": "D5/4.@0.536 C5/8@0.454 A4/8~@0.543 v2: r/2 A4/8~@0.543",
+          "gtr": "A2+G3/4@0.337;arp=up;chordVel=0.428 C4/8@0.329 E3/8@0.508 D3+A3/8@0.598;arp=up;chordVel=0.136",
+          "cello": "C3/2~@0.54 C3/8~@0.54",
+          "bass": "A1/2@0.96 D2/8~@0.52",
+          "bar": "timeSig=5/8 Am7 D7sus4@5"
+        },
+        {
+          "mel": "A4/4.@0.543 r/8 v2: A4/4.@0.543 r/8",
+          "flute": "r/8 D5/8@0.46;(1 E5/8@0.48 G5/8~@0.58",
+          "gtr": "C4/8@0.264 A3/8@0.123 G3/8@0.175 E3/8@0.559",
+          "cello": "C3/4.@0.54 B2/8~@0.5",
+          "bass": "D2/4@0.52 r/8 E2/8~@0.52",
+          "bar": "timeSig=4/8 D7sus4 Em7@4"
+        },
+        {
+          "flute": "G5/4@0.58 A5/8@0.5 B5/8~@0.54",
+          "gtr": "G3/16@0.197 B3/16@0.166 D4/8@0.297 B3/8@0.166 C#3/8@0.578",
+          "cello": "B2/4.@0.5 C#3/8~@0.44",
+          "bass": "E2/4@0.52 r/8 C#2/8~@0.5",
+          "bar": "timeSig=4/8 Em7 A7/C#@4"
+        },
+        {
+          "mel": "r/8 C#5/8@0.246 D5/8@0.235",
+          "flute": "B5/8@0.54;1) r/4",
+          "gtr": "G3/16@0.186 A3/16@0.127 r/4",
+          "cello": "C#3/8@0.44;1) r/4",
+          "bass": "C#2/8@0.5 r/4",
+          "bar": "timeSig=3/8 A7/C#"
+        },
+        {
+          "mel": "E5+G4/4~@0.87;chordVel=0.458",
+          "gtr": "C3+G3+C4/4~@0.768;arp=up;chordVel=0.34,0.411",
+          "cello": "C3/4~@0.56;(1",
+          "bass": "C2/4~@0.78",
+          "bar": "timeSig=2/8 C"
+        },
+        {
+          "mel": "E5+G4/8@0.87;chordVel=0.458 D5+F4/8@0.321;chordVel=0.295",
+          "gtr": "C3+G3+C4/8@0.768;chordVel=0.34,0.411 G3/8@0.186",
+          "cello": "C3/4@0.56",
+          "bass": "C2/8@0.78 r/8",
+          "bar": "timeSig=2/8 C"
+        },
+        {
+          "mel": "C5+D#4/2@0.417;chordVel=0.355",
+          "gtr": "D#3+G3+C4/4@0.582;arp=up;chordVel=0.229,0.275 r/4",
+          "cello": "D#3/2@0.58",
+          "bass": "D#2/4@0.62 r/4",
+          "bar": "timeSig=4/8 Cm/Eb"
+        },
+        {
+          "mel": "B4+D4/4.@0.721;chordVel=0.429 A4+C4/8@0.7;chordVel=0.262",
+          "gtr": "D3+G3+B3/4@0.677;arp=up;chordVel=0.273,0.217 D3/8@0.523 G3/8@0.186",
+          "cello": "D3/2@0.52",
+          "bass": "D2/4.@0.72 r/8",
+          "bar": "timeSig=4/8 G/D"
+        },
+        {
+          "mel": "D4/8@0.335 E4/16@0.227 F#4/16@0.329",
+          "gtr": "F#3+C4/8@0.28;chordVel=0.19 r/8",
+          "cello": "D3/4~@0.38",
+          "shk": "r/16 C4/16@0.12 C4/16@0.14 C4/16@0.17",
+          "bar": "timeSig=2/8 D7"
+        },
+        {
+          "mel": "G4/16@0.374 A4/16@0.635 B4/16@0.377 C5/16@0.374",
+          "cello": "D3/8@0.38;1) r/8",
+          "shk": "C4/16@0.2 C4/16@0.23 C4/16@0.27 C4/16@0.31",
+          "bar": "timeSig=2/8 D7"
+        },
+        {
+          "mel": "D5+D4/4.@0.52;chordVel=0.74 C5+C4/8@0.501;chordVel=0.421 B4+B3/8~@0.85;chordVel=0.294",
+          "flute": "G5/4.@0.6;(1 A5/8@0.54 B5/8~@0.58",
+          "gtr": "G2+D3+G3+B3/8.@0.3;arp=up;chordVel=0.663,0.324,0.258 D3/16@0.537 G3/16@0.231 B3/16@0.192 D4/8@0.297 B2+G3/8~@0.444;arp=up;chordVel=0.246",
+          "cello": "B2/2@0.66;(1 D3/8~@0.62",
+          "bass": "G1/4.@0.95 D2/8@0.5 B1/8~@0.66",
+          "shk": "C4/8@0.5 C4/16@0.16 C4/16@0.2 C4/8@0.36 C4/16@0.16 C4/16@0.2 C4/8@0.4",
+          "bar": "timeSig=5/8 G G/B@5"
+        },
+        {
+          "mel": "B4+B3/8@0.85;chordVel=0.294 D5+D4/8@0.399;chordVel=0.459 E5+E4/8@0.806;chordVel=0.359 G5+G4/4~@0.5;chordVel=0.546",
+          "flute": "B5/4@0.58;1) r/8 D6/4~@0.52",
+          "gtr": "B2+G3/16@0.444;chordVel=0.246 D3/16@0.537 r/4 C3+G3+C4/8.@0.685;arp=up;chordVel=0.315,0.379 G3/16@0.22",
+          "cello": "D3/4.@0.62 E3/4~@0.66",
+          "bass": "B1/8@0.66 r/4 C2/4~@0.9",
+          "shk": "C4/16@0.16 C4/16@0.2 C4/8@0.3 C4/8@0.16 C4/8@0.48 C4/16@0.16 C4/16@0.2",
+          "bar": "timeSig=5/8 G/B Cmaj7@4"
+        },
+        {
+          "mel": "G5+G4/8@0.5;chordVel=0.546 F#5+F#4/8@0.5;chordVel=0.444 E5/8@0.827 D5/8@0.387 B4/8@0.45 A4/8@0.7",
+          "flute": "D6/2~@0.52 D6/8@0.52 r/8",
+          "gtr": "C4/16@0.278 B3/16@0.175 G3/8@0.22 D3+A3+C4/4@0.611;arp=up;chordVel=0.142,0.264 r/4",
+          "cello": "E3/4@0.66 F#3/2@0.6",
+          "bass": "C2/8@0.9 G1/8@0.5 D2/4@0.62 r/4",
+          "shk": "C4/8@0.34 C4/8@0.18 C4/8@0.32 C4/8@0.16 C4/8@0.22 r/8",
+          "bar": "timeSig=6/8 Cmaj7 D9@3"
+        },
+        {
+          "mel": "G4/2~@0.472",
+          "flute": "r/4 D5/8@0.44;(1 E5/8@0.45",
+          "gtr": "G2+D3+G3+B3/4.@0.212;arp=up;chordVel=0.561,0.229,0.182 D3/8@0.474",
+          "cello": "G3/2~@0.5",
+          "bass": "G1/2~@0.68",
+          "bar": "timeSig=4/8 G"
+        },
+        {
+          "mel": "G4/2@0.472",
+          "flute": "G5/4.@0.44;1) r/8",
+          "gtr": "G3+B3+D4/4..@0.186;arp=up;chordVel=0.119,0.183 r/16",
+          "cello": "G3/4~@0.5 G3/16@0.5;1) r/8.",
+          "bass": "G1/4@0.68 r/4",
+          "bar": "timeSig=4/8 G"
+        }
+      ]
+    }
+  ]
+}

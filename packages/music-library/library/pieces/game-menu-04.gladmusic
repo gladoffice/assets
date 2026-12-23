@@ -1,0 +1,355 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Afterimage Arcade",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 74, "key": "Eb major", "timeSig": [4, 4]},
+  "seed": 40474,
+  "form": ["a", "a2", "b", "a3"],
+  "tracks": [
+    {"id": "organ", "name": "Main melody (faded organ)", "kind": "notes", "instrument": {"preset": "organ", "params": {"d8": 8, "d4": 4, "d223": 4, "attack": 0.03, "release": 0.28}}, "mix": {"gainDb": 5.135, "pan": -0.05, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "strings", "name": "Soft analogue strings", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 5, "detune": 13, "cutoff": 1300, "attack": 0.4, "release": 0.8}}, "mix": {"gainDb": -11.365, "pan": 0.08, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "keys", "name": "Electric piano", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.7, "decay": 1.1, "release": 0.5, "tine": 0.07}}, "mix": {"gainDb": -11.365, "pan": -0.28, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "pulse", "name": "Pulse echo", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"width": 0.42, "cutoff": 1900, "attack": 0.012, "release": 0.35, "vibratoDepth": 9, "vibratoRate": 4.6}}, "mix": {"gainDb": -22.865, "pan": 0.36, "reverbSend": 0.5, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Analogue bass", "kind": "notes", "instrument": {"preset": "bass", "params": {"second": 0.42, "decay": 0.9, "release": 0.12}}, "mix": {"gainDb": -17.365, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}},
+    {"id": "kick", "name": "Soft kick", "kind": "auto", "role": "drums", "pattern": "drums steps=0.74,0,0,0,0,0,0,0.3,0,0,0.54,0,0,0,0,0", "instrument": {"preset": "kick", "params": {"pitch": 50, "sweep": 70, "decay": 10}}, "mix": {"gainDb": -11.865, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}},
+    {"id": "snare", "name": "Snare (soft ticks)", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0.12,0,0.44,0,0.1,0.06,0,0,0.14,0,0.48,0,0.1,0", "instrument": {"preset": "snare", "params": {"noise": 0.8, "body": 0.12, "noiseDecay": 38}}, "mix": {"gainDb": -12.865, "pan": 0.12, "reverbSend": 0.22, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.4, "preDelayMs": 22, "damping": 0.55, "wet": 0.3},
+    "driveDb": 6,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: the theme alone with strings and keys, over a sinking bass",
+      "bars": [
+        {
+          "organ": "G5/4.@0.74 F5/4@0.62 D5/8@0.52 Bb4/4@0.58",
+          "strings": "G3+Bb3+D4+F4/1~@0.46",
+          "keys": "Eb3/8@0.56 Bb3/8@0.42 F4/8@0.46 G4/4@0.54 D4/8@0.38 F4/4@0.42",
+          "bass": "Eb2/1@0.6",
+          "kick": "silent",
+          "snare": "silent",
+          "bar": "Ebmaj9"
+        },
+        {
+          "organ": "C5/8@0.56 D5/2@0.85 r/4.",
+          "strings": "G3+Bb3+D4+F4/1@0.46",
+          "keys": "D3/8@0.52 Bb3/8@0.4 F4/8@0.46 G4/4.@0.52 r/4",
+          "pulse": "r/2 r/8 C6/8@0.54 D6/4@0.64",
+          "bass": "D2/1@0.56",
+          "kick": "silent",
+          "snare": "silent",
+          "bar": "Gm7/D"
+        },
+        {
+          "organ": "Eb5/4.@0.72 D5/4@0.6 Bb4/8@0.5 G4/4@0.56",
+          "strings": "Eb3+G3+C4/1@0.5",
+          "keys": "C3/8@0.54 G3/8@0.42 C4/8@0.45 Eb4/4@0.52 G3/8@0.38 Bb3/4@0.42",
+          "bass": "C2/1@0.58",
+          "kick": "silent",
+          "snare": "silent",
+          "bar": "Cm9"
+        },
+        {
+          "organ": "Ab4/8@0.56 B4/2@0.96 r/4.",
+          "strings": "Eb3+Ab3+B3+F4/2@0.56 Eb3+Ab3+B3+Eb4/2@0.48",
+          "keys": "B2/8@0.56 Ab3/8@0.43 Eb4/8@0.48 F4/4.@0.56 r/4",
+          "pulse": "r/2 r/8 Ab5/8@0.54 B5/4@0.66",
+          "bass": "B1/2.@0.62 B1/4@0.46",
+          "kick": "silent",
+          "snare": "silent",
+          "bar": "Abm6/Cb"
+        },
+        {
+          "organ": "Bb4/8@0.56 C5/8@0.6 Eb5/8@0.67 G5/8@0.76 Bb5/2@0.86",
+          "strings": "Eb3+G3+Bb3+Eb4/1@0.52",
+          "keys": "Bb2/4@0.54 G3+Eb4/2.@0.48;arp=up",
+          "bass": "Bb1/2.@0.62 Bb1/4@0.48",
+          "kick": "silent",
+          "snare": "silent",
+          "bar": "Eb/Bb"
+        },
+        {
+          "organ": "Ab5/4.@0.8 G5/4@0.68 Eb5/8@0.56 C5/4@0.6",
+          "strings": "Eb3+Ab3+C4+Eb4/1@0.54",
+          "keys": "Ab2/8@0.54 Eb3/8@0.42 C4/8@0.47 G4/4@0.56 C4/8@0.4 Eb4/4@0.44",
+          "bass": "Ab1/2.@0.62 Eb2/4@0.5",
+          "kick": "silent",
+          "snare": "silent",
+          "bar": "Abmaj7"
+        },
+        {
+          "organ": "F5/2@0.71 Eb5/8@0.56 C5/8@0.52 Ab4/4@0.56",
+          "strings": "Eb3+Ab3+C4+G4/2@0.56 Eb3+Ab3+C4+F4/2@0.48",
+          "keys": "F3/8@0.52 C4/8@0.42 Eb4/8@0.46 G4/4.@0.52 r/4",
+          "bass": "F2/2.@0.58 C2/4@0.48",
+          "kick": "silent",
+          "snare": "drums steps=0,0,0,0,0.2,0,0,0,0,0,0,0,0.24,0,0,0",
+          "bar": "Fm9"
+        },
+        {
+          "organ": "Bb4/8@0.52 C5/2@0.81 r/4.",
+          "strings": "F3+Ab3+C4+Eb4/2.@0.54 F3+Ab3+C4+D4/4@0.5",
+          "keys": "Bb2/8@0.5 F3/8@0.42 Ab3/8@0.44 C4/8@0.47 Eb4/8@0.5 F4/8@0.54 Ab4/8@0.58 C5/8@0.6",
+          "pulse": "r/2 r/8 Bb5/8@0.5 C6/4@0.6",
+          "bass": "Bb1/2.@0.58 Bb1/8@0.48 D2/8@0.56",
+          "kick": "silent",
+          "snare": "drums steps=0,0,0,0,0.2,0,0,0,0,0,0,0,0.24,0,0,0",
+          "bar": "Bb9sus4 Bb9@4"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': bass and drums walk in, home through the borrowed minor",
+      "bars": [
+        {
+          "organ": "G5/4.@0.8 F5/4@0.67 D5/8@0.56 Bb4/4@0.62",
+          "strings": "F4/2@0.56 G4/2@0.52 v2: G3+Bb3/1@0.48",
+          "keys": "r/4 G3+D4/4.@0.52 Bb3+F4/4.@0.44",
+          "bass": "Eb2/4.@0.72 Eb2/8@0.5 r/8 Bb1/8@0.46 Eb2/4@0.58",
+          "kick": "drums steps=0.74,0,0,0,0,0,0,0.3,0,0,0.54,0,0,0,0,0",
+          "snare": "drums steps=0,0,0.12,0,0.44,0,0.1,0.06,0,0,0.14,0,0.48,0,0.1,0",
+          "bar": "Ebmaj9"
+        },
+        {
+          "organ": "C5/8@0.6 D5/2@0.9 Bb4/8@0.54 C5/8@0.6 D5/8@0.67",
+          "strings": "G3+Bb3+D4+F4/1@0.52",
+          "keys": "r/4 G3+D4/4.@0.5 F3+Bb3/4.@0.42",
+          "bass": "D2/4.@0.68 D2/8@0.48 r/8 F2/8@0.5 D2/4@0.56",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.36,0,0,0,0.5,0,0,0,0,0.26",
+          "snare": "drums steps=0,0,0.13,0,0.46,0,0.08,0,0.1,0,0.14,0,0.5,0,0.12,0.16",
+          "bar": "Gm7/D"
+        },
+        {
+          "organ": "Eb5/4.@0.78 D5/4@0.65 Bb4/8@0.54 G4/4@0.6",
+          "strings": "Eb3+G3+C4/2@0.54 Eb3+G3+Eb4/2@0.5",
+          "keys": "r/4 Eb3+G3+Bb3/4.@0.52 G3+C4/4.@0.44",
+          "bass": "C2/4.@0.7 C2/8@0.5 r/8 G2/8@0.5 C2/4@0.56",
+          "kick": "drums steps=0.74,0,0,0,0,0,0,0.3,0,0,0.54,0,0,0,0,0",
+          "snare": "drums steps=0,0,0.12,0,0.44,0,0.1,0.06,0,0,0.14,0,0.48,0,0.1,0",
+          "bar": "Cm9"
+        },
+        {
+          "organ": "Ab4/8@0.6 B4/2@1 r/4.",
+          "strings": "Eb3+Ab3+B3+F4/2@0.62 Eb3+Ab3+B3+Eb4/2@0.52",
+          "keys": "r/4 Eb3+B3/4@0.54 Ab3/8@0.42 B3/8@0.46 Eb4/8@0.51 F4/8@0.56",
+          "pulse": "r/2 r/8 Ab5/8@0.58 B5/4@0.72",
+          "bass": "B1/4.@0.74 B1/8@0.52 r/8 Eb2/8@0.52 B1/4@0.6",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.36,0,0,0,0.5,0,0,0,0,0.26",
+          "snare": "drums steps=0,0,0.13,0,0.46,0,0.08,0,0.1,0,0.14,0,0.5,0,0.12,0.16",
+          "bar": "Abm6/Cb"
+        },
+        {
+          "organ": "Bb4/8@0.6 Eb5/8@0.68 G5/8@0.77 Bb5/4.@0.9 C6/4@0.84",
+          "strings": "G3+Bb3+Eb4/1@0.58",
+          "keys": "r/4 G3+Eb4/2.@0.54;arp=up",
+          "bass": "Bb1/4.@0.72 Bb1/8@0.52 r/8 Eb2/8@0.52 G2/4@0.6",
+          "kick": "drums steps=0.74,0,0,0,0,0,0,0.3,0,0,0.54,0,0,0,0,0",
+          "snare": "drums steps=0,0,0.12,0,0.44,0,0.1,0.06,0,0,0.14,0,0.48,0,0.1,0",
+          "bar": "Eb/Bb"
+        },
+        {
+          "organ": "Ab5/4.@0.82 G5/4@0.7 Eb5/8@0.58 C5/4@0.62",
+          "strings": "Ab3+C4+Eb4/2@0.58 G3+C4+Eb4/2@0.54",
+          "keys": "r/4 Ab3+C4/4@0.52 G3+C4/2@0.46",
+          "bass": "Ab1/4.@0.72 Ab1/8@0.52 r/8 Eb2/8@0.52 Ab1/4@0.58",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.36,0,0,0,0.5,0,0,0,0,0.26",
+          "snare": "drums steps=0,0,0.13,0,0.46,0,0.08,0,0.1,0,0.14,0,0.5,0,0.12,0.16",
+          "bar": "Abmaj7"
+        },
+        {
+          "organ": "F5/4.@0.78 Eb5/8@0.62 B4/4@0.64 Db5/4@0.71",
+          "strings": "Ab3+B3+F4/2@0.6 F3+Ab3+B3+Eb4/2@0.56",
+          "keys": "r/8 Ab3/8@0.46 B3/8@0.5 F4/8@0.56 F3/8@0.48 Ab3/8@0.46 B3/8@0.5 Eb4/8@0.56",
+          "bass": "Ab1/4.@0.72 Ab1/8@0.5 Db2/4.@0.68 Db2/8@0.5",
+          "kick": "drums steps=0.74,0,0,0,0,0,0,0.3,0,0,0.54,0,0,0,0,0",
+          "snare": "drums steps=0,0,0.12,0,0.44,0,0.1,0.06,0,0,0.14,0,0.48,0,0.1,0",
+          "bar": "Abm6 Db9@3"
+        },
+        {
+          "organ": "Eb5/2.@0.87 r/4",
+          "strings": "G3+Bb3+F4/1@0.54",
+          "keys": "r/8 G3/8@0.46 Bb3/8@0.48 F4/8@0.52 G4/2@0.56",
+          "pulse": "r/2 r/8 Db6/8@0.56 Eb6/4@0.66",
+          "bass": "Eb2/2@0.7 r/4 Eb2/8@0.5 Db2/8@0.54",
+          "kick": "drums steps=0.7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.2,0,0,0,0,0,0,0,0.24,0,0,0",
+          "bar": "Ebadd9"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: G flat major, held notes and rising runs",
+      "bars": [
+        {
+          "organ": "Bb4/2@0.84 Cb5/8@0.5 Db5/8@0.55 Eb5/8@0.61 Gb5/8@0.68",
+          "strings": "Gb3+Bb3+Eb4/1@0.56",
+          "keys": "Gb3/16@0.52 Bb3/16@0.4 Eb4/16@0.45 Gb4/16@0.54 Eb4/16@0.42 Bb3/16@0.38 Gb3/8@0.42 r/2",
+          "bass": "Cb2/1@0.64",
+          "kick": "silent",
+          "snare": "silent",
+          "bar": "key={Gb major} Cbmaj7"
+        },
+        {
+          "organ": "F5/2.@0.78 r/4",
+          "strings": "Ab3+Db4+F4/1~@0.6",
+          "keys": "Ab3/16@0.52 Db4/16@0.4 F4/16@0.46 Ab4/16@0.56 F4/16@0.43 Db4/16@0.38 Ab3/8@0.42 r/4 Ab3/16@0.38 Db4/16@0.42 F4/16@0.48 Ab4/16@0.54",
+          "bass": "Cb2/2.@0.6 Cb2/4@0.5",
+          "kick": "silent",
+          "snare": "drums steps=0,0,0,0,0.2,0,0,0,0,0,0,0,0.24,0,0,0",
+          "bar": "Db/Cb"
+        },
+        {
+          "organ": "Ab4/2@0.91 Bb4/8@0.53 Db5/8@0.6 F5/8@0.67 Ab5/8@0.74",
+          "strings": "Ab3+Db4+F4/1@0.6",
+          "keys": "F3/16@0.52 Ab3/16@0.4 Db4/16@0.45 F4/16@0.54 Db4/16@0.42 Ab3/16@0.38 F3/8@0.42 r/2",
+          "bass": "Bb1/1@0.64",
+          "kick": "silent",
+          "snare": "silent",
+          "bar": "Bbm7"
+        },
+        {
+          "organ": "Gb5/2.@0.82 r/4",
+          "strings": "Gb3+Bb3+Db4+Gb4/1@0.62",
+          "keys": "Gb3/16@0.54 Bb3/16@0.42 Db4/16@0.47 Gb4/16@0.57 Db4/16@0.44 Bb3/16@0.4 Gb3/8@0.43 r/4 Bb3/16@0.42 Db4/16@0.47 Gb4/16@0.53 Bb4/16@0.6",
+          "bass": "Eb2/2.@0.64 Db2/4@0.54",
+          "kick": "silent",
+          "snare": "drums steps=0,0,0,0,0.2,0,0,0,0,0,0,0,0.24,0,0,0",
+          "bar": "Ebm7"
+        },
+        {
+          "organ": "Bb5/2@0.9 Ab5/8@0.74 Gb5/8@0.67 Eb5/8@0.6 Db5/8@0.55",
+          "strings": "Gb3+Bb3+Eb4+Gb4/1@0.68",
+          "keys": "Gb3/16@0.58 Bb3/16@0.45 Eb4/16@0.5 Gb4/16@0.58 Bb4/16@0.62 Gb4/16@0.48 Eb4/8@0.46 r/2",
+          "bass": "Cb2/4.@0.74 Cb2/8@0.52 r/4 Gb2/4@0.56",
+          "kick": "drums steps=0.74,0,0,0,0,0,0,0.3,0,0,0.54,0,0,0,0,0",
+          "snare": "drums steps=0,0,0.12,0,0.44,0,0.1,0.06,0,0,0.14,0,0.48,0,0.1,0",
+          "bar": "Cbmaj7"
+        },
+        {
+          "organ": "Bb4/2.@0.84 r/4",
+          "strings": "Gb3+Db4+Gb4/2@0.6 Gb3+Db4+F4/2@0.52",
+          "keys": "Gb3/16@0.5 Bb3/16@0.4 Db4/16@0.44 Gb4/16@0.52 Db4/16@0.4 Bb3/16@0.37 Gb3/8@0.4 r/2",
+          "pulse": "r/2 r/8 Db6/8@0.46 Bb5/4@0.52",
+          "bass": "Bb1/4.@0.7 Bb1/8@0.5 r/4 Db2/4@0.54",
+          "kick": "drums steps=0.74,0,0,0,0,0,0,0.3,0,0,0.54,0,0,0,0,0",
+          "snare": "drums steps=0,0,0.12,0,0.44,0,0.1,0.06,0,0,0.14,0,0.48,0,0.1,0",
+          "bar": "Gb/Bb"
+        },
+        {
+          "organ": "Bb4/8@0.54 Cb5/4.@0.68 Db5/8@0.6 Eb5/4.@0.76",
+          "strings": "Gb3+Cb4+Eb4/2@0.56 Ab3+Cb4+Gb4/2@0.62",
+          "keys": "Gb3+Cb4/4.@0.48 Eb4/8@0.42 Ab3+Cb4/2@0.52",
+          "bass": "Ab1/4.@0.7 Ab1/8@0.5 r/4 Eb2/4@0.56",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.36,0,0,0,0.5,0,0,0,0,0.26",
+          "snare": "drums steps=0,0,0.13,0,0.46,0,0.08,0,0.1,0,0.14,0,0.5,0,0.12,0.16",
+          "bar": "Abm9"
+        },
+        {
+          "organ": "Eb5/8@0.67 F5/2@0.87 r/4.",
+          "strings": "F3+Ab3+Eb4+F4/2@0.66 F3+Ab3+Cb4+D4/2@0.62",
+          "keys": "Ab3+Eb4/4.@0.54 Ab3/8@0.46 D4/8@0.5 F4/8@0.55 Ab4/8@0.6 Cb5/8@0.64",
+          "pulse": "r/2 r/8 D6/8@0.6 F6/4@0.7",
+          "bass": "Bb1/4.@0.74 Bb1/8@0.54 Bb1/4@0.6 C2/8@0.58 D2/8@0.64",
+          "kick": "drums steps=0.72,0,0,0,0,0,0.34,0,0.5,0,0,0,0.4,0,0.46,0",
+          "snare": "drums steps=0,0,0.13,0,0.46,0,0.1,0,0.16,0,0.2,0,0.4,0.16,0.28,0.36",
+          "bar": "Bb7sus4 Bb7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A'': the theme with its afterimage; the top line sings the sinking bass",
+      "bars": [
+        {
+          "organ": "G5/4.@0.9 F5/4@0.76 D5/8@0.64 Bb4/4@0.7",
+          "strings": "F4/2@0.66 G4/2@0.6 v2: G3+Bb3+D4/1@0.58",
+          "keys": "Eb3/8@0.62 Bb3/8@0.46 D4/8@0.5 F4/8@0.54 G4/8@0.6 F4/8@0.48 D4/8@0.46 Bb3/8@0.44",
+          "pulse": "r/2 G6/4.@0.66 F6/8~@0.56",
+          "bass": "Eb2/4.@0.8 Eb2/8@0.56 r/8 Bb1/8@0.52 Eb2/8@0.62 Eb2/8@0.56",
+          "kick": "drums steps=0.74,0,0,0,0,0,0,0.3,0,0,0.54,0,0,0,0,0",
+          "snare": "drums steps=0,0,0.12,0,0.44,0,0.1,0.06,0,0,0.14,0,0.48,0,0.1,0",
+          "bar": "key={Eb major} Ebmaj9"
+        },
+        {
+          "organ": "C5/8@0.66 D5/2@0.99 r/4.",
+          "strings": "F4/2@0.62 G4/4@0.6 A4/4@0.66 v2: G3+Bb3+D4/1@0.56",
+          "keys": "D3/8@0.58 G3/8@0.44 Bb3/8@0.48 F4/4.@0.56 r/4",
+          "pulse": "F6/8@0.56 D6/8@0.48 Bb5/4@0.54 C6/8@0.56 D6/4.@0.68",
+          "bass": "D2/4.@0.76 D2/8@0.54 r/8 F2/8@0.56 D2/4@0.6",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.36,0,0,0,0.5,0,0,0,0,0.26",
+          "snare": "drums steps=0,0,0.13,0,0.46,0,0.08,0,0.1,0,0.14,0,0.5,0,0.12,0.16",
+          "bar": "Gm7/D"
+        },
+        {
+          "organ": "Eb5/4.@0.86 D5/4@0.72 Bb4/8@0.6 G4/4@0.66",
+          "strings": "G4/1@0.62 v2: Eb3+G3+C4/1@0.6",
+          "keys": "C3/8@0.6 G3/8@0.46 C4/8@0.5 Eb4/8@0.54 G4/8@0.58 Eb4/8@0.48 C4/8@0.46 G3/8@0.44",
+          "pulse": "r/2 r/8 Eb6/4@0.64 D6/8@0.54",
+          "bass": "C2/4.@0.78 C2/8@0.56 r/8 G2/8@0.56 C2/8@0.62 C2/8@0.54",
+          "kick": "drums steps=0.74,0,0,0,0,0,0,0.3,0,0,0.54,0,0,0,0,0",
+          "snare": "drums steps=0,0,0.12,0,0.44,0,0.1,0.06,0,0,0.14,0,0.48,0,0.1,0",
+          "bar": "Cm9"
+        },
+        {
+          "organ": "Ab4/8@0.66 B4/2@1 r/8 Eb5/8@0.66 F5/8@0.74",
+          "strings": "F4/2.@0.7 Eb4/4@0.6 v2: Eb3+Ab3+B3/1@0.64",
+          "keys": "B2/8@0.62 Eb3/8@0.47 Ab3/8@0.51 Eb4/4.@0.58 r/4",
+          "pulse": "r/2 r/8 Ab5/8@0.58 B5/4@0.74",
+          "bass": "B1/4.@0.82 B1/8@0.58 r/8 Eb2/8@0.58 B1/4@0.64",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.36,0,0,0,0.5,0,0,0,0,0.26",
+          "snare": "drums steps=0,0,0.13,0,0.46,0,0.08,0,0.1,0,0.14,0,0.5,0,0.12,0.16",
+          "bar": "Abm6/Cb"
+        },
+        {
+          "organ": "G5/8@0.83 Bb5/8@0.91 D6/2@1 C6/4@0.88",
+          "strings": "G3+Bb3+Eb4+G4/1@0.74",
+          "keys": "Bb2/8@0.64 G3/8@0.5 Bb3/8@0.54 Eb4/8@0.58 G4/8@0.64 Eb4/8@0.52 Bb3/8@0.5 G3/8@0.48",
+          "bass": "Bb1/4.@0.84 Bb1/8@0.58 Eb2/8@0.6 G2/8@0.62 Bb2/4@0.68",
+          "kick": "drums steps=0.74,0,0,0,0,0,0,0.3,0,0,0.54,0,0,0,0,0",
+          "snare": "drums steps=0,0,0.13,0,0.46,0,0.08,0,0.1,0,0.14,0,0.5,0,0.12,0.16",
+          "bar": "Eb/Bb"
+        },
+        {
+          "organ": "B5/4.@0.94 Bb5/4@0.8 Gb5/8@0.65 Eb5/4@0.67",
+          "strings": "Ab3+B3+Eb4+Gb4/1@0.7",
+          "keys": "Ab2/8@0.6 Eb3/8@0.48 Gb3/8@0.5 B3/8@0.54 Eb4/2@0.58",
+          "bass": "Ab1/4.@0.78 Ab1/8@0.54 r/8 Eb2/8@0.56 Ab1/4@0.6",
+          "kick": "drums steps=0.7,0,0,0,0,0,0.36,0,0,0,0.5,0,0,0,0,0.26",
+          "snare": "drums steps=0,0,0.12,0,0.44,0,0.1,0.06,0,0,0.14,0,0.48,0,0.1,0",
+          "bar": "Abm9"
+        },
+        {
+          "organ": "Db5/8@0.58 Eb5/2@0.8 r/4.",
+          "strings": "Gb3+Bb3+Eb4/1@0.56",
+          "keys": "Gb3+Bb3+Eb4/1@0.46;arp=up",
+          "pulse": "r/2 r/8 Db6/8@0.52 Eb6/4@0.62",
+          "bass": "B1/1@0.62",
+          "kick": "drums steps=0.7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+          "snare": "drums steps=0,0,0,0,0.2,0,0,0,0,0,0,0,0.24,0,0,0",
+          "bar": "Cbmaj7"
+        },
+        {
+          "organ": "Eb5/8@0.54 F5/2@0.66 r/4.",
+          "strings": "F3+Ab3+Eb4/1@0.48",
+          "keys": "F3+Ab3+Db4/2@0.42;arp=up r/8 Ab3/8@0.42 Db4/8@0.47 Eb4/8@0.53",
+          "pulse": "r/2 r/8 Eb6/8@0.46 F6/4@0.56",
+          "bass": "Db2/2.@0.58 Bb1/4@0.56",
+          "kick": "silent",
+          "snare": "silent",
+          "bar": "Dbadd9"
+        }
+      ]
+    }
+  ]
+}

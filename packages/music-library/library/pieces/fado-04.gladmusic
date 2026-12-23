@@ -1,0 +1,185 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Paper Compass",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 64, "key": "E major", "timeSig": [3, 4]},
+  "seed": 640418,
+  "form": ["alone", "joined", "shade", "found", "rest"],
+  "tracks": [
+    {"id": "melody", "name": "Main melody (piano, right hand)", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.42, "decay": 2.6, "release": 0.45}}, "mix": {"gainDb": 10.681, "pan": 0.06, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "left", "name": "Piano, left hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.42, "decay": 2.6, "release": 0.45}}, "mix": {"gainDb": 10.681, "pan": -0.08, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "viola", "name": "First nylon guitar (thumb and arpeggio)", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.46, "decay": 1.6, "release": 0.3}}, "mix": {"gainDb": 10.681, "pan": -0.36, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "segunda", "name": "Second nylon guitar (the thread)", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.34, "decay": 1.4, "release": 0.3}}, "mix": {"gainDb": 10.681, "pan": 0.4, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "guitarra", "name": "Guitarra portuguesa", "kind": "notes", "instrument": {"preset": "mandolin", "params": {"brightness": 0.4, "decay": 2.2, "release": 0.18, "detune": 2}}, "mix": {"gainDb": 10.681, "pan": 0.2, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Double bass (pizzicato)", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4, "release": 0.4}}, "mix": {"gainDb": 10.681, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 1.9, "preDelayMs": 22, "damping": 0.55, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "alone",
+      "name": "Piano alone: the needle, twice",
+      "bars": [
+        {
+          "melody": "r/4 G#4/4.@0.58;(1 F#4/8@0.37",
+          "left": "E2/8@0.23;pedal=down B2/8@0.16 E3/4@0.16 B3/4@0.17",
+          "bar": "E"
+        },
+        {
+          "melody": "B4/2@0.8;1) G#4/4@0.55",
+          "left": "C#2/8@0.21;pedal=change G#2/8@0.21 E3/2@0.16",
+          "bar": "C#m7"
+        },
+        {
+          "melody": "r/4 A4/4.@0.65;(1 G#4/8@0.54",
+          "left": "A2/8@0.25;pedal=change E3/8@0.17 C#4/4@0.16 E3/4@0.15",
+          "bar": "Amaj7"
+        },
+        {
+          "melody": "C#5/2@0.54;1) A4/4@0.63",
+          "left": "F#2/8@0.25;pedal=change C#3/8@0.23 A3/4@0.21 E3/4@0.15",
+          "viola": "r/2 E4/8@0.14 C#4/8@0.18",
+          "bar": "F#m7"
+        }
+      ]
+    },
+    {
+      "id": "joined",
+      "name": "The first guitar joins, the tune runs up to E",
+      "bars": [
+        {
+          "melody": "r/8 G#4/8@0.58;(1 A4/8@0.63 B4/8@0.73 C#5/8@0.46 D#5/8@0.6",
+          "left": "G#2/8@0.29;pedal=change E3/8@0.19 B3/2@0.21",
+          "viola": "E3/8@0.28 B3/8@0.12 E4/8@0.19 G#4/8@0.18 E4/8@0.17 B3/8@0.12",
+          "bar": "E/G#"
+        },
+        {
+          "melody": "E5+A4/4.@0.82;1);chordVel=0.6 D#5/8@0.66;(1 C#5/4@0.54",
+          "left": "A2/8@0.32;pedal=change E3/8@0.21 C#4/2@0.18",
+          "viola": "A2/8@0.13 E3/8@0.26 C#4/8@0.21 E4/8@0.2 C#4/8@0.22 E3/8@0.23",
+          "bar": "Amaj7"
+        },
+        {
+          "melody": "B4/8@0.8 C#5/8@0.52 A4/4@0.73 F#4/4@0.5",
+          "left": "B2/8@0.26;pedal=change F#3/8@0.25 A3/2@0.22",
+          "viola": "B2/4@0.25 F#3+A3+E4/4@0.18;arp=up;chordVel=0.1,0.19 F#3+A3+D#4/4@0.14;arp=up;chordVel=0.08,0.16",
+          "bar": "B7sus4 B7@3"
+        },
+        {
+          "melody": "G#4/2.@0.67;1)",
+          "left": "E2/8@0.25;pedal=change B2/8@0.18 E3/4@0.17 D3/4@0.16;pedal=change",
+          "viola": "E3/8@0.27 B3/8@0.13 E4/4@0.19 G#3+B3/4@0.09;chordVel=0.11",
+          "segunda": "r/4 B4/16@0.24 C#5/16@0.24 A4/16@0.47 F#4/16@0.26 E4/8@0.21 D4/8@0.22",
+          "bass": "E2/2@0.26;pizz D2/4@0.25",
+          "bar": "E E7/D@3"
+        }
+      ]
+    },
+    {
+      "id": "shade",
+      "name": "Minor light: guitarra in octaves, then the piano climbs",
+      "bars": [
+        {
+          "left": "r/2.;pedal=up",
+          "viola": "C3/4@0.29 G3+B3+E4/2@0.12;arp=up;chordVel=0.11,0.17",
+          "segunda": "C3/16@0.21 G3/16@0.1 B3/16@0.09 E4/16@0.12 G4/16@0.19 E4/16@0.12 B3/16@0.09 G3/16@0.09 E4/16@0.13 B3/16@0.09 G3/16@0.08 B3/16@0.08",
+          "guitarra": "r/4 G5+G4/4.@0.41;chordVel=0.49 F#5+F#4/8@0.35;chordVel=0.27",
+          "bass": "C2/2@0.29 G2/4@0.19",
+          "bar": "tempo=66 Cmaj7"
+        },
+        {
+          "viola": "B2/4@0.24 G3+B3+D4/2@0.11;arp=up;chordVel=0.1,0.2",
+          "segunda": "B2/16@0.19 G3/16@0.1 B3/16@0.1 D4/16@0.18 G4/8@0.2 D4/16@0.15 B3/16@0.09 G3/4@0.1",
+          "guitarra": "B5+B4/4.@0.47;chordVel=0.4 A5/8@0.36 G5+G4/4@0.42;chordVel=0.5",
+          "bass": "B1/2@0.33 D2/4@0.21",
+          "bar": "G/B"
+        },
+        {
+          "melody": "r/4 C5+E4/4.@0.83;(1;chordVel=0.29 B4/8@0.74",
+          "left": "A2/8@0.29;pedal=down E3/8@0.2 G3/2@0.24",
+          "viola": "r/4 E3+G3+C4/2@0.2;arp=up;chordVel=0.11,0.17",
+          "segunda": "A2/8@0.09 G3/16@0.1 C4/16@0.14 E4/8@0.15 C4/16@0.12 G3/16@0.1 E3/16@0.17 G3/16@0.11 C4/16@0.14 E4/16@0.14",
+          "guitarra": "E5/4@0.39 r/2",
+          "bass": "A1/2@0.32 E2/4@0.22",
+          "bar": "Am7"
+        },
+        {
+          "melody": "E5+A4/2@0.89;1);chordVel=0.67 D#5+A4/8@0.69;(1;chordVel=0.57 F#5+A4/8@0.75;1);chordVel=0.66",
+          "left": "B2/8@0.28;pedal=change F#3/8@0.3 A3/2@0.28",
+          "viola": "B2/4@0.26 F#3+A3+E4/4@0.16;arp=up;chordVel=0.09,0.17 F#3+A3+D#4/4@0.16;arp=up;chordVel=0.09,0.19",
+          "segunda": "r/16 F#3/16@0.14 A3/16@0.1 E4/16@0.17 F#4/16@0.19 E4/16@0.15 A3/16@0.08 F#3/16@0.12 D#4/8@0.15 r/8",
+          "bass": "B1/2@0.36 r/4",
+          "bar": "tempoAt=96:58,120:52 B7sus4 B7@3"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "name": "Return in octaves with every guitar, and the long fall",
+      "bars": [
+        {
+          "melody": "G#5+B4+G#4/2~G#4+G#5@0.86;chordVel=0.74,0.64 G#5+G#4/8@0.67;chordVel=0.5 F#5+F#4/8@0.68;chordVel=0.46",
+          "left": "E2/8@0.34;pedal=change B2/8@0.23 G#3/4@0.3 B3/4@0.25",
+          "viola": "E3/4@0.35 G#3+B3+E4/4@0.1;chordVel=0.11,0.18 E3/8@0.34 D#3/8@0.37",
+          "segunda": "r/16 B3/16@0.11 E4/16@0.17 G#4/16@0.19 E4/8@0.16 r/8 B3/16@0.12 E4/16@0.14 G#4/16@0.18 E4/16@0.16",
+          "guitarra": "r/4 r/8 E5/16@0.31 G#5/16@0.31 B5/8@0.33 r/8",
+          "bass": "E2/2@0.38 B1/4@0.28",
+          "bar": "tempo=63 E"
+        },
+        {
+          "melody": "B5+B4/2@0.65;chordVel=0.82 G#5+G#4/4@0.84;chordVel=0.63",
+          "left": "C#2/8@0.32;pedal=change G#2/8@0.29 E3/4@0.25 B3/4@0.26",
+          "viola": "C#3/4@0.42 G#3+B3+E4/4@0.1;chordVel=0.12,0.19 C#3/8@0.41 B2/8@0.28",
+          "segunda": "r/16 G#3/16@0.1 B3/16@0.12 E4/16@0.19 G#4/4@0.2 G#4/16@0.17 E4/16@0.17 B3/16@0.12 G#3/16@0.09",
+          "guitarra": "r/4 E6/16@0.28 D#6/16@0.27 B5/16@0.23 G#5/16@0.25 E5/4@0.33",
+          "bass": "C#2/2@0.4 G#1/4@0.29",
+          "bar": "C#m7"
+        },
+        {
+          "melody": "E5+A4/4.@0.9;(1;chordVel=0.68 C#5/8@0.57 C5+F#4/4@0.92;chordVel=0.48",
+          "left": "A2/8@0.32;pedal=change E3/8@0.22 A3/2@0.24",
+          "viola": "A2/4@0.13 E3+A3+C#4/4@0.21;arp=up;chordVel=0.09,0.19 E3+A3+C4/4@0.2;arp=up;chordVel=0.09,0.17",
+          "segunda": "A2/8@0.09 E3/8@0.19 A3/8@0.09 C#4/8@0.17 C4/8@0.17 F#3/8@0.13",
+          "guitarra": "r/2 r/8 F#5/8@0.35",
+          "bass": "A1/2.@0.35",
+          "bar": "A Am6@3"
+        },
+        {
+          "melody": "B4/2@0.83 A4/4@0.67;1)",
+          "left": "G#2/8@0.29;pedal=change E3/8@0.19 B3/4@0.22 F#2+E3/4@0.22;pedal=change;chordVel=0.22",
+          "viola": "G#2/8@0.16 E3/8@0.24 B3/8@0.14 E4/8@0.2 C#4/8@0.2 A3/8@0.1",
+          "guitarra": "E5/4@0.28 r/2",
+          "bass": "G#1/2@0.28 F#1/4@0.28",
+          "bar": "tempo=61 E/G# F#m7@3"
+        }
+      ]
+    },
+    {
+      "id": "rest",
+      "name": "Alone again: the needle comes to rest on E",
+      "bars": [
+        {
+          "melody": "r/4 G#4/4.@0.6;(1 F#4/8@0.4",
+          "left": "B2/4@0.22;pedal=change E3+B3/4@0.15;chordVel=0.2 D#3+A3/4@0.12;pedal=change;chordVel=0.17",
+          "bass": "B1/2.@0.23",
+          "bar": "tempo=58 tempoAt=96:54,120:50 E/B B7@3"
+        },
+        {
+          "melody": "E4/2.@0.31;1)",
+          "left": "E2/8@0.21;pedal=change B2/8@0.15 G#3/2@0.2",
+          "viola": "r/4 r/8 B3/8@0.12 B4/4@0.2",
+          "bar": "tempo=50 E"
+        }
+      ]
+    }
+  ]
+}

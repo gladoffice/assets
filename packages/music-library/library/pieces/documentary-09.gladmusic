@@ -1,0 +1,233 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Air Between Winters",
+    "authors": [{"name": "Claude Fable 5.2 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 78, "key": "Eb major", "timeSig": [4, 4]},
+  "seed": 90917,
+  "form": ["s0", "s1", "s2", "s3"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.08, "release": 0.12}}, "mix": {"gainDb": 5.664, "pan": -0.06, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "taps", "name": "Muted piano taps", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.12, "decay": 0.9, "release": 0.08}}, "mix": {"gainDb": 6.164, "pan": -0.28, "reverbSend": 0.1, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Slow cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.2, "release": 0.2}}, "mix": {"gainDb": 7.164, "pan": 0.1, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "air", "name": "String section, soft air", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.14, "release": 0.22, "players": 4}}, "mix": {"gainDb": -1.836, "pan": 0.24, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "block", "name": "Woodblock", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0", "instrument": {"preset": "woodblock", "params": {"brightness": 0.3}}, "mix": {"gainDb": -0.836, "pan": 0.3, "reverbSend": 0.2, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.5, "preDelayMs": 14, "damping": 0.6, "wet": 0.24},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "s0",
+      "name": "Core sample",
+      "bars": [
+        {
+          "lead": "G4/4.@0.625 Bb4/8@0.609 F5/4.@0.624 D5/8@0.584",
+          "taps": "G3/8@0.583;staccato r/8 Bb3/8@0.42;staccato r/8 D4/8@0.481;staccato r/8 Bb3/8@0.45;staccato r/8",
+          "cello": "Eb2/1@0.578",
+          "air": "G3+D4/1@0.397",
+          "block": "drums steps=0,0,0,0,0,0,0.311,0,0,0,0,0,0,0,0,0",
+          "bar": "Ebmaj7"
+        },
+        {
+          "lead": "Bb4/2@0.656 r/8 D4/8@0.575 F4/8@0.58 G4/8@0.598",
+          "taps": "Bb3/8@0.574;staccato r/8 D4/8@0.424;staccato r/8 F3/8@0.516;staccato r/8 Bb3/8@0.448;staccato r/8",
+          "cello": "G2/2.@0.563 D3/4@0.515",
+          "air": "r/4 F3+Bb3/2.@0.39",
+          "block": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.296,0",
+          "bar": "Gm7"
+        },
+        {
+          "lead": "D5/4.@0.667 Eb5/8@0.58 G4/4@0.589 Bb4/4@0.573",
+          "taps": "G3/8@0.58;staccato r/8 Eb4/8@0.418;staccato r/8 Bb3/8@0.506;staccato r/8 D4/8@0.428;staccato r/8",
+          "cello": "C2/2.@0.568 G2/4@0.484",
+          "air": "Eb3+Bb3+D4/1@0.391",
+          "block": "drums steps=0,0,0,0,0,0,0.301,0,0,0,0,0,0,0,0,0",
+          "bar": "Cm9"
+        },
+        {
+          "lead": "C5/4@0.644 D5/8@0.607 G4/4.@0.619 r/8 Eb4/8@0.589",
+          "taps": "C4/8@0.56;staccato r/8 G3/8@0.439;staccato r/8 D4/8@0.489;staccato r/8 Eb3/8@0.44;staccato r/8",
+          "cello": "Ab2/2.@0.557 Eb3/4@0.465",
+          "air": "r/4 Eb3+G3+D4/2.@0.398",
+          "block": "drums steps=0,0,0,0,0,0,0,0,0,0,0.297,0,0,0,0,0",
+          "bar": "Abmaj7#11"
+        },
+        {
+          "lead": "F4/8@0.64 G4/8@0.612 Bb4/4@0.588 Ab4/4.@0.639 C5/8@0.604",
+          "taps": "Bb3/8@0.566;staccato r/8 Eb4/8@0.447;staccato r/8 Ab3/8@0.52;staccato r/8 C4/8@0.443;staccato r/8",
+          "cello": "G2/2@0.546 F2/2@0.514",
+          "air": "Eb3+Bb3/2@0.408 Eb3+Ab3+C4/2@0.371",
+          "block": "drums steps=0,0,0,0,0,0,0.287,0,0,0,0,0,0,0,0.209,0",
+          "bar": "Eb/G Fm7@3"
+        },
+        {
+          "lead": "Db5/4.@0.66 Bb4/8@0.575 G4/4@0.597 F4/8@0.565 Db4/8@0.613",
+          "taps": "Db4/8@0.569;staccato r/8 G3/8@0.407;staccato r/8 Bb3/8@0.497;staccato r/8 F3/8@0.427;staccato r/8",
+          "cello": "Bb2/2.@0.554 F2/4@0.488",
+          "air": "r/4 F3+G3+Db4/2.@0.418",
+          "block": "drums steps=0,0,0,0,0,0,0.316,0,0,0,0,0,0,0,0,0",
+          "bar": "Bbm6"
+        },
+        {
+          "lead": "Eb4/4@0.655 Ab4/8@0.593 C5/4.@0.647 D5/8@0.61 F5/8@0.573",
+          "taps": "Ab3/8@0.553;staccato r/8 Eb4/8@0.415;staccato r/8 D4/8@0.509;staccato r/8 Ab3/8@0.448;staccato r/8",
+          "cello": "Bb2/2@0.572 Bb2/2@0.51",
+          "air": "Eb3+Ab3+C4/2@0.421 D3+Ab3+C4/2@0.364",
+          "block": "drums steps=0,0,0,0,0,0,0,0,0,0,0.302,0,0,0,0.187,0",
+          "bar": "Ab/Bb Bb9@3"
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "name": "Bubbles under glass",
+      "bars": [
+        {
+          "lead": "G5/4.@0.845 F5/8@0.786 Bb4/4@0.794 r/8 C5/8@0.799",
+          "taps": "G3+Bb3/8@0.713;staccato r/8 F4/8@0.568;staccato r/8 Eb4/8@0.618;staccato r/8 Bb3/8@0.568;staccato r/8",
+          "cello": "Eb2/2@0.741 Bb2/2@0.669",
+          "air": "r/4 F3+Bb3+Eb4/2.@0.598",
+          "block": "drums steps=0,0,0,0,0,0,0.383,0,0,0,0,0.291,0,0,0,0",
+          "bar": "Ebadd9"
+        },
+        {
+          "lead": "D5/4@0.86 F5/8@0.78 Bb4/8@0.803 B4/4@0.774 D5/8@0.774 G4/8@0.798",
+          "taps": "F3+Bb3/8@0.724;staccato r/8 D4/8@0.59;staccato r/8 B3/8@0.646;staccato r/8 F4/16@0.583;staccato r/16 F4/16@0.493;staccato r/16",
+          "cello": "D3/2@0.757 G2/2@0.687",
+          "air": "F3+Bb3+D4/2@0.593 F3+B3+D4/2@0.541",
+          "block": "drums steps=0,0,0,0,0,0,0.366,0,0,0,0,0,0,0,0.292,0",
+          "bar": "Bb/D G7@3"
+        },
+        {
+          "lead": "Eb5/4.@0.871 C5/8@0.771 G4/8@0.788 Bb4/8@0.772 Eb4/4@0.814",
+          "taps": "Eb3+G3/8@0.69;staccato r/8 C4/8@0.588;staccato r/8 Bb3/8@0.657;staccato r/8 Eb4/8@0.549;staccato r/8",
+          "cello": "C3/2@0.725 Bb2/2@0.676",
+          "air": "r/4 Eb3+G3+Bb3/2.@0.6",
+          "block": "drums steps=0,0,0,0.394,0,0,0,0,0,0,0.307,0,0,0,0,0",
+          "bar": "Cm7"
+        },
+        {
+          "lead": "E4/4@0.829 G4/8@0.771 Bb4/8@0.794 Db5/4.@0.831 C5/8@0.781",
+          "taps": "G3+Bb3/8@0.716;staccato r/8 E4/8@0.588;staccato r/8 Db4/8@0.65;staccato r/8 Bb3/16@0.592;staccato r/16 Bb3/16@0.525;staccato r/16",
+          "cello": "E2/2@0.718 C3/2@0.696",
+          "air": "G3+Bb3+C4/1@0.573",
+          "block": "drums steps=0,0,0,0,0,0,0.379,0,0,0,0,0.312,0,0,0,0",
+          "bar": "C7/E"
+        },
+        {
+          "lead": "Ab4/4.@0.842 G4/8@0.806 C5/4@0.779 Eb5/8@0.79 G5/8@0.783",
+          "taps": "Ab3+C4/8@0.677;staccato r/8 G3/8@0.557;staccato r/8 Eb4/8@0.633;staccato r/8 Ab3/8@0.579;staccato r/8",
+          "cello": "F2/2@0.76 C3/2@0.707",
+          "air": "r/4 Ab3+C4+Eb4/2.@0.579",
+          "block": "drums steps=0,0,0,0,0,0,0.398,0,0,0,0,0,0,0,0.313,0",
+          "bar": "Fm9"
+        },
+        {
+          "lead": "F5/4.@0.833 Db5/8@0.77 Ab4/4@0.813 Db4/8@0.806 F4/8@0.791",
+          "taps": "F3+Ab3/8@0.721;staccato r/8 Db4/8@0.594;staccato r/8 F4/8@0.651;staccato r/8 Ab3/16@0.617;staccato r/16 Ab3/16@0.487;staccato r/16",
+          "cello": "Db3/2@0.724 Ab2/2@0.688",
+          "air": "F3+Ab3+Db4/1@0.57",
+          "block": "drums steps=0,0,0,0.37,0,0,0,0,0,0,0.299,0,0,0,0,0",
+          "bar": "Db"
+        },
+        {
+          "lead": "Eb5/4@0.858 C5/8@0.802 Ab4/8@0.809 D5/4.@0.831 Bb4/8@0.81",
+          "taps": "Eb3+Ab3/8@0.702;staccato r/8 F4/8@0.55;staccato r/8 D4/8@0.619;staccato r/8 Ab3/8@0.576;staccato r/8",
+          "cello": "Bb2/2@0.751 Bb2/2@0.692",
+          "air": "F3+Ab3+Eb4/2@0.597 F3+Ab3+D4/2@0.545",
+          "block": "drums steps=0,0,0,0,0,0,0.373,0,0,0,0,0,0,0,0.288,0",
+          "bar": "Bb7sus4 Bb7@3"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Old atmosphere",
+      "bars": [
+        {
+          "lead": "C4/2@0.487 Eb4/4@0.4 Bb3/4@0.4",
+          "taps": "G3/8@0.407;staccato r/8 r/4 C4/8@0.363;staccato r/8 r/4",
+          "cello": "Ab2/1@0.419",
+          "block": "drums steps=0,0,0,0,0,0,0,0,0.184,0,0,0,0,0,0,0",
+          "bar": "Abmaj9"
+        },
+        {
+          "lead": "Gb4/4.@0.468 Eb4/8@0.4 B3/4.@0.444 r/8",
+          "taps": "Gb3/8@0.406;staccato r/8 r/4 Bb3/8@0.351;staccato r/8 r/4",
+          "cello": "B2/2.@0.447 Gb2/4@0.372",
+          "block": "drums steps=0,0,0,0,0,0,0,0,0.192,0,0,0,0,0,0,0",
+          "bar": "Cbmaj7"
+        },
+        {
+          "lead": "Bb3/4@0.466 Eb4/4@0.423 G4/4.@0.482 F4/8@0.421",
+          "taps": "G3/8@0.41;staccato r/8 r/4 Eb4/8@0.363;staccato r/8 Bb3/8@0.282;staccato r/8",
+          "cello": "Bb2/1@0.444",
+          "air": "G3/1@0.265",
+          "block": "drums steps=0,0,0,0,0,0,0,0,0.208,0,0,0,0,0,0,0",
+          "bar": "Eb/Bb"
+        },
+        {
+          "lead": "C5/4.@0.456 Ab4/8@0.41 G4/4@0.385 D4/8@0.386 F4/8@0.423",
+          "taps": "C4/8@0.379;staccato r/8 r/4 D4/8@0.346;staccato r/8 G3/8@0.287;staccato r/8",
+          "cello": "Ab2/2@0.432 Bb2/2@0.372",
+          "air": "Eb3+G3/2@0.302 F3+G3/2@0.246",
+          "block": "drums steps=0,0,0,0,0,0,0,0,0.215,0,0,0,0,0,0.131,0",
+          "bar": "Abmaj7 Bb6@3"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "The sample turns",
+      "bars": [
+        {
+          "lead": "G4/4.@0.687 Bb4/8@0.634 F5/4@0.594 D5/8@0.61 Bb4/8@0.631",
+          "taps": "G3/8@0.574;staccato r/8 F4/8@0.436;staccato r/8 D4/8@0.492;staccato r/8 Bb3/8@0.409;staccato r/8",
+          "cello": "Eb2/2.@0.571 Bb2/4@0.494",
+          "air": "G3+D4/1@0.432",
+          "block": "drums steps=0,0,0,0,0,0,0.313,0,0,0,0,0,0,0,0,0",
+          "bar": "Ebmaj9"
+        },
+        {
+          "lead": "D5/4@0.671 A4/8@0.611 Bb4/8@0.59 G4/4@0.613 r/8 D4/8@0.613",
+          "taps": "Bb3/8@0.544;staccato r/8 F3/8@0.45;staccato r/8 A3/8@0.49;staccato r/8 D4/8@0.44;staccato r/8",
+          "cello": "G2/2.@0.592 D3/4@0.49",
+          "air": "r/4 F3+A3+Bb3/2.@0.391",
+          "block": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.318,0",
+          "bar": "Gm9"
+        },
+        {
+          "lead": "F4/8@0.645 Ab4/8@0.594 C5/4@0.621 A4/4.@0.644 G4/8@0.59",
+          "taps": "C4/8@0.557;staccato r/8 F3/8@0.413;staccato r/8 A3/8@0.485;staccato r/8 Eb4/8@0.409;staccato r/8",
+          "cello": "Ab2/2@0.571 F2/2@0.5",
+          "air": "Eb3+F3+C4/2@0.406 Eb3+G3+A3/2@0.359",
+          "block": "drums steps=0,0,0,0,0,0,0.315,0,0,0,0.194,0,0,0,0,0",
+          "bar": "Ab6 F9@3"
+        },
+        {
+          "lead": "Eb5/4.@0.693 C5/8@0.592 Ab4/4@0.593 F4/8@0.586 Bb4/8@0.624",
+          "taps": "Ab3/8@0.58;staccato r/8 Eb4/8@0.451;staccato r/8 C4/8@0.52;staccato r/8 F3/8@0.439;staccato r/8",
+          "cello": "Bb2/2.@0.591 F2/4@0.506",
+          "air": "r/4 Eb3+Ab3+C4/2.@0.416",
+          "block": "drums steps=0,0,0,0,0,0,0.308,0,0,0,0,0,0,0,0,0",
+          "bar": "Bb9sus4"
+        },
+        {
+          "lead": "C5/4@0.665 Eb5/8@0.609 G4/8@0.596 D5/4@0.603 F4/8@0.612 Ab4/8@0.592",
+          "taps": "G3/8@0.565;staccato r/8 Eb4/8@0.434;staccato r/8 D4/8@0.477;staccato r/8 Ab3/8@0.452;staccato r/8",
+          "cello": "Bb2/2@0.554 D3/4@0.527 F3/8@0.533 r/8",
+          "air": "Eb3+G3+C4/2@0.407 D3+Ab3/4.@0.376 r/8",
+          "block": "drums steps=0,0,0,0,0,0,0.312,0,0,0,0,0,0,0,0.218,0",
+          "bar": "Abmaj7/Bb Bb13@3"
+        }
+      ]
+    }
+  ]
+}

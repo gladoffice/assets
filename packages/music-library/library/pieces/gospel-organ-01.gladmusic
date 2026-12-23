@@ -1,0 +1,186 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Behind Amber Glass",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 64, "key": "C major", "timeSig": [4, 4]},
+  "seed": 640118,
+  "form": ["question", "gather", "rise", "light"],
+  "tracks": [
+    {"id": "org", "name": "Main melody: organ, upper manual, veiled", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 5, "d8": 8, "d4": 3, "d223": 2, "attack": 0.05, "release": 0.12}}, "mix": {"gainDb": 8.59, "pan": 0.04, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "low", "name": "Organ, lower manual", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 0, "d8": 8, "d4": 3, "d223": 1, "attack": 0.03, "release": 0.16}}, "mix": {"gainDb": -11.41, "pan": -0.16, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "ped", "name": "Organ pedals", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 5, "d8": 8, "d4": 4, "d223": 0, "attack": 0.02, "release": 0.14}}, "mix": {"gainDb": -7.41, "pan": 0, "reverbSend": 0.1, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "gtr", "name": "Clean electric guitar, soft", "kind": "notes", "instrument": {"preset": "cleanGuitar", "params": {"brightness": 0.4, "decay": 4, "release": 0.3}}, "mix": {"gainDb": -14.41, "pan": 0.3, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "choir", "name": "Choir, humming", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.2, "release": 0.6, "detune": 8}}, "mix": {"gainDb": -11.41, "pan": -0.1, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vib", "name": "Vibraphone, light in the glass", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.2, "decay": 1.8, "release": 0.8, "tremolo": 0.25, "tremoloRate": 4.2}}, "mix": {"gainDb": -10.41, "pan": -0.32, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.6, "preDelayMs": 26, "damping": 0.55, "wet": 0.24},
+    "driveDb": 9,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.3
+  },
+  "sections": [
+    {
+      "id": "question",
+      "name": "The question: the organ alone over a held C",
+      "bars": [
+        {
+          "org": "C4/4.@0.093 D4/16@0.051 D#4/16@0.08 G4/2@0.559",
+          "ped": "r/2 C2/2@0.366",
+          "bar": "C5"
+        },
+        {
+          "org": "F#4/2.@0.374 r/4",
+          "low": "r/4 A3+D4/2@0.294;chordVel=0.272 r/4",
+          "ped": "C2/1@0.372",
+          "vib": "r/2. D5/8@0.436 A5/8@0.405",
+          "bar": "D7/C"
+        },
+        {
+          "org": "D#4/4.@0.106 F4/16@0.203 G4/16@0.396 A#4/2@0.703",
+          "low": "r/4 G3+C4/4@0.233;chordVel=0.302 G3+D4/2@0.297;chordVel=0.325",
+          "ped": "C2/1@0.415",
+          "bar": "Cm7"
+        },
+        {
+          "org": "A4/4.@0.63 G4/8@0.444 D4/4@0.072 r/4",
+          "low": "F3+A3+C4/2.@0.28;chordVel=0.317,0.348 r/4",
+          "ped": "C2/2@0.406 G2/2@0.341",
+          "gtr": "r/2. D4/8@0.449 G3/8@0.217",
+          "bar": "F/C G9sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "gather",
+      "name": "The harmonies gather under the same question",
+      "bars": [
+        {
+          "org": "C4/4.@0.131 D4/16@0.068 D#4/16@0.106 G4/4@0.79 G#4/8@0.63 G4/8@0.559",
+          "low": "D#3+G3/4.@0.361;chordVel=0.322 D#3+G#3/8@0.322;chordVel=0.311 D#3+A#3/2@0.325;chordVel=0.375",
+          "ped": "G#2/4.@0.487 G#2/8@0.354 G2/2@0.429",
+          "gtr": "r/8 D#4/8@0.517 C4/8@0.437 G#3/8@0.262 r/8 D#4/8@0.471 A#3/8@0.291 G3/8@0.23",
+          "bar": "Abmaj7 Eb/G@3"
+        },
+        {
+          "org": "F#4/4.@0.498 G4/16@0.444 A4/16@0.5 B4/2@0.83",
+          "low": "D3+A3+C4/2@0.391;chordVel=0.391,0.429 D3+G3+B3/2@0.411;chordVel=0.348,0.498",
+          "ped": "F#2/2@0.497 F2/4.@0.448 F2/8@0.372",
+          "gtr": "r/8 D4/8@0.581 C4/8@0.429 A3/8@0.29 r/8 B3/8@0.344 D4/8@0.572 G4/8@0.566",
+          "bar": "D7/F# G7/F@3"
+        },
+        {
+          "org": "A#4/16@0.498;acciaccatura C5/4@0.976 B4/8@0.659 A4/8@0.63 G4/4@0.746 E4/8@0.183 G4/8@0.628",
+          "low": "G3+C4/4.@0.359;chordVel=0.465 G3+B3/8@0.3;chordVel=0.429 E3+G3+C4/2@0.37;chordVel=0.35,0.454",
+          "ped": "E2/4.@0.573 E2/8@0.409 A2/4.@0.477 A2/8@0.394",
+          "gtr": "r/8 G3/8@0.284 C4/8@0.51 E4/8@0.51 r/4 E4/8@0.398 C4/8@0.402",
+          "choir": "r/2 C4+E4/2@0.297;chordVel=0.123",
+          "bar": "C/E Am7@3"
+        },
+        {
+          "org": "A#4/4@0.938 A4/8@0.706 G4/8@0.628 A4/4.@0.793 r/8",
+          "low": "F3+A#3+D4/2@0.387;chordVel=0.48,0.405 E3+A#3/2@0.307;chordVel=0.376",
+          "ped": "G2/2@0.551 C2/4@0.51 E2/4@0.451",
+          "gtr": "r/8 F4/8@0.563 D4/8@0.524 A#3/8@0.364 r/8 D4/8@0.528 E4/8@0.461 G4/8@0.655",
+          "choir": "D4+F4/2@0.349;chordVel=0.137 C4+E4/2@0.39;chordVel=0.162",
+          "bar": "Gm9 C13@3"
+        }
+      ]
+    },
+    {
+      "id": "rise",
+      "name": "The choir takes the question, the organ climbs, everybody asks it",
+      "bars": [
+        {
+          "low": "A3+C4/2@0.314;chordVel=0.345 G3+C4/2@0.293;chordVel=0.379",
+          "ped": "F2/2@0.476 C3/4@0.419 F2/4@0.451",
+          "gtr": "F3/8@0.357 A3/8@0.323 C4/8@0.483 G4/8@0.49 A4/8@0.648 G4/8@0.439 C4/8@0.451 A3/8@0.301",
+          "choir": "A4+F4+C4/4.@0.773;chordVel=0.311,0.549 B4+F4+C4/16@0.781;chordVel=0.275,0.485 C5+F4+C4/16@0.849;chordVel=0.308,0.545 E5+G4+C4/2@0.394;chordVel=0.479,0.638",
+          "bar": "Fmaj9"
+        },
+        {
+          "org": "r/2 G#4/8@0.84 B4/8@0.739 D5/8@0.803 F5/8@0.559",
+          "low": "D3+A3/2@0.408;chordVel=0.408 D3+G#3+B3/2@0.328;chordVel=0.301,0.397",
+          "ped": "E2/4.@0.481 B2/8@0.416 E2/4@0.468 G#2/4@0.453",
+          "gtr": "E3/8@0.332 B3/8@0.408 D4/8@0.568 A4/8@0.631 G#3/4@0.265 r/4",
+          "choir": "D5+A4+E4/2@0.503;chordVel=0.458,0.338 D5+G#4+E4/4@0.177;chordVel=0.133,0.119 r/4",
+          "bar": "E7sus4 E7b9@3"
+        },
+        {
+          "org": "D#5/16@0.407;acciaccatura E5/4.@0.69 D5/16@0.758 C5/16@0.732 B4/4@0.931 A4/8@0.793 B4/8@0.879",
+          "low": "G3+C4+E4/2@0.301;chordVel=0.39,0.572 F#3+C4+E4/2@0.315;chordVel=0.399,0.585",
+          "ped": "A2/2@0.547 D2/4.@0.52 F#2/8@0.517",
+          "gtr": "A3/8@0.422 E4/8@0.395 G4/8@0.511 C5/8@0.536 D3/8@0.263 A3/8@0.364 C4/8@0.526 F#4/8@0.666",
+          "choir": "r/8 G4+E4/4.@0.272;chordVel=0.15 F#4+E4/2@0.293;chordVel=0.176",
+          "bar": "Am9 D9@3"
+        },
+        {
+          "org": "C5+G4+E4/4.@1;chordVel=0.471,0.163 D5/16@0.977 D#5/16@0.831 G5+E5+C5/2@0.794;chordVel=0.388,0.549",
+          "low": "G3+C4+E4/4.@0.332;chordVel=0.43,0.63 G3+C4+E4/8@0.328;chordVel=0.425,0.623 G3+A#3+E4/2@0.491;chordVel=0.636,0.933",
+          "ped": "G2/4.@0.627 G2/8@0.525 G2/4@0.811 G2/4@0.823",
+          "gtr": "G3/8@0.435 C4/8@0.574 E4/8@0.539 G4/8@0.703 G3/8@0.477 A#3/8@0.549 E4/8@0.702 A#4/8@0.973",
+          "choir": "C5+G4+E4/2@0.463;chordVel=0.223,0.195 E5+C5+A#4/2@0.31;chordVel=0.494,0.494",
+          "bar": "C/G C7/G@3"
+        },
+        {
+          "org": "F#5+D#5+C5/2.@0.749;chordVel=0.431,0.518 r/4",
+          "low": "F#3+A#3+D#4/2.@0.615;chordVel=0.779,0.833 r/4",
+          "ped": "G#2/2.@0.973 r/4",
+          "gtr": "G#3+D#4+F#4+C5/2.@0.541;arp=up;chordVel=0.83,0.885,0.741 r/4",
+          "choir": "D#5+C5+A#4/2.@0.421;chordVel=0.557,0.557 r/4",
+          "bar": "Ab9"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "name": "Quiet light: the question answered",
+      "bars": [
+        {
+          "org": "C4/4.@0.083 D4/16@0.045 E4/16@0.103 G4/2@0.498",
+          "low": "r/4 E3+G3/4@0.196;chordVel=0.185 E3+C4/2@0.216;chordVel=0.265",
+          "ped": "G2/1@0.283",
+          "bar": "C/G"
+        },
+        {
+          "org": "A4/2.@0.472 r/4",
+          "low": "A3+C4/2.@0.256;chordVel=0.281 r/4",
+          "ped": "F2/2.@0.318 r/4",
+          "gtr": "F3/8@0.208 C4/8@0.319 D4/8@0.373 G4/8@0.378 r/2",
+          "vib": "r/2 r/8 D5/16@0.381 E5/16@0.448 G5/4@0.572",
+          "bar": "F6"
+        },
+        {
+          "org": "E4/4.@0.137 F4/16@0.181 G4/16@0.333 C5/2@0.581",
+          "low": "r/4 G3+C4/4@0.207;chordVel=0.269 G3+C4+E4/2@0.234;chordVel=0.303,0.444",
+          "ped": "E2/2@0.323 A2/2@0.35",
+          "gtr": "r/2 r/8 C4/8@0.369 E4/8@0.358 G4/8@0.436",
+          "choir": "r/2 E4+C4/2@0.216;chordVel=0.208",
+          "bar": "C/E Am7@3"
+        },
+        {
+          "org": "A4/2@0.561 G#4/2@0.501",
+          "low": "A3+C4+E4/2@0.189;chordVel=0.207,0.304 G#3+C4+D4/2@0.176;chordVel=0.21,0.177",
+          "ped": "F2/1@0.275",
+          "gtr": "r/8 C4/8@0.351 E4/8@0.305 r/8 r/8 C4/8@0.304 D4/8@0.382 r/8",
+          "choir": "E4+C4/2@0.147;chordVel=0.142 F4+C4/2@0.149;chordVel=0.166",
+          "bar": "ramp=56:1 Fmaj7 Fm6@3"
+        },
+        {
+          "org": "G4/1@0.498",
+          "low": "G3+C4+E4/1@0.103;chordVel=0.134,0.196",
+          "ped": "C2/1@0.233",
+          "gtr": "C3+G3+C4+E4/1@0.118;arp=up;chordVel=0.15,0.254,0.214",
+          "choir": "E4+C4/1@0.102;chordVel=0.098",
+          "vib": "C5/4.@0.561 D5/16@0.523 E5/16@0.593 G5/2@0.739",
+          "bar": "tempo=54 C"
+        }
+      ]
+    }
+  ]
+}

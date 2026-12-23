@@ -1,0 +1,177 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "A Heat Relay",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 95, "key": "F# minor", "timeSig": [4, 4]},
+  "seed": 105105,
+  "form": ["a"],
+  "tracks": [
+    {"id": "marimba", "name": "Main melody: marimba", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.7, "decay": 2, "release": 0.3}}, "mix": {"gainDb": 2.8, "pan": 0.06, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "epiano", "name": "Electric piano", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.15, "decay": 0.9, "release": 0.3, "tine": 0.03}}, "mix": {"gainDb": -5.8, "pan": -0.16, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.3, "decay": 7.5, "damping": 0.12}}, "mix": {"gainDb": 0.3, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}},
+    {"id": "viola", "name": "Viola", "kind": "notes", "instrument": {"preset": "viola", "params": {"brightness": 0.4, "release": 0.3, "vibrato": 9}}, "mix": {"gainDb": 4, "pan": 0.26, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "kick", "name": "Kick drum", "kind": "notes", "instrument": {"preset": "kickDrum", "params": {"decay": 0.75, "brightness": 0.2}}, "mix": {"gainDb": 1, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}},
+    {"id": "shaker", "name": "Shaker", "kind": "notes", "instrument": {"preset": "shaker", "params": {"decay": 0.7, "brightness": 0.35}}, "mix": {"gainDb": -0.8, "pan": 0.3, "reverbSend": 0.08, "mute": false, "solo": false}},
+    {"id": "block", "name": "Woodblock", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"size": 8.5, "decay": 0.7, "brightness": 0.35}}, "mix": {"gainDb": 1.5, "pan": -0.3, "reverbSend": 0.18, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 0.63, "preDelayMs": 16, "damping": 0.64, "wet": 0.15},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": false
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "Relay",
+      "bars": [
+        {
+          "marimba": "F#5/16@0.68 E5/16@0.544 C#5/8@0.612 r/8 A4/16@0.49 B4/16@0.58",
+          "bar": "timeSig=4/8 F#m"
+        },
+        {
+          "marimba": "C#5+C#4/4.@0.74;chordVel=0.32 r/8 F#5/16@0.72 E5/16@0.576 C#5/8@0.648 r/8",
+          "epiano": "A3+C#4+E4/4.@0.42 G#3+C#4+E4/8@0.34 A3+C#4+E4/4.@0.4",
+          "bass": "F#2/8.@0.5 r/16 F#2/8.@0.44 r/16 E2/8.@0.5 r/8.",
+          "shaker": "r/4 C4/16@0.62 r/16 C4/16@0.4 r/16 C4/16@0.62 r/16 C4/16@0.4 r/8.",
+          "bar": "timeSig=7/8 F#m7"
+        },
+        {
+          "marimba": "A4/16@0.581 B4/16@0.686 C#5+F#4/4@0.88;chordVel=0.53 A4/16@0.3 B4/16@0.36 C#5/16@0.43 E5/16@0.52",
+          "epiano": "r/8 A3+C#4+F#4/4@0.72;arp=up G#3+B3+E4/8.@0.32 r/16",
+          "bass": "r/8 D2/4@0.88 r/4",
+          "kick": "r/8 C2/16@0.85 r/4. r/16",
+          "shaker": "r/8 C4/16@0.62 r/16 C4/16@0.4 r/4 r/16",
+          "bar": "timeSig=5/8 F#m7 Dmaj7@2 E@4"
+        },
+        {
+          "marimba": "F#5/16@0.88 E5/16@0.704 C#5/8@0.792 r/8 A4/16@0.502 B4/16@0.593 C#5/8~@0.76",
+          "epiano": "A3+C#4+E4/8.@0.7;arp=up r/8. A3+C#4+E4/8@0.46 r/8",
+          "bass": "F#2/8.@0.86 r/16 F#2/8@0.6 C#3/16@0.46 r/16 F#2/8@0.62",
+          "kick": "C2/16@0.85 r/4 r/16 C2/16@0.4 r/8.",
+          "shaker": "C4/16@0.62 C4/16@0.24 C4/16@0.4 C4/16@0.24 C4/16@0.62 C4/16@0.24 C4/16@0.4 C4/16@0.24 C4/16@0.62 r/16",
+          "block": "r/4 C4/16@0.5 r/4 r/16",
+          "bar": "F#m7"
+        },
+        {
+          "marimba": "C#5/16@0.76 E5/16@0.6 D5/8@0.72 C#5/8@0.6 B4/4@0.7 r/8",
+          "epiano": "A3+C#4+F#4/4~@0.62;arp=up A3+C#4+F#4/16@0.62 r/8. A3+D4+F#4/8.@0.5 r/16",
+          "bass": "D2/8.@0.8 r/16 D2/8@0.56 B1/8.@0.72 r/16 B1/16@0.5 D2/16@0.52",
+          "kick": "C2/16@0.62 r/4 r/16 C2/16@0.6 r/4 r/16",
+          "shaker": "C4/16@0.62 C4/16@0.24 C4/16@0.4 C4/16@0.24 C4/16@0.62 C4/16@0.24 C4/16@0.4 C4/16@0.24 C4/16@0.62 r/16 C4/16@0.62 C4/16@0.24",
+          "block": "r/8 C4/16@0.54 r/4. r/16 C4/16@0.5 r/16",
+          "bar": "timeSig=6/8 Dmaj7 Bm7@4"
+        },
+        {
+          "marimba": "G#4/16@0.356 A4/16@0.421 B4/8@0.54 B4/16@0.38 C#5/16@0.48",
+          "epiano": "G#3+B3+E4/8@0.48 r/4",
+          "bass": "E2/8@0.72 r/4",
+          "kick": "C2/16@0.62 r/4 r/16",
+          "shaker": "C4/16@0.62 r/4 r/16",
+          "bar": "timeSig=3/8 E"
+        },
+        {
+          "marimba": "D5+F#4/4@0.9;chordVel=0.54 r/8 D5/16@0.436 E5/16@0.515 F#5/4@0.66",
+          "epiano": "B4/16@0.8 A4/16@0.66 F#4/8.@0.74 r/16 A3+D4/8@0.36 A3+C#4/8.@0.4 r/16 v2: A3+D4/4.@0.5 r/4.",
+          "bass": "B1+B2/4@0.8 B1/8.@0.5 r/16 F#2/8@0.55 A2/16@0.44 r/16",
+          "viola": "r/4 A3/4@0.44;(1 B3/4@0.48",
+          "kick": "C2/16@0.88 r/4. r/16 C2/16@0.38 r/8.",
+          "shaker": "C4/16@0.4 r/8. C4/16@0.24 r/16 C4/16@0.24 r/16 C4/16@0.4 r/16 C4/16@0.24 r/16",
+          "bar": "timeSig=6/8 Bm9"
+        },
+        {
+          "marimba": "r/4. F#5/16@0.601 G#5/16@0.71",
+          "epiano": "C#5/16@0.8 B4/16@0.66 G#4/8.@0.74 r/8. v2: G#3+D4/4.@0.46 r/8",
+          "bass": "E2/8.@0.7 E2/16@0.4 r/4",
+          "viola": "D4/2@0.46",
+          "kick": "C2/16@0.56 r/4. r/16",
+          "shaker": "C4/16@0.4 r/4. r/16",
+          "bar": "timeSig=4/8 E7"
+        },
+        {
+          "marimba": "A5+E5/16@0.91;chordVel=0.55 F#5/16@0.74 E5/8@0.82 r/8 C#5/16@0.396 D5/16@0.468 E5/8@0.6",
+          "epiano": "A3+C#4+E4/8@0.72;arp=up B4/16@0.42 A4/16@0.36 E4/8@0.46 C#4/8@0.42 A3+E4/16@0.32 r/16",
+          "bass": "A1+A2/4@0.82 E2/8@0.62 A2/8@0.62 r/8",
+          "viola": "C#4/4.@0.64 E4/8@0.56;1) r/8",
+          "kick": "C2/16@0.88 r/4 r/16 C2/16@0.42 r/8.",
+          "shaker": "C4/16@0.62 C4/16@0.24 C4/16@0.4 C4/16@0.24 C4/16@0.62 C4/16@0.24 C4/16@0.62 r/8.",
+          "block": "r/4 C4/16@0.55 r/16 C4/16@0.4 r/8.",
+          "bar": "timeSig=5/8 Aadd9"
+        },
+        {
+          "marimba": "D5/16@0.4 E5/16@0.52 F#5+A4/8@0.95;chordVel=0.57 F#5/8@0.36;trem=3 F#5/8@0.44;trem=3 E5/16@0.64 D5/16@0.58 C#5/8@0.66",
+          "epiano": "r/8 F#3+A3+C#4/8@0.72;arp=up E4/8@0.46 F#4/8@0.5 C#4/8@0.44 A3+E4/8@0.46",
+          "bass": "r/8 D2/8.@0.94 r/16 D2/8@0.62 A2/8@0.6 F#2/8@0.6",
+          "viola": "r/8 A4/4.@0.66;(1 F#4/4@0.56",
+          "kick": "r/8 C2/16@0.95 r/4 r/16 C2/16@0.45 r/8.",
+          "shaker": "r/8 C4/16@0.62 C4/16@0.24 C4/16@0.4 C4/16@0.24 C4/16@0.62 C4/16@0.24 C4/16@0.62 C4/16@0.24 C4/16@0.4 C4/16@0.24",
+          "block": "r/4. C4/16@0.56 r/4 r/16",
+          "bar": "timeSig=6/8 Aadd9 Dmaj9@2"
+        },
+        {
+          "marimba": "B4+G#4/8@0.8;chordVel=0.48 B4/8@0.54;trem=3 B4/8@0.42;trem=3 E5/16@0.52 G#5/16@0.58 G#5/16@0.594 A5/16@0.702 B5+F#5/16@0.9;chordVel=0.54 A5/16@0.78 F#5/8@0.84 r/8",
+          "epiano": "G#3+B3+E4/8@0.62;arp=up F#4/8@0.46 G#4/8@0.5 E4/8.@0.42 r/16 A3+D4+F#4/4@0.78;arp=up D4/16@0.5 E4/16@0.56",
+          "bass": "E2/8.@0.82 r/16 B2/8@0.56 r/4 B1+B2/4@0.74 B1/8@0.6",
+          "viola": "G#4/4.@0.6;1) r/4 D4/4.@0.66;(1",
+          "kick": "C2/16@0.7 r/8. C2/16@0.4 r/4 r/16 C2/16@0.84 r/4 r/16",
+          "shaker": "C4/16@0.62 C4/16@0.24 C4/16@0.4 C4/16@0.24 C4/16@0.62 r/4 r/16 C4/16@0.62 r/16 C4/16@0.4 r/16 C4/16@0.62 r/16",
+          "block": "r/8 C4/16@0.56 r/8 C4/16@0.36 r/2 C4/16@0.55 r/16",
+          "bar": "timeSig=8/8 E Bm7@6"
+        },
+        {
+          "marimba": "r/8 G#5/16@0.78 F#5/16@0.624 C#5/8@0.702 r/4 G#4/16@0.34 B4/16@0.4 C#5/16@0.48 E#5/16@0.6",
+          "epiano": "F#3+B3+F#4/4~@0.68;arp=up F#3+B3+F#4/16@0.68 G#4/16@0.46 F#4/8@0.52 E#3+B3+G#4/8@0.62;arp=up r/4",
+          "bass": "C#2/8.@0.84 r/16 G#2/8@0.6 r/8 C#2/8@0.78 r/4",
+          "viola": "F#4/2@0.6 E#4/8@0.5;1) r/4",
+          "kick": "C2/16@0.72 r/8. C2/16@0.4 r/8. C2/16@0.7 r/4 r/16",
+          "shaker": "C4/16@0.62 C4/16@0.24 C4/16@0.4 C4/16@0.24 C4/16@0.62 r/16 C4/16@0.62 r/4. r/16",
+          "block": "r/4 C4/16@0.42 r/16 C4/16@0.58 r/4. r/16",
+          "bar": "timeSig=7/8 C#7sus4 C#7@5"
+        },
+        {
+          "marimba": "F#5+C#5/16@0.94;chordVel=0.56 E5/16@0.752 C#5/8@0.846 r/8 A4/16@0.528 B4/16@0.624 C#5/8.@0.8 E5/16@0.55",
+          "epiano": "A3+C#4+E4/8.@0.78;arp=up r/16 C#4+E4/16@0.42 r/16 A3+C#4+E4/8@0.5 r/8 G#3+C#4+E4/8@0.46",
+          "bass": "F#2/8.@0.95 r/16 F#2/8@0.62 C#3/16@0.5 r/16 F#2/8@0.62 E2/8@0.6",
+          "viola": "r/2 r/8 E4/8@0.46;(1",
+          "kick": "C2/16@0.95 r/4 r/16 C2/16@0.45 r/16 C2/16@0.5 r/8.",
+          "shaker": "C4/16@0.62 C4/16@0.24 C4/16@0.4 C4/16@0.24 C4/16@0.62 C4/16@0.24 C4/16@0.4 C4/16@0.24 C4/16@0.62 C4/16@0.24 C4/16@0.62 C4/16@0.24",
+          "block": "r/4 C4/16@0.56 r/8 C4/16@0.36 r/4",
+          "bar": "timeSig=6/8 F#m7 C#m/E@6"
+        },
+        {
+          "marimba": "F#5+D5/16@0.84;chordVel=0.5 E5+C#5/16@0.672;chordVel=0.4 C#5+A4/8@0.756;chordVel=0.45 r/8 A4/16@0.554 B4/16@0.655 E5+C#5/4@0.84;chordVel=0.5",
+          "epiano": "F#3+A3+C#4/8.@0.72;arp=up r/16 A3+C#4/16@0.42 r/16 F#3+A3+E4/8.@0.52 r/16 A3+C#4+F#4/8@0.5",
+          "bass": "D2/8.@0.86 r/16 D2/8@0.6 A2/16@0.5 r/16 D2/8@0.62 C#2/16@0.52 D2/16@0.55",
+          "viola": "F#4/4.@0.6 E4/8@0.54 A4/4@0.6",
+          "kick": "C2/16@0.82 r/4 r/16 C2/16@0.42 r/8. C2/16@0.45 r/16",
+          "shaker": "C4/16@0.62 C4/16@0.24 C4/16@0.4 C4/16@0.24 C4/16@0.62 C4/16@0.24 C4/16@0.62 C4/16@0.24 C4/16@0.4 r/16 C4/16@0.62 r/16",
+          "block": "r/4 C4/16@0.54 r/8. C4/16@0.48 r/8.",
+          "bar": "Dmaj7"
+        },
+        {
+          "marimba": "F#5+D5/8@0.76;chordVel=0.46 E5/8@0.64 C#5/4@0.68 A4/8@0.56 B4/8@0.64",
+          "epiano": "A3+B3+F#4/2@0.6;arp=up G#3+D4+F#4/4@0.44",
+          "bass": "E2/8.@0.8 r/16 B1/8.@0.62 r/16 E2/8.@0.66 r/16",
+          "viola": "F#4/4.@0.58 E4/8@0.52 D4/4@0.52",
+          "kick": "C2/16@0.72 r/4. r/16 C2/16@0.4 r/8.",
+          "shaker": "C4/16@0.62 r/8. C4/16@0.4 r/8. C4/16@0.62 r/8.",
+          "block": "r/4 C4/16@0.4 r/4. r/16",
+          "bar": "E9sus4 E9@5"
+        },
+        {
+          "marimba": "C#5+A4/4@0.86;chordVel=0.5 F#5/16@0.4 E5/16@0.32 C#5/8@0.36 A4/4@0.44",
+          "epiano": "A3+C#4+E4/2@0.6;arp=up E3+C#4/4@0.34",
+          "bass": "A1/4.~@0.84 A1/16@0.84 r/16 A1/4@0.5",
+          "viola": "C#4/2@0.5;1) r/4",
+          "kick": "C2/16@0.75 r/2 r/8.",
+          "shaker": "C4/16@0.62 r/2 r/8.",
+          "bar": "A"
+        }
+      ]
+    }
+  ]
+}

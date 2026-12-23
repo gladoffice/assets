@@ -1,0 +1,343 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Floorboards Know the Tune",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 104, "key": "D minor", "timeSig": [4, 4]},
+  "seed": 104010,
+  "form": ["boards", "a", "a2", "b", "a3"],
+  "tracks": [
+    {"id": "flute", "name": "Main melody (flute)", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.03, "release": 0.12, "breath": 0.1}}, "mix": {"gainDb": 0.958, "pan": 0.12, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "fiddle", "name": "Fiddle downstairs", "kind": "notes", "instrument": {"preset": "fiddle", "params": {"brightness": 0.6, "release": 0.16}}, "mix": {"gainDb": 1.758, "pan": -0.3, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "guitar", "name": "Nylon guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.5, "decay": 1.2}}, "mix": {"gainDb": -1.042, "pan": 0.3, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Plucked double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -3.042, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}},
+    {"id": "boards", "name": "Boots on the boards (cajon)", "kind": "notes", "instrument": {"preset": "cajon", "params": {"pitch": 104, "decay": 0.6, "brightness": 0.55, "buzz": 0.25}}, "mix": {"gainDb": 2.958, "pan": -0.08, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "tamb", "name": "Soft tambourine", "kind": "notes", "instrument": {"preset": "tambourine", "params": {"decay": 0.7, "brightness": 0.4}}, "mix": {"gainDb": -1.542, "pan": 0.4, "reverbSend": 0.14, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.2, "preDelayMs": 14, "damping": 0.6, "wet": 0.18},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "boards",
+      "name": "Boots tap it, the fiddle hums it",
+      "bars": [
+        {
+          "guitar": "A3+D4+F4/2.@0.191;arp=up;chordVel=0.392,0.468 r/4 v2: D3/2.@0.528 r/4",
+          "bass": "D2/2.@0.56;pizz A1/4@0.44;staccato",
+          "boards": "C4/8@0.434 C4/8@0.322 C4/8@0.384 G4/4.@0.986;accent G4/8@0.812 C4/8@0.347",
+          "bar": "Dm"
+        },
+        {
+          "fiddle": "r/8 E4/8@0.52;(1 F4/8@0.58 A4/4.@0.576;accent G4/8@0.58 E4/8@0.52",
+          "guitar": "r/8 r/8 E4/4@0.518 r/8 A3/8@0.191 E4/4@0.466 v2: C#3/2@0.486 G3/2@0.278",
+          "bass": "C#2/2@0.54 A1/4@0.42 C#2/4@0.46;staccato",
+          "boards": "C4/2@0.347 r/4 C4/8@0.198 C4/8@0.223",
+          "bar": "A7/C#"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the flute has it, the fiddle knows what comes next",
+      "mix": {
+        "flute": {"gainDb": -1.2},
+        "fiddle": {"gainDb": -0.6},
+        "guitar": {"gainDb": -1.2},
+        "bass": {"gainDb": -1},
+        "boards": {"gainDb": -1}
+      },
+      "bars": [
+        {
+          "flute": "r/8 E5/8@0.6;(1 F5/8@0.68;1) A5/4.@0.672;accent G5/8@0.64;(1 E5/8@0.56",
+          "fiddle": "F4/8.@0.58;tenuto;1) r/2. r/16",
+          "guitar": "r/8 A3/8@0.215 D4/8@0.49 r/8 F4/8@0.538 D4/8@0.416 r/8 A3/8@0.203 v2: D3/4.@0.574 A2/4.@0.292 D3/4@0.459",
+          "bass": "D2/4.@0.64;pizz D2/8@0.42;staccato A2/4@0.52 D2/4@0.46;staccato",
+          "boards": "C4/4.@0.335 G4/8@0.7 C4/4.@0.26 G4/8@0.42",
+          "bar": "Dm"
+        },
+        {
+          "flute": "F5/4.@0.66;tenuto;1) r/2 r/8",
+          "fiddle": "r/4. C4/8@0.5;(1 D4/8@0.56 F4/4@0.544;accent E4/8@0.56",
+          "guitar": "r/8 A3/8@0.203 C4/4@0.4 r/8 A3/8@0.191 A3+C4/4@0.172;chordVel=0.36 v2: C3/2@0.517 F3/2@0.396",
+          "bass": "C2/2@0.6;tenuto F2/4@0.48;staccato C2/4@0.44;staccato",
+          "boards": "C4/2@0.322 C4/4.@0.248 G4/8@0.392",
+          "bar": "F/C"
+        },
+        {
+          "flute": "r/8 C5/8@0.58;(1 D5/8@0.64;1) F5/4.@0.624;accent E5/8@0.6;(1 C5/8@0.52",
+          "fiddle": "D4/4@0.54;tenuto;1) r/2.",
+          "guitar": "r/8 A3/8@0.215 D4/8@0.49 r/8 F4/8@0.515 D4/8@0.416 r/8 A3/8@0.203 v2: Bb2/4.@0.39 F3/4.@0.456 Bb2/4@0.312",
+          "bass": "Bb1/4.@0.62 Bb1/8@0.42;staccato F2/4@0.5 D2/4@0.46;staccato",
+          "boards": "C4/4.@0.335 G4/8@0.644 C4/4.@0.26 G4/8@0.392",
+          "bar": "Bbmaj7"
+        },
+        {
+          "flute": "D5/4.@0.6;tenuto;1) r/2 r/8",
+          "fiddle": "r/4. D4/8@0.52;(1 E4/8@0.58 G4/4@0.56;accent F4/8@0.58",
+          "guitar": "r/8 Bb3/8@0.231 D4/4@0.49 r/8 Bb3/8@0.231 F4/4@0.444 v2: G2/2@0.367 D3/4@0.459 r/4",
+          "bass": "G1/2@0.6;tenuto D2/4@0.48 Eb2/4@0.46;staccato",
+          "boards": "C4/2@0.322 C4/4@0.248 G4/16@0.364 G4/16@0.448 C4/8@0.223",
+          "bar": "Gm7"
+        },
+        {
+          "flute": "r/8 D5/8@0.62;(1 E5/8@0.7;1) Bb5/4.@0.736;accent A5/8@0.72;(1 G5/8@0.64",
+          "fiddle": "E4/4@0.54;tenuto;1) r/2.",
+          "guitar": "r/8 Bb3/8@0.258 E4/8@0.544 r/8 G4/8@0.31 E4/8@0.466 r/8 Bb3/8@0.245 v2: C3/4.@0.56 G3/4.@0.336 C3/4@0.452",
+          "bass": "E2/4.@0.66 E2/8@0.44;staccato G2/4@0.52 C2/4@0.46;staccato",
+          "boards": "C4/4.@0.347 G4/8@0.756 C4/4.@0.273 G4/8@0.448",
+          "bar": "C7/E"
+        },
+        {
+          "flute": "A5/4.@0.78 F5/8@0.62 C5/8@0.54 D5/8@0.58 F5/8@0.64 G5/8~@0.7",
+          "fiddle": "C4/1@0.36;(1",
+          "guitar": "r/8 A3/8@0.215 C4/8@0.4 r/8 F4/8@0.515 C4/8@0.34 r/8 A3/8@0.203 v2: F3/4.@0.476 C3/4.@0.495 F3/4@0.396",
+          "bass": "F2/4.@0.64 F2/8@0.42;staccato C2/4@0.5 F2/4@0.46;staccato",
+          "boards": "C4/4.@0.335 G4/8@0.616 C4/4@0.26 G4/4@0.476",
+          "bar": "F"
+        },
+        {
+          "flute": "G5/4@0.66 F5/8@0.6 D5/4@0.56 E5/8@0.6 F5/4~@0.68",
+          "fiddle": "Bb3/2@0.38 D4/2@0.42;1)",
+          "guitar": "r/8 Bb3/8@0.245 D4/8@0.465 r/8 E4/8@0.544 D4/8@0.416 r/8 Bb3/8@0.217 v2: G2/4.@0.367 D3/4.@0.528 G2/4@0.306",
+          "bass": "G2/4.@0.62 G2/8@0.4;staccato D2/4@0.5 G2/4@0.46;staccato",
+          "boards": "C4/4.@0.322 G4/8@0.588 C4/4@0.248 G4/8@0.42 C4/8@0.211",
+          "bar": "Gm6"
+        },
+        {
+          "flute": "F5/8@0.62 E5/4.@0.64;tenuto;1) r/2",
+          "fiddle": "r/4. E4/8@0.52;(1 F4/8@0.58 A4/4@0.576;accent G4/8@0.6",
+          "guitar": "G3+C#4+E4/4.@0.234;arp=up;chordVel=0.385,0.518 r/2 r/8 v2: A2/2@0.304 r/2",
+          "bass": "A2/4.@0.62;tenuto r/4. A1/4@0.48;staccato",
+          "boards": "C4/2@0.335 r/2",
+          "bar": "A7"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A2: up the stairs, chords on the offbeat",
+      "bars": [
+        {
+          "flute": "r/8 E5/8@0.64;(1 F5/8@0.72;1) G5/16@0.5;acciaccatura A5/4.@0.704;accent G5/8@0.68;(1 E5/8@0.6",
+          "fiddle": "F4/8.@0.6;tenuto;1) r/8. D4/2~@0.4;(1 D4/8@0.4",
+          "guitar": "r/8 A3+D4/8@0.181;staccato;chordVel=0.465 r/8 D4+F4/8@0.47;staccato;chordVel=0.561 r/8 A3+D4/8@0.172;staccato;chordVel=0.441 r/8 D4+F4/8@0.392;staccato;chordVel=0.468 v2: D3/2@0.597 A2/2@0.28",
+          "bass": "D2/4.@0.7;pizz F2/8@0.46;staccato A2/4@0.58 D3/4@0.52;staccato",
+          "boards": "C4/4@0.372 G4/8@0.504 G4/8@0.7 C4/4@0.298 G4/4@0.532",
+          "tamb": "r/4. C4/4.@0.34 C4/4@0.24",
+          "bar": "Dm"
+        },
+        {
+          "flute": "F5/4.@0.7;tenuto;1) r/2 r/8",
+          "fiddle": "C4/4@0.42;1) r/8 C4/8@0.56;(1 D4/8@0.62 F4/4@0.592;accent E4/8@0.62",
+          "guitar": "r/8 A3+C4/8@0.172;staccato;chordVel=0.36 r/8 C4+F4/8@0.352;staccato;chordVel=0.515 r/8 A3+C4/8@0.162;staccato;chordVel=0.34 r/8 A3+C4/8@0.172;staccato;chordVel=0.36 v2: C3/2@0.538 F3/2@0.436",
+          "bass": "C3/4.@0.66 A2/8@0.46;staccato F2/4@0.56 C2/4@0.5;staccato",
+          "boards": "C4/4@0.36 G4/4@0.504 C4/4@0.285 G4/8@0.476 G4/8@0.392",
+          "tamb": "r/4 C4/2@0.26 C4/4@0.28",
+          "bar": "F/C"
+        },
+        {
+          "flute": "r/8 C5/8@0.62;(1 D5/8@0.7;1) F5/4.@0.672;accent G5/8@0.7;(1 A5/8@0.74",
+          "fiddle": "D4/4@0.58;tenuto;1) r/8 D4/2~@0.42;(1 D4/8@0.42",
+          "guitar": "r/8 A3+D4/8@0.181;staccato;chordVel=0.465 r/8 D4+F4/8@0.47;staccato;chordVel=0.561 r/8 A3+D4/8@0.172;staccato;chordVel=0.441 r/8 D4+F4/8@0.392;staccato;chordVel=0.468 v2: Bb2/2@0.406 F3/2@0.436",
+          "bass": "Bb1/4.@0.7 D2/8@0.46;staccato F2/4@0.58 A2/4@0.52;staccato",
+          "boards": "C4/4@0.372 G4/8@0.504 G4/8@0.672 C4/4@0.298 G4/4@0.532",
+          "tamb": "r/4. C4/4.@0.34 C4/4@0.24",
+          "bar": "Bbmaj7"
+        },
+        {
+          "flute": "Bb5/4.@0.86 C6/16@0.7 Bb5/16@0.68 A5/8@0.66 G5/8@0.62 D5/4@0.56;tenuto;1)",
+          "fiddle": "Bb3/2@0.46;tenuto;1) r/8 Bb3/8@0.5;(1 D4/8@0.56 F4/8@0.62",
+          "guitar": "r/8 Bb3+D4/8@0.196;staccato;chordVel=0.441 r/8 D4+F4/8@0.431;staccato;chordVel=0.515 r/8 G3/16@0.263 A3/16@0.227 Bb3/8@0.272 D4/8@0.514 v2: G2/2@0.383 D3/2@0.505",
+          "bass": "G2/4.@0.66 F2/8@0.46;staccato D2/4@0.54 G1/4@0.5;staccato",
+          "boards": "C4/4@0.36 G4/4@0.504 C4/4@0.285 G4/16@0.392 G4/16@0.476 C4/8@0.248",
+          "tamb": "r/4 C4/2@0.26 C4/4@0.28",
+          "bar": "Gm7"
+        },
+        {
+          "flute": "r/8 E5/8@0.7;(1 G5/8@0.78;1) C6/4.@0.768;accent Bb5/8@0.76;(1 G5/8@0.68",
+          "fiddle": "E4/4@0.58;tenuto;1) r/8 G4/2~@0.44;(1 G4/8@0.44",
+          "guitar": "r/8 Bb3+E4/8@0.217;staccato;chordVel=0.518 r/8 E4+G4/8@0.518;staccato;chordVel=0.336 r/8 Bb3+E4/8@0.206;staccato;chordVel=0.492 r/8 E4+G4/8@0.435;staccato;chordVel=0.283 v2: C3/2@0.581 G3/2@0.322",
+          "bass": "E2/4.@0.72 G2/8@0.48;staccato C3/4@0.6 C2/4@0.52;staccato",
+          "boards": "C4/4@0.384 G4/8@0.532 G4/8@0.756 C4/4@0.31 G4/4@0.56",
+          "tamb": "r/4. C4/4.@0.38 C4/4@0.26",
+          "bar": "C7/E"
+        },
+        {
+          "flute": "A5/4@0.82 G5/16@0.66 A5/16@0.68 G5/8@0.64 F5/4@0.6 D5/8@0.58 E5/8@0.62;1)",
+          "fiddle": "F4/2@0.46 A4/2@0.42;1)",
+          "guitar": "r/8 A3+C4/8@0.181;staccato;chordVel=0.38 r/8 C4+F4/8@0.352;staccato;chordVel=0.515 r/8 A3+C4/8@0.162;staccato;chordVel=0.34 r/8 C4+F4/8@0.288;staccato;chordVel=0.421 v2: F3/2@0.495 C3/2@0.495",
+          "bass": "F2/4.@0.68 A2/8@0.46;staccato C3/4@0.58 F2/4@0.5;staccato",
+          "boards": "C4/4@0.36 G4/4@0.532 C4/4@0.285 G4/8@0.476 G4/8@0.392",
+          "tamb": "r/4 C4/2@0.26 C4/4@0.28",
+          "bar": "F"
+        },
+        {
+          "flute": "r/8 F5/8@0.64;(1 G5/8@0.72;1) A5/4.@0.672;accent G5/8@0.68;(1 E5/8@0.6",
+          "fiddle": "D4/2@0.46;(1 E4/2@0.5;1)",
+          "guitar": "r/8 Bb3+D4/8@0.196;staccato;chordVel=0.441 r/8 D4+F4/8@0.431;staccato;chordVel=0.515 r/8 Bb3+E4/8@0.196;staccato;chordVel=0.466 r/8 Bb3+E4/8@0.196;staccato;chordVel=0.466 v2: G2/2@0.383 C3/2@0.517",
+          "bass": "G2/4.@0.66 G2/8@0.44;staccato C2/4@0.62 E2/4@0.52;staccato",
+          "boards": "C4/4@0.36 G4/8@0.476 G4/8@0.644 C4/4@0.285 G4/4@0.504",
+          "tamb": "r/4. C4/4.@0.3 C4/4@0.22",
+          "bar": "Gm7 C7@3"
+        },
+        {
+          "flute": "F5/2@0.68;tenuto;1) r/2",
+          "fiddle": "F4/4.@0.48;tenuto r/4 A3/8@0.46;(1 Bb3/8@0.52 C4/8@0.58",
+          "guitar": "A3+C4+F4/2@0.191;arp=up;chordVel=0.32,0.468 F3/8@0.317 A3/8@0.203 C4/8@0.36 E4/8@0.492 v2: F2/2@0.464 r/2",
+          "bass": "F2/4.@0.64;tenuto C3/8@0.42;staccato A2/4@0.48 F2/4@0.44;staccato",
+          "boards": "C4/2@0.322 r/2",
+          "bar": "F"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: downstairs, the fiddle sings on the beat; then only the boots",
+      "mix": {"fiddle": {"gainDb": 1.5}},
+      "bars": [
+        {
+          "fiddle": "D4/2@0.66 F4/4@0.72 A4/4@0.78",
+          "guitar": "r/8 F3/8@0.317 A3/8@0.203 D4/8@0.441 F4/8@0.444 D4/8@0.416 A3/8@0.191 F3/8@0.297 v2: Bb2/1@0.359",
+          "bass": "Bb1/2.@0.54;pizz F2/4@0.42",
+          "bar": "Bbmaj7"
+        },
+        {
+          "flute": "r/4. E5/8@0.46;staccato r/8 G5/8@0.52;staccato r/4",
+          "fiddle": "G4/2.@0.78 E4/4@0.64",
+          "guitar": "r/8 E3/8@0.357 G3/8@0.249 C4/8@0.36 E4/8@0.492 C4/8@0.34 G3/8@0.234 E3/8@0.335 v2: Bb2/1@0.359",
+          "bass": "Bb1/1@0.52",
+          "bar": "C7/Bb"
+        },
+        {
+          "fiddle": "C5/2@0.86 A4/4@0.74 E4/4@0.66",
+          "guitar": "r/8 G3/8@0.249 C4/8@0.36 E4/8@0.492 G4/8@0.269 E4/8@0.466 C4/8@0.34 G3/8@0.234 v2: A2/1@0.292",
+          "bass": "A1/2.@0.54 E2/4@0.44",
+          "bar": "Am7"
+        },
+        {
+          "flute": "r/2 r/8 Gb5/8@0.58;(1 A5/8@0.66 C6/8@0.74",
+          "fiddle": "Gb4/2@0.7;tenuto;1) r/2",
+          "guitar": "r/8 A3/8@0.203 C4/8@0.36 D4/8@0.441 Gb4/8@0.409 D4/8@0.416 C4/16@0.32 D4/16@0.392 A3/8@0.191 v2: Gb2/1@0.381",
+          "bass": "Gb2/2@0.56 D2/2@0.5",
+          "bar": "D7/F#"
+        },
+        {
+          "flute": "Bb5/2@0.84 A5/4@0.72 G5/4@0.66",
+          "fiddle": "D4/1@0.44;(1",
+          "guitar": "r/8 D3/8@0.39 Bb3/8@0.245 D4/8@0.465 G4/8@0.283 D4/8@0.441 Bb3/8@0.231 D4/8@0.416 v2: G2/1@0.383",
+          "bass": "G1/2.@0.58 D2/4@0.46;staccato",
+          "boards": "C4/2@0.223 C4/2@0.198",
+          "bar": "Gm"
+        },
+        {
+          "flute": "D5/4.@0.66 Eb5/8@0.62 G5/4@0.74 F5/4@0.66",
+          "fiddle": "Bb3/1@0.46",
+          "guitar": "r/8 G3/8@0.263 Bb3/8@0.258 D4/8@0.49 G4/8@0.296 D4/8@0.465 Bb3/8@0.245 G3/8@0.249 v2: Eb3/1@0.509",
+          "bass": "Eb2/2.@0.6 Bb1/4@0.48;staccato",
+          "boards": "C4/2@0.236 C4/4@0.211 C4/4@0.236",
+          "bar": "Ebmaj7"
+        },
+        {
+          "flute": "E5/2@0.66;tenuto;1) r/2",
+          "fiddle": "A3/4.@0.48;tenuto;1) r/2 r/8",
+          "guitar": "E3+A3+D4/4@0.34;arp=up;chordVel=0.181,0.465 r/2. v2: A2/4@0.268 r/2.",
+          "bass": "A1/4@0.66 r/2.",
+          "boards": "C4/8@0.409 C4/8@0.31 C4/8@0.372 G4/4.@1;accent G4/8@0.784 C4/8@0.322",
+          "bar": "Asus4"
+        },
+        {
+          "fiddle": "r/8 E4/8@0.62;(1 F4/8@0.7 A4/4.@0.656;accent G4/8@0.68 E4/8@0.6",
+          "guitar": "r/4. C#4+G4/8@0.423;staccato;chordVel=0.296 r/2 v2: A2/4@0.304 r/2.",
+          "bass": "A1/4@0.6;staccato r/2 A1/8@0.5;staccato C#2/8@0.54;staccato",
+          "boards": "C4/8@0.422 C4/8@0.322 C4/8@0.384 G4/4.@1;accent G4/8@0.812 C4/8@0.335",
+          "bar": "A7"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A3: together, a tenth apart",
+      "bars": [
+        {
+          "flute": "r/8 E5/8@0.66;(1 F5/8@0.74;1) G5/16@0.52;acciaccatura A5/4.@0.72;accent G5/8@0.7;(1 E5/8@0.62",
+          "fiddle": "F4/8@0.7;staccato;1) C4/8@0.6;(1 D4/8@0.66 F4/4.@0.64;accent E4/8@0.64 C4/8@0.58",
+          "guitar": "r/8 A3/16@0.215 D4/16@0.441 F4/8@0.491 r/8 D4/16@0.416 A3/16@0.203 F4/8@0.468 r/8 D4/8@0.441 v2: D3/4.@0.62 A2/4.@0.304 D3/4@0.505",
+          "bass": "D2/4.@0.72;pizz A2/8@0.48;staccato D3/4@0.62 A2/4@0.54;staccato",
+          "boards": "C4/4@0.422 G4/8@0.588 G4/8@0.812 C4/4@0.322 G4/8@0.616 G4/16@0.392 G4/16@0.476",
+          "tamb": "r/4 C4/8@0.22 C4/8@0.4 r/8 C4/8@0.22 C4/4@0.3",
+          "bar": "Dm"
+        },
+        {
+          "flute": "F5/4.@0.72;tenuto;1) r/2 r/8",
+          "fiddle": "D4/4.@0.62;tenuto;1) r/2 r/8",
+          "guitar": "r/8 A3+C4/8@0.181;staccato;chordVel=0.38 r/8 C4+F4/8@0.352;staccato;chordVel=0.515 r/8 A3+C4/8@0.153;staccato;chordVel=0.32 r/8 A3+C4/8@0.162;staccato;chordVel=0.34 v2: C3/2@0.538 F3/2@0.416",
+          "bass": "C3/4.@0.68 F2/8@0.46;staccato r/4 C2/4@0.52;staccato",
+          "boards": "C4/4.@0.384 C4/8@0.285 C4/8@0.347 G4/4@0.963;accent C4/8@0.31",
+          "tamb": "r/4 C4/2.@0.26",
+          "bar": "F6/C"
+        },
+        {
+          "flute": "r/8 A5/8@0.74;(1 Bb5/8@0.82;1) D6/4.@0.8;accent C6/8@0.82;(1 A5/8@0.74",
+          "fiddle": "r/8 F4/8@0.64;(1 G4/8@0.7 Bb4/4.@0.656;accent A4/8@0.68 F4/8@0.6",
+          "guitar": "r/8 G3/16@0.278 Bb3/16@0.258 D4/8@0.539 r/8 Bb3/16@0.245 G3/16@0.263 D4/8@0.514 r/8 Bb3/8@0.258 v2: Bb2/4.@0.437 F3/4.@0.495 Bb2/4@0.359",
+          "bass": "Bb1/4.@0.74 D2/8@0.5;staccato G2/4@0.62 Bb2/4@0.56;staccato",
+          "boards": "C4/4@0.434 G4/8@0.588 G4/8@0.868 C4/4@0.335 G4/4@0.644",
+          "tamb": "r/4 C4/8@0.24 C4/8@0.44 r/8 C4/8@0.24 C4/4@0.32",
+          "bar": "Gm/Bb"
+        },
+        {
+          "flute": "Bb5/4.@0.86 A5/16@0.72 Bb5/16@0.72 G5/8@0.66 F5/16@0.62 G5/16@0.64 D5/4@0.6;tenuto;1)",
+          "fiddle": "G4/2@0.64 D4/2@0.52;1)",
+          "guitar": "r/8 Bb3+D4/8@0.206;staccato;chordVel=0.465 r/8 D4+F4/8@0.431;staccato;chordVel=0.515 r/8 Bb3+D4/8@0.185;staccato;chordVel=0.416 r/8 D4+F4/8@0.353;staccato;chordVel=0.421 v2: G2/2@0.398 D3/2@0.528",
+          "bass": "G2/4.@0.7 D2/8@0.48;staccato G1/4@0.58 D2/4@0.52;staccato",
+          "boards": "C4/4@0.384 G4/4@0.56 C4/4@0.31 G4/16@0.42 G4/16@0.504 C4/8@0.26",
+          "tamb": "r/4 C4/2@0.28 C4/4@0.28",
+          "bar": "Gm7"
+        },
+        {
+          "flute": "r/8 D5/8@0.68;(1 E5/8@0.76;1) Bb5/4.@0.768;accent A5/8@0.76;(1 G5/8@0.68",
+          "fiddle": "r/8 Bb3/8@0.62;(1 C4/8@0.68 G4/4.@0.64;accent F4/8@0.66 E4/8@0.6",
+          "guitar": "r/8 Bb3/16@0.258 E4/16@0.492 G4/8@0.283 r/8 E4/16@0.466 Bb3/16@0.245 G4/8@0.269 r/8 E4/8@0.492 v2: C3/4.@0.603 G3/4.@0.351 C3/4@0.495",
+          "bass": "E2/4.@0.72 G2/8@0.48;staccato C3/4@0.62 G2/4@0.54;staccato",
+          "boards": "C4/4@0.409 G4/8@0.588 G4/8@0.84 C4/4@0.322 G4/8@0.588 G4/8@0.448",
+          "tamb": "r/4 C4/8@0.22 C4/8@0.42 r/8 C4/8@0.22 C4/4@0.3",
+          "bar": "C7/E"
+        },
+        {
+          "flute": "A5/4.@0.82 F5/8@0.64 C5/8@0.56 D5/8@0.6 F5/8@0.66 G5/8~@0.72",
+          "fiddle": "F4/4.@0.62;tenuto;1) r/8 C4/2@0.48;(1",
+          "guitar": "r/8 A3/16@0.215 C4/16@0.36 F4/8@0.491 r/8 C4/16@0.34 A3/16@0.203 F4/8@0.444 r/8 C4/8@0.34 v2: F3/4.@0.515 C3/4.@0.517 F3/4@0.416",
+          "bass": "F2/4.@0.7 C2/8@0.48;staccato A2/4@0.58 F2/4@0.52;staccato",
+          "boards": "C4/4@0.372 G4/4@0.56 C4/4@0.298 G4/4@0.532",
+          "tamb": "r/4 C4/2@0.26 C4/4@0.26",
+          "bar": "F"
+        },
+        {
+          "flute": "G5/4@0.68 F5/8@0.62 D5/4@0.56 E5/8@0.6 F5/4~@0.7",
+          "fiddle": "Bb3/2@0.48 D4/2@0.52",
+          "guitar": "r/8 Bb3+D4/8@0.196;staccato;chordVel=0.441 r/8 Bb3+E4/8@0.228;staccato;chordVel=0.544 r/8 Bb3+E4/8@0.185;staccato;chordVel=0.44 r/8 Bb3+D4/8@0.174;staccato;chordVel=0.392 v2: G2/2@0.383 D3/2@0.482",
+          "bass": "G2/4.@0.66 G2/8@0.42;staccato E2/4@0.54 G2/4@0.48;staccato",
+          "boards": "C4/4@0.347 G4/8@0.476 G4/8@0.616 C4/4@0.273 G4/4@0.476",
+          "tamb": "r/4. C4/2~@0.26 C4/8@0.26",
+          "bar": "Gm6"
+        },
+        {
+          "flute": "F5/8@0.62 E5/4.@0.64;tenuto;1) r/2",
+          "fiddle": "C#4/2@0.5;tenuto;1) r/2",
+          "guitar": "G3+C#4+E4/4.@0.257;arp=up;chordVel=0.423,0.569 r/4 A3/8@0.203 E3/8@0.38 C#3/8@0.38 v2: A2/2@0.304 r/2",
+          "bass": "A2/4.@0.62;tenuto r/4. C#2/4@0.46;staccato",
+          "boards": "C4/4.@0.347 C4/8@0.248 C4/8@0.285 G4/4@0.717;accent C4/8@0.26",
+          "bar": "A7"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Clouds Carry Seeds",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 112, "key": "F major", "timeSig": [6, 8]},
+  "seed": 808,
+  "form": ["intro", "a", "b", "a2", "c", "r", "k"],
+  "tracks": [
+    {"id": "bells", "name": "Main melody, round bells (vibraphone)", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.62, "decay": 1.7, "release": 0.5, "tremolo": 0.1, "tremoloRate": 4.6}}, "mix": {"gainDb": 1.619, "pan": 0.02, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "small", "name": "Small bell, the round (glockenspiel)", "kind": "notes", "instrument": {"preset": "glockenspiel", "params": {"brightness": 0.18, "decay": 1.5, "release": 0.6}}, "mix": {"gainDb": -0.881, "pan": 0.34, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "va", "name": "Drifting bowed line (viola)", "kind": "notes", "instrument": {"preset": "viola", "params": {"brightness": 0.52, "release": 0.3, "vibrato": 14, "vibratoDelay": 0.3}}, "mix": {"gainDb": 4.619, "pan": -0.2, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "alto"},
+    {"id": "vc", "name": "Low bowed line (cello)", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.45, "release": 0.4}}, "mix": {"gainDb": -0.381, "pan": 0.18, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "harp", "name": "Plucked strings, yatga manner (harp)", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.5, "decay": 1.2, "release": 0.5}}, "mix": {"gainDb": -1.381, "pan": -0.3, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Bass, plucked (double bass)", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -3.381, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "hum", "name": "Far hum (choir)", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.35, "release": 0.7, "breath": 0.02}}, "mix": {"gainDb": -6.381, "pan": 0.08, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.2, "preDelayMs": 20, "damping": 0.5, "wet": 0.22},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.35
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "First seed",
+      "bars": [
+        {
+          "bells": "C5/4@0.52 D5/8@0.48 A5/4.~@0.68",
+          "bar": "F"
+        },
+        {
+          "bells": "A5/4.@0.68 r/4.",
+          "harp": "r/8;pedal=change F3/8@0.39 C4/8@0.28 F4/8@0.42 A4/8@0.35 C5/8@0.52",
+          "bar": "F"
+        },
+        {
+          "small": "C6/4@0.26 D6/8@0.24 A6/4.@0.36",
+          "harp": "Bb2/8@0.51;pedal=change F3/8@0.43 A3/8@0.27 D4/4.@0.37",
+          "bar": "Bbmaj7"
+        },
+        {
+          "vc": "C3/2.@0.34",
+          "harp": "C3/8@0.49;pedal=change G3/8@0.41 Bb3/8@0.3 F4/8@0.39 G4/8@0.44 Bb4/8@0.41",
+          "bar": "C7sus4"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "Bells",
+      "bars": [
+        {
+          "bells": "C5/4@0.58 D5/8@0.54 A5/4.@0.76",
+          "harp": "F3/8@0.55;pedal=change C4/4@0.31 r/8 F4/8@0.37 C4/8@0.33",
+          "bar": "F"
+        },
+        {
+          "bells": "G5/4@0.66 F5/8@0.56 D5/4.@0.6",
+          "harp": "D3/8@0.53;pedal=change A3/4@0.28 r/8 C4/8@0.31 F4/8@0.35",
+          "bar": "Dm7"
+        },
+        {
+          "bells": "C5/4@0.56 D5/8@0.54 F5/4.@0.68",
+          "harp": "Bb2/8@0.52;pedal=change F3/4@0.43 r/8 A3/8@0.28 D4/8@0.33",
+          "bar": "Bbmaj7"
+        },
+        {
+          "bells": "G5/2.@0.7",
+          "vc": "F3/4.@0.44;(1 E3/4.@0.4;1)",
+          "harp": "C3/8@0.56;pedal=change G3/8@0.46 F4/8@0.39 E4/8@0.44;pedal=change G4/8@0.53 C5/8@0.55",
+          "bar": "C7sus4 C7@4"
+        },
+        {
+          "bells": "C5/4@0.6 D5/8@0.57 A5/4.@0.8",
+          "vc": "F3/2.@0.42",
+          "harp": "A2/8@0.58;pedal=change F3/4@0.45 r/8 C4/8@0.34 F4/8@0.38",
+          "bass": "A1/4.@0.5;pizz r/4.",
+          "bar": "F/A"
+        },
+        {
+          "bells": "C6/4.@0.86 A5/8@0.72 G5/8@0.66 F5/8@0.6",
+          "vc": "F3/4.@0.46;(1 D3/4.@0.44;1)",
+          "harp": "Bb2/8@0.6;pedal=change F3/4@0.49 D4/8@0.42 F4/8@0.41 A4/8@0.34",
+          "bass": "Bb1/4.@0.54 F2/4.@0.42",
+          "bar": "Bbmaj7"
+        },
+        {
+          "bells": "D5/4@0.62 F5/8@0.6 G5/4@0.72 D5/8@0.54",
+          "vc": "D3/4.@0.44;(1 F3/4.@0.42;1)",
+          "harp": "G2/8@0.56;pedal=change D3/8@0.45 Bb3/8@0.33 C3/8@0.51;pedal=change G3/8@0.45 Bb3/8@0.35",
+          "bass": "G1/4.@0.52 C2/4.@0.48",
+          "bar": "Gm7 C7sus4@4"
+        },
+        {
+          "bells": "F5/2.@0.62",
+          "va": "r/2 D4/8@0.4;(1 G4/8@0.5",
+          "vc": "F3/4.@0.38 r/4.",
+          "harp": "F3/8@0.53;pedal=change C4/8@0.31 F4/8@0.35 A4/8@0.36 F4/8@0.33 C4/8@0.25",
+          "bass": "F1/4.@0.5 r/4.",
+          "bar": "F"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Bowed line, drifting down",
+      "bars": [
+        {
+          "va": "A4/2.@0.77;1)",
+          "vc": "D3/2.@0.42",
+          "harp": "D3/8@0.5;pedal=change A3/8@0.25 C4/8@0.29 F4/8@0.38 C4/8@0.29 A3/8@0.27",
+          "bar": "Dm7"
+        },
+        {
+          "va": "G4/8@0.54;(1 A4/8@0.59 C5/8@0.47 D5/4.@0.52;1)",
+          "vc": "C3/2.@0.42",
+          "harp": "C3/4.@0.49;pedal=change A3+F4/4.@0.26;chordVel=0.32",
+          "bar": "Dm7/C"
+        },
+        {
+          "va": "F5/4.@0.7;(1 D5/4@0.52 C5/8@0.47;1)",
+          "vc": "Bb2/2.@0.44",
+          "harp": "Bb2/4.@0.51;pedal=change F3+D4/4.@0.4;chordVel=0.33",
+          "bar": "Bbmaj7"
+        },
+        {
+          "small": "r/2 C6/8@0.24 D6/8@0.24",
+          "va": "A4/2@0.74 r/4",
+          "vc": "A2/4.@0.42;(1 C3/4.@0.4;1)",
+          "harp": "A2/8@0.51;pedal=change F3/8@0.4 C4/8@0.29 F4/8@0.38 C4/8@0.26 F3/8@0.32",
+          "bar": "F/A"
+        },
+        {
+          "small": "A6/4.@0.32 r/4.",
+          "va": "G4/4@0.61;(1 A4/8@0.61 D5/4.@0.53;1)",
+          "vc": "G2/2.@0.46",
+          "harp": "G2/4.@0.56;pedal=change Bb3+F4/4.@0.33;chordVel=0.36",
+          "bar": "Gm7"
+        },
+        {
+          "va": "C5/4@0.52;(1 A4/8@0.63 G4/4.@0.68;1)",
+          "vc": "F2/2.@0.46",
+          "harp": "F2/4@0.55;pedal=change A3/8@0.29 D4/4.@0.37",
+          "bar": "F6"
+        },
+        {
+          "va": "G4/8@0.68;(1 C5/8@0.56 D5/8@0.58 G5/4.@0.83;1)",
+          "vc": "Eb3/4.@0.52;(1 Bb2/4.@0.48;1)",
+          "harp": "Eb3/8@0.63;pedal=change Bb3/8@0.34 D4/8@0.34 G4/8@0.57 Bb4/8@0.45 D5/8@0.44",
+          "bass": "Eb2/4.@0.52;pizz r/4.",
+          "bar": "Ebmaj7"
+        },
+        {
+          "va": "F5/4@0.68;(1 D5/8@0.49 C5/4.@0.43;1)",
+          "vc": "C3/2.@0.44",
+          "harp": "C3/8@0.54;pedal=change G3/8@0.42 F4/8@0.36 E4/8@0.41;pedal=change G4/8@0.46 Bb4/8@0.37",
+          "bass": "C2/4.@0.5 G1/4.@0.42",
+          "bar": "C7sus4 C7@4"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "Bells, with the bowed line",
+      "mix": {"va": {"gainDb": -2.5}, "harp": {"gainDb": -1}},
+      "bars": [
+        {
+          "bells": "C5/4@0.62 D5/8@0.58 A5/4.@0.82",
+          "harp": "F3/8@0.59;pedal=change C4/16@0.33 F4/16@0.34 A4/8@0.34 r/8 C4/16@0.36 F4/16@0.36 A4/8@0.36",
+          "bass": "F2/4.@0.58;pizz C2/4@0.46 F2/8@0.42",
+          "bar": "F"
+        },
+        {
+          "bells": "G5/4@0.72 F5/8@0.6 D5/4.@0.65",
+          "va": "D4/2.@0.44",
+          "harp": "Bb2/8@0.58;pedal=change F3/16@0.47 Bb3/16@0.3 D4/8@0.36 r/8 F4/16@0.39 D4/16@0.31 Bb3/8@0.33",
+          "bass": "Bb1/4.@0.56 F2/4.@0.44",
+          "bar": "Bb6"
+        },
+        {
+          "bells": "C5/8@0.58 D5/8@0.6 F5/8@0.66 A5/4.@0.82",
+          "va": "F4/4.@0.48;(1 D4/4.@0.46;1)",
+          "harp": "G2/8@0.58;pedal=change D3/16@0.48 Bb3/16@0.3 F4/8@0.4 r/8 Bb3/16@0.36 D4/16@0.33 F4/8@0.41",
+          "bass": "G1/4.@0.56 D2/4.@0.44",
+          "bar": "Gm7"
+        },
+        {
+          "bells": "G5/2.@0.74",
+          "va": "C4/4@0.5;(1 F4/8@0.54 E4/4.@0.58;1)",
+          "harp": "C3/8@0.6;pedal=change G3/8@0.47 F4/8@0.39 E4/8@0.45;pedal=change G4/16@0.55 Bb4/16@0.4 C5/8@0.56",
+          "bass": "C2/4.@0.56 C2/4@0.46 A1/8@0.42",
+          "bar": "C7sus4 C7@4"
+        },
+        {
+          "bells": "C5/4@0.64 D5/8@0.62 A5/4.@0.86",
+          "va": "F4/2.@0.52",
+          "harp": "D3/8@0.61;pedal=change A3/16@0.33 C4/16@0.31 F4/8@0.43 r/8 A3/16@0.33 C4/16@0.3 F4/8@0.43",
+          "bass": "D2/4.@0.6 A1/4@0.46 C2/8@0.44",
+          "bar": "Dm7"
+        },
+        {
+          "bells": "D6/4.@0.92 C6/8@0.8 A5/8@0.74 G5/8@0.67",
+          "va": "D4/4.@0.54;(1 F4/4.@0.54;1)",
+          "harp": "Bb2/8@0.63;pedal=change F3/16@0.5 A3/16@0.28 D4/8@0.38 F4/8@0.46 D4/8@0.4 A3/8@0.33",
+          "bass": "Bb1/4.@0.6 F2/4@0.46 D2/8@0.42",
+          "bar": "Bbmaj7"
+        },
+        {
+          "bells": "A5/4@0.74 G5/8@0.64 D5/4@0.6 G5/8@0.58",
+          "va": "Bb4/4.@0.59;(1 G4/4.@0.54;1)",
+          "harp": "G2/8@0.56;pedal=change D3/8@0.46 Bb3/8@0.33 C3/8@0.52;pedal=change G3/8@0.46 F4/8@0.37",
+          "bass": "G1/4.@0.54 C2/4.@0.48",
+          "bar": "Gm7 C7sus4@4"
+        },
+        {
+          "bells": "F5/2.@0.6",
+          "va": "A4/4.@0.5 r/4.",
+          "harp": "F3/8@0.49;pedal=change C4/8@0.28 F4/8@0.32 A4/4.@0.27",
+          "bass": "F1/2.@0.5",
+          "bar": "F"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "Cloud shadow",
+      "mix": {"bells": {"gainDb": 2}, "hum": {"gainDb": -1}},
+      "bars": [
+        {
+          "bells": "F5/4@0.5 Eb5/8@0.44 Ab4/4.@0.56",
+          "harp": "Db3/4.@0.47;pedal=change C5/8@0.44 Ab4/8@0.3 F4/8@0.28",
+          "hum": "Db4+F4+Ab4/2.@0.34;chordVel=0.24,0.34",
+          "bar": "key={Db major} Dbmaj7"
+        },
+        {
+          "bells": "Bb4/4@0.48 C5/8@0.48 Eb5/4.@0.6",
+          "harp": "Gb2/4.@0.45;pedal=change Db5/8@0.31 Bb4/8@0.31 F4/8@0.27",
+          "hum": "Db4+F4+Bb4/2.@0.36;chordVel=0.26,0.36",
+          "bar": "Gbmaj7"
+        },
+        {
+          "bells": "F5/4@0.54 Eb5/8@0.48 Ab5/4.@0.68",
+          "harp": "F2/4.@0.53;pedal=change C5/8@0.48 Ab4/8@0.32 Eb4/8@0.21",
+          "hum": "C4+F4+Ab4/2.@0.38;chordVel=0.27,0.38",
+          "bar": "Dbmaj7/F"
+        },
+        {
+          "bells": "Gb5/4@0.6 F5/8@0.52 Db5/4.@0.54",
+          "va": "r/2 Db4/8@0.42;(1 F4/8@0.44",
+          "harp": "Gb2/8@0.47;pedal=change Db3/8@0.36 Bb3/8@0.28 F4/8@0.39 Db4/8@0.28 Bb3/8@0.26",
+          "hum": "Bb3+Db4+Bb4/2.@0.32;chordVel=0.38,0.38",
+          "bar": "Gbmaj7"
+        },
+        {
+          "va": "Gb4/4.@0.54 Bb4/4@0.65 Db5/8@0.52;1)",
+          "vc": "Eb3/2.@0.42",
+          "harp": "Eb3/8@0.57;pedal=change Bb3/8@0.31 Db4/8@0.3 Gb4/8@0.51 Db4/8@0.32 Bb3/8@0.3",
+          "hum": "Db4+Gb4+Bb4/2.@0.38;chordVel=0.38,0.38",
+          "bar": "Ebm7"
+        },
+        {
+          "va": "Eb5/4.@0.49;(1 Db5/4@0.51 Ab4/8@0.66;1)",
+          "vc": "Ab2/4.@0.44;(1 Db3/4.@0.42;1)",
+          "harp": "Ab2/8@0.49;pedal=change Eb3/8@0.47 Db4/8@0.32 Eb4/8@0.28 Ab4/8@0.37 Eb4/8@0.24",
+          "hum": "Db4+Eb4+Ab4/2.@0.38;chordVel=0.38,0.38",
+          "bar": "Ab7sus4"
+        },
+        {
+          "va": "Ab4/4@0.71;(1 Bb4/8@0.65 Eb5/4.@0.51;1)",
+          "vc": "C3/2.@0.46",
+          "harp": "F3/8@0.58;pedal=change C4/8@0.34 Eb4/8@0.27 Ab4/8@0.44 Eb4/8@0.28 C4/8@0.34",
+          "bass": "F1/4.@0.52;pizz C2/4.@0.42",
+          "hum": "C4+Eb4+Ab4/2.@0.4;chordVel=0.4,0.4",
+          "bar": "Fm7"
+        },
+        {
+          "va": "Db5/4.@0.56;(1 F5/4.@0.74;1)",
+          "vc": "Bb2/2.@0.48",
+          "harp": "Bb2/8@0.57;pedal=change F3/8@0.44 Db4/8@0.34 F4/8@0.44 Ab4/8@0.42 Db5/8@0.37",
+          "bass": "Bb1/4.@0.54 F2/4.@0.44",
+          "hum": "Db4+F4+Ab4/2.@0.42;chordVel=0.3,0.42",
+          "bar": "Bbm7"
+        },
+        {
+          "small": "r/4. F6/8@0.3 Db6/8@0.27 Bb5/8@0.25",
+          "va": "F5/4.@0.77;(1 Eb5/8@0.51 Db5/8@0.56 Bb4/8@0.67;1)",
+          "vc": "Gb2/2.@0.5",
+          "harp": "Gb2/8@0.56;pedal=change Db3/8@0.44 Bb3/8@0.35 F4/8@0.46 Bb4/8@0.41 Db5/8@0.32",
+          "bass": "Gb1/4.@0.56 Db2/4.@0.46",
+          "hum": "Db4+F4+Bb4/2.@0.44;chordVel=0.32,0.44",
+          "bar": "Gbmaj7"
+        },
+        {
+          "va": "Db5/4.@0.6;(1 F5/4@0.72 Db5/8@0.57;1)",
+          "vc": "G2/2.@0.52",
+          "harp": "G2/8@0.62;pedal=change Db3/8@0.45 Bb3/8@0.35 F4/8@0.46 Bb4/8@0.43 Db5/8@0.34",
+          "bass": "G1/4.@0.58 Db2/4.@0.48",
+          "hum": "Db4+F4+Bb4/2.@0.46;chordVel=0.33,0.46",
+          "bar": "Gm7b5"
+        },
+        {
+          "bells": "G5/4.@0.42 C6/4.@0.46",
+          "va": "C5/2.@0.54",
+          "vc": "C3/2.@0.52",
+          "harp": "C3/8@0.62;pedal=change G3/8@0.49 Bb3/8@0.36 F4/8@0.47 G4/8@0.51 C5/8@0.48",
+          "bass": "C2/4.@0.58 C2/4.@0.48",
+          "hum": "C4+F4+Bb4/2.@0.46;chordVel=0.33,0.46",
+          "bar": "key={F major} C7sus4"
+        },
+        {
+          "vc": "C3/4.@0.48 r/4.",
+          "harp": "C3/8@0.6;pedal=change G3/16@0.48 Bb3/16@0.29 E4/16@0.43 G4/16@0.49 Bb4/16@0.52 C5/16@0.49 E5/16@0.49 G5/16@0.6 Bb5/16@0.68 C6/16@0.55",
+          "bass": "C2/4.@0.54 r/4.",
+          "hum": "C4+E4+Bb4/4.@0.42;chordVel=0.42,0.42 r/4.",
+          "bar": "ramp=102:1 C7"
+        }
+      ]
+    },
+    {
+      "id": "r",
+      "name": "The round",
+      "mix": {
+        "bells": {"gainDb": 2.5},
+        "small": {"gainDb": 2.5},
+        "va": {"gainDb": -3},
+        "vc": {"gainDb": -1},
+        "harp": {"gainDb": -1.5}
+      },
+      "bars": [
+        {
+          "bells": "C5/4@0.8 D5/8@0.76 A5/4.@0.98",
+          "va": "C4/2.@0.63",
+          "vc": "C3/2.@0.56",
+          "harp": "F2+C3/8@0.59;pedal=change;chordVel=0.6 A3/8@0.35 C4/8@0.41 F4/8@0.53 A4/8@0.42 C5/8@0.56",
+          "bass": "F1/4@0.7;pizz F2/8@0.46 C2/4.@0.54",
+          "hum": "A3+C4+F4/2.@0.42;chordVel=0.42,0.3",
+          "bar": "tempo=112 F"
+        },
+        {
+          "bells": "G5/4@0.88 F5/8@0.74 D5/4.@0.78",
+          "small": "C6/4@0.42 D6/8@0.4 A6/4.@0.54",
+          "va": "D4/2.@0.68",
+          "vc": "D3/2.@0.56",
+          "harp": "D3/8@0.61;pedal=change A3/8@0.33 F4/8@0.4 C5/8@0.55 A4/8@0.35 F4/8@0.42",
+          "bass": "D2/4.@0.64 A1/4@0.5 C2/8@0.46",
+          "hum": "A3+D4+F4/2.@0.42;chordVel=0.42,0.3",
+          "bar": "Dm7"
+        },
+        {
+          "bells": "C5/4@0.76 D5/8@0.72 F5/4.@0.88",
+          "small": "G6/4@0.48 F6/8@0.4 D6/4.@0.42",
+          "va": "A4/2.@0.84",
+          "vc": "A3/2.@0.6",
+          "harp": "Bb2/8@0.65;pedal=change F3/8@0.53 D4/8@0.39 A4/8@0.42 F4/8@0.43 D4/8@0.39",
+          "bass": "Bb1/4.@0.64 F2/4.@0.5",
+          "hum": "D4+F4+A4/2.@0.42;chordVel=0.3,0.42",
+          "bar": "Bbmaj7"
+        },
+        {
+          "bells": "G5/2.@0.9",
+          "small": "C6/4@0.4 D6/8@0.4 F6/4.@0.48",
+          "va": "G4/2.@0.81",
+          "vc": "G3/2.@0.6",
+          "harp": "C3/8@0.65;pedal=change G3/8@0.52 F4/8@0.44 Bb3/8@0.44 G4/16@0.58 Bb4/16@0.41 C5/16@0.62 F5/16@0.42",
+          "bass": "C2/4.@0.64 C2/4@0.5 G1/8@0.46",
+          "hum": "Bb3+C4+F4/2.@0.36;chordVel=0.42,0.3",
+          "bar": "C7sus4"
+        },
+        {
+          "bells": "C5/4@0.8 D5/8@0.77 A5/4.@0.98",
+          "small": "G6/4.@0.48 r/4.",
+          "va": "F4/2.@0.69",
+          "vc": "F3/2.@0.6",
+          "harp": "A2/8@0.65;pedal=change F3/8@0.54 C4/8@0.37 F4/16@0.5 A4/16@0.34 C5/8@0.54 A4/8@0.38",
+          "bass": "A1/4.@0.66 F2/4@0.5 A1/8@0.46",
+          "hum": "A3+C4+F4/2.@0.44;chordVel=0.44,0.32",
+          "bar": "F/A"
+        },
+        {
+          "bells": "C6/4.@1 A5/8@0.86 G5/8@0.8 F5/8@0.74",
+          "small": "C6/4@0.44 D6/8@0.42 A6/4.@0.54",
+          "va": "D4/2.@0.72",
+          "vc": "D3/2.@0.6",
+          "harp": "Bb2/8@0.67;pedal=change F3/8@0.55 D4/8@0.41 F4/8@0.49 A4/8@0.39 D5/8@0.41",
+          "bass": "Bb1/4.@0.68 D2/4@0.52 F2/8@0.48",
+          "hum": "Bb3+D4+F4/2.@0.37;chordVel=0.44,0.32",
+          "bar": "Bbmaj7"
+        },
+        {
+          "bells": "D5/4@0.76 F5/8@0.74 G5/4@0.86 D5/8@0.7",
+          "small": "C7/4.@0.5 A6/8@0.4 G6/8@0.38 F6/8@0.36",
+          "va": "G4/4.@0.77;(1 C5/4.@0.57;1)",
+          "vc": "G3/4.@0.58;(1 F3/4.@0.54;1)",
+          "harp": "G2/8@0.62;pedal=change D3/8@0.5 Bb3/8@0.35 C3/8@0.55;pedal=change G3/8@0.5 F4/8@0.42",
+          "bass": "G1/4.@0.62 C2/4.@0.56",
+          "hum": "Bb3+D4+F4/4.@0.36;chordVel=0.42,0.3 Bb3+C4+F4/4.@0.36;chordVel=0.42,0.3",
+          "bar": "Gm7 C7sus4@4"
+        },
+        {
+          "bells": "F5/2.@0.8",
+          "small": "F6/4@0.44 Eb6/8@0.38 Ab5/4.@0.44",
+          "va": "Ab4/4@0.76;(1 C5/8@0.56 Eb5/4.@0.54;1)",
+          "vc": "Db3/2.@0.54",
+          "harp": "Db3/8@0.53;pedal=change Ab3/8@0.27 F4/8@0.38 C5/8@0.51 Ab4/8@0.38 F4/8@0.39",
+          "bass": "Db2/4.@0.6 Ab1/4.@0.48",
+          "hum": "Ab3+Db4+F4/2.@0.44;chordVel=0.44,0.32",
+          "bar": "Dbmaj7"
+        },
+        {
+          "bells": "C5/4@0.82 D5/8@0.8 A5+C5/4.@1;chordVel=0.55",
+          "va": "C5/4.@0.6;(1 A4/4.@0.84;1)",
+          "vc": "C3/2.@0.6",
+          "harp": "C3/8@0.67;pedal=change A3/8@0.35 F4/8@0.46 A4/8@0.45 C5/8@0.58 F5/8@0.48",
+          "bass": "C2/4.@0.68 F2/4.@0.52",
+          "hum": "A3+C4+F4/2.@0.48;chordVel=0.48,0.35",
+          "bar": "F/C"
+        },
+        {
+          "bells": "F6+A5/4.@1;chordVel=0.62 D6/8@0.9 C6/8@0.84 A5/8@0.78",
+          "va": "D5/2.@0.58",
+          "vc": "Bb2/2.@0.64",
+          "harp": "Bb2+F3/8@0.62;pedal=change;chordVel=0.61 D4/16@0.45 F4/16@0.43 A4/8@0.42 D5/8@0.5 A4/8@0.43 F4/8@0.49",
+          "bass": "Bb1/4.@0.74 F2/4@0.54 D2/8@0.5",
+          "hum": "Bb3+D4+A4/2.@0.42;chordVel=0.5,0.5",
+          "bar": "Bbmaj7"
+        },
+        {
+          "bells": "G5/4@0.84 A5/8@0.78 G5/4@0.74 D5/8@0.62",
+          "va": "Bb4/4.@0.74;(1 G4/4.@0.65;1)",
+          "vc": "G2/4.@0.56;(1 C3/4.@0.5;1)",
+          "harp": "G2/8@0.6;pedal=change D3/8@0.47 Bb3/8@0.36 C3/8@0.52;pedal=change G3/8@0.47 F4/8@0.39",
+          "bass": "G1/4.@0.62 C2/4.@0.52",
+          "hum": "Bb3+D4+F4/4.@0.36;chordVel=0.42,0.3 Bb3+C4+F4/4.@0.36;chordVel=0.42,0.3",
+          "bar": "Gm7 C7sus4@4"
+        },
+        {
+          "bells": "F5/2.@0.68",
+          "va": "A4/2.@0.61",
+          "vc": "F2/2.@0.48",
+          "harp": "F3/8@0.54;pedal=change C4/8@0.31 F4/8@0.36 A4/8@0.34 F4/8@0.31 C4/8@0.25",
+          "bass": "F1/2.@0.56",
+          "hum": "A3+C4+F4/2.@0.34;chordVel=0.34,0.24",
+          "bar": "F"
+        }
+      ]
+    },
+    {
+      "id": "k",
+      "name": "Landing",
+      "bars": [
+        {
+          "va": "D5/4.@0.44;(1 C5/4@0.41 A4/8@0.52;1)",
+          "vc": "F2/2.@0.4",
+          "harp": "F3/8@0.47;pedal=change D4/8@0.29 A4/8@0.28 r/4.",
+          "bar": "Bbmaj7/F"
+        },
+        {
+          "bells": "C5/4@0.5 D5/8@0.46 A5/4.@0.62",
+          "va": "F4/2@0.4 r/4",
+          "vc": "F2/2.@0.36",
+          "harp": "F3/4.@0.46;pedal=change C4+A4/4.@0.26;chordVel=0.27",
+          "bar": "F"
+        },
+        {
+          "bells": "G5/4@0.52 F5/8@0.45 D5/4.@0.48",
+          "small": "C6/4@0.22 D6/8@0.22 A6/4.@0.3",
+          "harp": "F3/8@0.43;pedal=change Bb3/8@0.27 D4/8@0.26 F4/4.@0.31",
+          "bar": "ramp=84:2 Gm7/F"
+        },
+        {
+          "bells": "r/4. C5/4@0.46 D5/8@0.44",
+          "vc": "C3/2.@0.34",
+          "harp": "C3/8@0.44;pedal=change G3/8@0.35 Bb3/8@0.25 F4/4.@0.33",
+          "bar": "C7sus4"
+        },
+        {
+          "bells": "F5/2.@0.6",
+          "small": "r/4. C7/4.@0.24",
+          "va": "C4/2.@0.38",
+          "vc": "F2/2.@0.4",
+          "harp": "F2+C3+A3+C4+F4+A4/2.@0.47;pedal=change;arp=up;chordVel=0.47,0.31,0.36,0.42,0.36",
+          "bass": "F1/2.@0.52;pizz",
+          "bar": "F"
+        }
+      ]
+    }
+  ]
+}

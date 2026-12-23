@@ -1,0 +1,255 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Amber Canopy",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 64, "key": "G major", "timeSig": [4, 4]},
+  "seed": 90964,
+  "form": ["breath", "bells", "canopy", "shade", "home", "settle"],
+  "tracks": [
+    {"id": "lead", "name": "Main melody: breathing pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 4, "harmonics": 7, "rolloff": 1.35, "attack": 0.1, "release": 0.6}}, "mix": {"gainDb": -13.788, "pan": 0, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "air", "name": "The pad's breath: airy voices", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.8, "release": 1.3, "detune": 7, "vibratoDepth": 5, "breath": 0.06, "tone": 0.9}}, "mix": {"gainDb": -0.288, "pan": -0.12, "reverbSend": 0.48, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vibes", "name": "Amber bells: vibraphone", "kind": "notes", "instrument": {"preset": "vibraphone", "params": {"brightness": 0.36, "decay": 1.7, "release": 1, "noise": 0.01, "tremolo": 0.16, "tremoloRate": 1.6}}, "mix": {"gainDb": 5.712, "pan": 0.26, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bell", "name": "Amber bell, struck", "kind": "notes", "instrument": {"preset": "bell", "params": {"index": 2.4, "decay": 1.1, "release": 1.8}}, "mix": {"gainDb": 2.712, "pan": -0.28, "reverbSend": 0.5, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "strings", "name": "Warm strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.34, "release": 0.9, "vibrato": 8, "players": 8}}, "mix": {"gainDb": -2.788, "pan": -0.1, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "alto"},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.38, "release": 0.6, "vibrato": 10}}, "mix": {"gainDb": 3.712, "pan": 0.12, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "low", "name": "Low pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 4, "harmonics": 5, "rolloff": 1.5, "attack": 0.7, "release": 1.4}}, "mix": {"gainDb": -19.288, "pan": 0, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.4, "preDelayMs": 24, "damping": 0.45, "wet": 0.45},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "breath",
+      "name": "Breath: the pad alone",
+      "bars": [
+        {
+          "lead": "r/2. D5/8@0.44 E5/8@0.5",
+          "low": "G2+D3/1@0.44",
+          "bar": "G5"
+        },
+        {
+          "lead": "B4/2@0.56 r/4 D5/8@0.46 E5/8@0.55",
+          "air": "B4/2.@0.348 r/4",
+          "low": "G2+D3+A3/1@0.42",
+          "bar": "Gadd9"
+        },
+        {
+          "lead": "G5/2@0.72 F#5/4@0.6 D5/4@0.5",
+          "air": "G5/2@0.453 D5/2@0.193",
+          "low": "G2+E3+C4/1@0.46",
+          "bar": "C/G"
+        },
+        {
+          "lead": "E5/4.@0.6 D5/8@0.5 C5/4@0.48 B4/4@0.44",
+          "low": "G2+E3+A3+C4/1@0.38",
+          "bar": "Am7/G"
+        },
+        {
+          "lead": "A4/2@0.48 r/4 D5/8@0.47 E5/8@0.54",
+          "air": "A4/2.@0.436 r/4",
+          "low": "D2+D3+G3+C4/1@0.36",
+          "bar": "D7sus4"
+        }
+      ]
+    },
+    {
+      "id": "bells",
+      "name": "The bells answer",
+      "bars": [
+        {
+          "lead": "B4/2@0.6 r/4 D5/8@0.5 E5/8@0.6",
+          "vibes": "r/2 D6/8@0.42 B5/8@0.36 A5/4@0.32",
+          "bell": "D5/1@0.42",
+          "low": "G2+D3/1@0.44",
+          "bar": "Gadd9"
+        },
+        {
+          "lead": "G5/4.@0.74 A5/8@0.66 F#5/4@0.64 D5/4@0.52",
+          "vibes": "r/4 D6/4@0.34 r/2",
+          "low": "E2+B2+G3/1@0.42",
+          "bar": "Em9"
+        },
+        {
+          "lead": "E5/4.@0.6 D5/8@0.5 B4/4@0.48 A4/4@0.44",
+          "vibes": "r/8 G5/8@0.32 B5/4@0.38 r/2",
+          "low": "C3+G3+B3/2@0.4 D3+G3+C4/2@0.38",
+          "bar": "Cmaj7 D7sus4@3"
+        },
+        {
+          "lead": "G4/2@0.46 r/4 G4/8@0.46 A4/8@0.52",
+          "vibes": "r/4 D5/8@0.4 E5/8@0.42 B5/2@0.48",
+          "cello": "G2/2@0.42;(1 A2/4@0.5 B2/4@0.56",
+          "low": "G2+D3/2@0.42 r/2",
+          "bar": "G"
+        }
+      ]
+    },
+    {
+      "id": "canopy",
+      "name": "Canopy: the strings gather",
+      "mix": {"vibes": {"gainDb": -1}},
+      "bars": [
+        {
+          "lead": "D5/2@0.6 A4/8@0.52 B4/8@0.58 E5/4~@0.7",
+          "air": "B4/1@0.325",
+          "vibes": "r/8 G4/8@0.3 B4/8@0.32 E5/8@0.36 G5/4@0.4 r/4",
+          "bell": "C5/1@0.36",
+          "strings": "G3+B3+E4/1@0.32;(1",
+          "cello": "C3/1@0.6",
+          "bar": "Cmaj9"
+        },
+        {
+          "lead": "E5/2@0.7 B4/8@0.58 D5/8@0.64 G5/4~@0.78",
+          "air": "D5/1@0.237",
+          "vibes": "r/8 G4/8@0.32 B4/8@0.34 D5/8@0.38 G5/4@0.42 D5/8@0.34 B4/8@0.3",
+          "strings": "G3+B3+D4/2@0.36 B3+D4+G4/2@0.4",
+          "cello": "B2/1@0.62",
+          "bar": "G/B"
+        },
+        {
+          "lead": "G5/2@0.78 E5/8@0.64 F#5/8@0.74 A5/4~@0.88",
+          "air": "E5/1@0.245",
+          "vibes": "A4/8@0.34 C5/8@0.32 E5/8@0.36 G5/8@0.4 B5/4@0.46 G5/8@0.38 E5/8@0.36",
+          "strings": "G3+C4+E4/2@0.46 C4+E4+A4/2@0.52",
+          "cello": "A2/2.@0.58 C3/4@0.64",
+          "bar": "Am9"
+        },
+        {
+          "lead": "A5/2@0.88 r/2",
+          "air": "E5/2@0.258 r/2",
+          "vibes": "r/8 D6/8@0.5 C6/8@0.42 A5/8@0.38 D5/4@0.38 r/4",
+          "strings": "A3+C4+E4+G4/2.@0.5 A3+C4+F#4/4@0.36;1);chordVel=0.36,0.26",
+          "cello": "D3/2@0.62;1) r/4 D4/8@0.56;(1 D#4/8@0.54",
+          "low": "D2+A2/1@0.46",
+          "bar": "D9sus4 D7@4"
+        }
+      ]
+    },
+    {
+      "id": "shade",
+      "name": "Shade: cello and pad in turn",
+      "bars": [
+        {
+          "lead": "r/2. D5/8@0.46 D#5/8@0.52",
+          "bell": "A#4/1@0.42",
+          "strings": "G3+D4/1@0.3;(1",
+          "cello": "A#3/2.@0.62;1) r/4",
+          "low": "D#2+A#2/1@0.48",
+          "bar": "Ebmaj7"
+        },
+        {
+          "lead": "F5/2@0.66 D#5/4@0.56 D5/4@0.48",
+          "vibes": "r/2 r/4 A#5/4@0.32",
+          "strings": "F3+A#3+D4/1@0.32",
+          "cello": "r/2. C4/8@0.56;(1 D4/8@0.58",
+          "low": "D2+A#2/1@0.44",
+          "bar": "Bb/D"
+        },
+        {
+          "lead": "C5/2.@0.46 r/4",
+          "vibes": "r/2 G5/4@0.36;3:2/4 D5/4@0.34 C5/4@0.3",
+          "strings": "D#3+G3/1@0.3",
+          "cello": "D#4/4.@0.66 D4/8@0.54 C4/4@0.52 A#3/4@0.5",
+          "low": "C2+G2/1@0.46",
+          "bar": "Cm9"
+        },
+        {
+          "lead": "r/2. D5/8@0.56 E5/8@0.66",
+          "air": "r/2 D5/2@0.237",
+          "vibes": "r/4 A4/8@0.32 C5/8@0.32 D5/8@0.38 F#5/8@0.4 A5/4@0.46",
+          "strings": "A3+C4+G4/2@0.34 A3+C4+F#4/2@0.46;1);chordVel=0.46,0.34",
+          "cello": "A3/2@0.48;1) r/4 D4/8@0.6;(1 E4/8@0.62",
+          "low": "D2+A2/1@0.5",
+          "bar": "D7sus4 D7@3"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home: pad and cello in octaves",
+      "mix": {
+        "air": {"gainDb": -1},
+        "vibes": {"gainDb": -2},
+        "cello": {"gainDb": -2},
+        "low": {"gainDb": 1}
+      },
+      "bars": [
+        {
+          "lead": "B4/2@0.76 r/4 D5/8@0.64 E5/8@0.74",
+          "air": "D5/1@0.297",
+          "vibes": "G4/8@0.36 D5/8@0.4 G5/8@0.42 A5/8@0.46 D6/8@0.54 B5/8@0.46 A5/4@0.4",
+          "bell": "D5/1@0.56",
+          "strings": "G3+B3+D4/2@0.46;(1 B3+D4+G4/2@0.5",
+          "cello": "B3/2@0.7;1) r/4 D4/8@0.68;(1 E4/8@0.68",
+          "low": "G2+D3/1@0.6",
+          "bar": "Gadd9"
+        },
+        {
+          "lead": "G5/4.@0.86 A5/8@0.86 B5/2@0.98",
+          "air": "G5/1@0.604",
+          "vibes": "E4/8@0.4 B4/8@0.36 D5/8@0.4 F#5/8@0.42 G5/8@0.44 D6/8@0.48 B5/4@0.42",
+          "strings": "G3+B3+E4/2@0.52 B3+D4+G4/2@0.58",
+          "cello": "G4/4.@0.74 A4/8@0.78 B4/2@0.84",
+          "low": "E2+B2/1@0.6",
+          "bar": "Em9"
+        },
+        {
+          "lead": "A5/4.@0.82 G5/8@0.72 E5/4@0.68 D5/4@0.6",
+          "air": "E5/2@0.258 r/2",
+          "vibes": "C4/8@0.36 G4/8@0.34 D5/8@0.38 E5/8@0.38 B5/4@0.4 r/4",
+          "strings": "G3+B3+E4/2@0.48 G3+C4+E4/2@0.4",
+          "cello": "A4/4.@0.72 G4/8@0.54 E4/4@0.58 D4/4@0.54;1)",
+          "low": "C2+G2/1@0.58",
+          "bar": "Cmaj9"
+        },
+        {
+          "lead": "C5/4.@0.56 B4/8@0.48 A4/2@0.48",
+          "vibes": "r/4 G5/8@0.36 C6/8@0.38 r/2",
+          "strings": "G3+C4+E4/2@0.36 G3+A3+E4/2@0.3",
+          "cello": "E4/4.@0.52;(1 D4/8@0.46 C4/2@0.46",
+          "low": "A2+E3/2@0.44 D2+A2/2@0.44",
+          "bar": "Am7 D9sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "settle",
+      "name": "Settling: the bells keep the breath",
+      "mix": {"vibes": {"gainDb": -1.5}, "cello": {"gainDb": -1}, "low": {"gainDb": -1}},
+      "bars": [
+        {
+          "lead": "G4/1@0.44",
+          "air": "G4/1@0.389",
+          "vibes": "r/2. D5/8@0.42 E5/8@0.46",
+          "strings": "G3+B3+D4/1@0.26",
+          "cello": "B3/1@0.46;1)",
+          "low": "G2+D3/1@0.42",
+          "bar": "tempo=62 G"
+        },
+        {
+          "vibes": "B4/2@0.52 r/4 D5/8@0.4 E5/8@0.42",
+          "strings": "G3+C4+E4/1@0.24",
+          "low": "G2+D3/1@0.38",
+          "bar": "tempo=59 Cmaj7/G"
+        },
+        {
+          "lead": "B4/2.@0.36 r/4",
+          "vibes": "G4+D5+G5/2.@0.3;arp=up;chordVel=0.32,0.5 r/4",
+          "bell": "D5/2.@0.26 r/4",
+          "strings": "G3+B3+D4/2.@0.2;1) r/4",
+          "cello": "G2/2.@0.34 r/4",
+          "low": "G2+D3/2.@0.36 r/4",
+          "bar": "tempo=54 G"
+        }
+      ]
+    }
+  ]
+}

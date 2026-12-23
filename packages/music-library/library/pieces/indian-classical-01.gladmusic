@@ -1,0 +1,212 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Apricot Courtyard Variation",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 60, "key": "D major", "timeSig": [4, 4]},
+  "seed": 600101,
+  "form": ["open", "a1", "a2", "b", "a3", "coda"],
+  "tracks": [
+    {"id": "sit", "name": "Main melody, sitar (the question)", "kind": "notes", "instrument": {"preset": "sitar", "params": {"brightness": 0.58, "decay": 6, "release": 0.35, "pluckPosition": 0.16, "buzz": 0.56, "sympathetic": 0.4}}, "mix": {"gainDb": 0.166, "pan": -0.16, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "flu", "name": "Bansuri, breathy flute (the answer)", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.06, "release": 0.24, "brightness": 0.34, "embouchure": 1, "breath": 0.34, "chiff": 0.12, "vibratoDepth": 13, "vibratoRate": 4.6}}, "mix": {"gainDb": 0.666, "pan": 0.18, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "bow", "name": "Water bowls (celesta)", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.36, "decay": 0.9, "release": 0.4, "noise": 0.02}}, "mix": {"gainDb": 0.166, "pan": 0.38, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "tan", "name": "Tanpura drone (sitar strings)", "kind": "notes", "instrument": {"preset": "sitar", "params": {"brightness": 0.36, "decay": 7, "release": 0.5, "pluckPosition": 0.36, "buzz": 0.56, "sympathetic": 0.4}}, "mix": {"gainDb": -13.334, "pan": -0.32, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "str", "name": "Strings, warm and low", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.24, "release": 0.9, "vibrato": 8, "spread": 9}}, "mix": {"gainDb": -7.334, "pan": 0.04, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "bas", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -1.334, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}},
+    {"id": "tab", "name": "Tabla, fingertips", "kind": "notes", "instrument": {"preset": "tabla", "params": {"pitch": 294, "decay": 2, "brightness": 0.4, "noise": 0.3, "bend": 180}}, "mix": {"gainDb": 2.166, "pan": 0.08, "reverbSend": 0.2, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.2, "preDelayMs": 24, "damping": 0.5, "wet": 0.28},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "open",
+      "name": "Drone and three drops",
+      "mix": {"tan": {"gainDb": 3.5}, "str": {"gainDb": 2}},
+      "bars": [
+        {
+          "bow": "r/4 r/8 A5/8@0.36 B5/8@0.4 E6/4.@0.47",
+          "tan": "A3/4@0.42;pedal=down D4/8.@0.39 D4/8.@0.34 D3/4.@0.47",
+          "str": "D3+A3/1@0.3",
+          "bar": "D5"
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "name": "The sitar asks, the flute answers",
+      "mix": {"tan": {"gainDb": 2}},
+      "bars": [
+        {
+          "sit": "F#4/8.@0.62 E4/16@0.36 D4/8@0.27 A3/8@0.32 B3/8@0.35 E4/4.@0.57",
+          "tan": "A3/4@0.44 D4/8.@0.39 D4/8.@0.34 D3/4.@0.48",
+          "str": "D3+A3/1@0.32",
+          "bar": "Dadd9"
+        },
+        {
+          "flu": "A4/8.@0.64;(1 B4/16@0.52 D5/8@0.66 F#5/8@0.81 E5/8@0.66 D5/4@0.58;1) r/8",
+          "bow": "r/2 r/4 F#6/16@0.31 E6/16@0.27 D6/8@0.32",
+          "tan": "A3/4@0.41 D4/4@0.33 D4/8@0.33 D3/4.@0.48",
+          "str": "D3+F#3+B3/1@0.34",
+          "bar": "Bm7/D"
+        },
+        {
+          "sit": "F#4/8.@0.66 E4/16@0.39 D4/8@0.29 A3/8@0.33 C#4/8@0.29 F#4/4.@0.82",
+          "tan": "A3/4@0.44 D4/8.@0.34 D4/8.@0.31 D3/4.@0.48",
+          "str": "D3+F#3+A3/1@0.36",
+          "bar": "Dmaj7"
+        },
+        {
+          "sit": "r/2. r/8 A3/16@0.23 D4/16@0.2",
+          "flu": "B4/8.@0.58;(1 D5/16@0.64 F#5/8@0.77 B5/8@0.82 A5/8@0.76 F#5/16@0.71 E5/16@0.6 D5/4@0.56;1)",
+          "bow": "r/2 r/8 B5/16@0.27 D6/16@0.3 F#6/8@0.37 A5/8@0.28",
+          "tan": "A3/4@0.46 D4/8.@0.37 D4/8.@0.35 D3/4.@0.48",
+          "str": "D3+G3+B3/2.@0.38 D3+F#3+A3/4@0.32",
+          "tab": "r/2 r/4 E4/16@0.27 r/16 C4/16@0.27 C4/16@0.22",
+          "bar": "G/D D@4"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "Asked and answered again, with tabla and bass",
+      "bars": [
+        {
+          "sit": "G4/16@0.39;acciaccatura F#4/8.@0.7 E4/16@0.42 D4/16@0.3 E4/16@0.4 D4/16@0.26 A3/16@0.32 B3/8@0.39 E4/4.@0.62",
+          "bow": "r/2 r/8 A5/8@0.32 D6/8@0.36 A5/8@0.29",
+          "tan": "A3/4@0.45;pedal=change D4/4@0.34 D4/8@0.27 D3/4.@0.49",
+          "str": "D3+A3/2@0.36 F#3+A3+D4/2@0.38",
+          "bas": "D2/4.@0.56;pizz A2/4.@0.43 D3/4@0.38",
+          "tab": "F#4/16@0.52 r/16 r/16 F4/16@0.16 r/8 D4/16@0.36 r/16 r/16 F4/16@0.16 E4/16@0.31 r/16 C4/16@0.41 r/16 C4/16@0.22 F4/16@0.16",
+          "bar": "Dadd9"
+        },
+        {
+          "sit": "r/2 r/4 A3/8@0.24 D4/8@0.22",
+          "flu": "A4/8.@0.69;(1 B4/16@0.56 D5/8@0.71 F#5/16@0.79 G5/16@0.74 F#5/8@0.86 E5/8@0.7 D5/8.@0.62;1) r/16",
+          "bow": "r/8 D6/8@0.31 r/4 r/4 B5/16@0.29 D6/16@0.31 G6/8@0.38",
+          "tan": "A3/4@0.42 D4/8.@0.36 D4/8.@0.35 D3/4.@0.48",
+          "str": "D3+F#3+B3/2.@0.42 D3+G3+B3/4@0.36",
+          "bas": "G2/4.@0.58 D3/4.@0.43 B2/4@0.42",
+          "tab": "E4/16@0.44 r/16 r/8 C4/16@0.25 r/16 D4/16@0.33 r/16 r/8 E4/16@0.28 r/16 C4/16@0.4 F4/16@0.13 D4/16@0.28 r/16",
+          "bar": "Gmaj7"
+        },
+        {
+          "sit": "F#4/8.@0.74 E4/16@0.43 D4/8@0.32 A3/8@0.37 C#4/16@0.27 E4/16@0.53 F#4/4.@0.88",
+          "flu": "r/2 r/4 r/8 A4/8@0.59;(1",
+          "bow": "r/2 r/8 A5/8@0.35 E6/8@0.39 C#6/8@0.33",
+          "tan": "A3/4@0.43 D4/8.@0.34 D4/8.@0.33 D3/4.@0.49",
+          "str": "D3+F#3+A3/2@0.42 D3+F#3+B3/2@0.44",
+          "bas": "F#2/4.@0.58 A2/8@0.41 B2/4.@0.5 F#2/8@0.43",
+          "tab": "F#4/16@0.57 r/16 r/16 F4/16@0.16 r/8 D4/16@0.38 r/16 C4/16@0.23 F4/16@0.16 E4/16@0.32 r/16 C4/16@0.43 r/16 C4/16@0.29 C4/16@0.2",
+          "bar": "D/F# Bm9@3"
+        },
+        {
+          "sit": "r/2 r/4 D4/8@0.25 F#4/8@0.58",
+          "flu": "B4/8.@0.62 D5/16@0.69 F#5/16@0.79 A5/16@0.8 B5/8@0.88 A5/8@0.82 F#5/16@0.75 E5/16@0.64 D5/4~@0.64",
+          "bow": "r/8 G5/8@0.26 D6/8@0.33 r/8 r/2",
+          "tan": "A3/4@0.46 D4/4@0.32 D4/8@0.29 D3/4.@0.48",
+          "str": "E3+G3+B3/2@0.46 D3+G3+A3/4@0.42 D3+F#3+A3/4@0.36",
+          "bas": "E2/4.@0.58 B2/8@0.4 A2/4@0.5 D2/4@0.51",
+          "tab": "F#4/16@0.55 r/16 r/16 F4/16@0.15 r/8 D4/16@0.34 r/16 C4/16@0.3 r/16 E4/16@0.32 r/16 F#4/16@0.44 r/16 r/8",
+          "bar": "Em9 A7sus4@3 D@4"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Middle: low third, shorter exchanges over running water",
+      "mix": {"bow": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "sit": "F4/8.@0.71 E4/16@0.43 D4/8@0.3 A3/8@0.33 r/2",
+          "flu": "D5/4@0.64;1) r/4 C5/8.@0.71;(1 D5/16@0.64 F5/8@0.72 A5/8@0.8;1)",
+          "bow": "A5/16@0.43 C6/16@0.32 E6/16@0.4 C6/16@0.3 F6/16@0.44 E6/16@0.3 C6/16@0.34 A5/16@0.3 F5/16@0.38 A5/16@0.3 C6/16@0.36 A5/16@0.29 E6/16@0.41 C6/16@0.34 A5/16@0.34 F5/16@0.28",
+          "tan": "A3/4@0.44;pedal=change D4/8.@0.35 D4/8.@0.33 D3/4.@0.48",
+          "str": "C3+F3+A3+D4/1@0.46",
+          "bas": "F2/2.@0.58 C3/4@0.41",
+          "tab": "E4/16@0.35 r/16 r/8 r/4 r/8 E4/16@0.25 r/16 D4/16@0.27 r/16 r/8",
+          "bar": "F6"
+        },
+        {
+          "sit": "D4/16@0.27 E4/16@0.47 G4/8@0.7 r/4 E4/16@0.47 G4/16@0.65 A4/8@0.67 r/4",
+          "flu": "r/4 G5/16@0.81;(1 E5/16@0.66 D5/8@0.66;1) r/4 A5/16@0.82;(1 G5/16@0.78 E5/8@0.68;1)",
+          "bow": "G5/16@0.4 D6/16@0.35 E6/16@0.39 D6/16@0.29 G6/8@0.42 E6/16@0.31 D6/16@0.34 C6/16@0.42 E6/16@0.34 G6/16@0.41 E6/16@0.33 C6/8@0.39 D6/16@0.35 G5/16@0.3",
+          "tan": "A3/4@0.45 D4/8.@0.39 D4/8.@0.31 D3/4.@0.44",
+          "str": "C3+G3+E4/2@0.46 C3+G3+D4/2@0.46",
+          "bas": "E2/2@0.54 G2/4@0.4 C3/4@0.42",
+          "tab": "D4/16@0.29 r/16 r/8 E4/16@0.32 r/16 r/8 D4/16@0.35 r/16 r/8 E4/16@0.39 r/16 C4/16@0.23 r/16",
+          "bar": "Cadd9/E"
+        },
+        {
+          "sit": "D4/8.@0.35 C4/16@0.28 A3/8@0.38 D4/8@0.34 E4/4@0.56 C#4/8@0.25 r/8",
+          "flu": "F5/8.@0.7;(1 G5/16@0.76 A5/8@0.8 A#5/8@0.88 A5/4.@0.78;1) r/8",
+          "bow": "F5/16@0.4 A#5/16@0.33 D6/16@0.41 F6/16@0.44 A6/8@0.48 F6/16@0.38 D6/16@0.36 E6/8@0.41 A5/8@0.32 r/4",
+          "tan": "A3/2@0.4;pedal=change A3/2@0.41",
+          "str": "D3+F3+A3+D4/2@0.54 D3+E3+G3+A3/4@0.48 E3+G3+A3+C#4/8@0.42 r/8",
+          "bas": "A#1/2@0.61 A1/4.@0.56 r/8",
+          "tab": "F#4/16@0.52 r/16 r/8 C4/16@0.32 r/16 C4/16@0.32 r/16 E4/16@0.45 r/16 r/8 r/4",
+          "bar": "Bbmaj7 A7sus4@3 A7@4"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "Return: question and answer at once",
+      "mix": {"sit": {"gainDb": 1}, "flu": {"gainDb": 2}, "str": {"gainDb": 1}},
+      "bars": [
+        {
+          "sit": "G4/16@0.45;acciaccatura F#4/8.@0.86 E4/16@0.51 D4/8@0.37 A3/8@0.43 B3/8@0.46 E4/8@0.65 F#4/4@0.92",
+          "flu": "A4/8.@0.88;(1 B4/16@0.7 D5/8@0.84 F#5/8@0.96 E5/8@0.82 D5/4@0.79;1) r/8",
+          "bow": "r/8 A5/8@0.4 D6/8@0.45 r/8 r/8 F#6/16@0.44 E6/16@0.37 D6/8@0.45 A5/8@0.37",
+          "tan": "A3/4@0.46;pedal=change D4/8.@0.36 D4/8.@0.34 D3/4.@0.46",
+          "str": "D3+A3+F#4/2@0.58 D3+F#3+B3+F#4/2@0.56",
+          "bas": "D2/4.@0.71 A2/8@0.48 B2/4.@0.61 F#2/8@0.44",
+          "tab": "F#4/16@0.74 r/16 r/16 F4/16@0.21 r/8 D4/16@0.47 r/16 C4/16@0.29 F4/16@0.18 E4/16@0.43 r/16 F#4/16@0.54 r/16 C4/16@0.35 F4/16@0.18",
+          "bar": "D Bm7@3"
+        },
+        {
+          "sit": "F#4/8.@0.82 E4/16@0.5 D4/8@0.36 A3/8@0.4 C#4/8@0.33 F#4/4.@0.8",
+          "flu": "B4/8.@0.76;(1 D5/16@0.84 F#5/8@0.92 D6/8@0.86 B5/16@0.82 A5/16@0.8 F#5/16@0.79 E5/16@0.68 D5/4@0.66;1)",
+          "bow": "r/8 B5/8@0.38 F#6/8@0.47 r/8 r/4 A5/16@0.37 D6/16@0.36 F#6/8@0.44",
+          "tan": "A3/4@0.44 D4/4@0.38 A3/4@0.36 D3/4@0.44",
+          "str": "D3+G3+B3+F#4/2@0.6 E3+G3+A3+E4/4@0.52 D3+F#3+A3+D4/4@0.44",
+          "bas": "G2/4.@0.7 D3/8@0.48 A2/4@0.57 D2/4@0.59",
+          "tab": "F#4/16@0.7 r/16 r/16 F4/16@0.2 r/8 D4/16@0.42 r/16 F#4/16@0.54 r/16 C4/16@0.37 r/16 F#4/16@0.56 r/16 r/8",
+          "bar": "Gmaj9 A7@3 D@4"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "The last question",
+      "mix": {"tan": {"gainDb": 2}},
+      "bars": [
+        {
+          "sit": "A3/8@0.29 B3/8@0.31 E4/2.@0.48",
+          "flu": "r/2 F#5/8@0.62;(1 E5/8@0.52 D5/4~@0.54",
+          "bow": "r/2 r/4 r/8 A5/8@0.26",
+          "tan": "A3/4@0.41 D4/4@0.34 D4/8@0.32 D3/4.@0.45",
+          "str": "D3+G3+B3/2.@0.36 D3+F#3+A3/4~@0.32",
+          "bas": "r/2 r/4 D2/4~@0.46",
+          "bar": "ramp=50:2 G/D D@4"
+        },
+        {
+          "flu": "D5/2@0.54;1)",
+          "bow": "D6/2@0.33",
+          "tan": "D3/2@0.43",
+          "str": "D3+F#3+A3/2@0.32",
+          "bas": "D2/2@0.45",
+          "tab": "E4/16@0.27 r/16 r/8 r/4",
+          "bar": "partial=96 D"
+        }
+      ]
+    }
+  ]
+}

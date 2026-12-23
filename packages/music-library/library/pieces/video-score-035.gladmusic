@@ -1,0 +1,139 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Under the String Lights",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 72, "key": "Db major", "timeSig": [4, 4]},
+  "seed": 35,
+  "form": ["a"],
+  "tracks": [
+    {"id": "vc1", "name": "Main melody: cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.5, "release": 0.24, "vibrato": 14, "vibratoDelay": 0.28}}, "mix": {"gainDb": 9.212, "pan": -0.1, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "tenor"},
+    {"id": "vc2", "name": "Second cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.38, "release": 0.26, "vibrato": 9}}, "mix": {"gainDb": 6.712, "pan": 0.22, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "hr", "name": "Harp, right hand", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.46, "decay": 1.5, "release": 0.3}}, "mix": {"gainDb": 1.712, "pan": 0.16, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "hl", "name": "Harp, left hand", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.4, "decay": 1.5, "release": 0.3}}, "mix": {"gainDb": 3.212, "pan": 0.06, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "cel", "name": "Celesta", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.36, "decay": 1.3, "release": 0.45, "noise": 0.02}}, "mix": {"gainDb": 7.712, "pan": -0.28, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 0.78, "preDelayMs": 15, "damping": 0.72, "wet": 0.135},
+    "driveDb": 0,
+    "gainDb": -1.5,
+    "limiter": true,
+    "compression": 0.18
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "Under the String Lights",
+      "bars": [
+        {
+          "hl": "Gb1+Gb2/8@0.771;mf Db3/8~@0.629",
+          "bar": "timeSig=2/8 Gbmaj9"
+        },
+        {
+          "hr": "Bb3/8@0.629;mf;pedal=down F4/8@0.714 Ab4/8@0.771 F4/8~@0.571",
+          "hl": "Db3/2~@0.629",
+          "cel": "r/4 Eb6/8.@0.6;mf Db6/16@0.486",
+          "bar": "timeSig=4/8 Gbmaj9"
+        },
+        {
+          "vc1": "r/4 Eb4/4~@0.8;mf;(1",
+          "hr": "F4/16@0.571 r/16;pedal=up r/4 Ab3/8@0.657;pedal=down",
+          "hl": "Db3/16@0.629 r/16 r/8 Db2+Ab2/4~@0.886;arp=up",
+          "cel": "Ab5/8@0.514 r/4.",
+          "bar": "Gbmaj9 Dbadd9@3"
+        },
+        {
+          "vc1": "Eb4/8@0.8 Db4/8@0.686 Ab3/4@0.6;1) r/4",
+          "hr": "F4/8@0.743 Ab4/8@0.8 Eb5/4~@0.714 Eb5/16@0.714 r/16;pedal=up r/8",
+          "hl": "Db2+Ab2/2@0.886 r/4",
+          "cel": "r/4. F5/8@0.514 C6/8@0.6 r/8",
+          "bar": "timeSig=6/8 Dbadd9"
+        },
+        {
+          "vc1": "Eb4/8~@0.914;(1",
+          "hr": "C5/16@0.829;fermata;pedal=down Ab4/16~@0.714",
+          "hl": "Bb1+F2/8~@0.886;arp=up",
+          "bar": "timeSig=1/8 Bbm9"
+        },
+        {
+          "vc1": "Eb4/8@0.914 F4/8@0.857 Bb3/4@0.714;1)",
+          "hr": "Ab4/16@0.714 Db4/16@0.629;fermata F3/8.@0.571 r/16;pedal=up F4/16@0.571;pedal=down Ab4/16@0.6",
+          "hl": "Bb1+F2/4.@0.886 r/8",
+          "bar": "timeSig=4/8 Bbm9"
+        },
+        {
+          "vc1": "Db4/8@0.6 r/8 Eb4/4@0.8;f;(1 F4/8@0.729 Bb4/8~@0.941",
+          "vc2": "r/4 Gb2/2@0.836;mp;(1",
+          "hr": "Db5/8@0.6 r/8;pedal=up F5/4@0.886;pedal=down r/16 Db4/16@0.629 F4/16@0.714 Bb4/16@0.771",
+          "hl": "r/4 Gb1+Gb2/8@1;pedal=down Db3/8@0.714 Bb3/4@0.743",
+          "cel": "r/4 F6/8@0.657 r/4 Bb5/8~@0.657",
+          "bar": "timeSig=6/8 Bbm9 Gbmaj7@3"
+        },
+        {
+          "vc1": "Bb4/8@0.941 Ab4/8.@0.635;1) r/16 r/8",
+          "vc2": "Gb2/4~@0.691 Gb2/16@0.691;1) r/16 r/8",
+          "hr": "Eb5/8@0.857;pedal=change C5/8@0.714 Ab4/16@0.6 r/16;pedal=up r/8",
+          "hl": "Gb2/4~@0.886;pedal=up Gb2/16@0.886 r/16 r/8",
+          "cel": "Bb5/8@0.657 Ab5/8.@0.543 r/16 r/8",
+          "bar": "timeSig=4/8 Ab/Gb"
+        },
+        {
+          "vc1": "r/4. C4/8@0.764;mp;(1 D4/8@0.909 F4/8@0.8;mf Ab4/8@0.886;1) r/8",
+          "vc2": "F2/4.@0.909 r/8 D3/4.@0.836 r/8",
+          "hr": "r/2 B3+F4/4.@0.657;mf;arp=up r/8",
+          "hl": "F2+C3+Ab3/4.~@0.657;arp=up F2+C3+Ab3/16@0.657 r/16 D3+Ab3/4.@0.6 r/8",
+          "cel": "Ab5+Eb6/8.@0.771 Db6/16@0.714 C6/4@0.8 r/2",
+          "bar": "timeSig=8/8 Fm7 Bb7b9/D@5"
+        },
+        {
+          "vc1": "Db5/4@1;ff;(1 C5/8@0.64 Bb4/8@0.68",
+          "vc2": "Eb2/4@0.941;f;(1 Gb3/4@0.729",
+          "hr": "Gb4+Bb4+F5/4.@0.66;ff;arp=up r/8",
+          "hl": "Eb2/8@0.9;ff;pedal=down Bb2/8@0.62 Gb3/8@0.6 Db4/8@0.55",
+          "cel": "F5+Db6/4@0.686 C6/8@0.714 Bb5/8@0.657",
+          "bar": "timeSig=4/8 Ebm9"
+        },
+        {
+          "vc1": "A4/4@0.686;mf;1) r/4",
+          "vc2": "Gb2/4@0.836;mp;1) r/4",
+          "hr": "A3/8@0.657;mf;pedal=down Eb4/8@0.6 r/4;pedal=up",
+          "hl": "Gb2+Db3/4@0.786;mf;pedal=change r/4;pedal=up",
+          "bar": "Gbm6"
+        },
+        {
+          "vc1": "Eb4/4.@0.771;mf;(1 Db4/8@0.671 Ab3/4@0.657;1) Bb3/8@0.771;(1",
+          "vc2": "Gb3/4.@0.836;mp;(1 F3/8@0.782 Db3/4@0.727 Db3/8@0.764",
+          "hr": "r/8 Ab3/8@0.629;pedal=down Db4/8@0.686 F4/8@0.743 Ab4/8@0.8 Eb5/8@0.771 Db5/8~@0.657;pedal=change",
+          "hl": "Ab2/4.~@0.857 Ab2/16@0.857 r/16 F2/8.@0.971 r/16 Gb2/8~@0.971",
+          "cel": "Eb6/4.@0.714;mf Db6/8@0.6 Ab5/4@0.629 r/8",
+          "bar": "timeSig=7/8 Dbadd9/Ab Db/F@5 Gb@7"
+        },
+        {
+          "vc1": "C4/8@0.829 Eb4/4.@1;mf F4/8@0.857",
+          "vc2": "Eb3/8@0.836 Gb3/4.@0.945 Ab3/8@0.909",
+          "hr": "Db5/16@0.657 r/16;pedal=up r/4 Bb4/8@0.857 Db5/8@0.686",
+          "hl": "Gb2/16@0.971 r/16 Ab1+Ab2/8@0.886;pedal=down Eb3/8@0.714 Gb3/4@0.686",
+          "bar": "timeSig=5/8 Gb Ab9sus4@2"
+        },
+        {
+          "vc1": "C4/4@0.714;1) r/4",
+          "vc2": "Gb3/4@0.727;1) r/4",
+          "hr": "C5/4@0.743 r/4",
+          "hl": "Ab2/4@0.714;pedal=change r/4;pedal=up",
+          "bar": "timeSig=4/8 Ab7"
+        },
+        {
+          "vc1": "Db4/4~@0.909;mp;(1 Db4/16@0.909 Db4/16~@0.655 Db4/4~@0.655 Db4/16@0.655;1) r/16",
+          "vc2": "F3/2~@0.764;mp F3/8@0.764 r/8",
+          "hr": "r/16 F4/16~@0.657;mf;pedal=down F4/16@0.657 Ab4/16~@0.6 Ab4/16@0.6 Db5/16~@0.514 Db5/4~@0.514 Db5/16@0.514 r/16;pedal=up",
+          "hl": "Db2+Ab2/2~@0.829;arp=up Db2+Ab2/8.@0.829 r/16",
+          "cel": "r/4 Eb6/8.@0.6;mf Db6/16@0.486 Ab5/4@0.514",
+          "bar": "timeSig=6/8 Dbadd9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Persimmon Spark",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 80, "key": "Db major", "timeSig": [4, 4]},
+  "seed": 908017,
+  "form": ["spark", "gather", "amber", "back", "settle"],
+  "tracks": [
+    {"id": "shamisen", "name": "Main melody: shamisen", "kind": "notes", "instrument": {"preset": "banjo", "params": {"brightness": 0.52, "decay": 2.5, "release": 0.35, "pluckPosition": 0.14}}, "mix": {"gainDb": 3.986, "pan": -0.08, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "flute", "name": "Bamboo flute, breathy", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.045, "release": 0.2, "brightness": 0.45, "breath": 0.6, "chiff": 0.25, "vibratoDepth": 9}}, "mix": {"gainDb": 0.986, "pan": 0.26, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "koto", "name": "Koto", "kind": "notes", "instrument": {"preset": "koto", "params": {"brightness": 0.55, "decay": 5, "release": 0.6, "pluckPosition": 0.28}}, "mix": {"gainDb": 1.986, "pan": 0.4, "reverbSend": 0.32, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "lowkoto", "name": "Low koto", "kind": "notes", "instrument": {"preset": "koto", "params": {"brightness": 0.45, "decay": 5, "release": 0.6, "pluckPosition": 0.28}}, "mix": {"gainDb": 0.986, "pan": -0.34, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bass", "name": "Plucked double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.42}}, "mix": {"gainDb": -0.014, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "taiko", "name": "Small taiko", "kind": "notes", "instrument": {"preset": "taiko", "params": {"pitch": 207.7, "decay": 3.2, "brightness": 0.5, "noise": 0.2}}, "mix": {"gainDb": 1.986, "pan": -0.2, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "wood", "name": "Wooden clappers", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"size": 7, "decay": 1, "brightness": 0.5}}, "mix": {"gainDb": 2.986, "pan": 0.16, "reverbSend": 0.38, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2, "preDelayMs": 20, "damping": 0.5, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": -0.5,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "spark",
+      "name": "The spark: shamisen, answered by the clapper, the koto, the flute",
+      "bars": [
+        {
+          "shamisen": "Db4+Ab4/16@0.41;chordVel=0.68 Db5/16@0.5 Eb5/8@0.56 F5/8@0.57 Eb5/8@0.55 Db4+Ab5/4@0.37;chordVel=0.61 r/4",
+          "wood": "r/2. C4/16@0.42 C4/16@0.48 C4/8@0.62",
+          "bar": "Db"
+        },
+        {
+          "shamisen": "Bb5/16@0.68 Ab5/16@0.49 F5/8@0.53 Eb5/8@0.52 F5/8@0.52 Ab4+Db5/4@0.37;chordVel=0.62 r/4",
+          "koto": "r/2. F5/16@0.56 Ab5/16@0.64 Db6/8@0.8",
+          "bar": "Db6"
+        },
+        {
+          "shamisen": "Ab4/16@0.7 Db5/16@0.54 Eb5/8@0.6 F5/8@0.6 Ab5/8@0.61 Bb5/4.@0.86 Ab5/8@0.52",
+          "koto": "r/2. F5/16@0.5 Ab5/16@0.56 Db6/8@0.72",
+          "lowkoto": "Bb2/4@0.47 r/8 Gb3/8@0.4 Bb3/4@0.46 F4/8@0.42 Db4/8@0.39",
+          "bass": "Gb2/2.@0.47;pizz r/4",
+          "bar": "Gbmaj7"
+        },
+        {
+          "shamisen": "C6/16@0.91 Bb5/16@0.68 Ab5/8@0.56 F5/8@0.52 Ab5/8@0.52 Eb5/4@0.64 r/4",
+          "flute": "r/2. Eb5/16@0.56;(1 Ab5/16@0.62 Bb5/8@0.7",
+          "lowkoto": "Ab2/4@0.47 r/8 Eb3/8@0.4 Gb3/4@0.47 C4/8@0.46 Eb4/8@0.4",
+          "bass": "Ab2/2@0.49 r/8 Eb2/8@0.42 Ab1/4@0.46",
+          "bar": "Ab7"
+        }
+      ]
+    },
+    {
+      "id": "gather",
+      "name": "Everybody has joined: the second strain",
+      "bars": [
+        {
+          "shamisen": "Bb5/8@0.81 Bb5/16@0.55 Ab5/16@0.45 F5/8@0.53 Bb5/8@0.75 Ab5/4.@0.63 Eb5/8@0.5",
+          "flute": "Db6/2@0.74 C6/4.@0.66 Bb5/8@0.58;1)",
+          "koto": "r/8 F4/16@0.42 Bb4/16@0.44 r/8 F4/16@0.43 Bb4/16@0.42 r/8 Eb4/16@0.44 Ab4/16@0.41 r/4",
+          "lowkoto": "Bb2/8@0.48 Gb3/8@0.42 Db4/8@0.45 Gb3/8@0.4 Ab2/8@0.46 Eb3/8@0.41 C4/8@0.44 Eb3/8@0.42",
+          "bass": "Gb1/4.@0.54 Db2/8@0.46 Ab1/4@0.52 r/8 Eb2/8@0.46",
+          "taiko": "C3/4@0.47 r/8 C3/8@0.38 C3/4@0.45 r/8 C3/16@0.37 C3/16@0.38",
+          "bar": "Gbmaj7 Ab@3"
+        },
+        {
+          "shamisen": "Ab5/8@0.64 Ab5/16@0.43 F5/16@0.46 Eb5/8@0.56 Ab5/8@0.59 F5/4.@0.64 Db5/8@0.5",
+          "flute": "C6/2@0.72;(1 Bb5/4.@0.65 Ab5/8@0.54;1)",
+          "koto": "r/8 Eb4/16@0.42 Ab4/16@0.44 r/4 r/8 Db4/16@0.44 F4/16@0.42 Ab4/16@0.48 Db5/16@0.42 F5/8@0.6",
+          "lowkoto": "C3/8@0.5 Ab3/8@0.41 Eb4/8@0.44 Ab3/8@0.4 Bb2/8@0.46 F3/8@0.4 Db4/8@0.46 F3/8@0.41",
+          "bass": "F1/4.@0.56 C2/8@0.49 Bb1/4@0.53 r/8 F2/8@0.46",
+          "taiko": "C3/4@0.46 r/8 C3/8@0.38 C3/8.@0.43 C3/16@0.37 C3/4@0.41",
+          "bar": "Fm7 Bbm7@3"
+        },
+        {
+          "shamisen": "Eb5/8@0.62 Eb5/16@0.5 F5/16@0.53 Ab5/8@0.61 Bb5/8@0.86 C5+C6/4@0.45;chordVel=0.97 Bb5/16@0.77 Ab5/16@0.56 F5/16@0.55 Eb5/16@0.54",
+          "flute": "Gb5/8@0.58;(1 Ab5/8@0.63 Bb5/4@0.7 Eb6/2@0.82",
+          "koto": "r/8 Db4/16@0.48 Gb4/16@0.46 r/8 Gb4/16@0.48 Bb4/16@0.49 r/2",
+          "lowkoto": "Eb3/8@0.54 Bb3/8@0.46 Db4/8@0.5 Gb4/8@0.43 Ab2/8@0.51 Eb3/8@0.45 Gb3/8@0.5 C4/8@0.44",
+          "bass": "Eb2/4.@0.6 Bb1/8@0.5 Ab1/4.@0.57 Ab1/8@0.5",
+          "taiko": "C3/4@0.5 r/8 C3/8@0.4 C3/8@0.48 C3/8@0.43 C3/16@0.45 C3/16@0.4 C3/8@0.41",
+          "bar": "Ebm7 Ab7@3"
+        },
+        {
+          "shamisen": "F5/8@0.61 Ab5/16@0.49 F5/16@0.46 Eb5/8@0.5 F5/8@0.49 Ab4+Db5/4@0.34;chordVel=0.56 r/4",
+          "flute": "F6/4.@0.84 Eb6/8@0.66 Db6/4@0.56;1) r/4",
+          "koto": "r/2 r/8 Db6/8@0.42 r/8 Db6/8@0.34",
+          "lowkoto": "Db3/8@0.48 Ab3/8@0.42 Eb4/8@0.42 F4/8@0.4 r/4 Ab3/4@0.32",
+          "bass": "Db2/2@0.58 r/2",
+          "taiko": "C3/4@0.5 r/2.",
+          "bar": "Db"
+        }
+      ]
+    },
+    {
+      "id": "amber",
+      "name": "In A: the flute has the tune at half speed; a stop",
+      "bars": [
+        {
+          "flute": "E5/8@0.5;(1 A5/8@0.55 B5/4@0.62 Db6/4@0.72 B5/4@0.6",
+          "koto": "r/8 Db6/8@0.36 r/4 r/8 E6/8@0.38 r/4",
+          "lowkoto": "A2+E3+Db4/2@0.4;arp=up r/8 B3/8@0.3 E4/4@0.34",
+          "bar": "Amaj7"
+        },
+        {
+          "shamisen": "r/2 Gb5/16@0.52 E5/16@0.48 Db5/8@0.54 B4/8@0.48 Db5/8@0.52",
+          "flute": "E6/2~@0.76 E6/8@0.76;1) r/4.",
+          "koto": "r/8 Db6/8@0.34 r/4 r/2",
+          "lowkoto": "Db3+A3+E4/2@0.38;arp=up D3+A3+Db4/2@0.42;arp=up",
+          "bass": "Gb2/2@0.38 D2/2@0.44",
+          "bar": "F#m7 Dmaj7@3"
+        },
+        {
+          "shamisen": "E5/4@0.58 Ab4/16@0.84 Db5/16@0.62 Eb5/8@0.7 Eb5/16@0.7 Ab5/16@0.63 Bb5/8@0.92;staccato r/4",
+          "flute": "r/2 Bb5/16@0.6 Db6/16@0.66 Eb6/8@0.76;staccato r/4",
+          "koto": "r/4 Eb4/16@0.4 Ab4/16@0.42 Db5/8@0.5 Ab4/16@0.5 Db5/16@0.52 Eb5/8@0.6 r/4",
+          "lowkoto": "A2/4@0.38 Ab2/16@0.44 Ab2/16@0.44 Eb3/8@0.52 Ab2/16@0.52 Ab2/16@0.52 Eb3+Gb3/8@0.6 r/4",
+          "bass": "A1/4@0.44 Ab1/16@0.46 Ab1/16@0.44 Ab1/8@0.54 Ab1/16@0.54 Ab1/16@0.5 Ab1/8@0.64 r/4",
+          "taiko": "r/4 C3/16@0.36 C3/16@0.36 C3/8@0.48 C3/16@0.48 C3/16@0.48 C3/8@0.64 r/4",
+          "wood": "r/2. C4/16@0.46 C4/16@0.52 C4/8@0.68",
+          "bar": "A Ab7sus4@2"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "The spark returns, the flute in canon",
+      "bars": [
+        {
+          "shamisen": "Db4+Ab4/16@0.55;chordVel=0.92 Db5/16@0.68 Eb5/8@0.74 F5/8@0.74 Eb5/8@0.7 Bb5/16@0.55;acciaccatura Db5+Ab5/4@0.46;chordVel=0.77 r/4",
+          "flute": "r/2 Ab5/16@0.66;(1 Db6/16@0.7 Eb6/8@0.77 F6/8@0.84 Eb6/8@0.76",
+          "koto": "Db4/16@0.44 F4/16@0.38 Ab4/16@0.37 Db4/16@0.39 F4/16@0.41 Ab4/16@0.39 Db4/16@0.37 F4/16@0.36 F4/16@0.44 Ab4/16@0.36 Db5/16@0.39 F4/16@0.37 Ab4/16@0.41 Db5/16@0.37 Ab4/16@0.38 F4/16@0.35",
+          "lowkoto": "Db3/8@0.56 Ab3/8@0.47 F4/8@0.53 Ab3/8@0.5 F3/8@0.55 Db4/8@0.48 Ab3/8@0.54 Db4/8@0.5",
+          "bass": "Db2/4.@0.66 Ab1/8@0.6 F1/4.@0.65 F1/8@0.58",
+          "taiko": "C3/4@0.57 r/8 C3/8@0.5 C3/4@0.56 r/8 C3/16@0.48 C3/16@0.51",
+          "bar": "Db Db/F@3"
+        },
+        {
+          "shamisen": "Db4+Ab4/16@0.57;chordVel=0.94 Db5/16@0.7 Eb5/8@0.76 F5/8@0.74 Ab5/8@0.75 Bb5/4.@0.97 Ab5/8@0.7",
+          "flute": "Db6/2@0.78 Eb6/4.@0.8 C6/8@0.7",
+          "koto": "Db4/16@0.48 F4/16@0.39 Bb4/16@0.39 Db4/16@0.4 F4/16@0.42 Bb4/16@0.39 Db4/16@0.38 F4/16@0.38 Eb4/16@0.44 Ab4/16@0.39 Eb4/16@0.4 Ab4/16@0.39 F4/32@0.4 Ab4/32@0.42 Bb4/32@0.45 Db5/32@0.48 Eb5/32@0.52 F5/32@0.55 Ab5/32@0.59 Bb5/32@0.63",
+          "lowkoto": "Bb2/8@0.61 Gb3/8@0.51 Db4/8@0.55 F4/8@0.52 Ab2/8@0.58 Eb3/8@0.53 C4/8@0.56 Eb4/8@0.5",
+          "bass": "Gb1/4.@0.7 Db2/8@0.61 Ab1/4@0.67 Ab1/8@0.65 Ab1/8@0.59",
+          "taiko": "C3/4@0.6 r/8 C3/8@0.52 C3/8@0.58 C3/8@0.52 C3/16@0.56 C3/16@0.53 C3/8@0.52",
+          "bar": "Gbmaj7 Ab@3"
+        },
+        {
+          "shamisen": "C5+C6/4@0.49;chordVel=0.97 Bb5/16@0.88 Ab5/16@0.63 F5/8@0.64 Eb5/8@0.6 F5/8@0.57 Ab4+Db5/4@0.36;chordVel=0.6",
+          "flute": "F6/4.@0.9 Eb6/8@0.74 Db6/4@0.64 Ab5/4@0.52;1)",
+          "koto": "F5+C6/4@0.6 r/2.",
+          "lowkoto": "Bb2/8@0.6 F3/8@0.5 Db4/8@0.5 F4/8@0.48 Ab2/8@0.44 F3/8@0.38 Db4/4@0.36",
+          "bass": "Bb1/4.@0.68 F2/8@0.5 Ab1/2@0.46",
+          "taiko": "C3/4@0.7 r/8 C3/8@0.36 C3/4@0.32 r/4",
+          "bar": "Bbm9 Db/Ab@3"
+        }
+      ]
+    },
+    {
+      "id": "settle",
+      "name": "The flute lets it down; the last flick",
+      "bars": [
+        {
+          "flute": "Bb5/8@0.6;(1 Ab5/8@0.57 F5/4@0.62 Eb5/4@0.52 F5/4@0.55",
+          "koto": "r/4 r/8 Db6/8@0.34 r/4 r/8 C6/8@0.3",
+          "lowkoto": "Db3+Bb3+F4/2@0.4;arp=up Ab2+Gb3+C4/2@0.36;arp=up",
+          "bass": "Gb2/2@0.42 Ab1/2@0.38",
+          "bar": "tempoAt=96:77,144:74 Gbmaj7 Ab7@3"
+        },
+        {
+          "shamisen": "r/4 Ab4/16@0.57 Db5/16@0.4 Eb5/8@0.45 Ab5/2@0.42",
+          "flute": "Db5/2.@0.5;1) r/4",
+          "koto": "r/2 r/8 F5/8@0.26 Db6/4@0.3",
+          "lowkoto": "Db3+Ab3+F4/1@0.38;arp=up",
+          "bass": "Db2/1@0.42",
+          "wood": "r/2. C4/16@0.28 C4/16@0.31 C4/8@0.4",
+          "bar": "tempo=70 tempoAt=96:64 Db"
+        }
+      ]
+    }
+  ]
+}

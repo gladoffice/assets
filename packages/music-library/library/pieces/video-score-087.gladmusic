@@ -1,0 +1,102 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Molten Ember",
+    "authors": [{"name": "Claude Opus 5.5 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 125, "key": "D minor", "timeSig": [4, 4]},
+  "seed": 1,
+  "form": ["cue1"],
+  "tracks": [
+    {"id": "melody", "name": "Melody", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.6, "indexDecay": 4, "decay": 1.4, "release": 0.35, "tine": 0.06}}, "mix": {"gainDb": -12.231, "pan": 0, "reverbSend": 0.45, "mute": false, "solo": false}},
+    {"id": "pad", "name": "Pad", "kind": "auto", "role": "pad", "pattern": "pad low=57", "instrument": {"preset": "pad", "params": {"detune": 7, "harmonics": 5, "rolloff": 1.6, "attack": 0.5, "release": 1}}, "mix": {"gainDb": -22.331, "pan": -0.35, "reverbSend": 0.6, "mute": false, "solo": false}},
+    {"id": "arp", "name": "Arpeggio", "kind": "auto", "role": "arp", "pattern": "arp low=69 rootLow=62 order=0,1,2,3,2,1,2,3 rate=8 velocities=1,0.78", "instrument": {"preset": "pluck", "params": {"harmonics": 8, "baseDecay": 3, "decaySlope": 2.5, "release": 0.25}}, "mix": {"gainDb": -23.251, "pan": 0.4, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Bass", "kind": "auto", "role": "bass", "pattern": "bass low=38 hits=0:1.5:0,1.5:0.5:0,2:1:0,3:1:7", "instrument": {"preset": "bass", "params": {"second": 0.25, "decay": 1.2, "release": 0.08}}, "mix": {"gainDb": -12.791, "pan": 0, "reverbSend": 0, "mute": false, "solo": false}},
+    {"id": "kick", "name": "Kick", "kind": "auto", "role": "drums", "pattern": "drums steps=1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0", "instrument": {"preset": "kick", "params": {"pitch": 48, "sweep": 110, "sweepDecay": 32, "decay": 8}}, "mix": {"gainDb": -7.521, "pan": 0, "reverbSend": 0, "mute": false, "solo": false}},
+    {"id": "snare", "name": "Snare", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0", "instrument": {"preset": "snare", "params": {"tone": 185, "noise": 0.6, "body": 0.5, "noiseDecay": 20, "toneDecay": 25}}, "mix": {"gainDb": -15.481, "pan": 0, "reverbSend": 0.25, "mute": false, "solo": false}},
+    {"id": "hat", "name": "Hat", "kind": "auto", "role": "drums", "pattern": "drums steps=0.571,0,1,0,0.571,0,1,0,0.571,0,1,0,0.571,0,1,0", "instrument": {"preset": "hat", "params": {"decay": 70, "level": 0.25}}, "mix": {"gainDb": -11.451, "pan": 0.25, "reverbSend": 0, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.66, "preDelayMs": 20, "damping": 0, "wet": 0.9},
+    "driveDb": 1.58,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "cue1",
+      "name": "Cue 1",
+      "bars": [
+        {
+          "bass": "silent",
+          "kick": "silent",
+          "snare": "silent",
+          "hat": "silent",
+          "bar": "timeSig=5/8 tempo=125 Dm"
+        },
+        {
+          "bass": "silent",
+          "kick": "silent",
+          "snare": "silent",
+          "hat": "silent",
+          "bar": "Dm"
+        },
+        {
+          "melody": "D5/4. A4/4.",
+          "bar": "timeSig=6/8 Dm"
+        },
+        {
+          "melody": "D5/4 F5/8 A5/4. G5/4",
+          "bar": "timeSig=8/8 Dm"
+        },
+        {
+          "melody": "F5/4 D5/8 F5/4. Bb4/4",
+          "bar": "Bb"
+        },
+        {
+          "melody": "A4/4 C5/8 F5/4. E5/4",
+          "bar": "F"
+        },
+        {
+          "melody": "E5/4 G5/8 C5/2 r/8",
+          "bar": "C"
+        },
+        {
+          "bar": "timeSig=7/8 Gm"
+        },
+        {
+          "bar": "A"
+        },
+        {
+          "melody": "D5/4. F5/4.",
+          "bar": "timeSig=6/8 Dm"
+        },
+        {
+          "melody": "F5/4. D5/4.",
+          "bar": "Bb"
+        },
+        {
+          "snare": "silent",
+          "bar": "timeSig=5/8 Gm"
+        },
+        {
+          "snare": "silent",
+          "bar": "A"
+        },
+        {
+          "melody": "A5/4 F5/8 C5/4. F5/4",
+          "bar": "timeSig=8/8 F"
+        },
+        {
+          "melody": "D5/1",
+          "bar": "Dm"
+        },
+        {
+          "bar": "timeSig=6/8 Dm"
+        }
+      ]
+    }
+  ]
+}

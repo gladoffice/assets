@@ -1,0 +1,215 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Moon Through Muslin",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 67, "key": "G# minor", "timeSig": [4, 4]},
+  "seed": 40412,
+  "form": ["chorus1", "middle", "chorus2", "close"],
+  "tracks": [
+    {"id": "melody", "name": "Main melody (soft bells: celesta)", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.45, "decay": 2, "release": 0.7, "noise": 0.02}}, "mix": {"gainDb": 6.612, "pan": -0.06, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "harmonica", "name": "Harmonica", "kind": "notes", "instrument": {"preset": "harmonica", "params": {"brightness": 0.35, "release": 0.3, "vibrato": 0.6}}, "mix": {"gainDb": 5.112, "pan": 0.2, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "organ", "name": "Organ (shell chords)", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 2, "d8": 8, "d4": 2, "d223": 1, "attack": 0.05, "release": 0.3}}, "mix": {"gainDb": 0.112, "pan": 0.12, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "guitar", "name": "Clean guitar (shuffle pulses)", "kind": "notes", "instrument": {"preset": "cleanGuitar", "params": {"brightness": 0.35, "release": 0.1, "cutoff": 2800}}, "mix": {"gainDb": -4.388, "pan": -0.34, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Finger bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {}}, "mix": {"gainDb": 0.612, "pan": 0, "reverbSend": 0.04, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "kick", "name": "Kick drum (soft)", "kind": "notes", "instrument": {"preset": "kick", "params": {"pitch": 54, "sweep": 60, "sweepDecay": 28, "decay": 9}}, "mix": {"gainDb": -1.388, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}},
+    {"id": "brushes", "name": "Snare with brushes", "kind": "notes", "instrument": {"preset": "snare", "params": {"tone": 170, "noise": 0.5, "body": 0.08, "noiseDecay": 9, "toneDecay": 30}}, "mix": {"gainDb": 1.612, "pan": 0.16, "reverbSend": 0.2, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.3, "preDelayMs": 26, "damping": 0.55, "wet": 0.28},
+    "driveDb": 0.5,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "chorus1",
+      "name": "First chorus: the moon rises",
+      "bars": [
+        {
+          "melody": "r/4;3:2/8 G#4/8@0.5 F#5/2@0.68 D#5/8@0.55;3:2/8 D5/8@0.5 C#5/8@0.46",
+          "organ": "B3+F#4/1@0.62",
+          "bass": "G#2/2.@0.58 r/4;3:2/8 D#2/8@0.42",
+          "bar": "G#m9"
+        },
+        {
+          "melody": "B4/2@0.52 r/2",
+          "organ": "B3+E#4/2.@0.57 r/4;3:2/8 B3+E#4/8@0.5",
+          "guitar": "r/2 D#3+G#3/4@0.52;3:2/8;staccato D#3+G#3/8@0.38;staccato E#3+G#3/4@0.5;3:2/8;staccato r/8",
+          "bass": "G#2/2@0.55 r/2",
+          "bar": "G#m6"
+        },
+        {
+          "melody": "r/4;3:2/8 G#4/8@0.54 G#5/2@0.76 E5/8@0.59;3:2/8 D#5/8@0.54 C#5/8@0.5",
+          "organ": "B3+E4/1@0.52",
+          "bass": "C#2/2@0.62 G#2/4@0.48 r/4;3:2/8 C#2/8@0.44",
+          "kick": "C4/4@0.48 r/2 r/4;3:2/8 C4/8@0.32",
+          "brushes": "r/2. C4/4@0.34",
+          "bar": "C#m9"
+        },
+        {
+          "melody": "B4/4@0.5;3:2/8 C#5/8@0.55 D#5/2@0.61 r/4",
+          "organ": "B3+D#4/2@0.49 r/4;3:2/8 F#3+B3+D#4/8@0.43 F#3+B3+D#4/4@0.46",
+          "guitar": "r/2. D#3+G#3/4@0.5;3:2/8;staccato D#3+G#3/8@0.38;staccato",
+          "bass": "D#2/2@0.6 r/4;3:2/8 D#2/8@0.44 F#2/4@0.52",
+          "kick": "C4/4@0.5 r/2 r/4;3:2/8 C4/8@0.34",
+          "brushes": "r/4 C4/4@0.34 r/4 C4/4@0.38;3:2/8 C4/8@0.22",
+          "bar": "G#m7/D#"
+        },
+        {
+          "melody": "r/4;3:2/8 G#4/8@0.52 B4/8@0.56;3:2/8 D5/8@0.61 E5/8@0.66 F#5/2~@0.75",
+          "organ": "G#3+D4/1@0.55",
+          "guitar": "E3+B3/4@0.44;staccato r/2 r/4;3:2/8 E3+B3/8@0.36;staccato",
+          "bass": "E2/2@0.64 B1/4@0.5 r/4;3:2/8 E2/8@0.46",
+          "kick": "C4/4@0.54 r/4 r/4;3:2/8 C4/8@0.34 r/4",
+          "brushes": "r/4 C4/4@0.38 r/4;3:2/8 C4/8@0.2 C4/4@0.4",
+          "bar": "E9"
+        },
+        {
+          "melody": "F#5/4 E5/8@0.61;3:2/8 D#5/8@0.57 C#5/8@0.53 B4/4@0.5;3:2/8 A#4/8~@0.55 A#4/4",
+          "organ": "F##3+C#4/2.@0.52 r/4",
+          "guitar": "D#3+A#3/4@0.44;staccato r/2.",
+          "bass": "D#2/2@0.62 r/4;3:2/8 A#1/8@0.48 D#2/4@0.54",
+          "kick": "C4/4@0.52 r/2.",
+          "brushes": "r/4 C4/4@0.36 r/4 C4/4@0.38",
+          "bar": "D#7#9"
+        },
+        {
+          "melody": "G#4/2.@0.52 r/4",
+          "organ": "F#3+B3/2@0.47 r/4 r/4;3:2/8 F#3+B3/8@0.41",
+          "guitar": "r/4 D#3+G#3/4@0.52;3:2/8;staccato D#3+G#3/8@0.39;staccato E#3+G#3/4@0.53;3:2/8;staccato E#3+G#3/8@0.4;staccato D#3+G#3/4@0.48;3:2/8;staccato r/8",
+          "bass": "G#1/4@0.62 r/4;3:2/8 D#2/8@0.48 G#2/2@0.56",
+          "kick": "C4/4@0.5 r/2 r/4;3:2/8 C4/8@0.32",
+          "brushes": "r/4 C4/4@0.38;3:2/8 C4/8@0.22 r/4 C4/4@0.36",
+          "bar": "G#m7"
+        },
+        {
+          "harmonica": "r/2. r/8;3:2/8 C#5/8@0.5;(1 D#5/8@0.56",
+          "organ": "E#3+B3/2@0.45 A3+D#4/2@0.5",
+          "guitar": "r/4 E#3+G#3/4@0.44;3:2/8;staccato D#3+G#3/8@0.34;staccato r/2",
+          "bass": "E#2/2@0.54 B1/2@0.58",
+          "kick": "C4/4@0.46 r/2.",
+          "brushes": "r/4 C4/4@0.32 r/2",
+          "bar": "G#m6/E# B9@3"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle: B major, the harmonica sings",
+      "bars": [
+        {
+          "harmonica": "F#5/2@0.68 r/4;3:2/8 G#4/8@0.52 A#4/8@0.56;3:2/8 B4/8@0.6 C#5/8@0.65",
+          "organ": "G#3+B3+D#4/2@0.46 G#3+B3+F#4/2@0.46",
+          "bass": "E2/1@0.56",
+          "bar": "key={B major} Emaj9"
+        },
+        {
+          "melody": "r/4 F#5/8@0.44;3:2/8 A#5/8@0.5 C#6/8@0.56 D#6/2@0.62",
+          "harmonica": "D#5/2.@0.7;1) r/4",
+          "organ": "A#3+C#4+E4/2@0.48 F#3+A#3+D#4/2@0.46",
+          "bass": "F#2/2.@0.56 r/4;3:2/8 C#2/8@0.42",
+          "bar": "F#13"
+        },
+        {
+          "harmonica": "F#5/4@0.72;3:2/8;(1 D#5/8@0.6 A#4/4@0.6 B4/8@0.61;3:2/8 C#5/8@0.65 D#5/8@0.7 F#5/4@0.76",
+          "organ": "F#3+A#3+D#4/2@0.5 F#3+A#3+C#4/2@0.49",
+          "bass": "B1/2@0.58 F#2/2@0.52",
+          "bar": "Bmaj9"
+        },
+        {
+          "melody": "r/2. r/8;3:2/8 D#6/8@0.42 A#5/8@0.38",
+          "harmonica": "G#5/2@0.82 F#5/4@0.68;3:2/8 E5/8@0.61 D#5/4@0.54;1)",
+          "organ": "G#3+C#4+D#4/2@0.54 G3+C#4/2@0.5",
+          "bass": "D#2/2.@0.6 r/4;3:2/8 A#1/8@0.46",
+          "kick": "r/2. r/4;3:2/8 C4/8@0.36",
+          "brushes": "r/2. C4/8@0.24;3:2/8 C4/8@0.3 C4/8@0.38",
+          "bar": "D#7sus4 D#7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "chorus2",
+      "name": "Second chorus: the leap widens",
+      "bars": [
+        {
+          "melody": "r/4;3:2/8 G#4/8@0.57 A#5/2@0.82 D#5/8@0.62;3:2/8 D5/8@0.57 C#5/8@0.53",
+          "organ": "B3+D#4+F#4/2.@0.64 r/4;3:2/8 B3+D#4+F#4/8@0.54",
+          "guitar": "r/4 D#3+G#3/4@0.5;3:2/8;staccato D#3+G#3/8@0.36;staccato r/4 E#3+G#3/4@0.47;3:2/8;staccato r/8",
+          "bass": "G#1/4@0.68 r/4;3:2/8 D#2/8@0.5 G#2/4@0.58 r/4;3:2/8 D#2/8@0.46",
+          "kick": "C4/4@0.58 r/2 r/4;3:2/8 C4/8@0.36",
+          "brushes": "C4/4@0.22;3:2/8 C4/8@0.18 C4/4@0.44 r/4;3:2/8 C4/8@0.22 C4/4@0.46",
+          "bar": "key={G# minor} G#m9"
+        },
+        {
+          "melody": "B4/2@0.56 r/2",
+          "harmonica": "r/4 r/4;3:2/8 G#4/8@0.48;(1 E#5/4@0.6 D#5/8@0.54;3:2/8 D5/8@0.5 C#5/8@0.46",
+          "organ": "G#3+B3+E#4/2@0.58 r/4 r/4;3:2/8 G#3+B3+E#4/8@0.52",
+          "guitar": "r/4 D#3+G#3/4@0.48;3:2/8;staccato E#3+G#3/8@0.38;staccato r/2",
+          "bass": "G#2/4@0.62 r/4 E#2/4@0.56;3:2/8 D#2/8@0.5 r/4",
+          "kick": "C4/4@0.54 r/4;3:2/8 C4/8@0.34 C4/4@0.44 r/4;3:2/8 C4/8@0.36",
+          "brushes": "r/4 C4/4@0.42 C4/4@0.24;3:2/8 C4/8@0.2 C4/4@0.46",
+          "bar": "G#m6"
+        },
+        {
+          "melody": "r/4;3:2/8 G#4/8@0.63 B5/2@0.96 E5/8@0.72;3:2/8 D#5/8@0.66 C#5/8@0.61",
+          "harmonica": "B4/2@0.5;1) r/2",
+          "organ": "G#3+B3+E4/1@0.62",
+          "guitar": "r/4 C#3+G#3/4@0.54;3:2/8;staccato C#3+G#3/8@0.4;staccato r/4 E3+G#3/4@0.52;3:2/8;staccato C#3+G#3/8@0.4;staccato",
+          "bass": "C#2/4@0.72 r/4;3:2/8 G#1/8@0.52 C#2/4@0.62 E2/4@0.56;3:2/8 G#2/8@0.61",
+          "kick": "C4/4@0.64 r/4 C4/4@0.5;3:2/8 C4/8@0.36 r/4;3:2/8 C4/8@0.38",
+          "brushes": "C4/4@0.27;3:2/8 C4/8@0.21 C4/4@0.5 C4/4@0.27;3:2/8 C4/8@0.22 C4/4@0.52;3:2/8 C4/8@0.3",
+          "bar": "C#m9"
+        },
+        {
+          "melody": "B4/4@0.58;3:2/8 C#5/8@0.62 D#5/4@0.68 r/4;3:2/8 D#5/8@0.56 F#5/4@0.65",
+          "organ": "F#3+B3+D#4/2@0.55 r/4;3:2/8 F#3+B3+D#4/8@0.47 F#3+B3+D#4/4@0.49",
+          "guitar": "r/4 D#3+G#3/4@0.5;3:2/8;staccato D#3+G#3/8@0.37;staccato r/2",
+          "bass": "D#2/4@0.66 r/4;3:2/8 D#2/8@0.5 F#2/4@0.6 r/4;3:2/8 D#2/8@0.48",
+          "kick": "C4/4@0.58 r/4;3:2/8 C4/8@0.34 r/4 r/4;3:2/8 C4/8@0.36",
+          "brushes": "C4/4@0.24;3:2/8 C4/8@0.2 C4/4@0.46 r/4 C4/4@0.46;3:2/8 C4/8@0.26",
+          "bar": "G#m7/D#"
+        },
+        {
+          "melody": "r/4;3:2/8 G#4/8@0.54 B4/8@0.58;3:2/8 D5/8@0.63 E5/8@0.68 G#5/4@0.76;3:2/8 F#5/8~@0.66 F#5/4~",
+          "organ": "G#3+D4/2@0.55 G#3+B3+D4/2@0.51",
+          "guitar": "r/4 E3+B3/4@0.44;3:2/8;staccato E3+B3/8@0.32;staccato r/2",
+          "bass": "E2/4@0.66 r/4;3:2/8 B1/8@0.48 E2/2@0.58",
+          "kick": "C4/4@0.54 r/4 r/4;3:2/8 C4/8@0.32 r/4",
+          "brushes": "r/4 C4/4@0.4 r/4 C4/4@0.38",
+          "bar": "E9"
+        },
+        {
+          "melody": "F#5/4 E5/8@0.57;3:2/8 D#5/8@0.53 C#5/8@0.49 B4/4@0.46 A#4/4@0.5",
+          "organ": "F##3+C#4/1@0.49",
+          "bass": "A1/2@0.6 D#2/2@0.57",
+          "kick": "C4/4@0.46 r/2.",
+          "brushes": "r/4 C4/4@0.32 r/2",
+          "bar": "A7#11 D#7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "name": "Close: the first phrase again",
+      "bars": [
+        {
+          "melody": "r/4;3:2/8 G#4/8@0.47 F#5/2@0.57 D#5/8@0.46;3:2/8 D5/8@0.42 C#5/8@0.39",
+          "organ": "F#3+B3/2.@0.44 r/4;3:2/8 F#3+B3/8@0.38",
+          "bass": "G#2/1@0.5",
+          "bar": "ramp=61:2 G#m9"
+        },
+        {
+          "melody": "B4/2@0.44 D#6/2@0.37",
+          "organ": "E#3+B3+D#4/1@0.43",
+          "bass": "G#2/1@0.44",
+          "bar": "G#m6"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,481 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Orchard Gate",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 132, "key": "Ab major", "timeSig": [3, 4]},
+  "seed": 60622,
+  "form": ["intro", "a1", "a2", "b1", "b2", "c1", "c2", "coda"],
+  "tracks": [
+    {"id": "gtr", "name": "Main melody, flatpicked guitar", "kind": "notes", "instrument": {"preset": "steelGuitar", "params": {"brightness": 0.45, "decay": 1.7, "release": 0.28}}, "mix": {"gainDb": 4.467, "pan": 0.1, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "fid", "name": "Fiddle, replies", "kind": "notes", "instrument": {"preset": "fiddle", "params": {"brightness": 0.42, "release": 0.18, "vibrato": 9, "vibratoRate": 5.2, "vibratoDelay": 0.25}}, "mix": {"gainDb": 1.967, "pan": -0.22, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bjo", "name": "Banjo, clawhammer", "kind": "notes", "instrument": {"preset": "banjo", "params": {"brightness": 0.28, "decay": 1.4, "release": 0.3}}, "mix": {"gainDb": -0.033, "pan": -0.42, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "acc", "name": "Accordion", "kind": "notes", "instrument": {"preset": "accordion", "params": {"attack": 0.08, "release": 0.3, "detune": 6, "brightness": 0.3}}, "mix": {"gainDb": -2.533, "pan": 0.4, "reverbSend": 0.26, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Upright bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.45}}, "mix": {"gainDb": -0.033, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 1.7, "preDelayMs": 18, "damping": 0.55, "wet": 0.22},
+    "driveDb": 1.5,
+    "gainDb": -0.6,
+    "limiter": true,
+    "compression": 0.15
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Kick-off: guitar alone",
+      "bars": [
+        {
+          "gtr": "Eb4/4@0.51 Db4/8@0.43 C4/8@0.36 Ab3/4@0.2 v2: Ab2/2.@0.16",
+          "bar": "Ab"
+        },
+        {
+          "gtr": "F4/2@0.92 Eb4/4@0.47 v2: Db3/8@0.33 Ab3/8@0.11 Db4/8@0.27 Ab3/8@0.1 r/4",
+          "bar": "Db"
+        },
+        {
+          "gtr": "Db4/4@0.5 C4/8@0.36 Bb3/8@0.18 G3/4@0.26 v2: Eb3/2.@0.34",
+          "bass": "Eb2/2@0.5;pizz r/4",
+          "bar": "Eb7"
+        },
+        {
+          "gtr": "Ab3/4@0.21 Eb3/8@0.41 F3/8@0.4 Ab3/8@0.21 Bb3/8@0.24 v2: Ab2/2.@0.15",
+          "bass": "Ab1/2.@0.55;pizz",
+          "bar": "Ab"
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "name": "A: the guitar calls, the fiddle replies",
+      "bars": [
+        {
+          "gtr": "C4/4@0.53 Bb3/8@0.23 Ab3/8@0.22 F3/4@0.5",
+          "bjo": "r/4 C4+Eb4/4@0.35;chordVel=0.37 C4+Eb4/8@0.29;chordVel=0.31 Ab4/8@0.46",
+          "bass": "Ab2/2@0.57;pizz Eb2/4@0.47",
+          "bar": "Ab"
+        },
+        {
+          "gtr": "Eb3/2.@0.6 v2: r/4 G3+Bb3/4@0.09;arp=up;chordVel=0.07 G3+Bb3/4@0.08;arp=up;chordVel=0.06",
+          "fid": "r/4 G4/8@0.38;(1 Bb4/8@0.45 Eb5/4@0.73",
+          "bjo": "r/4 Bb3+Eb4/4@0.27;chordVel=0.33 r/4",
+          "bass": "G2/2.@0.56;pizz",
+          "bar": "Eb/G"
+        },
+        {
+          "gtr": "F3/4@0.46 Ab3/8@0.22 Bb3/8@0.24 C4/4@0.53",
+          "fid": "F5/2@0.59;1) r/4",
+          "bjo": "r/4 F4/4@0.26 F4/8@0.24 Ab4/8@0.46",
+          "bass": "F2/2@0.55;pizz Db2/4@0.47",
+          "bar": "Db/F"
+        },
+        {
+          "gtr": "Bb3/2.@0.24 v2: r/2 Eb3/4@0.32",
+          "fid": "r/4 G5/8@0.52;(1 F5/8@0.59 Eb5/4@0.58;1)",
+          "bjo": "r/4 Bb3+Eb4/4@0.27;chordVel=0.33 r/4",
+          "bass": "Eb2/2@0.57;pizz r/4",
+          "bar": "Eb"
+        },
+        {
+          "gtr": "C4/4@0.54 Bb3/8@0.23 Ab3/8@0.22 F3/4@0.5",
+          "bjo": "Ab3/4@0.33 C4+F4/8@0.34;chordVel=0.28 Ab4/8@0.49 C4+F4/4@0.33;chordVel=0.27",
+          "bass": "F2/2@0.6;pizz C2/4@0.5",
+          "bar": "Fm"
+        },
+        {
+          "gtr": "Eb3/4.@0.58 Ab3/8@0.22 C4/4@0.49",
+          "bjo": "Ab3/4@0.35 C4+Eb4/8@0.37;chordVel=0.39 Ab4/8@0.5 C4+Eb4/4@0.32;chordVel=0.34",
+          "bass": "C2/2.@0.57;pizz",
+          "bar": "Ab/C"
+        },
+        {
+          "gtr": "D4/4.@0.72 C4/8@0.47 Bb3/4@0.25",
+          "fid": "Ab4/2.@0.32;(1",
+          "bjo": "Bb3/4@0.36 D4+F4/8@0.39;chordVel=0.3 Ab4/8@0.51 D4+F4/4@0.4;chordVel=0.3",
+          "bass": "D2/2@0.61;pizz Bb1/4@0.48",
+          "bar": "Bb7/D"
+        },
+        {
+          "gtr": "G3/2.@0.31 v2: r/4 Bb3+Db4/4@0.07;arp=up;chordVel=0.16 r/4",
+          "fid": "G4/4@0.33;1) Bb4/8@0.43;(1 Db5/8@0.6 G5/4@0.57",
+          "bass": "Eb2/4@0.58;pizz F2/4@0.5 G2/4@0.53",
+          "bar": "Eb7"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A: again, up to the high note",
+      "bars": [
+        {
+          "gtr": "B3/8@0.19;acciaccatura C4/4@0.57 Bb3/8@0.25 Ab3/8@0.23 F3/4@0.52",
+          "fid": "Ab5/2@0.52;1) r/4",
+          "bjo": "Ab3/4@0.36 C4+Eb4/8@0.39;chordVel=0.41 Ab4/8@0.53 C4+Eb4/4@0.37;chordVel=0.39",
+          "bass": "Ab1/2@0.63;pizz Eb2/4@0.5",
+          "bar": "Ab"
+        },
+        {
+          "gtr": "Eb3/2.@0.61 v2: r/4 G3+Bb3/4@0.1;arp=up;chordVel=0.07 G3+Bb3/4@0.08;arp=up;chordVel=0.06",
+          "fid": "r/4 G4/8@0.41;(1 Bb4/8@0.48 Eb5/4@0.78",
+          "bjo": "G3/4@0.48 Bb3+Eb4/8@0.31;chordVel=0.37 G4/8@0.36 Bb3+Eb4/4@0.28;chordVel=0.34",
+          "bass": "G1/2.@0.59;pizz",
+          "bar": "Eb/G"
+        },
+        {
+          "gtr": "F3/4@0.5 Ab3/8@0.23 Bb3/8@0.26 C4/4@0.57",
+          "fid": "F5/2@0.63;1) r/4",
+          "bjo": "Ab3/4@0.38 F4/8@0.31 Ab4/8@0.55 F4/4@0.31",
+          "bass": "F1/2@0.62;pizz Ab1/4@0.52",
+          "bar": "Db/F"
+        },
+        {
+          "gtr": "Bb3/4.@0.26 C4/8@0.49 Db4/4@0.63",
+          "bjo": "Bb3/8@0.38 Eb4/8@0.39 G4/8@0.42 Eb4/8@0.39 r/4",
+          "bass": "Bb1/2.@0.63;pizz",
+          "bar": "Eb7/Bb"
+        },
+        {
+          "gtr": "Eb4/4@0.69 Db4/8@0.58 C4/8@0.48 Ab3/4@0.25",
+          "bjo": "Ab3/8@0.37 Ab4/8@0.53 Eb4/8@0.45 Ab4/8@0.5 Eb4/8@0.39 Ab4/8@0.55",
+          "bass": "C2/2@0.62;pizz Ab1/4@0.52",
+          "bar": "Ab/C"
+        },
+        {
+          "gtr": "F4+Db4/2@1;chordVel=0.49 Eb4/4@0.6 v2: r/4 Db3/8@0.3 Ab3/8@0.12 r/4",
+          "fid": "Ab4/2.@0.37;(1",
+          "bjo": "Ab3/8@0.38 Ab4/8@0.58 F4/8@0.37 Ab4/8@0.53 F4/8@0.33 Ab4/8@0.54",
+          "bass": "Db2/2@0.66;pizz Ab1/4@0.53",
+          "bar": "Db"
+        },
+        {
+          "gtr": "Db4/4@0.64 C4/8@0.46 Bb3/8@0.23 G3/4@0.3",
+          "fid": "G4/2.@0.33;1)",
+          "bjo": "Bb3/4@0.37 Eb4+G4/8@0.39;chordVel=0.38 Bb4/8@0.28 Eb4+G4/4@0.38;chordVel=0.37",
+          "bass": "Eb2/2@0.65;pizz Bb1/4@0.53",
+          "bar": "Eb7"
+        },
+        {
+          "gtr": "Ab3/2.@0.22 v2: r/4 C4+Eb4/4@0.15;arp=up;chordVel=0.17 C4+Eb4/4@0.12;arp=up;chordVel=0.13",
+          "fid": "r/4 Ab4/8@0.4;(1 C5/8@0.55 Eb5/4@0.73",
+          "bjo": "Ab3/8@0.37 C4/8@0.34 Eb4/8@0.38 Ab4/8@0.51 r/4",
+          "bass": "Ab1/2@0.58;pizz Gb1/4@0.53",
+          "bar": "Ab Ab7/Gb@3"
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "name": "B: in Db, the fiddle sings and the guitar replies",
+      "bars": [
+        {
+          "gtr": "F3/8@0.31 Db4/8@0.22 F4/8@0.24 Ab3/8@0.13 Db4/8@0.22 F4/8@0.23",
+          "fid": "F5/2@0.7;1) Eb5/4@0.7;(1",
+          "acc": "Ab3+Db4/2.@0.35;chordVel=0.35",
+          "bass": "F1/2.@0.58;pizz",
+          "bar": "Db/F"
+        },
+        {
+          "gtr": "F3/8@0.3 Db4/8@0.21 F4/8@0.23 Bb3/8@0.13 Db4/8@0.21 F4/8@0.22",
+          "fid": "Db5/2@0.61 Bb4/4@0.47;1)",
+          "acc": "Bb3+Db4/2.@0.32;chordVel=0.32",
+          "bass": "Bb1/2.@0.56;pizz",
+          "bar": "Bbm"
+        },
+        {
+          "gtr": "Gb3/8@0.23 Bb3/8@0.1 Db4/8@0.16 Bb3/8@0.14 Db4/8@0.22 Gb4/8@0.22",
+          "fid": "Ab4/4@0.54;(1 Bb4/4@0.5 Db5/4@0.66",
+          "acc": "Bb3+Db4/2.@0.34;chordVel=0.34",
+          "bass": "Gb1/2.@0.58;pizz",
+          "bar": "Gb"
+        },
+        {
+          "gtr": "Ab3/4@0.16 C4/8@0.42 Eb4/8@0.51 Gb4/4@0.98",
+          "fid": "Eb5/2@0.69;1) r/4",
+          "acc": "C4+Eb4/2.@0.33;chordVel=0.33",
+          "bass": "Ab1/2@0.55;pizz C2/4@0.5",
+          "bar": "Ab7"
+        },
+        {
+          "gtr": "F4/8@0.5 Db4/8@0.23 Ab3/8@0.12 F4/8@0.47 Db4/8@0.23 Ab3/8@0.11",
+          "fid": "Eb5/8@0.56;acciaccatura;(1 F5/2@0.74 Ab5/4@0.71",
+          "acc": "Db4+F4/2.@0.4;chordVel=0.4",
+          "bass": "Db2/2.@0.63;pizz",
+          "bar": "Db"
+        },
+        {
+          "gtr": "Gb4/8@0.51 Db4/8@0.26 Bb3/8@0.13 Gb4/8@0.49 Db4/8@0.26 Bb3/8@0.12",
+          "fid": "Bb5/2.@0.87",
+          "acc": "Db4+Gb4/2.@0.45;chordVel=0.45",
+          "bass": "Gb1/2@0.66;pizz Db2/4@0.51",
+          "bar": "Gb"
+        },
+        {
+          "gtr": "F4/8@0.48 Db4/8@0.22 Ab3/8@0.11 F4/8@0.46 Db4/8@0.22 Bb3/8@0.11",
+          "fid": "Ab5/4@0.72;1) F5/4@0.72;(1 Db5/4@0.61",
+          "acc": "Db4+F4/2.@0.36;chordVel=0.36",
+          "bass": "Bb1/2.@0.61;pizz",
+          "bar": "Bbm7"
+        },
+        {
+          "gtr": "G3/4@0.22 G4/8@0.65 E4/8@0.83 Bb3/4@0.22",
+          "fid": "C5/2@0.55;1) r/4",
+          "acc": "C4+E4/2@0.33;chordVel=0.33 r/4",
+          "bass": "C2/2.@0.6;pizz",
+          "bar": "C7"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "name": "B: in the shade, then the climb",
+      "bars": [
+        {
+          "gtr": "C4/4@0.53 Bb3/8@0.23 Ab3/8@0.22 F3/4@0.5",
+          "bass": "F2/2@0.56;pizz C2/4@0.48",
+          "bar": "Fm"
+        },
+        {
+          "gtr": "E3/2.@0.57 v2: r/4 G3+Bb3/4@0.1;arp=up;chordVel=0.07 r/4",
+          "fid": "r/4 G4/8@0.41;(1 Bb4/8@0.49 E5/4@0.68",
+          "bass": "E2/2.@0.59;pizz",
+          "bar": "C7/E"
+        },
+        {
+          "gtr": "F3/4@0.5 Ab3/8@0.23 Bb3/8@0.26 Db4/4@0.65",
+          "fid": "F5/2@0.64;1) r/4",
+          "bjo": "r/4 F4/4@0.29 F4/8@0.23 Ab4/8@0.46",
+          "bass": "Db2/2.@0.61;pizz",
+          "bar": "Db"
+        },
+        {
+          "gtr": "D4/2.@0.67 v2: r/4 F3+Ab3/4@0.16;arp=up;chordVel=0.08 F3+Ab3/4@0.14;arp=up;chordVel=0.06",
+          "fid": "r/4 Ab5/8@0.64;(1 F5/8@0.67 D5/4@0.75",
+          "bjo": "r/4 D4+F4/4@0.39;chordVel=0.3 D4+F4/8@0.35;chordVel=0.27 Ab4/8@0.55",
+          "bass": "D2/2.@0.62;pizz",
+          "bar": "Bb7/D"
+        },
+        {
+          "gtr": "Eb4/4@0.67 Db4/8@0.57 C4/8@0.48 Ab3/4@0.25",
+          "fid": "Eb5/2.@0.71;1)",
+          "bjo": "Ab3/8@0.4 Ab4/8@0.54 Eb4/8@0.45 Ab4/8@0.52 Eb4/8@0.43 Ab4/8@0.52",
+          "acc": "Eb4+Ab4/2.@0.37;chordVel=0.37",
+          "bass": "Eb2/2@0.66;pizz Eb2/4@0.53",
+          "bar": "Ab/Eb"
+        },
+        {
+          "gtr": "F4+Bb3/4@1;chordVel=0.22 Eb4/8@0.61 Db4/8@0.61 Bb3/4@0.27",
+          "fid": "F5/2.@0.76;(1",
+          "bjo": "Bb3/8@0.42 Ab4/8@0.55 Db4+F4/8@0.51;chordVel=0.37 Ab4/8@0.59 Db4+F4/8@0.45;chordVel=0.33 Ab4/8@0.6",
+          "acc": "Db4+F4/2.@0.48;chordVel=0.48",
+          "bass": "Eb2/4@0.66;pizz Eb2/4@0.58 Eb2/4@0.64",
+          "bar": "Bbm7/Eb"
+        },
+        {
+          "gtr": "G4+Db4+Bb3/4.@0.88;chordVel=0.52,0.24 F4/8@0.99 Eb4/8@0.6 Db4/8@0.57",
+          "fid": "Bb5/2@0.91;1) r/4",
+          "bjo": "Bb3+Eb4+G4/4@0.45;arp=up;chordVel=0.55,0.54 r/2",
+          "acc": "Db4+G4/2@0.55;chordVel=0.55 r/4",
+          "bass": "Eb2/2@0.72;pizz r/4",
+          "bar": "Eb7"
+        },
+        {
+          "gtr": "Bb3/8@0.24 G3/8@0.28 Eb3/8@0.5 F3/8@0.45 Ab3/8@0.24 Bb3/8@0.26",
+          "bar": "tempoAt=72:124,120:116 Eb7"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "name": "A: home, guitar and fiddle in tenths",
+      "bars": [
+        {
+          "gtr": "B3/8@0.2;acciaccatura C4/4@0.63 Bb3/8@0.26 Ab3/8@0.25 F3/4@0.56",
+          "fid": "D5/8@0.48;acciaccatura;(1 Eb5/4@0.81 Db5/8@0.61 C5/8@0.6 Ab4/4@0.48",
+          "bjo": "Ab3/8@0.42 Ab4/8@0.6 Eb4/8@0.47 Ab4/8@0.59 Eb4/8@0.42 Ab4/8@0.6",
+          "bass": "Ab1/2@0.7;pizz Eb2/4@0.57",
+          "bar": "tempo=132 Ab"
+        },
+        {
+          "gtr": "Eb3/2.@0.65 v2: r/4 G3+Bb3/4@0.11;arp=up;chordVel=0.08 G3+Bb3/4@0.09;arp=up;chordVel=0.07",
+          "fid": "G4/4@0.45;1) G4/8@0.43;(1 Bb4/8@0.5 Eb5/4@0.81",
+          "bjo": "G3/4@0.5 Bb3+Eb4/8@0.33;chordVel=0.41 G4/8@0.4 Bb3+Eb4/4@0.35;chordVel=0.43",
+          "bass": "G1/2@0.66;pizz Bb1/4@0.52",
+          "bar": "Eb/G"
+        },
+        {
+          "gtr": "F3/4@0.54 Ab3/8@0.25 Bb3/8@0.28 C4/4@0.61",
+          "fid": "Ab4/4@0.51;1) C5/8@0.64;(1 Db5/8@0.69 F5/4@0.81",
+          "bjo": "Ab3/8@0.42 Ab4/8@0.6 F4/8@0.35 Ab4/8@0.58 F4/8@0.35 Ab4/8@0.59",
+          "bass": "F1/2@0.66;pizz Ab1/4@0.54",
+          "bar": "Db/F"
+        },
+        {
+          "gtr": "Bb3/2.@0.27 v2: r/4 G3/4@0.15 Eb3/4@0.32",
+          "fid": "G5/4@0.61;1) G5/8@0.57;(1 F5/8@0.64 Eb5/4@0.64;1)",
+          "bjo": "G3/4@0.51 Bb3+Eb4/8@0.34;chordVel=0.41 G4/8@0.39 Bb3+Eb4/4@0.34;chordVel=0.42",
+          "bass": "Eb2/2@0.66;pizz r/4",
+          "bar": "Eb"
+        },
+        {
+          "gtr": "C4/8@0.56 Bb3/8@0.25 Ab3/8@0.24 F3/8@0.5 Eb3/8@0.54 F3/8@0.48",
+          "acc": "Ab4+C5/2.@0.28;chordVel=0.28",
+          "bass": "F2/2.@0.61;pizz",
+          "bar": "Fm"
+        },
+        {
+          "gtr": "Ab3/8@0.24 Bb3/8@0.25 C4/8@0.51 Eb4/8@0.6 F4/4@1",
+          "acc": "Ab4+C5/2.@0.3;chordVel=0.3",
+          "bass": "C2/2.@0.6;pizz",
+          "bar": "Ab/C"
+        },
+        {
+          "gtr": "D4/4@0.74 C4/8@0.49 Bb3/8@0.25 F3/4@0.52",
+          "bjo": "r/4 D4+F4/4@0.42;chordVel=0.32 D4+F4/8@0.34;chordVel=0.26 Ab4/8@0.54",
+          "acc": "Ab4+D5/2.@0.35;chordVel=0.35",
+          "bass": "D2/2@0.6;pizz Bb1/4@0.52",
+          "bar": "Bb7/D"
+        },
+        {
+          "gtr": "G3/2@0.31 r/4 v2: r/4 Bb3+Db4/4@0.07;arp=up;chordVel=0.16 r/4",
+          "fid": "r/4 Eb4/8@0.56 F4/8@0.54 Ab4/8@0.53 Bb4/8@0.57;(1",
+          "acc": "G4+Db5/4@0.29;chordVel=0.29 r/2",
+          "bass": "Eb2/4@0.58;pizz F2/4@0.51 G2/4@0.54",
+          "bar": "Eb7"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "name": "A: the fiddle calls, the guitar replies",
+      "bars": [
+        {
+          "gtr": "Ab3/4@0.16 C4+Eb4/4@0.17;arp=up;chordVel=0.19 C4+Eb4/4@0.14;arp=up;chordVel=0.16",
+          "fid": "C5/4@0.82;1) Bb4/8@0.58;(1 Ab4/8@0.57 F4/4@0.65;1)",
+          "bjo": "Ab3/4@0.38 C4+Eb4/8@0.38;chordVel=0.4 Ab4/8@0.54 C4+Eb4/4@0.39;chordVel=0.41",
+          "bass": "Ab1/2@0.68;pizz Eb2/4@0.52",
+          "bar": "Ab"
+        },
+        {
+          "gtr": "r/4 G3/8@0.3 Bb3/8@0.25 Eb4/4@0.62",
+          "fid": "Eb4/2@0.69 r/4",
+          "bjo": "r/4 Bb3+Eb4/4@0.31;chordVel=0.38 r/4",
+          "bass": "G1/2.@0.63;pizz",
+          "bar": "Eb/G"
+        },
+        {
+          "gtr": "F4/2@0.89 r/4",
+          "fid": "Eb4/8@0.49;acciaccatura;(1 F4/4@0.64 Ab4/8@0.58 Bb4/8@0.62 C5/4@0.85",
+          "bjo": "Ab3/4@0.39 F4/8@0.35 Ab4/8@0.56 F4/4@0.3",
+          "bass": "F1/2@0.64;pizz Ab1/4@0.55",
+          "bar": "Db/F"
+        },
+        {
+          "gtr": "r/4 Bb3/8@0.25 C4/8@0.51 Db4/4@0.66",
+          "fid": "Bb4/2@0.59;1) Eb5/4@0.91;(1",
+          "bjo": "Bb3/8@0.42 Eb4/8@0.4 G4/8@0.42 Eb4/8@0.42 G4/8@0.44 Bb4/8@0.36",
+          "bass": "Bb1/2@0.68;pizz Bb1/4@0.56",
+          "bar": "Eb7/Bb"
+        },
+        {
+          "gtr": "Eb4/4@0.73 Db4/8@0.63 C4/8@0.52 Ab3/4@0.27",
+          "fid": "Ab5/4@0.74;1) F5/8@0.74;(1 Eb5/8@0.81 C5/4@0.68;1)",
+          "bjo": "Ab3/8@0.42 Ab4/8@0.6 Eb4/8@0.5 Ab4/8@0.58 Eb4/8@0.45 Ab4/8@0.6",
+          "acc": "Eb4+Ab4/2.@0.39;chordVel=0.39",
+          "bass": "C2/2@0.68;pizz Ab1/4@0.57",
+          "bar": "Ab/C"
+        },
+        {
+          "gtr": "F4+Db4+Ab3/2@1;chordVel=0.54,0.24 Eb4/4@0.67 v2: Db3/4@0.35 Ab3/8@0.13 Db4/8@0.3 r/4",
+          "fid": "Ab5/2@0.85;accent;(1 G5/4@0.7",
+          "bjo": "Ab3/8@0.46 Ab4/8@0.65 F4/8@0.4 Ab4/8@0.64 F4/8@0.37 Ab4/8@0.65",
+          "acc": "Db4+F4/2@0.45;chordVel=0.45 Bb3+Eb4/4@0.4;chordVel=0.4",
+          "bass": "Db2/2@0.77;pizz Db2/4@0.63",
+          "bar": "Db Eb/Db@3"
+        },
+        {
+          "gtr": "Db4/4@0.68 C4/8@0.49 Bb3/8@0.24 G3/4@0.31",
+          "fid": "F5/4@0.78 Eb5/8@0.78 Db5/8@0.63 Bb4/4@0.48;1)",
+          "bjo": "Bb3/4@0.4 Eb4+G4/8@0.42;chordVel=0.41 Bb4/8@0.3 Eb4+G4/4@0.4;chordVel=0.39",
+          "acc": "Eb4+G4/2.@0.36;chordVel=0.36",
+          "bass": "Eb2/2@0.68;pizz Eb2/4@0.54",
+          "bar": "Eb7"
+        },
+        {
+          "gtr": "Ab3/2.@0.22 v2: r/4 C4+F4/4@0.15;arp=up;chordVel=0.26 C4+F4/4@0.11;arp=up;chordVel=0.2",
+          "fid": "C5/2.@0.53",
+          "bass": "F2/2.@0.57;pizz",
+          "bar": "Fm"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: the gate falls to",
+      "bars": [
+        {
+          "gtr": "F3/4@0.43 Ab3/8@0.2 Bb3/8@0.22 C4/4@0.47",
+          "bjo": "r/4 F4/4@0.25 F4/8@0.21 Ab4/8@0.45",
+          "bass": "Db2/2.@0.56;pizz",
+          "bar": "Db"
+        },
+        {
+          "gtr": "Bb3/2.@0.21 v2: r/2 Eb3/4@0.28",
+          "fid": "r/4 G5/8@0.44;(1 F5/8@0.5 Eb5/4@0.5;1)",
+          "bjo": "r/4 Bb3+Eb4/4@0.24;chordVel=0.29 r/4",
+          "bass": "Eb2/2@0.52;pizz r/4",
+          "bar": "Eb"
+        },
+        {
+          "gtr": "C4/2@0.46 Bb3/4@0.2 v2: r/4 Ab2/2@0.13",
+          "bass": "Ab1/2.@0.53;pizz",
+          "bar": "Ab"
+        },
+        {
+          "gtr": "Ab3/2@0.2 F3/4@0.41",
+          "bass": "Db2/2.@0.51;pizz",
+          "bar": "Db"
+        },
+        {
+          "gtr": "Eb3/2.@0.5 v2: r/4 Ab3+C4/4@0.06;arp=up;chordVel=0.12 r/4",
+          "fid": "r/4 Ab4/8@0.32;(1 C5/8@0.44 Eb5/4@0.6",
+          "bass": "Eb2/2.@0.5;pizz",
+          "bar": "Ab/Eb"
+        },
+        {
+          "gtr": "r/4 G3/8@0.22 Bb3/8@0.19 Db4/4@0.47",
+          "fid": "F5/2@0.5 Db5/4@0.4",
+          "bass": "Eb2/2@0.5;pizz r/4",
+          "bar": "Eb7"
+        },
+        {
+          "gtr": "C4/2.@0.39 v2: r/4 Ab2/2@0.12",
+          "fid": "C5/2.@0.35;1)",
+          "acc": "C4+Eb4/2.@0.26;chordVel=0.26",
+          "bass": "Ab1/2.@0.53;pizz",
+          "bar": "ramp=112:3 Ab"
+        },
+        {
+          "gtr": "F3/4@0.37 Ab3/8@0.17 Bb3/8@0.19 Db4/4@0.47",
+          "acc": "Db4+F4/2.@0.27;chordVel=0.27",
+          "bass": "Ab1/2.@0.46;pizz",
+          "bar": "Db/Ab"
+        },
+        {
+          "gtr": "C4/4@0.36 Eb3/8@0.39 F3/8@0.36 Ab3/8@0.18 Bb3/8@0.2",
+          "fid": "Eb5/2.~@0.32",
+          "acc": "C4+Eb4/2@0.2;chordVel=0.2 r/4",
+          "bar": "Ab"
+        },
+        {
+          "gtr": "C4+Ab3+Eb3+Ab2/2.@0.39;arp=up;chordVel=0.2,0.51,0.21",
+          "fid": "Eb5/2@0.32 r/4",
+          "bass": "Ab1/2.@0.51;pizz",
+          "bar": "tempo=74 Ab"
+        }
+      ]
+    }
+  ]
+}

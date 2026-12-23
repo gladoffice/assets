@@ -1,0 +1,800 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Kites Above the Steps",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 103, "key": "Ab major", "timeSig": [2, 4]},
+  "seed": 103204,
+  "form": ["intro", "a", "a2", "b", "link", "a3", "coda"],
+  "tracks": [
+    {"id": "flute", "name": "Main melody (flute)", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.04, "release": 0.16, "brightness": 0.34, "breath": 0.08, "vibratoDepth": 12, "vibratoRate": 4.8}}, "mix": {"gainDb": -2.357, "pan": -0.04, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "pan", "name": "Steelpan answers", "kind": "notes", "instrument": {"preset": "steelpan", "params": {"decay": 2.6, "release": 0.22, "brightness": 0.46}}, "mix": {"gainDb": -8.357, "pan": 0.3, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "rolls", "name": "Low steelpans, rolled", "kind": "notes", "instrument": {"preset": "steelpan", "params": {"decay": 2, "release": 0.3, "brightness": 0.2, "noise": 0.03}}, "mix": {"gainDb": -15.357, "pan": -0.2, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "guitar", "name": "Clipped guitar", "kind": "notes", "instrument": {"preset": "cleanGuitar", "params": {"brightness": 0.55, "decay": 3.5, "release": 0.04}}, "mix": {"gainDb": -11.857, "pan": -0.38, "reverbSend": 0.1, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Calypso bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.3, "release": 0.08, "cutoff": 1500}}, "mix": {"gainDb": -7.857, "pan": 0, "reverbSend": 0.02, "mute": false, "solo": false}},
+    {"id": "congas", "name": "Congas", "kind": "notes", "instrument": {"preset": "congas", "params": {"pitch": 176, "decay": 0.9}}, "mix": {"gainDb": -5.357, "pan": 0.18, "reverbSend": 0.1, "mute": false, "solo": false}},
+    {"id": "shaker", "name": "Shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0,0,0,0,0,0,0,0", "instrument": {"preset": "shaker", "params": {"decay": 0.7, "brightness": 0.42}}, "mix": {"gainDb": -6.357, "pan": 0.4, "reverbSend": 0.06, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.5, "preDelayMs": 16, "damping": 0.5, "wet": 0.24},
+    "driveDb": 3,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro: the pan climbs the steps, the flute lets the kite go",
+      "bars": [
+        {
+          "pan": "Eb4/8.@0.526 F4/8.@0.659 G4/8@0.67",
+          "guitar": "r/8 Ab4+Eb4+C4/16@0.424;staccato r/16 r/8 Ab4+Eb4+C4/16@0.416;staccato r/16",
+          "shaker": "drums steps=0.193,0,0.102,0,0.19,0,0.1,0",
+          "bar": "Ab"
+        },
+        {
+          "flute": "C6/2@0.494;(1",
+          "guitar": "r/8 Ab4+F4+C4/16@0.457;staccato r/16 r/8 Ab4+F4+C4/16@0.431;staccato r/16",
+          "shaker": "drums steps=0.191,0,0.105,0,0.211,0,0.101,0",
+          "bar": "Dbmaj7"
+        },
+        {
+          "flute": "Bb5/4.@0.446;1) r/8",
+          "guitar": "r/8 G4+Eb4+Bb3/16@0.449;staccato r/16 r/16 G4+Eb4/16@0.291;staccato G4+Eb4+Bb3/16@0.424;staccato r/16",
+          "shaker": "drums steps=0.203,0,0.095,0,0.209,0,0.098,0",
+          "bar": "Eb"
+        },
+        {
+          "pan": "r/8 Eb5+C5/8@0.44;chordVel=0.317 r/8 C5+Ab4/8@0.4;chordVel=0.288",
+          "guitar": "r/8 Ab4+Eb4+C4/16@0.457;staccato r/16 r/8 Ab4+Eb4+C4/16@0.438;staccato r/16",
+          "shaker": "drums steps=0.188,0,0.102,0,0.209,0,0.094,0.093",
+          "bar": "Ab"
+        },
+        {
+          "pan": "F4/8.@0.648 G4/8.@0.65 Ab4/8@0.667",
+          "guitar": "r/8 Ab4+Eb4+C4/16@0.441;staccato r/16 r/8 Ab4+Eb4+C4/16@0.412;staccato r/16",
+          "shaker": "drums steps=0.208,0,0.095,0,0.196,0,0.101,0",
+          "bar": "Fm7"
+        },
+        {
+          "flute": "Db6/2@0.551;(1",
+          "guitar": "r/8 Ab4+F4+Db4/16@0.418;staccato r/16 r/16 Ab4+F4/16@0.29;staccato Ab4+F4+Db4/16@0.433;staccato r/16",
+          "shaker": "drums steps=0.188,0,0.096,0,0.199,0,0.104,0",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "C6/4.@0.503;1) r/8",
+          "guitar": "r/8 Ab4+Eb4+Db4/16@0.419;staccato r/16 r/8 Ab4+Eb4+Db4/16@0.436;staccato r/16",
+          "shaker": "drums steps=0.211,0,0.099,0,0.192,0,0.094,0",
+          "bar": "Eb7sus4"
+        },
+        {
+          "pan": "Db5+Bb4/8.@0.56;chordVel=0.403 C5+Ab4/8.@0.52;chordVel=0.374 Bb4+G4/8@0.529;chordVel=0.381",
+          "guitar": "r/8 G4+Eb4+Db4/16@0.422;staccato r/16 r/16 G4+Eb4+Db4/16@0.444;staccato G4+Eb4+Db4/16@0.412;staccato r/16",
+          "bass": "r/4 r/8 Eb2/8@0.54",
+          "shaker": "drums steps=0.204,0,0.104,0,0.187,0.098,0.3,0.099",
+          "bar": "Eb7"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the tune in one breath, the pan answers down the steps",
+      "bars": [
+        {
+          "flute": "Eb5/8.@0.589 F5/8.@0.644 G5/8@0.708",
+          "guitar": "r/8 Ab4+Eb4+C4/16@0.509;staccato r/16 r/8 Ab4+Eb4+C4/16@0.735 r/16",
+          "bass": "Ab2/4.@0.622 Eb2/8@0.626",
+          "shaker": "drums steps=0.287,0.101,0.202,0.094,0.305,0.096,0.204,0.094",
+          "bar": "Ab"
+        },
+        {
+          "flute": "C6/4@0.81;(1 Db6/16@0.626 C6/16@0.607 Bb5/8~@0.718;1)",
+          "guitar": "r/8 Ab4+F4+C4/16@0.478;staccato r/16 r/16 Ab4+F4/16@0.369;staccato Ab4+F4+C4/16@0.516;staccato r/16",
+          "bass": "Db2/4.@0.821 Ab2/8@0.487",
+          "shaker": "drums steps=0.317,0.094,0.194,0.099,0.294,0.105,0.196,0.106",
+          "bar": "Dbmaj7"
+        },
+        {
+          "flute": "Bb5/4@0.718 r/4",
+          "pan": "r/4 r/8 Eb5+Bb4/8@0.58;chordVel=0.418",
+          "guitar": "r/8 G4+Eb4+Bb3/16@0.529;staccato r/16 r/8 G4+Eb4+Bb3/16@0.729 r/16",
+          "bass": "Eb2/4.@0.799 Bb2/8@0.487",
+          "shaker": "drums steps=0.284,0.102,0.212,0.104,0.316,0.102,0.2,0.102",
+          "bar": "Eb"
+        },
+        {
+          "pan": "C5+Ab4/8.@0.66;chordVel=0.475 Bb4+G4/8.@0.648;chordVel=0.467 Ab4+Eb4/8@0.517;chordVel=0.372",
+          "guitar": "r/8 Ab4+Eb4+C4/16@0.522;staccato r/16 r/16 Ab4+Eb4+C4/16@0.519;staccato r/8",
+          "bass": "Ab2/8.@0.622 Ab2/8.@0.521 G2/8@0.504",
+          "shaker": "drums steps=0.321,0.093,0.187,0.096,0.296,0.1,0.206,0.2",
+          "bar": "Ab"
+        },
+        {
+          "flute": "F5/8.@0.616 G5/8.@0.672 Ab5/8@0.736",
+          "guitar": "r/8 Ab4+Eb4+C4/16@0.485;staccato r/16 r/8 Ab4+Eb4+C4/16@0.734 r/16",
+          "bass": "F2/4.@0.638 C3/8@0.487",
+          "shaker": "drums steps=0.283,0.093,0.211,0.105,0.28,0.096,0.21,0.105",
+          "bar": "Fm7"
+        },
+        {
+          "flute": "Db6/4@0.837;(1 Eb6/16@0.644 Db6/16@0.626 C6/8~@0.736;1)",
+          "guitar": "r/8 Ab4+F4+Db4/16@0.487;staccato r/16 r/16 Ab4+F4/16@0.34;staccato Ab4+F4+Db4/16@0.512;staccato r/16",
+          "bass": "Bb2/4.@0.638 F2/8@0.504",
+          "shaker": "drums steps=0.283,0.1,0.187,0.097,0.298,0.094,0.189,0.104",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "C6/4@0.736 r/4",
+          "pan": "r/4 r/8 F5+Db5/8@0.659;chordVel=0.474",
+          "guitar": "r/8 Ab4+Eb4+Db4/16@0.519;staccato r/16 r/8 Ab4+Eb4+Db4/16@0.711 r/16",
+          "bass": "Eb2/4.@0.81 Bb2/8@0.487",
+          "shaker": "drums steps=0.317,0.096,0.192,0.101,0.315,0.096,0.187,0.097",
+          "bar": "Eb7sus4"
+        },
+        {
+          "pan": "Db5+Bb4/8.@0.69;chordVel=0.497 C5+Ab4/8.@0.63;chordVel=0.454 Bb4+G4/8@0.626;chordVel=0.451",
+          "guitar": "r/8 G4+Eb4+Db4/16@0.505;staccato r/16 r/16 G4+Eb4+Db4/16@0.482;staccato r/8",
+          "bass": "Eb2/8.@0.821 Eb2/8.@0.691 F2/8@0.538",
+          "shaker": "drums steps=0.308,0.094,0.196,0.101,0.308,0.102,0.3,0.198",
+          "bar": "Eb7"
+        },
+        {
+          "flute": "G5/8.@0.653 Ab5/8.@0.708 Bb5/8@0.773",
+          "guitar": "r/8 G4+Eb4+Bb3/16@0.494;staccato r/16 r/16 G4+Eb4+Bb3/16@0.491;staccato G4+Eb4+Bb3/16@0.737 r/16",
+          "bass": "G2/4.@0.655 Eb2/8@0.67",
+          "congas": "Ab3/16@0.232 r/16 E3/16@0.311 r/16 r/8 C3/16@0.349 r/16",
+          "shaker": "drums steps=0.417,0.101,0.212,0.105,0.38,0.093,0.207,0.099",
+          "bar": "Eb/G"
+        },
+        {
+          "flute": "Eb6/4.@0.874 C6/8@0.699",
+          "guitar": "r/8 Ab4+Eb4+C4/16@0.733 r/16 r/8 Ab4+Eb4+C4/16@0.486;staccato r/16",
+          "bass": "Ab2/4.@0.655 C3/8@0.521",
+          "congas": "Ab3/16@0.224 r/16 E3/16@0.312 r/16 r/16 Ab3/16@0.203 r/8",
+          "shaker": "drums steps=0.427,0.105,0.195,0.095,0.413,0.1,0.201,0.105",
+          "bar": "Ab"
+        },
+        {
+          "flute": "Db6/8.@0.764 C6/8.@0.708 Bb5/8@0.653",
+          "guitar": "r/8 Ab4+F4+Db4/16@0.499;staccato r/16 r/16 Ab4+F4+Db4/16@0.478;staccato Ab4+F4+Db4/16@0.731 r/16",
+          "bass": "Db3/4.@0.655 Ab2/8@0.521",
+          "congas": "Ab3/16@0.217 r/16 E3/16@0.288 r/16 r/8 C3/16@0.314 r/16",
+          "shaker": "drums steps=0.416,0.103,0.189,0.1,0.405,0.102,0.189,0.098",
+          "bar": "Db"
+        },
+        {
+          "flute": "G5/4.@0.699 r/8",
+          "pan": "r/4 Bb4+E4/8@0.594;chordVel=0.428 C5+G4/8@0.62;chordVel=0.446",
+          "guitar": "r/8 Bb4+E4+C4/16@0.733 r/16 r/4",
+          "bass": "C3/8.@0.655 G2/8.@0.554 E2/8@0.734",
+          "congas": "Ab3/16@0.208 r/16 E3/16@0.279 r/16 r/16 Ab3/16@0.221 r/8",
+          "shaker": "drums steps=0.416,0.095,0.191,0.106,0.374,0.104,0.193,0.094",
+          "bar": "C7"
+        },
+        {
+          "flute": "r/8 F5/16@0.57;(1 G5/16@0.607 Ab5/8@0.653;1) C6/8@0.736",
+          "guitar": "r/8 Ab4+Eb4+C4/16@0.53;staccato r/16 r/16 Ab4+Eb4+C4/16@0.494;staccato Ab4+Eb4+C4/16@0.743 r/16",
+          "bass": "F2/4.@0.655 C3/8@0.521",
+          "congas": "Ab3/16@0.238 r/16 E3/16@0.318 r/16 r/8 C3/16@0.343 r/16",
+          "shaker": "drums steps=0.417,0.106,0.203,0.096,0.374,0.106,0.198,0.105",
+          "bar": "Fm7"
+        },
+        {
+          "flute": "Bb5/4@0.764 Ab5/8@0.644 F5/8@0.589",
+          "guitar": "r/8 Ab4+F4+Db4/16@0.501;staccato r/16 r/8 Ab4+F4+Db4/16@0.711 r/16",
+          "bass": "Bb2/4.@0.638 F2/8@0.521",
+          "congas": "Ab3/16@0.228 r/16 E3/16@0.301 r/16 r/16 Ab3/16@0.224 r/8",
+          "shaker": "drums steps=0.396,0.103,0.197,0.094,0.372,0.101,0.194,0.104",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "Eb5/8.@0.607 F5/8.@0.653 G5/8@0.708",
+          "guitar": "r/8 G4+Eb4+Db4/16@0.484;staccato r/16 r/4",
+          "bass": "Eb2/4.@0.821 E2/8@0.713",
+          "congas": "Ab3/16@0.231 r/16 E3/16@0.286 r/16 r/8 C3/16@0.357 r/16",
+          "shaker": "drums steps=0.428,0.107,0.189,0.105,0.309,0.106,0.197,0.095",
+          "bar": "Eb7"
+        },
+        {
+          "flute": "Ab5/4.@0.754 r/8",
+          "pan": "r/4 C5+Ab4/8@0.58;chordVel=0.418 Eb5+C5/8@0.66;chordVel=0.475",
+          "guitar": "r/8 Ab4+Eb4+C4/16@0.495;staccato r/16 r/16 Ab4+Eb4/16@0.364;staccato Ab4+Eb4+C4/16@0.725 r/16",
+          "bass": "F2/4@0.672 Eb2/8@0.713 G2/8@0.571",
+          "congas": "Ab3/16@0.216 r/16 E3/16@0.283 r/16 C3/16@0.349 r/16 C3/16@0.343 C3/16@0.509",
+          "shaker": "drums steps=0.408,0.104,0.202,0.098,0.298,0.1,0.404,0.3",
+          "bar": "Fm7"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': congas and calypso bass, the kite tugs at the line",
+      "bars": [
+        {
+          "flute": "Eb5/8@0.672;tenuto r/16 F5/8.@0.73 G5/8@0.787",
+          "guitar": "Ab4+Eb4+C4/16@0.555;staccato r/16 Ab4+Eb4+C4/16@0.833 r/16 r/16 Ab4+Eb4+C4/16@0.601;staccato Ab4+Eb4+C4/16@0.822 r/16",
+          "bass": "Ab2/8.@0.706 Eb3/8.@0.571 C3/8@0.554",
+          "congas": "Ab3/16@0.407 r/16 E3/16@0.419 r/16 Ab3/16@0.3 r/16 C3/16@0.491 C3/16@0.444",
+          "shaker": "drums steps=0.404,0.101,0.3,0.104,0.531,0.098,0.32,0.098",
+          "bar": "Ab"
+        },
+        {
+          "flute": "C6/8.@0.893;(1 Db6/16@0.691 C6/16@0.672 Bb5/8.~@0.787;1)",
+          "guitar": "r/8 Ab4+F4+C4/16@0.848 r/16 Ab4+F4+C4/16@0.603;staccato r/16 Ab4+F4+C4/16@0.802 r/16",
+          "bass": "Db3/8.@0.689 Ab2/8.@0.571 Db2/8@0.756",
+          "congas": "Ab3/16@0.307 r/16 E3/16@0.581 r/16 r/16 Ab3/16@0.29 r/16 C3/16@0.442",
+          "shaker": "drums steps=0.423,0.094,0.306,0.1,0.482,0.107,0.297,0.1",
+          "bar": "Dbmaj7"
+        },
+        {
+          "flute": "Bb5/4@0.787 r/4",
+          "pan": "r/4 G4/16@0.56 Bb4/16@0.67 Eb5+Bb4/8@0.7;chordVel=0.504",
+          "guitar": "G4+Eb4+Bb3/16@0.595;staccato r/16 G4+Eb4+Bb3/16@0.801 r/16 r/16 G4+Eb4+Bb3/16@0.561;staccato G4+Eb4+Bb3/16@0.804 r/16",
+          "bass": "Eb2/8.@0.907 Bb2/8.@0.571 G2/8@0.554",
+          "congas": "Ab3/16@0.422 r/16 E3/16@0.404 r/16 Ab3/16@0.32 r/16 C3/16@0.438 C3/16@0.469",
+          "shaker": "drums steps=0.403,0.093,0.314,0.103,0.47,0.1,0.3,0.099",
+          "bar": "Eb"
+        },
+        {
+          "pan": "C5+Ab4/8@0.76;chordVel=0.547 r/16 Bb4+G4/8.@0.745;chordVel=0.536 Ab4+Eb4/8@0.583;chordVel=0.42",
+          "guitar": "r/8 Ab4+Eb4+C4/16@0.837 r/16 r/4",
+          "bass": "Ab2/8.@0.689 Ab2/16@0.554 r/8 G2/8@0.588",
+          "congas": "Ab3/16@0.301 r/16 E3/16@0.618 r/16 r/16 Ab3/16@0.289 E3/16@0.408 C3/16@0.433",
+          "shaker": "drums steps=0.382,0.107,0.303,0.105,0.491,0.105,0.306,0.195",
+          "bar": "Ab"
+        },
+        {
+          "flute": "F5/8@0.691;tenuto r/16 G5/8.@0.749 Ab5/8@0.806",
+          "guitar": "Ab4+Eb4+C4/16@0.57;staccato r/16 Ab4+Eb4+C4/16@0.836 r/16 r/16 Ab4+Eb4+C4/16@0.583;staccato Ab4+Eb4+C4/16@0.824 r/16",
+          "bass": "F2/8.@0.706 C3/8.@0.571 Ab2/8@0.554",
+          "congas": "Ab3/16@0.424 r/16 E3/16@0.411 r/16 Ab3/16@0.31 r/16 C3/16@0.454 C3/16@0.472",
+          "shaker": "drums steps=0.382,0.102,0.314,0.102,0.496,0.097,0.283,0.093",
+          "bar": "Fm7"
+        },
+        {
+          "flute": "Db6/8.@0.912;(1 Eb6/16@0.71 Db6/16@0.691 C6/8.~@0.806;1)",
+          "guitar": "r/8 Ab4+F4+Db4/16@0.802 r/16 Ab4+F4+Db4/16@0.559;staccato r/16 Ab4+F4+Db4/16@0.84 r/16",
+          "bass": "Bb2/8.@0.689 F2/8.@0.571 Bb1/8@0.756",
+          "congas": "Ab3/16@0.326 r/16 E3/16@0.621 r/16 r/16 Ab3/16@0.299 r/16 C3/16@0.454",
+          "shaker": "drums steps=0.408,0.104,0.304,0.103,0.509,0.105,0.303,0.107",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "C6/4@0.806 r/4",
+          "pan": "r/4 Ab4/16@0.545 Db5/16@0.64 F5+Db5/8@0.788;chordVel=0.567",
+          "guitar": "Ab4+Eb4+Db4/16@0.604;staccato r/16 Ab4+Eb4+Db4/16@0.807 r/16 r/16 Ab4+Eb4+Db4/16@0.607;staccato Ab4+Eb4+Db4/16@0.838 r/16",
+          "bass": "Eb2/8.@0.907 Bb2/8.@0.571 Db3/8@0.571",
+          "congas": "Ab3/16@0.43 r/16 E3/16@0.384 r/16 Ab3/16@0.319 r/16 C3/16@0.437 C3/16@0.457",
+          "shaker": "drums steps=0.381,0.097,0.302,0.1,0.506,0.102,0.284,0.105",
+          "bar": "Eb7sus4"
+        },
+        {
+          "flute": "r/4 Db6/16@0.634;(1 C6/16@0.662 Bb5/16@0.682 Ab5/16@0.701;1)",
+          "pan": "Eb5+Bb4/8@0.78;chordVel=0.562 r/16 Db5+G4/8.@0.7;chordVel=0.504 r/8",
+          "guitar": "r/8 G4+Eb4+Db4/16@0.81 r/16 r/4",
+          "bass": "Eb3/8.@0.689 Db3/8.@0.588 Bb2/8@0.571",
+          "congas": "Ab3/16@0.312 r/16 E3/16@0.606 r/16 C3/16@0.472 r/16 C3/16@0.456 C3/16@0.673",
+          "shaker": "drums steps=0.426,0.094,0.311,0.098,0.483,0.107,0.409,0.298",
+          "bar": "Eb7"
+        },
+        {
+          "flute": "G5/8.@0.749 Ab5/8.@0.797 Bb5/8@0.854",
+          "rolls": "Bb4+Eb4/2@0.324;trem=3;chordVel=0.292",
+          "guitar": "r/8 G4+Eb4+Bb3/16@0.815 r/16 r/16 G4+Eb4+Bb3/16@0.579;staccato G4+Eb4+Bb3/16@0.81 r/16",
+          "bass": "G2/8.@0.706 Bb2/8.@0.571 Eb3/8@0.588",
+          "congas": "Ab3/16@0.41 r/16 E3/16@0.427 r/16 Ab3/16@0.298 r/16 C3/16@0.462 C3/16@0.455",
+          "shaker": "drums steps=0.415,0.098,0.319,0.097,0.518,0.097,0.299,0.101",
+          "bar": "Eb/G"
+        },
+        {
+          "flute": "Eb6/4.@0.941 C6/8@0.768",
+          "rolls": "C5+Ab4/2@0.32;trem=3;chordVel=0.288",
+          "guitar": "r/8 Ab4+Eb4+C4/16@0.824 r/16 Ab4+Eb4+C4/16@0.607;staccato r/16 Ab4+Eb4+C4/16@0.808 r/16",
+          "bass": "Ab2/8.@0.706 Eb3/8.@0.588 C3/8@0.571",
+          "congas": "Ab3/16@0.3 r/16 E3/16@0.62 r/16 r/16 Ab3/16@0.283 r/16 C3/16@0.452",
+          "shaker": "drums steps=0.388,0.104,0.307,0.104,0.523,0.098,0.285,0.104",
+          "bar": "Ab"
+        },
+        {
+          "flute": "Db6/8.@0.835 C6/8.@0.778 Bb5/8@0.72",
+          "rolls": "Ab4+F4/2@0.282;trem=3;chordVel=0.254",
+          "guitar": "r/8 Ab4+F4+Db4/16@0.832 r/16 r/16 Ab4+F4+Db4/16@0.581;staccato Ab4+F4+Db4/16@0.833 r/16",
+          "bass": "Db3/8.@0.706 Ab2/8.@0.571 F2/8@0.571",
+          "congas": "Ab3/16@0.417 r/16 E3/16@0.422 r/16 Ab3/16@0.323 r/16 C3/16@0.482 C3/16@0.46",
+          "shaker": "drums steps=0.411,0.1,0.305,0.094,0.531,0.097,0.308,0.101",
+          "bar": "Db"
+        },
+        {
+          "flute": "G5/4@0.768 r/16 G5/16@0.653;(1 Ab5/16@0.701 Bb5/16@0.749;1)",
+          "pan": "r/4 Bb4+E4/8@0.648;chordVel=0.467 C5+G4/8@0.67;chordVel=0.482",
+          "guitar": "r/8 Bb4+E4+C4/16@0.81 r/16 r/4",
+          "bass": "C3/8.@0.706 G2/8.@0.588 E2/8@0.778",
+          "congas": "Ab3/16@0.313 r/16 E3/16@0.598 r/16 r/16 Ab3/16@0.287 E3/16@0.428 C3/16@0.454",
+          "shaker": "drums steps=0.373,0.094,0.289,0.095,0.472,0.103,0.308,0.188",
+          "bar": "C7"
+        },
+        {
+          "flute": "C6/4.@0.883 Eb6/8@0.806",
+          "rolls": "Ab4+Eb4/2@0.282;trem=3;chordVel=0.254",
+          "guitar": "r/8 Ab4+Eb4+C4/16@0.823 r/16 r/16 Ab4+Eb4+C4/16@0.572;staccato Ab4+Eb4+C4/16@0.83 r/16",
+          "bass": "F2/8.@0.706 C3/8.@0.588 Eb3/8@0.588",
+          "congas": "Ab3/16@0.442 r/16 E3/16@0.413 r/16 Ab3/16@0.292 r/16 C3/16@0.449 C3/16@0.459",
+          "shaker": "drums steps=0.372,0.104,0.3,0.094,0.526,0.099,0.285,0.094",
+          "bar": "Fm7"
+        },
+        {
+          "flute": "Db6/8.@0.826;(1 C6/16@0.71 Bb5/8@0.73;1) F5/8@0.643",
+          "rolls": "Ab4+F4/2@0.263;trem=3;chordVel=0.237",
+          "guitar": "r/8 Ab4+F4+Db4/16@0.833 r/16 Ab4+F4+Db4/16@0.598;staccato r/16 Ab4+F4+Db4/16@0.832 r/16",
+          "bass": "Bb2/8.@0.689 F2/8.@0.571 Db2/8@0.756",
+          "congas": "Ab3/16@0.286 r/16 E3/16@0.606 r/16 r/16 Ab3/16@0.287 r/16 C3/16@0.472",
+          "shaker": "drums steps=0.401,0.1,0.311,0.102,0.47,0.107,0.294,0.102",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "Eb5/8.@0.682 F5/8.@0.73 G5/8@0.787",
+          "rolls": "G4+Db4/2@0.28;trem=3;chordVel=0.252",
+          "guitar": "G4+Eb4+Db4/16@0.602;staccato r/16 r/16 G4+Eb4+Db4/16@0.846 r/8 G4+Eb4+Db4/16@0.602;staccato r/16",
+          "bass": "Eb3/8.@0.706 Db3/8.@0.622 Bb2/8@0.588",
+          "congas": "E3/16@0.597 r/16 r/16 E3/16@0.626 r/8 C3/16@0.445 r/16",
+          "shaker": "drums steps=0.5,0,0,0.49,0,0,0.403,0",
+          "bar": "Eb7"
+        },
+        {
+          "flute": "Ab5/4.@0.826 r/8",
+          "pan": "r/8 Eb5/16@0.64 C5/16@0.6 Bb4/16@0.616 Ab4/16@0.508 F4/16@0.54 Eb4/16@0.442",
+          "guitar": "Ab4+Eb4+C4/16@0.807 r/16 r/8 r/4",
+          "bass": "Ab2/4@0.722 r/4",
+          "congas": "C3/16@0.698 r/16 r/8 Ab3/16@0.296 r/16 r/8",
+          "shaker": "drums steps=0.427,0,0,0,0.205,0,0,0",
+          "bar": "Ab"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: gliding, low pans rolling underneath",
+      "bars": [
+        {
+          "flute": "C6/4.@0.496;(1 Db6/8@0.464",
+          "rolls": "Ab4+Eb4/2@0.244;trem=3;chordVel=0.22",
+          "guitar": "r/8 C4/8@0.38 Eb4/8@0.4 Ab4/8@0.43",
+          "bass": "F2/2@0.588",
+          "shaker": "drums steps=0.186,0,0,0,0.212,0,0,0",
+          "bar": "Fm7"
+        },
+        {
+          "flute": "C6/8@0.488 Bb5/8@0.456 Ab5/4@0.48;1)",
+          "rolls": "Ab4+C4/2@0.282;trem=3;chordVel=0.254",
+          "guitar": "r/8 Eb4/8@0.38 C4/8@0.36 r/8",
+          "bass": "r/4 C3/4@0.454",
+          "shaker": "drums steps=0.204,0,0,0,0.203,0,0.105,0",
+          "bar": "Fm7"
+        },
+        {
+          "flute": "Bb5/2~@0.536",
+          "rolls": "G4+Eb4/2@0.33;trem=3;chordVel=0.297",
+          "guitar": "r/8 Bb3/8@0.38 Eb4/8@0.4 G4/8@0.43",
+          "bass": "C3/2@0.588",
+          "shaker": "drums steps=0.197,0,0,0,0.192,0,0,0",
+          "bar": "Cm7"
+        },
+        {
+          "flute": "Bb5/4@0.536 r/4",
+          "pan": "r/4 G5/8@0.497 Eb5/8@0.42",
+          "rolls": "Bb4+G4/2@0.302;trem=3;chordVel=0.272",
+          "bass": "r/4 G2/4@0.454",
+          "congas": "r/4 r/8 C3/16@0.326 r/16",
+          "shaker": "drums steps=0.192,0,0,0,0.192,0,0.102,0",
+          "bar": "Cm7"
+        },
+        {
+          "flute": "Ab5/4.@0.48;(1 Bb5/8@0.456",
+          "rolls": "Ab4+F4/2@0.254;trem=3;chordVel=0.229",
+          "guitar": "r/8 C4/8@0.38 F4/8@0.4 Ab4/8@0.43",
+          "bass": "Db3/2@0.588",
+          "shaker": "drums steps=0.211,0,0,0,0.2,0,0,0",
+          "bar": "Dbmaj7"
+        },
+        {
+          "flute": "Ab5/8@0.472 G5/8@0.44 F5/4@0.456;1)",
+          "rolls": "F4+C4/2@0.313;trem=3;chordVel=0.282",
+          "guitar": "r/8 F4/8@0.38 C4/8@0.36 r/8",
+          "bass": "r/4 Ab2/4@0.454",
+          "shaker": "drums steps=0.189,0,0,0,0.205,0,0.103,0",
+          "bar": "Dbmaj7"
+        },
+        {
+          "flute": "Eb5/2~@0.496",
+          "rolls": "Ab4+Eb4/2@0.282;trem=3;chordVel=0.254",
+          "guitar": "r/8 C4/8@0.38 Eb4/8@0.4 Ab4/8@0.43",
+          "bass": "C3/2@0.588",
+          "shaker": "drums steps=0.204,0,0,0,0.195,0,0,0",
+          "bar": "Ab/C"
+        },
+        {
+          "flute": "Eb5/4@0.496 r/4",
+          "pan": "r/4 C5/8@0.46 Eb5/8@0.5",
+          "rolls": "Ab4+C4/2@0.244;trem=3;chordVel=0.22",
+          "bass": "r/4 Ab2/8@0.454 C3/8@0.47",
+          "congas": "r/4 C3/16@0.335 r/16 C3/16@0.324 r/16",
+          "shaker": "drums steps=0.21,0,0,0,0.204,0,0.105,0",
+          "bar": "Ab/C"
+        },
+        {
+          "flute": "F5/8.@0.512 Ab5/8.@0.552 Bb5/8@0.592",
+          "rolls": "F4+Db4/2@0.324;trem=3;chordVel=0.292",
+          "guitar": "r/8 Ab4+F4/16@0.263;staccato r/16 r/8 Ab4+F4/16@0.273;staccato r/16",
+          "bass": "Bb2/2@0.605",
+          "congas": "Ab3/16@0.202 r/16 r/8 r/4",
+          "shaker": "drums steps=0.319,0,0.094,0,0.187,0,0.096,0",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "Db6/4.@0.648;(1 C6/8@0.576",
+          "rolls": "Ab4+F4/2@0.301;trem=3;chordVel=0.271",
+          "guitar": "r/8 Ab4+F4/16@0.251;staccato r/16 r/4",
+          "bass": "r/4 F2/4@0.487",
+          "congas": "Ab3/16@0.216 r/16 r/8 r/8 C3/16@0.329 r/16",
+          "shaker": "drums steps=0.32,0,0.093,0,0.204,0,0.099,0",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "Bb5/2~@0.624;1)",
+          "rolls": "Bb4+Db4/2@0.367;trem=3;chordVel=0.33",
+          "guitar": "r/8 Bb4+Gb4/16@0.27;staccato r/16 r/8 Bb4+Gb4/16@0.254;staccato r/16",
+          "bass": "Gb2/2@0.622",
+          "congas": "Ab3/16@0.22 r/16 r/8 r/4",
+          "shaker": "drums steps=0.296,0,0.102,0,0.203,0,0.093,0",
+          "bar": "Gb"
+        },
+        {
+          "flute": "Bb5/8@0.624 r/8 Db6/8@0.608 Eb6/8@0.656",
+          "pan": "r/8 Db5+Bb4/8@0.5;chordVel=0.36 r/4",
+          "rolls": "Bb4+Gb4/2@0.389;trem=3;chordVel=0.35",
+          "guitar": "r/8 Bb4+Gb4+Db4/16@0.388;staccato r/16 r/4",
+          "bass": "r/4 Db3/8@0.504 Bb2/8@0.504",
+          "congas": "Ab3/16@0.226 r/16 r/8 C3/16@0.357 r/16 C3/16@0.345 r/16",
+          "shaker": "drums steps=0.315,0,0.094,0,0.191,0,0.104,0.187",
+          "bar": "Gb"
+        },
+        {
+          "flute": "F6/2@0.704;(1",
+          "rolls": "Ab4+F4/2@0.376;trem=3;chordVel=0.338",
+          "guitar": "r/8 Ab4+F4+Db4/16@0.374;staccato r/16 r/8 Ab4+F4+Db4/16@0.358;staccato r/16",
+          "bass": "Db3/4.@0.638 Ab2/8@0.521",
+          "congas": "Ab3/16@0.305 r/16 r/8 r/8 Ab3/16@0.215 r/16",
+          "shaker": "drums steps=0.293,0,0.098,0,0.317,0,0.099,0",
+          "bar": "Db"
+        },
+        {
+          "flute": "E6/4.@0.664 Db6/8@0.56",
+          "rolls": "Bb4+E4/2@0.41;trem=3;chordVel=0.369",
+          "guitar": "r/8 Bb4+E4+Db4/16@0.373;staccato r/16 r/8 Bb4+E4+Db4/16@0.372;staccato r/16",
+          "bass": "Db3/4.@0.638 Ab2/8@0.521",
+          "congas": "Ab3/16@0.323 r/16 r/8 r/8 C3/16@0.317 r/16",
+          "shaker": "drums steps=0.28,0,0.099,0,0.288,0,0.105,0",
+          "bar": "Dbm6"
+        },
+        {
+          "flute": "Eb6/2~@0.64;1)",
+          "rolls": "Db5+Ab4/2@0.35;trem=3;chordVel=0.315",
+          "guitar": "r/8 Ab4+Eb4+Db4/16@0.379;staccato r/16 r/4",
+          "bass": "Eb2/2@0.821",
+          "congas": "Ab3/16@0.29 r/16 r/8 r/4",
+          "shaker": "drums steps=0.32,0,0.103,0,0.203,0,0.096,0",
+          "bar": "Eb7sus4"
+        },
+        {
+          "flute": "Eb6/4@0.64 r/4",
+          "pan": "r/4 r/8 Db5+Bb4/8@0.48;chordVel=0.346",
+          "rolls": "Db5+G4/2@0.29;trem=3;chordVel=0.261",
+          "bass": "r/2",
+          "shaker": "drums steps=0.204,0,0,0,0.188,0,0,0",
+          "bar": "Eb7"
+        }
+      ]
+    },
+    {
+      "id": "link",
+      "name": "Link: the pan takes the tune, the flute answers",
+      "bars": [
+        {
+          "pan": "Eb4/8.@0.677 F4/8.@0.832 G4/8@0.82",
+          "bass": "Eb2/8@0.864 r/16 Eb2/16@0.648 r/4",
+          "congas": "Ab3/16@0.313 r/16 E3/16@0.457 Ab3/16@0.311 r/8 C3/16@0.474 C3/16@0.515",
+          "shaker": "drums steps=0.31,0,0.095,0,0.316,0,0.094,0",
+          "bar": "Ab/Eb"
+        },
+        {
+          "pan": "C5/4@0.92 Db5/16@0.72 C5/16@0.7 Bb4/8~@0.864",
+          "bass": "Eb2/8@0.864 r/8 r/8 Eb3/8@0.521",
+          "congas": "Ab3/16@0.322 r/16 E3/16@0.422 r/16 r/16 Ab3/16@0.316 C3/16@0.499 r/16",
+          "shaker": "drums steps=0.312,0,0.097,0,0.295,0,0.097,0",
+          "bar": "Ab/Eb"
+        },
+        {
+          "pan": "Bb4/4@0.864 r/4",
+          "guitar": "r/8 Ab4+F4/16@0.33;staccato r/16 r/8 Ab4+F4/16@0.351;staccato r/16",
+          "bass": "Eb2/8@0.864 r/16 Eb2/16@0.648 r/4",
+          "congas": "Ab3/16@0.315 r/16 E3/16@0.413 Ab3/16@0.292 r/8 C3/16@0.509 C3/16@0.495",
+          "shaker": "drums steps=0.288,0,0.104,0,0.301,0,0.096,0",
+          "bar": "Db/Eb"
+        },
+        {
+          "flute": "r/8 F5/16@0.58;(1 Ab5/16@0.64 Db6/8.@0.73;1) r/16",
+          "guitar": "r/8 Ab4+F4/16@0.336;staccato r/16 r/16 Ab4+F4/16@0.324;staccato Ab4+F4/16@0.352;staccato r/16",
+          "bass": "Eb2/8@0.864 r/8 r/8 Eb3/8@0.538",
+          "congas": "Ab3/16@0.315 r/16 E3/16@0.41 r/16 r/16 Ab3/16@0.301 C3/16@0.481 r/16",
+          "shaker": "drums steps=0.3,0,0.104,0,0.28,0,0.096,0.191",
+          "bar": "Db/Eb"
+        },
+        {
+          "pan": "F4/8.@0.832 G4/8.@0.82 Ab4/8@0.818",
+          "guitar": "r/8 Ab4+F4+Db4/16@0.464;staccato r/16 r/8 Ab4+F4+Db4/16@0.453;staccato r/16",
+          "bass": "Eb2/8@0.886 r/16 Eb2/16@0.691 r/4",
+          "congas": "Ab3/16@0.445 r/16 E3/16@0.437 Ab3/16@0.298 r/8 C3/16@0.515 C3/16@0.475",
+          "shaker": "drums steps=0.424,0.1,0.203,0.094,0.419,0.096,0.201,0.101",
+          "bar": "Bbm7/Eb"
+        },
+        {
+          "pan": "Db5/4@0.96 Eb5/16@0.76 Db5/16@0.74 C5/8~@0.84",
+          "guitar": "r/8 Ab4+Eb4+Db4/16@0.506;staccato r/16 r/16 Ab4+Eb4+Db4/16@0.455;staccato Ab4+Eb4+Db4/16@0.457;staccato r/16",
+          "bass": "Eb2/8@0.886 r/8 Eb2/8@0.713 Eb3/8@0.571",
+          "congas": "Ab3/16@0.47 r/16 E3/16@0.416 r/16 Ab3/16@0.331 r/16 C3/16@0.51 C3/16@0.474",
+          "shaker": "drums steps=0.375,0.103,0.316,0.101,0.379,0.105,0.286,0.102",
+          "bar": "Eb7sus4"
+        },
+        {
+          "flute": "r/4. Bb5/8@0.66",
+          "pan": "C5/8@0.84 r/8 Bb4+G4/8@0.799;chordVel=0.575 Db5+Bb4/8@0.8;chordVel=0.576",
+          "rolls": "Bb4+G4/2@0.432;trem=3;chordVel=0.389",
+          "guitar": "G4+Eb4+Db4/16@0.461;staccato r/16 G4+Eb4+Db4/16@0.478;staccato r/16 G4+Eb4+Db4/16@0.475;staccato r/16 G4+Eb4+Db4/16@0.461;staccato G4+Eb4+Db4/16@0.486;staccato",
+          "bass": "Eb2/8@0.907 Eb2/8@0.756 Eb3/8@0.638 Eb2/8@0.842",
+          "congas": "E3/16@0.657 r/16 C3/16@0.457 C3/16@0.518 E3/16@0.472 C3/16@0.461 C3/16@0.512 C3/16@0.501",
+          "shaker": "drums steps=0.401,0.205,0.41,0.194,0.475,0.311,0.561,0.284",
+          "bar": "Eb7"
+        },
+        {
+          "flute": "Eb6/8@0.82;staccato r/8 r/4",
+          "pan": "G5+Db5/8@0.95;chordVel=0.684 r/8 r/4",
+          "guitar": "G4+Eb4+Db4/16@0.688 r/16 r/8 r/4",
+          "bass": "Eb2/8@0.972 r/8 r/4",
+          "congas": "C3/16@0.74 r/16 r/8 r/8 C3/16@0.477 C3/16@0.722",
+          "shaker": "drums steps=0.611,0,0,0,0,0,0,0",
+          "bar": "Eb7"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "A'': the whole band, and the steps arrive at the top",
+      "bars": [
+        {
+          "flute": "Eb5/8.@0.774 F5/8.@0.823 G5/8@0.872",
+          "guitar": "Ab4+Eb4+C4/16@0.935 r/16 Ab4+Eb4+C4/16@0.918 r/16 r/16 Ab4+Eb4+C4/16@0.629;staccato Ab4+Eb4+C4/16@0.933 r/16",
+          "bass": "Ab2/8.@0.773 Eb3/8.@0.638 C3/8@0.605",
+          "congas": "C3/16@0.8 r/16 E3/16@0.449 r/16 Ab3/16@0.502 r/16 C3/16@0.532 C3/16@0.573",
+          "shaker": "drums steps=0.533,0.093,0.395,0.098,0.572,0.106,0.389,0.106",
+          "bar": "Ab"
+        },
+        {
+          "flute": "C6/4@0.97;(1 Db6/16@0.755 C6/16@0.735 Bb5/8~@0.853;1)",
+          "pan": "r/4. F5+Db5/8@0.648;chordVel=0.467",
+          "guitar": "r/8 Ab4+F4+C4/16@0.924 r/16 Ab4+F4+C4/16@0.673;staccato r/16 Ab4+F4+C4/16@0.927 r/16",
+          "bass": "Db3/8.@0.756 Ab2/8.@0.622 Db2/8@0.821",
+          "congas": "Ab3/16@0.359 r/16 E3/16@0.717 r/16 Ab3/16@0.38 r/16 C3/16@0.525 C3/16@0.561",
+          "shaker": "drums steps=0.507,0.102,0.403,0.094,0.634,0.103,0.373,0.102",
+          "bar": "Dbmaj7"
+        },
+        {
+          "flute": "Bb5/4@0.853 r/4",
+          "pan": "r/8 G4/16@0.66 Bb4/16@0.767 Eb5+Bb4/8@0.8;chordVel=0.576 G5+Eb5/8@0.95;chordVel=0.684",
+          "guitar": "G4+Eb4+Bb3/16@0.9 r/16 G4+Eb4+Bb3/16@0.929 r/16 r/16 G4+Eb4+Bb3/16@0.654;staccato G4+Eb4+Bb3/16@0.936 r/16",
+          "bass": "Eb2/8.@0.994 Bb2/8.@0.638 G2/8@0.622",
+          "congas": "C3/16@0.83 r/16 E3/16@0.506 r/16 Ab3/16@0.488 r/16 C3/16@0.512 C3/16@0.519",
+          "shaker": "drums steps=0.529,0.104,0.387,0.098,0.63,0.104,0.411,0.103",
+          "bar": "Eb"
+        },
+        {
+          "pan": "C5+Ab4/8@0.84;chordVel=0.605 r/16 Bb4+G4/8.@0.821;chordVel=0.591 Ab4+Eb4/8@0.649;chordVel=0.467",
+          "guitar": "r/8 Ab4+Eb4+C4/16@0.895 r/16 Ab4+Eb4+C4/16@0.661;staccato r/16 Ab4+Eb4+C4/16@0.661;staccato r/16",
+          "bass": "Ab2/8.@0.756 Ab2/16@0.622 r/8 G2/8@0.655",
+          "congas": "Ab3/16@0.374 r/16 E3/16@0.673 r/16 Ab3/16@0.343 E3/16@0.452 C3/16@0.521 C3/16@0.528",
+          "shaker": "drums steps=0.498,0.1,0.376,0.098,0.611,0.106,0.382,0.187",
+          "bar": "Ab"
+        },
+        {
+          "flute": "F5/8.@0.784 G5/8.@0.833 Ab5/8@0.882",
+          "guitar": "Ab4+Eb4+C4/16@0.898 r/16 Ab4+Eb4+C4/16@0.927 r/16 r/16 Ab4+Eb4+C4/16@0.636;staccato Ab4+Eb4+C4/16@0.919 r/16",
+          "bass": "F2/8.@0.773 C3/8.@0.638 Ab2/8@0.622",
+          "congas": "C3/16@0.835 r/16 E3/16@0.454 r/16 Ab3/16@0.531 r/16 C3/16@0.535 C3/16@0.551",
+          "shaker": "drums steps=0.509,0.097,0.379,0.101,0.604,0.104,0.396,0.094",
+          "bar": "Fm7"
+        },
+        {
+          "flute": "Db6/4@0.97;(1 Eb6/16@0.774 Db6/16@0.755 C6/8~@0.862;1)",
+          "pan": "r/4. Ab5+F5/8@0.62;chordVel=0.446",
+          "guitar": "r/8 Ab4+F4+Db4/16@0.938 r/16 Ab4+F4+Db4/16@0.659;staccato r/16 Ab4+F4+Db4/16@0.928 r/16",
+          "bass": "Bb2/8.@0.756 F2/8.@0.638 Bb1/8@0.842",
+          "congas": "Ab3/16@0.347 r/16 E3/16@0.67 r/16 Ab3/16@0.369 r/16 C3/16@0.572 C3/16@0.533",
+          "shaker": "drums steps=0.498,0.107,0.41,0.1,0.616,0.1,0.4,0.103",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "C6/4@0.862 r/4",
+          "pan": "r/8 Ab4/16@0.639 Db5/16@0.73 F5+Db5/8@0.886;chordVel=0.638 Ab5+F5/8@0.9;chordVel=0.648",
+          "guitar": "Ab4+Eb4+Db4/16@0.924 r/16 Ab4+Eb4+Db4/16@0.9 r/16 r/16 Ab4+Eb4+Db4/16@0.618;staccato Ab4+Eb4+Db4/16@0.887 r/16",
+          "bass": "Eb2/8.@0.994 Bb2/8.@0.638 Db3/8@0.638",
+          "congas": "C3/16@0.788 r/16 E3/16@0.504 r/16 Ab3/16@0.508 r/16 C3/16@0.527 C3/16@0.503",
+          "shaker": "drums steps=0.472,0.107,0.417,0.101,0.64,0.104,0.412,0.105",
+          "bar": "Eb7sus4"
+        },
+        {
+          "flute": "r/4 Db6/16@0.715;(1 C6/16@0.745 Bb5/16@0.764 Ab5/16@0.784;1)",
+          "pan": "G5+Db5/8@0.929;chordVel=0.669 r/16 Eb5+Bb4/8.@0.76;chordVel=0.547 r/8",
+          "guitar": "r/8 G4+Eb4+Db4/16@0.938 r/16 G4+Eb4+Db4/16@0.647;staccato r/16 r/8",
+          "bass": "Eb3/8.@0.756 Db3/8.@0.655 Bb2/8@0.638",
+          "congas": "E3/16@0.76 r/16 E3/16@0.455 C3/16@0.562 C3/16@0.561 C3/16@0.798 C3/16@0.54 C3/16@0.824",
+          "shaker": "drums steps=0.497,0.093,0.41,0.095,0.571,0.107,0.493,0.298",
+          "bar": "Eb7"
+        },
+        {
+          "flute": "G5/8.@0.823 Ab5/8.@0.862 Bb5/8@0.911",
+          "rolls": "Bb4+Eb4/2@0.41;trem=3;chordVel=0.369",
+          "guitar": "G4+Eb4+Bb3/16@0.887 r/16 G4+Eb4+Bb3/16@0.935 r/16 r/16 G4+Eb4+Bb3/16@0.631;staccato G4+Eb4+Bb3/16@0.919 r/16",
+          "bass": "G2/8.@0.773 Bb2/8.@0.638 Eb3/8@0.655",
+          "congas": "C3/16@0.883 r/16 E3/16@0.499 r/16 Ab3/16@0.529 r/16 C3/16@0.531 C3/16@0.519",
+          "shaker": "drums steps=0.516,0.094,0.373,0.105,0.593,0.105,0.408,0.097",
+          "bar": "Eb/G"
+        },
+        {
+          "flute": "Eb6/4.@0.98 C6/8@0.823",
+          "pan": "r/8 C5+Ab4/8@0.58;chordVel=0.418 r/8 Eb5+C5/8@0.62;chordVel=0.446",
+          "rolls": "C5+Ab4/2@0.4;trem=3;chordVel=0.36",
+          "guitar": "r/8 Ab4+Eb4+C4/16@0.893 r/16 Ab4+Eb4+C4/16@0.604;staccato r/16 Ab4+Eb4+C4/16@0.917 r/16",
+          "bass": "Ab2/8.@0.773 Eb3/8.@0.655 C3/8@0.638",
+          "congas": "Ab3/16@0.364 r/16 E3/16@0.716 r/16 Ab3/16@0.339 r/16 C3/16@0.523 C3/16@0.522",
+          "shaker": "drums steps=0.471,0.096,0.378,0.097,0.629,0.094,0.399,0.106",
+          "bar": "Ab"
+        },
+        {
+          "flute": "Db6/8.@0.882 C6/8.@0.823 Bb5/8@0.774",
+          "rolls": "Ab4+F4/2@0.357;trem=3;chordVel=0.321",
+          "guitar": "Ab4+F4+Db4/16@0.887 r/16 Ab4+F4+Db4/16@0.923 r/16 r/16 Ab4+F4+Db4/16@0.65;staccato Ab4+F4+Db4/16@0.907 r/16",
+          "bass": "Db3/8.@0.773 Ab2/8.@0.638 F2/8@0.638",
+          "congas": "C3/16@0.77 r/16 E3/16@0.456 r/16 Ab3/16@0.487 r/16 C3/16@0.555 C3/16@0.564",
+          "shaker": "drums steps=0.511,0.096,0.399,0.096,0.623,0.093,0.387,0.097",
+          "bar": "Db"
+        },
+        {
+          "flute": "G5/4@0.823 r/16 G5/16@0.715;(1 Ab5/16@0.764 Bb5/16@0.813;1)",
+          "pan": "r/4 Bb4+E4/8@0.713;chordVel=0.513 C5+G4/8@0.74;chordVel=0.533",
+          "rolls": "Bb4+E4/2@0.41;trem=3;chordVel=0.369",
+          "guitar": "r/8 Bb4+E4+C4/16@0.905 r/16 Bb4+E4+C4/16@0.63;staccato r/16 Bb4+E4+C4/16@0.63;staccato r/16",
+          "bass": "C3/8.@0.773 G2/8.@0.655 E2/8@0.864",
+          "congas": "Ab3/16@0.339 r/16 E3/16@0.655 r/16 Ab3/16@0.381 E3/16@0.452 C3/16@0.542 C3/16@0.573",
+          "shaker": "drums steps=0.521,0.096,0.376,0.096,0.635,0.104,0.392,0.213",
+          "bar": "C7"
+        },
+        {
+          "flute": "C6/4.@0.931 Eb6/8@0.853",
+          "pan": "r/8 C5+Ab4/8@0.6;chordVel=0.432 r/8 C5+Ab4/8@0.62;chordVel=0.446",
+          "rolls": "Ab4+Eb4/2@0.376;trem=3;chordVel=0.338",
+          "guitar": "Ab4+Eb4+C4/16@0.901 r/16 Ab4+Eb4+C4/16@0.889 r/16 r/16 Ab4+Eb4+C4/16@0.625;staccato Ab4+Eb4+C4/16@0.92 r/16",
+          "bass": "F2/8.@0.773 C3/8.@0.655 Eb3/8@0.655",
+          "congas": "C3/16@0.826 r/16 E3/16@0.477 r/16 Ab3/16@0.507 r/16 C3/16@0.551 C3/16@0.543",
+          "shaker": "drums steps=0.467,0.101,0.421,0.104,0.631,0.098,0.399,0.095",
+          "bar": "Fm7"
+        },
+        {
+          "flute": "Db6/4@0.902 r/16 Bb5/16@0.764;(1 C6/16@0.813 Db6/16@0.862;1)",
+          "rolls": "Ab4+F4/2@0.404;trem=3;chordVel=0.364",
+          "guitar": "r/8 Ab4+F4+Db4/16@0.914 r/16 Ab4+F4+Db4/16@0.622;staccato r/16 Ab4+F4+Db4/16@0.91 r/16",
+          "bass": "Bb2/8.@0.773 F2/8.@0.655 Db2/8@0.864",
+          "congas": "Ab3/16@0.376 r/16 E3/16@0.698 r/16 C3/16@0.565 r/16 C3/16@0.564 C3/16@0.575",
+          "shaker": "drums steps=0.499,0.098,0.396,0.105,0.605,0.106,0.532,0.213",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "Eb6/8.@0.911 F6/8.@0.941 G6/8@0.96",
+          "pan": "Db5+Bb4/8.@0.8;chordVel=0.576 C5+Ab4/8.@0.8;chordVel=0.576 Bb4+G4/8@0.907;chordVel=0.653",
+          "rolls": "Bb4+G4/2@0.497;trem=3;chordVel=0.447",
+          "guitar": "G4+Eb4+Db4/16@0.891 r/16 r/16 G4+Eb4+Db4/16@0.917 r/8 G4+Eb4+Db4/16@0.923 r/16",
+          "bass": "Eb2/8.@1 Eb2/8.@0.929 Eb3/8@0.739",
+          "congas": "C3/16@0.803 r/16 r/16 C3/16@0.776 r/8 C3/16@0.512 C3/16@0.817",
+          "shaker": "drums steps=0.581,0,0,0.628,0,0,0.518,0.389",
+          "bar": "Eb7"
+        },
+        {
+          "flute": "Ab6/2~@0.911",
+          "pan": "Eb5+C5/8@0.9;chordVel=0.648 r/8 r/16 C5/16@0.62 Eb5/16@0.66 Ab5/16@0.7",
+          "rolls": "C5+Ab4/2@0.44;trem=3;chordVel=0.396",
+          "guitar": "Ab4+Eb4+C4/16@0.933 r/16 r/8 Ab4+Eb4+C4/16@0.614;staccato r/16 Ab4+Eb4+C4/16@0.937 r/16",
+          "bass": "Ab2/8.@0.806 Eb3/8.@0.655 Ab2/8@0.655",
+          "congas": "C3/16@0.813 r/16 E3/16@0.461 r/16 Ab3/16@0.504 r/16 C3/16@0.518 C3/16@0.532",
+          "shaker": "drums steps=0.618,0.1,0.414,0.102,0.617,0.106,0.415,0.097",
+          "bar": "Ab"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: the line is wound in",
+      "bars": [
+        {
+          "flute": "Ab6/4@0.883 r/8 F6/8@0.76",
+          "rolls": "Ab4+F4/2@0.357;trem=3;chordVel=0.321",
+          "guitar": "r/8 Ab4+F4+Db4/16@0.75 r/16 r/16 Ab4+F4+Db4/16@0.491;staccato Ab4+F4+Db4/16@0.522;staccato r/16",
+          "bass": "Db3/8.@0.722 Ab2/8.@0.588 F2/8@0.571",
+          "congas": "C3/16@0.575 r/16 E3/16@0.343 r/16 Ab3/16@0.242 r/16 C3/16@0.414 C3/16@0.389",
+          "shaker": "drums steps=0.417,0.104,0.298,0.103,0.506,0.094,0.319,0.095",
+          "bar": "Db"
+        },
+        {
+          "flute": "Eb6/8.@0.779 C6/8.@0.712 Bb5/8@0.655",
+          "rolls": "F4+Db4/2@0.367;trem=3;chordVel=0.33",
+          "guitar": "r/8 Ab4+F4+Db4/16@0.485;staccato r/16 r/8 Ab4+F4+Db4/16@0.734 r/16",
+          "bass": "Db3/8.@0.672 Ab2/8.@0.554 Db2/8@0.734",
+          "congas": "Ab3/16@0.255 r/16 E3/16@0.327 r/16 r/16 Ab3/16@0.24 r/16 C3/16@0.387",
+          "shaker": "drums steps=0.404,0.104,0.301,0.093,0.419,0.093,0.304,0.093",
+          "bar": "Db"
+        },
+        {
+          "flute": "C6/2~@0.741",
+          "rolls": "Ab4+Eb4/2@0.291;trem=3;chordVel=0.262",
+          "guitar": "r/8 Ab4+Eb4+C4/16@0.507;staccato r/16 r/16 Ab4+Eb4/16@0.354;staccato Ab4+Eb4+C4/16@0.489;staccato r/16",
+          "bass": "C3/4.@0.638 Ab2/8@0.504",
+          "congas": "Ab3/16@0.246 r/16 E3/16@0.337 r/16 r/8 C3/16@0.415 r/16",
+          "shaker": "drums steps=0.304,0.105,0.198,0.105,0.282,0.104,0.199,0.099",
+          "bar": "Ab/C"
+        },
+        {
+          "flute": "C6/8@0.741 r/8 r/4",
+          "pan": "Eb4/8.@0.564 F4/8.@0.68 G4/8@0.67",
+          "guitar": "r/8 Ab4+Eb4+C4/16@0.504;staccato r/16 r/8 Ab4+Eb4+C4/16@0.534;staccato r/16",
+          "bass": "C3/4@0.588 r/8 Ab2/8@0.487",
+          "congas": "Ab3/16@0.274 r/16 E3/16@0.337 r/16 r/16 Ab3/16@0.248 r/8",
+          "shaker": "drums steps=0.287,0.102,0.2,0.101,0.28,0.097,0.195,0.105",
+          "bar": "Ab/C"
+        },
+        {
+          "flute": "Bb5/4.@0.627 Ab5/8@0.57",
+          "rolls": "F4+Db4/2@0.292;trem=3;chordVel=0.263",
+          "guitar": "r/8 Ab4+F4+Db4/16@0.499;staccato r/16 r/8 Ab4+F4+Db4/16@0.496;staccato r/16",
+          "bass": "Bb2/4.@0.605 F2/8@0.47",
+          "congas": "Ab3/16@0.262 r/16 r/8 r/8 C3/16@0.405 r/16",
+          "shaker": "drums steps=0.209,0,0.105,0,0.209,0,0.102,0",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "F5/4.@0.551 r/8",
+          "pan": "r/4 r/8 F5+Db5/8@0.497;chordVel=0.358",
+          "guitar": "r/8 Ab4+F4+Db4/16@0.493;staccato r/16 r/16 Ab4+F4/16@0.364;staccato Ab4+F4+Db4/16@0.511;staccato r/16",
+          "bass": "Bb2/4@0.554 r/4",
+          "shaker": "drums steps=0.211,0,0.096,0,0.194,0,0.102,0",
+          "bar": "Bbm7"
+        },
+        {
+          "pan": "Eb5+C5/8.@0.56;chordVel=0.403 Db5+Bb4/8.@0.53;chordVel=0.382 C5+Ab4/8@0.51;chordVel=0.367",
+          "guitar": "r/8 Ab4+Eb4+Db4/16@0.531;staccato r/16 r/8 Ab4+Eb4+Db4/16@0.486;staccato r/16",
+          "bass": "Eb2/2@0.756",
+          "shaker": "drums steps=0.211,0,0.104,0,0.191,0,0.096,0",
+          "bar": "Eb7sus4"
+        },
+        {
+          "pan": "Bb4+G4/4@0.583;chordVel=0.42 r/8 Db5+Bb4/8@0.52;chordVel=0.374",
+          "guitar": "r/8 G4+Eb4+Db4/16@0.541;staccato r/16 r/16 G4+Eb4+Db4/16@0.507;staccato G4+Eb4+Db4/16@0.749 r/16",
+          "bass": "r/4 r/8 Eb2/8@0.691",
+          "shaker": "drums steps=0.192,0,0.102,0,0.198,0.099,0.296,0.194",
+          "bar": "Eb7"
+        }
+      ]
+    }
+  ]
+}

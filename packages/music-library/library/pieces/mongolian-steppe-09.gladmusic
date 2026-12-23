@@ -1,0 +1,218 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Lamplight Through Felt",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 96, "key": "C# minor", "timeSig": [4, 4]},
+  "seed": 90909,
+  "form": ["intro", "a", "a2", "b", "r", "k"],
+  "tracks": [
+    {"id": "gtr", "name": "Main melody, close plucked lute, tovshuur manner (nylon guitar)", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.42, "decay": 2.2, "release": 0.4}}, "mix": {"gainDb": 3.68, "pan": 0, "reverbSend": 0.12, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vc", "name": "Low bowed thread, morin khuur manner (cello)", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.45, "vibrato": 9, "vibratoDelay": 0.4}}, "mix": {"gainDb": 3.68, "pan": -0.14, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "harp", "name": "Plucked skips and replies, yatga manner (harp)", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.42, "decay": 1.5, "release": 0.5}}, "mix": {"gainDb": 2.18, "pan": 0.34, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "str", "name": "String section, far back", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.35, "release": 0.8, "vibrato": 7}}, "mix": {"gainDb": -4.32, "pan": 0.1, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Bass, plucked (double bass)", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.4}}, "mix": {"gainDb": -1.32, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "dr", "name": "Skin drum, soft (taiko)", "kind": "notes", "instrument": {"preset": "taiko", "params": {"pitch": 150, "decay": 1.4, "brightness": 0.22, "noise": 0.1, "body": 0.4}}, "mix": {"gainDb": 4.18, "pan": -0.2, "reverbSend": 0.18, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.4, "preDelayMs": 16, "damping": 0.58, "wet": 0.2},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "The motif alone, low; the harp asks",
+      "bars": [
+        {
+          "gtr": "C#4/4.@0.67 G#3/8@0.23 B3/8.@0.3 G#3/16@0.19 F#3/4@0.36",
+          "vc": "r/4 C#3/2.@0.3;(1",
+          "bar": "C#m7"
+        },
+        {
+          "gtr": "G#3/2.@0.28 r/4",
+          "vc": "C#3/2@0.46 B2/4@0.42 C#3/4@0.4;1)",
+          "harp": "r/2 G#4/8.@0.29 B4/16@0.28 C#5/4@0.27",
+          "bar": "C#m"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "The tune falls an octave, the thread is drawn down",
+      "bars": [
+        {
+          "gtr": "C#5/4.@0.53 G#4/8@0.38 B4/8.@0.6 G#4/16@0.35 F#4/4@0.42",
+          "vc": "C#3/1@0.44;(1",
+          "harp": "C#3/4@0.38 G#3/8.@0.28 C#4/16@0.19 E4/4@0.31 r/4",
+          "bar": "C#m"
+        },
+        {
+          "gtr": "G#4/2.@0.47 r/4",
+          "vc": "B2/2@0.48 E3/8.@0.54 C#3/16@0.46 B2/4@0.48;1)",
+          "harp": "r/4 G#3/8.@0.28 C#4/16@0.19 E4/4@0.28 r/4",
+          "bar": "C#m7/B"
+        },
+        {
+          "gtr": "C#5/4.@0.56 B4/8@0.6 G#4/8.@0.43 F#4/16@0.4 E4/4@0.36",
+          "vc": "A#2/1@0.48;(1",
+          "harp": "r/4 F#3/8.@0.29 A#3/16@0.23 C#4/4@0.24 r/4",
+          "bar": "F#7/A#"
+        },
+        {
+          "gtr": "F#4/4.@0.49 E4/8@0.32 C#4/2@0.49",
+          "vc": "A2/2.@0.48 G#2/4@0.42;1)",
+          "harp": "A2/4@0.41 E3/8.@0.36 A3/16@0.23 F#5/8.@0.29 E5/16@0.19 C#5/4@0.24",
+          "bar": "A6 G#7sus4@4"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "The tune climbs back; bass and drum come in",
+      "bars": [
+        {
+          "gtr": "B4/16@0.27;acciaccatura C#5/4.@0.58 G#4/8@0.41 B4/8.@0.68 G#4/16@0.37 F#4/4@0.47",
+          "vc": "C#3/1@0.52;(1",
+          "harp": "C#3/4@0.41 G#3/8.@0.32 C#4/16@0.22 E4/4@0.35 C#4/8.@0.22 G#3/16@0.25",
+          "bass": "C#2/4.@0.55;pizz C#2/8@0.34 G#1/2@0.42",
+          "dr": "B#3/4@0.42 r/8. B#3/16@0.2 B#3/4@0.32 r/4",
+          "bar": "C#m"
+        },
+        {
+          "gtr": "G#4/2@0.5 r/4 C#4/8.@0.46 D#4/16@0.32",
+          "vc": "B2/1@0.52;1)",
+          "harp": "B2/4@0.47 G#3/8.@0.3 B3/16@0.3 E4/8.@0.35 G#4/16@0.29 B4/4@0.4",
+          "bass": "B1/4.@0.52 B1/8@0.33 B1/2@0.4",
+          "dr": "B#3/4@0.4 r/8. B#3/16@0.2 B#3/4@0.3 r/4",
+          "bar": "E/B"
+        },
+        {
+          "gtr": "E4/4.@0.6 F#4/8@0.45 G#4/8.@0.47 B4/16@0.49 C#5/4@0.57",
+          "vc": "A2/2.@0.52;(1 C#3/4@0.54",
+          "harp": "A2/4@0.45 E3/8.@0.41 A3/16@0.25 C#4/4@0.28 E4/4@0.35",
+          "str": "E3+C#4/1@0.36",
+          "bass": "A1/4.@0.54 A1/8@0.34 E2/2@0.42",
+          "dr": "B#3/4@0.44 r/8. B#3/16@0.22 B#3/4@0.34 r/4",
+          "bar": "Amaj7"
+        },
+        {
+          "gtr": "B4+F#4/2.@0.55;chordVel=0.37 r/4",
+          "vc": "B2/2.@0.54 A2/4@0.48;1)",
+          "harp": "B2/4@0.5 F#3/8.@0.32 B3/16@0.3 D#4/4@0.32 F#4/4@0.35",
+          "str": "F#3+E4/2@0.4 F#3+D#4/2@0.36",
+          "bass": "B1/4.@0.54 B1/8@0.34 F#1/2@0.42",
+          "dr": "B#3/4@0.42 r/8. B#3/16@0.2 B#3/8.@0.3 B#3/16@0.18 B#3/4@0.24",
+          "bar": "Bsus4 B@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "E major: the skip comes first, the thread is wound up",
+      "mix": {"harp": {"gainDb": -1}, "str": {"gainDb": -2}},
+      "bars": [
+        {
+          "gtr": "E4/8.@0.4 F#4/16@0.4 G#4/4.@0.47 F#4/8@0.42 E4/4@0.34",
+          "vc": "G#2/2@0.44;(1 B2/4.@0.48 G#2/8@0.42;1)",
+          "harp": "r/4 B4/8@0.28 E5/8@0.2 G#5/4@0.29 r/4",
+          "str": "B3+E4/1@0.36",
+          "bass": "G#1/2.@0.5 r/4",
+          "bar": "E/G#"
+        },
+        {
+          "gtr": "C#5/4.@0.56 B4/8@0.5 G#4/2@0.43",
+          "vc": "A2/2@0.47;(1 C#3/4.@0.52 A2/8@0.45;1)",
+          "harp": "A3+C#4+E4/2@0.23;arp=up;chordVel=0.19,0.25 C#5/8@0.22 E5/8@0.23 G#5/4@0.31",
+          "str": "C#4+E4/1@0.38",
+          "bass": "A1/2.@0.5 r/4",
+          "bar": "Amaj7"
+        },
+        {
+          "gtr": "F#4/8.@0.44 G#4/16@0.36 B4/4.@0.55 G#4/8@0.4 F#4/4@0.42",
+          "vc": "B2/2@0.51;(1 D#3/4.@0.56 B2/8@0.5;1)",
+          "harp": "r/4 D#5/8@0.27 F#5/8@0.31 B5/4@0.31 r/4",
+          "str": "B3+D#4/1@0.42",
+          "bass": "B1/2.@0.52 r/4",
+          "bar": "B"
+        },
+        {
+          "gtr": "D#5/2.@0.49 r/4",
+          "vc": "B#2/2@0.56;(1 D#3/4@0.62 B#2/4@0.6;1)",
+          "harp": "F#4+G#4+B#4/2@0.33;arp=up;chordVel=0.26,0.32 F#4/8.@0.4 G#4/16@0.33 B#4/4@0.51",
+          "str": "F#3+D#4/1@0.46",
+          "bass": "B#1/2.@0.54 r/4",
+          "dr": "r/2. B#3/8.@0.3 B#3/16@0.38",
+          "bar": "G#7/B#"
+        }
+      ]
+    },
+    {
+      "id": "r",
+      "name": "Return: the bow answers with the tune, the high E",
+      "mix": {"gtr": {"gainDb": 1}},
+      "bars": [
+        {
+          "gtr": "B4/16@0.34;acciaccatura C#5+C#4/4.@0.59;chordVel=0.26 G#4/8@0.43 B4/8.@0.6 G#4/16@0.4 F#4/4@0.57",
+          "vc": "C#3/2@0.55;(1 G#3/2@0.54",
+          "harp": "C#3+G#3/4@0.41;chordVel=0.35 C#4/8.@0.28 E4/16@0.31 G#3/4@0.37 C#4/8.@0.24 E4/16@0.31",
+          "str": "E3+C#4/1@0.48",
+          "bass": "C#2/4.@0.62 C#2/8@0.38 G#1/4@0.46 C#2/4@0.42",
+          "dr": "B#3/4@0.54 r/8. B#3/16@0.26 B#3/4@0.42 B#3/8.@0.24 B#3/16@0.2",
+          "bar": "C#m"
+        },
+        {
+          "gtr": "G#4+C#4/2@0.53;chordVel=0.27 r/8 G#4/8@0.43 B4/8.@0.6 C#5/16@0.53",
+          "vc": "C#4/4.@0.8;1) G#3/8@0.7;(1 B3/8.@0.76 G#3/16@0.66 F#3/4@0.64",
+          "harp": "B2/4@0.5 E4/8.@0.31 G#4/16@0.29 r/2",
+          "str": "E4/1@0.42",
+          "bass": "B1/4.@0.6 B1/8@0.36 G#1/2@0.46",
+          "dr": "B#3/4@0.5 r/8. B#3/16@0.26 B#3/4@0.4 B#3/8.@0.24 B#3/16@0.3",
+          "bar": "C#m7/B"
+        },
+        {
+          "gtr": "C#5/16@0.37;acciaccatura E5/4.@0.9 C#5/8@0.59 B4/8.@0.67 G#4/16@0.43 F#4/4@0.55",
+          "vc": "F#3/2.@0.62 E3/4@0.55;1)",
+          "harp": "E5+A#3+E4/4.@0.32;arp=up;chordVel=0.33,0.35 C#5/8@0.27 B4/8.@0.37 G#4/16@0.29 F#4/4@0.36",
+          "str": "C#4+E4/1@0.5",
+          "bass": "A#1/4.@0.64 A#1/8@0.38 F#1/2@0.48",
+          "dr": "B#3/4@0.6 r/8. B#3/16@0.28 B#3/4@0.42 r/4",
+          "bar": "F#7/A#"
+        },
+        {
+          "gtr": "G#4/4.@0.5 E4/8@0.4 C#4/2@0.65",
+          "vc": "C#3/2@0.56;(1 A2/2@0.52;1)",
+          "harp": "A2/4@0.45 E3/8.@0.38 A3/16@0.24 G#5/8.@0.33 E5/16@0.2 C#5/4@0.24",
+          "str": "A3+E4/2.@0.4 r/4",
+          "bass": "A1/4.@0.54 A1/8@0.32 E2/2@0.38",
+          "dr": "B#3/4@0.4 r/2.",
+          "bar": "Amaj7"
+        }
+      ]
+    },
+    {
+      "id": "k",
+      "name": "The low motif again; the fourth rises",
+      "bars": [
+        {
+          "gtr": "C#4/4.@0.59 G#3/8@0.21 B3/8.@0.27 G#3/16@0.18 F#3/8@0.34 G#3/8@0.23",
+          "vc": "G#2/1@0.44;(1",
+          "bass": "G#1/1@0.42",
+          "bar": "ramp=90:1 G#7sus4"
+        },
+        {
+          "gtr": "C#4+E3+G#3/1@0.47;arp=up;chordVel=0.35,0.15",
+          "vc": "C#3/1@0.42;1)",
+          "harp": "r/4 G#4/8.@0.26 B4/16@0.25 C#5/2@0.23",
+          "bass": "C#2/1@0.46",
+          "bar": "C#m"
+        }
+      ]
+    }
+  ]
+}

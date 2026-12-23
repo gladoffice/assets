@@ -1,0 +1,410 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Folded Letter Refrain",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 93, "key": "Eb minor", "timeSig": [2, 4]},
+  "seed": 60693,
+  "form": ["intro", "a", "a2", "b", "a3", "coda"],
+  "tracks": [
+    {"id": "bn", "name": "Main melody, bandoneon", "kind": "notes", "instrument": {"preset": "bandoneon", "params": {"attack": 0.03, "release": 0.14, "brightness": 0.32, "swell": 0.35}}, "mix": {"gainDb": -0.703, "pan": -0.08, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vn", "name": "Violin, answers", "kind": "notes", "instrument": {"preset": "violin", "params": {"brightness": 0.4, "release": 0.25, "vibrato": 14}}, "mix": {"gainDb": 0.797, "pan": 0.3, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "v2", "name": "Violin, plucked and short bows", "kind": "notes", "instrument": {"preset": "violin", "params": {"brightness": 0.45, "release": 0.1}}, "mix": {"gainDb": 2.297, "pan": -0.42, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "va", "name": "Viola, short bows", "kind": "notes", "instrument": {"preset": "viola", "params": {"brightness": 0.42, "release": 0.1}}, "mix": {"gainDb": 2.297, "pan": 0.44, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "alto"},
+    {"id": "vc", "name": "Cello, short bows and song", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.42, "release": 0.14}}, "mix": {"gainDb": 2.297, "pan": 0.16, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "db", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.3, "release": 0.22}}, "mix": {"gainDb": -3.703, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "pn", "name": "Piano, low octaves and light", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.36, "decay": 1.2, "release": 0.3}}, "mix": {"gainDb": -4.703, "pan": -0.24, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 1.7, "preDelayMs": 18, "damping": 0.55, "wet": 0.2},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Clipped strings over a dark pedal",
+      "mix": {"v2": {"gainDb": -5}},
+      "bars": [
+        {
+          "v2": "Gb4/16@0.37;pizz Gb4/8@0.51;staccato Gb4/16@0.32 Gb4/8@0.42;staccato Gb4/8@0.36;staccato",
+          "va": "Bb3/16@0.37 Bb3/8@0.52;staccato Bb3/16@0.34 Bb3/8@0.44;staccato Bb3/8@0.37;staccato",
+          "vc": "Eb3/16@0.36 Eb3/8@0.51;staccato Eb3/16@0.31 Eb3/8@0.4;staccato Eb3/8@0.36;staccato",
+          "db": "Eb2/4.@0.64;pizz Bb1/8@0.46",
+          "pn": "Eb1+Eb2/4.@0.5 r/8",
+          "bar": "Ebm"
+        },
+        {
+          "v2": "F4/8@0.44;staccato r/8 F4/8@0.41;staccato r/8",
+          "va": "Cb4/8@0.47;staccato r/8 Cb4/8@0.36;staccato r/8",
+          "vc": "Ab3/8@0.45;staccato r/8 Ab3/8@0.4;staccato r/8",
+          "db": "Eb2/4@0.59 r/4",
+          "bar": "Abm6/Eb"
+        },
+        {
+          "v2": "Gb4/16@0.37 Gb4/8@0.54;staccato Gb4/16@0.33 Gb4/8@0.47;staccato Gb4/8@0.4;staccato",
+          "va": "Bb3/16@0.38 Bb3/8@0.54;staccato Bb3/16@0.37 Bb3/8@0.46;staccato Bb3/8@0.37;staccato",
+          "vc": "Eb3/16@0.36 Eb3/8@0.53;staccato Eb3/16@0.38 Eb3/8@0.43;staccato Eb3/8@0.41;staccato",
+          "db": "Eb2/4.@0.68 Bb1/8@0.44",
+          "pn": "Eb1+Eb2/4.@0.48 r/8",
+          "bar": "Ebm"
+        },
+        {
+          "v2": "Ab4/8@0.59;staccato r/8 r/4",
+          "va": "D4/8@0.57;staccato r/8 r/4",
+          "vc": "F3/8@0.6;staccato r/8 r/4",
+          "db": "Bb1/4@0.62 C2/8@0.45 D2/8@0.5",
+          "bar": "Bb7"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: the reed, low",
+      "mix": {"v2": {"gainDb": -5}},
+      "bars": [
+        {
+          "bn": "Bb3/4@0.52;3:2/4;(1 Db4/4@0.62 F4/4@0.74",
+          "v2": "Bb4/8@0.43;staccato r/8 Bb4/8@0.34;staccato r/8",
+          "va": "Gb3/8@0.44;staccato r/8 Gb3/8@0.35;staccato r/8",
+          "vc": "Eb3/8@0.44;staccato r/8 Eb3/8@0.36;staccato r/8",
+          "db": "Eb2/4@0.6 Bb1/4@0.46",
+          "bar": "Ebm"
+        },
+        {
+          "bn": "Eb4/4.@0.62;1) r/8",
+          "v2": "Bb4/16@0.31 Bb4/8@0.44;staccato Bb4/16@0.29 Bb4/8@0.35;staccato Bb4/8@0.32;staccato",
+          "va": "Gb3/16@0.3 Gb3/8@0.46;staccato Gb3/16@0.29 Gb3/8@0.39;staccato Gb3/8@0.35;staccato",
+          "vc": "Db3/16@0.29 Db3/8@0.44;staccato Db3/16@0.31 Db3/8@0.38;staccato Db3/8@0.33;staccato",
+          "db": "Db2/4.@0.61 C2/8@0.43",
+          "bar": "Ebm/Db"
+        },
+        {
+          "bn": "Bb3/4@0.54;3:2/4;(1 Db4/4@0.64 Gb4/4@0.8",
+          "v2": "Bb4/8@0.46;staccato r/8 Bb4/8@0.38;staccato r/8",
+          "va": "Eb3/8@0.44;staccato r/8 Eb3/8@0.36;staccato r/8",
+          "vc": "Cb3/8@0.42;staccato r/8 Cb3/8@0.38;staccato r/8",
+          "db": "Cb2/4@0.59 Gb2/4@0.47",
+          "bar": "Cbmaj7"
+        },
+        {
+          "bn": "F4/4.@0.66;1) r/8",
+          "v2": "D5/16@0.31 D5/8@0.46;staccato D5/16@0.3 D5/8@0.39;staccato r/8",
+          "va": "Ab3/16@0.32 Ab3/8@0.46;staccato Ab3/16@0.28 Ab3/8@0.36;staccato r/8",
+          "vc": "Bb2/16@0.32 Bb2/8@0.44;staccato Bb2/16@0.31 Bb2/8@0.39;staccato r/8",
+          "db": "Bb1/4@0.62 r/8 C2/8@0.48",
+          "bar": "Bb7"
+        },
+        {
+          "bn": "Bb3/4@0.6;3:2/4;(1 D4/4@0.7 Ab4/4@0.86",
+          "v2": "Bb4/8@0.49;staccato r/8 Bb4/8@0.4;staccato r/8",
+          "va": "F3/8@0.5;staccato r/8 F3/8@0.4;staccato r/8",
+          "vc": "D3/8@0.46;staccato r/8 D3/8@0.41;staccato r/8",
+          "db": "D2/4@0.63 F2/4@0.53",
+          "bar": "Bb7/D"
+        },
+        {
+          "bn": "Gb4/4@0.72 Ab4/8@0.74 Bb4/8@0.82",
+          "v2": "Eb5/16@0.38 Eb5/8@0.52;staccato Eb5/16@0.34 Eb5/8@0.44;staccato Eb5/8@0.39;staccato",
+          "va": "Bb3/16@0.36 Bb3/8@0.52;staccato Bb3/16@0.35 Bb3/8@0.42;staccato Bb3/8@0.4;staccato",
+          "vc": "Gb3/16@0.34 Gb3/8@0.54;staccato Gb3/16@0.36 Gb3/8@0.43;staccato Gb3/8@0.4;staccato",
+          "db": "Eb2/4@0.68 Db2/8@0.51 Cb2/8@0.53",
+          "bar": "Ebm"
+        },
+        {
+          "bn": "Cb5/4~@0.94 Cb5/16@0.94 Bb4/16@0.76 Ab4/16@0.72 Gb4/16@0.66",
+          "v2": "F4/8@0.65;staccato r/8 r/4",
+          "va": "Cb4/8@0.65;staccato r/8 r/4",
+          "vc": "Eb3/8@0.67;staccato r/8 r/4",
+          "db": "Ab1/4.@0.74 r/8",
+          "pn": "Ab1+Ab2/4.@0.49 r/8",
+          "bar": "Abm6"
+        },
+        {
+          "bn": "F4/8.@0.68 Eb4/16@0.58 D4/8.@0.54;1) r/16",
+          "v2": "Bb4/8@0.46;staccato r/16 Bb4/8@0.4;staccato r/16 Bb4/8@0.37;staccato",
+          "va": "Ab3/8@0.44;staccato r/16 Ab3/8@0.4;staccato r/16 Ab3/8@0.34;staccato",
+          "vc": "D3/8@0.46;staccato r/16 D3/8@0.36;staccato r/16 D3/8@0.37;staccato",
+          "db": "Bb1/8.@0.64 Bb1/8.@0.53 D2/8@0.54",
+          "bar": "Bb7"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': an octave up, opening to G flat",
+      "bars": [
+        {
+          "bn": "Bb4/4@0.62;3:2/4;(1 Db5/4@0.7 F5/4@0.84",
+          "v2": "Gb4/8@0.53;staccato;arco r/8 Gb4/8@0.4;staccato Gb4/8@0.35;staccato",
+          "va": "Bb3/8@0.54;staccato r/8 Bb3/8@0.42;staccato Bb3/8@0.35;staccato",
+          "vc": "Eb3/8@0.54;staccato r/8 Eb3/8@0.42;staccato Eb3/8@0.34;staccato",
+          "db": "Eb2/4@0.66 Bb1/8@0.55 D2/8@0.47",
+          "bar": "Ebm"
+        },
+        {
+          "bn": "Eb5/4.@0.72;1) r/8",
+          "vn": "r/8 Bb4/8@0.9;(1 Ab4/8@0.52 Gb4/8@0.5",
+          "v2": "Gb4/16@0.35 Gb4/8@0.53;staccato Gb4/16@0.33 Gb4/8@0.42;staccato Gb4/8@0.4;staccato",
+          "va": "Bb3/16@0.37 Bb3/8@0.5;staccato Bb3/16@0.33 Bb3/8@0.43;staccato Bb3/8@0.4;staccato",
+          "vc": "Db3/16@0.35 Db3/8@0.51;staccato Db3/16@0.32 Db3/8@0.42;staccato Db3/8@0.37;staccato",
+          "db": "Db2/4@0.67 Gb2/8@0.51 C2/8@0.49",
+          "bar": "Ebm/Db"
+        },
+        {
+          "bn": "Bb4/4@0.64;3:2/4;(1 Db5/4@0.74 Gb5/4@0.88",
+          "vn": "Eb4/4.@0.5;1) r/8",
+          "v2": "Gb4/8@0.53;staccato r/8 Gb4/8@0.43;staccato Gb4/8@0.35;staccato",
+          "va": "Eb4/8@0.53;staccato r/8 Eb4/8@0.4;staccato Eb4/8@0.33;staccato",
+          "vc": "Cb3/8@0.5;staccato r/8 Cb3/8@0.41;staccato Cb3/8@0.33;staccato",
+          "db": "Cb2/8.@0.7 Gb2/16@0.5 Cb2/4@0.57",
+          "bar": "Cbmaj7"
+        },
+        {
+          "bn": "F5/8.@0.8 Gb5/16@0.68 F5/8@0.7 D5/8@0.62;1)",
+          "v2": "Ab4/8@0.53;staccato r/8 Ab4/8@0.45;staccato r/8",
+          "va": "D4/8@0.55;staccato r/8 D4/8@0.47;staccato r/8",
+          "vc": "F3/8@0.55;staccato r/8 F3/8@0.43;staccato r/8",
+          "db": "Bb1/4@0.68 r/8 A1/8@0.56",
+          "bar": "Bb7"
+        },
+        {
+          "bn": "r/8 Cb5/8@0.7;(1 Eb5/8@0.8 Bb5/8@0.92",
+          "v2": "Gb4/8@0.74;staccato r/8 r/4",
+          "va": "Eb4/8@0.72;staccato r/8 r/4",
+          "vc": "Cb3/8@0.72;staccato r/8 r/4",
+          "db": "Ab1/4@0.74 Eb2/4@0.59",
+          "pn": "Ab1+Ab2/4@0.54 r/4",
+          "bar": "Abm7"
+        },
+        {
+          "bn": "Ab5/4~@0.95 Ab5/16@0.95 Gb5/16@0.78 F5/16@0.74 Eb5/16@0.68",
+          "v2": "F4/8@0.62;staccato r/16 F4/8@0.54;staccato r/16 F4/8@0.46;staccato",
+          "va": "Cb4/8@0.59;staccato r/16 Cb4/8@0.53;staccato r/16 Cb4/8@0.47;staccato",
+          "vc": "Ab3/8@0.58;staccato r/16 Ab3/8@0.53;staccato r/16 Ab3/8@0.49;staccato",
+          "db": "Db2/8.@0.73 Db2/8.@0.62 Ab1/8@0.62",
+          "bar": "Db7"
+        },
+        {
+          "bn": "Db5/2~@0.7",
+          "vn": "r/8 F4/8@0.86;(1 Ab4/8@0.52 Cb5/8@0.58",
+          "v2": "F4/16@0.32 F4/8@0.46;staccato F4/16@0.3 F4/8@0.36;staccato r/8",
+          "va": "Bb3/16@0.29 Bb3/8@0.42;staccato Bb3/16@0.3 Bb3/8@0.39;staccato r/8",
+          "vc": "Gb3/16@0.3 Gb3/8@0.42;staccato Gb3/16@0.31 Gb3/8@0.37;staccato r/8",
+          "db": "Gb2/4@0.58 Db2/4@0.49",
+          "bar": "Gbmaj7"
+        },
+        {
+          "bn": "Db5/8@0.7;1) r/8 r/4",
+          "vn": "Bb4/4.@0.56;1) r/8",
+          "v2": "Eb4/8@0.43;staccato r/8 r/4",
+          "va": "Bb3/8@0.44;staccato r/8 r/4",
+          "vc": "Gb3/8@0.42;staccato r/8 r/4",
+          "db": "Gb2/4@0.5 r/4",
+          "pn": "r/8 Db4/16@0.36 Gb4/16@0.36 Bb4/16@0.38 Db5/16@0.43 F5/8@0.45",
+          "bar": "Gb6"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the motif turned round, bows long",
+      "mix": {"v2": {"gainDb": -4.5}, "va": {"gainDb": -3.5}, "vc": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "vn": "r/8 Ab5/16@0.5;acciaccatura;(1 Bb5/8@0.96 F5/8@0.62 Db5/8@0.5",
+          "v2": "Db4/2@0.42;(1",
+          "va": "Bb3/2@0.42;(1",
+          "vc": "F3/4@0.46;(1 Db3/4@0.46",
+          "db": "Gb2/2@0.54",
+          "pn": "Gb2/16@0.43 Db3/16@0.33 F3/16@0.35 Bb3/16@0.36 Db4/8@0.37 r/8",
+          "bar": "Gbmaj7"
+        },
+        {
+          "vn": "Eb5/4.@0.7;1) r/8",
+          "v2": "Db4/2@0.44",
+          "va": "Bb3/2@0.42",
+          "vc": "Gb3/4.@0.5;1) r/8",
+          "db": "Eb2/2@0.55",
+          "pn": "r/8 Gb4/16@0.36 Bb4/16@0.42 Db5/16@0.4 Gb5/16@0.45 F5/8@0.39",
+          "bar": "Ebm7"
+        },
+        {
+          "bn": "r/8 Bb4/8@0.64;(1 Gb4/8@0.6 Cb4/8@0.6",
+          "v2": "Eb4/2@0.42",
+          "va": "Gb3/2@0.42",
+          "vc": "r/2",
+          "db": "Cb2/2@0.54",
+          "pn": "Cb2/16@0.44 Gb2/16@0.34 Eb3/16@0.33 Gb3/16@0.35 Bb3/8@0.39 r/8",
+          "bar": "Cbmaj7"
+        },
+        {
+          "bn": "Db4/4.@0.68;1) r/8",
+          "v2": "Gb4/4.@0.44;1) r/8",
+          "va": "Bb3/4.@0.44;1) r/8",
+          "vc": "r/8 Db3/8@0.56;(1 Eb3/8@0.52 F3/8@0.54",
+          "db": "Bb1/2@0.56",
+          "pn": "r/8 Db5/16@0.36 Gb5/16@0.44 Bb5/8@0.42 Gb5/8@0.38",
+          "bar": "Gb/Bb"
+        },
+        {
+          "bn": "r/8 Ab4/8@0.66;(1 Cb5/8@0.72 Eb5/8@0.78",
+          "v2": "Eb4/2@0.48;(1",
+          "va": "Cb4/2@0.48;(1",
+          "vc": "Gb3/2@0.56",
+          "db": "Ab1/2@0.6",
+          "pn": "Ab2/16@0.47 Eb3/16@0.38 Gb3/16@0.39 Cb4/16@0.42 Eb4/8@0.45 r/8",
+          "bar": "Abm7"
+        },
+        {
+          "bn": "Gb5/4@0.86 Eb5/8@0.74 C5/8@0.7",
+          "v2": "Eb4/2@0.54",
+          "va": "C4/2@0.54",
+          "vc": "Gb3/2@0.58",
+          "db": "A1/2@0.6",
+          "pn": "A2/16@0.49 Eb3/16@0.39 Gb3/16@0.44 C4/16@0.46 Eb4/8@0.49 r/8",
+          "bar": "Adim7"
+        },
+        {
+          "bn": "D5/4@0.76 F5/8@0.8 Ab5/8@0.88",
+          "v2": "D4/4.@0.58;1) r/8",
+          "va": "Ab3/4.@0.58;1) r/8",
+          "vc": "F3/4.@0.6;1) r/8",
+          "db": "Bb1/2@0.64",
+          "pn": "Bb1+Bb2/4.@0.49 r/8",
+          "bar": "Bb7"
+        },
+        {
+          "bn": "Gb5/8.@0.84 F5/16@0.7 D5/8@0.62;1) r/8",
+          "db": "r/4 r/8 D2/8@0.54",
+          "bar": "tempoAt=48:84,72:76 Bb7"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "Refrain: reed in thirds, cello in mirror",
+      "bars": [
+        {
+          "bn": "Gb4+Bb4/4@0.55;3:2/4;(1;chordVel=0.76 Bb4+Db5/4@0.6;chordVel=0.84 Db5+F5/4@0.67;chordVel=0.93",
+          "v2": "Gb4/8@0.66;staccato r/8 Gb4/8@0.54;staccato Gb4/8@0.44;staccato",
+          "va": "Eb4/8@0.64;staccato r/8 Eb4/8@0.54;staccato Eb4/8@0.46;staccato",
+          "vc": "Bb3/4@0.74;3:2/4;(1 F3/4@0.7 Db3/4@0.7",
+          "db": "Eb2/4@0.8 Bb1/8@0.66 Eb2/8@0.62",
+          "pn": "Eb1+Eb2/4@0.64 r/4",
+          "bar": "tempo=93 Ebm"
+        },
+        {
+          "bn": "Gb4+Eb5/4.@0.6;1);chordVel=0.84 r/8",
+          "vn": "r/8 Ab5/16@0.6;acciaccatura;(1 Bb5/8@0.98 F5/8@0.72 Db5/8@0.58",
+          "v2": "Gb4/16@0.46 Gb4/8@0.66;staccato Gb4/16@0.42 Gb4/8@0.55;staccato Gb4/8@0.48;staccato",
+          "va": "Bb3/16@0.47 Bb3/8@0.66;staccato Bb3/16@0.42 Bb3/8@0.57;staccato Bb3/8@0.49;staccato",
+          "vc": "Eb3/4.@0.72;1) r/8",
+          "db": "Db2/4@0.76 Gb2/8@0.59 C2/8@0.61",
+          "bar": "Ebm/Db"
+        },
+        {
+          "bn": "Gb4+Bb4/4@0.56;3:2/4;(1;chordVel=0.78 Bb4+Db5/4@0.62;chordVel=0.86 Eb5+Gb5/4@0.68;chordVel=0.95",
+          "vn": "Eb5/4.@0.68;1) r/8",
+          "v2": "Gb4/8@0.67;staccato r/8 Gb4/8@0.55;staccato Gb4/8@0.44;staccato",
+          "va": "Eb4/8@0.67;staccato r/8 Eb4/8@0.52;staccato Eb4/8@0.46;staccato",
+          "vc": "Bb3/4@0.76;3:2/4;(1 Gb3/4@0.72 Cb3/4@0.72",
+          "db": "Cb2/8.@0.79 Gb2/16@0.58 Cb2/4@0.67",
+          "pn": "Cb1+Cb2/4@0.62 r/4",
+          "bar": "Cbmaj7"
+        },
+        {
+          "bn": "D5+F5/4.@0.62;1);chordVel=0.86 r/8",
+          "vn": "r/8 Bb5/8@0.98;(1 Ab5/8@0.76 F5/8@0.7",
+          "v2": "Ab4/16@0.46 Ab4/8@0.68;staccato Ab4/16@0.47 Ab4/8@0.56;staccato Ab4/8@0.49;staccato",
+          "va": "D4/16@0.49 D4/8@0.69;staccato D4/16@0.43 D4/8@0.56;staccato D4/8@0.5;staccato",
+          "vc": "Bb2/4.@0.74;1) r/8",
+          "db": "Bb1/4@0.79 F2/8@0.65 C2/8@0.6",
+          "bar": "Bb7"
+        },
+        {
+          "bn": "r/8 F4+Bb4/8@0.58;(1;chordVel=0.8 Ab4+D5/8@0.63;chordVel=0.88 F5+Ab5/8@0.68;chordVel=0.95",
+          "vn": "D5/4.@0.72;1) r/8",
+          "v2": "Bb4/8@0.83;staccato r/8 r/4",
+          "va": "F4/8@0.8;staccato r/8 r/4",
+          "vc": "D3/8@0.8;staccato r/8 r/4",
+          "db": "D2/4@0.8 F2/4@0.67",
+          "pn": "D2+D3/4@0.59 r/4",
+          "bar": "Bb7/D"
+        },
+        {
+          "bn": "Eb5+Gb5/4@0.62;chordVel=0.86 F5+Ab5/8@0.63;chordVel=0.88 Gb5+Bb5/8@0.67;chordVel=0.93",
+          "v2": "Bb4/16@0.54 Bb4/8@0.74;staccato Bb4/16@0.49 Bb4/8@0.6;staccato Bb4/8@0.55;staccato",
+          "va": "Eb4/16@0.53 Eb4/8@0.76;staccato Eb4/16@0.5 Eb4/8@0.62;staccato Eb4/8@0.53;staccato",
+          "vc": "Bb3/16@0.52 Bb3/8@0.75;staccato Bb3/16@0.51 Bb3/8@0.6;staccato Bb3/8@0.55;staccato",
+          "db": "Gb2/4@0.8 Gb1/8@0.73 G1/8@0.77",
+          "bar": "Ebm/Gb"
+        },
+        {
+          "bn": "Eb5+Cb6/4~@0.72;chordVel=0.98 Eb5+Cb6/16@0.72;chordVel=0.98 Bb5/16@0.88 Ab5/16@0.84 Gb5/16@0.8",
+          "vn": "r/8 Ab5/4.@0.8;(1",
+          "v2": "F4/8@0.91;staccato r/8 r/4",
+          "va": "Cb4/8@0.89;staccato r/8 r/4",
+          "vc": "Eb3/4.@0.76 r/8",
+          "db": "Ab1/4.@0.88 r/8",
+          "pn": "Ab1+Ab2/4.@0.71 r/8",
+          "bar": "Abm6"
+        },
+        {
+          "bn": "F5/8.@0.8 Eb5/16@0.68 D5/4@0.66",
+          "vn": "Ab5/4.@0.66;1) r/8",
+          "v2": "Ab4/8@0.52;staccato r/16 Ab4/8@0.44;staccato r/16 Ab4/8@0.43;staccato",
+          "va": "D4/8@0.56;staccato r/16 D4/8@0.45;staccato r/16 D4/8@0.42;staccato",
+          "vc": "F3/8@0.53;staccato r/16 F3/8@0.47;staccato r/16 F3/8@0.44;staccato",
+          "db": "Bb1/8.@0.73 Bb1/8.@0.61 Bb1/8@0.53",
+          "bar": "tempoAt=48:86 Bb7"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: folded away",
+      "mix": {"v2": {"gainDb": -5}},
+      "bars": [
+        {
+          "bn": "Eb5/4.@0.6;1) r/8",
+          "v2": "Gb4/8@0.38;staccato;pizz r/8 Gb4/8@0.32;staccato r/8",
+          "va": "Eb4/8@0.38;staccato r/8 Eb4/8@0.33;staccato r/8",
+          "vc": "Bb3/8@0.4;staccato r/8 Bb3/8@0.31;staccato r/8",
+          "db": "Cb2/4@0.54 Gb1/4@0.45",
+          "bar": "tempo=90 Cbmaj7"
+        },
+        {
+          "vn": "r/8 Ab5/8@0.86;(1 F5/8@0.54 Cb5/8@0.5",
+          "v2": "F4/8@0.39;staccato r/8 r/4",
+          "va": "Cb4/8@0.42;staccato r/8 r/4",
+          "vc": "Eb3/8@0.39;staccato r/8 r/4",
+          "db": "Ab1/4.@0.54 r/8",
+          "bar": "tempo=86 Abm6"
+        },
+        {
+          "bn": "Bb3/4@0.48;3:2/4;(1 D4/4@0.52 F4/4@0.6",
+          "vn": "Bb4/4.@0.46;1) r/8",
+          "v2": "r/4 Ab4/8@0.28;staccato r/8",
+          "va": "r/4 D4/8@0.29;staccato r/8",
+          "vc": "r/4 F3/8@0.28;staccato r/8",
+          "db": "Bb1/4@0.48 r/4",
+          "bar": "tempo=80 tempoAt=48:70 Bb7"
+        },
+        {
+          "bn": "Eb4/2@0.52;1)",
+          "v2": "r/4 Gb4/8@0.37;staccato r/8",
+          "va": "r/4 Bb3/8@0.39;staccato r/8",
+          "vc": "Eb2/2@0.5",
+          "db": "Eb2/2@0.58",
+          "bar": "tempo=66 Ebm"
+        }
+      ]
+    }
+  ]
+}

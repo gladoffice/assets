@@ -1,0 +1,239 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Porcelain Nest",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 63, "key": "Db major", "timeSig": [3, 4]},
+  "seed": 63004,
+  "form": ["cradle", "window", "nest"],
+  "tracks": [
+    {"id": "chimes", "name": "Main melody: glass chimes", "kind": "notes", "instrument": {"preset": "bell", "params": {"index": 2.1, "indexDecay": 3.2, "decay": 0.95, "release": 0.8}}, "mix": {"gainDb": 7.141, "pan": 0.08, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "flute", "name": "Wooden flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.06, "release": 0.22, "brightness": 0.36, "breath": 0.18, "chiff": 0.12, "vibratoDepth": 8, "vibratoRate": 4.6}}, "mix": {"gainDb": 1.641, "pan": -0.2, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "box", "name": "Music box", "kind": "notes", "instrument": {"preset": "musicBox", "params": {"brightness": 0.35, "decay": 0.9, "release": 0.4}}, "mix": {"gainDb": 4.141, "pan": 0.36, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.36, "decay": 0.9, "release": 0.4}}, "mix": {"gainDb": -2.359, "pan": 0.24, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "strings", "name": "Velvet strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.26, "release": 0.9, "vibrato": 9, "players": 7, "spread": 7}}, "mix": {"gainDb": -2.359, "pan": -0.1, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "alto"},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.36, "release": 0.6, "vibrato": 9}}, "mix": {"gainDb": 2.641, "pan": -0.02, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.3, "preDelayMs": 22, "damping": 0.6, "wet": 0.24},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "cradle",
+      "name": "The cradle: chimes lead, flute answers",
+      "bars": [
+        {
+          "chimes": "Eb5/8@0.58;(1 Db5/8@0.44 Ab5/2@0.66;1)",
+          "flute": "r/2 Ab4/8@0.4;(1 C5/8@0.47",
+          "harp": "Db3/8@0.56 Ab3/8@0.36 F4/8@0.44 Ab3/8@0.32 F4/8@0.4 Ab3/8@0.3",
+          "cello": "Db2/2.@0.42",
+          "bar": "Dbadd9"
+        },
+        {
+          "chimes": "Eb5/8@0.56;(1 Db5/8@0.45 Bb5/2@0.71;1)",
+          "flute": "Bb4/4@0.42;1) r/4 C5/8@0.48;(1 Bb4/8@0.42",
+          "harp": "Gb2/8@0.56 Db3/8@0.38 Bb3/8@0.42 F4/8@0.46 Bb3/8@0.34 r/8",
+          "cello": "Gb2/2@0.45 Ab2/4@0.4",
+          "bar": "Gbmaj9"
+        },
+        {
+          "chimes": "Eb5/8@0.6;(1 Db5/8@0.5 Db6/4.@0.8 C6/8@0.6;1)",
+          "flute": "Ab4/2@0.46 Bb4/8@0.48 C5/8@0.53",
+          "harp": "Bb2/8@0.58 F3/8@0.38 Db4/8@0.47 F3/8@0.34 Db4/8@0.42 F3/8@0.32",
+          "strings": "Ab3+C4+F4/2.@0.4;words=dolce",
+          "cello": "Bb2/2@0.5 F2/4@0.42",
+          "bar": "Bbm9"
+        },
+        {
+          "chimes": "Bb5/4@0.66;(1 Ab5/8@0.56 F5/8@0.48 Eb5/4@0.42;1)",
+          "flute": "Db5/2@0.56 C5/4@0.44;1)",
+          "harp": "Ab2/8@0.52 Gb3/8@0.36 Db4/8@0.42 Gb3/8@0.32 C4/4@0.38",
+          "strings": "Gb3+Bb3+Db4/2@0.46 Gb3+C4+Eb4/4@0.38",
+          "cello": "Ab2/4@0.5 Eb3/4@0.46 C3/8@0.42 Ab2/8@0.38",
+          "bar": "Ab9sus4 Ab7@3"
+        },
+        {
+          "chimes": "Eb5/8@0.62;(1 Db5/8@0.48 Ab5/4.@0.72 Bb5/8@0.6",
+          "box": "r/8 r/8 F6/8@0.42 Ab6/8@0.5 F6/8@0.38 Ab6/8@0.46",
+          "harp": "F2/8@0.56 Db3/8@0.38 Ab3/8@0.42 Eb4/8@0.46 Db4/8@0.38 Ab3/8@0.34",
+          "strings": "Ab3+Db4+F4/2.@0.46",
+          "cello": "F2/2.@0.5",
+          "bar": "Dbadd9/F"
+        },
+        {
+          "chimes": "C6/8@0.7 Bb5/8@0.6 F6/2@0.86;1)",
+          "flute": "r/2 Db5/8@0.5;(1 F5/8@0.57",
+          "box": "r/8 r/8 r/8 r/8 Bb6/8@0.42 Db7/8@0.48",
+          "harp": "Gb2/8@0.6 Db3/8@0.42 F3/8@0.44 Bb3/8@0.5 Db4/4@0.46",
+          "strings": "Bb3+Db4+F4/2@0.54 Bb3+Db4+Ab4/4@0.5",
+          "cello": "Gb2/2@0.56 Db3/8@0.46 Gb2/8@0.44",
+          "bar": "Gbmaj9"
+        },
+        {
+          "chimes": "Eb6/4@0.74;(1 Db6/8@0.64 Bb5/8@0.55 Ab5/4@0.5;1)",
+          "flute": "Gb5/2@0.6 F5/4@0.48;1)",
+          "harp": "Eb2/8@0.54 Bb2/8@0.38 Gb3/8@0.42 Db4/8@0.44 Ab2/8@0.42 C4/8@0.38",
+          "strings": "Bb3+Db4+Gb4/2@0.5 Gb3+C4+F4/4@0.42",
+          "cello": "Eb2/2@0.54 Ab2/4@0.48",
+          "bar": "Ebm9 Ab13@3"
+        },
+        {
+          "chimes": "F5/8@0.54;(1 Eb5/8@0.45 Db5/2@0.52;1)",
+          "box": "r/4 Ab6/8@0.44 F6/8@0.38 Db6/4@0.34",
+          "harp": "Bb2/8@0.48 F3/8@0.34 Ab3/8@0.38 Db4/8@0.42 r/4",
+          "strings": "Ab3+Db4+F4/2.@0.4",
+          "cello": "Bb2/4@0.48 F3/4@0.44 Bb2/4@0.4",
+          "bar": "Bbm7"
+        }
+      ]
+    },
+    {
+      "id": "window",
+      "name": "Window light: flute leads",
+      "mix": {"chimes": {"gainDb": -3}},
+      "bars": [
+        {
+          "chimes": "r/2 D#6/8@0.36 C#6/8@0.32",
+          "flute": "D#5/8@0.56;(1 C#5/8@0.47 G#5/2@0.68;1)",
+          "harp": "A2/16@0.56 E3/16@0.34 B3/16@0.36 C#4/16@0.4 E4/16@0.44 G#4/16@0.48 E4/16@0.38 C#4/16@0.34 B3/16@0.38 C#4/16@0.34 E4/16@0.36 B3/16@0.3",
+          "strings": "G#3+C#4+E4/2.@0.44",
+          "cello": "A2/4@0.52 E3/4@0.48 G#3/4@0.5",
+          "bar": "key={A major} Amaj9"
+        },
+        {
+          "chimes": "r/2 G#6/8@0.38 F#6/8@0.32",
+          "flute": "D#5/8@0.58;(1 C#5/8@0.5 B5/2@0.76;1)",
+          "harp": "G#2/16@0.54 E3/16@0.34 G#3/16@0.38 B3/16@0.4 E4/16@0.44 G#4/16@0.46 B4/16@0.48 G#4/16@0.36 E4/8@0.36 B3/8@0.32",
+          "strings": "G#3+B3+E4/2@0.5 B3+E4+G#4/4@0.5",
+          "cello": "G#2/2@0.54 B2/4@0.48",
+          "bar": "E/G#"
+        },
+        {
+          "flute": "A5/4@0.7;(1 G#5/8@0.6 F#5/8@0.55 E5/8@0.5 C#5/8@0.45",
+          "harp": "F#2/16@0.56 C#3/16@0.34 G#3/16@0.38 A3/16@0.38 C#4/16@0.42 E4/16@0.44 A4/16@0.48 E4/16@0.4 C#4/16@0.36 A3/16@0.34 G#3/16@0.32 C#3/16@0.3",
+          "strings": "A3+C#4+G#4/2.@0.5",
+          "cello": "F#2/4@0.54 C#3/4@0.5 A3/4@0.52",
+          "bar": "F#m9"
+        },
+        {
+          "chimes": "r/4 C#6/4@0.38 B5/4@0.34",
+          "flute": "F#5/2@0.62 F5/4@0.52;1)",
+          "harp": "C#3+G#3+B3+F#4/2@0.46;arp=up r/4",
+          "strings": "G#3+B3+F#4/2@0.48 G#3+B3+F4/4@0.42",
+          "cello": "C#3/2@0.52 C#2/4@0.46",
+          "bar": "C#7sus4 C#7@3"
+        },
+        {
+          "chimes": "r/2 F6/8@0.42 Eb6/8@0.36",
+          "flute": "F5/8@0.6;(1 Eb5/8@0.52 Bb5/4.@0.74 C6/8@0.68",
+          "harp": "Gb2/16@0.58 Db3/16@0.36 F3/16@0.4 Bb3/16@0.42 Db4/16@0.46 F4/16@0.5 Bb4/16@0.54 F4/16@0.42 Db4/16@0.4 Bb3/16@0.38 F3/16@0.34 Bb3/16@0.36",
+          "strings": "Bb3+Db4+F4/2.@0.54",
+          "cello": "Gb2/4@0.58 Db3/4@0.54 Bb3/4@0.58",
+          "bar": "key={Db major} Gbmaj7"
+        },
+        {
+          "flute": "Db6/4.@0.8 C6/8@0.68 Ab5/4@0.6;1)",
+          "harp": "Bb2/16@0.58 F3/16@0.38 Ab3/16@0.42 C4/16@0.44 Db4/16@0.48 F4/16@0.5 Ab4/16@0.54 C5/16@0.58 Ab4/8@0.44 F4/8@0.38",
+          "strings": "C4+F4+Ab4/2@0.58 Db4+F4+Ab4/4@0.58",
+          "cello": "Bb2/4.@0.6 C3/8@0.54 Db3/4@0.58",
+          "bar": "Bbm9"
+        },
+        {
+          "chimes": "r/4 Bb5+F6/2@0.4",
+          "flute": "Bb5/8@0.7;(1 Ab5/8@0.62 F6/4.@0.92 Eb6/8@0.78",
+          "harp": "Eb3/16@0.62 Bb3/16@0.42 Db4/16@0.46 Gb4/16@0.5 Bb4/16@0.54 Db5/16@0.58 F5/16@0.62 Db5/16@0.5 Bb4/16@0.46 Gb4/16@0.42 Db4/16@0.38 Bb3/16@0.36",
+          "strings": "Db4+Gb4+Bb4/2.@0.66",
+          "cello": "Eb3/2@0.66 Gb3/4@0.62",
+          "bar": "Ebm9"
+        },
+        {
+          "flute": "Db6/4@0.76 C6/8@0.62 Bb5/8@0.55 Ab5/4@0.46;1)",
+          "harp": "Ab2+Eb3+Gb3+Db4/4@0.46;arp=up r/2",
+          "strings": "Db4+Gb4+Bb4/2@0.54 C4+Gb4/4@0.42",
+          "cello": "Ab2/2@0.56 r/4",
+          "bar": "tempoAt=96:60,120:57 Ab13sus4 Ab7@3"
+        }
+      ]
+    },
+    {
+      "id": "nest",
+      "name": "The nest: chimes and flute rock together",
+      "bars": [
+        {
+          "chimes": "Eb5/8@0.62;(1 Db5/8@0.5 Ab5/2@0.72;1)",
+          "flute": "r/4 Eb5/8@0.46;(1 Db5/8@0.42 F5/4@0.54;1)",
+          "harp": "Db3/8@0.56 Ab3/8@0.36 Eb4/8@0.42 Ab3/8@0.32 F4/8@0.42 Ab3/8@0.3",
+          "strings": "F3+Ab3+Eb4/2.@0.42",
+          "cello": "Db2/2.@0.52",
+          "bar": "tempo=63 Dbadd9"
+        },
+        {
+          "chimes": "Eb5/8@0.62;(1 Db5/8@0.52 Bb5/2@0.77;1)",
+          "flute": "r/4 Eb5/8@0.48;(1 Db5/8@0.44 Gb5/4@0.58;1)",
+          "harp": "Gb2/8@0.56 Db3/8@0.38 Bb3/8@0.42 Db3/8@0.34 F4/8@0.46 Bb3/8@0.34",
+          "strings": "F3+Bb3+Db4/2.@0.46",
+          "cello": "Gb2/2@0.52 Ab2/4@0.5",
+          "bar": "Gbmaj9"
+        },
+        {
+          "chimes": "Eb5/8@0.66;(1 Db5/8@0.56 Db6/4.@0.86 B5/8@0.66;1)",
+          "flute": "r/4 E5/8@0.52;(1 Db5/8@0.46 Ab5/4@0.62;1)",
+          "box": "r/4 E6+Ab6/4@0.4 B6/8@0.44 E6/8@0.36",
+          "harp": "A2+E3+Ab3+Db4/4@0.5;arp=up r/4 E4/8@0.4 Ab3/8@0.34",
+          "strings": "Ab3+Db4+E4/2.@0.54",
+          "cello": "A2/2.@0.58",
+          "bar": "Amaj9"
+        },
+        {
+          "chimes": "Bb5/4@0.7;(1 Ab5/8@0.6 F5/8@0.52 Eb5/4@0.46;1)",
+          "flute": "Gb5/4@0.58;(1 F5/8@0.5 Db5/8@0.46 C5/4@0.42;1)",
+          "harp": "Ab2/8@0.52 Gb3/8@0.36 Bb3/8@0.4 Eb4/8@0.44 C4/4@0.36",
+          "strings": "Gb3+Bb3+Eb4/2@0.46 Gb3+C4+Eb4/4@0.38",
+          "cello": "Ab2/2@0.52 Gb2/4@0.46",
+          "bar": "Ab9sus4 Ab7@3"
+        },
+        {
+          "chimes": "Eb5/8@0.6;(1 Db5/8@0.48 Ab5/4.@0.7 Bb5/8@0.6",
+          "flute": "Ab4/2.@0.44",
+          "box": "r/8 r/8 F6/8@0.4 Ab6/8@0.47 F6/8@0.36 Ab6/8@0.43",
+          "harp": "F2/8@0.54 Db3/8@0.36 Ab3/8@0.4 Db4/8@0.42 F4/8@0.44 Db4/8@0.34",
+          "strings": "Ab3+Db4+Eb4/2@0.44 Ab3+Db4+F4/4@0.46",
+          "cello": "F2/2.@0.52",
+          "bar": "Dbadd9/F"
+        },
+        {
+          "chimes": "C6/8@0.68 Bb5/8@0.58 F6/2@0.82;1)",
+          "flute": "r/4 Db5/8@0.48;(1 F5/8@0.54 Bb5/4@0.62;1)",
+          "harp": "Gb2/8@0.56 Db3/8@0.4 F3/8@0.42 Bb3/8@0.46 r/4",
+          "strings": "Bb3+Db4+F4/2.@0.5",
+          "cello": "Gb2/2@0.54 Bb2/8@0.46 Db3/8@0.48",
+          "bar": "Gbmaj9"
+        },
+        {
+          "chimes": "Eb6/4@0.68;(1 Db6/8@0.58 Bb5/8@0.5 Ab5/4@0.45;1)",
+          "flute": "Gb5/4@0.52;(1 F5/8@0.46 Db5/8@0.42 C5/4@0.38",
+          "harp": "Eb2/8@0.48 Bb2/8@0.34 Gb3/8@0.38 Db4/8@0.4 Ab2/8@0.38 Gb3/8@0.32",
+          "strings": "Bb3+Db4+Gb4/2@0.44 Gb3+C4+F4/4@0.37",
+          "cello": "Eb2/2@0.5 Ab2/4@0.44",
+          "bar": "Ebm9 Ab13@3"
+        },
+        {
+          "chimes": "F5/8@0.48;(1 Eb5/8@0.4 Db5/2@0.46;1)",
+          "flute": "Ab4/2@0.38;1) r/4",
+          "box": "r/4 Eb6/8@0.38;(1 Db6/8@0.32 Ab6/4@0.4;1)",
+          "harp": "Db3/8@0.44 Ab3/8@0.32 F4/8@0.36 Ab3/8@0.28 r/4",
+          "strings": "F3+Ab3+Db4/2@0.36 Gb3+Bb3+Db4/4@0.3",
+          "cello": "Db2/2@0.44 Ab2/4@0.36",
+          "bar": "Dbadd9 Ab9sus4@3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Ashwood Current",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 111, "key": "C# minor", "timeSig": [6, 8]},
+  "seed": 101222,
+  "form": ["a1", "b", "a2", "c", "a3", "end"],
+  "tracks": [
+    {"id": "harp", "name": "Main melody: Wire harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.58, "decay": 2.5, "release": 0.48, "pluckPosition": 0.22}}, "mix": {"gainDb": 6.739, "pan": -0.06, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "low", "name": "Wire harp, left hand", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.46, "decay": 2.2, "release": 0.6, "pluckPosition": 0.18}}, "mix": {"gainDb": 1.239, "pan": -0.2, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "flute", "name": "Low flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.04, "release": 0.14, "brightness": 0.34, "embouchure": 1, "breath": 0.18, "chiff": 0.18, "vibratoDepth": 6, "vibratoRate": 4.6}}, "mix": {"gainDb": 5.739, "pan": 0.12, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "guitar", "name": "Acoustic guitar", "kind": "notes", "instrument": {"preset": "steelGuitar", "params": {"brightness": 0.4, "decay": 1.2, "release": 0.28, "pluckPosition": 0.14}}, "mix": {"gainDb": 0.239, "pan": 0.34, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.34, "release": 0.35, "vibrato": 9, "vibratoDelay": 0.35}}, "mix": {"gainDb": 2.239, "pan": -0.32, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "drum", "name": "Soft frame drum", "kind": "notes", "instrument": {"preset": "cajon", "params": {"pitch": 92, "decay": 0.8, "brightness": 0.32, "buzz": 0.05, "body": 0.6}}, "mix": {"gainDb": 3.739, "pan": 0.05, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.1, "preDelayMs": 20, "damping": 0.5, "wet": 0.24},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "a1",
+      "name": "Refrain: the wire harp alone",
+      "bars": [
+        {
+          "harp": "G#5/4.@0.672 F#5/8@0.343 E5/8@0.208 C#5/8@0.239",
+          "low": "C#3/8@0.329;pedal=change G#3/8@0.215 C#4/8@0.216 E4/4.@0.266",
+          "guitar": "r/2.;pedal=up",
+          "bar": "C#m"
+        },
+        {
+          "harp": "A#4/4@0.437 B4/8@0.307 C#5/4.@0.288",
+          "low": "C#3/4.@0.264;pedal=change F#3/8@0.166 A#3/8@0.24 F#4/8@0.31",
+          "guitar": "r/2.;pedal=up",
+          "bar": "F#/C#"
+        },
+        {
+          "harp": "F#5/4.@0.509 E5/8@0.216 D#5/8@0.264 B4/8@0.301",
+          "low": "B2/8@0.456;pedal=change F#3/8@0.181 B3/8@0.285 D#4/4.@0.254",
+          "guitar": "r/2.;pedal=up",
+          "bar": "B"
+        },
+        {
+          "harp": "G#4/2.@0.378",
+          "low": "E3/8@0.31;pedal=change B3/8@0.266 E4/8@0.266 F#4/8@0.371 E4/8@0.239 B3/8@0.234",
+          "guitar": "r/2.;pedal=up",
+          "bar": "E"
+        },
+        {
+          "harp": "G#5/4.@0.777 F#5/8@0.4 E5/8@0.239 C#5/8@0.276",
+          "low": "C#3/8@0.354;pedal=change G#3/8@0.235 E4/8@0.283 G#3/4.@0.215",
+          "guitar": "r/2.;pedal=up",
+          "bar": "C#m"
+        },
+        {
+          "harp": "A#4+A#5/4.@0.402;chordVel=0.361 G#5/8@0.716 F#5/8@0.464 E5/8@0.247",
+          "low": "A#2/8@0.455;pedal=change F#3/8@0.243 C#4/8@0.283 F#4/4.@0.361",
+          "guitar": "r/2.;pedal=up",
+          "bar": "F#/A#"
+        },
+        {
+          "harp": "D#5/4.@0.373 B4/4@0.321 D#5/8@0.293",
+          "low": "B2/8@0.44;pedal=change F#3/8@0.181 B3/8@0.295 G#2/8@0.253 D#3/8@0.15 F#3/8@0.189",
+          "guitar": "r/2.;pedal=up",
+          "bar": "B G#m7@4"
+        },
+        {
+          "harp": "D#5/16@0.147;acciaccatura C#5/2.@0.264",
+          "low": "C#3/8@0.264;pedal=change G#3/8@0.186 C#4/8@0.197 E4/4.@0.192",
+          "flute": "r/4. C#4/4@0.291 D#4/8@0.322",
+          "guitar": "r/2.;pedal=up",
+          "bar": "tempo=106 C#m"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "First episode: the low flute turns the idea upside down",
+      "bars": [
+        {
+          "low": "r/2.;pedal=up",
+          "flute": "E4/4.@0.5;(1 F#4/8@0.407 G#4/8@0.469 B4/8@0.533;1)",
+          "guitar": "E2/4@0.402;pedal=change B2/8@0.249 G#3/4@0.254 B3/8@0.266",
+          "bar": "tempo=111 E"
+        },
+        {
+          "low": "r/4.;pedal=change F#4/8@0.202 C#5/8@0.15 F#5/8@0.207",
+          "flute": "A#4/2@0.677 G#4/8@0.499;(1 F#4/8@0.428;1)",
+          "guitar": "E2/4.@0.333;pedal=change A#3/8@0.23 C#4/8@0.391 A#3/8@0.184",
+          "bar": "F#/E"
+        },
+        {
+          "low": "r/2.;pedal=up",
+          "flute": "B4/16@0.271;acciaccatura G#4/4.@0.509 B4/4@0.561;(1 D#5/8@0.658;1)",
+          "guitar": "G#2/4@0.302;pedal=change D#3/8@0.442 B3/4@0.339 D#3/8@0.39",
+          "cello": "G#2/2.@0.335",
+          "bar": "G#m7"
+        },
+        {
+          "harp": "r/4. F#5/8@0.289 E5/8@0.176 C#5/8@0.198",
+          "low": "r/2.;pedal=up",
+          "flute": "C#5/2@0.688 r/4",
+          "guitar": "F#2/4@0.395;pedal=change C#3/8@0.432 A#3/4.@0.257",
+          "cello": "F#2/4.@0.319 A#2/4@0.409;(1 C#3/8@0.431;1)",
+          "bar": "F#"
+        },
+        {
+          "harp": "B4/4.@0.213 r/4.",
+          "low": "C#3/8@0.264;pedal=change G#3/8@0.204 E4/8@0.248 B3/4.@0.245",
+          "flute": "E5/4.@0.8 D#5/8@0.646;(1 C#5/8@0.598 B4/8@0.519;1)",
+          "guitar": "C#3/4.@0.544;pedal=change G#3+B3/4@0.164;chordVel=0.227 C#4/8@0.301",
+          "cello": "E3/2.@0.456",
+          "bar": "C#m7"
+        },
+        {
+          "low": "A#2/8@0.287;pedal=change F#3/8@0.166 C#4/8@0.206 E4/4.@0.192",
+          "flute": "A#4/4@0.603 C#5/8@0.622;(1 F#4/4.@0.453;1)",
+          "guitar": "A#2/4@0.302;pedal=change F#3/8@0.352 A#3/4.@0.239",
+          "cello": "F#3/4.@0.399 A#3/4.@0.38",
+          "bar": "F#/A#"
+        },
+        {
+          "low": "r/2.;pedal=up",
+          "flute": "A#4/16@0.275;acciaccatura G#4/4@0.499 F#4/8@0.428;(1 E4/4@0.409 D#4/8@0.363;1)",
+          "guitar": "B2/4@0.383;pedal=change G#3/8@0.191 F#3/8@0.393 B3/8@0.287 D#4/8@0.305",
+          "cello": "B2/2.@0.4",
+          "bar": "E/B B@4"
+        },
+        {
+          "harp": "r/4. G#4/8@0.28 B4/8@0.321 D#5/8@0.331",
+          "low": "r/2.;pedal=up",
+          "flute": "C#4/2@0.373 r/4",
+          "guitar": "C#3+G#3+C#4/2.@0.378;pedal=change;arp=up;chordVel=0.163,0.272",
+          "cello": "C#3/2.@0.319",
+          "bar": "C#m"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "Refrain with guitar, cello and drum; its bass slides to A natural",
+      "bars": [
+        {
+          "harp": "A#5/16@0.21;acciaccatura G#5/4.@0.8 F#5/8@0.414 E5/8@0.239 C#5/8@0.264",
+          "low": "C#3+G#3/4.@0.226;pedal=change;chordVel=0.261 E4/4.@0.23",
+          "guitar": "C#3/4@0.578;pedal=change G#3/8@0.183 C#4/4@0.422 G#3/8@0.168",
+          "cello": "C#3/2.@0.389",
+          "drum": "B#1/4.@0.46 F#2/8@0.18 F#2/8@0.13 B#1/8@0.28",
+          "bar": "C#m"
+        },
+        {
+          "harp": "A#4/4@0.455 C#5/8@0.288 E5/4.@0.296",
+          "low": "C#3/4.@0.247;pedal=change F#3+A#3/4.@0.162;chordVel=0.193",
+          "guitar": "C#3/4@0.528;pedal=change A#3/8@0.2 C#4/8@0.358 A#3/8@0.192 F#3/8@0.311",
+          "cello": "C#3/4.@0.367 F#3/4.@0.36",
+          "drum": "B#1/4@0.5 F#2/8@0.2 B#1/8@0.3 F#2/8@0.14 F#2/8@0.24",
+          "bar": "F#7/C#"
+        },
+        {
+          "harp": "F#5/4.@0.586 E5/8@0.247 D#5/8@0.293 B4/8@0.331",
+          "low": "B2+F#3/4.@0.283;pedal=change;chordVel=0.216 D#4/4.@0.226",
+          "guitar": "B2/4@0.462;pedal=change F#3/8@0.352 B3/4@0.339 D#4/8@0.305",
+          "cello": "B2/2.@0.4",
+          "drum": "B#1/4@0.48 F#2/8@0.22 r/8 F#2/8@0.2 B#1/8@0.32",
+          "bar": "B"
+        },
+        {
+          "harp": "G#4/4.@0.411 r/4.",
+          "low": "E3/8@0.278;pedal=change B3/8@0.245 E4/8@0.23 r/4.",
+          "guitar": "E2/4.@0.38;pedal=change G#3+B3/4@0.164;chordVel=0.227 B2/8@0.226",
+          "cello": "E3/4@0.493 F#3/8@0.493;(1 G#3/4.@0.599;1)",
+          "drum": "B#1/4@0.5 F#2/8@0.2 B#1/8@0.3 F#2/8@0.14 F#2/8@0.24",
+          "bar": "E"
+        },
+        {
+          "harp": "G#5/4.@0.8 F#5/8@0.427 G#5/8@0.672 A#5/8@0.4",
+          "low": "C#3/8@0.311;pedal=change G#3/8@0.225 B3/8@0.304 E4/4.@0.248",
+          "guitar": "C#3/4@0.578;pedal=change G#3/8@0.199 B3/4@0.339 C#4/8@0.323",
+          "cello": "C#3/2.@0.431",
+          "drum": "B#1/4@0.48 F#2/8@0.22 r/8 F#2/8@0.2 B#1/8@0.32",
+          "bar": "C#m7"
+        },
+        {
+          "harp": "B4+B5/4.@0.418;chordVel=0.369 A#5/8@0.39 G#5/8@0.643 F#5/8@0.414",
+          "low": "B2/8@0.486;pedal=change G#3/8@0.263 D#4/8@0.305 G#4/4.@0.292",
+          "guitar": "B2/4@0.499;pedal=change G#3/8@0.218 B3/8@0.339 D#4/8@0.341 B3/8@0.255",
+          "cello": "B2/2.@0.504",
+          "drum": "B#1/8@0.58 F#2/8@0.15 F#2/8@0.27 B#1/8@0.4 F#2/8@0.15 F#2/8@0.3",
+          "bar": "G#m/B"
+        },
+        {
+          "harp": "E5/4.@0.309 C#5/4@0.276 D#5/8@0.331",
+          "low": "A#2/8@0.4;pedal=change F#3/8@0.215 C#4/8@0.243 A#3/4.@0.229",
+          "guitar": "A#2/4@0.317;pedal=change F#3/8@0.366 A#3/4.@0.23",
+          "cello": "A#2/2.@0.527",
+          "drum": "B#1/4.@0.46 F#2/8@0.18 F#2/8@0.13 B#1/8@0.28",
+          "bar": "F#/A#"
+        },
+        {
+          "harp": "C#5/2.@0.299",
+          "low": "A2/8@0.348;pedal=change E3/8@0.212 G#3/8@0.244 C#4/4.@0.182",
+          "flute": "r/2 G#4/8@0.357;(1 B4/8@0.404;1)",
+          "guitar": "A2+E3+G#3+C#4/2.@0.137;pedal=change;arp=up;chordVel=0.336,0.157,0.261",
+          "cello": "A2/2.@0.509",
+          "drum": "B#1/4.@0.4 r/4.",
+          "bar": "Amaj7"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "Second episode: A natural, flute and cello, the harp only bells",
+      "mix": {"cello": {"gainDb": 1}},
+      "bars": [
+        {
+          "low": "r/4;pedal=change G#5/4@0.24 E5/4@0.118",
+          "flute": "C#5/2@0.598 B4/8@0.444;(1 A4/8@0.46;1)",
+          "guitar": "r/2.;pedal=up",
+          "cello": "A2/2.@0.4",
+          "bar": "Amaj7"
+        },
+        {
+          "low": "r/4;pedal=change F#5/4@0.207 E5/4@0.113",
+          "flute": "B4/4.@0.519 G#4/4.@0.437",
+          "guitar": "G#2+E3+B3/2.@0.154;pedal=change;arp=up;chordVel=0.351,0.225",
+          "cello": "G#2/2.@0.38",
+          "bar": "E/G#"
+        },
+        {
+          "low": "r/4;pedal=change E5/4@0.132 C#5/4@0.138",
+          "flute": "B4/16@0.271;acciaccatura A4/2@0.548 G#4/8@0.437;(1 F#4/8@0.386;1)",
+          "guitar": "F#2+C#3+A3/2.@0.201;pedal=change;arp=up;chordVel=0.378,0.124",
+          "cello": "F#2/2.@0.319",
+          "bar": "F#m7"
+        },
+        {
+          "low": "r/8;pedal=change C#5/8@0.144 E5/8@0.132 G#5/4.@0.274",
+          "flute": "E4/4.@0.397 r/4.",
+          "guitar": "E2/4.@0.333;pedal=change G#3/8@0.183 C#4/8@0.34 G#3/8@0.168",
+          "cello": "E3/4.@0.493;(1 G#3/4@0.556 B3/8@0.629;1)",
+          "bar": "C#m/E"
+        },
+        {
+          "low": "F#3/8@0.251;pedal=change C#4/8@0.168 E4/8@0.22 A4/4.@0.233",
+          "flute": "F#4/4@0.428 A4/8@0.516;(1 C#5/4.@0.61;1)",
+          "guitar": "F#2/4@0.373;pedal=change C#3/8@0.41 A3/4@0.169 C#3/8@0.373",
+          "cello": "A3/4.@0.532;(1 F#3/4.@0.454;1)",
+          "bar": "F#m7"
+        },
+        {
+          "low": "G#3/8@0.305;pedal=change D#4/8@0.216 F#4/8@0.31 B4/4.@0.26",
+          "flute": "G#4/4@0.489 B4/8@0.547;(1 D#5/4@0.669;1) r/8",
+          "guitar": "G#2/4@0.309;pedal=change D#3/8@0.454 B3/8@0.339 F#3/8@0.366 D#3/8@0.404",
+          "cello": "B3/4.@0.664;(1 G#3/4.@0.538;1)",
+          "bar": "G#m7"
+        },
+        {
+          "low": "A3/8@0.295;pedal=change E4/8@0.248 G#4/8@0.309 C#5/8@0.241 G#4/8@0.284 E4/8@0.23",
+          "flute": "A4/4@0.569 C#5/8@0.644;(1 E5/4.@0.775;1)",
+          "guitar": "A2/4@0.312;pedal=change E3/8@0.487 G#3/4@0.271 C#4/8@0.391",
+          "cello": "C#4/4.@0.663;(1 A3/4.@0.513;1)",
+          "drum": "B#1/4.@0.26 r/4 B#1/8@0.2",
+          "bar": "Amaj7"
+        },
+        {
+          "low": "B3/8@0.643;pedal=change F#4/8@0.351 B4/8@0.317 D#5/8@0.279 F#5/8@0.35 D#5/8@0.236",
+          "flute": "F#5/4.@0.848 D#5/4@0.68;(1 B4/8@0.561;1)",
+          "guitar": "B2/8@0.534;pedal=change F#3/8@0.443 B3/8@0.385 D#4/4@0.413 B3/8@0.297",
+          "cello": "B3/4.@0.718;(1 F#3/4.@0.511;1)",
+          "drum": "B#1/4.@0.32 F#2/8@0.14 r/8 B#1/8@0.24",
+          "bar": "B"
+        },
+        {
+          "low": "A#3/8@0.348;pedal=change F#4/8@0.31 C#5/8@0.218 F#5/4.@0.267",
+          "flute": "C#5/4.@0.688 A#4/4.@0.625",
+          "guitar": "A#2/4.@0.317;pedal=change F#3+A#3+C#4/4.@0.287;arp=up;chordVel=0.16,0.255",
+          "cello": "A#3/2.@0.604",
+          "drum": "B#1/4.@0.3 F#2/8@0.13 F#2/8@0.11 B#1/8@0.24",
+          "bar": "F#/A#"
+        },
+        {
+          "harp": "r/4. B4/8@0.376 D#5/8@0.383 F#5/8@0.595",
+          "low": "G#3/8@0.297;pedal=change D#4/8@0.254 G#4/8@0.335 r/4.",
+          "flute": "B4/4.@0.475 r/4.",
+          "guitar": "G#2+D#3+F#3+B3/2.@0.131;pedal=change;arp=up;chordVel=0.331,0.262,0.187",
+          "cello": "B3/4.@0.521;(1 G#3/4.@0.436;1)",
+          "drum": "F#2/8@0.12 F#2/8@0.15 F#2/8@0.19 F#2/16@0.18 F#2/16@0.22 F#2/8@0.27 B#1/8@0.38",
+          "bar": "tempo=106 G#m7"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "Last refrain: it falls in the harp and rises in the flute at once",
+      "mix": {"low": {"gainDb": -1}, "flute": {"gainDb": -3}, "guitar": {"gainDb": -1.5}},
+      "bars": [
+        {
+          "harp": "A#5/16@0.25;acciaccatura G#5/4.@0.8 F#5/8@0.567 E5/8@0.296 C#5/8@0.305",
+          "low": "C#3/8@0.379;pedal=change G#3/8@0.263 C#4/8@0.259 E4/8@0.306 C#4/8@0.216 G#3/8@0.225",
+          "flute": "C#4/4.@0.562 D#4/8@0.46;(1 E4/8@0.551 G#4/8@0.546;1)",
+          "guitar": "C#3/4@0.63;pedal=change G#3+C#4/8@0.189;chordVel=0.309 C#3/4@0.544 G#3+C#4/8@0.203;chordVel=0.33",
+          "cello": "C#3/2.@0.477",
+          "drum": "B#1/8@0.58 F#2/8@0.15 F#2/8@0.27 B#1/8@0.4 F#2/8@0.15 F#2/8@0.3",
+          "bar": "tempo=111 C#m"
+        },
+        {
+          "harp": "A#4/4@0.526 B4/8@0.41 C#5/4.@0.365",
+          "low": "A#2/4@0.4;pedal=change F#3/8@0.215 C#4/4@0.243 F#3/8@0.189",
+          "flute": "F#4/4@0.58 G#4/8@0.499;(1 A#4/4.@0.603;1)",
+          "guitar": "A#2/4@0.362;pedal=change A#3+C#4/8@0.198;chordVel=0.309 F#3/4@0.47 A#3+C#4/8@0.185;chordVel=0.292",
+          "cello": "A#2/2.@0.49",
+          "drum": "B#1/4@0.5 F#2/8@0.2 B#1/8@0.3 F#2/8@0.14 F#2/8@0.24",
+          "bar": "F#/A#"
+        },
+        {
+          "harp": "F#5/4.@0.665 E5/8@0.303 D#5/8@0.352 B4/8@0.393",
+          "low": "B2/8@0.486;pedal=change F#3/8@0.234 B3/8@0.383 D#4/4.@0.289",
+          "flute": "D#4/4.@0.562 E4/8@0.447;(1 F#4/8@0.536 G#4/8@0.555;1)",
+          "guitar": "B2/4@0.57;pedal=change F#3+B3/8@0.372;chordVel=0.281 F#3/8@0.47 B3/8@0.339 D#4/8@0.341",
+          "cello": "B2/2.@0.484",
+          "drum": "B#1/8@0.58 F#2/8@0.15 F#2/8@0.27 B#1/8@0.4 F#2/8@0.15 F#2/8@0.3",
+          "bar": "B"
+        },
+        {
+          "harp": "G#4/4.@0.498 B4/8@0.41 D#5/8@0.383 E5/8@0.338",
+          "low": "E3/8@0.726;pedal=change B3/8@0.304 E4/8@0.283 B3/4.@0.266",
+          "flute": "B4/2@0.634 r/4",
+          "guitar": "E2/4@0.473;pedal=change G#3+B3/8@0.196;chordVel=0.273 B2/4@0.358 G#3+B3/8@0.189;chordVel=0.264",
+          "cello": "E3/4@0.51 F#3/8@0.511;(1 G#3/4.@0.62;1)",
+          "drum": "B#1/8@0.54 F#2/8@0.17 F#2/16@0.22 F#2/16@0.16 B#1/8@0.42 F#2/8@0.24 B#1/8@0.38",
+          "bar": "E"
+        },
+        {
+          "harp": "G#4+G#5/4.@0.435;chordVel=0.67 F#5/8@0.622 E5/8@0.352 C#5/8@0.358",
+          "low": "C#3/8@0.413;pedal=change G#3/8@0.281 E4/8@0.314 C#4/8@0.251 G#3/8@0.254 E4/8@0.283",
+          "flute": "E4/4.@0.607 F#4/8@0.552;(1 G#4/8@0.564 A#4/8@0.667;1)",
+          "guitar": "C#3/4@0.646;pedal=change G#3+C#4/8@0.211;chordVel=0.345 C#3/4@0.56 G#3+C#4/8@0.227;chordVel=0.373",
+          "cello": "C#3/4.@0.561 E3/4.@0.575",
+          "drum": "B#1/8@0.58 F#2/8@0.15 F#2/8@0.27 B#1/8@0.4 F#2/8@0.15 F#2/8@0.3",
+          "bar": "C#m"
+        },
+        {
+          "harp": "C#5+C#6/4.@0.341;chordVel=0.635 A#5/8@0.4 G#5/8@0.8 F#5/8@0.595",
+          "low": "A#2/8@0.475;pedal=change F#3/8@0.292 C#4/8@0.319 F#4/4.@0.428",
+          "flute": "C#5/4.@0.8 C#5/8@0.688 B4/8@0.622;(1 A#4/8@0.581;1)",
+          "guitar": "A#2/4@0.404;pedal=change F#3+A#3+C#4/8@0.34;chordVel=0.193,0.303 F#3/4@0.521 A#3+C#4/8@0.215;chordVel=0.33",
+          "cello": "F#3/4.@0.637 A#3/4.@0.672",
+          "drum": "B#1/8@0.54 F#2/8@0.17 F#2/16@0.22 F#2/16@0.16 B#1/8@0.42 F#2/8@0.24 B#1/8@0.38",
+          "bar": "F#/A#"
+        },
+        {
+          "harp": "E5/4@0.378 D#5/8@0.383 B4/4@0.376 D#5/8@0.32",
+          "low": "B2/4@0.472;pedal=change G#3/8@0.244 G#2/8@0.302 D#3/8@0.17 B3/8@0.276",
+          "flute": "G#4/4@0.546 F#4/8@0.504;(1 D#4/4@0.425 F#4/8@0.428;1)",
+          "guitar": "B2/4@0.499;pedal=change G#3+B3/8@0.177;chordVel=0.246 G#2/4@0.288 F#3+B3/8@0.295;chordVel=0.217",
+          "cello": "B2/4.@0.561 G#2/4.@0.497",
+          "drum": "B#1/4@0.5 F#2/8@0.2 B#1/8@0.3 F#2/8@0.14 F#2/8@0.24",
+          "bar": "E/B G#m7@4"
+        },
+        {
+          "harp": "C#5/2.@0.299",
+          "low": "C#3/8@0.296;pedal=change G#3/8@0.215 C#4/8@0.206 E4/4.@0.2",
+          "flute": "E4/2@0.397 r/4",
+          "guitar": "C#3+G#3+C#4/2.@0.378;pedal=change;arp=up;chordVel=0.163,0.272",
+          "cello": "C#3/2.@0.411",
+          "drum": "B#1/4.@0.4 r/4.",
+          "bar": "C#m"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Coda: the harp alone, the flute sinks to its lowest note, one last drop",
+      "bars": [
+        {
+          "harp": "G#5/4.@0.394 F#5/8@0.243 E5/8@0.152 C#5/8@0.175",
+          "low": "C#3/4.@0.229;pedal=change G#3/4.@0.17",
+          "guitar": "r/2.;pedal=up",
+          "bar": "C#m"
+        },
+        {
+          "harp": "A#4/2.@0.304",
+          "low": "C#3/8@0.192;pedal=change F#3/8@0.137 A#3/8@0.188 F#4/4.@0.238",
+          "guitar": "r/2.;pedal=up",
+          "bar": "F#/C#"
+        },
+        {
+          "harp": "G#4/4.@0.323 F#4/8@0.315 E4/8@0.219 C#4/8@0.175",
+          "low": "C#3/2.@0.192;pedal=change",
+          "guitar": "r/2.;pedal=up",
+          "cello": "C#2/2.~@0.253",
+          "bar": "tempo=107 C#m"
+        },
+        {
+          "harp": "A#3/2.@0.259",
+          "low": "C#3/4.@0.162;pedal=change F#3/4.@0.144",
+          "flute": "A#4/4@0.433 G#4/8@0.378;(1 F#4/4@0.375 D#4/8@0.314;1)",
+          "guitar": "r/2.;pedal=up",
+          "cello": "C#2/2.@0.253",
+          "bar": "tempo=101 F#/C#"
+        },
+        {
+          "harp": "r/4. G#4/8@0.189 C#5/8@0.153 G#5/8@0.226",
+          "low": "C#3+G#3+E4/2.@0.128;pedal=change;arp=up;chordVel=0.147,0.139",
+          "flute": "C#4/2.@0.322",
+          "guitar": "r/2.;pedal=up",
+          "cello": "C#3/2.~@0.283",
+          "bar": "tempo=94 C#m"
+        },
+        {
+          "harp": "C#6/2.@0.233",
+          "low": "C#3+G#3/2.@0.102;pedal=change;chordVel=0.117",
+          "guitar": "r/2.;pedal=up",
+          "cello": "C#3/4. r/4.",
+          "bar": "tempo=88 C#m"
+        }
+      ]
+    }
+  ]
+}

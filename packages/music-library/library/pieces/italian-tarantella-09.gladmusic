@@ -1,0 +1,480 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Pebbles in Pockets Reprise",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 152, "key": "G minor", "timeSig": [6, 8]},
+  "seed": 1222091,
+  "form": ["intro", "a", "a2", "b", "pile", "home", "coda"],
+  "tracks": [
+    {"id": "pipe", "name": "Main melody (folk pipe)", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.03, "release": 0.09, "brightness": 0.55, "breath": 0.15, "chiff": 0.3, "vibratoDepth": 7}}, "mix": {"gainDb": 2.521, "pan": 0.05, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "mando", "name": "Mandolin", "kind": "notes", "instrument": {"preset": "mandolin", "params": {"brightness": 0.5}}, "mix": {"gainDb": -1.479, "pan": -0.32, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "acc", "name": "Accordion (warm reeds)", "kind": "notes", "instrument": {"preset": "accordion", "params": {"attack": 0.03, "release": 0.12, "detune": 5, "brightness": 0.38, "tone": 1500, "swell": 0.35}}, "mix": {"gainDb": 0.521, "pan": 0.24, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "gtr", "name": "Guitar", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.55, "decay": 0.8, "release": 0.08}}, "mix": {"gainDb": -7.979, "pan": 0.36, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -3.479, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "tamb", "name": "Tambourine", "kind": "auto", "role": "drums", "pattern": "drums steps=0.3,0,0,0,0,0,0.24,0,0,0,0,0", "instrument": {"preset": "tambourine", "params": {"decay": 0.6, "brightness": 0.42}}, "mix": {"gainDb": -3.479, "pan": -0.45, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "wood", "name": "Woodblock (the pebbles)", "kind": "auto", "role": "drums", "pattern": "drums steps=0.3,0,0,0,0,0,0.24,0,0,0,0,0", "instrument": {"preset": "woodblock", "params": {"size": 5.5, "decay": 0.8, "brightness": 0.55}}, "mix": {"gainDb": -3.479, "pan": 0.5, "reverbSend": 0.2, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.3, "preDelayMs": 12, "damping": 0.55, "wet": 0.2},
+    "driveDb": 0,
+    "gainDb": 1.2,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Opening: three pebbles and a thud",
+      "bars": [
+        {
+          "mando": "r/4. G3+D4+Bb4/8@0.52;staccato;chordVel=0.6,0.34 r/4",
+          "gtr": "r/4. G3+Bb3+D4/8@0.42;staccato;chordVel=0.4,0.8 r/4",
+          "bass": "r/4. G2/4@0.7;pizz r/8",
+          "tamb": "silent",
+          "wood": "drums steps=0.74,0,0.5,0,0.6,0,0,0,0,0,0,0",
+          "bar": "Gm"
+        },
+        {
+          "mando": "D4+Bb4/16@0.39;4:3/16;chordVel=0.22 D4+Bb4/16@0.29;chordVel=0.17 D4+Bb4/16@0.32;chordVel=0.18 D4+Bb4/16@0.31;chordVel=0.18 D4+Bb4/16@0.4;4:3/16;chordVel=0.23 D4+Bb4/16@0.33;chordVel=0.19 D4+Bb4/16@0.36;chordVel=0.21 D4+Bb4/16@0.33;chordVel=0.19 D4+Bb4/16@0.43;4:3/16;chordVel=0.25 D4+Bb4/16@0.33;chordVel=0.19 D4+Bb4/16@0.36;chordVel=0.2 D4+Bb4/16@0.32;chordVel=0.18 D4+Bb4/16@0.38;4:3/16;chordVel=0.22 D4+Bb4/16@0.3;chordVel=0.17 D4+Bb4/16@0.32;chordVel=0.18 D4+Bb4/16@0.26;chordVel=0.15",
+          "tamb": "silent",
+          "wood": "drums steps=0,0,0,0,0,0,0,0,0.3,0,0.4,0",
+          "bar": "Gm"
+        },
+        {
+          "mando": "D4+A4/16@0.45;4:3/16;chordVel=0.35 D4+A4/16@0.34;chordVel=0.26 D4+A4/16@0.4;chordVel=0.31 D4+A4/16@0.35;chordVel=0.27 D4+A4/16@0.48;4:3/16;chordVel=0.37 D4+A4/16@0.38;chordVel=0.3 D4+A4/16@0.42;chordVel=0.32 D4+A4/16@0.38;chordVel=0.29 D4+A4/16@0.49;4:3/16;chordVel=0.38 D4+A4/16@0.37;chordVel=0.29 D4+A4/16@0.43;chordVel=0.34 D4+A4/16@0.37;chordVel=0.29 D4+A4/16@0.45;4:3/16;chordVel=0.35 D4+A4/16@0.34;chordVel=0.26 D4+A4/16@0.37;chordVel=0.29 D4+A4/16@0.32;chordVel=0.25",
+          "gtr": "r/4. F#3+A3+D4/8@0.46;staccato;chordVel=0.34,0.77 r/4",
+          "bass": "r/4. F#2/4@0.66;pizz r/8",
+          "tamb": "silent",
+          "wood": "drums steps=0.76,0,0.52,0,0.62,0,0,0,0,0,0,0",
+          "bar": "D7/F#"
+        },
+        {
+          "pipe": "r/4. r/4 D5/8@0.55;staccato",
+          "mando": "C4+F#4/16@0.69;4:3/16;chordVel=0.59 C4+F#4/16@0.53;chordVel=0.45 C4+F#4/16@0.61;chordVel=0.52 C4+F#4/16@0.57;chordVel=0.49 C4+F#4/16@0.74;4:3/16;chordVel=0.63 C4+F#4/16@0.56;chordVel=0.48 C4+F#4/16@0.59;chordVel=0.5 C4+F#4/16@0.49;chordVel=0.41 D4+A4/16@0.85;3:2/16;chordVel=0.66 D4+A4/16@0.63;chordVel=0.49 D4+A4/16@0.68;chordVel=0.53 r/4",
+          "gtr": "r/4. A3+C4+F#4/8@0.35;staccato;chordVel=0.58,0.61 r/4",
+          "bass": "r/4. D2/8@0.73;pizz r/4",
+          "tamb": "drums steps=0,0,0,0,0,0,0.4,0,0,0,0,0",
+          "wood": "silent",
+          "bar": "D7"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "A: skip and tap",
+      "bars": [
+        {
+          "pipe": "G5/4@0.64 D5/8@0.55;staccato G5/4@0.65 Bb5/8@0.6",
+          "mando": "D4+Bb4/16@0.55;4:3/16;chordVel=0.32 D4+Bb4/16@0.41;chordVel=0.24 D4+Bb4/16@0.49;chordVel=0.28 D4+Bb4/16@0.46;chordVel=0.26 D4+Bb4/16@0.59;4:3/16;chordVel=0.34 D4+Bb4/16@0.46;chordVel=0.27 D4+Bb4/16@0.54;chordVel=0.31 D4+Bb4/16@0.49;chordVel=0.28 D4+Bb4/16@0.62;4:3/16;chordVel=0.36 D4+Bb4/16@0.46;chordVel=0.27 D4+Bb4/16@0.53;chordVel=0.3 D4+Bb4/16@0.47;chordVel=0.27 D4+Bb4/16@0.56;4:3/16;chordVel=0.32 D4+Bb4/16@0.43;chordVel=0.25 D4+Bb4/16@0.46;chordVel=0.26 D4+Bb4/16@0.39;chordVel=0.22",
+          "gtr": "r/4 G3+Bb3+D4/8@0.27;staccato;chordVel=0.26,0.52 r/4 G3+Bb3+D4/8@0.29;staccato;chordVel=0.28,0.56",
+          "bass": "G2/4@0.59;pizz r/8 D2/4@0.58 r/8",
+          "tamb": "silent",
+          "wood": "silent",
+          "bar": "Gm"
+        },
+        {
+          "pipe": "A5/8@0.7;staccato A5/8@0.59;staccato A5/8@0.59;staccato D5/4@0.68 r/8",
+          "mando": "D4+A4/16@0.61;4:3/16;chordVel=0.47 D4+A4/16@0.47;chordVel=0.36 D4+A4/16@0.53;chordVel=0.42 D4+A4/16@0.5;chordVel=0.39 D4+A4/16@0.63;4:3/16;chordVel=0.5 D4+A4/16@0.48;chordVel=0.38 D4+A4/16@0.53;chordVel=0.41 D4+A4/16@0.43;chordVel=0.34 D4+A4/8@0.62;staccato;chordVel=0.49 r/4",
+          "gtr": "r/4. r/4 F#3+A3+D4/8@0.34;staccato;chordVel=0.25,0.56",
+          "bass": "F#2/4@0.6;pizz r/8 r/4.",
+          "tamb": "silent",
+          "wood": "drums steps=0.5,0,0.36,0,0.42,0,0,0,0,0,0,0",
+          "bar": "D/F#"
+        },
+        {
+          "pipe": "Bb5/4@0.7 G5/8@0.64;staccato Bb5/4@0.72 D6/8@0.61",
+          "mando": "D4+Bb4/16@0.59;4:3/16;chordVel=0.34 D4+Bb4/16@0.43;chordVel=0.24 D4+Bb4/16@0.5;chordVel=0.29 D4+Bb4/16@0.45;chordVel=0.26 D4+Bb4/16@0.62;4:3/16;chordVel=0.35 D4+Bb4/16@0.49;chordVel=0.28 D4+Bb4/16@0.55;chordVel=0.32 D4+Bb4/16@0.5;chordVel=0.28 D4+Bb4/16@0.63;4:3/16;chordVel=0.36 D4+Bb4/16@0.48;chordVel=0.28 D4+Bb4/16@0.55;chordVel=0.32 D4+Bb4/16@0.48;chordVel=0.27 D4+Bb4/16@0.61;4:3/16;chordVel=0.35 D4+Bb4/16@0.45;chordVel=0.26 D4+Bb4/16@0.5;chordVel=0.28 D4+Bb4/16@0.41;chordVel=0.24",
+          "gtr": "r/4 G3+Bb3+D4/8@0.29;staccato;chordVel=0.28,0.56 r/4 G3+Bb3+D4/8@0.32;staccato;chordVel=0.3,0.6",
+          "bass": "F2/4@0.61;pizz r/8 G2/4@0.6 r/8",
+          "tamb": "silent",
+          "wood": "silent",
+          "bar": "Gm/F"
+        },
+        {
+          "pipe": "C6/8@0.77;staccato C6/8@0.66;staccato C6/8@0.64;staccato G5/4@0.72 r/8",
+          "mando": "E4+C5/16@0.52;4:3/16;chordVel=0.44 E4+C5/16@0.37;chordVel=0.32 E4+C5/16@0.44;chordVel=0.37 E4+C5/16@0.41;chordVel=0.35 E4+C5/16@0.53;4:3/16;chordVel=0.45 E4+C5/16@0.43;chordVel=0.37 E4+C5/16@0.49;chordVel=0.42 E4+C5/16@0.44;chordVel=0.37 E4+C5/16@0.56;4:3/16;chordVel=0.48 E4+C5/16@0.43;chordVel=0.37 E4+C5/16@0.49;chordVel=0.41 E4+C5/16@0.42;chordVel=0.36 E4+C5/16@0.53;4:3/16;chordVel=0.45 E4+C5/16@0.38;chordVel=0.33 E4+C5/16@0.42;chordVel=0.36 E4+C5/16@0.36;chordVel=0.3",
+          "gtr": "r/4. r/8 G3+C4+E4/8@0.33;staccato;chordVel=0.45,0.62 G3+C4+E4/8@0.33;staccato;chordVel=0.44,0.62",
+          "bass": "E2/4@0.64;pizz r/8 r/4.",
+          "tamb": "silent",
+          "wood": "drums steps=0.52,0,0.38,0,0.44,0,0,0,0.36,0,0.46,0",
+          "bar": "C/E"
+        },
+        {
+          "pipe": "G5/8@0.74;(1 Bb5/8@0.64 Eb6/8@0.72 G6/4.@0.89;1)",
+          "mando": "Eb4+Bb4/16@0.64;4:3/16;chordVel=0.4 Eb4+Bb4/16@0.46;chordVel=0.29 Eb4+Bb4/16@0.56;chordVel=0.35 Eb4+Bb4/16@0.5;chordVel=0.31 Eb4+Bb4/16@0.66;4:3/16;chordVel=0.42 Eb4+Bb4/16@0.54;chordVel=0.34 Eb4+Bb4/16@0.61;chordVel=0.38 Eb4+Bb4/16@0.54;chordVel=0.34 Eb4+Bb4/16@0.71;4:3/16;chordVel=0.44 Eb4+Bb4/16@0.54;chordVel=0.34 Eb4+Bb4/16@0.61;chordVel=0.38 Eb4+Bb4/16@0.51;chordVel=0.32 Eb4+Bb4/16@0.65;4:3/16;chordVel=0.41 Eb4+Bb4/16@0.5;chordVel=0.31 Eb4+Bb4/16@0.53;chordVel=0.33 Eb4+Bb4/16@0.44;chordVel=0.28",
+          "gtr": "r/4 G3+Bb3+Eb4/8@0.34;staccato;chordVel=0.32,0.56 r/4 G3+Bb3+Eb4/8@0.35;staccato;chordVel=0.33,0.58",
+          "bass": "Eb2/4.@0.7;pizz Bb1/4@0.68 r/8",
+          "tamb": "drums steps=0.24,0,0,0,0,0,0.3,0,0,0,0,0",
+          "wood": "silent",
+          "bar": "Eb"
+        },
+        {
+          "pipe": "D6/4@0.88 Bb5/8@0.74;staccato G5/4@0.82 Bb5/8@0.67",
+          "mando": "D4+Bb4/16@0.78;4:3/16;chordVel=0.45 D4+Bb4/16@0.58;chordVel=0.33 D4+Bb4/16@0.7;chordVel=0.4 D4+Bb4/16@0.63;chordVel=0.36 D4+Bb4/16@0.82;4:3/16;chordVel=0.47 D4+Bb4/16@0.61;chordVel=0.35 D4+Bb4/16@0.66;chordVel=0.38 D4+Bb4/16@0.55;chordVel=0.31 D4+G4/16@0.73;4:3/16;chordVel=0.71 D4+G4/16@0.55;chordVel=0.54 D4+G4/16@0.64;chordVel=0.63 D4+G4/16@0.59;chordVel=0.57 D4+G4/16@0.75;4:3/16;chordVel=0.73 D4+G4/16@0.57;chordVel=0.55 D4+G4/16@0.63;chordVel=0.61 D4+G4/16@0.52;chordVel=0.51",
+          "gtr": "r/4 G3+Bb3+D4/8@0.34;staccato;chordVel=0.33,0.65 r/4 G3+Bb3+D4/8@0.33;staccato;chordVel=0.32,0.63",
+          "bass": "D2/4.@0.71;pizz G2/4@0.65 r/8",
+          "tamb": "silent",
+          "wood": "silent",
+          "bar": "Gm/D"
+        },
+        {
+          "pipe": "A5/8@0.75;staccato A5/8@0.62;staccato A5/8@0.63;staccato C6/4@0.68 F#5/8@0.59",
+          "mando": "C4+F#4/16@0.65;4:3/16;chordVel=0.56 C4+F#4/16@0.48;chordVel=0.41 C4+F#4/16@0.56;chordVel=0.48 C4+F#4/16@0.5;chordVel=0.42 C4+F#4/16@0.68;4:3/16;chordVel=0.58 C4+F#4/16@0.54;chordVel=0.46 C4+F#4/16@0.61;chordVel=0.52 C4+F#4/16@0.55;chordVel=0.47 C4+F#4/16@0.69;4:3/16;chordVel=0.59 C4+F#4/16@0.53;chordVel=0.45 C4+F#4/16@0.6;chordVel=0.51 C4+F#4/16@0.52;chordVel=0.45 C4+F#4/16@0.65;4:3/16;chordVel=0.55 C4+F#4/16@0.48;chordVel=0.41 C4+F#4/16@0.53;chordVel=0.46 C4+F#4/16@0.45;chordVel=0.38",
+          "gtr": "r/4. A3+C4+F#4/4@0.31;chordVel=0.5,0.53 A3+C4+F#4/8@0.26;staccato;chordVel=0.42,0.45",
+          "bass": "D2/4@0.66;pizz r/8 D2/4@0.63 F#2/8@0.55",
+          "tamb": "silent",
+          "wood": "drums steps=0.54,0,0.38,0,0.44,0,0,0,0,0,0,0",
+          "bar": "D7"
+        },
+        {
+          "pipe": "G5/4.@0.67 r/4 D5/8@0.48;staccato",
+          "mando": "Bb3+G4/16@0.58;5:4/16;chordVel=0.62 Bb3+G4/16@0.45;chordVel=0.48 Bb3+G4/16@0.52;chordVel=0.55 Bb3+G4/16@0.44;chordVel=0.47 Bb3+G4/16@0.47;chordVel=0.5 r/8 D4/16@0.71 G4/16@0.52 Bb4/16@0.33 D5/16@0.37 r/8",
+          "gtr": "G3+Bb3+D4/8@0.36;staccato;chordVel=0.35,0.69 r/4 r/4.",
+          "bass": "G2/4@0.64;pizz r/8 r/4.",
+          "tamb": "drums steps=0.3,0,0,0,0,0,0,0,0,0,0,0",
+          "wood": "drums steps=0,0,0,0,0,0,0,0,0,0,0,0",
+          "bar": "Gm"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': the tune climbs into B flat",
+      "bars": [
+        {
+          "pipe": "G5/4@0.69 D5/8@0.59;staccato G5/8@0.67;(1 A5/8@0.61 Bb5/8@0.61;1)",
+          "mando": "Bb4/16@0.38;4:3/16 Bb4/16@0.29 Bb4/16@0.34 Bb4/16@0.32 Bb4/16@0.4;4:3/16 Bb4/16@0.31 Bb4/16@0.32 Bb4/16@0.27 G4/16@0.66;4:3/16 G4/16@0.5 G4/16@0.58 G4/16@0.55 G4/16@0.71;4:3/16 G4/16@0.52 G4/16@0.56 G4/16@0.47",
+          "gtr": "r/8 G3+Bb3+D4/8@0.29;staccato;chordVel=0.27,0.54 G3+Bb3+D4/8@0.3;staccato;chordVel=0.29,0.57 r/8 G3+Bb3+D4/8@0.3;staccato;chordVel=0.29,0.57 G3+Bb3+D4/8@0.31;staccato;chordVel=0.3,0.59",
+          "bass": "G2/4@0.65;pizz r/8 D2/4@0.65 G2/8@0.56",
+          "tamb": "drums steps=0.42,0,0,0,0.2,0,0.36,0,0,0,0.2,0",
+          "wood": "silent",
+          "bar": "Gm"
+        },
+        {
+          "pipe": "A5/8@0.72;staccato A5/8@0.64;staccato A5/8@0.62;staccato D5/4@0.73 r/8",
+          "mando": "F#4/16@0.6;4:3/16 F#4/16@0.45 F#4/16@0.54 F#4/16@0.49 F#4/16@0.62;4:3/16 F#4/16@0.48 F#4/16@0.5 F#4/16@0.42 A4/16@0.55;4:3/16 A4/16@0.41 A4/16@0.48 A4/16@0.44 A4/16@0.57;4:3/16 A4/16@0.43 A4/16@0.46 A4/16@0.38",
+          "gtr": "F#3+A3+D4/8@0.43;staccato;chordVel=0.31,0.71 F#3+A3+D4/8@0.36;staccato;chordVel=0.26,0.6 F#3+A3+D4/8@0.37;staccato;chordVel=0.27,0.61 F#3+A3+D4/4@0.4;chordVel=0.3,0.67 r/8",
+          "bass": "F#2/4@0.66;pizz r/8 A2/4@0.66 F#2/8@0.57",
+          "tamb": "drums steps=0.42,0,0.24,0,0.28,0,0.4,0,0,0,0,0",
+          "wood": "drums steps=0.5,0,0.36,0,0.42,0,0.34,0,0.26,0,0.4,0",
+          "bar": "D/F#"
+        },
+        {
+          "pipe": "Bb5/4@0.76 G5/8@0.66;staccato Bb5/8@0.77;(1 C6/8@0.67 D6/8@0.66;1)",
+          "mando": "G4/16@0.68;4:3/16 G4/16@0.52 G4/16@0.62 G4/16@0.55 G4/16@0.72;4:3/16 G4/16@0.55 G4/16@0.56 G4/16@0.48 Bb4/16@0.42;4:3/16 Bb4/16@0.31 Bb4/16@0.36 Bb4/16@0.34 Bb4/16@0.44;4:3/16 Bb4/16@0.33 Bb4/16@0.35 Bb4/16@0.29",
+          "gtr": "r/8 G3+Bb3+D4/8@0.31;staccato;chordVel=0.3,0.59 G3+Bb3+D4/8@0.33;staccato;chordVel=0.32,0.63 r/4 G3+Bb3+D4/8@0.35;staccato;chordVel=0.33,0.66",
+          "bass": "F2/4@0.66;pizz r/8 G2/4@0.66 F2/8@0.58",
+          "tamb": "drums steps=0.42,0,0,0,0.2,0,0.36,0,0,0,0.22,0",
+          "wood": "silent",
+          "bar": "Gm/F"
+        },
+        {
+          "pipe": "C6/8@0.81;staccato C6/8@0.7;staccato C6/8@0.71;staccato G5/4@0.8 C6/8@0.7;staccato",
+          "mando": "E4+G4/16@0.61;4:3/16;chordVel=0.74 E4+G4/16@0.46;chordVel=0.56 E4+G4/16@0.54;chordVel=0.66 E4+G4/16@0.48;chordVel=0.59 E4+G4/16@0.63;4:3/16;chordVel=0.77 E4+G4/16@0.47;chordVel=0.57 E4+G4/16@0.52;chordVel=0.63 E4+G4/16@0.42;chordVel=0.51 G4+C5/16@0.66;4:3/16;chordVel=0.54 G4+C5/16@0.5;chordVel=0.41 G4+C5/16@0.59;chordVel=0.48 G4+C5/16@0.54;chordVel=0.44 G4+C5/16@0.69;4:3/16;chordVel=0.57 G4+C5/16@0.53;chordVel=0.43 G4+C5/16@0.57;chordVel=0.47 G4+C5/16@0.46;chordVel=0.38",
+          "gtr": "G3+C4+E4/8@0.41;staccato;chordVel=0.56,0.77 G3+C4+E4/8@0.36;staccato;chordVel=0.49,0.67 G3+C4+E4/8@0.36;staccato;chordVel=0.49,0.68 G3+C4+E4/4@0.4;chordVel=0.54,0.75 G3+C4+E4/8@0.36;staccato;chordVel=0.49,0.69",
+          "bass": "E2/4@0.7;pizz r/8 C2/4@0.69 E2/8@0.62",
+          "tamb": "drums steps=0.44,0,0.26,0,0.3,0,0.42,0,0,0,0.22,0",
+          "wood": "drums steps=0.52,0,0.38,0,0.44,0,0,0,0.34,0,0.4,0",
+          "bar": "C/E"
+        },
+        {
+          "pipe": "D6/4@0.76 Bb5/8@0.75;staccato D6/4@0.79 F6/8@0.93",
+          "mando": "F4+Bb4/16@0.67;4:3/16;chordVel=0.48 F4+Bb4/16@0.51;chordVel=0.37 F4+Bb4/16@0.6;chordVel=0.43 F4+Bb4/16@0.55;chordVel=0.39 F4+Bb4/16@0.69;4:3/16;chordVel=0.5 F4+Bb4/16@0.53;chordVel=0.38 F4+Bb4/16@0.57;chordVel=0.41 F4+Bb4/16@0.47;chordVel=0.34 Bb4+D5/16@0.42;4:3/16;chordVel=0.59 Bb4+D5/16@0.32;chordVel=0.45 Bb4+D5/16@0.37;chordVel=0.51 Bb4+D5/16@0.34;chordVel=0.47 Bb4+D5/16@0.43;4:3/16;chordVel=0.6 Bb4+D5/16@0.34;chordVel=0.47 Bb4+D5/16@0.35;chordVel=0.49 Bb4+D5/16@0.3;chordVel=0.41",
+          "gtr": "r/8 F3+Bb3+D4/8@0.51;staccato;chordVel=0.35,0.7 F3+Bb3+D4/8@0.51;staccato;chordVel=0.36,0.71 r/8 F3+Bb3+D4/8@0.52;staccato;chordVel=0.36,0.72 F3+Bb3+D4/8@0.52;staccato;chordVel=0.37,0.73",
+          "bass": "D2/4@0.74;pizz r/8 F2/4@0.7 D2/8@0.63",
+          "tamb": "drums steps=0.46,0,0,0,0.22,0,0.38,0,0,0,0.24,0.16",
+          "wood": "silent",
+          "bar": "Bb/D"
+        },
+        {
+          "pipe": "Eb6/8@0.97;staccato Eb6/8@0.82;staccato Eb6/8@0.83;staccato C6/4@0.87 A5/8@0.74",
+          "mando": "A4+C5/16@0.56;4:3/16;chordVel=0.57 A4+C5/16@0.4;chordVel=0.41 A4+C5/16@0.48;chordVel=0.48 A4+C5/16@0.43;chordVel=0.44 A4+C5/16@0.58;4:3/16;chordVel=0.59 A4+C5/16@0.46;chordVel=0.47 A4+C5/16@0.53;chordVel=0.54 A4+C5/16@0.48;chordVel=0.49 A4+C5/16@0.6;4:3/16;chordVel=0.61 A4+C5/16@0.48;chordVel=0.48 A4+C5/16@0.52;chordVel=0.53 A4+C5/16@0.45;chordVel=0.46 A4+C5/16@0.57;4:3/16;chordVel=0.58 A4+C5/16@0.43;chordVel=0.43 A4+C5/16@0.46;chordVel=0.47 A4+C5/16@0.39;chordVel=0.39",
+          "gtr": "A3+C4+Eb4/8@0.37;staccato;chordVel=0.6,0.73 A3+C4+Eb4/8@0.3;staccato;chordVel=0.49,0.6 A3+C4+Eb4/8@0.3;staccato;chordVel=0.49,0.59 A3+C4+Eb4/4@0.34;chordVel=0.55,0.67 r/8",
+          "bass": "C2/4@0.74;pizz r/8 F2/4@0.67 r/8",
+          "tamb": "drums steps=0.48,0,0.28,0,0.32,0,0.44,0,0,0,0,0",
+          "wood": "drums steps=0.56,0,0.42,0,0.48,0,0,0,0,0,0,0",
+          "bar": "F7/C"
+        },
+        {
+          "pipe": "C6/4@0.88 D6/8@0.63 C6/4@0.73 A5/8@0.61",
+          "mando": "A4+Eb5/16@0.5;4:3/16;chordVel=0.46 A4+Eb5/16@0.36;chordVel=0.34 A4+Eb5/16@0.44;chordVel=0.41 A4+Eb5/16@0.4;chordVel=0.37 A4+Eb5/16@0.5;4:3/16;chordVel=0.47 A4+Eb5/16@0.39;chordVel=0.36 A4+Eb5/16@0.41;chordVel=0.38 A4+Eb5/16@0.35;chordVel=0.33 A4+C5/16@0.44;4:3/16;chordVel=0.45 A4+C5/16@0.33;chordVel=0.34 A4+C5/16@0.38;chordVel=0.39 A4+C5/16@0.36;chordVel=0.36 A4+C5/16@0.46;4:3/16;chordVel=0.46 A4+C5/16@0.35;chordVel=0.36 A4+C5/16@0.38;chordVel=0.39 A4+C5/16@0.32;chordVel=0.32",
+          "acc": "A3+Eb4/2.@0.25;chordVel=0.29",
+          "gtr": "r/4 Eb3+A3+C4/8@0.41;staccato;chordVel=0.25,0.47 r/4 Eb3+A3+C4/8@0.39;staccato;chordVel=0.24,0.45",
+          "bass": "F2/4@0.65;pizz r/8 A1/4@0.6 r/8",
+          "tamb": "drums steps=0.34,0,0,0,0,0,0.28,0,0,0,0,0",
+          "wood": "silent",
+          "bar": "F7"
+        },
+        {
+          "pipe": "Bb5/4.@0.66 r/4.",
+          "mando": "F4+Bb4/16@0.46;4:3/16;chordVel=0.33 F4+Bb4/16@0.36;chordVel=0.26 F4+Bb4/16@0.41;chordVel=0.3 F4+Bb4/16@0.39;chordVel=0.28 F4+Bb4/16@0.48;4:3/16;chordVel=0.35 F4+Bb4/16@0.38;chordVel=0.27 F4+Bb4/16@0.39;chordVel=0.28 F4+Bb4/16@0.32;chordVel=0.23 r/4.",
+          "acc": "Bb3+D4/2.@0.37;chordVel=0.43",
+          "gtr": "D3+F3+Bb3/4.@0.47;chordVel=0.43,0.35 r/4.",
+          "bass": "Bb1/4.@0.58;pizz r/4.",
+          "tamb": "drums steps=0.22,0,0,0,0,0,0,0,0,0,0,0",
+          "wood": "silent",
+          "bar": "Bb"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: the tune at half speed in the reeds (B flat major)",
+      "patterns": {"tamb": "silent"},
+      "mix": {"gtr": {"gainDb": 2}},
+      "bars": [
+        {
+          "acc": "Bb4/2@0.66 F4/4@0.55 v2: Bb3+D4/2.@0.33;chordVel=0.39",
+          "gtr": "r/4 F3+Bb3+D4/4@0.37;chordVel=0.26,0.51 F3+Bb3+D4/4@0.32;chordVel=0.23,0.45",
+          "bass": "Bb1/2@0.59;pizz r/4",
+          "wood": "silent",
+          "bar": "key={Bb major} Bb"
+        },
+        {
+          "acc": "Bb4/2@0.7 D5/4@0.64 v2: G3+D4/2.@0.39;chordVel=0.45",
+          "gtr": "r/4 G3+Bb3+D4/4@0.27;chordVel=0.26,0.52 G3+Bb3+D4/4@0.24;chordVel=0.23,0.45",
+          "bass": "G1/2@0.59;pizz D2/4@0.51",
+          "wood": "silent",
+          "bar": "Gm"
+        },
+        {
+          "mando": "r/4 F4/8@0.46 A4/8@0.44 C5/8@0.36 F5/8@0.31",
+          "acc": "C5/2.@0.83 v2: A3+F4/2.@0.42;chordVel=0.49",
+          "gtr": "r/4 F3+A3+C4/4@0.38;chordVel=0.23,0.44 F3+A3+C4/4@0.31;chordVel=0.19,0.36",
+          "bass": "A1/2@0.61;pizz r/4",
+          "wood": "silent",
+          "bar": "F/A"
+        },
+        {
+          "pipe": "r/4. C6/8@0.48;staccato C6/8@0.4;staccato C6/8@0.4;staccato",
+          "acc": "F4/2@0.67 r/4 v2: A3+Eb4/2@0.41;chordVel=0.47 r/4",
+          "gtr": "r/4 Eb3+A3+C4/4@0.35;chordVel=0.22,0.41 r/4",
+          "bass": "F1/2@0.57;pizz r/4",
+          "wood": "drums steps=0,0,0,0,0,0,0.36,0,0.24,0,0.3,0",
+          "bar": "F7"
+        },
+        {
+          "pipe": "F5/4@0.49 r/8 r/4.",
+          "acc": "D5/2@0.58 Bb4/4@0.64 v2: Bb3+F4/2.@0.37;chordVel=0.44",
+          "gtr": "r/4 F3+Bb3+D4/4@0.39;chordVel=0.27,0.54 F3+Bb3+D4/4@0.34;chordVel=0.24,0.47",
+          "bass": "Bb1/2@0.6;pizz r/4",
+          "wood": "silent",
+          "bar": "Bb"
+        },
+        {
+          "mando": "r/2 Bb4/8@0.28 D5/8@0.35",
+          "acc": "D5/2@0.7 F5/4@0.68 v2: Ab3+F4/2.@0.43;chordVel=0.51",
+          "gtr": "r/4 F3+Ab3+D4/4@0.41;chordVel=0.27,0.57 F3+Ab3+D4/4@0.37;chordVel=0.24,0.51",
+          "bass": "Ab1/2@0.66;pizz Bb1/4@0.55",
+          "wood": "silent",
+          "bar": "Bb7/Ab"
+        },
+        {
+          "mando": "Bb4/16@0.31;4:3/16 Bb4/16@0.22 Bb4/16@0.27 Bb4/16@0.24 Bb4/16@0.32;4:3/16 Bb4/16@0.25 Bb4/16@0.29 Bb4/16@0.26 Bb4/16@0.33;4:3/16 Bb4/16@0.25 Bb4/16@0.29 Bb4/16@0.25 Bb4/16@0.31;4:3/16 Bb4/16@0.24 Bb4/16@0.26 Bb4/16@0.22",
+          "acc": "Eb5/2.@0.84 v2: Bb3+G4/2.@0.5;chordVel=0.59",
+          "gtr": "r/4 G3+Bb3+Eb4/4@0.3;chordVel=0.28,0.49 G3+Bb3+Eb4/4@0.23;chordVel=0.22,0.38",
+          "bass": "G1/2@0.66;pizz r/4",
+          "wood": "silent",
+          "bar": "Eb/G"
+        },
+        {
+          "mando": "Bb4/16@0.27;4:3/16 Bb4/16@0.21 Bb4/16@0.24 Bb4/16@0.22 Bb4/16@0.28;4:3/16 Bb4/16@0.21 Bb4/16@0.23 Bb4/16@0.19 Bb4/16@0.22;4:3/16 Bb4/16@0.17 Bb4/16@0.2 Bb4/16@0.18 Bb4/16@0.23;4:3/16 Bb4/16@0.18 Bb4/16@0.19 Bb4/16@0.15",
+          "acc": "Eb5/2@0.64 Bb4/4@0.59 v2: Bb3+Gb4/2.@0.42;chordVel=0.48",
+          "gtr": "r/4 Gb3+Bb3+Eb4/2@0.29;chordVel=0.24,0.42",
+          "bass": "Gb1/2.@0.59;pizz",
+          "wood": "silent",
+          "bar": "Ebm/Gb"
+        }
+      ]
+    },
+    {
+      "id": "pile",
+      "name": "The pebbles pile up",
+      "bars": [
+        {
+          "mando": "r/2.",
+          "acc": "A4/2.~@0.59 v2: D4+F#4/2.@0.36;chordVel=0.42",
+          "gtr": "F#3+A3+D4/2@0.35;arp=up;chordVel=0.26,0.58 r/4",
+          "bass": "F#1/2.@0.54;pizz",
+          "tamb": "silent",
+          "wood": "drums steps=0,0,0,0,0,0,0.3,0,0.2,0,0.26,0",
+          "bar": "key={G minor} D/F#"
+        },
+        {
+          "pipe": "r/4. F#5/8@0.53;staccato F#5/8@0.48;staccato F#5/8@0.51;staccato",
+          "mando": "F#4+A4/16@0.31;4:3/16;chordVel=0.33 F#4+A4/16@0.21;chordVel=0.23 F#4+A4/16@0.26;chordVel=0.28 F#4+A4/16@0.23;chordVel=0.25 F#4+A4/16@0.31;4:3/16;chordVel=0.33 F#4+A4/16@0.25;chordVel=0.27 F#4+A4/16@0.28;chordVel=0.3 F#4+A4/16@0.25;chordVel=0.27 F#4+A4/16@0.32;4:3/16;chordVel=0.34 F#4+A4/16@0.24;chordVel=0.26 F#4+A4/16@0.29;chordVel=0.3 F#4+A4/16@0.25;chordVel=0.26 F#4+A4/16@0.3;4:3/16;chordVel=0.32 F#4+A4/16@0.23;chordVel=0.25 F#4+A4/16@0.25;chordVel=0.27 F#4+A4/16@0.21;chordVel=0.22",
+          "acc": "A4/2.@0.49 v2: C4+F#4/2.@0.3;chordVel=0.35",
+          "tamb": "silent",
+          "wood": "drums steps=0,0,0,0,0,0,0.36,0,0.26,0,0.32,0",
+          "bar": "D7"
+        },
+        {
+          "pipe": "A5/8@0.61;staccato A5/8@0.55;staccato A5/8@0.57;staccato C6/8@0.68;staccato C6/8@0.64;staccato C6/8@0.64;staccato",
+          "mando": "A4+C5/16@0.37;4:3/16;chordVel=0.38 A4+C5/16@0.27;chordVel=0.28 A4+C5/16@0.33;chordVel=0.33 A4+C5/16@0.29;chordVel=0.3 A4+C5/16@0.4;4:3/16;chordVel=0.4 A4+C5/16@0.31;chordVel=0.32 A4+C5/16@0.36;chordVel=0.37 A4+C5/16@0.32;chordVel=0.32 A4+C5/16@0.42;4:3/16;chordVel=0.43 A4+C5/16@0.31;chordVel=0.32 A4+C5/16@0.35;chordVel=0.36 A4+C5/16@0.3;chordVel=0.3 A4+C5/16@0.38;4:3/16;chordVel=0.39 A4+C5/16@0.29;chordVel=0.3 A4+C5/16@0.32;chordVel=0.32 A4+C5/16@0.26;chordVel=0.27",
+          "gtr": "r/4. A3+C4+F#4/8@0.31;staccato;chordVel=0.51,0.54 A3+C4+F#4/8@0.29;staccato;chordVel=0.48,0.51 A3+C4+F#4/8@0.29;staccato;chordVel=0.48,0.51",
+          "bass": "D2/4@0.53;pizz r/8 D2/4@0.58 r/8",
+          "tamb": "drums steps=0,0,0,0,0,0,0.2,0,0.14,0,0.2,0",
+          "wood": "drums steps=0.4,0,0.28,0,0.34,0,0.46,0,0.34,0,0.4,0",
+          "bar": "D7"
+        },
+        {
+          "pipe": "Eb6/8@0.84;staccato Eb6/8@0.74;staccato Eb6/8@0.76;staccato D6/8@0.86;staccato;accent r/8 D5/8@0.61;staccato",
+          "mando": "C5+Eb5/16@0.48;4:3/16;chordVel=0.51 C5+Eb5/16@0.36;chordVel=0.38 C5+Eb5/16@0.43;chordVel=0.46 C5+Eb5/16@0.39;chordVel=0.42 C5+Eb5/16@0.5;4:3/16;chordVel=0.53 C5+Eb5/16@0.38;chordVel=0.4 C5+Eb5/16@0.4;chordVel=0.43 C5+Eb5/16@0.33;chordVel=0.35 C5+D5/8@0.52;staccato;chordVel=0.61 r/4",
+          "gtr": "A3+C4+F#4/8@0.37;staccato;chordVel=0.6,0.63 A3+C4+F#4/8@0.33;staccato;chordVel=0.53,0.56 A3+C4+F#4/8@0.33;staccato;chordVel=0.54,0.57 A3+C4+F#4/8@0.38;staccato;chordVel=0.61,0.65 r/4",
+          "bass": "D2/4@0.66;pizz r/8 D2/8@0.71 r/4",
+          "tamb": "drums steps=0.3,0,0.24,0,0.34,0,0.5,0,0,0,0,0",
+          "wood": "drums steps=0.56,0,0.44,0,0.52,0,0.74,0,0,0,0,0",
+          "bar": "tempoAt=96:104 D7b9"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Return: everybody taps",
+      "mix": {"acc": {"gainDb": -2}},
+      "bars": [
+        {
+          "pipe": "F#5/16@0.55;acciaccatura G5/4@0.8 D5/8@0.68;staccato G5/4@0.77 Bb5/8@0.7",
+          "mando": "G4+Bb4/16@0.63;4:3/16;chordVel=0.43 G4+Bb4/16@0.47;chordVel=0.32 G4+Bb4/16@0.53;chordVel=0.36 G4+Bb4/16@0.5;chordVel=0.34 G4+Bb4/16@0.65;4:3/16;chordVel=0.44 G4+Bb4/16@0.53;chordVel=0.36 G4+Bb4/16@0.59;chordVel=0.4 G4+Bb4/16@0.54;chordVel=0.37 G4+Bb4/16@0.68;4:3/16;chordVel=0.47 G4+Bb4/16@0.54;chordVel=0.37 G4+Bb4/16@0.58;chordVel=0.39 G4+Bb4/16@0.51;chordVel=0.35 G4+Bb4/16@0.63;4:3/16;chordVel=0.43 G4+Bb4/16@0.49;chordVel=0.33 G4+Bb4/16@0.51;chordVel=0.35 G4+Bb4/16@0.43;chordVel=0.3",
+          "acc": "Bb3+G4/2.@0.47;chordVel=0.55",
+          "gtr": "G2/8@0.53 G3+Bb3+D4/8@0.37;staccato;chordVel=0.35,0.7 G3+Bb3+D4/8@0.37;staccato;chordVel=0.35,0.7 r/8 G3+Bb3+D4/8@0.39;staccato;chordVel=0.37,0.74 G3+Bb3+D4/8@0.39;staccato;chordVel=0.37,0.73",
+          "bass": "G2/4@0.74;pizz r/8 D2/4@0.73 G2/8@0.65",
+          "tamb": "drums steps=0.54,0,0,0,0.26,0,0.46,0,0,0,0.26,0",
+          "wood": "silent",
+          "bar": "tempo=152 Gm"
+        },
+        {
+          "pipe": "A5/8@0.83;staccato A5/8@0.71;staccato A5/8@0.71;staccato D5/4@0.8 r/8",
+          "mando": "D4+A4/8@0.84;staccato;chordVel=0.66 D4+A4/8@0.71;staccato;chordVel=0.55 D4+A4/8@0.73;staccato;chordVel=0.57 F#4+A4/16@0.59;4:3/16;chordVel=0.63 F#4+A4/16@0.44;chordVel=0.47 F#4+A4/16@0.54;chordVel=0.57 F#4+A4/16@0.47;chordVel=0.5 F#4+A4/16@0.62;4:3/16;chordVel=0.66 F#4+A4/16@0.46;chordVel=0.49 F#4+A4/16@0.51;chordVel=0.54 F#4+A4/16@0.41;chordVel=0.44",
+          "acc": "A3+F#4/2.@0.47;chordVel=0.55",
+          "gtr": "F#3+A3+D4/8@0.52;staccato;chordVel=0.38,0.86 F#3+A3+D4/8@0.45;staccato;chordVel=0.33,0.74 F#3+A3+D4/8@0.45;staccato;chordVel=0.33,0.74 F#3+A3+D4/4@0.51;chordVel=0.37,0.84 F#3+A3+D4/8@0.43;staccato;chordVel=0.31,0.71",
+          "bass": "F#2/4@0.77;pizz r/8 A2/4@0.74 F#2/8@0.66",
+          "tamb": "drums steps=0.54,0,0.34,0,0.4,0,0.52,0,0,0,0.24,0",
+          "wood": "drums steps=0.62,0,0.46,0,0.52,0,0,0,0,0,0,0",
+          "bar": "D/F#"
+        },
+        {
+          "pipe": "A5/16@0.59;acciaccatura Bb5/4@0.83 G5/8@0.72;staccato Bb5/4@0.84 D6/8@0.7",
+          "mando": "G4+Bb4/16@0.68;4:3/16;chordVel=0.46 G4+Bb4/16@0.51;chordVel=0.35 G4+Bb4/16@0.61;chordVel=0.41 G4+Bb4/16@0.54;chordVel=0.37 G4+Bb4/16@0.7;4:3/16;chordVel=0.48 G4+Bb4/16@0.54;chordVel=0.37 G4+Bb4/16@0.57;chordVel=0.39 G4+Bb4/16@0.48;chordVel=0.33 Bb4+D5/16@0.41;4:3/16;chordVel=0.57 Bb4+D5/16@0.31;chordVel=0.42 Bb4+D5/16@0.36;chordVel=0.5 Bb4+D5/16@0.34;chordVel=0.47 Bb4+D5/16@0.43;4:3/16;chordVel=0.59 Bb4+D5/16@0.32;chordVel=0.45 Bb4+D5/16@0.35;chordVel=0.48 Bb4+D5/16@0.29;chordVel=0.41",
+          "acc": "Bb3+F4/2.@0.48;chordVel=0.56",
+          "gtr": "r/8 G3+Bb3+D4/8@0.38;staccato;chordVel=0.36,0.72 G3+Bb3+D4/8@0.38;staccato;chordVel=0.37,0.73 r/8 G3+Bb3+D4/8@0.4;staccato;chordVel=0.38,0.76 G3+Bb3+D4/8@0.41;staccato;chordVel=0.39,0.77",
+          "bass": "F2/4@0.76;pizz r/8 G2/4@0.77 F2/8@0.68",
+          "tamb": "drums steps=0.54,0,0,0,0.26,0,0.46,0,0,0,0.26,0.18",
+          "wood": "silent",
+          "bar": "Gm/F"
+        },
+        {
+          "pipe": "C6/8@0.89;staccato C6/8@0.75;staccato C6/8@0.75;staccato G5/4@0.84 r/8",
+          "mando": "E4+C5/8@0.73;staccato;chordVel=0.63 E4+C5/8@0.6;staccato;chordVel=0.51 E4+C5/8@0.6;staccato;chordVel=0.51 G4+C5/16@0.73;4:3/16;chordVel=0.6 G4+C5/16@0.54;chordVel=0.44 G4+C5/16@0.64;chordVel=0.52 G4+C5/16@0.58;chordVel=0.48 G4+C5/16@0.75;4:3/16;chordVel=0.61 G4+C5/16@0.58;chordVel=0.47 G4+C5/16@0.62;chordVel=0.51 G4+C5/16@0.51;chordVel=0.41",
+          "acc": "G3+E4/2.@0.52;chordVel=0.61",
+          "gtr": "G3+C4+E4/8@0.47;staccato;chordVel=0.64,0.9 G3+C4+E4/8@0.4;staccato;chordVel=0.55,0.76 G3+C4+E4/8@0.41;staccato;chordVel=0.56,0.78 G3+C4+E4/4@0.45;chordVel=0.62,0.85 G3+C4+E4/8@0.41;staccato;chordVel=0.56,0.77",
+          "bass": "E2/4@0.78;pizz r/8 C2/4@0.77 E2/8@0.69",
+          "tamb": "drums steps=0.56,0,0.36,0,0.42,0,0.54,0,0,0,0.24,0",
+          "wood": "drums steps=0.64,0,0.48,0,0.54,0,0,0,0.36,0,0.46,0",
+          "bar": "C/E"
+        },
+        {
+          "pipe": "G5/8@0.83;(1 Bb5/8@0.73 Eb6/8@0.82 G6/4.@0.97;1)",
+          "mando": "G4+Bb4/16@0.72;4:3/16;chordVel=0.49 G4+Bb4/16@0.54;chordVel=0.37 G4+Bb4/16@0.64;chordVel=0.44 G4+Bb4/16@0.6;chordVel=0.41 G4+Bb4/16@0.76;4:3/16;chordVel=0.52 G4+Bb4/16@0.57;chordVel=0.39 G4+Bb4/16@0.62;chordVel=0.42 G4+Bb4/16@0.51;chordVel=0.35 Bb4+Eb5/16@0.46;4:3/16;chordVel=0.58 Bb4+Eb5/16@0.34;chordVel=0.43 Bb4+Eb5/16@0.4;chordVel=0.51 Bb4+Eb5/16@0.37;chordVel=0.47 Bb4+Eb5/16@0.48;4:3/16;chordVel=0.6 Bb4+Eb5/16@0.36;chordVel=0.46 Bb4+Eb5/16@0.38;chordVel=0.48 Bb4+Eb5/16@0.32;chordVel=0.41",
+          "acc": "G3+Eb4/2.@0.55;chordVel=0.64",
+          "gtr": "G3/8@0.54 Bb3/8@0.47 Eb4/8@0.69 G3+Bb3+Eb4/4@0.48;chordVel=0.46,0.79 G3+Bb3+Eb4/8@0.44;staccato;chordVel=0.42,0.73",
+          "bass": "Eb2/4@0.82;pizz r/8 Bb1/4@0.81 Eb2/8@0.73",
+          "tamb": "drums steps=0.56,0,0.22,0.16,0.28,0,0.54,0,0,0,0.28,0",
+          "wood": "silent",
+          "bar": "Eb"
+        },
+        {
+          "pipe": "D6/8@0.97;(1 Eb6/8@0.89 D6/8@0.78;1) Bb5/4@0.94 G5/8@0.8;staccato",
+          "mando": "Bb4+D5/16@0.48;4:3/16;chordVel=0.67 Bb4+D5/16@0.36;chordVel=0.5 Bb4+D5/16@0.42;chordVel=0.59 Bb4+D5/16@0.39;chordVel=0.54 Bb4+D5/16@0.5;4:3/16;chordVel=0.69 Bb4+D5/16@0.38;chordVel=0.52 Bb4+D5/16@0.41;chordVel=0.57 Bb4+D5/16@0.33;chordVel=0.46 G4+Bb4/16@0.77;4:3/16;chordVel=0.53 G4+Bb4/16@0.58;chordVel=0.39 G4+Bb4/16@0.69;chordVel=0.47 G4+Bb4/16@0.63;chordVel=0.43 G4+Bb4/16@0.81;4:3/16;chordVel=0.56 G4+Bb4/16@0.6;chordVel=0.41 G4+Bb4/16@0.66;chordVel=0.45 G4+Bb4/16@0.55;chordVel=0.37",
+          "acc": "G3+D4/2.@0.58;chordVel=0.67",
+          "gtr": "r/4 G3+Bb3+D4/8@0.42;staccato;chordVel=0.4,0.79 r/4 G3+Bb3+D4/8@0.4;staccato;chordVel=0.38,0.76",
+          "bass": "D2/4@0.88;pizz r/8 G2/4@0.8 D2/8@0.69",
+          "tamb": "drums steps=0.52,0,0,0,0.26,0,0.46,0,0,0,0.26,0",
+          "wood": "silent",
+          "bar": "Gm/D"
+        },
+        {
+          "pipe": "A5/8@0.91;staccato A5/8@0.76;staccato A5/8@0.74;staccato C6/4@0.84 F#5/8@0.72",
+          "mando": "F#4+A4/8@0.67;staccato;chordVel=0.71 F#4+A4/8@0.56;staccato;chordVel=0.6 F#4+A4/8@0.54;staccato;chordVel=0.58 F#4+C5/16@0.62;4:3/16;chordVel=0.58 F#4+C5/16@0.47;chordVel=0.43 F#4+C5/16@0.54;chordVel=0.5 F#4+C5/16@0.5;chordVel=0.47 F#4+C5/16@0.65;4:3/16;chordVel=0.6 F#4+C5/16@0.48;chordVel=0.45 F#4+C5/16@0.53;chordVel=0.49 F#4+C5/16@0.43;chordVel=0.4",
+          "acc": "A3+D4/4.@0.54;chordVel=0.63 F#3+C4/4.@0.5;chordVel=0.58",
+          "gtr": "A3+C4+F#4/8@0.39;staccato;chordVel=0.64,0.68 A3+C4+F#4/8@0.32;staccato;chordVel=0.52,0.56 A3+C4+F#4/8@0.32;staccato;chordVel=0.52,0.55 A3+C4+F#4/4@0.37;chordVel=0.61,0.65 r/8",
+          "bass": "D2/4@0.8;pizz r/8 D2/4@0.76 D2/8@0.68",
+          "tamb": "drums steps=0.56,0,0.36,0,0.42,0,0.5,0,0,0,0.24,0",
+          "wood": "drums steps=0.66,0,0.5,0,0.56,0,0,0,0,0,0,0",
+          "bar": "D7"
+        },
+        {
+          "pipe": "G5/4.@0.81 r/4.",
+          "mando": "G4+Bb4/16@0.67;4:3/16;chordVel=0.46 G4+Bb4/16@0.5;chordVel=0.34 G4+Bb4/16@0.6;chordVel=0.41 G4+Bb4/16@0.55;chordVel=0.38 G4+Bb4/16@0.72;4:3/16;chordVel=0.49 G4+Bb4/16@0.55;chordVel=0.37 G4+Bb4/16@0.57;chordVel=0.39 G4+Bb4/16@0.47;chordVel=0.32 r/4.",
+          "acc": "G3+Bb3/4.@0.51;chordVel=0.59 r/4 G4/8@0.54;staccato",
+          "gtr": "G3+Bb3+Eb4/4.@0.45;chordVel=0.43,0.74 r/4.",
+          "bass": "Eb2/4.@0.81;pizz r/4.",
+          "tamb": "drums steps=0.46,0,0,0,0,0,0,0,0,0,0,0",
+          "wood": "silent",
+          "bar": "Eb"
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda: the pebbles spill, one is left",
+      "bars": [
+        {
+          "pipe": "r/2.",
+          "acc": "Eb4+C5/4@0.68;chordVel=0.87 C4+G4/8@0.6;staccato;chordVel=0.7 Eb4+C5/4@0.68;chordVel=0.86 G4+Eb5/8@0.62;chordVel=0.69",
+          "gtr": "r/4 G3+C4+Eb4/8@0.34;staccato;chordVel=0.46,0.56 r/4 G3+C4+Eb4/8@0.35;staccato;chordVel=0.48,0.58",
+          "bass": "C2/4@0.7;pizz r/8 G2/4@0.68 r/8",
+          "tamb": "drums steps=0.36,0,0,0,0.2,0,0.32,0,0,0,0.2,0",
+          "wood": "silent",
+          "bar": "Cm"
+        },
+        {
+          "pipe": "r/4. D6/8@0.76;staccato D6/8@0.69;staccato D6/8@0.74;staccato",
+          "acc": "F#4+D5/8@0.73;staccato;chordVel=0.81 F#4+D5/8@0.61;staccato;chordVel=0.68 F#4+D5/8@0.59;staccato;chordVel=0.66 C4+A4/4@0.65;chordVel=0.76 r/8",
+          "gtr": "A3+C4+F#4/8@0.35;staccato;chordVel=0.57,0.61 A3+C4+F#4/8@0.3;staccato;chordVel=0.49,0.52 A3+C4+F#4/8@0.3;staccato;chordVel=0.49,0.52 A3+C4+F#4/4@0.33;chordVel=0.54,0.57 r/8",
+          "bass": "D2/4@0.72;pizz r/8 F#2/4@0.71 r/8",
+          "tamb": "drums steps=0.4,0,0.26,0,0.3,0,0.36,0,0,0,0,0",
+          "wood": "drums steps=0.5,0,0.36,0,0.42,0,0.52,0,0.4,0,0.46,0",
+          "bar": "D7"
+        },
+        {
+          "pipe": "G6/8@0.97;(1 F6/8@0.92 Eb6/8@0.77 D6/8@0.74 C6/8@0.67 Bb5/8@0.64",
+          "mando": "r/4. G4+Bb4/16@0.52;4:3/16;chordVel=0.36 G4+Bb4/16@0.39;chordVel=0.27 G4+Bb4/16@0.46;chordVel=0.32 G4+Bb4/16@0.42;chordVel=0.29 G4+Bb4/16@0.54;4:3/16;chordVel=0.37 G4+Bb4/16@0.4;chordVel=0.28 G4+Bb4/16@0.45;chordVel=0.3 G4+Bb4/16@0.36;chordVel=0.25",
+          "gtr": "G3+Bb3+D4/4.@0.43;chordVel=0.41,0.81 r/4.",
+          "bass": "G2/4.@0.73;pizz r/4.",
+          "tamb": "drums steps=0.42,0,0,0,0,0,0,0,0,0,0,0",
+          "wood": "silent",
+          "bar": "Gm"
+        },
+        {
+          "pipe": "A5/8@0.72;1) r/4 r/4.",
+          "mando": "G4/16@0.86 F#4/16@0.61 Eb4/16@0.81 D4/16@0.83 C4/16@0.85 A3/16@0.71 r/4.",
+          "bass": "r/4. A2/8@0.6;pizz F#2/8@0.52 D2/8@0.52",
+          "tamb": "silent",
+          "wood": "drums steps=0,0,0,0,0,0,0.44,0.3,0.4,0.26,0.34,0.22",
+          "bar": "D7"
+        },
+        {
+          "pipe": "r/4. A5/8@0.54;staccato A5/8@0.51;staccato A5/8@0.51;staccato",
+          "tamb": "silent",
+          "wood": "drums steps=0,0,0,0,0,0,0.5,0,0.38,0,0.46,0",
+          "bar": "tempo=134 D7"
+        },
+        {
+          "pipe": "G5/4@0.61;accent r/8 r/4.",
+          "mando": "G3+D4+Bb4+G5/8@0.44;staccato;chordVel=0.51,0.25,0.3 r/4 r/4.",
+          "acc": "Bb3+D4+G4/4@0.42;chordVel=0.42,0.49 r/8 r/4.",
+          "gtr": "G2+D3+Bb3+D4/4@0.4;arp=up;chordVel=0.57,0.36,0.72 r/8 r/4.",
+          "bass": "G1/4.@0.65;pizz r/4.",
+          "tamb": "drums steps=0.6,0,0,0,0,0,0,0,0,0,0,0",
+          "wood": "drums steps=0.6,0,0,0,0,0,0,0,0.42,0,0,0",
+          "bar": "Gm"
+        }
+      ]
+    }
+  ]
+}

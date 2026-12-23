@@ -1,0 +1,196 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Open Question",
+    "authors": [{"name": "Claude Fable 5.2 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 72, "key": "A minor", "timeSig": [4, 4]},
+  "seed": 72041,
+  "form": ["a", "b", "a2"],
+  "tracks": [
+    {"id": "piano", "name": "Felt piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.12, "decay": 1.4, "release": 0.6}}, "mix": {"gainDb": 11.849, "pan": -0.1, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "glass", "name": "Celesta", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.2, "decay": 1.6, "release": 0.6, "noise": 0}}, "mix": {"gainDb": 7.349, "pan": 0.3, "reverbSend": 0.45, "mute": false, "solo": false}},
+    {"id": "pad", "name": "Warm pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 9, "harmonics": 3, "rolloff": 2.4, "attack": 1.2, "release": 2}}, "mix": {"gainDb": -12.651, "pan": 0.12, "reverbSend": 0.35, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello, low", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.2, "release": 0.9, "vibrato": 4, "vibratoRate": 4.6, "vibratoDelay": 0.6}}, "mix": {"gainDb": 11.349, "pan": -0.05, "reverbSend": 0.2, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.6, "preDelayMs": 20, "damping": 0.7, "wet": 0.26},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: felt piano, pad, cello",
+      "bars": [
+        {
+          "piano": "E3/4@0.41;pedal=change B3/4@0.33 C4/2@0.4",
+          "pad": "G3+C4+E4/1~@0.41",
+          "cello": "A2/1~@0.44",
+          "bar": "Am9"
+        },
+        {
+          "piano": "B3/2@0.35;pedal=change r/8 E3/8@0.3 E4/4@0.34",
+          "glass": "r/2 E5/2@0.32",
+          "pad": "G3+C4+E4/1@0.39",
+          "cello": "A2/1@0.43",
+          "bar": ""
+        },
+        {
+          "piano": "F3/4.@0.39;pedal=change E4/8@0.28 C4/2@0.33",
+          "pad": "A3+C4+E4/1~@0.42",
+          "cello": "F2/1~@0.43",
+          "bar": "Fmaj7"
+        },
+        {
+          "piano": "F3/2@0.37;pedal=change C4/4@0.31 E4/4@0.32",
+          "pad": "A3+C4+E4/1@0.39",
+          "cello": "F2/1@0.43",
+          "bar": ""
+        },
+        {
+          "piano": "G3/4@0.42;pedal=change D4/4@0.33 E4/2@0.36",
+          "glass": "r/2. D5/4@0.32",
+          "pad": "G3+C4+D4/1~@0.41",
+          "cello": "C3/1~@0.46",
+          "bar": "Cadd9"
+        },
+        {
+          "piano": "D4/2@0.38;pedal=change r/8 G3/8@0.27 C4/4@0.35",
+          "pad": "G3+C4+D4/1@0.38",
+          "cello": "C3/1@0.45",
+          "bar": ""
+        },
+        {
+          "piano": "G3/4.@0.4;pedal=change D4/8@0.3 B3/2@0.32",
+          "pad": "G3+B3+D4/1@0.41",
+          "cello": "E2/1@0.42",
+          "bar": "Em7"
+        },
+        {
+          "piano": "F3/2@0.37;pedal=change C4/4@0.3 E4/4@0.32",
+          "glass": "r/4 A5/2@0.28 r/4",
+          "pad": "A3+C4+E4/1@0.41",
+          "cello": "F2/1@0.44",
+          "bar": "Fmaj7"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: a chord a bar",
+      "bars": [
+        {
+          "piano": "F3/4@0.42;pedal=change A3/4@0.35 E4/2@0.38",
+          "pad": "F3+A3+C4/1@0.39",
+          "cello": "D3/1@0.43",
+          "bar": "Dm9"
+        },
+        {
+          "piano": "A3/2@0.36;pedal=change r/8 E3/8@0.27 G4/4@0.36",
+          "pad": "G3+C4+E4/1@0.4",
+          "cello": "A2/1@0.42",
+          "bar": "Am7"
+        },
+        {
+          "piano": "F3/4.@0.42;pedal=change E4/8@0.32 C4/2@0.34",
+          "glass": "r/2 C6/2@0.27",
+          "pad": "A3+C4+E4/1@0.39",
+          "cello": "F2/1@0.46",
+          "bar": "Fmaj7"
+        },
+        {
+          "piano": "G3/2@0.4;pedal=change C4/4@0.28 E4/4@0.32",
+          "pad": "G3+C4+E4/1@0.41",
+          "cello": "E2/1@0.44",
+          "bar": "C/E"
+        },
+        {
+          "piano": "F3/4@0.41;pedal=change A3/4@0.35 E4/2@0.36",
+          "pad": "F3+A3+C4/1@0.39",
+          "cello": "D3/1@0.45",
+          "bar": "Dm9"
+        },
+        {
+          "piano": "A3/2@0.37;pedal=change r/8 E3/8@0.28 G4/4@0.35",
+          "glass": "r/2. G5/4@0.32",
+          "pad": "G3+C4+E4/1@0.42",
+          "cello": "A2/1@0.42",
+          "bar": "Am7"
+        },
+        {
+          "piano": "F3/4.@0.4;pedal=change E4/8@0.28 C4/2@0.34",
+          "pad": "A3+C4+E4/1@0.4",
+          "cello": "F2/1@0.43",
+          "bar": "Fmaj7"
+        },
+        {
+          "piano": "G3/2@0.4;pedal=change C4/4@0.28 D4/4@0.34",
+          "pad": "G3+C4+D4/1@0.4",
+          "cello": "G2/1@0.42",
+          "bar": "Gsus4"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A: turns back to the top",
+      "bars": [
+        {
+          "piano": "E3/4@0.42;pedal=change B3/4@0.35 C4/2@0.4",
+          "pad": "G3+C4+E4/1~@0.41",
+          "cello": "A2/1~@0.42",
+          "bar": "Am9"
+        },
+        {
+          "piano": "B3/2@0.34;pedal=change r/8 E3/8@0.3 E4/4@0.36",
+          "pad": "G3+C4+E4/1@0.38",
+          "cello": "A2/1@0.44",
+          "bar": ""
+        },
+        {
+          "piano": "F3/4.@0.41;pedal=change E4/8@0.32 C4/2@0.35",
+          "glass": "r/4 E5/2@0.32 r/4",
+          "pad": "A3+C4+E4/1~@0.41",
+          "cello": "F2/1~@0.46",
+          "bar": "Fmaj7"
+        },
+        {
+          "piano": "F3/2@0.38;pedal=change C4/4@0.29 E4/4@0.35",
+          "pad": "A3+C4+E4/1@0.42",
+          "cello": "F2/1@0.46",
+          "bar": ""
+        },
+        {
+          "piano": "G3/4@0.4;pedal=change D4/4@0.34 E4/2@0.36",
+          "pad": "G3+C4+D4/1~@0.39",
+          "cello": "C3/1~@0.43",
+          "bar": "Cadd9"
+        },
+        {
+          "piano": "D4/2@0.38;pedal=change r/8 G3/8@0.3 C4/4@0.32",
+          "glass": "r/2 G5/2@0.32",
+          "pad": "G3+C4+D4/1@0.38",
+          "cello": "C3/1@0.43",
+          "bar": ""
+        },
+        {
+          "piano": "F3/4.@0.41;pedal=change E4/8@0.32 C4/2@0.32",
+          "pad": "A3+C4+E4/1@0.38",
+          "cello": "F2/1@0.46",
+          "bar": "Fmaj7"
+        },
+        {
+          "piano": "G3/2@0.38;pedal=change C4/4@0.31 D4/4@0.36",
+          "glass": "r/2. D5/4@0.24",
+          "pad": "G3+C4+D4/1@0.41",
+          "cello": "G2/1@0.44",
+          "bar": "Gsus4"
+        }
+      ]
+    }
+  ]
+}

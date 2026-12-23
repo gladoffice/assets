@@ -1,0 +1,123 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Windowsill Letter",
+    "authors": [{"name": "Claude Fable 5.2 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 56, "key": "F major", "timeSig": [4, 4]},
+  "seed": 1217071,
+  "form": ["a", "b", "c"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody: piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.13, "decay": 1.9, "release": 0.36, "stretch": 0.5}}, "mix": {"gainDb": 9.845, "pan": 0.04, "reverbSend": 0.34, "mute": false, "solo": false}},
+    {"id": "linen", "name": "Linen pad", "kind": "notes", "instrument": {"preset": "pad", "params": {"detune": 4, "harmonics": 3, "rolloff": 2.5, "attack": 0.4, "release": 0.42}}, "mix": {"gainDb": -11.155, "pan": -0.16, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "far", "name": "Far strings", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 3, "detune": 6, "cutoff": 980, "attack": 0.5, "release": 0.45}}, "mix": {"gainDb": 0.845, "pan": 0.22, "reverbSend": 0.38, "mute": false, "solo": false}},
+    {"id": "bell", "name": "Distant bell", "kind": "notes", "instrument": {"preset": "bell", "params": {"ratio": 3.5, "index": 0.7, "decay": 1.7, "release": 0.6}}, "mix": {"gainDb": 8.659, "pan": -0.3, "reverbSend": 0.46, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 2.8, "preDelayMs": 22, "damping": 0.7, "wet": 0.33},
+    "driveDb": 0.1,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A line of ink",
+      "bars": [
+        {
+          "mel": "A4/4@0.611 C5/8@0.495 D5/8@0.555 G4/2@0.485",
+          "linen": "F2+C3/1@0.427",
+          "far": "G3+C4/1@0.434",
+          "bell": "r/2 r/8 D4/8@0.307 A4/4@0.246",
+          "bar": "Fadd9"
+        },
+        {
+          "mel": "F4/4.@0.538 E4/8@0.471 D4/4@0.499 A4/4@0.506",
+          "linen": "D3+A3/1@0.448",
+          "far": "C4+E4/1@0.422",
+          "bar": "Dm9"
+        },
+        {
+          "mel": "D5/4@0.566 Bb4/8@0.454 A4/8@0.468 G4/4.@0.523 C5/8@0.475",
+          "linen": "Bb2+F3/2@0.445 C3+G3/2@0.439",
+          "far": "A3+D4/2@0.423 A3+E4/2@0.407",
+          "bar": "Bbmaj7 C6@3"
+        },
+        {
+          "mel": "A4/2@0.504 C4/4@0.429 G4/4@0.462",
+          "linen": "A2+E3/1@0.42",
+          "far": "E3+G3+C4/1@0.401",
+          "bell": "r/8 E4/8@0.269 G4/4@0.225 r/2",
+          "bar": "Am7"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Back of the envelope",
+      "bars": [
+        {
+          "mel": "D4/4.@0.305 F4/8@0.276 A4/4@0.294 Bb4/8@0.24 A4/8@0.244",
+          "linen": "G2+D3/1@0.266",
+          "bar": "Gm9"
+        },
+        {
+          "mel": "G4/2@0.307 D5/4.@0.316 Bb4/8@0.282",
+          "linen": "Eb3+Bb3/1@0.264",
+          "far": "r/2 D4+G4/2@0.264",
+          "bell": "r/8 D4/8@0.161 Bb4/4@0.168 r/2",
+          "bar": "Ebmaj7"
+        },
+        {
+          "mel": "C5/4@0.472 D5/8@0.445 F5/8@0.496 G5/4.@0.516 F5/8@0.443",
+          "linen": "Bb2+F3/1@0.391",
+          "far": "C4+D4/2@0.382 Db4+G4/2@0.373",
+          "bell": "r/2. Db4/4@0.237",
+          "bar": "Bbadd9 Bbm6@3"
+        },
+        {
+          "mel": "C5/4.@0.551 A4/8@0.501 F4/4@0.517 G4/4@0.522",
+          "linen": "A2+F3/1@0.451",
+          "far": "C4+F4+A4/1@0.45",
+          "bell": "r/2. D4/4@0.286",
+          "bar": "F/A"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "The same window",
+      "bars": [
+        {
+          "mel": "A4/8@0.611 C5/8@0.647 D5/4@0.673 F5/4.@0.712 D5/8@0.603",
+          "linen": "D3+C4/1@0.526",
+          "far": "A3+F4/1@0.505",
+          "bell": "r/2 r/8 A4/8@0.351 r/4",
+          "bar": "Dm7"
+        },
+        {
+          "mel": "Bb4/4@0.628 G4/8@0.581 D4/8@0.538 C4/4.@0.591 D4/8@0.557",
+          "linen": "G2+D3/2@0.537 C3+G3/2@0.522",
+          "far": "Bb3+F4/2@0.492 D4+G4/2@0.518",
+          "bell": "r/2 r/8 E4/8@0.336 G4/4@0.306",
+          "bar": "Gm7 Csus2@3"
+        },
+        {
+          "mel": "A3/4@0.499 C4/8@0.504 F4/8@0.497 A4/4@0.539 D5/4@0.556",
+          "linen": "F2+C3/2@0.449 Bb2+F3/2@0.448",
+          "far": "A3+E4/2@0.428 G3+D4/2@0.443",
+          "bar": "Fmaj7 Bb6@3"
+        },
+        {
+          "mel": "C5/4.@0.543 G4/8@0.468 E4/4@0.461 G4/8@0.438 F4/8@0.451",
+          "linen": "C3+Bb3/1@0.447",
+          "far": "D4+F4/2.@0.418 r/4",
+          "bell": "r/4 r/8 D4/8@0.278 r/2",
+          "bar": "Bb/C"
+        }
+      ]
+    }
+  ]
+}

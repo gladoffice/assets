@@ -1,0 +1,85 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Iron Moth",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 107, "key": "F# minor", "timeSig": [3, 4]},
+  "seed": 40107,
+  "form": ["circle", "pale", "close"],
+  "tracks": [
+    {"id": "vln", "name": "Main melody: violin, clipped bow", "kind": "notes", "instrument": {"preset": "violin", "params": {"brightness": 0.62, "release": 0.14, "vibratoDelay": 0.12}}, "mix": {"gainDb": 5.468, "pan": -0.08, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "sect", "name": "String section", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.5, "release": 0.18}}, "mix": {"gainDb": -0.032, "pan": 0.18, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vla", "name": "Viola, circling", "kind": "notes", "instrument": {"preset": "viola", "params": {"brightness": 0.5, "release": 0.1}}, "mix": {"gainDb": 0.968, "pan": 0.32, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "alto"},
+    {"id": "vc", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.55, "release": 0.16}}, "mix": {"gainDb": 0.468, "pan": -0.3, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bass", "name": "Dark bass pulse", "kind": "notes", "instrument": {"preset": "fmBass", "params": {"index": 1.7, "damping": 0.16, "decay": 3, "release": 0.08}}, "mix": {"gainDb": -4.532, "pan": 0, "reverbSend": 0.03, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "timp", "name": "Timpani", "kind": "notes", "instrument": {"preset": "timpani", "params": {"decay": 6, "brightness": 0.45}}, "mix": {"gainDb": -1.532, "pan": 0.12, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "cel", "name": "Celesta", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.4, "decay": 1.6, "release": 0.6}}, "mix": {"gainDb": -3.032, "pan": 0.28, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 1.9, "preDelayMs": 16, "damping": 0.5, "wet": 0.26},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "circle",
+      "name": "The motif falls, then climbs to F# while the cello sinks",
+      "bars": [
+        {
+          "vln": "C#5/8.@0.8;staccato C#5/16@0.54 D5/8@0.84;staccato C#5/8@0.76;staccato A4/8@0.54;staccato F#4/8@0.5;staccato",
+          "sect": "F#3+A3+C#4/8@0.7;staccato r/8 r/2",
+          "vla": "C#4/16@0.6 D4/16@0.48 C#4/16@0.44 A3/16@0.42 F#3/16@0.4 A3/16@0.42 C#4/16@0.54 D4/16@0.46 C#4/16@0.42 A3/16@0.42 F#3/16@0.42 A3/16@0.46",
+          "vc": "F#2/8@0.72;staccato r/8 r/2",
+          "bass": "F#1/8@0.84;staccato F#1/8@0.48;staccato F#1/8@0.66;staccato F#1/8@0.48;staccato F#1/8@0.66;staccato F#1/8@0.52;staccato",
+          "timp": "F#2/4@0.72 r/2",
+          "bar": "F#m"
+        },
+        {
+          "vln": "A4/8.@0.52;staccato A4/16@0.44 B4/8@0.66;staccato C#5/8@0.88;staccato F#5/4@0.9;(1",
+          "sect": "r/4 B3+D4/8@0.5;staccato r/8 D4+A4/8@0.64;staccato r/8",
+          "vla": "D4/16@0.54 E4/16@0.46 D4/16@0.44 A3/16@0.42 F#3/16@0.42 A3/16@0.46 D4/16@0.56 E4/16@0.5 D4/16@0.48 A3/16@0.48 D4/16@0.54 E4/16@0.6",
+          "vc": "D3/8.@0.7;staccato D3/16@0.52 D3/8@0.68;staccato B2/8@0.7;staccato A2/8@0.76;staccato F#2/8@0.8;(1",
+          "bass": "F#1/8@0.78;staccato F#1/8@0.48;staccato F#1/8@0.64;staccato F#1/8@0.5;staccato F#1/8@0.7;staccato F#1/8@0.6;staccato",
+          "timp": "F#2/4@0.5 r/4 r/8 F#2/8@0.4",
+          "bar": "D/F# Bm7/F#@2 D/F#@3"
+        }
+      ]
+    },
+    {
+      "id": "pale",
+      "name": "G major: the motif at half speed, the circle in the celesta",
+      "bars": [
+        {
+          "vln": "G5/4.@0.28;1);(2 F#5/8@0.26 D5/8.@0.2;2) r/16",
+          "sect": "B4+D5/2@0.3 G4+B4/8.@0.24 r/16",
+          "vla": "r/2 G3/16@0.38 A3/16@0.46 B3/16@0.56 D4/16@0.7",
+          "vc": "G2/2.@0.5;1)",
+          "bass": "G1/4.@0.42 r/8 G1/8@0.34;staccato G1/8@0.46;staccato",
+          "timp": "r/2 D3/16@0.18 D3/16@0.24 D3/16@0.34 D3/16@0.48",
+          "cel": "r/8 D6/16@0.56 E6/16@0.48 D6/16@0.46 B5/16@0.44 G5/16@0.42 B5/16@0.44 D6/4@0.48",
+          "bar": "G"
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "name": "The motif rises instead of falling, and shuts",
+      "bars": [
+        {
+          "vln": "C#5/8.@0.92;staccato C#5/16@0.76 D5/8@0.96;staccato E#5/8@0.98;staccato F#5/4@1;staccato",
+          "sect": "C#4+C#5/8.@0.84;staccato C#4+C#5/16@0.6 G#4+B4+D5/8@0.76;staccato G#4+B4+E#5/8@0.84;staccato A4+C#5+F#5/4@0.98;staccato",
+          "vla": "C#4/8.@0.84;staccato C#4/16@0.62 D4/8@0.84;staccato E#4/8@0.88;staccato A3/4@0.96;staccato",
+          "vc": "C#3/8.@0.86;staccato C#3/16@0.64 D3/8@0.86;staccato E#3/8@0.92;staccato F#2/4@1;staccato",
+          "bass": "C#2/8.@0.8;staccato C#2/16@0.56 D2/8@0.74;staccato C#2/8@0.78;staccato F#1/4@1",
+          "timp": "C#3/8.@0.78 C#3/16@0.46 D3/8@0.66 C#3/8@0.74 F#2/4@0.92",
+          "bar": "C#7 G#dim/D@2 F#m@3"
+        }
+      ]
+    }
+  ]
+}

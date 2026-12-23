@@ -1,0 +1,229 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Trace Elements",
+    "authors": [{"name": "Gemini 4 Carbon high", "role": "composer"}]
+  },
+  "global": {"bpm": 72, "key": "A minor", "timeSig": [4, 4]},
+  "seed": 720124,
+  "form": ["a", "b", "a2"],
+  "tracks": [
+    {"id": "marimba", "name": "Muted marimba", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.2, "decay": 0.78, "release": 0.16, "noise": 0.012, "attack": 0.005}}, "mix": {"gainDb": 5.461, "pan": 0.18, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "clarinet", "name": "Clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.24, "release": 0.28, "vibrato": 0.35}}, "mix": {"gainDb": 5.961, "pan": -0.18, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "harp", "name": "Harp", "kind": "notes", "instrument": {"preset": "harp", "params": {"brightness": 0.24, "decay": 1.35, "release": 0.28, "pluckPosition": 0.26}}, "mix": {"gainDb": 1.461, "pan": -0.26, "reverbSend": 0.24, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.28, "release": 0.55, "vibrato": 10, "vibratoRate": 5.2, "vibratoDelay": 0.28}}, "mix": {"gainDb": 5.961, "pan": 0.12, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "strings", "name": "String pad", "kind": "notes", "instrument": {"preset": "stringPad", "params": {"voices": 5, "detune": 10, "cutoff": 900, "attack": 0.35, "release": 0.8}}, "mix": {"gainDb": -3.539, "pan": -0.08, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.24, "release": 0.42, "vibrato": 5, "vibratoDelay": 0.3}}, "mix": {"gainDb": 3.461, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}},
+    {"id": "toms", "name": "Soft toms", "kind": "auto", "role": "drums", "pattern": "drums steps=0.26,0,0,0,0,0,0.15,0,0,0,0,0,0.18,0,0,0 pitch=45", "instrument": {"preset": "toms", "params": {"tune": -5, "decay": 0.72, "brightness": 0.18}}, "mix": {"gainDb": 0.461, "pan": -0.15, "reverbSend": 0.12, "mute": false, "solo": false}},
+    {"id": "shaker", "name": "Soft shaker", "kind": "auto", "role": "drums", "pattern": "drums steps=0.22,0,0.11,0,0.18,0,0.11,0,0.2,0,0.11,0,0.18,0,0.12,0", "instrument": {"preset": "shaker", "params": {"decay": 0.6, "brightness": 0.22}}, "mix": {"gainDb": -4.039, "pan": 0.3, "reverbSend": 0.08, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.65, "preDelayMs": 16, "damping": 0.62, "wet": 0.24},
+    "driveDb": 1,
+    "gainDb": 0,
+    "limiter": true
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "A: curious marimba pulse and patient cello",
+      "bars": [
+        {
+          "marimba": "A4/8@0.53 E4/8@0.35 B4/8@0.43 C5/8@0.54 E4/8@0.36 B4/8@0.39 G4/8@0.5 E4/8@0.36",
+          "strings": "E3+G3+C4/1@0.46",
+          "bass": "A1/2.@0.62 E2/4@0.5",
+          "bar": "Am9"
+        },
+        {
+          "marimba": "G4/8@0.52 E4/8@0.36 B4/8@0.42 D5/8@0.55 B4/8@0.37 G4/8@0.39 A4/4@0.48",
+          "harp": "r/2 r/8 B3/8@0.36 G4/4@0.43",
+          "cello": "r/2 B2/2@0.55;(1",
+          "strings": "D3+G3+B3/1@0.45",
+          "bass": "E1/2.@0.6 B1/4@0.52",
+          "bar": "Em7"
+        },
+        {
+          "marimba": "A4/8@0.56 F4/8@0.34 C5/8@0.44 E5/8@0.58 C5/8@0.34 A4/8@0.4 G4/8@0.52 F4/8@0.35",
+          "cello": "C3/2.@0.59;1) r/4",
+          "strings": "F3+A3+C4/1@0.46",
+          "bass": "F1/2.@0.62 C2/4@0.49",
+          "bar": "Fmaj7"
+        },
+        {
+          "marimba": "F4/8@0.5 D4/8@0.33 A4/8@0.4 E5/8@0.55 C5/8@0.36 A4/8@0.37 F4/4@0.5",
+          "harp": "r/2 r/8 A3/8@0.37 E4/4@0.4",
+          "strings": "F3+A3+C4/1@0.46",
+          "bass": "D2/2@0.61 A1/2@0.53",
+          "bar": "Dm9"
+        },
+        {
+          "marimba": "A4/8@0.54 E4/8@0.35 C5/8@0.43 B4/8@0.56 E4/8@0.35 G4/8@0.39 A4/8@0.52 E4/8@0.35",
+          "cello": "r/4 E3/4@0.53;(1 A3/2@0.64",
+          "strings": "E3+G3+B3/1@0.48",
+          "bass": "A1/2.@0.6 E2/4@0.49",
+          "bar": "Am9"
+        },
+        {
+          "marimba": "B4/8@0.54 G4/8@0.37 A4/8@0.42 D5/8@0.56 A4/8@0.38 G4/8@0.38 B4/4@0.5",
+          "harp": "r/2 r/8 A3/8@0.38 D4/4@0.41",
+          "cello": "G3/2.@0.55;1) r/4",
+          "strings": "D3+G3+A3/1@0.47",
+          "bass": "G1/2.@0.6 D2/4@0.48",
+          "bar": "Gadd9"
+        },
+        {
+          "marimba": "G4/8@0.53 E4/8@0.37 B4/8@0.43 E5/8@0.56 B4/8@0.38 G4/8@0.4 C5/8@0.53 G4/8@0.37",
+          "strings": "E3+G3+B3/1@0.47",
+          "bass": "C2/2.@0.6 G1/4@0.51",
+          "bar": "Cmaj7"
+        },
+        {
+          "marimba": "F4/8@0.51 D4/8@0.35 A4/8@0.44 D5/8@0.53 A4/8@0.36 F4/8@0.37 A4/4@0.49",
+          "harp": "r/2 D4/4@0.4 F4/4@0.42",
+          "cello": "r/2 F3/4@0.51;(1 E3/4@0.55;1)",
+          "strings": "D3+F3+A3/1@0.45",
+          "bass": "B1/2@0.59 F1/2@0.56",
+          "bar": "Bm7b5"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B: shifted harmony, moving cello and clarinet replies",
+      "bars": [
+        {
+          "marimba": "C5/8@0.54 A4/8@0.37 E5/8@0.57 F4/8@0.34 A4/8@0.4 C5/8@0.52 E5/8@0.43 A4/8@0.38",
+          "cello": "F3/4@0.57;(1 A3/4@0.61 C4/2@0.63",
+          "strings": "F3+A3+E4/1@0.49",
+          "bass": "F1/2.@0.61 C2/4@0.53",
+          "bar": "Fmaj7"
+        },
+        {
+          "marimba": "B4/8@0.55 G4/8@0.37 E5/8@0.56 D5/8@0.38 G4/8@0.39 B4/8@0.52 D5/4@0.46",
+          "harp": "r/2 G3/8@0.36 B3/8@0.41 E4/4@0.43",
+          "cello": "D4/4.@0.64 B3/8@0.55 G3/2@0.6;1)",
+          "strings": "E3+G3+B3/1@0.49",
+          "bass": "G1/2.@0.63 D2/4@0.52",
+          "bar": "G6"
+        },
+        {
+          "marimba": "B4/8@0.52 E4/8@0.36 G4/8@0.41 D5/8@0.55 B4/8@0.37 G4/8@0.41 E5/8@0.53 B4/8@0.38",
+          "clarinet": "r/2 G4/4@0.49;(1 A4/4@0.52",
+          "cello": "E3/2@0.54 r/2",
+          "strings": "D3+G3+B3/1@0.48",
+          "bass": "E1/2.@0.61 B1/4@0.49",
+          "bar": "Em7"
+        },
+        {
+          "marimba": "C5/8@0.54 G4/8@0.36 A4/8@0.44 E5/8@0.55 C5/8@0.39 G4/8@0.41 A4/4@0.49",
+          "clarinet": "B4/4.@0.54 G4/8@0.46 E4/2@0.46;1)",
+          "harp": "r/2 E3/8@0.35 A3/8@0.41 C4/4@0.41",
+          "strings": "E3+G3+C4/1@0.48",
+          "bass": "A1/2@0.62 E2/2@0.54",
+          "bar": "Am7"
+        },
+        {
+          "marimba": "A4/8@0.53 F4/8@0.36 C5/8@0.41 E5/8@0.59 D5/8@0.4 A4/8@0.37 C5/8@0.49 F4/8@0.38",
+          "cello": "r/4 A3/4@0.59;(1 D4/4@0.64 E4/4@0.66",
+          "strings": "F3+A3+C4/1@0.49",
+          "bass": "D2/2.@0.6 A1/4@0.51",
+          "bar": "Dm9"
+        },
+        {
+          "marimba": "D5/8@0.54 A#4/8@0.38 F5/8@0.57 A4/8@0.41 A#4/8@0.36 D5/8@0.52 A4/4@0.49",
+          "harp": "r/2 F3/8@0.38 A3/8@0.39 D4/4@0.43",
+          "cello": "F4/4.@0.67 D4/8@0.57 A3/2@0.56;1)",
+          "strings": "F3+A3+D4/1@0.48",
+          "bass": "A#1/2.@0.64 F1/4@0.51",
+          "bar": "Bbmaj7"
+        },
+        {
+          "marimba": "C5/8@0.55 G4/8@0.38 D5/8@0.53 G4/8@0.36 C5/8@0.43 D5/8@0.52 G4/8@0.4 C5/8@0.47",
+          "clarinet": "r/4 G4/4@0.49;(1 F4/4@0.46 D4/4@0.45",
+          "cello": "G3/2@0.54 r/2",
+          "strings": "D3+G3+C4/1@0.48",
+          "bass": "G1/2.@0.62 D2/4@0.52",
+          "bar": "Gsus4"
+        },
+        {
+          "marimba": "B4/8@0.53 E4/8@0.36 A4/8@0.43 D5/8@0.56 B4/8@0.38 A4/8@0.38 E4/8@0.5 B4/8@0.41",
+          "clarinet": "E4/2@0.45;1) r/2",
+          "harp": "r/2 E3/8@0.37 A3/8@0.41 B3/4@0.42",
+          "strings": "E3+A3+B3/1@0.47",
+          "bass": "E1/2@0.61 B1/2@0.52",
+          "bar": "E7sus4"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A': harp counter-pulse and turnaround",
+      "bars": [
+        {
+          "marimba": "A4/8@0.55 E4/8@0.35 B4/8@0.42 E5/8@0.55 C5/8@0.39 B4/8@0.39 G4/8@0.49 E4/8@0.38",
+          "harp": "r/8 E4/8@0.38 r/4 C4/8@0.38 A3/8@0.38 E4/4@0.4",
+          "strings": "E3+G3+C4/1@0.48",
+          "bass": "A1/2.@0.63 E2/4@0.49",
+          "bar": "Am9"
+        },
+        {
+          "marimba": "G4/8@0.52 E4/8@0.37 B4/8@0.44 D5/8@0.55 E5/8@0.44 B4/8@0.39 G4/4@0.47",
+          "harp": "r/8 D4/8@0.42 r/4 B3/8@0.39 G3/8@0.36 D4/4@0.41",
+          "cello": "r/4 B2/4@0.53;(1 E3/2@0.56",
+          "strings": "D3+G3+B3/1@0.47",
+          "bass": "E1/2.@0.62 B1/4@0.51",
+          "bar": "Em7"
+        },
+        {
+          "marimba": "A4/8@0.55 F4/8@0.37 C5/8@0.43 E5/8@0.56 F5/8@0.46 C5/8@0.38 A4/8@0.51 F4/8@0.36",
+          "harp": "r/8 C4/8@0.39 r/4 A3/8@0.39 F3/8@0.34 E4/4@0.43",
+          "cello": "A3/2.@0.59;1) r/4",
+          "strings": "F3+A3+C4/1@0.47",
+          "bass": "F1/2.@0.62 C2/4@0.51",
+          "bar": "Fmaj7"
+        },
+        {
+          "marimba": "F#4/8@0.51 D4/8@0.36 A4/8@0.42 E5/8@0.58 D5/8@0.39 A4/8@0.35 F#4/4@0.49",
+          "harp": "r/8 A3/8@0.39 r/4 F#4/8@0.41 D4/8@0.36 E4/4@0.41",
+          "strings": "F#3+A3+D4/1@0.48",
+          "bass": "D2/2@0.59 A1/2@0.52",
+          "bar": "Dadd9"
+        },
+        {
+          "marimba": "A4/8@0.53 E4/8@0.34 C5/8@0.43 B4/8@0.56 G4/8@0.35 E4/8@0.4 B4/8@0.49 A4/8@0.36",
+          "harp": "r/8 E4/8@0.41 r/4 C4/8@0.38 B3/8@0.36 E4/4@0.44",
+          "cello": "r/4 E3/4@0.54;(1 C4/2@0.63",
+          "strings": "E3+G3+C4/1@0.47",
+          "bass": "A1/2.@0.61 E2/4@0.51",
+          "bar": "Am9"
+        },
+        {
+          "marimba": "G4/8@0.51 E4/8@0.34 B4/8@0.44 E5/8@0.57 D5/8@0.4 B4/8@0.37 G4/4@0.47",
+          "harp": "r/8 B3/8@0.4 r/4 G3/8@0.35 E4/8@0.39 B3/4@0.4",
+          "cello": "B3/2.@0.6;1) r/4",
+          "strings": "E3+G3+B3/1@0.47",
+          "bass": "C2/2.@0.59 G1/4@0.54",
+          "bar": "Cmaj7"
+        },
+        {
+          "marimba": "F4/8@0.53 D4/8@0.37 A4/8@0.4 E5/8@0.55 C5/8@0.4 A4/8@0.39 E5/8@0.5 A4/8@0.35",
+          "harp": "r/8 A3/8@0.38 r/4 F3/8@0.36 C4/8@0.36 E4/4@0.42",
+          "cello": "r/2 F3/4@0.53;(1 E3/4@0.53",
+          "strings": "F3+A3+C4/1@0.46",
+          "bass": "D2/2.@0.61 A1/4@0.53",
+          "bar": "Dm9"
+        },
+        {
+          "marimba": "E4/8@0.54 A4/8@0.37 B4/8@0.41 D5/8@0.54 A4/8@0.35 E4/8@0.41 B4/8@0.49 G4/8@0.36",
+          "harp": "r/8 B3/8@0.38 r/4 A3/4@0.36 r/4",
+          "cello": "E3/2@0.49;1) r/2",
+          "strings": "E3+A3+B3/1@0.46",
+          "bass": "E1/2@0.6 E2/4@0.51 G1/4@0.54",
+          "bar": "E7sus4"
+        }
+      ]
+    }
+  ]
+}

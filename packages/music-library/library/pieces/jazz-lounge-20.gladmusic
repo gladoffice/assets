@@ -1,0 +1,242 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Silver Hem Variation",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 96, "key": "Eb minor", "timeSig": [3, 4]},
+  "seed": 20966,
+  "form": ["in", "a", "b", "v", "end"],
+  "tracks": [
+    {"id": "cl", "name": "Main melody: clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.34, "release": 0.14, "vibrato": 0.5}}, "mix": {"gainDb": 4.753, "pan": 0.05, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "ep", "name": "Rhodes: open voicings and small bells", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.1, "indexDecay": 3.4, "decay": 0.8, "release": 0.45, "tine": 0.04}}, "mix": {"gainDb": -3.747, "pan": -0.22, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "vc", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.4, "release": 0.3, "vibrato": 10}}, "mix": {"gainDb": 1.753, "pan": 0.3, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bass", "name": "Upright bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {}}, "mix": {"gainDb": -2.247, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "br", "name": "Snare, brushes", "kind": "notes", "instrument": {"preset": "snare", "params": {"tone": 170, "noise": 0.85, "body": 0.08, "noiseDecay": 14, "toneDecay": 45}}, "mix": {"gainDb": -3.247, "pan": -0.1, "reverbSend": 0.16, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.5, "preDelayMs": 18, "damping": 0.6, "wet": 0.2},
+    "driveDb": 2,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.2
+  },
+  "sections": [
+    {
+      "id": "in",
+      "name": "Introduction: the tune falls, Rhodes alone",
+      "bars": [
+        {
+          "ep": "Gb5/4~@0.5;(1 Gb5/4@0.5;3:2/8 F5/8@0.43 Bb4/4~@0.47 v2: Eb2/2.@0.34 v3: r/4 Bb2+Db3+Gb3/2@0.29",
+          "bar": "Ebm9"
+        },
+        {
+          "ep": "Bb4/2@0.47;1) Eb4+Ab4/4@0.38 v2: Cb2/2@0.32 Bb1/4@0.3 v3: r/4 Gb2+Bb2/4@0.26 Ab2/4@0.27",
+          "bar": "Cbmaj7 Bb7sus4@3"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "Tune: clarinet, the leap grows",
+      "bars": [
+        {
+          "cl": "Gb4/4~@0.4;(1 Gb4/4@0.4;3:2/8 F4/8@0.34 Bb4/4~@0.48",
+          "ep": "r/4 Gb3+Bb3+Db4/2@0.2",
+          "bass": "Eb2/2.@0.48;pizz",
+          "bar": "Ebm9"
+        },
+        {
+          "cl": "Bb4/2@0.48;1) r/4",
+          "ep": "r/4 r/4;3:2/8 C5/8@0.33 F5/4@0.4 v2: Gb3+Bb3+C4/2.@0.21",
+          "bass": "Ab1/2@0.47 C2/4@0.37",
+          "bar": "Ab13"
+        },
+        {
+          "cl": "Gb4/4~@0.45;(1 Gb4/4@0.45;3:2/8 F4/8@0.39 Db5/4~@0.57",
+          "ep": "r/4 r/4;3:2/8 Eb3+Gb3+Cb4/8~@0.23 Eb3+Gb3+Cb4/4@0.23",
+          "bass": "Cb2/2.@0.5",
+          "bar": "Cbmaj9"
+        },
+        {
+          "cl": "Db5/4~@0.57 Db5/4@0.57;3:2/8 Bb4/8@0.47 Ab4/4@0.41;3:2/8;1) r/8",
+          "ep": "r/2 F5/4@0.41;3:2/8 Eb5/8@0.35 v2: F3+Ab3+Bb3/2@0.22 r/4",
+          "bass": "Bb1/2@0.48 F2/4@0.38",
+          "bar": "Bbm7"
+        },
+        {
+          "cl": "Gb4/4~@0.5;(1 Gb4/4@0.5;3:2/8 F4/8@0.44 Eb5/4~@0.67",
+          "ep": "Gb3+Cb4+Eb4/4~@0.27 Gb3+Cb4+Eb4/4@0.27;3:2/8 Gb3+Cb4+Eb4/8~@0.21 Gb3+Cb4+Eb4/4@0.21",
+          "bass": "Ab1/2@0.54 Eb2/4@0.42",
+          "br": "r/4 C4/4@0.24 C4/4@0.18",
+          "bar": "Abm9"
+        },
+        {
+          "cl": "Eb5/4@0.67 Db5/4@0.63;3:2/8 Cb5/8@0.56 Bb4/4@0.55;3:2/8 Ab4/8@0.49",
+          "ep": "r/4 F3+Cb4+Eb4/2@0.27",
+          "bass": "Db2/2@0.57 Ab1/4@0.45",
+          "br": "r/4 C4/4@0.27 C4/4@0.19;3:2/8 C4/8@0.14",
+          "bar": "Db13"
+        },
+        {
+          "cl": "Gb4/2@0.46 Bb4/4@0.51",
+          "ep": "Gb3+Bb3+Eb4/2@0.24 Gb3+Bb3+Eb4/4@0.21",
+          "bass": "C2/2@0.52 Cb2/4@0.48",
+          "br": "r/4 C4/4@0.23 C4/4@0.18",
+          "bar": "Cm7b5 Cbmaj7@3"
+        },
+        {
+          "cl": "Ab4/4~@0.47 Ab4/4@0.47;3:2/8 Gb4/8@0.38 F4/4~@0.37",
+          "ep": "Ab3+Eb4/2@0.21 Ab3+Cb4+D4/4@0.2",
+          "bass": "Bb1/2@0.47 F2/4@0.38",
+          "br": "r/4 C4/4@0.21 r/4",
+          "bar": "Bb7sus4 Bb7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Middle: G flat light, cello then clarinet",
+      "bars": [
+        {
+          "cl": "F4/4@0.37;1) r/2",
+          "ep": "r/4 r/4;3:2/8 Db5/8@0.36 F5/4~@0.42 v2: r/4 F3+Ab3+Db4/2@0.31",
+          "vc": "Bb3/2@0.72;(1 Ab3/8@0.62;3:2/8 Bb3/8@0.66 Db4/8@0.7",
+          "bass": "Gb2/2@0.62 Db2/4@0.5",
+          "br": "C4/4@0.18 C4/4@0.32 C4/4@0.23",
+          "bar": "Gbmaj9"
+        },
+        {
+          "ep": "F5/4@0.42 r/4;3:2/8 Ab5/8@0.41 F5/4@0.44;3:2/8 Db5/8@0.38 v2: F3+Ab3+Db4/4~@0.32 F3+Ab3+Db4/4@0.32;3:2/8 r/8 r/4",
+          "vc": "F4/2@0.79 Db4/4@0.71;1)",
+          "bass": "Bb1/4~@0.61 Bb1/4@0.61;3:2/8 Db2/8@0.43 F2/4@0.51",
+          "br": "C4/4@0.2 C4/4@0.34 C4/4@0.24;3:2/8 C4/8@0.18",
+          "bar": "Bbm7"
+        },
+        {
+          "cl": "Bb4/2@0.65;(1 Ab4/8@0.57;3:2/8 Bb4/8@0.62 Db5/8@0.69",
+          "ep": "r/4 Gb3+Bb3/2@0.35",
+          "vc": "Eb4/2@0.5;(1 Db4/4@0.48",
+          "bass": "Cb2/2@0.65 Gb2/4@0.53",
+          "br": "C4/4@0.22 C4/4@0.37 C4/4@0.27",
+          "bar": "Cbmaj9"
+        },
+        {
+          "cl": "Eb5/2@0.81 Cb5/4@0.72;1)",
+          "ep": "Ab3+Eb4/4~@0.38 Ab3+Eb4/4@0.38;3:2/8 Ab3+Eb4/8~@0.32 Ab3+Eb4/4@0.32",
+          "vc": "Cb4/2@0.53 Ab3/4@0.5",
+          "bass": "E2/2@0.71 Cb2/4@0.57",
+          "br": "C4/4@0.24 C4/4@0.39;3:2/8 C4/8@0.22 C4/4@0.3",
+          "bar": "Fbmaj7"
+        },
+        {
+          "cl": "r/4 F4/4@0.48;3:2/8;(1 Ab4/8@0.5 Cb5/4~@0.59",
+          "ep": "Cb4+Eb4/2.@0.27",
+          "vc": "Ab3/2.~@0.42",
+          "bass": "F2/2@0.54 Cb2/4@0.44",
+          "br": "C4/4@0.16 C4/4@0.28 C4/4@0.18",
+          "bar": "Fm7b5"
+        },
+        {
+          "cl": "Cb5/4@0.59 Bb4/4@0.41;1) r/4",
+          "ep": "r/2 D5/4@0.29;3:2/8 F5/8@0.32 v2: Cb4+D4/2@0.21 r/4",
+          "vc": "Ab3/2@0.42;1) r/4",
+          "bass": "Bb1/2@0.45 D2/4@0.37;3:2/8 Bb1/8@0.29",
+          "br": "r/4 C4/4@0.21 r/4",
+          "bar": "tempoAt=96:88 Bb7b9"
+        }
+      ]
+    },
+    {
+      "id": "v",
+      "name": "Variation: the cello answers, the leap reaches the octave",
+      "bars": [
+        {
+          "cl": "Gb4/4~@0.33;(1 Gb4/4@0.33;3:2/8 F4/8@0.28 Bb4/4~@0.41",
+          "ep": "Gb5/2@0.31 r/4 v2: r/4 Gb3+Bb3+Db4/2@0.17",
+          "bass": "Eb2/2@0.43 Bb1/4@0.31",
+          "br": "r/4 C4/4@0.2 C4/4@0.13",
+          "bar": "tempo=96 Ebm9"
+        },
+        {
+          "cl": "Bb4/2@0.41;1) r/4",
+          "ep": "Gb3+F4/4@0.2 r/2",
+          "vc": "r/4 Gb3/4@0.39;3:2/8;(1 F3/8@0.35 C4/4@0.47",
+          "bass": "Ab1/2@0.46 C2/4@0.37",
+          "br": "C4/4@0.12 C4/4@0.23 C4/4@0.15;3:2/8 C4/8@0.12",
+          "bar": "Ab13"
+        },
+        {
+          "cl": "Gb4/4@0.48;(1 Ab4/8@0.46;3:2/8 Gb4/8@0.43 F4/8@0.41 Db5/4~@0.61",
+          "ep": "r/4 r/4;3:2/8 Gb3+Eb4/8~@0.26 Gb3+Eb4/4@0.26",
+          "vc": "Bb3/2.@0.44",
+          "bass": "Cb2/2@0.53 Gb2/4@0.41",
+          "br": "C4/4@0.15 C4/4@0.28 C4/4@0.19",
+          "bar": "Cbmaj9"
+        },
+        {
+          "cl": "Db5/4~@0.61 Db5/4@0.61;3:2/8 Bb4/8@0.57 G4/4@0.55;3:2/8;1) r/8",
+          "ep": "F3+Ab3+Db4/2@0.3 G3+Db4+E4/4@0.3",
+          "vc": "Ab3/2@0.45;1) r/4",
+          "bass": "Bb1/2@0.57 Eb2/4@0.51",
+          "br": "C4/4@0.18 C4/4@0.32 C4/4@0.23;3:2/8 C4/8@0.19",
+          "bar": "Bbm7 Eb7b9@3"
+        },
+        {
+          "cl": "Gb4/4~@0.65;(1 Gb4/4@0.65;3:2/8 F4/8@0.61 F5/4~@0.88",
+          "ep": "Gb3+Eb4/4~@0.38 Gb3+Eb4/4@0.38;3:2/8 Gb3+Eb4/8~@0.34 Gb3+Eb4/4@0.34",
+          "vc": "Cb4/2.@0.52;(1",
+          "bass": "Ab1/4@0.69 Cb2/4@0.59 Eb2/4@0.61",
+          "br": "C4/4@0.25 C4/4@0.41;3:2/8 C4/8@0.24 C4/4@0.32",
+          "bar": "Abm9"
+        },
+        {
+          "cl": "F5/4@0.88 Gb5/4@0.98;3:2/8 F5/8@0.87 Eb5/4@0.82;3:2/8 Db5/8@0.75",
+          "ep": "F3+Eb4/4@0.44 r/4;3:2/8 F3+Eb4/8~@0.38 F3+Eb4/4@0.38",
+          "vc": "Ab3/4@0.55 Cb4/4@0.59 F4/4@0.57",
+          "bass": "Db2/4@0.77 Ab2/4@0.65 F2/4@0.65;3:2/8 Db2/8@0.53",
+          "br": "C4/4@0.29 C4/4@0.46;3:2/8 C4/8@0.28 C4/4@0.37;3:2/8 C4/8@0.26",
+          "bar": "Db13"
+        },
+        {
+          "cl": "Bb4/4~@0.64 Bb4/4@0.64;3:2/8 Ab4/8@0.54 Gb4/4@0.51;3:2/8;1) r/8",
+          "ep": "r/2 Eb5/4@0.35;3:2/8 Gb5/8@0.39 v2: Gb3+Bb3/2.@0.28",
+          "vc": "Eb4/2@0.55 C4/4@0.49",
+          "bass": "C2/2@0.59 Gb2/4@0.45",
+          "br": "C4/4@0.18 C4/4@0.29 C4/4@0.19",
+          "bar": "Cm7b5"
+        },
+        {
+          "cl": "Eb4/2@0.44;(1 D4/4@0.38;3:2/8;1) r/8",
+          "ep": "Db5/2@0.32 r/4 v2: Eb3+Gb3/2@0.21 D3+Cb4/4@0.2",
+          "vc": "Bb3/2@0.4 Ab3/4@0.36",
+          "bass": "Cb2/2@0.48 Bb1/4@0.44",
+          "br": "r/4 C4/4@0.2 r/4",
+          "bar": "tempoAt=48:93,96:87 Cbmaj7 Bb7b9@3"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Coda: the leap falls at last",
+      "bars": [
+        {
+          "cl": "Gb4/4~@0.34;(1 Gb4/4@0.34;3:2/8 F4/8@0.29 Bb3/4~@0.3",
+          "ep": "Db3+Bb3/2.@0.17",
+          "vc": "Gb3/2.~@0.32",
+          "bass": "Eb2/2.@0.4",
+          "bar": "tempo=93 Ebm9"
+        },
+        {
+          "cl": "Bb3/2@0.3;1) r/4",
+          "ep": "C4+F4+Bb4/2.@0.17;arp=up",
+          "vc": "Gb3/2@0.32;1) r/4",
+          "bass": "Eb2/2.@0.36",
+          "bar": "tempo=87 Ebm6"
+        }
+      ]
+    }
+  ]
+}

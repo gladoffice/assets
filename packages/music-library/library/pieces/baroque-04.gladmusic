@@ -1,0 +1,238 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Stillwater Cloister",
+    "authors": [{"name": "Claude Opus 5.6 xhigh", "role": "composer"}]
+  },
+  "global": {"bpm": 77, "key": "G minor", "timeSig": [3, 4]},
+  "seed": 120423,
+  "form": ["question", "light", "home"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody (chamber organ, 8' stopped flute)", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 0, "d513": 0, "d8": 8, "d4": 1, "d223": 2, "d2": 0, "d135": 0, "d113": 0, "d1": 0, "attack": 0.06, "release": 0.2}}, "mix": {"gainDb": 10.241, "pan": -0.12, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "key", "name": "Soft keyboard (fortepiano, moderator stop), right hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.34, "decay": 2.2, "release": 0.4}}, "mix": {"gainDb": -2.759, "pan": 0.16, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "left", "name": "Soft keyboard, left hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.34, "decay": 2.2, "release": 0.4}}, "mix": {"gainDb": -4.759, "pan": 0.22, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "va", "name": "Violas, muted", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.3, "release": 0.4, "vibrato": 5, "players": 4}}, "mix": {"gainDb": -12.759, "pan": 0.3, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "alto"},
+    {"id": "lute", "name": "Walking bass (theorbo, gut strings)", "kind": "notes", "instrument": {"preset": "nylonGuitar", "params": {"brightness": 0.45, "decay": 1.4, "release": 0.35}}, "mix": {"gainDb": -7.259, "pan": -0.2, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "vc", "name": "Cello, with the walking bass", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.38, "release": 0.25, "vibrato": 4}}, "mix": {"gainDb": -4.759, "pan": 0, "reverbSend": 0.22, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.6, "preDelayMs": 24, "damping": 0.55, "wet": 0.24},
+    "driveDb": 6,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.25
+  },
+  "sections": [
+    {
+      "id": "question",
+      "name": "A: the organ asks, the keyboard answers from the same note",
+      "bars": [
+        {
+          "mel": "D5/2@0.917;(1 G4/4@0.687;1)",
+          "left": "G3+Bb3+D4/2.@0.34;arp=up",
+          "lute": "G2/4@0.533 A2/4@0.303 Bb2/4@0.43",
+          "bar": "Gm"
+        },
+        {
+          "mel": "Eb5/4.@0.819;(1 D5/8@0.795 C5/4@0.742;1)",
+          "left": "G3+C4+Eb4/2@0.3 F#3+D4/4@0.32",
+          "lute": "C3/4@0.763 Bb2/4@0.378 A2/4@0.358",
+          "bar": "Cm D7/A@3"
+        },
+        {
+          "mel": "Bb4/4@0.528 r/2",
+          "key": "Bb4/2@0.948 Eb4/4@0.58",
+          "left": "r/8 G3/8@0.3 D4/8@0.36 G3/8@0.28 G3/8@0.32 Bb3/8@0.34",
+          "lute": "G2/4@0.499 Bb2/4@0.361 C3/4@0.661",
+          "bar": "Gm Cm7@3"
+        },
+        {
+          "key": "C5/4.@0.813 Bb4/8@0.775 A4/4@0.704",
+          "left": "r/8 F3/8@0.32 Eb4/8@0.38 F3/8@0.28 C4/8@0.32 Eb4/8@0.36",
+          "lute": "A2/4@0.413 G2/4@0.361 F2/4@0.56",
+          "bar": "F7/A F7@3"
+        },
+        {
+          "mel": "F5/2@0.719;(1 Bb4/4@0.678;1)",
+          "key": "Bb4/4@0.545 r/2",
+          "left": "D4/8@0.36 F3/8@0.28 Bb3/8@0.32 D4/8@0.36 F4/8@0.4 D4/8@0.32",
+          "va": "D4/2.@0.4 v2: F3/2.@0.4",
+          "lute": "Bb2/4@0.533 C3/4@0.559 D3/4@0.716",
+          "vc": "Bb2/4@0.42;(1 C3/4@0.44 D3/4@0.5;1)",
+          "bar": "Bb Bb/D@3"
+        },
+        {
+          "mel": "G5/4.@0.85;(1 F5/8@0.632 Eb5/4@0.679;1)",
+          "left": "r/8 G3/8@0.32 Bb3/8@0.36 Eb4/8@0.4 G4/8@0.44 Eb4/8@0.34",
+          "va": "Eb4/2.@0.5 v2: G3/2.@0.48",
+          "lute": "Eb3/4@0.768 D3/4@0.661 C3/4@0.687",
+          "vc": "Eb3/4@0.56;(1 D3/4@0.48 C3/4@0.46;1)",
+          "bar": "Eb Cm@3"
+        },
+        {
+          "mel": "D5/4@0.672 r/2",
+          "key": "D5/4@0.548 C5/8@0.678 Bb4/8@0.804 A4/8@0.679 G4/8@0.534",
+          "left": "G3+D4/4@0.34 r/2",
+          "va": "D4/4@0.4;(1 Eb4/4@0.44 C4/4@0.42;1) v2: G3/2.~@0.4",
+          "lute": "Bb2/4@0.499 C3/4@0.585 Eb3/4@0.675",
+          "vc": "Bb2/4@0.44;(1 C3/4@0.44 Eb3/4@0.5;1)",
+          "bar": "Gm/Bb Cm@2 Cm6/Eb@3"
+        },
+        {
+          "key": "A4/2@0.653 r/4",
+          "left": "r/4 F#3/8@0.3 A3/8@0.34 D4/4@0.38",
+          "va": "D4/2.@0.36 v2: G3/4@0.4;(1 F#3/2@0.34;1)",
+          "lute": "D3/4@0.799 A2/4@0.275 D3/4@0.606",
+          "vc": "D3/2.@0.4",
+          "bar": "Dsus4 D@2"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "name": "B: the motif turned upward, E flat major; the walk stands still",
+      "bars": [
+        {
+          "key": "G4/4@0.603 Bb4/4@0.862 Eb5/4@0.644",
+          "left": "Bb3/4@0.36 D4/4@0.4 G4/4@0.46",
+          "lute": "Eb3/4@0.698 D3/4@0.634 C3/4@0.636",
+          "bar": "Eb Bb/D@2 Cm@3"
+        },
+        {
+          "key": "D5/2@0.532 C5/8@0.61 Bb4/8@0.718",
+          "left": "F4/2@0.44 Eb4/8@0.36 D4/8@0.34",
+          "lute": "Bb2/4@0.499 C3/4@0.559 D3/4@0.716",
+          "bar": "Bb Bb/D@3"
+        },
+        {
+          "mel": "C5/4@0.742;(1 Eb5/4@0.725 G5/4@0.785;1)",
+          "key": "r/8 G4/8@0.36 Eb4/8@0.32 G4/8@0.38 Bb4/8@0.52 G4/8@0.34",
+          "va": "Eb4/2.@0.4 v2: G3/2.@0.4",
+          "lute": "C3/4@0.763 D3/4@0.634 Eb3/4@0.628",
+          "vc": "C3/4@0.42;(1 D3/4@0.46 Eb3/4@0.52;1)",
+          "bar": "Cm Eb@3"
+        },
+        {
+          "mel": "F5/2@0.763;(1 Eb5/8@0.655 D5/8@0.825;1)",
+          "key": "r/8 F4/8@0.315 A4/8@0.433 C5/8@0.428 Bb4/8@0.47 F4/8@0.28",
+          "va": "Bb3/4@0.46;(1 A3/4@0.44 Bb3/4@0.44;1) v2: F3/2.@0.42",
+          "lute": "D3/4@0.826 C3/4@0.585 Bb2/4@0.447",
+          "vc": "D3/4@0.5;(1 C3/4@0.46 Bb2/4@0.46;1)",
+          "bar": "Bb/D F7/C@2 Bb@3"
+        },
+        {
+          "mel": "Eb5/4@0.725;(1 Ab5/2@0.915;1)",
+          "key": "r/8 Eb4/8@0.38 Ab4/8@0.521 C5/8@0.487 Eb5/8@0.428 C5/8@0.428",
+          "left": "Ab3/2.@0.4",
+          "va": "Eb4/2.@0.54 v2: Ab3/2.@0.52",
+          "lute": "C3/4@0.839 Eb3/4@0.582 C3/4@0.661",
+          "vc": "C3/2.@0.54",
+          "bar": "Ab/C"
+        },
+        {
+          "mel": "G5/4.@0.828;(1 F5/8@0.632 E5/4@0.679;1)",
+          "key": "r/8 E4/8@0.241 G4/8@0.42 Bb4/8@0.569 A4/8@0.433 G4/8@0.34",
+          "va": "E4/2.@0.5 v2: Bb3/2@0.5;(1 A3/4@0.44;1)",
+          "lute": "Db3/4@0.681 E3/4@0.605 Db3/4@0.532",
+          "vc": "Db3/2.@0.52",
+          "bar": "C#dim7 A7/C#@3"
+        },
+        {
+          "mel": "D5/2.~@0.611",
+          "key": "A4/2@0.754 D4/4@0.51",
+          "left": "F#3+A3/2.@0.3;arp=up",
+          "lute": "D3/2.@0.744",
+          "vc": "D3/2.~@0.38",
+          "bar": "D"
+        },
+        {
+          "mel": "D5/2@0.611 r/4",
+          "key": "Bb4/4.@0.89 A4/8@0.603 G4/8@0.51 F#4/8@0.426",
+          "left": "G3+D4/2@0.3 A3+C4/4@0.28",
+          "lute": "r/2 D3/4@0.634",
+          "vc": "D3/2@0.38 r/4",
+          "bar": "tempoAt=48:74,96:69 Gm/D D7@3"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "A: the organ stays with the answer; close in the major",
+      "bars": [
+        {
+          "mel": "D5/2@1;(1 G4/4@0.796;1)",
+          "key": "G4/4@0.42 r/2",
+          "left": "r/8 D4/8@0.36 Bb3/8@0.32 D4/8@0.38 G3/8@0.3 Bb3/8@0.34",
+          "va": "D4/2.@0.44 v2: Bb3/2.@0.42",
+          "lute": "G2/4@0.567 A2/4@0.33 Bb2/4@0.464",
+          "vc": "G2/4@0.5;(1 A2/4@0.46 Bb2/4@0.48;1)",
+          "bar": "tempo=77 Gm"
+        },
+        {
+          "mel": "Eb5/4.@0.913;orn=mordent,lower=D5 D5/8@0.886;(1 C5/4@0.824;1)",
+          "key": "G4/2@0.58 C4/4@0.46",
+          "left": "r/8 G3/8@0.3 Eb4/8@0.38 G3/8@0.3 F#3/8@0.32 D4/8@0.36",
+          "va": "Eb4/2@0.5;(1 D4/4@0.44;1) v2: G3/2@0.46;(1 F#3/4@0.42;1)",
+          "lute": "C3/4@0.814 Bb2/4@0.413 A2/4@0.372",
+          "vc": "C3/4@0.54;(1 Bb2/4@0.48 A2/4@0.46;1)",
+          "bar": "Cm D7/A@3"
+        },
+        {
+          "mel": "Bb4/4@0.578 D5/4@0.703;(1 Eb5/4~@0.632;1)",
+          "key": "Bb4/2@1 Eb4/4@0.626",
+          "left": "r/8 D4/8@0.34 G4/8@0.4 D4/8@0.32 G3/8@0.32 Bb3/8@0.34",
+          "lute": "G2/4@0.533 Bb2/4@0.395 C3/8@0.687 D3/8@0.606",
+          "vc": "G2/2@0.44 C3/4@0.46",
+          "bar": "Gm Cm7@3"
+        },
+        {
+          "mel": "Eb5/2@0.632;(1 D5/4@0.764;1)",
+          "key": "C5/4.@0.858 Bb4/8@0.833 A4/4@0.754",
+          "left": "r/8 A3/8@0.34 F#4/8@0.38 C4/8@0.32 A3/8@0.32 C4/8@0.36",
+          "va": "C4/2.@0.44 v2: r/4 A3/2@0.44",
+          "lute": "Eb3/4@0.744 D3/4@0.689 F#3/4@0.55",
+          "vc": "Eb3/4@0.5;(1 D3/4@0.48 F#3/4@0.56;1)",
+          "bar": "Am7b5/Eb D7@2 D7/F#@3"
+        },
+        {
+          "mel": "D5/4@1;(1 G5/2@0.981;1)",
+          "key": "Bb4/4@0.669 Bb4/8@0.569 D5/8@0.361 Bb4/8@0.569 G4/8@0.4",
+          "left": "Bb3+D4/2@0.44;arp=up Eb4/4@0.38",
+          "va": "D4/2@0.56;(1 Eb4/4@0.54;1) v2: Bb3/2.@0.54",
+          "lute": "G3/4@0.576 F3/4@0.612 Eb3/4@0.698",
+          "vc": "G3/4@0.62;(1 F3/4@0.56 Eb3/4@0.56;1)",
+          "bar": "Gm Gm/F@2 Eb@3"
+        },
+        {
+          "mel": "Eb5/4.@0.866;(1 D5/8@0.886 C5/4~@0.769;1)",
+          "key": "G4/4@0.48 A4/8@0.455 F#4/8@0.333 D4/8@0.34 F#4/8@0.333",
+          "left": "C4/4@0.36 C4/2@0.34",
+          "va": "Eb4/4@0.5;(1 D4/2@0.44;1) v2: G3/4@0.48;(1 A3/2@0.42;1)",
+          "lute": "C3/4@0.814 D3/4@0.744 D3/4@0.689",
+          "vc": "C3/4@0.54;(1 D3/4@0.5 D2/4@0.5;1)",
+          "bar": "tempoAt=48:74,96:70 Cm D7@2"
+        },
+        {
+          "mel": "C5/4@0.769;(1 B4/2~@0.538;1)",
+          "key": "G4/2.@0.4",
+          "left": "r/8 D3/8@0.28 G3/8@0.3 B3/8@0.34 D4/4@0.32",
+          "va": "D4/2.~@0.38 v2: G3/2.~@0.36",
+          "lute": "G2/4@0.499 D3/4@0.523 G3/4@0.329",
+          "vc": "G2/2.~@0.4",
+          "bar": "tempo=66 tempoAt=96:62 Gsus4 G@2"
+        },
+        {
+          "mel": "B4/2.@0.538",
+          "key": "D5/4@0.306 G4/2@0.34",
+          "left": "B3/2.@0.26",
+          "va": "D4/2.@0.38 v2: G3/2.@0.36",
+          "lute": "G2/2.@0.378",
+          "vc": "G2/2.@0.4",
+          "bar": "tempo=58 G"
+        }
+      ]
+    }
+  ]
+}
