@@ -1,0 +1,431 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Haul Away the Biscuit Barrel",
+    "authors": [{"name": "Claude Opus 5.6 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 108, "key": "D major", "timeSig": [4, 4]},
+  "seed": 311209,
+  "form": ["i", "v", "c", "v2", "e"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody: accordion", "kind": "notes", "instrument": {"preset": "accordion", "params": {"release": 0.09, "detune": 9, "brightness": 0.6}}, "mix": {"gainDb": 2.288, "pan": -0.05, "reverbSend": 0.18, "mute": false, "solo": false}},
+    {"id": "fid", "name": "Fiddle", "kind": "notes", "instrument": {"preset": "fiddle", "params": {"brightness": 0.65, "release": 0.15}}, "mix": {"gainDb": 1.288, "pan": 0.3, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "man", "name": "Mandolin", "kind": "notes", "instrument": {"preset": "mandolin", "params": {"brightness": 0.45}}, "mix": {"gainDb": -3.612, "pan": -0.34, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "bone", "name": "Trombone", "kind": "notes", "instrument": {"preset": "trombone", "params": {"brightness": 0.4, "attack": 0.05}}, "mix": {"gainDb": 0.488, "pan": 0.18, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.45, "release": 0.2}}, "mix": {"gainDb": -0.712, "pan": -0.18, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Double bass, plucked", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.45}}, "mix": {"gainDb": 0.788, "pan": 0, "reverbSend": 0.08, "mute": false, "solo": false}},
+    {"id": "stomp", "name": "Stamping feet (bass drum)", "kind": "notes", "instrument": {"preset": "kickDrum", "params": {"head": 1, "decay": 0.9, "brightness": 0.3}}, "mix": {"gainDb": 1.588, "pan": 0, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "clap", "name": "Hand claps", "kind": "notes", "instrument": {"preset": "clap", "params": {"brightness": 0.4}}, "mix": {"gainDb": 0.488, "pan": 0.12, "reverbSend": 0.22, "mute": false, "solo": false}},
+    {"id": "tamb", "name": "Tambourine", "kind": "notes", "instrument": {"preset": "tambourine", "params": {"brightness": 0.35}}, "mix": {"gainDb": -7.812, "pan": 0.38, "reverbSend": 0.14, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.3, "preDelayMs": 15, "damping": 0.55, "wet": 0.16},
+    "driveDb": 0,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 0.5
+  },
+  "sections": [
+    {
+      "id": "i",
+      "name": "Pick-up",
+      "bars": [
+        {
+          "mel": "r/2 r/4 A4/8@0.58 C#5/8@0.59",
+          "bar": "D"
+        },
+        {
+          "mel": "D5/4.@0.87 E5/8@0.65 F#5/4@0.74 A5/4@0.8",
+          "bass": "D2/4.@0.66;pizz D2/8@0.61 A1/2@0.65",
+          "stomp": "C3/4@0.48 r/4 C3/4@0.48 r/4",
+          "bar": "D"
+        },
+        {
+          "mel": "G5/8@0.79 F#5/8@0.67 E5/8@0.72 D5/8@0.62 C#5/4@0.7 E5/4@0.68",
+          "bass": "G2/4.@0.74;pizz G2/8@0.64 A2/2@0.69",
+          "stomp": "C3/4@0.51 r/4 C3/4@0.47 r/4",
+          "bar": "G A@3"
+        },
+        {
+          "mel": "D5/4@0.76 r/4 r/2",
+          "bass": "D2/4@0.6;pizz r/4 r/2",
+          "stomp": "C3/4@0.65 r/4 r/2",
+          "clap": "C4/4@0.56 r/4 r/2",
+          "bar": "D"
+        }
+      ]
+    },
+    {
+      "id": "v",
+      "name": "Call and answer",
+      "bars": [
+        {
+          "mel": "A4/8@0.49 D5/8@0.45 D5/8@0.54 E5/8@0.49 F#5/4@0.61 D5/4@0.63",
+          "bass": "D2/4@0.52;pizz r/4 r/2",
+          "stomp": "C3/4@0.43 r/4 C3/4@0.37 r/4",
+          "bar": "D"
+        },
+        {
+          "mel": "F#5/8@0.71 G5/8@0.58 A5/4.@0.71 F#5/8@0.62 D5/4@0.69",
+          "stomp": "C3/4@0.43 r/4 C3/4@0.38 r/4",
+          "bar": "D"
+        },
+        {
+          "mel": "B5/4@0.95 A5/8@0.72 G5/8@0.58 F#5/4@0.66 D5/4@0.64",
+          "fid": "G5/4@0.78 D5/8@0.58 D5/8@0.53 D5/4@0.55 A4/4@0.5",
+          "bone": "B3/2@0.6 A3/2@0.49",
+          "bass": "G2/4.@0.7;pizz G2/8@0.59 D2/2@0.62",
+          "stomp": "C3/4@0.59 r/4 C3/4@0.54 r/4",
+          "clap": "r/4 C4/4@0.51 r/4 C4/4@0.57",
+          "bar": "G D@3"
+        },
+        {
+          "mel": "E5/2.@0.71 r/4",
+          "fid": "C#5/2.@0.58 r/4",
+          "bone": "A3/2@0.48 A3/4@0.37 r/4",
+          "bass": "A2/4.@0.63;pizz A2/8@0.5 E2/2@0.47",
+          "stomp": "C3/4@0.59 r/4 C3/4@0.52 r/4",
+          "clap": "r/4 C4/4@0.54 r/4 C4/8@0.5 C4/8@0.58",
+          "bar": "A"
+        },
+        {
+          "mel": "A4/8@0.45 D5/8@0.44 D5/8@0.57 E5/8@0.51 F#5/4@0.58 A5/4@0.65",
+          "bass": "D2/4@0.55;pizz r/4 r/2",
+          "stomp": "C3/4@0.43 r/4 C3/4@0.39 r/4",
+          "bar": "D"
+        },
+        {
+          "mel": "B5/8@0.79 A5/8@0.64 F#5/4.@0.69 E5/8@0.61 D5/4@0.68",
+          "stomp": "C3/4@0.47 r/4 C3/4@0.38 r/4",
+          "bar": "Bm"
+        },
+        {
+          "mel": "G5/4@0.85 B5/8@0.78 G5/8@0.59 E5/4@0.68 C#5/4@0.64",
+          "fid": "D5/4@0.77 G5/8@0.6 D5/8@0.51 C#5/4@0.54 A4/4@0.5",
+          "bone": "B3/2@0.58 C#4/2@0.58",
+          "bass": "G2/4.@0.69;pizz G2/8@0.61 A2/2@0.65",
+          "stomp": "C3/4@0.57 r/4 C3/4@0.53 r/4",
+          "clap": "r/4 C4/4@0.53 r/4 C4/4@0.56",
+          "bar": "G A@3"
+        },
+        {
+          "mel": "D5/2.@0.71 r/4",
+          "fid": "A4/2.@0.56 r/4",
+          "bone": "D4/2@0.57 D4/4@0.44 r/4",
+          "bass": "D2/4.@0.61;pizz D2/8@0.46 A1/2@0.45",
+          "stomp": "C3/4@0.59 r/4 C3/4@0.54 r/4",
+          "clap": "r/4 C4/4@0.54 r/4 C4/8@0.5 C4/8@0.56",
+          "bar": "D"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "Chorus",
+      "bars": [
+        {
+          "mel": "B5/4.@0.8 A5/8@0.57 G5/4@0.6 B5/4@0.75",
+          "fid": "G5/4.@0.66 D5/8@0.5 D5/4@0.55 G5/4@0.59",
+          "man": "r/8 D4+G4+B4/8@0.45;staccato r/8 D4+G4+B4/8@0.46;staccato r/8 D4+G4+B4/8@0.48;staccato r/8 D4+G4+B4/8@0.51;staccato",
+          "bone": "B3/2@0.54 B3/2@0.57",
+          "cello": "G3/2@0.56 G3/2@0.59",
+          "bass": "G2/4.@0.6;pizz G2/8@0.59 D2/2@0.6",
+          "stomp": "C3/4@0.64 r/4 C3/4@0.59 r/4",
+          "clap": "r/4 C4/4@0.56 r/4 C4/4@0.62",
+          "tamb": "C4/8@0.39 C4/8@0.28 C4/8@0.5 C4/8@0.27 C4/8@0.38 C4/8@0.27 C4/8@0.52 C4/8@0.3",
+          "bar": "G"
+        },
+        {
+          "mel": "A5/4.@0.87 F#5/8@0.64 D5/4@0.7 F#5/4@0.73",
+          "fid": "F#5/4.@0.8 D5/8@0.57 A4/4@0.59 D5/4@0.62",
+          "man": "r/8 D4+F#4+A4/8@0.5;staccato r/8 D4+F#4+A4/8@0.51;staccato r/8 D4+F#4+A4/8@0.5;staccato r/8 D4+F#4+A4/8@0.52;staccato",
+          "bone": "A3/2@0.58 A3/2@0.59",
+          "cello": "F#3/2@0.61 F#3/2@0.61",
+          "bass": "D2/4@0.72;pizz E2/4@0.69 F#2/4@0.73 A2/4@0.74",
+          "stomp": "C3/4@0.64 r/4 C3/4@0.59 r/4",
+          "clap": "r/4 C4/4@0.58 r/4 C4/4@0.58",
+          "tamb": "C4/8@0.39 C4/8@0.28 C4/8@0.49 C4/8@0.27 C4/8@0.37 C4/8@0.27 C4/8@0.5 C4/8@0.31",
+          "bar": "D"
+        },
+        {
+          "mel": "G5/8@0.76 A5/8@0.68 B5/8@0.79 G5/8@0.61 D6/4@0.8 B5/4@0.76",
+          "fid": "D5/8@0.65 D5/8@0.58 G5/8@0.63 D5/8@0.57 B5/4@0.73 G5/4@0.59",
+          "man": "r/8 D4+G4+B4/8@0.54;staccato r/8 D4+G4+B4/8@0.56;staccato r/8 D4+G4+B4/8@0.54;staccato r/8 D4+G4+B4/8@0.49;staccato",
+          "bone": "B3/2@0.7 B3/2@0.66",
+          "cello": "G3/2@0.72 G3/2@0.65",
+          "bass": "G2/4.@0.76;pizz G2/8@0.64 D2/2@0.69",
+          "stomp": "C3/4@0.66 r/4 C3/4@0.57 r/4",
+          "clap": "r/4 C4/4@0.58 r/4 C4/4@0.6",
+          "tamb": "C4/8@0.36 C4/8@0.28 C4/8@0.5 C4/8@0.27 C4/8@0.36 C4/8@0.27 C4/8@0.51 C4/8@0.31",
+          "bar": "G"
+        },
+        {
+          "mel": "A5/2.@0.84 E5/4@0.46",
+          "fid": "F#5/2.@0.77 C#5/4@0.41",
+          "man": "r/8 D4+F#4+A4/8@0.43;staccato r/8 D4+F#4+A4/8@0.39;staccato r/8 C#4+E4+A4/8@0.35;staccato r/8 C#4+E4+A4/8@0.33;staccato",
+          "bone": "A3/2@0.56 A3/2@0.42",
+          "cello": "F#3/2@0.58 E3/2@0.43",
+          "bass": "A2/4.@0.67;pizz A2/8@0.55 A2/2@0.56",
+          "stomp": "C3/4@0.63 r/4 C3/8@0.52 C3/8@0.44 C3/4@0.53",
+          "clap": "r/4 C4/4@0.56 r/4 C4/8@0.52 C4/8@0.61",
+          "tamb": "C4/8@0.38 C4/8@0.29 C4/8@0.48 C4/8@0.27 C4/8@0.38 C4/8@0.26 C4/8@0.53 C4/8@0.31",
+          "bar": "D/A A@3"
+        },
+        {
+          "mel": "B5/4.@0.81 A5/8@0.56 F#5/4@0.63 D5/4@0.67",
+          "fid": "F#5/4.@0.68 F#5/8@0.55 D5/4@0.55 B4/4@0.59",
+          "man": "r/8 D4+F#4+B4/8@0.41;staccato r/8 D4+F#4+B4/8@0.46;staccato r/8 D4+F#4+B4/8@0.5;staccato r/8 D4+F#4+B4/8@0.51;staccato",
+          "bone": "B3/2@0.55 B3/2@0.57",
+          "cello": "D3/2@0.49 D3/2@0.51",
+          "bass": "B2/4.@0.64;pizz B2/8@0.58 F#2/2@0.66",
+          "stomp": "C3/4@0.64 r/4 C3/4@0.59 r/4",
+          "clap": "r/4 C4/4@0.58 r/4 C4/4@0.59",
+          "tamb": "C4/8@0.36 C4/8@0.26 C4/8@0.5 C4/8@0.29 C4/8@0.36 C4/8@0.27 C4/8@0.52 C4/8@0.31",
+          "bar": "Bm"
+        },
+        {
+          "mel": "G5/8@0.7 F#5/8@0.62 E5/8@0.71 G5/8@0.62 B5/4@0.8 D6/4@0.86",
+          "fid": "E5/8@0.62 B4/8@0.57 B4/8@0.63 E5/8@0.57 G5/4@0.65 B5/4@0.77",
+          "man": "r/8 E4+G4+B4/8@0.53;staccato r/8 E4+G4+B4/8@0.56;staccato r/8 D4+G4+B4/8@0.56;staccato r/8 D4+G4+B4/8@0.58;staccato",
+          "bone": "B3/2@0.67 B3/2@0.67",
+          "cello": "E3/2@0.59 D3/2@0.61",
+          "bass": "E2/4.@0.7;pizz E2/8@0.67 G2/2@0.73",
+          "stomp": "C3/4@0.62 r/4 C3/4@0.59 r/4",
+          "clap": "r/4 C4/4@0.55 r/4 C4/4@0.61",
+          "tamb": "C4/8@0.35 C4/8@0.28 C4/8@0.51 C4/8@0.28 C4/8@0.35 C4/8@0.27 C4/8@0.52 C4/8@0.3",
+          "bar": "Em G@3"
+        },
+        {
+          "mel": "A5/4@0.93 F#5/8@0.71 D5/8@0.6 E5/4@0.8 C#5/4@0.66",
+          "fid": "F#5/4@0.84 D5/8@0.63 A4/8@0.52 C#5/4@0.72 A4/4@0.57",
+          "man": "r/8 D4+F#4+A4/8@0.5;staccato r/8 D4+F#4+A4/8@0.49;staccato r/8 C#4+E4+A4/8@0.49;staccato r/8 C#4+E4+A4/8@0.45;staccato",
+          "bone": "A3/2@0.62 A3/2@0.55",
+          "cello": "D3/2@0.61 C#3/2@0.59",
+          "bass": "A2/4.@0.77;pizz A2/8@0.67 A2/2@0.71",
+          "stomp": "C3/4@0.63 r/4 C3/4@0.59 r/4",
+          "clap": "r/4 C4/4@0.59 r/4 C4/4@0.61",
+          "tamb": "C4/8@0.38 C4/8@0.25 C4/8@0.49 C4/8@0.27 C4/8@0.36 C4/8@0.25 C4/8@0.52 C4/8@0.33",
+          "bar": "D/A A@3"
+        },
+        {
+          "mel": "D5/2.@0.76 r/4",
+          "fid": "A4/2.@0.65 r/4",
+          "man": "r/8 D4+F#4+A4/8@0.41;staccato r/8 D4+F#4+A4/8@0.4;staccato r/8 D4+F#4+A4/8@0.37;staccato r/8 D4+F#4+A4/8@0.34;staccato",
+          "bone": "A3/2@0.55 A3/2@0.41",
+          "cello": "D3/2@0.55 D3/2@0.41",
+          "bass": "D2/4.@0.67;pizz D2/8@0.54 A1/2@0.52",
+          "stomp": "C3/4@0.64 r/4 C3/8@0.51 C3/8@0.42 C3/4@0.52",
+          "clap": "r/4 C4/4@0.58 r/4 C4/8@0.5 C4/8@0.61",
+          "tamb": "C4/8@0.38 C4/8@0.28 C4/8@0.49 C4/8@0.29 C4/8@0.38 C4/8@0.25 C4/8@0.5 C4/8@0.29",
+          "bar": "D"
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "name": "Second call",
+      "bars": [
+        {
+          "mel": "A4/8@0.49 D5/8@0.46 F#5/8@0.59 E5/8@0.5 D5/8@0.61 E5/8@0.55 F#5/4@0.66",
+          "bass": "D2/4.@0.57;pizz D2/8@0.51 A1/2@0.55",
+          "stomp": "C3/4@0.45 r/4 C3/4@0.4 r/4",
+          "bar": "D"
+        },
+        {
+          "mel": "F#5/8@0.71 G5/8@0.61 A5/4.@0.73 B5/8@0.72 A5/4@0.73",
+          "fid": "r/2. r/8 A4/8@0.57",
+          "bass": "D2/4.@0.67;pizz D2/8@0.61 A1/2@0.63",
+          "stomp": "C3/4@0.47 r/4 C3/4@0.4 r/4",
+          "bar": "D"
+        },
+        {
+          "mel": "B5/4@0.96 A5/8@0.73 G5/8@0.6 F#5/4@0.7 D5/4@0.66",
+          "fid": "G5/4@0.8 D5/8@0.62 D5/8@0.58 D5/4@0.61 A4/4@0.54",
+          "man": "D4+G4+B4/4@0.62;staccato D4+G4+B4/8@0.59 D4+G4+B4/8@0.52;staccato D4+F#4+A4/4@0.51;staccato D4+F#4+A4/8@0.5 D4+F#4+A4/8@0.43;staccato",
+          "bone": "B3/2@0.64 A3/2@0.55",
+          "cello": "D3/2@0.65 D3/2@0.59",
+          "bass": "G2/4.@0.74;pizz G2/8@0.64 D2/2@0.67",
+          "stomp": "C3/4@0.6 r/4 C3/4@0.53 r/4",
+          "clap": "r/4 C4/4@0.54 r/4 C4/4@0.59",
+          "bar": "G D@3"
+        },
+        {
+          "mel": "E5/2.@0.72 r/4",
+          "fid": "C#5/2.@0.64 r/4",
+          "man": "C#4+E4+A4/4@0.49;staccato C#4+E4+A4/8@0.44;staccato C#4+E4+A4/8@0.38;staccato C#4+E4+A4/4@0.42;staccato C#4+E4+A4/8@0.39;staccato C#4+E4+A4/8@0.29;staccato",
+          "bone": "A3/2@0.5 A3/4@0.36 r/4",
+          "cello": "C#3/2@0.52 C#3/4@0.36 r/4",
+          "bass": "A2/4@0.67;pizz E2/4@0.57 E2/4@0.55 D#2/4@0.5",
+          "stomp": "C3/4@0.61 r/4 C3/4@0.56 r/4",
+          "clap": "r/4 C4/4@0.54 r/4 C4/8@0.51 C4/8@0.6",
+          "bar": "A"
+        },
+        {
+          "mel": "A5/8@0.6 F#5/8@0.5 D5/8@0.58 E5/8@0.53 F#5/8@0.6 G5/8@0.53 A5/4@0.65",
+          "man": "D4+F#4+A4/4@0.44;staccato D4+F#4+A4/8@0.42 D4+F#4+A4/8@0.39;staccato D4+F#4+A4/4@0.47;staccato D4+F#4+A4/8@0.5 D4+F#4+A4/8@0.45;staccato",
+          "bass": "D2/4.@0.56;pizz D2/8@0.53 A1/2@0.58",
+          "stomp": "C3/4@0.45 r/4 C3/4@0.41 r/4",
+          "bar": "D"
+        },
+        {
+          "mel": "B5/8@0.78 C#6/8@0.71 D6/4.@0.78 B5/8@0.7 F#5/4@0.7",
+          "fid": "r/2. r/8 F#4/8@0.49",
+          "man": "D4+F#4+B4/4@0.6;staccato D4+F#4+B4/8@0.58 D4+F#4+B4/8@0.5;staccato D4+F#4+B4/4@0.57;staccato D4+F#4+B4/8@0.59 D4+F#4+B4/8@0.51;staccato",
+          "bass": "B2/4.@0.71;pizz B2/8@0.63 F#2/2@0.69",
+          "stomp": "C3/4@0.45 r/4 C3/4@0.39 r/4",
+          "bar": "Bm"
+        },
+        {
+          "mel": "G5/4@0.88 B5/8@0.79 G5/8@0.62 E5/4@0.68 C#5/4@0.66",
+          "fid": "D5/4@0.78 G5/8@0.65 D5/8@0.58 C#5/4@0.56 A4/4@0.55",
+          "man": "D4+G4+B4/4@0.6;staccato D4+G4+B4/8@0.58 D4+G4+B4/8@0.5;staccato C#4+E4+A4/4@0.5;staccato C#4+E4+A4/8@0.49 C#4+E4+A4/8@0.43;staccato",
+          "bone": "B3/2@0.64 C#4/2@0.61",
+          "cello": "D3/2@0.64 C#3/2@0.55",
+          "bass": "G2/4.@0.7;pizz G2/8@0.61 A2/2@0.68",
+          "stomp": "C3/4@0.6 r/4 C3/4@0.56 r/4",
+          "clap": "r/4 C4/4@0.53 r/4 C4/4@0.58",
+          "bar": "G A@3"
+        },
+        {
+          "mel": "D5/2.@0.73 r/4",
+          "fid": "A4/2.@0.64 r/4",
+          "man": "D4+F#4+A4/4@0.48;staccato D4+F#4+A4/8@0.44;staccato D4+F#4+A4/8@0.38;staccato D4+F#4+A4/4@0.4;staccato D4+F#4+A4/8@0.39;staccato D4+F#4+A4/8@0.28;staccato",
+          "bone": "D4/2@0.59 D4/4@0.46 r/4",
+          "cello": "D3/2@0.58 D3/4@0.44 r/4",
+          "bass": "D2/4.@0.63;pizz D2/8@0.48 A1/2@0.47",
+          "stomp": "C3/4@0.6 r/4 C3/4@0.57 r/4",
+          "clap": "r/4 C4/4@0.55 r/4 C4/8@0.51 C4/8@0.6",
+          "bar": "D"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "name": "Last chorus",
+      "bars": [
+        {
+          "mel": "B5+G5/4.@0.85;chordVel=0.59 A5/8@0.6 G5+D5/4@0.65;chordVel=0.45 B5+G5/4@0.78;chordVel=0.55",
+          "fid": "G5/4.@0.74 D5/8@0.56 D5/4@0.62 G5/4@0.65",
+          "man": "D4+G4+B4/4@0.54;staccato D4+G4+B4/8@0.5 D4+G4+B4/8@0.49;staccato D4+G4+B4/4@0.56;staccato D4+G4+B4/8@0.58 D4+G4+B4/8@0.53;staccato",
+          "bone": "B3/2@0.62 B3/2@0.63",
+          "cello": "G3/2@0.62 G3/2@0.64",
+          "bass": "G2/4.@0.68;pizz G2/8@0.63 D2/2@0.67",
+          "stomp": "C3/4@0.68 r/4 C3/4@0.59 r/4",
+          "clap": "r/4 C4/4@0.58 r/4 C4/4@0.62",
+          "tamb": "C4/8@0.39 C4/8@0.27 C4/8@0.53 C4/8@0.3 C4/8@0.4 C4/8@0.27 C4/8@0.54 C4/8@0.34",
+          "bar": "G"
+        },
+        {
+          "mel": "A5+F#5/4.@0.95;chordVel=0.66 F#5/8@0.68 D5+A4/4@0.78;chordVel=0.54 F#5+D5/4@0.78;chordVel=0.55",
+          "fid": "F#5/4.@0.85 D5/8@0.61 A4/4@0.68 D5/4@0.69",
+          "man": "D4+F#4+A4/4@0.61;staccato D4+F#4+A4/8@0.61 D4+F#4+A4/8@0.56;staccato D4+F#4+A4/4@0.6;staccato D4+F#4+A4/8@0.6 D4+F#4+A4/8@0.57;staccato",
+          "bone": "A3/2@0.65 A3/2@0.65",
+          "cello": "F#3/2@0.67 F#3/2@0.69",
+          "bass": "D2/4@0.75;pizz E2/4@0.76 F#2/4@0.78 A2/4@0.79",
+          "stomp": "C3/4@0.65 r/4 C3/4@0.6 r/4",
+          "clap": "r/4 C4/4@0.61 r/4 C4/4@0.64",
+          "tamb": "C4/8@0.39 C4/8@0.27 C4/8@0.52 C4/8@0.27 C4/8@0.39 C4/8@0.29 C4/8@0.53 C4/8@0.32",
+          "bar": "D"
+        },
+        {
+          "mel": "G5/8@0.79 A5/8@0.72 B5/8@0.84 C#6/8@0.78 D6+B5/4@0.84;chordVel=0.59 B5+G5/4@0.78;chordVel=0.54",
+          "fid": "D5/8@0.71 D5/8@0.61 G5/8@0.71 G5/8@0.62 B5/4@0.81 G5/4@0.67",
+          "man": "D4+G4+B4/4@0.68;staccato D4+G4+B4/8@0.62 D4+G4+B4/8@0.56;staccato D4+G4+B4/4@0.61;staccato D4+G4+B4/8@0.58 D4+G4+B4/8@0.51;staccato",
+          "bone": "B3/2@0.74 B3/2@0.69",
+          "cello": "G3/2@0.75 G3/2@0.73",
+          "bass": "G2/4.@0.8;pizz G2/8@0.7 D2/2@0.74",
+          "stomp": "C3/4@0.67 r/4 C3/4@0.61 r/4",
+          "clap": "r/4 C4/4@0.6 r/4 C4/4@0.64",
+          "tamb": "C4/8@0.4 C4/8@0.29 C4/8@0.52 C4/8@0.3 C4/8@0.4 C4/8@0.26 C4/8@0.56 C4/8@0.32",
+          "bar": "G"
+        },
+        {
+          "mel": "A5+F#5/2.@0.87;chordVel=0.61 C#6+A5/4@0.65;chordVel=0.45",
+          "fid": "F#5/2.@0.82 A5/4@0.57",
+          "man": "D4+F#4+A4/4@0.58;staccato D4+F#4+A4/8@0.51;staccato D4+F#4+A4/8@0.44;staccato C#4+E4+A4/4@0.5;staccato C#4+E4+A4/8@0.48;staccato C#4+E4+A4/8@0.38;staccato",
+          "bone": "A3/2@0.59 A3/2@0.45",
+          "cello": "F#3/2@0.65 E3/2@0.49",
+          "bass": "A2/4.@0.75;pizz A2/8@0.6 A2/2@0.6",
+          "stomp": "C3/4@0.67 r/4 C3/8@0.54 C3/8@0.47 C3/4@0.55",
+          "clap": "r/4 C4/4@0.59 r/4 C4/8@0.55 C4/8@0.64",
+          "tamb": "C4/8@0.37 C4/8@0.27 C4/8@0.53 C4/8@0.28 C4/8@0.4 C4/8@0.27 C4/8@0.54 C4/8@0.31",
+          "bar": "D/A A@3"
+        },
+        {
+          "mel": "B5+F#5/4.@0.86;chordVel=0.6 A5/8@0.6 F#5+D5/4@0.67;chordVel=0.47 D5+B4/4@0.72;chordVel=0.51",
+          "fid": "F#5/4.@0.76 F#5/8@0.58 D5/4@0.63 B4/4@0.65",
+          "man": "D4+F#4+B4/4@0.51;staccato D4+F#4+B4/8@0.53 D4+F#4+B4/8@0.46;staccato D4+F#4+B4/4@0.54;staccato D4+F#4+B4/8@0.59 D4+F#4+B4/8@0.53;staccato",
+          "bone": "B3/2@0.62 B3/2@0.63",
+          "cello": "D3/2@0.57 D3/2@0.57",
+          "bass": "B2/4.@0.67;pizz B2/8@0.64 F#2/2@0.71",
+          "stomp": "C3/4@0.67 r/4 C3/4@0.59 r/4",
+          "clap": "r/4 C4/4@0.61 r/4 C4/4@0.61",
+          "tamb": "C4/8@0.38 C4/8@0.29 C4/8@0.5 C4/8@0.3 C4/8@0.37 C4/8@0.29 C4/8@0.55 C4/8@0.34",
+          "bar": "Bm"
+        },
+        {
+          "mel": "G5/8@0.78 F#5/8@0.66 E5/8@0.76 G5/8@0.68 B5+G5/4@0.85;chordVel=0.6 E6+B5/4@0.86;chordVel=0.6",
+          "fid": "E5/8@0.69 B4/8@0.61 B4/8@0.68 E5/8@0.62 G5/4@0.71 B5/4@0.83",
+          "man": "E4+G4+B4/4@0.63;staccato E4+G4+B4/8@0.6 E4+G4+B4/8@0.57;staccato D4+G4+B4/4@0.63;staccato D4+G4+B4/8@0.65 D4+G4+B4/8@0.56;staccato",
+          "bone": "B3/2@0.74 B3/2@0.73",
+          "cello": "E3/2@0.66 D3/2@0.67",
+          "bass": "E2/4.@0.78;pizz E2/8@0.69 G2/2@0.79",
+          "stomp": "C3/4@0.65 r/4 C3/4@0.61 r/4",
+          "clap": "r/4 C4/4@0.58 r/4 C4/4@0.63",
+          "tamb": "C4/8@0.39 C4/8@0.27 C4/8@0.51 C4/8@0.28 C4/8@0.37 C4/8@0.27 C4/8@0.53 C4/8@0.34",
+          "bar": "Em G@3"
+        },
+        {
+          "mel": "D6+A5/4@0.97;chordVel=0.68 A5/8@0.78 F#5/8@0.69 E5+C#5/4@0.89;chordVel=0.63 C#5+A4/4@0.74;chordVel=0.52",
+          "fid": "A5/4@0.92 F#5/8@0.71 D5/8@0.61 C#5/4@0.75 A4/4@0.63",
+          "man": "D4+F#4+A4/4@0.64;staccato D4+F#4+A4/8@0.61 D4+F#4+A4/8@0.54;staccato C#4+E4+A4/4@0.6;staccato C#4+E4+A4/8@0.59 C#4+E4+A4/8@0.51;staccato",
+          "bone": "A3/2@0.65 A3/2@0.6",
+          "cello": "D3/2@0.68 C#3/2@0.66",
+          "bass": "A2/4.@0.8;pizz A2/8@0.73 A2/2@0.77",
+          "stomp": "C3/4@0.67 r/4 C3/4@0.59 r/4",
+          "clap": "r/4 C4/4@0.59 r/4 C4/4@0.65",
+          "tamb": "C4/8@0.38 C4/8@0.27 C4/8@0.52 C4/8@0.26 C4/8@0.38 C4/8@0.3 C4/8@0.55 C4/8@0.31",
+          "bar": "D/A A@3"
+        },
+        {
+          "mel": "B4+G4/4@0.84;chordVel=0.59 D5/8@0.65 E5/8@0.56 F#5+B4/4@0.59;chordVel=0.42 G5+E5/4@0.55;chordVel=0.38",
+          "fid": "G4/4@0.68 B4/8@0.59 B4/8@0.51 B4/4@0.56 E5/4@0.5",
+          "man": "D4+G4+B4/4@0.6;staccato D4+G4+B4/8@0.54;staccato D4+G4+B4/8@0.46;staccato E4+G4+B4/4@0.5;staccato E4+G4+B4/8@0.51;staccato E4+G4+B4/8@0.4;staccato",
+          "bone": "B3/2@0.66 B3/2@0.54",
+          "cello": "B2/2@0.61 B2/2@0.46",
+          "bass": "G2/4.@0.73;pizz G2/8@0.61 E2/2@0.57",
+          "stomp": "C3/4@0.67 r/4 C3/8@0.53 C3/8@0.44 C3/4@0.55",
+          "clap": "r/4 C4/4@0.6 r/4 C4/8@0.55 C4/8@0.63",
+          "tamb": "C4/8@0.39 C4/8@0.29 C4/8@0.53 C4/8@0.28 C4/8@0.41 C4/8@0.28 C4/8@0.53 C4/8@0.3",
+          "bar": "G Em@3"
+        },
+        {
+          "mel": "A5+F#5/4.@0.81;chordVel=0.57 F#5/8@0.58 E5+C#5/4@0.81;tenuto;chordVel=0.57 C#5+A4/4@0.88;tenuto;chordVel=0.62",
+          "fid": "F#5/4.@0.77 D5/8@0.55 C#5/4@0.7;tenuto A4/4@0.73;tenuto",
+          "man": "D4+F#4+A4/4@0.51;staccato D4+F#4+A4/8@0.5 D4+F#4+A4/8@0.48;staccato C#4+E4+A4/4@0.52;staccato C#4+E4+A4/8@0.55 C#4+E4+A4/8@0.52;staccato",
+          "bone": "A3/2@0.51 A3/2@0.58",
+          "cello": "A2/2@0.51 A2/2@0.53",
+          "bass": "A1/2@0.64;pizz A1/4@0.65 A1/4@0.69",
+          "stomp": "C3/4@0.63 r/4 C3/4@0.72 C3/4@0.72",
+          "clap": "r/4 C4/4@0.55 C4/4@0.66 C4/4@0.65",
+          "tamb": "C4/8@0.39 C4/8@0.3 C4/8@0.52 C4/8@0.27 C4/8@0.37 C4/8@0.3 C4/8@0.56 C4/8@0.33",
+          "bar": "ramp=72:1 D/A A@3"
+        },
+        {
+          "mel": "D5+A4/1@0.92;fermata;chordVel=0.64",
+          "fid": "F#5/1@0.75",
+          "man": "D4+A4+F#5/8@0.59;staccato D4+A4+F#5/8@0.51;staccato D4+A4+F#5/8@0.58 D4+A4+F#5/8@0.53 D4+A4+F#5/2@0.59",
+          "bone": "A3/1@0.63",
+          "cello": "D3/1@0.67",
+          "bass": "D2/1@0.77;pizz",
+          "stomp": "C3/4@0.88 r/4 r/2",
+          "clap": "C4/4@0.75 r/4 r/2",
+          "tamb": "C4/4@0.72 r/4 r/2",
+          "bar": "D"
+        }
+      ]
+    }
+  ]
+}

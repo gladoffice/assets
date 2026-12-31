@@ -1,0 +1,74 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "After the Last Set",
+    "authors": [{"name": "Claude Opus 5.6 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 174, "key": "Eb major", "timeSig": [12, 8]},
+  "seed": 731364,
+  "form": ["a"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody, saxophone", "kind": "notes", "instrument": {"preset": "saxophone", "params": {"brightness": 0.42, "vibrato": 1.1}}, "mix": {"gainDb": 7.975, "pan": 0.05, "reverbSend": 0.26, "mute": false, "solo": false}},
+    {"id": "pno", "name": "Piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.35}}, "mix": {"gainDb": 2.417, "pan": -0.3, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Walking bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.2, "decay": 3.5, "damping": 0.45}}, "mix": {"gainDb": 3.135, "pan": 0, "reverbSend": 0.06, "mute": false, "solo": false}},
+    {"id": "ride", "name": "Ride", "kind": "notes", "instrument": {"preset": "ride", "params": {"decay": 0.35, "brightness": 0.35}}, "mix": {"gainDb": 3.582, "pan": 0.35, "reverbSend": 0.12, "mute": false, "solo": false}},
+    {"id": "sn", "name": "Brushed snare", "kind": "notes", "instrument": {"preset": "snareDrum", "params": {"decay": 0.6, "brightness": 0.25}}, "mix": {"gainDb": -3.192, "pan": 0.1, "reverbSend": 0.15, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.5, "preDelayMs": 16, "damping": 0.6, "wet": 0.22},
+    "driveDb": 1,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.5
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "Intro",
+      "bars": [
+        {
+          "mel": "r/2. r/4 C5/8@0.65;(1 Eb5/4@0.63 C5/8@0.68;1)",
+          "pno": "r/4 Ab3+C4+Eb4+G4/8@0.6 r/4. r/2.",
+          "bass": "F2/4.@0.76 G2/4.@0.76 Ab2/4.@0.76 A2/4.@0.74",
+          "ride": "C4/8@0.58 r/4 C4/8@0.58 r/8 C4/8@0.44 C4/8@0.59 r/4 C4/8@0.58 r/8 C4/8@0.43",
+          "sn": "r/4. C4/8@0.53 r/2 r/8 C4/8@0.53 r/4",
+          "bar": "Fm9"
+        },
+        {
+          "mel": "D5/4.@0.73;(1 C5/4@0.67 G4/8@0.61;1) r/8 Bb4/4@0.62;(1 G4/4@0.59 F4/8@0.55;1)",
+          "pno": "r/2 r/8 Ab3+C4+D4+G4/8@0.62 r/2.",
+          "bass": "Bb2/4.@0.72 Ab2/4.@0.75 G2/4.@0.72 F2/4.@0.74",
+          "ride": "C4/8@0.6 r/4 C4/8@0.57 r/8 C4/8@0.43 C4/8@0.6 r/4 C4/8@0.6 r/8 C4/8@0.44",
+          "sn": "r/4. C4/8@0.55 r/2 r/8 C4/8@0.56 r/8 C4/8@0.34",
+          "bar": "Bb13"
+        },
+        {
+          "mel": "G4/4@0.64;(1 Bb4/8@0.68 D5/4@0.7 F5/8@0.8 G5/2.@0.88;1)",
+          "pno": "r/4 G3+Bb3+D4+F4/8@0.66 r/4. r/4. r/4 G3+Bb3+D4+F4/8@0.5",
+          "bass": "Eb2/4.@0.74 G2/4.@0.76 Bb2/4.@0.74 G2/4.@0.73",
+          "ride": "C4/8@0.63 r/4 C4/8@0.64 r/8 C4/8@0.46 C4/8@0.64 r/4 C4/8@0.61 r/8 C4/8@0.46",
+          "sn": "r/4. C4/8@0.54 r/2 r/8 C4/8@0.53 r/4",
+          "bar": "Ebmaj9"
+        },
+        {
+          "mel": "F5/4@0.82;(1 Eb5/8@0.8 C5/4@0.7 Ab4/8@0.7 Cb5/4@0.71 Ab4/8@0.7 F4/4@0.63 D4/8@0.58;1)",
+          "pno": "r/4 Ab3+C4+Eb4+G4/8@0.6 r/4. Ab3+Cb4+D4+F4/4.@0.6 r/4.",
+          "bass": "F2/4.@0.73 Ab2/4.@0.72 Bb2/4.@0.72 D2/4.@0.74",
+          "ride": "C4/8@0.62 r/4 C4/8@0.65 r/8 C4/8@0.45 C4/8@0.64 r/4 C4/8@0.63 r/8 C4/8@0.47",
+          "sn": "r/4. C4/8@0.54 r/2 r/8 C4/8@0.53 C4/8@0.73 C4/8@0.53",
+          "bar": "Fm9 Bb7b9@7"
+        },
+        {
+          "mel": "Eb4/4@0.6 F4/8@0.62 G4/1~@0.62 G4/8@0.6",
+          "pno": "r/4 G3+C4+F4/8@0.6 r/4. r/8 Bb4/8@0.4 C5/8@0.42 F5/4.@0.46",
+          "bass": "Eb2/2.@0.7 Bb1/4.@0.5 Eb2/4.@0.56",
+          "ride": "C4/8@0.58 r/2 r/8 C4/8@0.59 r/2 r/8",
+          "sn": "C4/8@0.55 r/1 r/4.",
+          "bar": "Eb69"
+        }
+      ]
+    }
+  ]
+}

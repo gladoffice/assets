@@ -1,0 +1,212 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "A Place Still Laid",
+    "authors": [{"name": "Claude Opus 5.6 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 60, "key": "D minor", "timeSig": [4, 4]},
+  "seed": 310201,
+  "form": ["room", "tune", "light", "laid"],
+  "tracks": [
+    {"id": "cello", "name": "Main melody: cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.46, "release": 0.35, "vibrato": 15, "vibratoDelay": 0.3}}, "mix": {"gainDb": 6.049, "pan": -0.08, "reverbSend": 0.28, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "piano", "name": "Piano", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.26, "decay": 1.4, "release": 0.6}}, "mix": {"gainDb": 5.529, "pan": 0.14, "reverbSend": 0.24, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "strings", "name": "Strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.36, "release": 0.7, "players": 8}}, "mix": {"gainDb": -0.481, "pan": 0.28, "reverbSend": 0.34, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "choir", "name": "Soft choir", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.5, "release": 1, "breath": 0.03}}, "mix": {"gainDb": -7.851, "pan": -0.24, "reverbSend": 0.42, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "bass", "name": "Double bass", "kind": "notes", "instrument": {"preset": "doubleBass", "params": {"brightness": 0.35, "release": 0.5}}, "mix": {"gainDb": 3.189, "pan": 0.06, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "bass"}
+  ],
+  "master": {
+    "reverb": {"decay": 2.8, "preDelayMs": 20, "damping": 0.5, "wet": 0.24},
+    "driveDb": 0.5,
+    "gainDb": -0.5,
+    "limiter": true,
+    "compression": 0.45
+  },
+  "sections": [
+    {
+      "id": "room",
+      "name": "The empty room",
+      "bars": [
+        {
+          "piano": "D3/8@0.41 A3/8@0.35 E4/8@0.41 F4/4@0.38 E4/8@0.4 A3/4@0.44",
+          "bar": "Dm9"
+        },
+        {
+          "piano": "Bb2/8@0.48 F3/8@0.38 A3/8@0.42 D4/8@0.37 A3/2@0.39",
+          "bar": "Bbmaj7"
+        }
+      ]
+    },
+    {
+      "id": "tune",
+      "name": "Cello and piano",
+      "bars": [
+        {
+          "cello": "A3/4.@0.56;(1 D4/8@0.49 F4/2@0.56;1)",
+          "piano": "D3/8@0.41 A3/8@0.36 D4/8@0.38 F4/4@0.35 D4/8@0.36 A3/4@0.4",
+          "bar": "Dm"
+        },
+        {
+          "cello": "E4/4.@0.65;(1 D4/8@0.6 C4/2@0.67;1)",
+          "piano": "E3/4@0.45 E4/8@0.4 C4/8@0.37 G3/4@0.42 C4/4@0.42",
+          "bar": "C/E"
+        },
+        {
+          "cello": "D4/4.@0.75;(1 F4/8@0.71 A4/4@0.75 G4/4@0.74;1)",
+          "piano": "Bb2/8@0.48 F3/8@0.39 A3/8@0.45 D4/4@0.4 A3/8@0.4 F3/4@0.44",
+          "bar": "Bbmaj7"
+        },
+        {
+          "cello": "F4/2.@0.74 r/4",
+          "piano": "A2/8@0.5 F3/8@0.4 A3/8@0.45 C4/8@0.4 A3/4@0.46 F4/8@0.47;(1 G4/8@0.42;1)",
+          "bar": "F/A"
+        },
+        {
+          "cello": "Bb3/4.@0.61;(1 D4/8@0.56 G4/2@0.64;1)",
+          "piano": "G2/8@0.51 F3/8@0.44 Bb3/8@0.47 D4/4@0.43 Bb3/8@0.45 F3/4@0.47",
+          "bar": "Gm7"
+        },
+        {
+          "cello": "F4/4.@0.75;(1 E4/8@0.7 C4/2@0.72;1)",
+          "piano": "A2/4@0.51 C4/8@0.48 A3/8@0.44 F3/4@0.45 A3/4@0.46",
+          "bar": "F/A"
+        },
+        {
+          "cello": "D4/4@0.71;(1 F4/4@0.63;1) E4/4@0.62;(1 C#4/4@0.61;1)",
+          "piano": "Bb2/8@0.49 F3/8@0.41 Bb3/4@0.43 A2/8@0.42 G3/8@0.37 C#4/4@0.43",
+          "bar": "Bb A7@3"
+        },
+        {
+          "cello": "D4/2.@0.61 r/4",
+          "piano": "D3/8@0.43 A3/8@0.34 D4/8@0.41 F4/8@0.36 D4/2@0.37",
+          "bar": "Dm"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "name": "Light through the window: F major",
+      "bars": [
+        {
+          "cello": "C4/4.@0.64;(1 F4/8@0.61 A4/2@0.66;1)",
+          "piano": "F2/8@0.47 C3/8@0.41 A3/8@0.46 C4/8@0.41 F4/8@0.47 C4/8@0.44 A3/8@0.47 C3/8@0.42",
+          "strings": "A3+F4/1@0.4",
+          "bass": "F1/1@0.46",
+          "bar": "F"
+        },
+        {
+          "cello": "G4/4.@0.74;(1 A4/8@0.69 G4/4@0.72 E4/4@0.75;1)",
+          "piano": "E2/8@0.53 C3/8@0.46 G3/8@0.49 C4/8@0.44 E4/4@0.52 C4/8@0.52 G3/8@0.47",
+          "strings": "G3+E4/1@0.47",
+          "bass": "E1/1@0.53",
+          "bar": "C/E"
+        },
+        {
+          "cello": "F4/4.@0.82;(1 G4/8@0.77 A4/4@0.83 C5/4@0.85;1)",
+          "piano": "D2/8@0.55 A2/8@0.47 F3/8@0.53 A3/8@0.48 C4/8@0.53 A3/8@0.5 F3/8@0.54 A2/8@0.5",
+          "strings": "A3+F4/1@0.52",
+          "bass": "D2/1@0.56",
+          "bar": "Dm7"
+        },
+        {
+          "cello": "D5/2.@0.91;(1 C5/4@0.88;1)",
+          "piano": "Bb1/8@0.58 F2/8@0.51 D3/8@0.58 F3/8@0.52 Bb3/4@0.57 D5+F5/4@0.58",
+          "strings": "Bb3+F4/2@0.59;(1 D4+F4/2@0.6;1)",
+          "bass": "Bb1/1@0.63",
+          "bar": "Bb"
+        },
+        {
+          "cello": "Bb4/4.@0.84;(1 A4/8@0.72 G4/4@0.78 D4/4@0.76;1)",
+          "piano": "G2/8@0.61 D3/8@0.53 Bb3/8@0.58 D4/8@0.55 F4/8@0.6 D4/8@0.57 Bb3/8@0.59 D3/8@0.57",
+          "strings": "D4+G4/2@0.65;(1 Bb3+F4/2@0.61;1)",
+          "bass": "G1/1@0.62",
+          "bar": "Gm7"
+        },
+        {
+          "cello": "A4/4.@0.79;(1 G4/8@0.66 F4/2@0.71;1)",
+          "piano": "C3/8@0.62 F3/8@0.53 A3/8@0.58 C4/8@0.52 F4/2@0.56",
+          "strings": "A3+F4/1@0.58",
+          "bass": "C2/1@0.59",
+          "bar": "F/C"
+        },
+        {
+          "cello": "D4/4@0.69;(1 F4/4@0.64 G4/4@0.64 E4/4@0.62;1)",
+          "piano": "Bb2/8@0.57 F3/8@0.47 D4/4@0.52 C3/8@0.5 G3/8@0.44 E4/4@0.47",
+          "strings": "Bb3+D4/2@0.52 C4+E4/2@0.44",
+          "bass": "Bb1/2@0.53 C2/2@0.5",
+          "bar": "Bb C@3"
+        },
+        {
+          "cello": "F4/2.@0.64 r/4",
+          "piano": "F2/8@0.5 C3/8@0.44 A3/8@0.46 C4/8@0.4 F4/8@0.46;(1 A4/8@0.38 G4/8@0.42 E4/8@0.38;1)",
+          "strings": "A3+C4/1@0.44",
+          "bass": "F1/1@0.52",
+          "bar": "F"
+        }
+      ]
+    },
+    {
+      "id": "laid",
+      "name": "The first tune once more, with choir",
+      "bars": [
+        {
+          "cello": "A3/4.@0.59;(1 D4/8@0.54 F4/2@0.6;1)",
+          "piano": "D3/8@0.43 A3/8@0.38 D4/8@0.42 F4/4@0.35 D4/8@0.36 A3/4@0.41",
+          "strings": "A3+D4/1@0.37",
+          "choir": "D4+F4/1@0.53",
+          "bass": "D2/1@0.49",
+          "bar": "Dm"
+        },
+        {
+          "cello": "E4/4.@0.67;(1 D4/8@0.6 C4/4@0.67 E4/4@0.66;1)",
+          "piano": "E3/4@0.47 E4/8@0.43 C4/8@0.37 G3/4@0.42 C4/4@0.45",
+          "strings": "G3+C4/1@0.41",
+          "choir": "C4+G4/1@0.57",
+          "bass": "E2/1@0.49",
+          "bar": "C/E"
+        },
+        {
+          "cello": "D4/4.@0.73;(1 F4/8@0.64 A4/2@0.72;1)",
+          "piano": "Bb2/8@0.48 F3/8@0.41 A3/8@0.44 D4/4@0.4 A3/8@0.39 F3/4@0.46",
+          "strings": "F3+D4/1@0.45",
+          "choir": "D4+F4+A4/1@0.63",
+          "bass": "Bb1/1@0.52",
+          "bar": "Bbmaj7"
+        },
+        {
+          "cello": "G4/2@0.76;(1 F4/4@0.67 Db4/4@0.66;1)",
+          "piano": "Bb2/8@0.47 F3/8@0.42 G3/8@0.47 Db4/8@0.42 G3/2@0.48",
+          "strings": "F3+Db4/1@0.5",
+          "choir": "Db4+G4/1@0.66",
+          "bass": "Bb1/1@0.53",
+          "bar": "Bbm6"
+        },
+        {
+          "cello": "C4/4.@0.66;(1 F4/8@0.55 A4/2@0.6;1)",
+          "piano": "A2/8@0.5 F3/8@0.43 A3/8@0.45 C4/4@0.42 A3/8@0.4 F3/4@0.44",
+          "strings": "F3+C4/1@0.47",
+          "choir": "C4+F4+A4/1@0.61",
+          "bass": "A1/1@0.54",
+          "bar": "F/A"
+        },
+        {
+          "cello": "G4/4.@0.58;(1 F4/8@0.47 F4/4@0.51 G4/4@0.49;1)",
+          "piano": "C3/4@0.46 F3/8@0.42 Bb3/8@0.35 D4/2@0.39",
+          "strings": "F3+Bb3/1@0.42",
+          "choir": "C4+F4/1@0.56",
+          "bass": "C2/1@0.51",
+          "bar": "ramp=48:2 C7sus4"
+        },
+        {
+          "cello": "F4/1@0.5",
+          "piano": "F2+C3/4@0.41 r/4 A4/4@0.33 C5/4@0.33",
+          "strings": "F3+A3/1@0.36",
+          "choir": "C4+F4+A4/1@0.49",
+          "bass": "F1/1@0.44",
+          "bar": "F"
+        }
+      ]
+    }
+  ]
+}

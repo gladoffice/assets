@@ -1,0 +1,95 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Ask the Telescope",
+    "authors": [{"name": "Claude Opus 5.6 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 156, "key": "G major", "timeSig": [7, 8]},
+  "seed": 731363,
+  "form": ["a"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody, flute", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.03, "breath": 0.1}}, "mix": {"gainDb": 1.656, "pan": 0.05, "reverbSend": 0.28, "mute": false, "solo": false}},
+    {"id": "mar", "name": "Marimba", "kind": "notes", "instrument": {"preset": "marimba", "params": {"brightness": 0.45, "decay": 1.2}}, "mix": {"gainDb": 5.719, "pan": -0.3, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "str", "name": "Strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.35, "release": 0.6}}, "mix": {"gainDb": -0.356, "pan": 0.2, "reverbSend": 0.36, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.25}}, "mix": {"gainDb": 0.787, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}},
+    {"id": "shk", "name": "Shaker", "kind": "notes", "instrument": {"preset": "shaker", "params": {}}, "mix": {"gainDb": -5.175, "pan": 0.35, "reverbSend": 0.1, "mute": false, "solo": false}},
+    {"id": "tri", "name": "Triangle", "kind": "notes", "instrument": {"preset": "triangle", "params": {"decay": 0.35}}, "mix": {"gainDb": -5.119, "pan": -0.4, "reverbSend": 0.3, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.7, "preDelayMs": 16, "damping": 0.5, "wet": 0.24},
+    "driveDb": 1,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.5
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "Intro",
+      "bars": [
+        {
+          "mar": "G3/8@0.61 D4/8@0.32 F#4/8@0.62 D4/8@0.31 B4/8@0.61 F#4/8@0.31 D4/8@0.31",
+          "bar": "Gmaj7"
+        },
+        {
+          "mel": "r/2 r/8 D5/4@0.5",
+          "mar": "G3/8@0.62 C#4/8@0.33 E4/8@0.63 C#4/8@0.3 A4/8@0.61 E4/8@0.33 C#4/8@0.33",
+          "bass": "G2/2@0.65 E3/4.@0.64",
+          "shk": "C4/8@0.54 C4/8@0.32 C4/8@0.54 C4/8@0.35 C4/8@0.53 C4/8@0.34 C4/8@0.36",
+          "bar": "A/G"
+        },
+        {
+          "mel": "F#5/4@0.61 B5/4@0.7 D5/4.@0.72",
+          "mar": "G3/8@0.71 D4/8@0.36 F#4/8@0.7 D4/8@0.34 B4/8@0.71 F#4/8@0.37 D4/8@0.34",
+          "str": "D4+F#4+B4/2..@0.36",
+          "bass": "G2/2@0.62 D3/4.@0.63",
+          "shk": "C4/8@0.53 C4/8@0.32 C4/8@0.52 C4/8@0.33 C4/8@0.54 C4/8@0.32 C4/8@0.36",
+          "bar": "Gmaj7"
+        },
+        {
+          "mel": "E5/4@0.66 A5/4@0.75 C#5/4.@0.74",
+          "mar": "G3/8@0.72 C#4/8@0.36 E4/8@0.68 C#4/8@0.34 A4/8@0.72 E4/8@0.37 C#4/8@0.36",
+          "str": "C#4+E4+A4/2..@0.42",
+          "bass": "G2/2@0.63 E3/4.@0.62",
+          "shk": "C4/8@0.54 C4/8@0.36 C4/8@0.54 C4/8@0.34 C4/8@0.53 C4/8@0.33 C4/8@0.33",
+          "bar": "A/G"
+        },
+        {
+          "mel": "F#5/4@0.72 B5/4@0.81 D6/4@0.89 C#6/8@0.82",
+          "mar": "G3/8@0.79 D4/8@0.38 F#4/8@0.77 D4/8@0.41 B4/8@0.78 F#4/8@0.4 D4/8@0.38",
+          "str": "D4+F#4+B4/2..@0.48",
+          "bass": "G2/2@0.65 D3/4.@0.64",
+          "shk": "C4/8@0.55 C4/8@0.32 C4/8@0.54 C4/8@0.33 C4/8@0.53 C4/8@0.33 C4/8@0.52",
+          "tri": "D5/4@0.6 r/2 r/8",
+          "bar": "Gmaj7"
+        },
+        {
+          "mel": "A5/2.@0.85;(1 G5/8@0.7;1)",
+          "mar": "G3/8@0.79 C#4/8@0.39 E4/8@0.76 C#4/8@0.41 A4/8@0.79 E4/8@0.4 C#4/8@0.41",
+          "str": "C#4+E4+A4/2..@0.5",
+          "bass": "G2/2@0.63 E3/4.@0.65",
+          "shk": "C4/8@0.53 C4/8@0.34 C4/8@0.55 C4/8@0.33 C4/8@0.52 C4/8@0.34 C4/8@0.53",
+          "bar": "A/G"
+        },
+        {
+          "mel": "F#5/4@0.71 E5/4@0.67 D5/4.@0.65",
+          "mar": "E3/8@0.68 D4/8@0.37 G4/8@0.72 D4/8@0.34 B4/8@0.69 G4/8@0.37 D4/8@0.36",
+          "str": "D4+G4+B4/2..@0.44",
+          "bass": "E2/2@0.63 B2/4.@0.62",
+          "shk": "C4/8@0.55 C4/8@0.32 C4/8@0.53 C4/8@0.35 C4/8@0.73 r/4",
+          "bar": "Em7"
+        },
+        {
+          "mel": "B5/2..@0.72",
+          "mar": "G3/8@0.54 D4/8@0.55 F#4/8@0.52 B4/8@0.54 D5/4.@0.54",
+          "str": "B3+D4+F#4/2..@0.46",
+          "bass": "G2/2..@0.66",
+          "tri": "r/2 D5/4.@0.5",
+          "bar": "Gmaj7"
+        }
+      ]
+    }
+  ]
+}
