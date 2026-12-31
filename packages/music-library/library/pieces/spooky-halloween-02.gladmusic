@@ -1,0 +1,283 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Skeletons on Tiptoe",
+    "authors": [{"name": "Claude Opus 5.6 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 156, "key": "C minor", "timeSig": [12, 8]},
+  "seed": 310502,
+  "form": ["creep", "bones", "giggle", "parade", "boo"],
+  "tracks": [
+    {"id": "xylo", "name": "Main melody: xylophone", "kind": "notes", "instrument": {"preset": "xylophone", "params": {"brightness": 0.45, "decay": 1.4, "release": 0.2}}, "mix": {"gainDb": -1.848, "pan": -0.15, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "clarinet", "name": "Clarinet", "kind": "notes", "instrument": {"preset": "clarinet", "params": {"brightness": 0.5, "release": 0.08}}, "mix": {"gainDb": -1.138, "pan": 0.22, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "tuba", "name": "Tuba", "kind": "notes", "instrument": {"preset": "tuba", "params": {"brightness": 0.42, "attack": 0.03, "release": 0.12}}, "mix": {"gainDb": 0.182, "pan": 0.05, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "pizz", "name": "Plucked strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.5, "players": 8}}, "mix": {"gainDb": -14.708, "pan": 0.35, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "rim", "name": "Woodblock", "kind": "notes", "instrument": {"preset": "woodblock", "params": {"size": 6, "decay": 0.7, "brightness": 0.35}}, "mix": {"gainDb": -2.028, "pan": -0.35, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "drum", "name": "Toms", "kind": "notes", "instrument": {"preset": "toms", "params": {"tune": -4, "decay": 0.9, "brightness": 0.35}}, "mix": {"gainDb": -0.748, "pan": 0, "reverbSend": 0.2, "mute": false, "solo": false}},
+    {"id": "crash", "name": "Crash cymbal", "kind": "notes", "instrument": {"preset": "crash", "params": {"size": 18, "decay": 0.8}}, "mix": {"gainDb": 2.152, "pan": 0.1, "reverbSend": 0.26, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.6, "preDelayMs": 20, "damping": 0.5, "wet": 0.18},
+    "driveDb": 2,
+    "gainDb": 0.4,
+    "limiter": true,
+    "compression": 1.4
+  },
+  "sections": [
+    {
+      "id": "creep",
+      "name": "Tiptoe",
+      "bars": [
+        {
+          "tuba": "C2/4@0.61;staccato r/8 G2/4@0.56;staccato r/8 Eb2/4@0.62;staccato r/8 B1/4@0.6;staccato r/8",
+          "bar": "Cm"
+        },
+        {
+          "tuba": "C2/4@0.66;staccato r/8 G2/4@0.58;staccato r/8 F#2/4@0.63;staccato G2/8@0.61;staccato B1/4@0.58;staccato r/8",
+          "rim": "r/2 r/4 C4/8@0.49 r/8 r/8 C4/8@0.48 r/8 C4/8@0.49",
+          "bar": "Cm B7@3"
+        }
+      ]
+    },
+    {
+      "id": "bones",
+      "name": "Bones rattle: xylophone",
+      "bars": [
+        {
+          "xylo": "C5/4@0.64;staccato Eb5/8@0.63;staccato G5/4@0.59;staccato F#5/8@0.6;staccato G5/4.@0.67 r/4.",
+          "tuba": "C2/4@0.63;staccato r/8 r/4. G2/4@0.62;staccato r/8 r/4.",
+          "pizz": "r/4. G4+Eb4/4@0.48;staccato;pizz r/8 r/4. G4+Eb4/4@0.5;staccato r/8",
+          "bar": "Cm"
+        },
+        {
+          "xylo": "Eb5/4@0.72;staccato D5/8@0.7;staccato C5/4@0.64;staccato G5/8@0.67;staccato C5/4.@0.73 r/4.",
+          "clarinet": "r/2. r/4. G4/8@0.51;(1 Ab4/8@0.57 G4/8@0.52;1)",
+          "tuba": "C2/4@0.66;staccato r/8 r/4. Eb2/4@0.62;staccato D2/8@0.63;staccato C2/4@0.58;staccato r/8",
+          "pizz": "r/4. G4+Eb4/4@0.48;staccato G4+Eb4/8@0.52;staccato r/4. G4+Eb4/4@0.49;staccato r/8",
+          "rim": "r/1 r/4 r/8 C4/8@0.47",
+          "bar": "Cm"
+        },
+        {
+          "xylo": "C5/4@0.78;staccato Eb5/8@0.74;staccato Gb5/4@0.72;staccato F5/8@0.69;staccato Gb5/4@0.75;staccato Eb5/8@0.71;staccato C5/4.@0.66",
+          "tuba": "Ab1/4@0.68;staccato r/8 r/4. Eb2/4@0.63;staccato r/8 r/4.",
+          "pizz": "r/4. Gb4+C4/4@0.51;staccato r/8 r/4. Gb4+C4/4@0.52;staccato r/8",
+          "bar": "Ab7"
+        },
+        {
+          "xylo": "F5/4.@0.73 D5/4.@0.62 r/2.",
+          "clarinet": "r/2. B4/8@0.62;(1 D5/8@0.58 F5/8@0.62;1) Ab5/8@0.59;(1 F5/8@0.65 D5/8@0.58;1)",
+          "tuba": "G1/4@0.67;staccato r/8 r/4. B1/4@0.68;staccato r/8 D2/4@0.64;staccato r/8",
+          "pizz": "r/4. F4+B4/4@0.53;staccato r/8 r/4. F4+B4/4@0.54;staccato r/8",
+          "rim": "r/2 r/4 C4/8@0.48 r/8 C4/8@0.49 C4/8@0.47 r/8 C4/8@0.47",
+          "bar": "G7"
+        },
+        {
+          "xylo": "G5/4@0.72;staccato F#5/8@0.7;staccato G5/4@0.65;staccato Ab5/8@0.7;staccato G5/4.@0.73 C6/4.@0.73",
+          "tuba": "C2/4@0.69;staccato r/8 r/4. G2/4@0.68;staccato r/8 r/4.",
+          "pizz": "r/4. G4+Eb4/4@0.55;staccato r/8 r/4. G4+Eb4/4@0.55;staccato r/8",
+          "bar": "Cm"
+        },
+        {
+          "xylo": "Ab5/4@0.8;staccato F5/8@0.78;staccato C5/4@0.77;staccato F5/8@0.77;staccato Ab5/4.@0.84 r/4.",
+          "clarinet": "r/2. r/4. C5/8@0.58;(1 B4/8@0.65 C5/8@0.57;1)",
+          "tuba": "F2/4@0.74;staccato r/8 r/4. C2/4@0.68;staccato r/8 Ab1/4@0.63;staccato r/8",
+          "pizz": "r/4. Ab4+C4/4@0.54;staccato Ab4+C4/8@0.56;staccato r/4. Ab4+C4/4@0.55;staccato r/8",
+          "rim": "r/1 r/4 r/8 C4/8@0.49",
+          "bar": "Fm"
+        },
+        {
+          "xylo": "F#5/4@0.91;staccato Ab5/8@0.88;staccato C6/4@0.84;staccato Ab5/8@0.8;staccato B5/4@0.85;staccato F5/8@0.82;staccato D5/4.@0.75",
+          "tuba": "D2/4@0.71;staccato r/8 r/4. G2/4@0.64;staccato r/8 G1/4@0.59;staccato r/8",
+          "pizz": "r/4. F#4+C4/4@0.55;staccato r/8 r/4. F#4+C4/4@0.51;staccato r/8",
+          "bar": "D7b5 G7@3"
+        },
+        {
+          "xylo": "C5/4@0.84;staccato r/8 C6/4@0.74;staccato r/8 r/2.",
+          "clarinet": "r/2. Eb5/8@0.61;(1 D5/8@0.57 Db5/8@0.62;1) C5/4@0.55;staccato r/8",
+          "tuba": "C2/4@0.69;staccato r/8 G1/4@0.61;staccato r/8 C2/4@0.65;staccato r/8 r/4.",
+          "pizz": "r/4. G4+Eb4/4@0.52;staccato r/8 G4+Eb4/4@0.56;staccato r/8 r/4.",
+          "rim": "r/2 r/4 C4/8@0.49 r/8 r/8 C4/8@0.48 r/4",
+          "bar": "Cm"
+        }
+      ]
+    },
+    {
+      "id": "giggle",
+      "name": "Giggles behind the door: clarinet",
+      "bars": [
+        {
+          "xylo": "r/2. r/4. C6/8@0.5;staccato Ab5/8@0.57;staccato C6/8@0.5;staccato",
+          "clarinet": "C5/8@0.65;(1 Db5/8@0.61 C5/8@0.66;1) Ab4/4@0.62;staccato F4/8@0.63;staccato C5/4.@0.67 r/4.",
+          "tuba": "F2/4@0.62;staccato r/8 r/4. C2/4@0.58;staccato r/8 r/4.",
+          "pizz": "r/4. Ab4+F4/4@0.42;staccato r/8 r/4. Ab4+F4/4@0.47;staccato r/8",
+          "bar": "Fm"
+        },
+        {
+          "xylo": "r/2. r/4. C6/8@0.53;staccato G5/8@0.58;staccato C6/8@0.53;staccato",
+          "clarinet": "Eb5/8@0.73;(1 D5/8@0.65 Eb5/8@0.71;1) C5/4@0.69;staccato G4/8@0.69;staccato Eb5/4.@0.74 r/4.",
+          "tuba": "C2/4@0.64;staccato r/8 r/4. G1/4@0.6;staccato r/8 r/4.",
+          "pizz": "r/4. G4+Eb4/4@0.47;staccato r/8 r/4. G4+Eb4/4@0.46;staccato r/8",
+          "bar": "Cm"
+        },
+        {
+          "clarinet": "F5/8@0.79;(1 E5/8@0.72 F5/8@0.79;1) Db5/4@0.74;staccato Ab4/8@0.76;staccato F5/4@0.82;(1 Eb5/8@0.81;1) Db5/4@0.78;(1 B4/8@0.79;1)",
+          "tuba": "Db2/4@0.66;staccato r/8 r/4. Ab1/4@0.65;staccato r/8 r/4.",
+          "pizz": "r/4. Ab4+F4/4@0.49;staccato Ab4+F4/8@0.5;staccato r/4. Ab4+F4/4@0.49;staccato r/8",
+          "bar": "Db7"
+        },
+        {
+          "xylo": "r/2. r/4. E6/8@0.58;(1 C6/8@0.65 G5/8@0.59;1)",
+          "clarinet": "C5/4.@0.86 E5/4@0.8;staccato G5/8@0.79;staccato C6/4.@0.8 r/4.",
+          "tuba": "C2/4@0.68;staccato r/8 G1/4@0.62;staccato r/8 E2/4@0.67;staccato r/8 r/4.",
+          "pizz": "r/4. G4+E4/4@0.49;staccato r/8 r/4. G4+E4/4@0.52;staccato r/8",
+          "bar": "C"
+        },
+        {
+          "xylo": "r/2. F6/8@0.66;staccato C6/8@0.6;staccato F6/8@0.64;staccato Ab6/4@0.58;staccato r/8",
+          "clarinet": "Ab5/8@0.76;(1 G5/8@0.67 Ab5/8@0.72;1) F5/4@0.7;staccato C5/8@0.71;staccato Ab4/4.@0.77 r/4.",
+          "tuba": "F2/4@0.71;staccato r/8 r/4. Ab1/4@0.7;staccato r/8 r/4.",
+          "pizz": "r/4. Ab4+C5/4@0.54;staccato r/8 r/4. Ab4+C5/4@0.54;staccato r/8",
+          "bar": "Fm"
+        },
+        {
+          "xylo": "r/2. F#6/8@0.63;staccato C6/8@0.59;staccato F#6/8@0.61;staccato A6/4@0.57;staccato r/8",
+          "clarinet": "A5/8@0.83;(1 Ab5/8@0.76 A5/8@0.82;1) F#5/4@0.78;staccato Eb5/8@0.8;staccato C5/4.@0.85 r/4.",
+          "tuba": "F#2/4@0.72;staccato r/8 r/4. A1/4@0.66;staccato r/8 r/4.",
+          "pizz": "r/4. A4+C5/4@0.54;staccato r/8 r/4. A4+C5/4@0.51;staccato r/8",
+          "bar": "Ebdim7"
+        },
+        {
+          "clarinet": "C6/4@0.87;(1 B5/8@0.83;1) Bb5/4@0.75;(1 A5/8@0.7;1) Ab5/4@0.75;(1 Gb5/8@0.7;1) F5/4@0.64;(1 E5/8@0.62;1)",
+          "tuba": "Ab1/2.@0.7;tenuto Eb2/4@0.64;staccato r/8 r/4.",
+          "pizz": "r/4. Gb4+C5/4@0.48;staccato Gb4+C5/8@0.5;staccato r/4. Gb4+C5/4@0.48;staccato r/8",
+          "bar": "Ab7"
+        },
+        {
+          "xylo": "r/2. r/4. D6/8@0.53;staccato B5/8@0.57;staccato G5/8@0.52;staccato",
+          "clarinet": "Eb5/4@0.75;(1 D5/8@0.69;1) Db5/4@0.6;(1 C5/8@0.57;1) B4/4.@0.61 r/4.",
+          "tuba": "G1/4@0.66;staccato r/8 r/4. G1/4@0.58;staccato r/8 r/4.",
+          "pizz": "r/4. F4+B4/4@0.45;staccato r/8 r/4. F4+B4/4@0.43;staccato r/8",
+          "drum": "r/2 r/4 C4/8@0.46 r/8 r/8 C4/8@0.49 C4/8@0.48 C4/8@0.46",
+          "bar": "G7"
+        }
+      ]
+    },
+    {
+      "id": "parade",
+      "name": "All the bones at once",
+      "bars": [
+        {
+          "xylo": "C5/8@0.75;(1 D5/8@0.71 Eb5/8@0.75;1) G5/4@0.73;staccato F#5/8@0.73;staccato G5/4.@0.79 G5/8@0.76;staccato G5/8@0.84;staccato G5/8@0.78;staccato",
+          "clarinet": "G4/2.@0.59 Eb4/4.@0.58 G4/4.@0.57",
+          "tuba": "C2/4@0.72;staccato r/8 G1/4@0.66;staccato r/8 C2/4@0.7;staccato r/8 Eb2/4@0.66;staccato r/8",
+          "pizz": "r/4. G4+Eb4/4@0.55;staccato G4+Eb4/8@0.56;staccato r/4. G4+Eb4/4@0.56;staccato r/8",
+          "rim": "C4/8@0.45 r/8 C4/8@0.46 C4/8@0.46 r/8 C4/8@0.44 C4/8@0.46 r/8 C4/8@0.45 C4/8@0.46 r/8 C4/8@0.45",
+          "drum": "C4/8@0.43 r/8 r/4 r/4 C4/8@0.45 r/8 r/2",
+          "bar": "Cm"
+        },
+        {
+          "xylo": "Eb6/4@0.86;staccato D6/8@0.84;staccato C6/4@0.8;staccato B5/8@0.83;staccato C6/4.@0.87 r/4.",
+          "clarinet": "C5/4.@0.63;(1 G4/4.@0.58;1) Ab4/4.@0.62;(1 G4/4.@0.58;1)",
+          "tuba": "C2/4@0.76;staccato r/8 G2/4@0.69;staccato r/8 Eb2/4@0.72;staccato D2/8@0.72;staccato C2/4@0.69;staccato r/8",
+          "pizz": "r/4. G4+Eb4/4@0.58;staccato G4+Eb4/8@0.59;staccato r/4. G4+Eb4/4@0.6;staccato r/8",
+          "rim": "C4/8@0.46 r/8 C4/8@0.46 C4/8@0.44 r/8 C4/8@0.46 C4/8@0.45 r/8 r/8 C4/8@0.44 r/8 C4/8@0.46",
+          "drum": "C4/8@0.46 r/8 r/4 r/4 C4/8@0.44 r/8 r/2",
+          "bar": "Cm"
+        },
+        {
+          "xylo": "C6/8@0.93;(1 B5/8@0.83 C6/8@0.89;1) Gb5/4@0.83;staccato F5/8@0.82;staccato Gb5/4@0.86;staccato Eb5/8@0.86;staccato C5/4.@0.79",
+          "clarinet": "Gb4/2.@0.67 C5/4.@0.68;(1 Eb5/4.@0.62;1)",
+          "tuba": "Ab1/4@0.76;staccato r/8 Eb2/4@0.69;staccato r/8 Gb2/4@0.73;staccato r/8 Eb2/4@0.7;staccato r/8",
+          "pizz": "r/4. Gb4+C5/4@0.6;staccato Gb4+C5/8@0.61;staccato r/4. Gb4+C5/4@0.61;staccato r/8",
+          "rim": "C4/8@0.46 r/8 C4/8@0.46 C4/8@0.46 r/8 C4/8@0.44 C4/8@0.46 r/8 C4/8@0.46 C4/8@0.44 r/8 C4/8@0.43",
+          "drum": "C4/8@0.44 r/8 r/4 r/4 C4/8@0.45 r/8 r/2",
+          "bar": "Ab7"
+        },
+        {
+          "xylo": "F5/8@0.88;(1 G5/8@0.8 Ab5/8@0.83;1) B5/4@0.79;staccato D6/8@0.79;staccato F6/4.@0.81 r/4.",
+          "clarinet": "D5/2.@0.7;(1 B4/4.@0.68;1) G5/8@0.66;(1 F5/8@0.71 D5/8@0.65;1)",
+          "tuba": "G1/4@0.78;staccato r/8 D2/4@0.73;staccato r/8 B1/4@0.77;staccato r/8 D2/4@0.75;staccato r/8",
+          "pizz": "r/4. F4+B4/4@0.64;staccato F4+B4/8@0.63;staccato r/4. F4+B4/4@0.63;staccato r/8",
+          "rim": "C4/8@0.44 r/8 C4/8@0.43 C4/8@0.45 r/8 C4/8@0.45 C4/8@0.46 r/8 C4/8@0.45 C4/8@0.45 C4/8@0.46 C4/8@0.46",
+          "drum": "C4/8@0.46 r/8 r/4 r/4 C4/8@0.43 r/8 r/8 C4/8@0.44 C4/8@0.44 C4/8@0.45",
+          "bar": "G7"
+        },
+        {
+          "xylo": "G6/4@0.85;staccato F#6/8@0.83;staccato G6/4@0.8;staccato Ab6/8@0.82;staccato G6/4.@0.86 C6/4.@0.84",
+          "clarinet": "Eb5/2.@0.75;(1 G5/4.@0.73 Eb5/4.@0.66;1)",
+          "tuba": "C2/4@0.82;staccato r/8 G1/4@0.73;staccato r/8 C2/4@0.79;staccato r/8 E2/4@0.73;staccato r/8",
+          "pizz": "r/4. G4+C5/4@0.67;staccato G4+C5/8@0.67;staccato r/4. G4+C5/4@0.65;staccato r/8",
+          "rim": "C4/8@0.44 r/8 C4/8@0.45 C4/8@0.44 r/8 C4/8@0.45 C4/8@0.43 r/8 C4/8@0.44 C4/8@0.45 r/8 C4/8@0.44",
+          "drum": "C4/8@0.45 r/8 r/4 r/4 C4/8@0.44 r/8 r/2",
+          "bar": "Cm"
+        },
+        {
+          "xylo": "Ab5/4@0.93;staccato F5/8@0.9;staccato C5/4@0.87;staccato F5/8@0.88;staccato Ab5/8@0.96;(1 C6/8@0.89 F6/8@0.92;1) Ab6/4.@0.85",
+          "clarinet": "C5/2.@0.75;(1 F5/4.@0.69 C5/4.@0.65;1)",
+          "tuba": "F2/4@0.82;staccato r/8 C2/4@0.71;staccato r/8 Ab1/4@0.77;staccato r/8 C2/4@0.69;staccato r/8",
+          "pizz": "r/4. Ab4+C5/4@0.65;staccato Ab4+C5/8@0.62;staccato r/4. Ab4+C5/4@0.62;staccato r/8",
+          "rim": "C4/8@0.46 r/8 C4/8@0.45 C4/8@0.46 r/8 C4/8@0.45 C4/8@0.47 r/8 r/8 C4/8@0.46 r/8 C4/8@0.45",
+          "drum": "C4/8@0.45 r/8 r/4 r/4 C4/8@0.46 r/8 r/2",
+          "bar": "Fm"
+        },
+        {
+          "xylo": "F#6/4@0.97;staccato Ab6/8@0.89;staccato C6/4@0.84;staccato Ab5/8@0.8;staccato B5/4@0.83;staccato F5/8@0.83;staccato D5/4.@0.77",
+          "clarinet": "C5/4.@0.73;(1 F#4/4.@0.64;1) F5/4.@0.67;(1 B4/4.@0.62;1)",
+          "tuba": "D2/4@0.8;staccato r/8 Ab1/4@0.71;staccato r/8 G1/4@0.75;staccato r/8 B1/4@0.67;staccato r/8",
+          "pizz": "r/4. F#4+C5/4@0.62;staccato r/8 r/4. F#4+C5/4@0.6;staccato r/8",
+          "rim": "C4/8@0.45 r/8 C4/8@0.46 C4/8@0.43 r/8 C4/8@0.46 C4/8@0.46 r/8 C4/8@0.46 C4/8@0.44 r/8 C4/8@0.44",
+          "drum": "C4/8@0.45 r/8 r/4 r/4 C4/8@0.44 r/8 r/8 C4/8@0.45 r/4",
+          "bar": "D7b5 G7@3"
+        },
+        {
+          "xylo": "C6/4@0.85;staccato r/8 C5/4@0.74;staccato r/8 r/2.",
+          "clarinet": "C5/4@0.69;staccato r/8 G4/4@0.61;staccato r/8 r/2.",
+          "tuba": "C2/4@0.74;staccato r/8 G1/4@0.65;staccato r/8 r/2.",
+          "pizz": "r/4. G4+C5/4@0.6;staccato r/8 r/2.",
+          "rim": "C4/8@0.45 r/8 r/8 C4/8@0.44 r/2 r/2",
+          "drum": "C4/8@0.45 r/8 r/8 C4/8@0.44 r/2 r/2",
+          "bar": "Cm"
+        }
+      ]
+    },
+    {
+      "id": "boo",
+      "name": "Hush, fright and last laugh",
+      "mix": {"clarinet": {"gainDb": 1}, "pizz": {"gainDb": 7}},
+      "bars": [
+        {
+          "xylo": "r/2. r/4. r/4 G5/8@0.3;staccato",
+          "tuba": "C2/4@0.48;staccato r/8 G2/4@0.41;staccato r/8 Eb2/4@0.45;staccato r/8 B1/4@0.4;staccato r/8",
+          "rim": "r/4 r/8 C4/8@0.38 r/2 r/8 C4/8@0.37 r/4",
+          "bar": "Cm"
+        },
+        {
+          "xylo": "r/1.",
+          "tuba": "C2/4@0.48;staccato r/8 r/4. r/2.",
+          "pizz": "r/4. G4+Eb4/4@0.3;staccato r/8 r/2.",
+          "rim": "r/2 r/4 C4/8@0.22 r/8 r/2",
+          "bar": "Cm"
+        },
+        {
+          "xylo": "F#6/8@0.9 Eb6/8@0.86 C6/8@0.86 A5/8@0.84 F#5/8@0.84 F5/8@0.8 r/2.",
+          "clarinet": "F#5/2.@0.96;marcato r/2.",
+          "tuba": "F#1/2.@0.95;marcato r/2.",
+          "pizz": "C5+Eb5+A5/2.@0.98;marcato;arco r/2.",
+          "drum": "C4/8@0.69 C4/8@0.28 C4/8@0.29 C4/8@0.3 C4/8@0.3 C4/8@0.28 r/4 r/2",
+          "crash": "C4/8@0.85 r/8 r/4 r/2 r/2",
+          "bar": "F#dim7"
+        },
+        {
+          "xylo": "C6/8@0.6;(1 B5/8@0.5 C6/8@0.56;1) G5/4@0.53;staccato r/8 G5/4@0.58;staccato r/8 C6/4@0.56;staccato r/8",
+          "clarinet": "r/4. G5/8@0.5;(1 F#5/8@0.56 G5/8@0.5;1) Eb5/4@0.55;staccato r/8 C5/4@0.53;staccato r/8",
+          "tuba": "r/2. G1/4@0.6;staccato r/8 C2/4@0.66;staccato r/8",
+          "pizz": "r/2. G4+D5/4@0.59;staccato;pizz r/8 G4+Eb5/4@0.57;staccato r/8",
+          "drum": "r/2 r/4 C4/8@0.48 r/8 r/8 C4/8@0.47 r/4",
+          "bar": "Cm"
+        }
+      ]
+    }
+  ]
+}

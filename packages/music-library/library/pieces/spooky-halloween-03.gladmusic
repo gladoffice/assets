@@ -1,0 +1,218 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Somebody on the Stairs",
+    "authors": [{"name": "Claude Opus 5.6 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 76, "key": "B minor", "timeSig": [4, 4]},
+  "seed": 310503,
+  "form": ["hall", "landing", "door"],
+  "tracks": [
+    {"id": "theremin", "name": "Main melody: wavering synth lead", "kind": "notes", "instrument": {"preset": "squareLead", "params": {"width": 0.5, "cutoff": 900, "attack": 0.12, "release": 0.35, "vibratoDepth": 38, "vibratoRate": 5.8}}, "mix": {"gainDb": -3.143, "pan": -0.06, "reverbSend": 0.4, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "organ", "name": "Low organ", "kind": "notes", "instrument": {"preset": "organ", "params": {"d16": 5, "d8": 7, "d4": 3, "d223": 1, "attack": 0.03, "release": 0.4}}, "mix": {"gainDb": 1.727, "pan": 0.12, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "choir", "name": "Choir", "kind": "notes", "instrument": {"preset": "choir", "params": {"attack": 0.4, "release": 0.9, "vibratoDepth": 12}}, "mix": {"gainDb": -5.243, "pan": -0.28, "reverbSend": 0.44, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "strings", "name": "Trembling strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.5, "release": 0.5, "players": 10}}, "mix": {"gainDb": -1.703, "pan": 0.32, "reverbSend": 0.36, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "steps", "name": "Timpani footsteps", "kind": "notes", "instrument": {"preset": "timpani", "params": {"decay": 3, "release": 0.3}}, "mix": {"gainDb": 1.807, "pan": 0.02, "reverbSend": 0.3, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "bell", "name": "Far bell", "kind": "notes", "instrument": {"preset": "bell", "params": {"index": 3, "decay": 0.9, "release": 2}}, "mix": {"gainDb": 2.857, "pan": 0.4, "reverbSend": 0.5, "mute": false, "solo": false}, "clef": "treble"}
+  ],
+  "master": {
+    "reverb": {"decay": 3.4, "preDelayMs": 20, "damping": 0.5, "wet": 0.28},
+    "driveDb": 0.5,
+    "gainDb": -0.5,
+    "limiter": true,
+    "compression": 0.4
+  },
+  "sections": [
+    {
+      "id": "hall",
+      "name": "The hall: the lead alone with the organ",
+      "bars": [
+        {
+          "theremin": "F#5/2.@0.61;(1 G5/4@0.67;1)",
+          "organ": "B2+F#3/1@0.5",
+          "bell": "F#5/1@0.54",
+          "bar": "Bm"
+        },
+        {
+          "theremin": "F#5/2@0.73;(1 C#5/4@0.75 D5/4@0.75;1)",
+          "organ": "B2+D3/1@0.53",
+          "steps": "r/2 B2/4@0.46 C#3/4@0.48",
+          "bar": "Bm"
+        },
+        {
+          "theremin": "D5/2.@0.75;(1 Bb4/4@0.67;1)",
+          "organ": "Bb2+G3/1@0.55",
+          "bar": "Gm/Bb"
+        },
+        {
+          "theremin": "B4/2.@0.67 r/4",
+          "organ": "B2+F#3/1@0.58",
+          "steps": "r/4 B2/4@0.52 C#3/4@0.54 D3/4@0.54",
+          "bar": "Bm"
+        },
+        {
+          "theremin": "G5/2.@0.68;(1 F#5/4@0.72;1)",
+          "organ": "E2+C#3+G3/1@0.58",
+          "strings": "B4+E5/1@0.29;trem=3",
+          "bar": "Em6"
+        },
+        {
+          "theremin": "E5/2@0.77;(1 G5/2@0.79;1)",
+          "organ": "C#3+E3+B3/1@0.61",
+          "strings": "B4+E5/1@0.42;trem=3",
+          "steps": "r/2 E3/4@0.59 F3/4@0.58",
+          "bar": "C#m7b5"
+        },
+        {
+          "theremin": "A#5/2.@0.86;(1 G5/4@0.86;1)",
+          "organ": "F#2+E3+G3/1@0.64",
+          "strings": "A#4+E5/1@0.49;trem=3",
+          "bar": "F#7b9"
+        },
+        {
+          "theremin": "F#5/2@0.85 r/2",
+          "organ": "F#2+E3+A#3/2.@0.62 r/4",
+          "strings": "A#4+C#5/2.@0.49;trem=3 r/4",
+          "steps": "r/4 F#2/4@0.61 G2/4@0.63 A#2/4@0.63",
+          "bell": "r/2 F#5/2@0.5",
+          "bar": "F#7"
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "name": "The landing: choir through strange chords",
+      "bars": [
+        {
+          "organ": "B2/1@0.45",
+          "choir": "B3+F#4+D5/1@0.55",
+          "steps": "B2/4@0.48 r/4 B2/4@0.47 r/4",
+          "bar": "Bm"
+        },
+        {
+          "organ": "G2/1@0.47",
+          "choir": "Bb3+G4+D5/1@0.6",
+          "steps": "Bb2/4@0.54 r/4 G2/4@0.5 r/4",
+          "bar": "Gm"
+        },
+        {
+          "organ": "Eb2+Eb3/1@0.51",
+          "choir": "Bb3+Gb4+Eb5/1@0.67",
+          "steps": "Bb2/4@0.55 r/4 Eb3/4@0.56 r/4",
+          "bar": "Ebm"
+        },
+        {
+          "theremin": "r/2 F#4/4@0.52;(1 G4/4@0.5;1)",
+          "organ": "B2/1@0.52",
+          "choir": "B3+F#4+D5/1@0.66",
+          "steps": "B2/4@0.59 r/2.",
+          "bell": "F#5/1@0.56",
+          "bar": "Bm"
+        },
+        {
+          "theremin": "F#4/2@0.54 r/2",
+          "organ": "B2/1@0.55",
+          "choir": "D4+F#4+D5/2@0.58 D4+F#4+C#5/2@0.6",
+          "strings": "F#5/1@0.34;trem=3",
+          "steps": "B2/4@0.63 r/4 C#3/4@0.63 r/4",
+          "bar": "Bm"
+        },
+        {
+          "organ": "D3/1@0.57",
+          "choir": "D4+F4+D5/1@0.66",
+          "strings": "A5/1@0.45;trem=3",
+          "steps": "D3/4@0.69 r/4 E3/4@0.65 r/4",
+          "bar": "Dm"
+        },
+        {
+          "organ": "F2+F3/1@0.61",
+          "choir": "C4+F4+Ab4/1@0.76",
+          "strings": "C6/1@0.54;trem=3",
+          "steps": "F3/4@0.72 r/4 G3/4@0.71 Ab3/4@0.72",
+          "bar": "Fm"
+        },
+        {
+          "theremin": "r/2 E5/4@0.65;(1 A#5/4@0.67;1)",
+          "organ": "F#2+F#3/2.@0.59 r/4",
+          "choir": "C#4+E4+A#4/1@0.79",
+          "strings": "C#6/2.@0.63;trem=3 r/4",
+          "steps": "A#2/16@0.74 A#2/16@0.65 A#2/16@0.65 A#2/16@0.67 A#2/16@0.68 A#2/16@0.63 A#2/16@0.66 A#2/16@0.65 F#2/4@0.67 r/4",
+          "bar": "F#7"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "name": "The door: everything, then only the steps",
+      "bars": [
+        {
+          "theremin": "B5/2.@0.81;(1 C6/4@0.87;1)",
+          "organ": "B2+F#3/1@0.62",
+          "choir": "D4+F#4+B4/1@0.59",
+          "strings": "F#4+B4/1@0.46;trem=3",
+          "steps": "B2/4@0.63 r/4 B2/4@0.61 C#3/4@0.62",
+          "bell": "F#5/1@0.59",
+          "bar": "Bm"
+        },
+        {
+          "theremin": "B5/2@0.91;(1 F#5/4@0.91 G5/4@0.87;1)",
+          "organ": "A2+F#3/1@0.63",
+          "choir": "D4+F#4+B4/1@0.61",
+          "strings": "F#4+D5/1@0.5;trem=3",
+          "steps": "A2/4@0.64 r/4 A2/4@0.63 r/4",
+          "bar": "Bm/A"
+        },
+        {
+          "theremin": "F5/2.@0.9;(1 D5/4@0.82;1)",
+          "organ": "G2+F3/1@0.69",
+          "choir": "D4+F4+B4/1@0.66",
+          "strings": "F4+B4/1@0.56;trem=3",
+          "steps": "G2/4@0.67 r/4 A2/4@0.67 B2/4@0.67",
+          "bar": "G7"
+        },
+        {
+          "theremin": "F#5/2.@0.85;(1 D5/4@0.77;1)",
+          "organ": "F#2+D3/1@0.71",
+          "choir": "D4+F#4+B4/1@0.72",
+          "strings": "F#4+B4/1@0.59;trem=3",
+          "steps": "F#2/4@0.73 r/4 F#2/4@0.68 r/4",
+          "bar": "Bm/F#"
+        },
+        {
+          "theremin": "G5/2.@0.82;(1 F#5/4@0.84;1)",
+          "organ": "E2+C#3+G3/1@0.73",
+          "choir": "E4+G4+C#5/1@0.74",
+          "strings": "G4+E5/1@0.63;trem=3",
+          "steps": "E3/4@0.76 r/4 E3/4@0.72 F#3/4@0.73",
+          "bar": "Em6"
+        },
+        {
+          "theremin": "E5/2@0.9;(1 Bb5/2@0.94;1)",
+          "organ": "C3+E3+Bb3/1@0.73",
+          "choir": "E4+G4+Bb4/1@0.67",
+          "strings": "G4+E5/1@0.64;trem=3",
+          "steps": "C3/4@0.78 r/4 Bb2/4@0.71 C3/4@0.7",
+          "bar": "C7"
+        },
+        {
+          "theremin": "A#5/2@0.95;(1 G5/4@0.83 E5/4@0.75;1)",
+          "organ": "F#2+E3+G3/1@0.66",
+          "choir": "C#4+E4+G4/1@0.63",
+          "strings": "A#4+G5/1@0.57;trem=3",
+          "steps": "F#2/4@0.71 r/4 F#2/4@0.63 r/4",
+          "bar": "F#7b9"
+        },
+        {
+          "theremin": "F#5/2@0.76 r/2",
+          "organ": "F#2+E3+A#3/2@0.61 r/2",
+          "choir": "C#4+E4+A#4/2@0.56 r/2",
+          "strings": "A#4+F#5/2@0.5;trem=3 r/2",
+          "steps": "r/4 F#2/4@0.57 G#2/4@0.55 A#2/4@0.52",
+          "bar": "F#7"
+        }
+      ]
+    }
+  ]
+}

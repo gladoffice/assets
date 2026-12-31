@@ -1,0 +1,555 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Caps Over the Fountain",
+    "authors": [{"name": "Claude Opus 5.6 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 174, "key": "Ab major", "timeSig": [6, 8]},
+  "seed": 310302,
+  "form": ["call", "out", "lawn", "home", "button"],
+  "tracks": [
+    {"id": "flute", "name": "Main melody: flutes", "kind": "notes", "instrument": {"preset": "flute", "params": {"attack": 0.02, "release": 0.1, "brightness": 0.68, "breath": 0.1, "chiff": 0.3}}, "mix": {"gainDb": -3.947, "pan": -0.14, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "trombone", "name": "Trombone", "kind": "notes", "instrument": {"preset": "trombone", "params": {"brightness": 0.45, "attack": 0.04, "release": 0.15}}, "mix": {"gainDb": -0.377, "pan": 0.2, "reverbSend": 0.2, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "trumpets", "name": "Trumpets", "kind": "notes", "instrument": {"preset": "brassSection", "params": {"attack": 0.03, "release": 0.12, "brightness": 0.5}}, "mix": {"gainDb": -2.747, "pan": 0.32, "reverbSend": 0.18, "mute": false, "solo": false}, "clef": "treble"},
+    {"id": "tuba", "name": "Tuba", "kind": "notes", "instrument": {"preset": "tuba", "params": {"brightness": 0.5, "attack": 0.03, "release": 0.12}}, "mix": {"gainDb": -2.067, "pan": 0, "reverbSend": 0.12, "mute": false, "solo": false}, "clef": "bass"},
+    {"id": "snare", "name": "Snare drum", "kind": "notes", "instrument": {"preset": "snareDrum", "params": {"snare": 4, "decay": 0.7, "brightness": 0.55}}, "mix": {"gainDb": -6.407, "pan": -0.2, "reverbSend": 0.16, "mute": false, "solo": false}},
+    {"id": "drum", "name": "Bass drum", "kind": "notes", "instrument": {"preset": "kickDrum", "params": {"decay": 1.2, "brightness": 0.35}}, "mix": {"gainDb": -6.357, "pan": 0.05, "reverbSend": 0.14, "mute": false, "solo": false}},
+    {"id": "cymbal", "name": "Crash cymbals", "kind": "notes", "instrument": {"preset": "crash", "params": {"size": 16, "decay": 0.7}}, "mix": {"gainDb": -1.037, "pan": 0.15, "reverbSend": 0.2, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.5, "preDelayMs": 20, "damping": 0.5, "wet": 0.16},
+    "driveDb": 2,
+    "gainDb": 0.5,
+    "limiter": true,
+    "compression": 1.2
+  },
+  "sections": [
+    {
+      "id": "call",
+      "name": "Roll-off",
+      "bars": [
+        {
+          "trumpets": "Bb4/4@0.75;accent Bb4/8@0.74;staccato Bb4/4@0.7;accent G4/8@0.72;staccato",
+          "tuba": "Eb2/4.@0.75;accent r/4.",
+          "snare": "C4/8@0.77 r/8 r/8 C4/8@0.54 C4/8@0.31 C4/8@0.32",
+          "drum": "C4/8@0.84 r/8 r/4 r/4",
+          "bar": "Eb7"
+        },
+        {
+          "trumpets": "Bb4/4@0.82;accent C5/8@0.79;staccato Db5/4@0.77;accent Bb4/8@0.78;staccato",
+          "tuba": "Eb2/4.@0.79;accent r/4.",
+          "snare": "C4/8@0.76 r/8 r/8 C4/8@0.55 C4/8@0.32 C4/8@0.33",
+          "drum": "C4/8@0.84 r/8 r/4 r/4",
+          "bar": "Eb7"
+        },
+        {
+          "trumpets": "C5/4@0.89;accent C5/8@0.87;staccato Eb5/4@0.83;accent C5/8@0.84;staccato",
+          "tuba": "Eb2/4.@0.82;accent C2/4.@0.77;accent",
+          "snare": "C4/8@0.75 r/8 C4/8@0.54 C4/8@0.55 C4/8@0.33 C4/8@0.31",
+          "drum": "C4/8@0.85 r/8 r/8 C4/8@0.59 r/4",
+          "bar": "Ab/Eb"
+        },
+        {
+          "flute": "r/4. Eb5/8@0.64;(1 F5/8@0.69 G5/8@0.64;1)",
+          "trumpets": "Bb4+Db5/4.@0.9;accent r/4.",
+          "tuba": "Eb2/4@0.85 F2/8@0.82;staccato G2/4@0.75 Eb2/8@0.76;staccato",
+          "snare": "C4/8@0.78 C4/8@0.31 C4/8@0.32 C4/8@0.76 C4/8@0.31 C4/8@0.33",
+          "drum": "C4/8@0.86 r/8 r/8 C4/8@0.6 r/4",
+          "bar": "Eb7"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "name": "Out of the doors: flutes",
+      "bars": [
+        {
+          "flute": "Eb5/4@0.68;staccato Eb5/8@0.68;staccato C5/4@0.63;staccato Eb5/8@0.66;staccato",
+          "trumpets": "r/4 C4+Eb4/8@0.46;staccato r/4 C4+Eb4/8@0.42;staccato",
+          "tuba": "Ab1/4.@0.64;staccato Eb2/4.@0.58;staccato",
+          "snare": "C4/8@0.44 r/8 C4/8@0.42 C4/8@0.42 r/8 C4/8@0.28",
+          "drum": "C4/8@0.55 r/8 r/8 C4/8@0.32 r/4",
+          "cymbal": "C4/8@0.67 r/8 r/4 r/4",
+          "bar": "Ab"
+        },
+        {
+          "flute": "Ab5/4.@0.77 G5/8@0.74;(1 F5/8@0.8 Eb5/8@0.76;1)",
+          "trumpets": "r/4 C4+Eb4/8@0.47;staccato r/4 C4+Eb4/8@0.45;staccato",
+          "tuba": "Ab1/4.@0.66;staccato Eb2/4.@0.59;staccato",
+          "snare": "C4/8@0.44 r/8 C4/8@0.24 C4/8@0.44 C4/8@0.27 C4/8@0.25",
+          "drum": "C4/8@0.55 r/8 r/8 C4/8@0.31 r/4",
+          "bar": "Ab"
+        },
+        {
+          "flute": "F5/4@0.82;staccato F5/8@0.78;staccato Db5/4@0.71;staccato F5/8@0.7;staccato",
+          "trumpets": "r/4 Db4+F4/8@0.52;staccato r/4 Db4+F4/8@0.46;staccato",
+          "tuba": "Db2/4.@0.68;staccato Ab1/4.@0.61;staccato",
+          "snare": "C4/8@0.42 r/8 C4/8@0.42 C4/8@0.44 r/8 C4/8@0.27",
+          "drum": "C4/8@0.52 r/8 r/8 C4/8@0.33 r/4",
+          "bar": "Db"
+        },
+        {
+          "flute": "Eb5/4.@0.78 r/4.",
+          "trombone": "r/4. Ab3/8@0.51;(1 Bb3/8@0.6 C4/8@0.58;1)",
+          "trumpets": "r/4 C4+Eb4/8@0.52;staccato r/8 C4+Eb4/8@0.55;staccato C4+Eb4/8@0.51;staccato",
+          "tuba": "C2/4.@0.7;staccato Eb2/4.@0.63;staccato",
+          "snare": "C4/8@0.45 r/8 C4/8@0.26 C4/8@0.42 C4/8@0.27 C4/8@0.27",
+          "drum": "C4/8@0.54 r/8 r/8 C4/8@0.34 r/4",
+          "bar": "Ab/C"
+        },
+        {
+          "flute": "Db5/4@0.69;staccato F5/8@0.7;staccato Bb5/4@0.69;(1 Ab5/8@0.74;1)",
+          "trumpets": "r/4 Db4+F4/8@0.55;staccato r/4 Db4+F4/8@0.51;staccato",
+          "tuba": "Bb1/4.@0.72;staccato F2/4.@0.64;staccato",
+          "snare": "C4/8@0.42 r/8 C4/8@0.42 C4/8@0.42 r/8 C4/8@0.27",
+          "drum": "C4/8@0.54 r/8 r/8 C4/8@0.31 r/4",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "G5/4@0.85;(1 F5/8@0.83;1) Eb5/4@0.78;staccato G5/8@0.77;staccato",
+          "trumpets": "r/4 Bb3+Eb4/8@0.58;staccato r/4 Bb3+Eb4/8@0.52;staccato",
+          "tuba": "Eb2/4.@0.73;staccato Bb1/4.@0.67;staccato",
+          "snare": "C4/8@0.44 r/8 C4/8@0.24 C4/8@0.42 C4/8@0.27 C4/8@0.26",
+          "drum": "C4/8@0.54 r/8 r/8 C4/8@0.34 r/4",
+          "bar": "Eb"
+        },
+        {
+          "flute": "Ab5/4@0.82;(1 F5/8@0.77;1) D5/4@0.72;(1 F5/8@0.73;1)",
+          "trumpets": "r/4 Ab3+D4/8@0.55;staccato r/4 Ab3+D4/8@0.49;staccato",
+          "tuba": "Bb1/4.@0.74;staccato D2/4.@0.64;staccato",
+          "snare": "C4/8@0.45 r/8 C4/8@0.43 C4/8@0.43 r/8 C4/8@0.24",
+          "drum": "C4/8@0.53 r/8 r/8 C4/8@0.32 r/4",
+          "bar": "Bb7"
+        },
+        {
+          "flute": "Eb5/4.@0.77 F5/8@0.68;(1 G5/8@0.75 Bb5/8@0.69;1)",
+          "trombone": "Bb3/4@0.63;(1 Ab3/8@0.61;1) G3/4@0.57;(1 F3/8@0.57;1)",
+          "trumpets": "r/4 G3+Bb3/8@0.51;staccato r/8 G3+Bb3/8@0.52;staccato G3+Bb3/8@0.47;staccato",
+          "tuba": "Eb2/4@0.73 D2/8@0.67;staccato Db2/4@0.63 Bb1/8@0.64;staccato",
+          "snare": "C4/8@0.62 C4/8@0.24 C4/8@0.27 C4/8@0.62 C4/8@0.26 C4/8@0.28",
+          "drum": "C4/8@0.53 r/8 r/8 C4/8@0.32 r/4",
+          "bar": "Eb7"
+        },
+        {
+          "flute": "Eb5/4@0.71;staccato Eb5/8@0.7;staccato C5/4@0.69;staccato Eb5/8@0.7;staccato",
+          "trombone": "C3/2.@0.54",
+          "trumpets": "r/4 C4+Eb4/8@0.5;staccato r/4 C4+Eb4/8@0.47;staccato",
+          "tuba": "Ab1/4.@0.7;staccato Eb2/4.@0.63;staccato",
+          "snare": "C4/8@0.43 r/8 C4/8@0.44 C4/8@0.42 r/8 C4/8@0.27",
+          "drum": "C4/8@0.54 r/8 r/8 C4/8@0.31 r/4",
+          "cymbal": "C4/8@0.67 r/8 r/4 r/4",
+          "bar": "Ab"
+        },
+        {
+          "flute": "Ab5/4.@0.8 G5/8@0.75;(1 F5/8@0.78 Eb5/8@0.75;1)",
+          "trombone": "Eb3/4.@0.59;(1 C3/4.@0.49;1)",
+          "trumpets": "r/4 C4+Eb4/8@0.53;staccato r/8 C4+Eb4/8@0.53;staccato C4+Eb4/8@0.49;staccato",
+          "tuba": "Ab1/4.@0.7;staccato Eb2/4.@0.63;staccato",
+          "snare": "C4/8@0.43 r/8 C4/8@0.26 C4/8@0.43 C4/8@0.27 C4/8@0.25",
+          "drum": "C4/8@0.55 r/8 r/8 C4/8@0.33 r/4",
+          "bar": "Ab"
+        },
+        {
+          "flute": "F5/4@0.87;staccato F5/8@0.86;staccato Ab5/4@0.83;staccato Db6/8@0.84;staccato",
+          "trombone": "F3/4.@0.6;(1 Ab3/4.@0.51;1)",
+          "trumpets": "r/4 Db4+F4/8@0.56;staccato r/4 Db4+F4/8@0.54;staccato",
+          "tuba": "Db2/4.@0.73;staccato Ab1/4.@0.64;staccato",
+          "snare": "C4/8@0.43 r/8 C4/8@0.44 C4/8@0.42 r/8 C4/8@0.26",
+          "drum": "C4/8@0.53 r/8 r/8 C4/8@0.31 r/4",
+          "bar": "Db"
+        },
+        {
+          "flute": "C6/4.@0.95 A5/4.@0.87",
+          "trombone": "A3/4.@0.62;(1 C4/4.@0.56;1)",
+          "trumpets": "r/4 C4+Eb4/8@0.59;staccato r/4 C4+Eb4/8@0.56;staccato",
+          "tuba": "A1/4.@0.76;staccato F2/4.@0.66;staccato",
+          "snare": "C4/8@0.44 r/8 C4/8@0.25 C4/8@0.44 C4/8@0.26 C4/8@0.26",
+          "drum": "C4/8@0.53 r/8 r/8 C4/8@0.33 r/4",
+          "bar": "F7/A"
+        },
+        {
+          "flute": "Bb5/4@0.86;(1 Ab5/8@0.81;1) F5/4@0.78;(1 Db5/8@0.78;1)",
+          "trombone": "Db4/4.@0.64;(1 Bb3/4.@0.59;1)",
+          "trumpets": "r/4 Db4+F4/8@0.62;staccato r/4 Db4+F4/8@0.57;staccato",
+          "tuba": "Bb1/4.@0.76;staccato F2/4.@0.69;staccato",
+          "snare": "C4/8@0.44 r/8 C4/8@0.42 C4/8@0.42 r/8 C4/8@0.27",
+          "drum": "C4/8@0.54 r/8 r/8 C4/8@0.32 r/4",
+          "bar": "Bbm"
+        },
+        {
+          "flute": "C5/4@0.89;staccato Eb5/8@0.86;staccato Ab5/4@0.83;staccato C6/8@0.83;staccato",
+          "trombone": "Eb3/4.@0.66;(1 Ab3/4.@0.58;1)",
+          "trumpets": "r/4 C4+Eb4/8@0.62;staccato r/4 C4+Eb4/8@0.57;staccato",
+          "tuba": "Eb2/4.@0.77;staccato C2/4.@0.69;staccato",
+          "snare": "C4/8@0.42 r/8 C4/8@0.26 C4/8@0.42 C4/8@0.27 C4/8@0.26",
+          "drum": "C4/8@0.54 r/8 r/8 C4/8@0.33 r/4",
+          "bar": "Ab/Eb"
+        },
+        {
+          "flute": "Bb5/4@0.89;(1 G5/8@0.87;1) Eb5/4@0.81;(1 G5/8@0.81;1)",
+          "trombone": "G3/4.@0.66;(1 Db3/4.@0.56;1)",
+          "trumpets": "r/4 Bb3+Db4/8@0.62;staccato r/8 Bb3+Db4/8@0.62;staccato Bb3+Db4/8@0.58;staccato",
+          "tuba": "Eb2/4.@0.78;staccato Eb2/4.@0.68;staccato",
+          "snare": "C4/8@0.42 r/8 C4/8@0.24 C4/8@0.44 C4/8@0.25 C4/8@0.25",
+          "drum": "C4/8@0.53 r/8 r/8 C4/8@0.32 r/4",
+          "bar": "Eb7"
+        },
+        {
+          "flute": "Ab5/4.@0.84 r/4.",
+          "trombone": "C3/4@0.63;staccato C3/8@0.6;staccato Ab3/4.@0.55",
+          "trumpets": "Ab3+C4/4@0.64;staccato Ab3+C4/8@0.63;staccato Ab3+C4/4.@0.56",
+          "tuba": "Ab1/4@0.77 Eb2/8@0.71;staccato Ab1/4.@0.67",
+          "snare": "C4/8@0.6 r/8 C4/8@0.42 C4/8@0.62 r/4",
+          "drum": "C4/8@0.53 r/8 r/8 C4/8@0.33 r/4",
+          "cymbal": "r/4 r/8 C4/8@0.5 r/4",
+          "bar": "Ab"
+        }
+      ]
+    },
+    {
+      "id": "lawn",
+      "name": "On the lawn: trombone, in D flat",
+      "bars": [
+        {
+          "trombone": "F3/4.@0.66;(1 Ab3/4.@0.59;1)",
+          "trumpets": "r/4 Ab4+Db5/8@0.38;staccato r/4.",
+          "tuba": "Db2/4.@0.59;staccato Ab1/4.@0.52;staccato",
+          "snare": "C4/8@0.23 r/8 C4/8@0.22 C4/8@0.21 r/4",
+          "drum": "C4/8@0.48 r/8 r/4 r/4",
+          "bar": "Db"
+        },
+        {
+          "trombone": "Db4/4.@0.73;(1 C4/8@0.69 Bb3/8@0.74 Ab3/8@0.71;1)",
+          "trumpets": "r/4 Ab4+Db5/8@0.39;staccato r/4 Ab4+Db5/8@0.37;staccato",
+          "tuba": "Db2/4.@0.59;staccato Ab1/4.@0.52;staccato",
+          "snare": "C4/8@0.23 r/8 C4/8@0.22 C4/8@0.21 r/8 C4/8@0.22",
+          "drum": "C4/8@0.48 r/8 r/4 r/4",
+          "bar": "Db"
+        },
+        {
+          "trombone": "Bb3/4.@0.81;(1 Db4/4.@0.73;1)",
+          "trumpets": "r/4 Bb4+Db5/8@0.42;staccato r/4.",
+          "tuba": "Gb1/4.@0.61;staccato Db2/4.@0.53;staccato",
+          "snare": "C4/8@0.21 r/8 C4/8@0.2 C4/8@0.22 r/4",
+          "drum": "C4/8@0.47 r/8 r/4 r/4",
+          "bar": "Gb"
+        },
+        {
+          "flute": "r/8 F5/8@0.48;(1 Ab5/8@0.54 Db6/8@0.54 Ab5/8@0.6 F5/8@0.56;1)",
+          "trombone": "Ab3/2.@0.76",
+          "trumpets": "r/4 Ab4+Db5/8@0.45;staccato r/4 Ab4+Db5/8@0.41;staccato",
+          "tuba": "F1/4.@0.61;staccato Ab1/4.@0.56;staccato",
+          "snare": "C4/8@0.23 r/8 C4/8@0.2 C4/8@0.21 r/8 C4/8@0.22",
+          "drum": "C4/8@0.47 r/8 r/4 r/4",
+          "bar": "Db/F"
+        },
+        {
+          "trombone": "Gb3/4.@0.68;(1 Bb3/4.@0.62;1)",
+          "trumpets": "r/4 Bb4+Db5/8@0.46;staccato r/4.",
+          "tuba": "Eb2/4.@0.66;staccato Bb1/4.@0.56;staccato",
+          "snare": "C4/8@0.2 r/8 C4/8@0.21 C4/8@0.22 r/4",
+          "drum": "C4/8@0.5 r/8 r/4 r/4",
+          "bar": "Ebm7"
+        },
+        {
+          "trombone": "C4/4.@0.77;(1 Bb3/4@0.72 Ab3/8@0.71;1)",
+          "trumpets": "r/4 Gb4+C5/8@0.47;staccato r/4 Gb4+C5/8@0.42;staccato",
+          "tuba": "Ab1/4.@0.65;staccato Eb2/4.@0.58;staccato",
+          "snare": "C4/8@0.21 r/8 C4/8@0.22 C4/8@0.23 r/8 C4/8@0.23",
+          "drum": "C4/8@0.49 r/8 r/4 r/4",
+          "bar": "Ab7"
+        },
+        {
+          "trombone": "Gb3/4.@0.78;(1 Eb3/4.@0.66;1)",
+          "trumpets": "r/4 Gb4+C5/8@0.43;staccato r/4.",
+          "tuba": "Ab1/4.@0.68;staccato C2/4.@0.58;staccato",
+          "snare": "C4/8@0.2 r/8 C4/8@0.22 C4/8@0.21 r/4",
+          "drum": "C4/8@0.47 r/8 r/4 r/4",
+          "bar": "Ab7"
+        },
+        {
+          "flute": "r/8 Ab5/8@0.49;(1 Gb5/8@0.53 F5/8@0.51 Eb5/8@0.58 Db5/8@0.55;1)",
+          "trombone": "F3/2.@0.69",
+          "trumpets": "r/4 F4+Db5/8@0.43;staccato r/4 F4+Db5/8@0.37;staccato",
+          "tuba": "Db2/4.@0.67;staccato Ab1/4.@0.6;staccato",
+          "snare": "C4/8@0.21 r/8 C4/8@0.22 C4/8@0.2 r/8 C4/8@0.22",
+          "drum": "C4/8@0.5 r/8 r/4 r/4",
+          "bar": "Db"
+        },
+        {
+          "flute": "r/4 Ab5/8@0.53;staccato r/4 Ab5/8@0.49;staccato",
+          "trombone": "F3/4.@0.69;(1 Ab3/4.@0.67;1)",
+          "trumpets": "r/4 F4+Ab4/8@0.44;staccato r/4 F4+Ab4/8@0.38;staccato",
+          "tuba": "Db2/4.@0.7;staccato Ab1/4.@0.63;staccato",
+          "snare": "C4/8@0.38 r/8 C4/8@0.21 C4/8@0.35 r/8 C4/8@0.23",
+          "drum": "C4/8@0.49 r/8 r/8 C4/8@0.29 r/4",
+          "bar": "Db"
+        },
+        {
+          "flute": "r/4 Ab5/8@0.57;staccato Bb5/8@0.53;(1 Ab5/8@0.56 Gb5/8@0.54;1)",
+          "trombone": "Db4/4.@0.79;(1 Eb4/8@0.77 Db4/8@0.83 Cb4/8@0.79;1)",
+          "trumpets": "r/4 F4+Cb5/8@0.45;staccato r/4 F4+Cb5/8@0.42;staccato",
+          "tuba": "F2/4.@0.71;staccato Db2/4.@0.64;staccato",
+          "snare": "C4/8@0.36 r/8 C4/8@0.21 C4/8@0.36 C4/8@0.23 C4/8@0.22",
+          "drum": "C4/8@0.46 r/8 r/8 C4/8@0.28 r/4",
+          "bar": "Db7/F"
+        },
+        {
+          "flute": "Db6/2.@0.62",
+          "trombone": "Bb3/4.@0.89;(1 Gb4/4.@0.83;1)",
+          "trumpets": "r/4 Gb4+Bb4/8@0.48;staccato r/4 Gb4+Bb4/8@0.46;staccato",
+          "tuba": "Gb1/4.@0.73;staccato Bb1/4.@0.65;staccato",
+          "snare": "C4/8@0.36 r/8 C4/8@0.21 C4/8@0.36 r/8 C4/8@0.21",
+          "drum": "C4/8@0.49 r/8 r/8 C4/8@0.28 r/4",
+          "bar": "Gb"
+        },
+        {
+          "flute": "Db6/4.@0.67;(1 Eb6/4.@0.59;1)",
+          "trombone": "Eb4/4.@0.93;(1 A3/4.@0.83;1)",
+          "trumpets": "r/4 Gb4+A4/8@0.51;staccato r/4 Gb4+A4/8@0.48;staccato",
+          "tuba": "Gb1/4.@0.72;staccato A1/4.@0.65;staccato",
+          "snare": "C4/8@0.34 r/8 C4/8@0.2 C4/8@0.37 C4/8@0.21 C4/8@0.22",
+          "drum": "C4/8@0.47 r/8 r/8 C4/8@0.28 r/4",
+          "bar": "Gbm6"
+        },
+        {
+          "flute": "r/8 Ab5/8@0.63;(1 Db6/8@0.68 F6/4@0.62 Db6/8@0.64;1)",
+          "trombone": "Ab3/4.@0.87;(1 F4/4.@0.78;1)",
+          "trumpets": "r/4 F4+Ab4/8@0.53;staccato r/4 F4+Ab4/8@0.52;staccato",
+          "tuba": "Ab1/4.@0.73;staccato Db2/4.@0.65;staccato",
+          "snare": "C4/8@0.36 r/8 C4/8@0.22 C4/8@0.37 r/8 C4/8@0.2",
+          "drum": "C4/8@0.47 r/8 r/8 C4/8@0.27 r/4",
+          "bar": "Db/Ab"
+        },
+        {
+          "flute": "D6/4.@0.73;(1 Bb5/4.@0.64;1)",
+          "trombone": "D4/4.@0.87;(1 Bb3/4.@0.77;1)",
+          "trumpets": "r/4 F4+Ab4/8@0.57;staccato r/4 F4+Ab4/8@0.51;staccato",
+          "tuba": "Bb1/4.@0.73;staccato F2/4.@0.67;staccato",
+          "snare": "C4/8@0.38 r/8 C4/8@0.21 C4/8@0.37 C4/8@0.23 C4/8@0.21",
+          "drum": "C4/8@0.49 r/8 r/8 C4/8@0.28 r/4",
+          "bar": "Bb7"
+        },
+        {
+          "flute": "Bb5/4@0.75;(1 Gb5/8@0.71;1) Ab5/4@0.66;(1 C6/8@0.67;1)",
+          "trombone": "Gb3/4@0.82;(1 Bb3/8@0.76;1) C4/4@0.71;(1 Ab3/8@0.69;1)",
+          "trumpets": "r/4 Gb4+Bb4/8@0.56;staccato r/4 Gb4+Bb4/8@0.53;staccato",
+          "tuba": "Eb2/4.@0.75;staccato Ab1/4.@0.66;staccato",
+          "snare": "C4/8@0.35 r/8 C4/8@0.21 C4/8@0.35 C4/8@0.21 C4/8@0.2",
+          "drum": "C4/8@0.48 r/8 r/8 C4/8@0.3 r/4",
+          "bar": "Ebm7 Ab7@3"
+        },
+        {
+          "flute": "Db6/4@0.72;staccato Eb5/8@0.72;staccato Eb5/8@0.68;(1 F5/8@0.7 G5/8@0.65;1)",
+          "trombone": "Db4/4.@0.77 r/4.",
+          "trumpets": "F4+Ab4/4@0.58;staccato r/8 G4+Bb4/4.@0.53",
+          "tuba": "Db2/4@0.75 r/8 Eb2/4.@0.68;staccato",
+          "snare": "C4/8@0.37 r/8 r/8 C4/8@0.51 C4/8@0.5 C4/8@0.5",
+          "drum": "C4/8@0.47 r/8 r/8 C4/8@0.48 r/4",
+          "bar": "Db Eb7@3"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Everyone, hats up",
+      "bars": [
+        {
+          "flute": "Eb5/4@0.76;staccato Eb5/8@0.74;staccato C5/4@0.7;staccato Eb5/8@0.72;staccato",
+          "trombone": "C3/2.@0.61",
+          "trumpets": "r/4 C4+Eb4/8@0.52;staccato r/4 C4+Eb4/8@0.51;staccato",
+          "tuba": "Ab1/4.@0.72;staccato Eb2/4.@0.65;staccato",
+          "snare": "C4/8@0.52 r/8 C4/8@0.52 C4/8@0.5 r/8 C4/8@0.3",
+          "drum": "C4/8@0.73 r/8 r/8 C4/8@0.52 r/4",
+          "cymbal": "C4/8@0.66 r/8 r/4 r/4",
+          "bar": "Ab"
+        },
+        {
+          "flute": "Ab5/4.@0.83 G5/8@0.78;(1 F5/8@0.85 Eb5/8@0.82;1)",
+          "trombone": "Eb3/4.@0.63;(1 C4/4.@0.55;1)",
+          "trumpets": "r/4 C4+Eb4/8@0.57;staccato r/8 C4+Eb4/8@0.56;staccato C4+Eb4/8@0.51;staccato",
+          "tuba": "Ab1/4.@0.75;staccato Eb2/4.@0.66;staccato",
+          "snare": "C4/8@0.5 r/8 C4/8@0.29 C4/8@0.53 C4/8@0.3 C4/8@0.32",
+          "drum": "C4/8@0.73 r/8 r/8 C4/8@0.5 r/4",
+          "bar": "Ab"
+        },
+        {
+          "flute": "F5/4@0.86;staccato F5/8@0.84;staccato Db5/4@0.79;staccato F5/8@0.77;staccato",
+          "trombone": "Ab3/4.@0.65;(1 F3/4.@0.57;1)",
+          "trumpets": "r/4 Db4+F4/8@0.57;staccato r/4 Db4+F4/8@0.55;staccato",
+          "tuba": "Db2/4.@0.77;staccato Ab1/4.@0.67;staccato",
+          "snare": "C4/8@0.52 r/8 C4/8@0.52 C4/8@0.5 r/8 C4/8@0.31",
+          "drum": "C4/8@0.72 r/8 r/8 C4/8@0.5 r/4",
+          "bar": "Db"
+        },
+        {
+          "flute": "Eb5/4.@0.84 Ab5/8@0.76;(1 Bb5/8@0.8 C6/8@0.74;1)",
+          "trombone": "Eb3/4@0.65;(1 Ab3/8@0.62;1) C4/4@0.59;(1 Ab3/8@0.59;1)",
+          "trumpets": "r/4 C4+Eb4/8@0.61;staccato r/8 C4+Eb4/8@0.62;staccato C4+Eb4/8@0.56;staccato",
+          "tuba": "C2/4.@0.77;staccato Eb2/4.@0.71;staccato",
+          "snare": "C4/8@0.52 r/8 C4/8@0.31 C4/8@0.53 C4/8@0.3 C4/8@0.29",
+          "drum": "C4/8@0.73 r/8 r/8 C4/8@0.5 r/4",
+          "bar": "Ab/C"
+        },
+        {
+          "flute": "Db6/4@0.79;(1 Bb5/8@0.78;1) F5/4@0.76;(1 Ab5/8@0.79;1)",
+          "trombone": "Db4/4.@0.66;(1 Bb3/4.@0.58;1)",
+          "trumpets": "r/4 Db4+F4/8@0.61;staccato r/4 Db4+F4/8@0.59;staccato",
+          "tuba": "Bb1/4.@0.78;staccato F2/4.@0.73;staccato",
+          "snare": "C4/8@0.49 r/8 C4/8@0.51 C4/8@0.5 r/8 C4/8@0.31",
+          "drum": "C4/8@0.72 r/8 r/8 C4/8@0.51 r/4",
+          "cymbal": "C4/8@0.67 r/8 r/4 r/4",
+          "bar": "Bbm7"
+        },
+        {
+          "flute": "G5/4@0.88;(1 F5/8@0.84;1) Eb5/4@0.8;staccato G5/8@0.77;staccato",
+          "trombone": "G3/4.@0.7;(1 Bb3/4.@0.62;1)",
+          "trumpets": "r/4 Bb3+Eb4/8@0.64;staccato r/8 Bb3+Eb4/8@0.62;staccato Bb3+Eb4/8@0.56;staccato",
+          "tuba": "Eb2/4.@0.81;staccato Bb1/4.@0.71;staccato",
+          "snare": "C4/8@0.5 r/8 C4/8@0.3 C4/8@0.5 C4/8@0.3 C4/8@0.32",
+          "drum": "C4/8@0.72 r/8 r/8 C4/8@0.5 r/4",
+          "bar": "Eb"
+        },
+        {
+          "flute": "Ab5/4@0.86;(1 F5/8@0.81;1) D5/4@0.77;(1 F5/8@0.78;1)",
+          "trombone": "Ab3/4.@0.69;(1 F3/4.@0.62;1)",
+          "trumpets": "r/4 Ab3+D4/8@0.59;staccato r/4 Ab3+D4/8@0.57;staccato",
+          "tuba": "Bb1/4.@0.78;staccato D2/4.@0.68;staccato",
+          "snare": "C4/8@0.5 r/8 C4/8@0.51 C4/8@0.52 r/8 C4/8@0.32",
+          "drum": "C4/8@0.71 r/8 r/8 C4/8@0.52 r/4",
+          "bar": "Bb7"
+        },
+        {
+          "flute": "Eb5/4.@0.83 F5/8@0.74;(1 G5/8@0.79 Bb5/8@0.75;1)",
+          "trombone": "G3/8@0.72;(1 Ab3/8@0.64 Bb3/8@0.67;1) Db4/4.@0.66",
+          "trumpets": "r/4 G3+Bb3/8@0.6;staccato r/8 G3+Bb3/8@0.59;staccato G3+Bb3/8@0.56;staccato",
+          "tuba": "Eb2/4@0.77 D2/8@0.72;staccato Db2/4@0.66 Bb1/8@0.66;staccato",
+          "snare": "C4/8@0.72 C4/8@0.32 C4/8@0.32 C4/8@0.73 C4/8@0.31 C4/8@0.32",
+          "drum": "C4/8@0.71 r/8 r/8 C4/8@0.51 r/4",
+          "bar": "Eb7"
+        },
+        {
+          "flute": "Eb5/4@0.8;staccato Eb5/8@0.78;staccato C5/4@0.73;staccato Eb5/8@0.78;staccato",
+          "trombone": "C4/2.@0.73",
+          "trumpets": "r/4 Ab4+C5/8@0.62;staccato r/4 Ab4+C5/8@0.6;staccato",
+          "tuba": "Ab1/4.@0.74;staccato Eb2/4.@0.66;staccato",
+          "snare": "C4/8@0.5 r/8 C4/8@0.5 C4/8@0.51 r/8 C4/8@0.31",
+          "drum": "C4/8@0.74 r/8 r/8 C4/8@0.5 r/4",
+          "cymbal": "C4/8@0.68 r/8 r/4 r/4",
+          "bar": "Ab"
+        },
+        {
+          "flute": "Ab5/4.@0.86 Bb5/8@0.81;(1 C6/8@0.86 Eb6/8@0.82;1)",
+          "trombone": "Eb4/4.@0.75;(1 Gb4/4.@0.66;1)",
+          "trumpets": "r/4 Gb4+C5/8@0.65;staccato r/8 Gb4+C5/8@0.66;staccato Gb4+C5/8@0.63;staccato",
+          "tuba": "C2/4.@0.76;staccato Gb2/4.@0.69;staccato",
+          "snare": "C4/8@0.52 r/8 C4/8@0.29 C4/8@0.53 C4/8@0.3 C4/8@0.29",
+          "drum": "C4/8@0.71 r/8 r/8 C4/8@0.5 r/4",
+          "bar": "Ab7/C"
+        },
+        {
+          "flute": "F6/4@0.92;staccato F6/8@0.91;staccato Db6/4@0.89;staccato F6/8@0.91;staccato",
+          "trombone": "F4/2.@0.77",
+          "trumpets": "r/4 F4+Db5/8@0.69;staccato r/4 F4+Db5/8@0.66;staccato",
+          "tuba": "Db2/4.@0.8;staccato Ab1/4.@0.72;staccato",
+          "snare": "C4/8@0.51 r/8 C4/8@0.5 C4/8@0.52 r/8 C4/8@0.3",
+          "drum": "C4/8@0.72 r/8 r/8 C4/8@0.51 r/4",
+          "cymbal": "C4/8@0.7 r/8 r/4 r/4",
+          "bar": "Db"
+        },
+        {
+          "flute": "F6/4.@0.98;(1 D6/4@0.9 Cb6/8@0.92;1)",
+          "trombone": "F4/4.@0.78;(1 Ab3/4.@0.69;1)",
+          "trumpets": "r/4 F4+Cb5/8@0.71;staccato r/8 F4+Cb5/8@0.72;staccato F4+Cb5/8@0.69;staccato",
+          "tuba": "D2/4.@0.79;staccato F2/4.@0.72;staccato",
+          "snare": "C4/8@0.52 r/8 C4/8@0.3 C4/8@0.53 C4/8@0.32 C4/8@0.31",
+          "drum": "C4/8@0.74 r/8 r/8 C4/8@0.5 r/4",
+          "bar": "Ddim7"
+        },
+        {
+          "flute": "C6/4@0.97;(1 Ab5/8@0.92;1) Eb6/4@0.87;staccato C6/8@0.9;staccato",
+          "trombone": "C4/4.@0.76;(1 Eb4/4.@0.7;1)",
+          "trumpets": "r/4 Ab4+C5/8@0.76;staccato r/4 Ab4+C5/8@0.71;staccato",
+          "tuba": "Eb2/4.@0.83;staccato C2/4.@0.77;staccato",
+          "snare": "C4/8@0.51 r/8 C4/8@0.51 C4/8@0.5 r/8 C4/8@0.32",
+          "drum": "C4/8@0.71 r/8 r/8 C4/8@0.52 r/4",
+          "cymbal": "C4/8@0.68 r/8 r/4 r/4",
+          "bar": "Ab/Eb"
+        },
+        {
+          "flute": "A5/4@0.98;(1 C6/8@0.94;1) Eb6/4@0.91;(1 C6/8@0.89;1)",
+          "trombone": "C4/4.@0.76;(1 A3/4.@0.68;1)",
+          "trumpets": "r/4 Ab4+C5/8@0.76;staccato r/4 Ab4+C5/8@0.74;staccato",
+          "tuba": "F2/4.@0.86;staccato A1/4.@0.76;staccato",
+          "snare": "C4/8@0.52 r/8 C4/8@0.3 C4/8@0.52 C4/8@0.32 C4/8@0.29",
+          "drum": "C4/8@0.71 r/8 r/8 C4/8@0.51 r/4",
+          "bar": "F7"
+        },
+        {
+          "flute": "Db6/4@0.95;(1 Bb5/8@0.93;1) G5/4@0.87;(1 Bb5/8@0.85;1)",
+          "trombone": "F3/4@0.77;(1 Ab3/8@0.72;1) Bb3/4@0.66;(1 G3/8@0.68;1)",
+          "trumpets": "r/4 G4+Bb4/8@0.77;staccato r/8 G4+Bb4/8@0.76;staccato G4+Bb4/8@0.73;staccato",
+          "tuba": "Bb1/4.@0.84;staccato Eb2/4.@0.74;staccato",
+          "snare": "C4/8@0.52 C4/8@0.32 C4/8@0.3 C4/8@0.53 C4/8@0.32 C4/8@0.31",
+          "drum": "C4/8@0.71 r/8 r/8 C4/8@0.5 r/4",
+          "bar": "Bbm7 Eb7@3"
+        },
+        {
+          "flute": "Ab5/4.@0.9 r/4.",
+          "trombone": "Ab3/4.@0.75 r/4.",
+          "trumpets": "Ab4+C5/4@0.82;staccato Ab4+C5/8@0.77;staccato Ab4+C5/4.@0.73",
+          "tuba": "Ab1/4@0.82 Eb2/8@0.78;staccato Ab1/4.@0.73",
+          "snare": "C4/8@0.72 r/8 C4/8@0.5 C4/8@0.74 r/4",
+          "drum": "C4/8@0.71 r/8 r/8 C4/8@0.53 r/4",
+          "cymbal": "C4/8@0.67 r/8 r/8 C4/8@0.47 r/4",
+          "bar": "Ab"
+        }
+      ]
+    },
+    {
+      "id": "button",
+      "name": "Last chord",
+      "bars": [
+        {
+          "flute": "Eb5/8@0.9;(1 Ab5/8@0.8 C6/8@0.85;1) Eb6/4@0.81;(1 C6/8@0.84;1)",
+          "trombone": "C4/4.@0.73 Ab3/4.@0.68",
+          "trumpets": "Ab4+C5/4@0.76;staccato r/8 Ab4+C5/4@0.7;staccato r/8",
+          "tuba": "C2/4.@0.82;staccato Ab1/4.@0.74;staccato",
+          "snare": "C4/8@0.54 C4/8@0.34 C4/8@0.31 C4/8@0.55 C4/8@0.31 C4/8@0.32",
+          "drum": "C4/8@0.81 r/8 r/8 C4/8@0.59 r/4",
+          "bar": "Ab/C"
+        },
+        {
+          "flute": "Db6/4@0.93;(1 Bb5/8@0.89;1) G5/8@0.85;(1 Ab5/8@0.91 Bb5/8@0.87;1)",
+          "trombone": "F3/4.@0.79 G3/8@0.71;(1 Bb3/8@0.79 Db4/8@0.74;1)",
+          "trumpets": "F4+Db5/4@0.82;staccato r/8 G4+Db5/4.@0.75",
+          "tuba": "Db2/4.@0.83;staccato Eb2/4.@0.77;staccato",
+          "snare": "C4/8@0.54 C4/8@0.31 C4/8@0.32 C4/8@0.78 C4/8@0.33 C4/8@0.33",
+          "drum": "C4/8@0.81 r/8 r/8 C4/8@0.56 r/4",
+          "bar": "Db Eb7@3"
+        },
+        {
+          "flute": "Ab5/4@0.97;staccato Eb5/8@0.93;staccato Ab5/4@0.89;staccato C6/8@0.89;staccato",
+          "trombone": "C4/4@0.84;staccato C4/8@0.79;staccato C4/4@0.75;staccato Eb4/8@0.76;staccato",
+          "trumpets": "Ab4+C5/4@0.87;staccato Ab4+C5/8@0.84;staccato Ab4+C5/4@0.82;staccato Ab4+Eb5/8@0.82;staccato",
+          "tuba": "Ab1/4@0.86;staccato Ab1/8@0.83;staccato Ab1/4@0.79;staccato Eb2/8@0.83;staccato",
+          "snare": "C4/8@0.76 r/8 C4/8@0.53 C4/8@0.76 r/8 C4/8@0.54",
+          "drum": "C4/8@0.8 r/8 C4/8@0.56 C4/8@0.81 r/8 C4/8@0.58",
+          "bar": "Ab"
+        },
+        {
+          "flute": "Ab6/4@0.98;accent r/8 r/4.",
+          "trombone": "C4/4@0.86;accent r/8 r/4.",
+          "trumpets": "Ab4+C5/4@0.92;accent r/8 r/4.",
+          "tuba": "Ab1/4@0.9;accent r/8 r/4.",
+          "snare": "C4/8@0.78 r/8 r/4 r/4",
+          "drum": "C4/8@0.82 r/8 r/4 r/4",
+          "cymbal": "C4/8@0.73 r/8 r/4 r/4",
+          "bar": "Ab"
+        }
+      ]
+    }
+  ]
+}

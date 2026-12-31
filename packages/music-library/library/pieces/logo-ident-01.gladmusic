@@ -1,0 +1,49 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "synth": 1,
+  "meta": {
+    "title": "Lamp Left On",
+    "authors": [{"name": "Claude Opus 5.6 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 84, "key": "F major", "timeSig": [4, 4]},
+  "seed": 85057,
+  "form": ["a"],
+  "tracks": [
+    {"id": "mel", "name": "Main melody, electric piano", "kind": "notes", "instrument": {"preset": "epiano", "params": {"index": 1.4, "decay": 0.9, "release": 0.5}}, "mix": {"gainDb": 3.081, "pan": 0, "reverbSend": 0.3, "mute": false, "solo": false}},
+    {"id": "cello", "name": "Cello", "kind": "notes", "instrument": {"preset": "cello", "params": {"brightness": 0.4}}, "mix": {"gainDb": 8.681, "pan": -0.25, "reverbSend": 0.32, "mute": false, "solo": false}},
+    {"id": "str", "name": "Soft strings", "kind": "notes", "instrument": {"preset": "stringSection", "params": {"brightness": 0.3, "release": 0.9}}, "mix": {"gainDb": 1.11, "pan": 0.15, "reverbSend": 0.4, "mute": false, "solo": false}},
+    {"id": "bell", "name": "Celesta echo", "kind": "notes", "instrument": {"preset": "celesta", "params": {"brightness": 0.4, "decay": 1.6}}, "mix": {"gainDb": 7.84, "pan": 0.35, "reverbSend": 0.45, "mute": false, "solo": false}},
+    {"id": "bass", "name": "Bass", "kind": "notes", "instrument": {"preset": "fingerBass", "params": {"brightness": 0.2, "damping": 0.2}}, "mix": {"gainDb": 4.887, "pan": 0, "reverbSend": 0.05, "mute": false, "solo": false}}
+  ],
+  "master": {
+    "reverb": {"decay": 1.9, "preDelayMs": 18, "damping": 0.55, "wet": 0.26},
+    "driveDb": 1,
+    "gainDb": -0.7,
+    "limiter": true,
+    "compression": 0.5
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "Ident",
+      "bars": [
+        {
+          "mel": "r/4 F5/8@0.6 D5/8@0.63 G5/4.@0.71 F5/8@0.6",
+          "cello": "D4/2@0.47;(1 C4/4@0.62 Bb3/4@0.6;1)",
+          "str": "F3+A3+C4/2@0.4 F3+G3+Bb3/2@0.48",
+          "bass": "Bb1/2@0.6 C2/4.@0.6 C2/8@0.5",
+          "bar": "Bbmaj9 C9sus4@3"
+        },
+        {
+          "mel": "A5/1@0.74 v2: r/8 C5+F5/2..@0.42",
+          "cello": "A3/1@0.55",
+          "str": "F3+A3+C4+G4/1@0.45",
+          "bell": "r/4 C6/8@0.47 F6/8@0.42 G6/2@0.43",
+          "bass": "F2/1@0.66",
+          "bar": "Fadd9"
+        }
+      ]
+    }
+  ]
+}
