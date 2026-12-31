@@ -1,0 +1,489 @@
+{
+  "format": "gladmusic",
+  "schema": 2,
+  "minor": 1,
+  "synth": 1,
+  "meta": {
+    "title": "Saturday Suspenders",
+    "authors": [{"name": "Claude Opus 5.6 medium", "role": "composer"}]
+  },
+  "global": {"bpm": 90, "key": "Bb major", "timeSig": [2, 4]},
+  "seed": 311201,
+  "form": ["i", "a", "b", "c", "d"],
+  "tracks": [
+    {"id": "rh", "name": "Main melody: piano, right hand", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.62, "release": 0.12}}, "mix": {"gainDb": 0.877, "pan": 0.12, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "treble", "part": "pno"},
+    {"id": "inner", "name": "Piano, inner voice", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.4}}, "mix": {"gainDb": 2.477, "pan": 0.04, "reverbSend": 0.16, "mute": false, "solo": false}, "clef": "treble", "part": "pno"},
+    {"id": "pah", "name": "Piano, left hand chords", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.45, "release": 0.08}}, "mix": {"gainDb": -2.923, "pan": -0.06, "reverbSend": 0.14, "mute": false, "solo": false}, "clef": "treble", "part": "pno"},
+    {"id": "bass", "name": "Piano, left hand octaves", "kind": "notes", "instrument": {"preset": "piano", "params": {"brightness": 0.5, "release": 0.1}}, "mix": {"gainDb": -2.623, "pan": -0.12, "reverbSend": 0.12, "mute": false, "solo": false}, "clef": "bass", "part": "pno"}
+  ],
+  "master": {
+    "reverb": {"decay": 0.9, "preDelayMs": 15, "damping": 0.55, "wet": 0.13},
+    "driveDb": 2,
+    "gainDb": 0,
+    "limiter": true,
+    "compression": 1
+  },
+  "sections": [
+    {
+      "id": "i",
+      "name": "Introduction",
+      "bars": [
+        {
+          "rh": "Bb5+Bb4/8@0.85;chordVel=0.6 A5+A4/16@0.62;chordVel=0.44 Ab5+Ab4/16@0.74;chordVel=0.52 G5+G4/8@0.94;chordVel=0.66 F#5+F#4/8@0.65;chordVel=0.45",
+          "bar": "Bb Gm@2"
+        },
+        {
+          "rh": "G5+G4/16@0.97;chordVel=0.68 E5+E4/8@0.74;chordVel=0.52 C5+C4/8.@0.71;chordVel=0.49 A4+A3/8@0.66;chordVel=0.46",
+          "bar": "C7 F7@2"
+        },
+        {
+          "rh": "F5/16@0.88 A5/8@0.75 C6/8.@0.79 A5/8@0.71",
+          "pah": "r/8 A3+C4+Eb4/8@0.58;staccato r/8 A3+C4+Eb4/8@0.57;staccato",
+          "bass": "F2+F3/8@0.74;staccato r/8 C2+C3/8@0.64;staccato r/8",
+          "bar": "F7"
+        },
+        {
+          "rh": "C5/4@0.8 r/4",
+          "bass": "F2+F3/8@0.81 Eb2+Eb3/8@0.57 D2+D3/8@0.58 C2+C3/8@0.46",
+          "bar": "F7"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "name": "First strain",
+      "bars": [
+        {
+          "rh": "F5/16@0.63 G5+D5/8@0.72;chordVel=0.51 F5/16@0.59 D5+Bb4/8@0.5;chordVel=0.35 Bb4+F4/8@0.6;chordVel=0.42",
+          "pah": "r/8 F3+Bb3+D4/8@0.42;staccato r/8 F3+Bb3+D4/8@0.47;staccato",
+          "bass": "Bb1+Bb2/8@0.51;staccato r/8 F2+F3/8@0.6;staccato r/8",
+          "bar": "Bb"
+        },
+        {
+          "rh": "D5/16@0.57 F5+D5/8@0.69;chordVel=0.48 Ab5+F5/4~@0.76;chordVel=0.53 Ab5+F5/16@0.76;chordVel=0.53",
+          "pah": "r/8 Ab3+B3+D4/8@0.49;staccato r/8 Ab3+B3+D4/8@0.52;staccato",
+          "bass": "B1+B2/8@0.6;staccato r/8 F2+F3/8@0.65;staccato r/8",
+          "bar": "Bdim7"
+        },
+        {
+          "rh": "G5/16@0.97 A5+F5/8@0.67;chordVel=0.47 G5/16@0.88 Eb5+C5/8@0.61;chordVel=0.43 C5+A4/8@0.58;chordVel=0.4",
+          "pah": "r/8 A3+C4+Eb4/8@0.56;staccato r/8 A3+C4+Eb4/8@0.51;staccato",
+          "bass": "C2+C3/8@0.64;staccato r/8 F2+F3/8@0.64;staccato r/8",
+          "bar": "F7/C"
+        },
+        {
+          "rh": "Eb5/16@0.58 F5+C5/8@0.6;chordVel=0.42 A5+F5/4~@0.52;chordVel=0.37 A5+F5/16@0.52;chordVel=0.37",
+          "pah": "r/8 A3+C4+Eb4/8@0.49;staccato r/8 A3+C4+Eb4/8@0.43;staccato",
+          "bass": "F2+F3/8@0.63;staccato r/8 C2+C3/8@0.5;staccato r/8",
+          "bar": "F7"
+        },
+        {
+          "rh": "Bb5/16@0.77 A5+F5/8@0.57;chordVel=0.4 Bb5/16@0.72 C6+F5/8@0.69;chordVel=0.48 Bb5+F5/8@0.8;chordVel=0.56",
+          "pah": "r/8 F3+Bb3+D4/8@0.44;staccato r/8 F3+Bb3+D4/8@0.47;staccato",
+          "bass": "Bb1+Bb2/8@0.52;staccato r/8 F2+F3/8@0.6;staccato r/8",
+          "bar": "Bb"
+        },
+        {
+          "rh": "Ab5/16@0.84 F5+D5/8@0.68;chordVel=0.48 D5+Bb4/4~@0.54;chordVel=0.38 D5+Bb4/16@0.54;chordVel=0.38",
+          "pah": "r/8 Ab3+Bb3+D4/8@0.48;staccato r/8 Ab3+Bb3+D4/8@0.52;staccato",
+          "bass": "D2+D3/8@0.62;staccato r/8 Bb1+Bb2/8@0.59;staccato r/8",
+          "bar": "Bb7/D"
+        },
+        {
+          "rh": "E5/16@0.79 F5+C5/8@0.69;chordVel=0.48 G5/16@0.9 Bb5+G5/8@0.9;chordVel=0.63 G5+E5/8@0.84;chordVel=0.59",
+          "pah": "r/8 G3+Bb3+C4/8@0.47;staccato r/8 G3+Bb3+C4/8@0.42;staccato",
+          "bass": "C2+C3/8@0.64;staccato r/8 G2+G3/8@0.66;staccato r/8",
+          "bar": "C7"
+        },
+        {
+          "rh": "F5+C5/8@0.73;chordVel=0.51 E5/16@0.59 Eb5/16@0.48 D5/16@0.45 C5+A4/8@0.42;chordVel=0.29 r/16",
+          "bass": "F2+F3/8@0.62 C2+C3/8@0.47 C2+C3/8@0.51 B1+B2/8@0.43",
+          "bar": "F7"
+        },
+        {
+          "rh": "F5/16@0.64 G5+D5/8@0.73;chordVel=0.51 F5/16@0.58 D5+Bb4/8@0.49;chordVel=0.34 Bb4+F4/8@0.62;chordVel=0.43",
+          "pah": "r/8 F3+Bb3+D4/8@0.42;staccato r/8 F3+Bb3+D4/8@0.47;staccato",
+          "bass": "Bb1+Bb2/8@0.51;staccato r/8 F2+F3/8@0.57;staccato r/8",
+          "bar": "Bb"
+        },
+        {
+          "rh": "D5/16@0.59 F5+D5/8@0.7;chordVel=0.49 Ab5+F5/4~@0.78;chordVel=0.55 Ab5+F5/16@0.78;chordVel=0.55",
+          "pah": "r/8 Ab3+B3+D4/8@0.5;staccato r/8 Ab3+B3+D4/8@0.49;staccato",
+          "bass": "B1+B2/8@0.6;staccato r/8 F2+F3/8@0.63;staccato r/8",
+          "bar": "Bdim7"
+        },
+        {
+          "rh": "G5/16@0.97 A5+F5/8@0.69;chordVel=0.48 G5/16@0.87 Eb5+C5/8@0.61;chordVel=0.43 C5+A4/8@0.57;chordVel=0.4",
+          "pah": "r/8 A3+C4+Eb4/8@0.56;staccato r/8 A3+C4+Eb4/8@0.53;staccato",
+          "bass": "C2+C3/8@0.63;staccato r/8 F2+F3/8@0.61;staccato r/8",
+          "bar": "F7/C"
+        },
+        {
+          "rh": "Eb5/16@0.58 F5+C5/8@0.6;chordVel=0.42 A5/16@0.58 C6+A5/8@0.65;chordVel=0.46 A5+F5/8@0.49;chordVel=0.35",
+          "bass": "F2+F3/8@0.64 Eb2+Eb3/8@0.49 F2+F3/8@0.53 E2+E3/8@0.46",
+          "bar": "F7"
+        },
+        {
+          "rh": "G5/16@0.8 Bb5+G5/8@0.68;chordVel=0.48 C6+G5/8.@0.63;chordVel=0.44 Bb5+G5/8@0.8;chordVel=0.56",
+          "pah": "r/8 G3+Bb3+Eb4/8@0.46;staccato r/8 G3+Bb3+Eb4/8@0.52;staccato",
+          "bass": "Eb2+Eb3/8@0.54;staccato r/8 Bb1+Bb2/8@0.55;staccato r/8",
+          "bar": "Eb"
+        },
+        {
+          "rh": "Bb5/16@0.9 G5+E5/8@0.87;chordVel=0.61 Db5+Bb4/8.@0.55;chordVel=0.39 E5+Db5/8@0.72;chordVel=0.5",
+          "pah": "r/8 G3+Bb3+Db4/8@0.43;staccato r/8 G3+Bb3+Db4/8@0.45;staccato",
+          "bass": "E2+E3/8@0.65;staccato r/8 Bb1+Bb2/8@0.58;staccato r/8",
+          "bar": "Edim7"
+        },
+        {
+          "rh": "D5/16@0.6 F5+D5/8@0.7;chordVel=0.49 D5/16@0.5 C5/16@0.68 D5+A4/8@0.49;chordVel=0.34 Eb5/16@0.54",
+          "pah": "r/8 F3+Bb3+D4/8@0.5;staccato r/8 A3+C4+Eb4/8@0.54;staccato",
+          "bass": "F2+F3/8@0.69;staccato r/8 F2+F3/8@0.63;staccato r/8",
+          "bar": "Bb/F F7@2"
+        },
+        {
+          "rh": "D5+Bb4/8@0.53;chordVel=0.37 F5/16@0.58 Bb5+F5/8.@0.65;chordVel=0.45 r/8",
+          "pah": "r/8 F3+Bb3+D4/8@0.43;staccato r/8 F3+Bb3+D4/8@0.39;staccato",
+          "bass": "Bb1+Bb2/8@0.56;staccato r/8 F2+F3/8@0.51;staccato r/8",
+          "bar": "Bb"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Second strain, in the minor",
+      "bars": [
+        {
+          "rh": "G5/16@0.85 F#5/16@0.54 G5/16@0.75 A5/16@0.6 Bb5/8@0.79 G5/8@0.87",
+          "pah": "r/8 G3+Bb3+D4/8@0.37;staccato r/8 G3+Bb3+D4/8@0.41;staccato",
+          "bass": "G2+G3/8@0.55;staccato r/8 D2+D3/8@0.52;staccato r/8",
+          "bar": "Gm"
+        },
+        {
+          "rh": "A5/16@0.75 F#5/8@0.64 D5+A4/4~@0.54;chordVel=0.38 D5+A4/16@0.54;chordVel=0.38",
+          "pah": "r/8 Gb3+A3+C4/8@0.43;staccato r/8 Gb3+A3+C4/8@0.42;staccato",
+          "bass": "Gb2+Gb3/8@0.62;staccato r/8 D2+D3/8@0.59;staccato r/8",
+          "bar": "D7/F#"
+        },
+        {
+          "rh": "G5/16@0.97 F#5/16@0.67 G5/16@0.89 A5/16@0.66 Bb5/8@0.86 D6/8@0.68",
+          "pah": "r/8 G3+Bb3+D4/8@0.46;staccato r/8 G3+Bb3+D4/8@0.41;staccato",
+          "bass": "G2+G3/8@0.64;staccato r/8 D2+D3/8@0.56;staccato r/8",
+          "bar": "Gm"
+        },
+        {
+          "rh": "C6/16@0.75 A5/8@0.6 Gb5+D5/4~@0.48;chordVel=0.34 Gb5+D5/16@0.48;chordVel=0.34",
+          "bass": "D2+D3/8@0.58 C2+C3/8@0.44 D2+D3/8@0.5 Db2+Db3/8@0.39",
+          "bar": "D7"
+        },
+        {
+          "rh": "Eb6/16@0.75 D6/16@0.57 C6/16@0.62 Bb5/16@0.73 C6/8@0.7 G5/8@0.84",
+          "pah": "r/8 G3+C4+Eb4/8@0.42;staccato r/8 G3+C4+Eb4/8@0.48;staccato",
+          "bass": "C2+C3/8@0.52;staccato r/8 G2+G3/8@0.55;staccato r/8",
+          "bar": "Cm"
+        },
+        {
+          "rh": "Bb5/16@0.92 A5/16@0.66 G5/16@0.92 F5/16@0.73 G5/8@0.97 D5/8@0.56",
+          "pah": "r/8 G3+Bb3+D4/8@0.43;staccato r/8 G3+Bb3+D4/8@0.46;staccato",
+          "bass": "Bb1+Bb2/8@0.57;staccato r/8 G1+G2/8@0.56;staccato r/8",
+          "bar": "Gm/Bb"
+        },
+        {
+          "rh": "E5/16@0.8 G5/8@0.95 Db6+A5/8.@0.77;chordVel=0.54 A5/8@0.65",
+          "pah": "r/8 G3+A3+Db4/8@0.4;staccato r/8 G3+A3+Db4/8@0.38;staccato",
+          "bass": "A2+A3/8@0.64;staccato r/8 E2+E3/8@0.59;staccato r/8",
+          "bar": "A7"
+        },
+        {
+          "rh": "D6/8@0.71 C6/8@0.61 A5/8@0.62 F#5/8@0.46",
+          "bass": "D2+D3/8@0.56 Gb2+Gb3/8@0.49 F2+F3/8@0.5 Gb2+Gb3/8@0.42",
+          "bar": "D7"
+        },
+        {
+          "rh": "G5/16@0.82 F#5/16@0.54 G5/16@0.79 A5/16@0.6 Bb5/8@0.82 G5/8@0.85",
+          "pah": "r/8 G3+Bb3+D4/8@0.38;staccato r/8 G3+Bb3+D4/8@0.43;staccato",
+          "bass": "G2+G3/8@0.52;staccato r/8 D2+D3/8@0.54;staccato r/8",
+          "bar": "Gm"
+        },
+        {
+          "rh": "A5/16@0.73 F#5/8@0.63 D5+A4/4~@0.54;chordVel=0.38 D5+A4/16@0.54;chordVel=0.38",
+          "pah": "r/8 Gb3+A3+C4/8@0.42;staccato r/8 Gb3+A3+C4/8@0.42;staccato",
+          "bass": "Gb2+Gb3/8@0.6;staccato r/8 D2+D3/8@0.58;staccato r/8",
+          "bar": "D7/F#"
+        },
+        {
+          "rh": "G5/16@0.97 F#5/16@0.64 G5/16@0.93 A5/16@0.66 Bb5/8@0.88 D6/8@0.68",
+          "pah": "r/8 G3+Bb3+D4/8@0.46;staccato r/8 G3+Bb3+D4/8@0.44;staccato",
+          "bass": "G2+G3/8@0.63;staccato r/8 D2+D3/8@0.56;staccato r/8",
+          "bar": "Gm"
+        },
+        {
+          "rh": "C6/16@0.72 A5/8@0.61 Gb5+D5/4~@0.48;chordVel=0.34 Gb5+D5/16@0.48;chordVel=0.34",
+          "bass": "D2+D3/8@0.58 C2+C3/8@0.44 Db2+Db3/8@0.47 D2+D3/8@0.41",
+          "bar": "D7"
+        },
+        {
+          "rh": "Eb6/16@0.71 D6/16@0.6 C6/16@0.61 Bb5/16@0.71 G5/8@0.88 Eb5/8@0.57",
+          "pah": "r/8 G3+Bb3+Eb4/8@0.43;staccato r/8 G3+Bb3+Eb4/8@0.46;staccato",
+          "bass": "Eb2+Eb3/8@0.51;staccato r/8 Bb1+Bb2/8@0.5;staccato r/8",
+          "bar": "Eb"
+        },
+        {
+          "rh": "E5/16@0.77 G5/8@0.88 Bb5+G5/8.@0.83;chordVel=0.58 Db6/8@0.78",
+          "pah": "r/8 G3+Bb3+Db4/8@0.39;staccato r/8 G3+Bb3+Db4/8@0.42;staccato",
+          "bass": "E2+E3/8@0.59;staccato r/8 Bb1+Bb2/8@0.57;staccato r/8",
+          "bar": "Edim7"
+        },
+        {
+          "rh": "D6/16@0.8 Bb5/8@0.87 G5/16@0.92 A5/16@0.7 C6/8@0.69 Eb5/16@0.54",
+          "pah": "r/8 F3+Bb3+D4/8@0.44;staccato r/8 A3+C4+Eb4/8@0.47;staccato",
+          "bass": "F2+F3/8@0.64;staccato r/8 F2+F3/8@0.56;staccato r/8",
+          "bar": "Bb/F F7@2"
+        },
+        {
+          "rh": "D5/8@0.54 F5/8@0.6 Bb4/8@0.56 r/8",
+          "pah": "r/8 F3+Bb3+D4/8@0.39;staccato r/8 F3+Bb3+D4/8@0.33;staccato",
+          "bass": "Bb1+Bb2/8@0.55;staccato r/8 F2+F3/8@0.49;staccato r/8",
+          "bar": "Bb"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "Trio",
+      "bars": [
+        {
+          "rh": "Bb4/8.@0.59 C5/16@0.51 Bb4/8@0.65 G4/8@0.48",
+          "inner": "Eb4/4@0.46 Eb4/4@0.49",
+          "pah": "r/8 G3+Bb3+Eb4/8@0.38;staccato r/8 G3+Bb3+Eb4/8@0.4;staccato",
+          "bass": "Eb2+Eb3/8@0.45;staccato r/8 Bb1+Bb2/8@0.43;staccato r/8",
+          "bar": "Eb"
+        },
+        {
+          "rh": "Eb5+Bb4/2@0.65;chordVel=0.45",
+          "inner": "Eb4/4@0.58 Eb4/4@0.56",
+          "pah": "r/8 G3+Bb3+Eb4/8@0.45;staccato r/8 G3+Bb3+Eb4/8@0.44;staccato",
+          "bass": "G2+G3/8@0.53;staccato r/8 Eb2+Eb3/8@0.51;staccato r/8",
+          "bar": "Eb/G"
+        },
+        {
+          "rh": "C5/8.@0.71 D5/16@0.53 C5/8@0.66 Ab4/8@0.5",
+          "inner": "Eb4/4@0.58 Eb4/4@0.55",
+          "pah": "r/8 Ab3+C4+Eb4/8@0.45;staccato r/8 Ab3+C4+Eb4/8@0.42;staccato",
+          "bass": "Ab2+Ab3/8@0.6;staccato r/8 Eb2+Eb3/8@0.52;staccato r/8",
+          "bar": "Ab"
+        },
+        {
+          "rh": "F5+C5/2@0.67;chordVel=0.47",
+          "inner": "Eb4/4@0.52 Eb4/4@0.36",
+          "pah": "r/8 Ab3+C4+Eb4/8@0.4;staccato r/8 Ab3+C4+Eb4/8@0.31;staccato",
+          "bass": "Ab2+Ab3/8@0.56;staccato r/8 Eb2+Eb3/8@0.4;staccato r/8",
+          "bar": "Ab"
+        },
+        {
+          "rh": "G5/16@0.85 F5/8@0.56 D5/16@0.45 Bb4/8@0.64 D5/8@0.48",
+          "inner": "D4/4@0.39 D4/4@0.41",
+          "pah": "r/8 Ab3+Bb3+D4/8@0.32;staccato r/8 Ab3+Bb3+D4/8@0.36;staccato",
+          "bass": "Bb1+Bb2/8@0.42;staccato r/8 F2+F3/8@0.5;staccato r/8",
+          "bar": "Bb7"
+        },
+        {
+          "rh": "F5/16@0.74 Eb5/8@0.58 C5/16@0.65 Ab4/8@0.59 C5/8@0.63",
+          "inner": "D4/4@0.51 D4/4@0.51",
+          "pah": "r/8 Ab3+Bb3+D4/8@0.38;staccato r/8 Ab3+Bb3+D4/8@0.41;staccato",
+          "bass": "F2+F3/8@0.54;staccato r/8 Bb1+Bb2/8@0.49;staccato r/8",
+          "bar": "Bb7/F"
+        },
+        {
+          "rh": "Eb5/16@0.67 D5/8@0.51 C5/16@0.63 Bb4/8@0.71 G4/8@0.5",
+          "inner": "Eb4/4@0.59 Eb4/4@0.51",
+          "pah": "r/8 G3+Bb3+Eb4/8@0.45;staccato r/8 G3+Bb3+Eb4/8@0.42;staccato",
+          "bass": "Eb2+Eb3/8@0.57;staccato r/8 Bb1+Bb2/8@0.47;staccato r/8",
+          "bar": "Eb"
+        },
+        {
+          "rh": "Bb4+F4/4.@0.61;chordVel=0.43 r/8",
+          "inner": "D4/4@0.47 D4/4@0.32",
+          "bass": "Bb1+Bb2/8@0.48 C2+C3/8@0.38 D2+D3/8@0.42 Bb1+Bb2/8@0.31",
+          "bar": "Bb7"
+        },
+        {
+          "rh": "Bb4/8.@0.6 C5/16@0.54 Bb4/8@0.64 G4/8@0.48",
+          "inner": "Eb4/4@0.45 Eb4/4@0.47",
+          "pah": "r/8 G3+Bb3+Eb4/8@0.39;staccato r/8 G3+Bb3+Eb4/8@0.42;staccato",
+          "bass": "Eb2+Eb3/8@0.47;staccato r/8 Bb1+Bb2/8@0.46;staccato r/8",
+          "bar": "Eb"
+        },
+        {
+          "rh": "Eb5+Bb4/2@0.62;chordVel=0.44",
+          "inner": "Eb4/4@0.58 Eb4/4@0.55",
+          "pah": "r/8 G3+Bb3+Eb4/8@0.43;staccato r/8 G3+Bb3+Eb4/8@0.46;staccato",
+          "bass": "G2+G3/8@0.55;staccato r/8 Eb2+Eb3/8@0.53;staccato r/8",
+          "bar": "Eb/G"
+        },
+        {
+          "rh": "C5/8.@0.71 D5/16@0.52 Eb5/8@0.63 F5/8@0.66",
+          "inner": "Eb4/4@0.59 Eb4/4@0.52",
+          "pah": "r/8 Ab3+C4+Eb4/8@0.44;staccato r/8 Ab3+C4+Eb4/8@0.4;staccato",
+          "bass": "Ab2+Ab3/8@0.63;staccato r/8 Eb2+Eb3/8@0.52;staccato r/8",
+          "bar": "Ab"
+        },
+        {
+          "rh": "G5/16@0.9 E5/8@0.58 C5+G4/4~@0.46;chordVel=0.32 C5+G4/16@0.46;chordVel=0.32",
+          "inner": "E4/4@0.38 E4/4@0.27",
+          "bass": "G2+G3/8@0.52 E2+E3/8@0.38 G2+G3/8@0.47 Gb2+Gb3/8@0.37",
+          "bar": "C7/G"
+        },
+        {
+          "rh": "Ab5/16@0.68 G5/8@0.75 F5/16@0.59 C5/8@0.59 Ab4/8@0.49",
+          "inner": "F4/4@0.38 F4/4@0.43",
+          "pah": "r/8 F3+Ab3+C4/8@0.31;staccato r/8 F3+Ab3+C4/8@0.35;staccato",
+          "bass": "F2+F3/8@0.46;staccato r/8 C2+C3/8@0.46;staccato r/8",
+          "bar": "Fm"
+        },
+        {
+          "rh": "A4/16@0.63 C5/8@0.63 Eb5/8.@0.59 Gb5/8@0.63",
+          "inner": "Eb4/4@0.57 Eb4/4@0.57",
+          "pah": "r/8 Gb3+A3+C4/8@0.36;staccato r/8 Gb3+A3+C4/8@0.39;staccato",
+          "bass": "A2+A3/8@0.54;staccato r/8 Eb2+Eb3/8@0.53;staccato r/8",
+          "bar": "Adim7"
+        },
+        {
+          "rh": "G5/16@0.97 Eb5/8@0.58 Bb4/16@0.66 D5/8@0.54 F5/8@0.66",
+          "inner": "Eb4/4@0.6 D4/4@0.46",
+          "pah": "r/8 G3+Bb3+Eb4/8@0.45;staccato r/8 Ab3+Bb3+D4/8@0.38;staccato",
+          "bass": "Bb1+Bb2/8@0.53;staccato r/8 Bb1+Bb2/8@0.49;staccato r/8",
+          "bar": "Eb/Bb Bb7@2"
+        },
+        {
+          "rh": "Eb5+Bb4/4.@0.53;chordVel=0.37 r/8",
+          "inner": "Eb4/4@0.51 Eb4/4@0.37",
+          "pah": "r/8 G3+Bb3+Eb4/8@0.38;staccato r/8 G3+Bb3+Eb4/8@0.31;staccato",
+          "bass": "Eb2+Eb3/8@0.49;staccato r/8 Bb1+Bb2/8@0.36;staccato r/8",
+          "bar": "Eb"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "name": "First strain in octaves, and home",
+      "bars": [
+        {
+          "rh": "F5/16@0.75 G5+G4+D5/8@0.85;chordVel=0.6,0.6 F5/16@0.7 D5+D4+Bb4/8@0.6;chordVel=0.42,0.42 Bb4+Bb3+F4/8@0.74;chordVel=0.52,0.52",
+          "pah": "r/8 F3+Bb3+D4/8@0.51;staccato r/8 F3+Bb3+D4/8@0.55;staccato",
+          "bass": "Bb1+Bb2/8@0.64;staccato r/8 F2+F3/8@0.7;staccato r/8",
+          "bar": "Bb"
+        },
+        {
+          "rh": "D5/16@0.66 F5+F4+D5/8@0.8;chordVel=0.56,0.56 Ab5+Ab4+F5/4~@0.86;chordVel=0.6,0.6 Ab5+Ab4+F5/16@0.86;chordVel=0.6,0.6",
+          "pah": "r/8 Ab3+B3+D4/8@0.56;staccato r/8 Ab3+B3+D4/8@0.58;staccato",
+          "bass": "B1+B2/8@0.72;staccato r/8 F2+F3/8@0.75;staccato r/8",
+          "bar": "Bdim7"
+        },
+        {
+          "rh": "G5/16@0.97 A5+A4+F5/8@0.74;chordVel=0.52,0.52 G5/16@0.97 Eb5+Eb4+C5/8@0.69;chordVel=0.49,0.49 C5+C4+A4/8@0.69;chordVel=0.49,0.49",
+          "pah": "r/8 A3+C4+Eb4/8@0.61;staccato r/8 A3+C4+Eb4/8@0.61;staccato",
+          "bass": "C2+C3/8@0.75;staccato r/8 F2+F3/8@0.73;staccato r/8",
+          "bar": "F7/C"
+        },
+        {
+          "rh": "Eb5/16@0.7 F5+F4+C5/8@0.7;chordVel=0.49,0.49 A5+A4+F5/4~@0.59;chordVel=0.41,0.41 A5+A4+F5/16@0.59;chordVel=0.41,0.41",
+          "bass": "F2+F3/8@0.73 C2+C3/8@0.59 C2+C3/8@0.62 B1+B2/8@0.5",
+          "bar": "F7"
+        },
+        {
+          "rh": "Bb5/16@0.83 A5+A4+F5/8@0.63;chordVel=0.44,0.44 Bb5/16@0.81 C6+C5+F5/8@0.77;chordVel=0.54,0.54 Bb5+Bb4+F5/8@0.89;chordVel=0.62,0.62",
+          "pah": "r/8 F3+Bb3+D4/8@0.52;staccato r/8 F3+Bb3+D4/8@0.56;staccato",
+          "bass": "Bb1+Bb2/8@0.61;staccato r/8 F2+F3/8@0.68;staccato r/8",
+          "bar": "Bb"
+        },
+        {
+          "rh": "Ab5/16@0.91 F5+F4+D5/8@0.77;chordVel=0.54,0.54 D5+D4+Bb4/4~@0.6;chordVel=0.42,0.42 D5+D4+Bb4/16@0.6;chordVel=0.42,0.42",
+          "pah": "r/8 Ab3+Bb3+D4/8@0.57;staccato r/8 Ab3+Bb3+D4/8@0.58;staccato",
+          "bass": "D2+D3/8@0.74;staccato r/8 Bb1+Bb2/8@0.69;staccato r/8",
+          "bar": "Bb7/D"
+        },
+        {
+          "rh": "E5/16@0.88 F5+F4+C5/8@0.81;chordVel=0.57,0.57 G5/16@0.97 Bb5+Bb4+G5/8@0.97;chordVel=0.68,0.68 G5+G4+E5/8@0.97;chordVel=0.68,0.68",
+          "pah": "r/8 G3+Bb3+C4/8@0.58;staccato r/8 G3+Bb3+C4/8@0.52;staccato",
+          "bass": "C2+C3/8@0.75;staccato r/8 G2+G3/8@0.75;staccato r/8",
+          "bar": "C7"
+        },
+        {
+          "rh": "F5+F4+C5/8@0.79;chordVel=0.56,0.56 E5/16@0.7 Eb5/16@0.55 D5/16@0.55 C5+C4+A4/8@0.52;chordVel=0.36,0.36 r/16",
+          "bass": "F2+F3/8@0.74 C2+C3/8@0.57 C2+C3/8@0.63 B1+B2/8@0.52",
+          "bar": "F7"
+        },
+        {
+          "rh": "F5/16@0.72 G5+G4+D5/8@0.83;chordVel=0.58,0.58 F5/16@0.69 D5+D4+Bb4/8@0.59;chordVel=0.41,0.41 Bb4+Bb3+F4/8@0.74;chordVel=0.51,0.51",
+          "pah": "r/8 F3+Bb3+D4/8@0.49;staccato r/8 F3+Bb3+D4/8@0.54;staccato",
+          "bass": "Bb1+Bb2/8@0.61;staccato r/8 F2+F3/8@0.67;staccato r/8",
+          "bar": "Bb"
+        },
+        {
+          "rh": "D5/16@0.64 F5+F4+D5/8@0.79;chordVel=0.55,0.55 Ab5+Ab4+F5/4~@0.85;chordVel=0.59,0.59 Ab5+Ab4+F5/16@0.85;chordVel=0.59,0.59",
+          "pah": "r/8 Ab3+B3+D4/8@0.58;staccato r/8 Ab3+B3+D4/8@0.57;staccato",
+          "bass": "B1+B2/8@0.72;staccato r/8 F2+F3/8@0.74;staccato r/8",
+          "bar": "Bdim7"
+        },
+        {
+          "rh": "G5/16@0.97 A5+A4+F5/8@0.74;chordVel=0.52,0.52 G5/16@0.97 Eb5+Eb4+C5/8@0.71;chordVel=0.5,0.5 C5+C4+A4/8@0.71;chordVel=0.5,0.5",
+          "pah": "r/8 A3+C4+Eb4/8@0.62;staccato r/8 A3+C4+Eb4/8@0.6;staccato",
+          "bass": "C2+C3/8@0.74;staccato r/8 F2+F3/8@0.7;staccato r/8",
+          "bar": "F7/C"
+        },
+        {
+          "rh": "Eb5/16@0.67 F5+F4+C5/8@0.72;chordVel=0.5,0.5 A5/16@0.64 C6+C5+A5/8@0.69;chordVel=0.49,0.49 A5+A4+F5/8@0.56;chordVel=0.39,0.39",
+          "bass": "F2+F3/8@0.72 Eb2+Eb3/8@0.59 F2+F3/8@0.66 E2+E3/8@0.55",
+          "bar": "F7"
+        },
+        {
+          "rh": "G5/16@0.92 Bb5+Bb4+G5/8@0.78;chordVel=0.54,0.54 C6+C5+G5/8.@0.71;chordVel=0.5,0.5 Eb6+Eb5+Bb5/8@0.82;chordVel=0.58,0.58",
+          "pah": "r/8 G3+Bb3+Eb4/8@0.56;staccato r/8 G3+Bb3+Eb4/8@0.58;staccato",
+          "bass": "Eb2+Eb3/8@0.65;staccato r/8 Bb1+Bb2/8@0.63;staccato r/8",
+          "bar": "Eb"
+        },
+        {
+          "rh": "Db6/16@0.91 Bb5+Bb4+G5/8@0.91;chordVel=0.64,0.64 G5+G4+E5/8.@0.97;chordVel=0.68,0.68 E5+E4+Db5/8@0.81;chordVel=0.57,0.57",
+          "pah": "r/8 G3+Bb3+Db4/8@0.51;staccato r/8 G3+Bb3+Db4/8@0.53;staccato",
+          "bass": "E2+E3/8@0.76;staccato r/8 Bb1+Bb2/8@0.71;staccato r/8",
+          "bar": "Edim7"
+        },
+        {
+          "rh": "D5/16@0.68 F5+F4+D5/8@0.8;chordVel=0.56,0.56 Bb5/16@0.93 D6+D5+B5/8@0.82;chordVel=0.57,0.57 B5+B4+G5/8@0.7;chordVel=0.49,0.49",
+          "pah": "r/8 F3+Bb3+D4/8@0.58;staccato r/8 G3+B3+D4/8@0.55;staccato",
+          "bass": "F2+F3/8@0.76;staccato r/8 G2+G3/8@0.72;staccato r/8",
+          "bar": "Bb/F G7@2"
+        },
+        {
+          "rh": "C6/16@0.81 Bb5+Bb4+G5/8@0.82;chordVel=0.57,0.57 G5/16@0.86 E5+E4+C5/8@0.7;chordVel=0.49,0.49 C5+C4+G4/8@0.52;chordVel=0.36,0.36",
+          "bass": "C2+C3/8@0.7 D2+D3/8@0.58 E2+E3/8@0.63 C2+C3/8@0.53",
+          "bar": "C7"
+        },
+        {
+          "rh": "A4/16@0.62 C5+C4+A4/8@0.62;chordVel=0.43,0.43 Eb5/16@0.6 A5/16@0.74 G5+G4+Eb5/8@0.92;chordVel=0.64,0.64 F5/16@0.75",
+          "pah": "r/8 A3+C4+Eb4/8@0.53;staccato r/8 A3+C4+Eb4/8@0.6;staccato",
+          "bass": "F2+F3/8@0.66;staccato r/8 C2+C3/8@0.66;staccato r/8",
+          "bar": "F7"
+        },
+        {
+          "rh": "Bb5/16@0.97 F5+F4+D5/8@0.8;chordVel=0.56,0.56 D5/16@0.6 Bb4/16@0.85 D5+D4+Bb4/8@0.62;chordVel=0.43,0.43 F5/16@0.79",
+          "pah": "r/8 F3+Bb3+D4/8@0.57;staccato r/8 F3+Bb3+D4/8@0.59;staccato",
+          "bass": "Bb1+Bb2/8@0.68;staccato r/8 F2+F3/8@0.72;staccato r/8",
+          "bar": "ramp=84:1 Bb"
+        },
+        {
+          "rh": "Bb5+Bb4+F5/4@0.97;chordVel=0.68,0.68 r/8 Bb4+D5+Bb5/8@0.97",
+          "pah": "r/8 D4+F4+Ab4/8@0.62;staccato r/4",
+          "bass": "Bb1+Bb2/8@0.72;staccato r/8 F2+F3/8@0.7;staccato r/8",
+          "bar": "Bb"
+        },
+        {
+          "rh": "Bb5+Bb4+F5/8@0.97;chordVel=0.68,0.68 r/4.",
+          "bass": "Bb1+Bb2/8@0.75 r/4.",
+          "bar": "Bb"
+        }
+      ]
+    }
+  ]
+}
