@@ -13,8 +13,11 @@ import { execFileSync, spawn } from 'node:child_process'
 export const WIDTH = 192
 const HALF = 8
 export const FPS = 30
-/** three flashes a second are allowed; a flash is two opposing changes */
-const ALLOWED = 6
+/**
+ * changes of light allowed in a second: WCAG allows three flashes, and a flash is a pair of opposing
+ * changes, so a seventh change is only half of a fourth flash and the eighth is the first failure
+ */
+const ALLOWED = 7
 
 const LINEAR = Float64Array.from({ length: 256 }, (_, v) => {
   const x = v / 255

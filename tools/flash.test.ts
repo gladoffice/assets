@@ -56,6 +56,11 @@ test('three flashes in a second pass and four do not', () => {
   assert.equal(film(times(4)).light.percent, 100)
 })
 
+test('a seventh change, half of a fourth flash, passes', () => {
+  // white from 1.6 s on: four times up, three times down
+  assert.equal(film((_x, _y, t) => (t >= 1.6 - 1e-6 || (t >= 1 && on(t, 5)) ? WHITE : BLACK)).light.percent, 0)
+})
+
 test('a small light that blinks stays under the limit', () => {
   const { light } = film((x, y, t) => (Math.abs(x - 0.5) < 0.03 && Math.abs(y - 0.5) < 0.05 && on(t, 5) ? WHITE : BLACK))
   assert.ok(light.percent > 0 && light.percent < 25, String(light.percent))
