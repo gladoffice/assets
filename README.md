@@ -10,6 +10,12 @@ gladoffice/gladoffice, and the music library in `packages/music-library/library/
 To change a template or a piece of music, clone this repository as `assets` beside a checkout of
 gladoffice/gladoffice and follow `tools/packs/README.md` there.
 
+Before a new or changed film template goes in, export it to MP4 at 30 fps and run
+`bun tools/flash.ts film.mp4` (needs ffmpeg): over 25 % it flashes more than WCAG 2.3.1 allows,
+which is three flashes a second (a flash is a pair of opposing changes of light, so the eighth change is the
+first too many); look at the second it names from 15 % on. Its test: `node --test tools/flash.test.ts`. The
+tool is Apache-2.0.
+
 The templates are MIT licensed, with an additional permission for the works made from them, and
 the pictures are CC0-1.0: see [`packages/templates/LICENSE`](packages/templates/LICENSE).
 The music library is CC0-1.0: see
