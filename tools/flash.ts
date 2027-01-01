@@ -1,145 +1,272 @@
 // SPDX-License-Identifier: Apache-2.0
-// The general and the red flash of WCAG 2.3.1, measured where they happen: `bun flash.ts film.mp4`
-// (needs ffmpeg). Prints the largest share of flashing blocks in any field of a third of the
-// picture's width and height within one second; over 25 % a film fails.
+// WCAG 2.3.1, three flashes or below threshold, for a film: `bun flash.ts film.mp4` (needs ffmpeg).
+// Prints the largest share of a 10 degree field that flashes together more than three times in a
+// second; over 25 % a film fails. Each step is taken from the words of the definition
+// (https://www.w3.org/TR/WCAG22/#dfn-general-flash-and-red-flash-thresholds). "Flashes occurring
+// concurrently" are those of places that share the moments of all their changes: when a camera moves over
+// a detailed picture every place changes often too, but each at moments of its own, and nothing flashes.
 //
-// Blocks of a twelfth of the width are averaged first: a fine pattern that only moves keeps its
-// average, while a surface that blinks does not. The blocks overlap by half,
-// and one counts whole when only a part of it blinks, so a small light measures larger than it is:
-// look at a film that comes near the limit.
+// The size a film is seen at decides, and WCAG names it: a screen of 1024 × 768 px, where 341 × 256
+// px are 10 degrees. A film is taken as large as that screen shows it. That is also an upright film
+// on a phone held at 30 cm: about 12 degrees wide.
 import { execFileSync, spawn } from 'node:child_process'
 
-/** the width the film is read at: a block is 16 px wide */
-export const WIDTH = 192
-const HALF = 8
-export const FPS = 30
-/**
- * changes of light allowed in a second: WCAG allows three flashes, and a flash is a pair of opposing
- * changes, so a seventh change is only half of a fourth flash and the eighth is the first failure
- */
-const ALLOWED = 7
+const SCREEN = [1024, 768] as const
+/** one sample is 0.1 degree: balanced patterns finer than that, which WCAG exempts, are one grey in it */
+const SAMPLE = 341 / 100
+const FIELD = [100, 75] as const
+/** where fields begin along a side: every half degree, and the last one that fits */
+const begins = (side: number, field: number) => [...Array(Math.ceil((side - field) / 5)).keys()].map((i) => i * 5).concat(side - field)
+/** three flashes are six changes; the seventh is half of a fourth flash, the eighth completes it */
+const TOO_MANY = 8
+/** a step back this small is the noise of a compressed video, not a peak or a valley */
+const NOISE = 0.02
 
 const LINEAR = Float64Array.from({ length: 256 }, (_, v) => {
   const x = v / 255
   return x <= 0.04045 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4
 })
+/** CIE 1976 u' v' of the red of sRGB */
+const PURE = [0.4507, 0.5229] as const
+const GENERAL = 1
+const SATURATED = 2
 
-/** the height the film is read at, whole half blocks */
-export const readHeight = (w: number, h: number) => Math.max(2, Math.round((WIDTH * h) / w / HALF)) * HALF
-
-type Rgb = [number, number, number]
-
-/** frames of opposing changes of 10 % of the relative luminance, the darker state below 0.80 */
-function lightChanges(states: Rgb[]): number[] {
-  const out: number[] = []
-  let ref = -1
-  let way = 0
-  states.forEach(([r, g, b], k) => {
-    const v = 0.2126 * r + 0.7152 * g + 0.0722 * b
-    if (ref < 0) ref = v
-    else if (way >= 0 && ref - v >= 0.1 && v < 0.8) [ref, way] = [v, -1], out.push(k)
-    else if (way <= 0 && v - ref >= 0.1 && ref < 0.8) [ref, way] = [v, 1], out.push(k)
-    else if ((way > 0 && v > ref) || (way < 0 && v < ref)) ref = v
-  })
-  return out
+/** how many samples a film has across and down, shown as large as WCAG's screen allows or `shown` px wide */
+export function samples(w: number, h: number, shown = 0): [number, number] {
+  const scale = (shown ? shown / w : Math.min(SCREEN[0] / w, SCREEN[1] / h)) / SAMPLE
+  return [Math.round(w * scale), Math.round(h * scale)]
 }
 
-/** frames of changes into or out of a saturated red (R at 80 % of R + G + B) of more than 0.2 in CIE 1976 u'v' */
-function redChanges(states: Rgb[]): number[] {
-  const out: number[] = []
-  let ref: { share: number; u: number; v: number } | undefined
-  let red = false
-  states.forEach(([r, g, b], k) => {
-    const sum = r + g + b
-    // black has no chromaticity; red against black counts as a change of luminance
-    if (sum < 0.01) return
-    const x = 0.4124 * r + 0.3576 * g + 0.1805 * b
-    const y = 0.2126 * r + 0.7152 * g + 0.0722 * b
-    const z = 0.0193 * r + 0.1192 * g + 0.9505 * b
-    const d = x + 15 * y + 3 * z
-    const now = { share: r / sum, u: (4 * x) / d, v: (9 * y) / d }
-    const is = now.share >= 0.8
-    if (!ref) [ref, red] = [now, is]
-    else if (is !== red && Math.hypot(now.u - ref.u, now.v - ref.v) > 0.2) [ref, red] = [now, is], out.push(k)
-    else if (is === red && (red ? now.share > ref.share : now.share < ref.share)) ref = now
-  })
-  return out
+/** the changes of one kind at every sample: for the last eight of each, the frame it began in and the one that made it a change */
+class Changes {
+  /** the way of the last change: an opposing one must follow */
+  last: Int8Array
+  private begun: Int32Array
+  private done: Int32Array
+  private count: Int32Array
+  constructor(n: number) {
+    this.last = new Int8Array(n)
+    this.begun = new Int32Array(n * TOO_MANY)
+    this.done = new Int32Array(n * TOO_MANY)
+    this.count = new Int32Array(n)
+  }
+  /** notes a change; where eight of them lie within one second, `mark` is called for each frame in which one was under way */
+  add(i: number, way: number, begun: number, done: number, second: number, mark: (frame: number) => void) {
+    this.last[i] = way
+    const at = i * TOO_MANY
+    const c = this.count[i]!++
+    this.begun[at + (c % TOO_MANY)] = begun
+    this.done[at + (c % TOO_MANY)] = done
+    if (c < TOO_MANY - 1 || done - this.done[at + ((c + 1) % TOO_MANY)]! >= second) return
+    for (let j = at; j < at + TOO_MANY; j++) for (let f = Math.max(this.begun[j]!, done - Math.ceil(second) + 1); f <= this.done[j]!; f++) mark(f)
+  }
 }
 
 export interface Flash {
   /** percent of the worst field */
   percent: number
-  /** seconds, where that second begins */
+  /** how much of it by general and how much by red flashes, at the last of the eight changes */
+  general: number
+  red: number
+  /** seconds, the last of the eight changes */
   at: number
   /** the field's middle, 0 to 1 of the picture */
   x: number
   y: number
 }
 
-/** `frames`: RGB of WIDTH × height, one after the other */
-export function measure(frames: Uint8Array, height: number): { light: Flash; red: Flash } {
-  const size = WIDTH * height * 3
-  const n = Math.floor(frames.length / size)
-  const cols = WIDTH / HALF
-  const rows = height / HALF
-  const bx = cols - 1
-  const by = rows - 1
-  const states: Rgb[][] = Array.from({ length: bx * by }, () => [])
-  for (let k = 0; k < n; k++) {
-    const cells = new Float64Array(cols * rows * 3)
-    for (let y = 0, o = k * size; y < height; y++)
-      for (let x = 0; x < WIDTH; x++) {
-        const c = (Math.floor(y / HALF) * cols + Math.floor(x / HALF)) * 3
-        for (let q = 0; q < 3; q++) cells[c + q]! += LINEAR[frames[o++]!]!
-      }
-    for (let y = 0; y < by; y++)
-      for (let x = 0; x < bx; x++) {
-        const c = (y * cols + x) * 3
-        const mean = (q: number) =>
-          (cells[c + q]! + cells[c + 3 + q]! + cells[c + cols * 3 + q]! + cells[c + cols * 3 + 3 + q]!) / (4 * HALF * HALF)
-        states[y * bx + x]!.push([mean(0), mean(1), mean(2)])
-      }
+/** takes a film's frames one after the other, RGB of `width` × `height` samples */
+export class Flashes {
+  private n: number
+  private frame = -1
+  private before: Uint8Array
+  // relative luminance: the peak or valley before, the one being reached, and the way there
+  private from: Float32Array
+  private to: Float32Array
+  private way: Int8Array
+  private begun: Int32Array
+  // the state nearest to pure red and the one farthest from it since the last change: u', v', distance
+  private red: Float32Array
+  private other: Float32Array
+  private general: Changes
+  private saturated: Changes
+  /** for the frames of two seconds, which samples that flash too often change then */
+  private marks: Uint8Array[]
+  /** for the frames of one second, how many such samples each field has */
+  private shares: Uint16Array[]
+  private sums: Int32Array
+  private worst: Flash = { percent: 0, general: 0, red: 0, at: 0, x: 0, y: 0 }
+
+  private width: number
+  private height: number
+  private fps: number
+
+  constructor(width: number, height: number, fps: number) {
+    this.width = width
+    this.height = height
+    this.fps = fps
+    const n = (this.n = width * height)
+    this.before = new Uint8Array(n * 3)
+    this.from = new Float32Array(n)
+    this.to = new Float32Array(n)
+    this.way = new Int8Array(n).fill(1)
+    this.begun = new Int32Array(n)
+    this.red = new Float32Array(n * 3).fill(Infinity)
+    this.other = new Float32Array(n * 3).fill(-1)
+    this.general = new Changes(n)
+    this.saturated = new Changes(n)
+    this.marks = Array.from({ length: 2 * Math.ceil(fps) }, () => new Uint8Array(n))
+    this.shares = Array.from({ length: Math.ceil(fps) }, () => new Uint16Array(n))
+    this.sums = new Int32Array((width + 1) * (height + 1))
   }
-  const fw = Math.round(bx / 3)
-  const fh = Math.round(by / 3)
-  const worst = (changes: number[][]): Flash => {
-    const best: Flash = { percent: 0, at: 0, x: 0, y: 0 }
-    for (let k = 0; k < n; k++) {
-      const on = changes.map((t) => t.filter((f) => f >= k && f < k + FPS).length > ALLOWED)
-      if (!on.includes(true)) continue
-      for (let y = 0; y + fh <= by; y++)
-        for (let x = 0; x + fw <= bx; x++) {
-          let c = 0
-          for (let j = 0; j < fh; j++) for (let i = 0; i < fw; i++) if (on[(y + j) * bx + x + i]) c++
-          const percent = (100 * c) / (fw * fh)
-          if (percent > best.percent)
-            Object.assign(best, { percent, at: k / FPS, x: (x + fw / 2 + 0.5) / cols, y: (y + fh / 2 + 0.5) / rows })
-        }
+
+  add(rgb: Uint8Array) {
+    const k = ++this.frame
+    this.marks[k % this.marks.length]!.fill(0)
+    for (let i = 0, o = 0; i < this.n; i++, o += 3) {
+      if (k && rgb[o] === this.before[o] && rgb[o + 1] === this.before[o + 1] && rgb[o + 2] === this.before[o + 2]) continue
+      const r = LINEAR[rgb[o]!]!
+      const g = LINEAR[rgb[o + 1]!]!
+      const b = LINEAR[rgb[o + 2]!]!
+      this.light(i, 0.2126 * r + 0.7152 * g + 0.0722 * b)
+      // black has no colour; towards it only the luminance changes
+      if (r + g + b > 0) this.colour(i, r, g, b)
     }
-    return best
+    this.before.set(rgb)
+    // no later change reaches back further than a second
+    this.area(k - this.shares.length + 1)
   }
-  return { light: worst(states.map(lightChanges)), red: worst(states.map(redChanges)) }
+
+  /** the worst field of the whole film */
+  end(): Flash {
+    for (let k = Math.max(0, this.frame - this.shares.length + 2); k <= this.frame; k++) this.area(k)
+    return this.worst
+  }
+
+  /** a change goes from a peak to the next valley or back, by 0.1 or more, its darker end below 0.80 */
+  private light(i: number, v: number) {
+    if (!this.frame) this.from[i] = this.to[i] = v
+    const way = this.way[i]!
+    const back = (this.to[i]! - v) * way
+    if (back >= NOISE) {
+      this.from[i] = this.to[i]!
+      this.way[i] = -way
+      this.begun[i] = this.frame
+    } else if (back > 0) return
+    else if (Math.abs(this.to[i]! - this.from[i]!) < NOISE) this.begun[i] = this.frame
+    this.to[i] = v
+    const from = this.from[i]!
+    if (this.general.last[i] !== this.way[i] && Math.abs(v - from) >= 0.1 && Math.min(v, from) < 0.8) this.change(this.general, i, this.way[i]!, this.begun[i]!, GENERAL)
+  }
+
+  /** a change goes to or from a saturated red, by more than 0.2 in u' v' */
+  private colour(i: number, r: number, g: number, b: number) {
+    const x = 0.4124 * r + 0.3576 * g + 0.1805 * b
+    const y = 0.2126 * r + 0.7152 * g + 0.0722 * b
+    const z = 0.0193 * r + 0.1192 * g + 0.9505 * b
+    const d = x + 15 * y + 3 * z
+    const u = (4 * x) / d
+    const v = (9 * y) / d
+    const isRed = r >= 0.8 * (r + g + b)
+    const q = i * 3
+    const against = isRed ? this.other : this.red
+    const own = isRed ? this.red : this.other
+    const way = isRed ? 1 : -1
+    const far = Math.hypot(u - PURE[0], v - PURE[1])
+    const isExtreme = isRed ? far < own[q + 2]! : far > own[q + 2]!
+    const known = isRed ? against[q + 2]! >= 0 : against[q + 2]! < Infinity
+    const changes = this.saturated.last[i] !== way && known && Math.hypot(u - against[q]!, v - against[q + 1]!) > 0.2
+    if (changes || isExtreme) {
+      own[q] = u
+      own[q + 1] = v
+      own[q + 2] = far
+    }
+    if (!changes) return
+    against[q + 2] = isRed ? -1 : Infinity
+    this.change(this.saturated, i, way, this.frame, SATURATED)
+  }
+
+  private change(kind: Changes, i: number, way: number, begun: number, bit: number) {
+    kind.add(i, way, begun, this.frame, this.fps, (f) => (this.marks[f % this.marks.length]![i]! |= bit))
+  }
+
+  /** whether a field has more than three flashes together in the second that ends with frame `k` */
+  private area(k: number) {
+    if (k < 0) return
+    const mark = this.marks[k % this.marks.length]!
+    const share = this.shares[k % this.shares.length]!
+    const { width: w, height: h, sums } = this
+    const whole = FIELD[0] * FIELD[1]
+    for (let y = 0, i = 0; y < h; y++)
+      for (let x = 0, line = 0; x < w; x++, i++) {
+        if (mark[i]) line++
+        sums[(y + 1) * (w + 1) + x + 1] = sums[y * (w + 1) + x + 1]! + line
+      }
+    const fw = Math.min(FIELD[0], w)
+    const fh = Math.min(FIELD[1], h)
+    for (const y of begins(h, fh))
+      for (const x of begins(w, fw)) {
+        const top = y * (w + 1) + x
+        const low = top + fh * (w + 1)
+        const at = y * w + x
+        share[at] = sums[low + fw]! - sums[low]! - sums[top + fw]! + sums[top]!
+        const least = (this.worst.percent * whole) / 100
+        if (share[at]! <= least) continue
+        // the eight moments at which most of the field changes
+        const moments: number[] = []
+        for (let f = Math.max(0, k - this.shares.length + 1); f <= k; f++) if (this.shares[f % this.shares.length]![at]! > least) moments.push(f)
+        if (moments.length < TOO_MANY) continue
+        moments.sort((p, q) => this.shares[q % this.shares.length]![at]! - this.shares[p % this.shares.length]![at]!)
+        moments.length = TOO_MANY
+        // without this frame, the same eight were looked at before
+        if (!moments.includes(k)) continue
+        const [a, b, c, d, e, f, g, l] = moments.map((m) => this.marks[m % this.marks.length]!) as [Uint8Array, Uint8Array, Uint8Array, Uint8Array, Uint8Array, Uint8Array, Uint8Array, Uint8Array]
+        let [all, general, red] = [0, 0, 0]
+        for (let j = y; j < y + fh; j++)
+          for (let i = j * w + x; i < j * w + x + fw; i++) {
+            if (!(a[i] && b[i] && c[i] && d[i] && e[i] && f[i] && g[i] && l[i])) continue
+            all++
+            if (mark[i]! & GENERAL) general++
+            if (mark[i]! & SATURATED) red++
+          }
+        const percent = (100 * all) / whole
+        if (percent > this.worst.percent) this.worst = { percent, general: (100 * general) / whole, red: (100 * red) / whole, at: k / this.fps, x: (x + fw / 2) / w, y: (y + fh / 2) / h }
+      }
+  }
 }
 
-export async function read(file: string): Promise<{ frames: Uint8Array; height: number }> {
-  const probe = execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', file], { encoding: 'utf8' })
-  const [w, h] = probe.trim().split(',').map(Number) as [number, number]
-  const height = readHeight(w, h)
-  const ffmpeg = spawn('ffmpeg', ['-v', 'error', '-i', file, '-an', '-vf', `fps=${FPS},scale=${WIDTH}:${height}:flags=area`, '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-'], { stdio: ['ignore', 'pipe', 'inherit'] })
+export async function measure(file: string): Promise<Flash> {
+  const probe = execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height,avg_frame_rate', '-of', 'csv=p=0', file], { encoding: 'utf8' })
+  const [w, h, rate] = probe.trim().split(',') as [string, string, string]
+  const [width, height] = samples(+w, +h)
+  const [over, under = '1'] = rate.split('/') as [string, string?]
+  const fps = +over / +under
+  const flashes = new Flashes(width, height, fps)
+  const ffmpeg = spawn('ffmpeg', ['-v', 'error', '-i', file, '-an', '-vf', `fps=${rate},scale=${width}:${height}:flags=area`, '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-'], { stdio: ['ignore', 'pipe', 'inherit'] })
   const ended = new Promise<number | null>((done) => ffmpeg.on('close', done))
-  const parts: Buffer[] = []
-  for await (const part of ffmpeg.stdout) parts.push(part)
-  if ((await ended) !== 0 || !parts.length) throw new Error(`ffmpeg could not read ${file}`)
-  return { frames: Buffer.concat(parts), height }
+  const frame = new Uint8Array(width * height * 3)
+  let filled = 0
+  let frames = 0
+  for await (const part of ffmpeg.stdout as AsyncIterable<Buffer>)
+    for (let o = 0; o < part.length; ) {
+      const take = Math.min(part.length - o, frame.length - filled)
+      frame.set(part.subarray(o, o + take), filled)
+      o += take
+      filled += take
+      if (filled < frame.length) continue
+      flashes.add(frame)
+      filled = 0
+      frames++
+    }
+  if ((await ended) !== 0 || !frames) throw new Error(`ffmpeg could not read ${file}`)
+  return flashes.end()
 }
 
 if (import.meta.main) {
   const file = process.argv[2]
   if (!file) throw new Error('usage: bun flash.ts film.mp4')
-  const { frames, height } = await read(file)
-  const { light, red } = measure(frames, height)
-  const [top, kind] = red.percent > light.percent ? [red, 'red'] : [light, 'light']
+  const { percent, general, red, at, x, y } = await measure(file)
   console.log(
-    `${top.percent.toFixed(1)} % of a field flashes more than 3 times in a second, at ${top.at.toFixed(1)} s around ${top.x.toFixed(2)},${top.y.toFixed(2)} (${kind}; light ${light.percent.toFixed(1)}, red ${red.percent.toFixed(1)}) ${file.split(/[\\/]/).at(-1)}`,
+    `${percent.toFixed(1)} % of a field flashes more than 3 times in a second, at ${at.toFixed(1)} s around ${x.toFixed(2)},${y.toFixed(2)} (general ${general.toFixed(1)}, red ${red.toFixed(1)}) ${file.split(/[\\/]/).at(-1)}`,
   )
 }
