@@ -153,6 +153,21 @@ test('a strobe with a soft slope flashes, in the dark and in the light parts of 
   assert.equal(film((x, _y, t) => grey(Math.round((x % 24 < 12 ? 235 : 130) * light(t)))), 100)
 })
 
+test('one slow change that all places share is one moment, not eight', () => {
+  // a fade of a third of a second, then seven changes in each tile, at frames of its own
+  const changes = (x: number, y: number, t: number) => {
+    const tile = Math.floor(x / 4) * 37 + Math.floor(y / 4) * 101
+    return [...Array(7).keys()].filter((i) => 41 + i * 2 + ((tile * (i + 3) * 7919) % 11) / 5.5 <= t * FPS).length
+  }
+  const paint: Paint = (x, y, t) => (t < 4 / 3 ? grey(Math.round(16 + 84 * Math.min(1, Math.max(0, (t - 1) * 3)))) : changes(x, y, t) % 2 ? BLACK : grey(100))
+  assert.ok(film(paint) < 25)
+})
+
+test('a soft strobe whose halves change in turn flashes in both', () => {
+  const light = (t: number) => Math.abs(((t * 4) % 1) * 2 - 1)
+  assert.equal(film((x, _y, t) => grey(Math.round(16 + 219 * light(x % 32 < 16 ? t : t + 1 / 8)))), 100)
+})
+
 test('an edge that passes once does not flash', () => {
   assert.equal(film((x, _y, t) => (x < t * 100 ? WHITE : BLACK)), 0)
 })

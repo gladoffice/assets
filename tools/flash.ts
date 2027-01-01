@@ -28,8 +28,12 @@ const LINEAR = Float64Array.from({ length: 256 }, (_, v) => {
 })
 /** CIE 1976 u' v' of the red of sRGB */
 const PURE = [0.4507, 0.5229] as const
-const GENERAL = 1
-const SATURATED = 2
+/** what a place does in a frame: a general change up or down, a red one, and the middle of a change of either kind */
+const GENERAL = 0b11
+const UP = { general: 0b1, red: 0b100, middle: 0b10000 }
+const MIDDLE = { up: UP.middle, down: UP.middle << 1 }
+/** the same with up and down exchanged */
+const turned = (mark: number) => ((mark & 0b0101) << 1) | ((mark & 0b1010) >> 1)
 
 /** how many samples a film has across and down, shown as large as WCAG's screen allows or `shown` px wide */
 export function samples(w: number, h: number, shown = 0): [number, number] {
@@ -51,14 +55,19 @@ class Changes {
     this.count = new Int32Array(n)
   }
   /** notes a change; where eight of them lie within one second, `mark` is called for each frame in which one was under way */
-  add(i: number, way: number, begun: number, done: number, second: number, mark: (frame: number) => void) {
+  add(i: number, way: number, begun: number, done: number, second: number, mark: (frame: number, way: number, isMiddle: boolean) => void) {
     this.last[i] = way
     const at = i * TOO_MANY
     const c = this.count[i]!++
     this.begun[at + (c % TOO_MANY)] = begun
     this.done[at + (c % TOO_MANY)] = done
     if (c < TOO_MANY - 1 || done - this.done[at + ((c + 1) % TOO_MANY)]! >= second) return
-    for (let j = at; j < at + TOO_MANY; j++) for (let f = Math.max(this.begun[j]!, done - Math.ceil(second) + 1); f <= this.done[j]!; f++) mark(f)
+    for (let back = 0; back < TOO_MANY; back++) {
+      const j = at + ((c - back) % TOO_MANY)
+      const first = Math.max(this.begun[j]!, done - Math.ceil(second) + 1)
+      const middle = (first + this.done[j]!) >> 1
+      for (let f = first; f <= this.done[j]!; f++) mark(f, back % 2 ? -way : way, f === middle)
+    }
   }
 }
 
@@ -92,8 +101,10 @@ export class Flashes {
   private saturated: Changes
   /** for the frames of two seconds, which samples that flash too often change then */
   private marks: Uint8Array[]
-  /** for the frames of one second, how many such samples each field has */
+  /** for the frames of one second, how many such samples each field has, and how many are in the middle of a change up or down */
   private shares: Uint16Array[]
+  private ups: Uint16Array[]
+  private downs: Uint16Array[]
   private sums: Int32Array
   private worst: Flash = { percent: 0, general: 0, red: 0, at: 0, x: 0, y: 0 }
 
@@ -116,7 +127,10 @@ export class Flashes {
     this.general = new Changes(n)
     this.saturated = new Changes(n)
     this.marks = Array.from({ length: 2 * Math.ceil(fps) }, () => new Uint8Array(n))
-    this.shares = Array.from({ length: Math.ceil(fps) }, () => new Uint16Array(n))
+    const second = () => Array.from({ length: Math.ceil(fps) }, () => new Uint16Array(n))
+    this.shares = second()
+    this.ups = second()
+    this.downs = second()
     this.sums = new Int32Array((width + 1) * (height + 1))
   }
 
@@ -156,7 +170,7 @@ export class Flashes {
     else if (Math.abs(this.to[i]! - this.from[i]!) < NOISE) this.begun[i] = this.frame
     this.to[i] = v
     const from = this.from[i]!
-    if (this.general.last[i] !== this.way[i] && Math.abs(v - from) >= 0.1 && Math.min(v, from) < 0.8) this.change(this.general, i, this.way[i]!, this.begun[i]!, GENERAL)
+    if (this.general.last[i] !== this.way[i] && Math.abs(v - from) >= 0.1 && Math.min(v, from) < 0.8) this.change(this.general, i, this.way[i]!, this.begun[i]!, UP.general)
   }
 
   /** a change goes to or from a saturated red, by more than 0.2 in u' v' */
@@ -183,54 +197,100 @@ export class Flashes {
     }
     if (!changes) return
     against[q + 2] = isRed ? -1 : Infinity
-    this.change(this.saturated, i, way, this.frame, SATURATED)
+    this.change(this.saturated, i, way, this.frame, UP.red)
   }
 
   private change(kind: Changes, i: number, way: number, begun: number, bit: number) {
-    kind.add(i, way, begun, this.frame, this.fps, (f) => (this.marks[f % this.marks.length]![i]! |= bit))
+    kind.add(i, way, begun, this.frame, this.fps, (f, to, isMiddle) => {
+      this.marks[f % this.marks.length]![i]! |= (to > 0 ? bit : bit << 1) | (isMiddle ? (to > 0 ? MIDDLE.up : MIDDLE.down) : 0)
+    })
+  }
+
+  /** how many samples of the field at each place have one of `bits` in a frame */
+  private count(mark: Uint8Array, bits: number, into: Uint16Array, fw: number, fh: number) {
+    const { width: w, height: h, sums } = this
+    for (let y = 0, i = 0; y < h; y++)
+      for (let x = 0, line = 0; x < w; x++, i++) {
+        if (mark[i]! & bits) line++
+        sums[(y + 1) * (w + 1) + x + 1] = sums[y * (w + 1) + x + 1]! + line
+      }
+    for (const y of begins(h, fh))
+      for (const x of begins(w, fw)) {
+        const top = y * (w + 1) + x
+        const low = top + fh * (w + 1)
+        into[y * w + x] = sums[low + fw]! - sums[low]! - sums[top + fw]! + sums[top]!
+      }
+  }
+
+  /**
+   * The eight frames up to `k`, in turn of a change up and of one down, in which most of the field at `at` is in the
+   * middle of it. As they alternate no two of them are one slow change.
+   */
+  private moments(k: number, at: number, least: number, lastUp: boolean): number[] {
+    const seconds = this.shares.length
+    const start = Math.max(0, k - seconds + 1)
+    const length = k - start + 1
+    /** the best sum of n moments that end with a frame, and the frame before it */
+    let best = new Float64Array(length).fill(0)
+    const before: Int32Array[] = []
+    for (let n = 0; n < TOO_MANY; n++) {
+      const middles = ((TOO_MANY - 1 - n) % 2 === 0) === lastUp ? this.ups : this.downs
+      const next = new Float64Array(length).fill(-Infinity)
+      const from = new Int32Array(length).fill(-1)
+      for (let f = 0, top = n ? -Infinity : 0, where = -1; f < length; f++) {
+        const slot = (start + f) % seconds
+        if (this.shares[slot]![at]! > least) {
+          next[f] = top + middles[slot]![at]!
+          from[f] = where
+        }
+        if (n && best[f]! > top) {
+          top = best[f]!
+          where = f
+        }
+      }
+      best = next
+      before.push(from)
+    }
+    if (best[length - 1] === -Infinity) return []
+    const found = [length - 1]
+    for (let n = TOO_MANY - 1; n > 0; n--) found.unshift(before[n]![found[0]!]!)
+    return found.map((f) => start + f)
   }
 
   /** whether a field has more than three flashes together in the second that ends with frame `k` */
   private area(k: number) {
     if (k < 0) return
     const mark = this.marks[k % this.marks.length]!
-    const share = this.shares[k % this.shares.length]!
-    const { width: w, height: h, sums } = this
+    const slot = k % this.shares.length
+    const { width: w, height: h } = this
     const whole = FIELD[0] * FIELD[1]
-    for (let y = 0, i = 0; y < h; y++)
-      for (let x = 0, line = 0; x < w; x++, i++) {
-        if (mark[i]) line++
-        sums[(y + 1) * (w + 1) + x + 1] = sums[y * (w + 1) + x + 1]! + line
-      }
     const fw = Math.min(FIELD[0], w)
     const fh = Math.min(FIELD[1], h)
+    this.count(mark, 0b1111, this.shares[slot]!, fw, fh)
+    this.count(mark, MIDDLE.up, this.ups[slot]!, fw, fh)
+    this.count(mark, MIDDLE.down, this.downs[slot]!, fw, fh)
     for (const y of begins(h, fh))
       for (const x of begins(w, fw)) {
-        const top = y * (w + 1) + x
-        const low = top + fh * (w + 1)
         const at = y * w + x
-        share[at] = sums[low + fw]! - sums[low]! - sums[top + fw]! + sums[top]!
         const least = (this.worst.percent * whole) / 100
-        if (share[at]! <= least) continue
-        // the eight moments at which most of the field changes
-        const moments: number[] = []
-        for (let f = Math.max(0, k - this.shares.length + 1); f <= k; f++) if (this.shares[f % this.shares.length]![at]! > least) moments.push(f)
-        if (moments.length < TOO_MANY) continue
-        moments.sort((p, q) => this.shares[q % this.shares.length]![at]! - this.shares[p % this.shares.length]![at]!)
-        moments.length = TOO_MANY
-        // without this frame, the same eight were looked at before
-        if (!moments.includes(k)) continue
-        const [a, b, c, d, e, f, g, l] = moments.map((m) => this.marks[m % this.marks.length]!) as [Uint8Array, Uint8Array, Uint8Array, Uint8Array, Uint8Array, Uint8Array, Uint8Array, Uint8Array]
-        let [all, general, red] = [0, 0, 0]
-        for (let j = y; j < y + fh; j++)
-          for (let i = j * w + x; i < j * w + x + fw; i++) {
-            if (!(a[i] && b[i] && c[i] && d[i] && e[i] && f[i] && g[i] && l[i])) continue
-            all++
-            if (mark[i]! & GENERAL) general++
-            if (mark[i]! & SATURATED) red++
-          }
-        const percent = (100 * all) / whole
-        if (percent > this.worst.percent) this.worst = { percent, general: (100 * general) / whole, red: (100 * red) / whole, at: k / this.fps, x: (x + fw / 2) / w, y: (y + fh / 2) / h }
+        if (this.shares[slot]![at]! <= least) continue
+        for (const lastUp of [true, false]) {
+          const moments = this.moments(k, at, least, lastUp)
+          if (!moments.length) continue
+          const [a, b, c, d, e, f, g, l] = moments.map((m) => this.marks[m % this.marks.length]!) as [Uint8Array, Uint8Array, Uint8Array, Uint8Array, Uint8Array, Uint8Array, Uint8Array, Uint8Array]
+          let [all, general, red] = [0, 0, 0]
+          for (let j = y; j < y + fh; j++)
+            for (let i = j * w + x; i < j * w + x + fw; i++) {
+              // a place may go down where the most go up, as long as it too goes there and back
+              const own = a[i]! & c[i]! & e[i]! & g[i]! & turned(b[i]! & d[i]! & f[i]! & l[i]!)
+              if (!own) continue
+              all++
+              if (own & GENERAL) general++
+              if (own & ~GENERAL) red++
+            }
+          const percent = (100 * all) / whole
+          if (percent > this.worst.percent) this.worst = { percent, general: (100 * general) / whole, red: (100 * red) / whole, at: k / this.fps, x: (x + fw / 2) / w, y: (y + fh / 2) / h }
+        }
       }
   }
 }
